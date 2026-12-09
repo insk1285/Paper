@@ -1,0 +1,108 @@
+name: Gene KB scale
+on:
+  pull_request:
+    paths: ['gene_scale/**', 'tests/test_gene_scale.py', '.github/workflows/gene-kb-scale.yml']
+  push:
+    branches: [main]
+    paths: ['gene_scale/**', 'tests/test_gene_scale.py', '.github/workflows/gene-kb-scale.yml']
+  workflow_dispatch:
+    inputs:
+      size:
+        description: 'Approved protein-coding coverage sample'
+        type: choice
+        options: ['500', '2000']
+        default: '500'
+permissions:
+  contents: read
+concurrency:
+  group: gene-kb-scale-${{ github.event.inputs.size || '500' }}-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+  prepare:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      matrix: ${{ steps.config.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: config
+        env:
+          SIZE: ${{ inputs.size || '500' }}
+        run: |
+          python - <<'PY'
+          import json,os
+          size=int(os.environ['SIZE'])
+          count={500:16,2000:40}[size]
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('matrix='+json.dumps(list(range(count)))+'\n')
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              f.write(f'SHARDS={count}\nSAMPLE_SIZE={size}\n')
+          PY
+      - run: python -m gene_scale.scale prepare --out prepared --size "$SAMPLE_SIZE" --shards "$SHARDS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scale-prepared
+          path: prepared/
+          retention-days: 30
+  collect:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      max-parallel: 4
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: scale-prepared
+          path: prepared
+      - run: python -m gene_scale.scale collect --prepared prepared --shard ${{ matrix.shard }} --out result --papers-per-gene 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: result/
+          retention-days: 30
+  bundle:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: scale-prepared
+          path: prepared
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+      - run: python -m gene_scale.scale bundle --prepared prepared --root shards --out bundle
+      - run: python -m gene_scale.scale verify bundle
+      - run: cat bundle/manifest.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gene-kb-v2-bundle
+          path: bundle/
+          retention-days: 90
