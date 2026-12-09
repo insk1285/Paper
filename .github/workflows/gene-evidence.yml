@@ -1,0 +1,88 @@
+name: Gene evidence screening
+on:
+  pull_request:
+    paths: ['gene_evidence/**', 'tests/test_gene_evidence.py', '.github/workflows/gene-evidence.yml']
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: 'Successful main run ID from Gene KB v1 or v2'
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: gene-evidence-${{ inputs.source_run || github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m gene_evidence.validate gene_evidence/reviewed_evidence.tsv
+  plan:
+    if: github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN: ${{ inputs.source_run }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import os,re,subprocess,json
+          run=os.environ['SOURCE_RUN']
+          if not re.fullmatch(r'[1-9][0-9]*',run): raise SystemExit('Invalid run ID')
+          root='repos/'+os.environ['REPO']+'/actions/runs/'+run
+          def get(path):
+              return json.loads(subprocess.check_output(['gh','api',path],text=True))
+          info=get(root)
+          if info['head_branch']!='main' or info['status']!='completed' or info['conclusion']!='success': raise SystemExit('Source must be successful main run')
+          path=info['path'].split('@')[0]
+          data=get(root+'/artifacts?per_page=100')
+          if data['total_count']>100: raise SystemExit('Artifact list too large')
+          names=[a['name'] for a in data['artifacts'] if not a['expired']]
+          if path=='.github/workflows/gene-kb.yml':
+              artifacts=['gene-kb-consolidated']
+          elif path=='.github/workflows/gene-kb-scale.yml':
+              artifacts=sorted(n for n in names if re.fullmatch(r'shard-[0-9]+',n))
+              if len(artifacts) not in (16,40) or set(artifacts)!={f'shard-{i}' for i in range(len(artifacts))}: raise SystemExit('Incomplete v2 artifacts')
+          else: raise SystemExit('Unsupported source workflow')
+          if not set(artifacts).issubset(names): raise SystemExit('Missing source artifact')
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('matrix='+json.dumps(artifacts)+'\n')
+          PY
+  screen:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 4
+      fail-fast: false
+      matrix:
+        artifact: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run }}
+          name: ${{ matrix.artifact }}
+          path: snapshot
+      - run: python -m gene_evidence.triage --snapshot snapshot --out screened
+      - run: cat screened/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screened-${{ matrix.artifact }}
+          path: screened/
+          retention-days: 90
