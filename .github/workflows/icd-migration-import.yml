@@ -1,0 +1,163 @@
+name: ICD migration import
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/icd-migration-import.yml'
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: icd-migration-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'migration/icd-import-action-20261210'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: migration/icd-import-action-20261210
+      - name: Fetch pinned export and merge original history
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git switch -c migration/icd-transfer-20261210 origin/main
+          git fetch --no-tags https://github.com/kimtk94/Paper_AI_Assistant.git refs/heads/migration/icd-evidence-export-20261210
+          imported="$(git rev-parse FETCH_HEAD)"
+          test "$imported" = "ab629e748e4a2c028702d3de05681dad7adb3636"
+          test "$(git rev-parse "$imported^")" = "9edccd23b30830459789b34162e0d6cd22cc1aaa"
+          git merge-base --is-ancestor af5255bc19019381e843862efe1bcd94131db2a7 "$imported"
+          git diff --name-only "$imported^" "$imported" | python -c 'import sys; assert all(p.startswith("migration/evidence/") or p in (".gitattributes","src/icd_archived_review.py") for p in sys.stdin.read().splitlines())'
+          git merge --allow-unrelated-histories --no-ff --no-commit "$imported" || {
+            git diff --name-only --diff-filter=U | python -c 'import sys; assert set(sys.stdin.read().splitlines()) <= {".gitignore","README.md"}'
+            if git ls-files -u -- .gitignore | grep -q .; then
+              { git show :2:.gitignore; printf '\n'; git show :3:.gitignore; } > .gitignore
+              git add .gitignore
+            fi
+            if git ls-files -u -- README.md | grep -q .; then
+              mkdir -p migration
+              git show :3:README.md > migration/source-README.md
+              git checkout --ours README.md
+              git add README.md migration/source-README.md
+            fi
+            test -z "$(git diff --name-only --diff-filter=U)"
+          }
+          mkdir -p migration/legacy-workflows migration/legacy-tests migration/legacy-governance
+          git ls-tree -r --name-only "$imported" -- .github/workflows | while IFS= read -r p; do
+            git mv "$p" "migration/legacy-workflows/$(basename "$p")"
+          done
+          if test -f tests/test_skku_pubmed.py; then git mv tests/test_skku_pubmed.py migration/legacy-tests/; fi
+          if test -d .project-governance; then git mv .project-governance migration/legacy-governance/; fi
+          if test -f AGENTS.md; then git mv AGENTS.md migration/legacy-governance/; fi
+          printf '\n# Generated offline review output\nmigration/offline-output/\n' >> .gitignore
+          printf '%s\n' "$imported" > migration/source-export-commit.txt
+      - name: Install and validate offline archive runner
+        run: |
+          set -euo pipefail
+          cat > migration/run_offline_review.py <<'PY'
+          from pathlib import Path
+          import hashlib,json,shutil,subprocess,sys,tempfile
+          ROOT=Path(__file__).resolve().parents[1]
+          ARCHIVE=ROOT/"migration/evidence"
+          manifest=json.loads((ARCHIVE/"manifest.json").read_text(encoding="utf-8"))
+          expected=set()
+          for item in manifest["files"]:
+              if not item["imported"]:continue
+              path=ARCHIVE/item["path"]
+              expected.add(item["path"])
+              assert path.is_file(),str(path)
+              assert path.stat().st_size==item["bytes"],str(path)
+              assert hashlib.sha256(path.read_bytes()).hexdigest()==item["sha256"],str(path)
+          actual={p.relative_to(ARCHIVE).as_posix() for p in ARCHIVE.rglob("*") if p.is_file()}-{"manifest.json"}
+          assert actual==expected and len(expected)==72 and len(manifest["source_runs"])==13
+          print("ARCHIVE_HASH_PASS",len(expected),len(manifest["source_runs"]),flush=True)
+          def source(run,name,file):return ARCHIVE/str(run)/name/file
+          with tempfile.TemporaryDirectory(prefix="icd-offline-") as td:
+              work=Path(td)
+              inputs={
+                  "pilot/icd_pubmed_counts.csv":source(48261013954,"icd-results","icd_pubmed_counts.csv"),
+                  "pilot/matched_gaps.csv":source(48261013954,"icd-results","matched_gaps.csv"),
+                  "questions/question_counts.csv":source(48262035004,"icd-question-results","question_counts.csv"),
+                  "abstracts/abstract_review.json":source(48296872962,"icd-abstract-review-pilot","abstract_review.json"),
+                  "integrated/integrated_review.json":source(48299731586,"icd-integrated-review","integrated_review.json"),
+              }
+              for name,src in inputs.items():
+                  dst=work/"input"/name;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dst)
+              subprocess.run([sys.executable,str(ROOT/"src/icd_archived_review.py")],cwd=work,check=True)
+              result=json.loads((work/"results/archived_review.json").read_text())
+              summary=result["summary"]
+              assert summary["question_rows"]==144 and summary["technology_gaps"]==2
+              assert summary["question_status"]["candidate_gap"]==2
+              assert summary["validated_novelty_claims"]==0 and summary["new_literature_requests"]==0
+              dest=ROOT/"migration/offline-output";dest.mkdir(parents=True,exist_ok=True)
+              shutil.copyfile(work/"results/archived_review.json",dest/"archived_review.json")
+          print("OFFLINE_REVIEW_PASS",flush=True)
+          PY
+          cat > .github/workflows/icd-offline-review.yml <<'YAML'
+          name: ICD archived evidence validation
+          on:
+            pull_request:
+              paths: ['migration/**','src/**','.github/workflows/icd-offline-review.yml']
+            workflow_dispatch:
+          permissions:
+            contents: read
+          jobs:
+            review:
+              runs-on: ubuntu-latest
+              timeout-minutes: 10
+              steps:
+                - uses: actions/checkout@v4
+                - run: python migration/run_offline_review.py
+                - uses: actions/upload-artifact@v4
+                  with:
+                    name: icd-archived-review
+                    path: migration/offline-output/
+          YAML
+          cat > migration/README.md <<'MD'
+          # ICD research migration
+          
+          Destination: insk1285/Paper. Source: kimtk94/Paper_AI_Assistant.
+          Original Git history and tested source PR 159 are retained.
+          Archived evidence contains public research search results, not validated novelty claims.
+          The manifest records source runs, exact bytes and SHA-256 checksums.
+          The external MONDO mapping table is not duplicated in Git; the original artifact and checksum are recorded.
+          Original workflow definitions and repository-specific governance are archived rather than reactivated.
+          Existing gene knowledgebase files and workflow remain unchanged.
+          Run the offline review: python migration/run_offline_review.py
+          Next: reconcile PubMed recovery and Europe PMC checkpoints, port unresolved public-data PR 150, and investigate the four exploratory research-gap findings.
+          MD
+          python migration/run_offline_review.py
+          python -m unittest discover -s tests -p test_gene_kb.py -v
+          git add -- .gitignore migration src .github/workflows/icd-offline-review.yml
+          git diff --cached --check -- .gitignore migration/README.md migration/run_offline_review.py .github/workflows/icd-offline-review.yml
+          python - <<'PY'
+          import hashlib,json,subprocess
+          from pathlib import Path
+          m=json.loads(Path("migration/evidence/manifest.json").read_text())
+          for row in m["files"]:
+              if row["imported"]:
+                  blob=subprocess.check_output(["git","show",":migration/evidence/"+row["path"]])
+                  assert hashlib.sha256(blob).hexdigest()==row["sha256"],row["path"]
+          print("INDEX_HASH_PASS",sum(x["imported"] for x in m["files"]))
+          PY
+          test -z "$(git diff --cached --name-only origin/main -- gene_kb tests/test_gene_kb.py .github/workflows/gene-kb.yml)"
+          git commit -m "Merge original ICD research history and verified offline archive"
+          git merge-base --is-ancestor origin/main HEAD
+          git merge-base --is-ancestor ab629e748e4a2c028702d3de05681dad7adb3636 HEAD
+          mkdir -p "$RUNNER_TEMP/icd-import"
+          git bundle create "$RUNNER_TEMP/icd-import/icd-transfer.bundle" refs/heads/migration/icd-transfer-20261210
+          git bundle verify "$RUNNER_TEMP/icd-import/icd-transfer.bundle"
+          git rev-parse HEAD | tee "$RUNNER_TEMP/icd-import/commit.txt"
+          cp migration/offline-output/archived_review.json "$RUNNER_TEMP/icd-import/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-verified-transfer
+          path: ${{ runner.temp }}/icd-import/
+          if-no-files-found: error
+      - name: Publish verified transfer branch
+        continue-on-error: true
+        run: git push origin HEAD:refs/heads/migration/icd-transfer-20261210
