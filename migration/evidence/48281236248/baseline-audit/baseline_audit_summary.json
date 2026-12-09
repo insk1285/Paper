@@ -1,0 +1,23 @@
+{
+  "snapshot_date": "2026-12-09",
+  "source_sha256": "344c571aa9aed3b9ad1c80261b7828c45cfb5fc0b1a5da64aecef354dff5b3d9",
+  "inventory_codes": 2090,
+  "expected_queries": 8360,
+  "records_returned": 7215,
+  "classification_counts": {
+    "clean": 2471,
+    "no_hits_notice": 649,
+    "phrase_not_found": 4095,
+    "missing_or_error": 1145
+  },
+  "codes_with_phrase_not_found": 1025,
+  "codes_with_no_hits_notice": 361,
+  "queue_counts": {
+    "clean_provisional": 367,
+    "verify_zero_with_synonyms": 277,
+    "mapping_repair_required": 492,
+    "recover_missing": 162,
+    "special_scope_review": 792
+  },
+  "validated_novelty_claims": 0
+}

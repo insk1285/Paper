@@ -1,0 +1,18 @@
+name: ICD archived evidence validation
+on:
+  pull_request:
+    paths: ['migration/**','src/**','.github/workflows/icd-offline-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python migration/run_offline_review.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-archived-review
+          path: migration/offline-output/

@@ -1,0 +1,2769 @@
+{
+  "technology_gaps": [
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "technology": "gwas",
+      "mapping_status": "seed_candidate",
+      "observed": "1235",
+      "total_publications": "411611",
+      "peer_count": "3",
+      "peer_codes": "E11;G30;N18",
+      "same_chapter_peers": "0",
+      "status": "candidate_gap",
+      "peer_median_rate_per_1000": "13.9832",
+      "expected_peer_scaled": "5755.658",
+      "observed_expected_ratio": "0.21457",
+      "absolute_shortfall": "4520.658",
+      "interpretation": "provisional",
+      "peer_details": [
+        {
+          "code": "E11",
+          "label": "Type 2 diabetes mellitus",
+          "total": 293208,
+          "technology_hits": 4100,
+          "chapter": "IV"
+        },
+        {
+          "code": "G30",
+          "label": "Alzheimer disease",
+          "total": 239974,
+          "technology_hits": 3645,
+          "chapter": "VI"
+        },
+        {
+          "code": "N18",
+          "label": "Chronic kidney disease",
+          "total": 217515,
+          "technology_hits": 788,
+          "chapter": "XIV"
+        }
+      ],
+      "same_chapter_expected": null,
+      "same_chapter_supported": false,
+      "recent_period_technology_count_available": false,
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "technology": "spatial",
+      "mapping_status": "seed_candidate",
+      "observed": "20",
+      "total_publications": "224268",
+      "peer_count": "5",
+      "peer_codes": "I21;N18;I63;G20;G30",
+      "same_chapter_peers": "0",
+      "status": "candidate_gap",
+      "peer_median_rate_per_1000": "0.3637",
+      "expected_peer_scaled": "81.574",
+      "observed_expected_ratio": "0.24518",
+      "absolute_shortfall": "61.574",
+      "interpretation": "provisional",
+      "peer_details": [
+        {
+          "code": "I21",
+          "label": "Acute myocardial infarction",
+          "total": 230044,
+          "technology_hits": 37,
+          "chapter": "IX"
+        },
+        {
+          "code": "N18",
+          "label": "Chronic kidney disease",
+          "total": 217515,
+          "technology_hits": 65,
+          "chapter": "XIV"
+        },
+        {
+          "code": "I63",
+          "label": "Cerebral infarction",
+          "total": 148460,
+          "technology_hits": 54,
+          "chapter": "IX"
+        },
+        {
+          "code": "G20",
+          "label": "Parkinson disease",
+          "total": 164343,
+          "technology_hits": 76,
+          "chapter": "VI"
+        },
+        {
+          "code": "G30",
+          "label": "Alzheimer disease",
+          "total": 239974,
+          "technology_hits": 282,
+          "chapter": "VI"
+        }
+      ],
+      "same_chapter_expected": null,
+      "same_chapter_supported": false,
+      "recent_period_technology_count_available": false,
+      "validated_novelty": false
+    }
+  ],
+  "question_gaps": [
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "omics_independent_validation",
+      "observed": 5,
+      "recent_total": 19106,
+      "expected": 23.766,
+      "ratio": 0.21038,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "candidate_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "biomarker_prognosis",
+      "observed": 71,
+      "recent_total": 19106,
+      "expected": 347.791,
+      "ratio": 0.20415,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "candidate_gap",
+      "validated_novelty": false
+    }
+  ],
+  "question_comparisons": [
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "gwas_eas",
+      "observed": 45,
+      "recent_total": 97635,
+      "expected": 83.399,
+      "ratio": 0.53958,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "pqtl_mr",
+      "observed": 24,
+      "recent_total": 97635,
+      "expected": 23.304,
+      "ratio": 1.02986,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "mr_coloc",
+      "observed": 30,
+      "recent_total": 97635,
+      "expected": 102.538,
+      "ratio": 0.29257,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "eqtl_tissue",
+      "observed": 31,
+      "recent_total": 97635,
+      "expected": 51.269,
+      "ratio": 0.60465,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "gwas_single_cell",
+      "observed": 21,
+      "recent_total": 97635,
+      "expected": 26.8,
+      "ratio": 0.78359,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "single_cell_spatial",
+      "observed": 52,
+      "recent_total": 97635,
+      "expected": 21.872,
+      "ratio": 2.37746,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "olink_biomarker",
+      "observed": 12,
+      "recent_total": 97635,
+      "expected": 23.304,
+      "ratio": 0.51493,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "proteomics_metabolomics",
+      "observed": 66,
+      "recent_total": 97635,
+      "expected": 138.66,
+      "ratio": 0.47599,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "gwas_eur_eas",
+      "observed": 13,
+      "recent_total": 97635,
+      "expected": 25.02,
+      "ratio": 0.51959,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "omics_independent_validation",
+      "observed": 161,
+      "recent_total": 97635,
+      "expected": 64.086,
+      "ratio": 2.51223,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "biomarker_prognosis",
+      "observed": 7221,
+      "recent_total": 97635,
+      "expected": 1530.368,
+      "ratio": 4.71847,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "question": "drug_target_mr",
+      "observed": 63,
+      "recent_total": 97635,
+      "expected": 167.79,
+      "ratio": 0.37547,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "gwas_eas",
+      "observed": 156,
+      "recent_total": 83792,
+      "expected": 66.793,
+      "ratio": 2.33557,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "pqtl_mr",
+      "observed": 20,
+      "recent_total": 83792,
+      "expected": 18.578,
+      "ratio": 1.07655,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "mr_coloc",
+      "observed": 88,
+      "recent_total": 83792,
+      "expected": 55.43,
+      "ratio": 1.58759,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "eqtl_tissue",
+      "observed": 44,
+      "recent_total": 83792,
+      "expected": 20.341,
+      "ratio": 2.16307,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "gwas_single_cell",
+      "observed": 23,
+      "recent_total": 83792,
+      "expected": 15.451,
+      "ratio": 1.4886,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "single_cell_spatial",
+      "observed": 8,
+      "recent_total": 83792,
+      "expected": 16.745,
+      "ratio": 0.47776,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "olink_biomarker",
+      "observed": 20,
+      "recent_total": 83792,
+      "expected": 11.608,
+      "ratio": 1.72301,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "proteomics_metabolomics",
+      "observed": 119,
+      "recent_total": 83792,
+      "expected": 69.839,
+      "ratio": 1.70392,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "gwas_eur_eas",
+      "observed": 39,
+      "recent_total": 83792,
+      "expected": 18.216,
+      "ratio": 2.14098,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "omics_independent_validation",
+      "observed": 55,
+      "recent_total": 83792,
+      "expected": 47.909,
+      "ratio": 1.14802,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "biomarker_prognosis",
+      "observed": 847,
+      "recent_total": 83792,
+      "expected": 1721.341,
+      "ratio": 0.49206,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "question": "drug_target_mr",
+      "observed": 144,
+      "recent_total": 83792,
+      "expected": 91.836,
+      "ratio": 1.56802,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "gwas_eas",
+      "observed": 54,
+      "recent_total": 45410,
+      "expected": 40.333,
+      "ratio": 1.33885,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "pqtl_mr",
+      "observed": 16,
+      "recent_total": 45410,
+      "expected": 8.579,
+      "ratio": 1.86509,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "mr_coloc",
+      "observed": 39,
+      "recent_total": 45410,
+      "expected": 43.288,
+      "ratio": 0.90094,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "eqtl_tissue",
+      "observed": 41,
+      "recent_total": 45410,
+      "expected": 15.737,
+      "ratio": 2.60526,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "gwas_single_cell",
+      "observed": 16,
+      "recent_total": 45410,
+      "expected": 8.751,
+      "ratio": 1.82842,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "single_cell_spatial",
+      "observed": 7,
+      "recent_total": 45410,
+      "expected": 10.173,
+      "ratio": 0.68812,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "olink_biomarker",
+      "observed": 7,
+      "recent_total": 45410,
+      "expected": 12.078,
+      "ratio": 0.57956,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "proteomics_metabolomics",
+      "observed": 45,
+      "recent_total": 45410,
+      "expected": 60.593,
+      "ratio": 0.74266,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "gwas_eur_eas",
+      "observed": 17,
+      "recent_total": 45410,
+      "expected": 11.664,
+      "ratio": 1.4575,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "omics_independent_validation",
+      "observed": 27,
+      "recent_total": 45410,
+      "expected": 27.931,
+      "ratio": 0.96666,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "biomarker_prognosis",
+      "observed": 513,
+      "recent_total": 45410,
+      "expected": 728.885,
+      "ratio": 0.70381,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "question": "drug_target_mr",
+      "observed": 58,
+      "recent_total": 45410,
+      "expected": 62.63,
+      "ratio": 0.92608,
+      "peer_codes": [
+        "E11",
+        "G30",
+        "I21",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "gwas_eas",
+      "observed": 60,
+      "recent_total": 70242,
+      "expected": 64.778,
+      "ratio": 0.92625,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "pqtl_mr",
+      "observed": 27,
+      "recent_total": 70242,
+      "expected": 13.881,
+      "ratio": 1.94512,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "mr_coloc",
+      "observed": 74,
+      "recent_total": 70242,
+      "expected": 60.151,
+      "ratio": 1.23025,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "eqtl_tissue",
+      "observed": 74,
+      "recent_total": 70242,
+      "expected": 22.302,
+      "ratio": 3.31802,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "gwas_single_cell",
+      "observed": 38,
+      "recent_total": 70242,
+      "expected": 15.108,
+      "ratio": 2.5152,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "single_cell_spatial",
+      "observed": 28,
+      "recent_total": 70242,
+      "expected": 14.037,
+      "ratio": 1.99472,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "olink_biomarker",
+      "observed": 33,
+      "recent_total": 70242,
+      "expected": 10.828,
+      "ratio": 3.04769,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "proteomics_metabolomics",
+      "observed": 116,
+      "recent_total": 70242,
+      "expected": 69.608,
+      "ratio": 1.66648,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "gwas_eur_eas",
+      "observed": 18,
+      "recent_total": 70242,
+      "expected": 18.084,
+      "ratio": 0.99535,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "omics_independent_validation",
+      "observed": 80,
+      "recent_total": 70242,
+      "expected": 41.765,
+      "ratio": 1.91549,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "biomarker_prognosis",
+      "observed": 1101,
+      "recent_total": 70242,
+      "expected": 1153.937,
+      "ratio": 0.95412,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "question": "drug_target_mr",
+      "observed": 127,
+      "recent_total": 70242,
+      "expected": 89.717,
+      "ratio": 1.41557,
+      "peer_codes": [
+        "C34",
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "gwas_eas",
+      "observed": 25,
+      "recent_total": 19106,
+      "expected": 21.385,
+      "ratio": 1.16903,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "pqtl_mr",
+      "observed": 4,
+      "recent_total": 19106,
+      "expected": 6.922,
+      "ratio": 0.57783,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "mr_coloc",
+      "observed": 15,
+      "recent_total": 19106,
+      "expected": 31.646,
+      "ratio": 0.474,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "eqtl_tissue",
+      "observed": 8,
+      "recent_total": 19106,
+      "expected": 9.889,
+      "ratio": 0.80896,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "gwas_single_cell",
+      "observed": 5,
+      "recent_total": 19106,
+      "expected": 8.642,
+      "ratio": 0.57855,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "olink_biomarker",
+      "observed": 3,
+      "recent_total": 19106,
+      "expected": 6.753,
+      "ratio": 0.44423,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "proteomics_metabolomics",
+      "observed": 13,
+      "recent_total": 19106,
+      "expected": 16.812,
+      "ratio": 0.77327,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "gwas_eur_eas",
+      "observed": 9,
+      "recent_total": 19106,
+      "expected": 6.753,
+      "ratio": 1.3327,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "omics_independent_validation",
+      "observed": 5,
+      "recent_total": 19106,
+      "expected": 23.766,
+      "ratio": 0.21038,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "candidate_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "biomarker_prognosis",
+      "observed": 71,
+      "recent_total": 19106,
+      "expected": 347.791,
+      "ratio": 0.20415,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "candidate_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "question": "drug_target_mr",
+      "observed": 21,
+      "recent_total": 19106,
+      "expected": 37.579,
+      "ratio": 0.55882,
+      "peer_codes": [
+        "K50",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "gwas_eas",
+      "observed": 10,
+      "recent_total": 30688,
+      "expected": 28.767,
+      "ratio": 0.34762,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "pqtl_mr",
+      "observed": 3,
+      "recent_total": 30688,
+      "expected": 5.797,
+      "ratio": 0.51747,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "mr_coloc",
+      "observed": 8,
+      "recent_total": 30688,
+      "expected": 26.318,
+      "ratio": 0.30398,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "eqtl_tissue",
+      "observed": 4,
+      "recent_total": 30688,
+      "expected": 11.269,
+      "ratio": 0.35496,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "gwas_single_cell",
+      "observed": 4,
+      "recent_total": 30688,
+      "expected": 5.914,
+      "ratio": 0.67639,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "single_cell_spatial",
+      "observed": 7,
+      "recent_total": 30688,
+      "expected": 5.391,
+      "ratio": 1.29856,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "olink_biomarker",
+      "observed": 9,
+      "recent_total": 30688,
+      "expected": 5.526,
+      "ratio": 1.62879,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "proteomics_metabolomics",
+      "observed": 11,
+      "recent_total": 30688,
+      "expected": 34.957,
+      "ratio": 0.31467,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "gwas_eur_eas",
+      "observed": 2,
+      "recent_total": 30688,
+      "expected": 8.33,
+      "ratio": 0.24009,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "omics_independent_validation",
+      "observed": 18,
+      "recent_total": 30688,
+      "expected": 17.546,
+      "ratio": 1.02587,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "biomarker_prognosis",
+      "observed": 767,
+      "recent_total": 30688,
+      "expected": 425.414,
+      "ratio": 1.80295,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "question": "drug_target_mr",
+      "observed": 19,
+      "recent_total": 30688,
+      "expected": 39.35,
+      "ratio": 0.48285,
+      "peer_codes": [
+        "G20",
+        "I63",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "gwas_eas",
+      "observed": 42,
+      "recent_total": 45543,
+      "expected": 41.143,
+      "ratio": 1.02083,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "pqtl_mr",
+      "observed": 9,
+      "recent_total": 45543,
+      "expected": 9.539,
+      "ratio": 0.94349,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "mr_coloc",
+      "observed": 39,
+      "recent_total": 45543,
+      "expected": 43.472,
+      "ratio": 0.89713,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "eqtl_tissue",
+      "observed": 7,
+      "recent_total": 45543,
+      "expected": 24.855,
+      "ratio": 0.28163,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "gwas_single_cell",
+      "observed": 7,
+      "recent_total": 45543,
+      "expected": 11.527,
+      "ratio": 0.60728,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "single_cell_spatial",
+      "observed": 8,
+      "recent_total": 45543,
+      "expected": 10.202,
+      "ratio": 0.78412,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "olink_biomarker",
+      "observed": 15,
+      "recent_total": 45543,
+      "expected": 10.125,
+      "ratio": 1.48143,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "proteomics_metabolomics",
+      "observed": 29,
+      "recent_total": 45543,
+      "expected": 60.771,
+      "ratio": 0.4772,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "gwas_eur_eas",
+      "observed": 13,
+      "recent_total": 45543,
+      "expected": 11.698,
+      "ratio": 1.11131,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "omics_independent_validation",
+      "observed": 25,
+      "recent_total": 45543,
+      "expected": 28.196,
+      "ratio": 0.88665,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "biomarker_prognosis",
+      "observed": 1123,
+      "recent_total": 45543,
+      "expected": 614.18,
+      "ratio": 1.82845,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "question": "drug_target_mr",
+      "observed": 67,
+      "recent_total": 45543,
+      "expected": 58.398,
+      "ratio": 1.1473,
+      "peer_codes": [
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "J45",
+        "N18"
+      ],
+      "same_chapter_peers": 1,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "gwas_eas",
+      "observed": 37,
+      "recent_total": 38842,
+      "expected": 33.178,
+      "ratio": 1.11518,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "pqtl_mr",
+      "observed": 7,
+      "recent_total": 38842,
+      "expected": 7.676,
+      "ratio": 0.91196,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "mr_coloc",
+      "observed": 42,
+      "recent_total": 38842,
+      "expected": 33.262,
+      "ratio": 1.26271,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "eqtl_tissue",
+      "observed": 22,
+      "recent_total": 38842,
+      "expected": 6.526,
+      "ratio": 3.37113,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "gwas_single_cell",
+      "observed": 9,
+      "recent_total": 38842,
+      "expected": 5.97,
+      "ratio": 1.50752,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "olink_biomarker",
+      "observed": 8,
+      "recent_total": 38842,
+      "expected": 11.391,
+      "ratio": 0.70229,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "proteomics_metabolomics",
+      "observed": 50,
+      "recent_total": 38842,
+      "expected": 38.491,
+      "ratio": 1.29899,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "gwas_eur_eas",
+      "observed": 10,
+      "recent_total": 38842,
+      "expected": 9.954,
+      "ratio": 1.00467,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "omics_independent_validation",
+      "observed": 25,
+      "recent_total": 38842,
+      "expected": 22.783,
+      "ratio": 1.09732,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "biomarker_prognosis",
+      "observed": 336,
+      "recent_total": 38842,
+      "expected": 638.097,
+      "ratio": 0.52657,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "question": "drug_target_mr",
+      "observed": 50,
+      "recent_total": 38842,
+      "expected": 49.611,
+      "ratio": 1.00784,
+      "peer_codes": [
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "N18"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "gwas_eas",
+      "observed": 19,
+      "recent_total": 16975,
+      "expected": 22.212,
+      "ratio": 0.85541,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "pqtl_mr",
+      "observed": 8,
+      "recent_total": 16975,
+      "expected": 5.759,
+      "ratio": 1.38918,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "mr_coloc",
+      "observed": 34,
+      "recent_total": 16975,
+      "expected": 22.075,
+      "ratio": 1.54018,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "eqtl_tissue",
+      "observed": 8,
+      "recent_total": 16975,
+      "expected": 8.786,
+      "ratio": 0.91052,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "gwas_single_cell",
+      "observed": 7,
+      "recent_total": 16975,
+      "expected": 7.678,
+      "ratio": 0.91165,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "single_cell_spatial",
+      "observed": 9,
+      "recent_total": 16975,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "olink_biomarker",
+      "observed": 6,
+      "recent_total": 16975,
+      "expected": 2.879,
+      "ratio": 2.08377,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "proteomics_metabolomics",
+      "observed": 21,
+      "recent_total": 16975,
+      "expected": 11.55,
+      "ratio": 1.81818,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "gwas_eur_eas",
+      "observed": 6,
+      "recent_total": 16975,
+      "expected": 7.996,
+      "ratio": 0.75036,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "omics_independent_validation",
+      "observed": 25,
+      "recent_total": 16975,
+      "expected": 10.543,
+      "ratio": 2.37113,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "biomarker_prognosis",
+      "observed": 309,
+      "recent_total": 16975,
+      "expected": 148.487,
+      "ratio": 2.08099,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "question": "drug_target_mr",
+      "observed": 45,
+      "recent_total": 16975,
+      "expected": 24.955,
+      "ratio": 1.80326,
+      "peer_codes": [
+        "H40",
+        "L40",
+        "M32"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "gwas_eas",
+      "observed": 16,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "pqtl_mr",
+      "observed": 7,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "mr_coloc",
+      "observed": 32,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "eqtl_tissue",
+      "observed": 10,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "gwas_single_cell",
+      "observed": 9,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "single_cell_spatial",
+      "observed": 17,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "olink_biomarker",
+      "observed": 15,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "proteomics_metabolomics",
+      "observed": 17,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "gwas_eur_eas",
+      "observed": 2,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "omics_independent_validation",
+      "observed": 12,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "biomarker_prognosis",
+      "observed": 169,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "question": "drug_target_mr",
+      "observed": 38,
+      "recent_total": 19320,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "gwas_eas",
+      "observed": 43,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "pqtl_mr",
+      "observed": 6,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "mr_coloc",
+      "observed": 23,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "eqtl_tissue",
+      "observed": 13,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "gwas_single_cell",
+      "observed": 8,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "single_cell_spatial",
+      "observed": 4,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "olink_biomarker",
+      "observed": 3,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "proteomics_metabolomics",
+      "observed": 11,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "gwas_eur_eas",
+      "observed": 16,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "omics_independent_validation",
+      "observed": 22,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "biomarker_prognosis",
+      "observed": 336,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "question": "drug_target_mr",
+      "observed": 26,
+      "recent_total": 17686,
+      "expected": null,
+      "ratio": null,
+      "peer_codes": [
+        "H40",
+        "K50"
+      ],
+      "same_chapter_peers": 0,
+      "status": "insufficient_peers",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "gwas_eas",
+      "observed": 36,
+      "recent_total": 53567,
+      "expected": 49.4,
+      "ratio": 0.72875,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "pqtl_mr",
+      "observed": 5,
+      "recent_total": 53567,
+      "expected": 12.786,
+      "ratio": 0.39106,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "mr_coloc",
+      "observed": 25,
+      "recent_total": 53567,
+      "expected": 46.006,
+      "ratio": 0.54341,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "eqtl_tissue",
+      "observed": 9,
+      "recent_total": 53567,
+      "expected": 28.129,
+      "ratio": 0.31996,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "gwas_single_cell",
+      "observed": 5,
+      "recent_total": 53567,
+      "expected": 12.412,
+      "ratio": 0.40284,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "single_cell_spatial",
+      "observed": 12,
+      "recent_total": 53567,
+      "expected": 10.814,
+      "ratio": 1.10966,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "olink_biomarker",
+      "observed": 6,
+      "recent_total": 53567,
+      "expected": 12.786,
+      "ratio": 0.46927,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "proteomics_metabolomics",
+      "observed": 74,
+      "recent_total": 53567,
+      "expected": 53.083,
+      "ratio": 1.39403,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "gwas_eur_eas",
+      "observed": 8,
+      "recent_total": 53567,
+      "expected": 13.791,
+      "ratio": 0.58009,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "omics_independent_validation",
+      "observed": 27,
+      "recent_total": 53567,
+      "expected": 34.477,
+      "ratio": 0.78312,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "biomarker_prognosis",
+      "observed": 880,
+      "recent_total": 53567,
+      "expected": 839.63,
+      "ratio": 1.04808,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "question": "drug_target_mr",
+      "observed": 49,
+      "recent_total": 53567,
+      "expected": 68.955,
+      "ratio": 0.71061,
+      "peer_codes": [
+        "C34",
+        "E11",
+        "G20",
+        "G30",
+        "I21",
+        "I63",
+        "J45"
+      ],
+      "same_chapter_peers": 0,
+      "status": "no_screening_gap",
+      "validated_novelty": false
+    }
+  ],
+  "literature_pilots": [
+    {
+      "code": "C34",
+      "question": "gwas_eas",
+      "sampled_papers": 19,
+      "potential_overlap_papers": 8,
+      "retrieval_complete": false,
+      "unique_papers": 19
+    },
+    {
+      "code": "E11",
+      "question": "gwas_eas",
+      "sampled_papers": 15,
+      "potential_overlap_papers": 8,
+      "retrieval_complete": false,
+      "unique_papers": 15
+    },
+    {
+      "code": "G20",
+      "question": "gwas_eas",
+      "sampled_papers": 20,
+      "potential_overlap_papers": 9,
+      "retrieval_complete": false,
+      "unique_papers": 20
+    }
+  ],
+  "summary": {
+    "pilot_codes": 12,
+    "technology_comparisons": 96,
+    "technology_gaps": 2,
+    "question_rows": 144,
+    "question_comparisons": 142,
+    "question_holds": 2,
+    "question_status": {
+      "no_screening_gap": 115,
+      "candidate_gap": 2,
+      "insufficient_peers": 25
+    },
+    "literature_pilots": 3,
+    "validated_novelty_claims": 0,
+    "new_literature_requests": 0
+  },
+  "source_sha256": {
+    "input/abstracts/abstract_review_summary.json": "24a634d8e0849278763fe2c27592a05e4920c6a18b07bd6eda0787152d0bfc8c",
+    "input/abstracts/abstract_review.json": "8ea857dfd7c0e58390984a656b10b9c0f6e801c50e97c713b145dc620f087807",
+    "input/questions/question_counts.csv": "407d3140e94cec4583e5a52893b20ead7f859be19f3765ecb77dc4d75cfd5838",
+    "input/questions/question_summary.json": "dc76991869e3f62c105450626e635769833e37ca98f3ad1e3a8ec2dc75214075",
+    "input/pilot/gap_summary.json": "1b461c4cad1dbd6f1c5335f068fca755b906335b25775d55b22ebaa46db14610",
+    "input/pilot/icd_pubmed_counts.csv": "a404657ddecda24e6d1d46cc8e18fb94f277792d22faa6b491cd3890d5999464",
+    "input/pilot/matched_gaps.csv": "727f0b8288ff0ebbfe56dade835e2ab1e7c0e790ff62b6e94dea0c411a80cf43",
+    "input/pilot/summary.json": "23f50e607e36e52741823e55f5f195e5da53352b85df870d29132ef3664e6bb2",
+    "input/integrated/integrated_review.json": "21fadfeef6874edab0b9b29a58953484846531aea4a8c7b1560ccb3bc60eb2eb"
+  }
+}

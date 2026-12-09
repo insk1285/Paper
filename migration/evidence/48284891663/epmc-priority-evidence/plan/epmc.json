@@ -1,0 +1,4766 @@
+{
+  "version": "icd-epmc-screen-v1",
+  "source": "Europe PMC",
+  "corpus": "med",
+  "scope": "priority",
+  "icd_source_sha256": "344c571aa9aed3b9ad1c80261b7828c45cfb5fc0b1a5da64aecef354dff5b3d9",
+  "snapshot_date": "2026-12-09",
+  "inventory_codes": 2090,
+  "category_count": 297,
+  "rows": [
+    {
+      "code": "A19",
+      "label": "Miliary tuberculosis",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Miliary tuberculosis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A20",
+      "label": "Plague",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Plague\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A36",
+      "label": "Diphtheria",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Diphtheria\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A37",
+      "label": "Whooping cough",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Whooping cough\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A54",
+      "label": "Gonococcal infection",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Gonococcal infection\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A55",
+      "label": "Chlamydial lymphogranuloma (venereum)",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Chlamydial lymphogranuloma venereum\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A74",
+      "label": "Other diseases caused by chlamydiae",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other diseases caused by chlamydiae\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A75",
+      "label": "Typhus fever",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Typhus fever\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A93",
+      "label": "Other arthropod-borne viral fevers, not elsewhere classified",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other arthropod-borne viral fevers, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "A94",
+      "label": "Unspecified arthropod-borne viral fever",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified arthropod-borne viral fever\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B09",
+      "label": "Unspecified viral infection characterized by skin and mucous membrane lesions",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified viral infection characterized by skin and mucous membrane lesions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B15",
+      "label": "Acute hepatitis A",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Acute hepatitis A\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B34",
+      "label": "Viral infection of unspecified site",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Viral infection of unspecified site\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B35",
+      "label": "Dermatophytosis",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dermatophytosis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B50",
+      "label": "Plasmodium falciparum malaria",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Plasmodium falciparum malaria\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B51",
+      "label": "Plasmodium vivax malaria",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Plasmodium vivax malaria\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B70",
+      "label": "Diphyllobothriasis and sparganosis",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Diphyllobothriasis and sparganosis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B71",
+      "label": "Other cestode infections",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other cestode infections\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B87",
+      "label": "Myiasis",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Myiasis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "B88",
+      "label": "Other infestations",
+      "chapter": "I",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other infestations\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C04",
+      "label": "Malignant neoplasm of floor of mouth",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of floor of mouth\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C05",
+      "label": "Malignant neoplasm of palate",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of palate\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C20",
+      "label": "Malignant neoplasm of rectum",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of rectum\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C21",
+      "label": "Malignant neoplasm of anus and anal canal",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of anus and anal canal\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C41",
+      "label": "Malignant neoplasm of bone and articular cartilage of other and unspecified sites",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of bone and articular cartilage of other and unspecified sites\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C43",
+      "label": "Malignant melanoma of skin",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant melanoma of skin\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C58",
+      "label": "Malignant neoplasm of placenta",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of placenta\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C60",
+      "label": "Malignant neoplasm of penis",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of penis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C75",
+      "label": "Malignant neoplasm of other endocrine glands and related structures",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of other endocrine glands and related structures\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C76",
+      "label": "Malignant neoplasm of other and ill-defined sites",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of other and ill-defined sites\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C93",
+      "label": "Monocytic leukaemia",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Monocytic leukaemia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C94",
+      "label": "Other leukaemias of specified cell type",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other leukaemias of specified cell type\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D12",
+      "label": "Benign neoplasm of colon, rectum, anus and anal canal",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Benign neoplasm of colon, rectum, anus and anal canal\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D13",
+      "label": "Benign neoplasm of other and ill-defined parts of digestive system",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Benign neoplasm of other and ill-defined parts of digestive system\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D28",
+      "label": "Benign neoplasm of other and unspecified female genital organs",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Benign neoplasm of other and unspecified female genital organs\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D29",
+      "label": "Benign neoplasm of male genital organs",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Benign neoplasm of male genital organs\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D44",
+      "label": "Neoplasm of uncertain or unknown behaviour of endocrine glands",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Neoplasm of uncertain or unknown behaviour of endocrine glands\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D45",
+      "label": "Polycythaemia vera",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Polycythaemia vera\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D62",
+      "label": "Acute posthaemorrhagic anaemia",
+      "chapter": "III",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Acute posthaemorrhagic anaemia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D63",
+      "label": "Anaemia in chronic diseases classified elsewhere",
+      "chapter": "III",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Anaemia in chronic diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D80",
+      "label": "Immunodeficiency with predominantly antibody defects",
+      "chapter": "III",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Immunodeficiency with predominantly antibody defects\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "D81",
+      "label": "Combined immunodeficiencies",
+      "chapter": "III",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Combined immunodeficiencies\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Type 2 diabetes mellitus\" OR TITLE_ABS:\"type 2 diabetes\" OR TITLE_ABS:\"type II diabetes\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E12",
+      "label": "Malnutrition-related diabetes mellitus",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malnutrition-related diabetes mellitus\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E30",
+      "label": "Disorders of puberty, not elsewhere classified",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Disorders of puberty, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E31",
+      "label": "Polyglandular dysfunction",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Polyglandular dysfunction\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E54",
+      "label": "Ascorbic acid deficiency",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Ascorbic acid deficiency\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E55",
+      "label": "Vitamin D deficiency",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Vitamin D deficiency\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E73",
+      "label": "Lactose intolerance",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Lactose intolerance\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "E74",
+      "label": "Other disorders of carbohydrate metabolism",
+      "chapter": "IV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other disorders of carbohydrate metabolism\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F00",
+      "label": "Dementia in Alzheimer diseaseG30.-",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dementia in Alzheimer diseaseG30.-\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F01",
+      "label": "Vascular dementia",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Vascular dementia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F17",
+      "label": "Mental and behavioural disorders due to use of tobacco",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Mental and behavioural disorders due to use of tobacco\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F18",
+      "label": "Mental and behavioural disorders due to use of volatile solvents",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Mental and behavioural disorders due to use of volatile solvents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F38",
+      "label": "Other mood [affective] disorders",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other mood affective disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F39",
+      "label": "Unspecified mood [affective] disorder",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified mood affective disorder\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F60",
+      "label": "Specific personality disorders",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Specific personality disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F61",
+      "label": "Mixed and other personality disorders",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Mixed and other personality disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F81",
+      "label": "Specific developmental disorders of scholastic skills",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Specific developmental disorders of scholastic skills\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "F82",
+      "label": "Specific developmental disorder of motor function",
+      "chapter": "V",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Specific developmental disorder of motor function\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G02",
+      "label": "Meningitis in other infectious and parasitic diseases classified elsewhere",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Meningitis in other infectious and parasitic diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G03",
+      "label": "Meningitis due to other and unspecified causes",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Meningitis due to other and unspecified causes\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G23",
+      "label": "Other degenerative diseases of basal ganglia",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other degenerative diseases of basal ganglia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G24",
+      "label": "Dystonia",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dystonia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G47",
+      "label": "Sleep disorders",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sleep disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G50",
+      "label": "Disorders of trigeminal nerve",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Disorders of trigeminal nerve\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G70",
+      "label": "Myasthenia gravis and other myoneural disorders",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Myasthenia gravis and other myoneural disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G71",
+      "label": "Primary disorders of muscles",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Primary disorders of muscles\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G98",
+      "label": "Other disorders of nervous system, not elsewhere classified",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other disorders of nervous system, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G99",
+      "label": "Other disorders of nervous system in diseases classified elsewhere",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other disorders of nervous system in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H19",
+      "label": "Disorders of sclera and cornea in diseases classified elsewhere",
+      "chapter": "VII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Disorders of sclera and cornea in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H20",
+      "label": "Iridocyclitis",
+      "chapter": "VII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Iridocyclitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H42",
+      "label": "Glaucoma in diseases classified elsewhere",
+      "chapter": "VII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Glaucoma in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H43",
+      "label": "Disorders of vitreous body",
+      "chapter": "VII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Disorders of vitreous body\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H59",
+      "label": "Postprocedural disorders of eye and adnexa, not elsewhere classified",
+      "chapter": "VII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Postprocedural disorders of eye and adnexa, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H60",
+      "label": "Otitis externa",
+      "chapter": "VIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Otitis externa\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H81",
+      "label": "Disorders of vestibular function",
+      "chapter": "VIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Disorders of vestibular function\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H82",
+      "label": "Vertiginous syndromes in diseases classified elsewhere",
+      "chapter": "VIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Vertiginous syndromes in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I09",
+      "label": "Other rheumatic heart diseases",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other rheumatic heart diseases\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I10",
+      "label": "Essential (primary) hypertension",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Essential primary hypertension\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I31",
+      "label": "Other diseases of pericardium",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other diseases of pericardium\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I32",
+      "label": "Pericarditis in diseases classified elsewhere",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pericarditis in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I47",
+      "label": "Paroxysmal tachycardia",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Paroxysmal tachycardia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I48",
+      "label": "Atrial fibrillation and flutter",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Atrial fibrillation and flutter\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I70",
+      "label": "Atherosclerosis",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Atherosclerosis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I71",
+      "label": "Aortic aneurysm and dissection",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Aortic aneurysm and dissection\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I89",
+      "label": "Other noninfective disorders of lymphatic vessels and lymph nodes",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other noninfective disorders of lymphatic vessels and lymph nodes\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I95",
+      "label": "Hypotension",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Hypotension\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J13",
+      "label": "Pneumonia due to Streptococcus pneumoniae",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pneumonia due to Streptococcus pneumoniae\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J14",
+      "label": "Pneumonia due to Haemophilus influenzae",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pneumonia due to Haemophilus influenzae\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J37",
+      "label": "Chronic laryngitis and laryngotracheitis",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Chronic laryngitis and laryngotracheitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J38",
+      "label": "Diseases of vocal cords and larynx, not elsewhere classified",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Diseases of vocal cords and larynx, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J65",
+      "label": "Pneumoconiosis associated with tuberculosis",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pneumoconiosis associated with tuberculosis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J66",
+      "label": "Airway disease due to specific organic dust",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Airway disease due to specific organic dust\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J94",
+      "label": "Other pleural conditions",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other pleural conditions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J95",
+      "label": "Postprocedural respiratory disorders, not elsewhere classified",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Postprocedural respiratory disorders, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K11",
+      "label": "Diseases of salivary glands",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Diseases of salivary glands\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K12",
+      "label": "Stomatitis and related lesions",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Stomatitis and related lesions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K36",
+      "label": "Other appendicitis",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other appendicitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K37",
+      "label": "Unspecified appendicitis",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified appendicitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K58",
+      "label": "Irritable bowel syndrome",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Irritable bowel syndrome\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K59",
+      "label": "Other functional intestinal disorders",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other functional intestinal disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K76",
+      "label": "Other diseases of liver",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other diseases of liver\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K77",
+      "label": "Liver disorders in diseases classified elsewhere",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Liver disorders in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L03",
+      "label": "Cellulitis",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Cellulitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L04",
+      "label": "Acute lymphadenitis",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Acute lymphadenitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L27",
+      "label": "Dermatitis due to substances taken internally",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dermatitis due to substances taken internally\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L28",
+      "label": "Lichen simplex chronicus and prurigo",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Lichen simplex chronicus and prurigo\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L56",
+      "label": "Other acute skin changes due to ultraviolet radiation",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other acute skin changes due to ultraviolet radiation\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L57",
+      "label": "Skin changes due to chronic exposure to nonionizing radiation",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Skin changes due to chronic exposure to nonionizing radiation\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L74",
+      "label": "Eccrine sweat disorders",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Eccrine sweat disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L75",
+      "label": "Apocrine sweat disorders",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Apocrine sweat disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L94",
+      "label": "Other localized connective tissue disorders",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other localized connective tissue disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L95",
+      "label": "Vasculitis limited to skin, not elsewhere classified",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Vasculitis limited to skin, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M12",
+      "label": "Other specific arthropathies",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other specific arthropathies\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M13",
+      "label": "Other arthritis",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other arthritis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Systemic lupus erythematosus\" OR TITLE_ABS:\"systemic lupus erythematosus\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M33",
+      "label": "Dermatopolymyositis",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dermatopolymyositis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M53",
+      "label": "Other dorsopathies, not elsewhere classified",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other dorsopathies, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M54",
+      "label": "Dorsalgia",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dorsalgia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M77",
+      "label": "Other enthesopathies",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other enthesopathies\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M79",
+      "label": "Other soft tissue disorders, not elsewhere classified",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other soft tissue disorders, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M94",
+      "label": "Other disorders of cartilage",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other disorders of cartilage\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "M95",
+      "label": "Other acquired deformities of musculoskeletal system and connective tissue",
+      "chapter": "XIII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other acquired deformities of musculoskeletal system and connective tissue\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N13",
+      "label": "Obstructive and reflux uropathy",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Obstructive and reflux uropathy\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N14",
+      "label": "Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N30",
+      "label": "Cystitis",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Cystitis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N31",
+      "label": "Neuromuscular dysfunction of bladder, not elsewhere classified",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Neuromuscular dysfunction of bladder, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N47",
+      "label": "Redundant prepuce, phimosis and paraphimosis",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Redundant prepuce, phimosis and paraphimosis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N48",
+      "label": "Other disorders of penis",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other disorders of penis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N76",
+      "label": "Other inflammation of vagina and vulva",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other inflammation of vagina and vulva\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N77",
+      "label": "Vulvovaginal ulceration and inflammation in diseases classified elsewhere",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Vulvovaginal ulceration and inflammation in diseases classified elsewhere\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N94",
+      "label": "Pain and other conditions associated with female genital organs and menstrual cycle",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pain and other conditions associated with female genital organs and menstrual cycle\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N95",
+      "label": "Menopausal and other perimenopausal disorders",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Menopausal and other perimenopausal disorders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O11",
+      "label": "Pre-eclampsia superimposed on chronic hypertension",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pre-eclampsia superimposed on chronic hypertension\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O12",
+      "label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Gestational pregnancy-induced oedema and proteinuria without hypertension\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O31",
+      "label": "Complications specific to multiple gestation",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Complications specific to multiple gestation\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O32",
+      "label": "Maternal care for known or suspected malpresentation of fetus",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Maternal care for known or suspected malpresentation of fetus\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O61",
+      "label": "Failed induction of labour",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Failed induction of labour\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O62",
+      "label": "Abnormalities of forces of labour",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Abnormalities of forces of labour\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O81",
+      "label": "Single delivery by forceps and vacuum extractor",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Single delivery by forceps and vacuum extractor\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O82",
+      "label": "Single delivery by caesarean section",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Single delivery by caesarean section\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O98",
+      "label": "Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "O99",
+      "label": "Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",
+      "chapter": "XV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "P20",
+      "label": "Intrauterine hypoxia",
+      "chapter": "XVI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Intrauterine hypoxia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "P21",
+      "label": "Birth asphyxia",
+      "chapter": "XVI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Birth asphyxia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "P51",
+      "label": "Umbilical haemorrhage of newborn",
+      "chapter": "XVI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Umbilical haemorrhage of newborn\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "P52",
+      "label": "Intracranial nontraumatic haemorrhage of fetus and newborn",
+      "chapter": "XVI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Intracranial nontraumatic haemorrhage of fetus and newborn\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "P76",
+      "label": "Other intestinal obstruction of newborn",
+      "chapter": "XVI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other intestinal obstruction of newborn\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "P77",
+      "label": "Necrotizing enterocolitis of fetus and newborn",
+      "chapter": "XVI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Necrotizing enterocolitis of fetus and newborn\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q03",
+      "label": "Congenital hydrocephalus",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Congenital hydrocephalus\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q04",
+      "label": "Other congenital malformations of brain",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other congenital malformations of brain\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q22",
+      "label": "Congenital malformations of pulmonary and tricuspid valves",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Congenital malformations of pulmonary and tricuspid valves\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q23",
+      "label": "Congenital malformations of aortic and mitral valves",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Congenital malformations of aortic and mitral valves\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q39",
+      "label": "Congenital malformations of oesophagus",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Congenital malformations of oesophagus\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q40",
+      "label": "Other congenital malformations of upper alimentary tract",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other congenital malformations of upper alimentary tract\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q62",
+      "label": "Congenital obstructive defects of renal pelvis and congenital malformations of ureter",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Congenital obstructive defects of renal pelvis and congenital malformations of ureter\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q63",
+      "label": "Other congenital malformations of kidney",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other congenital malformations of kidney\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q78",
+      "label": "Other osteochondrodysplasias",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other osteochondrodysplasias\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q79",
+      "label": "Congenital malformations of the musculoskeletal system, not elsewhere classified",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Congenital malformations of the musculoskeletal system, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q96",
+      "label": "Turner syndrome",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Turner syndrome\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Q97",
+      "label": "Other sex chromosome abnormalities, female phenotype, not elsewhere classified",
+      "chapter": "XVII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other sex chromosome abnormalities, female phenotype, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R13",
+      "label": "Dysphagia",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dysphagia\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R14",
+      "label": "Flatulence and related conditions",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Flatulence and related conditions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R31",
+      "label": "Unspecified haematuria",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified haematuria\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R32",
+      "label": "Unspecified urinary incontinence",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified urinary incontinence\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R49",
+      "label": "Voice disturbances",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Voice disturbances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R50",
+      "label": "Fever of other and unknown origin",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Fever of other and unknown origin\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R65",
+      "label": "Systemic Inflammatory Response Syndrome [SIRS]",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Systemic Inflammatory Response Syndrome SIRS\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R68",
+      "label": "Other general symptoms and signs",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other general symptoms and signs\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R83",
+      "label": "Abnormal findings in cerebrospinal fluid",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Abnormal findings in cerebrospinal fluid\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "R84",
+      "label": "Abnormal findings in specimens from respiratory organs and thorax",
+      "chapter": "XVIII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Abnormal findings in specimens from respiratory organs and thorax\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S01",
+      "label": "Open wound of head",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Open wound of head\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S02",
+      "label": "Fracture of skull and facial bones",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Fracture of skull and facial bones\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S17",
+      "label": "Crushing injury of neck",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Crushing injury of neck\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S18",
+      "label": "Traumatic amputation at neck level",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Traumatic amputation at neck level\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S33",
+      "label": "Dislocation, sprain and strain of joints and ligaments of lumbar spine and pelvis",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Dislocation, sprain and strain of joints and ligaments of lumbar spine and pelvis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S34",
+      "label": "Injury of nerves and lumbar spinal cord at abdomen, lower back and pelvis level",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Injury of nerves and lumbar spinal cord at abdomen, lower back and pelvis level\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S49",
+      "label": "Other and unspecified injuries of shoulder and upper arm",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other and unspecified injuries of shoulder and upper arm\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S50",
+      "label": "Superficial injury of forearm",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Superficial injury of forearm\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S65",
+      "label": "Injury of blood vessels at wrist and hand level",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Injury of blood vessels at wrist and hand level\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S66",
+      "label": "Injury of muscle and tendon at wrist and hand level",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Injury of muscle and tendon at wrist and hand level\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S81",
+      "label": "Open wound of lower leg",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Open wound of lower leg\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S82",
+      "label": "Fracture of lower leg, including ankle",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Fracture of lower leg, including ankle\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S97",
+      "label": "Crushing injury of ankle and foot",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Crushing injury of ankle and foot\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "S98",
+      "label": "Traumatic amputation of ankle and foot",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Traumatic amputation of ankle and foot\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T13",
+      "label": "Other injuries of lower limb, level unspecified",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other injuries of lower limb, level unspecified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T14",
+      "label": "Injury of unspecified body region",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Injury of unspecified body region\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T29",
+      "label": "Burns and corrosions of multiple body regions",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Burns and corrosions of multiple body regions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T30",
+      "label": "Burn and corrosion, body region unspecified",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Burn and corrosion, body region unspecified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T45",
+      "label": "Poisoning by primarily systemic and haematological agents, not elsewhere classified",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Poisoning by primarily systemic and haematological agents, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T46",
+      "label": "Poisoning by agents primarily affecting the cardiovascular system",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Poisoning by agents primarily affecting the cardiovascular system\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T61",
+      "label": "Toxic effect of noxious substances eaten as seafood",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Toxic effect of noxious substances eaten as seafood\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T62",
+      "label": "Toxic effect of other noxious substances eaten as food",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Toxic effect of other noxious substances eaten as food\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T79",
+      "label": "Certain early complications of trauma, not elsewhere classified",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Certain early complications of trauma, not elsewhere classified\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T80",
+      "label": "Complications following infusion, transfusion and therapeutic injection",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Complications following infusion, transfusion and therapeutic injection\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T96",
+      "label": "Sequelae of poisoning by drugs, medicaments and biological substances",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sequelae of poisoning by drugs, medicaments and biological substances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "T97",
+      "label": "Sequelae of toxic effects of substances chiefly nonmedicinal as to source",
+      "chapter": "XIX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sequelae of toxic effects of substances chiefly nonmedicinal as to source\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "U19",
+      "label": "Emergency use of U19",
+      "chapter": "XXII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Emergency use of U19\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "U20",
+      "label": "Emergency use of U20",
+      "chapter": "XXII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Emergency use of U20\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "U35",
+      "label": "Emergency use of U35",
+      "chapter": "XXII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Emergency use of U35\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "U36",
+      "label": "Emergency use of U36",
+      "chapter": "XXII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Emergency use of U36\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "U83",
+      "label": "Resistance to other antibiotics",
+      "chapter": "XXII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Resistance to other antibiotics\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "U84",
+      "label": "Resistance to other antimicrobial drugs",
+      "chapter": "XXII",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Resistance to other antimicrobial drugs\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V16",
+      "label": "Pedal cyclist injured in collision with other nonmotor vehicle",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pedal cyclist injured in collision with other nonmotor vehicle\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V17",
+      "label": "Pedal cyclist injured in collision with fixed or stationary object",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pedal cyclist injured in collision with fixed or stationary object\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V32",
+      "label": "Occupant of three-wheeled motor vehicle injured in collision with two- or three-wheeled motor vehicle",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Occupant of three-wheeled motor vehicle injured in collision with two- or three-wheeled motor vehicle\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V33",
+      "label": "Occupant of three-wheeled motor vehicle injured in collision with car, pick-up truck or van",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Occupant of three-wheeled motor vehicle injured in collision with car, pick-up truck or van\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V48",
+      "label": "Car occupant injured in noncollision transport accident",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Car occupant injured in noncollision transport accident\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V49",
+      "label": "Car occupant injured in other and unspecified transport accidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Car occupant injured in other and unspecified transport accidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V64",
+      "label": "Occupant of heavy transport vehicle injured in collision with heavy transport vehicle or bus",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Occupant of heavy transport vehicle injured in collision with heavy transport vehicle or bus\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V65",
+      "label": "Occupant of heavy transport vehicle injured in collision with railway train or railway vehicle",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Occupant of heavy transport vehicle injured in collision with railway train or railway vehicle\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V80",
+      "label": "Animal-rider or occupant of animal-drawn vehicle injured in transport accident",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Animal-rider or occupant of animal-drawn vehicle injured in transport accident\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V81",
+      "label": "Occupant of railway train or railway vehicle injured in transport accident",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Occupant of railway train or railway vehicle injured in transport accident\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V96",
+      "label": "Accident to nonpowered aircraft causing injury to occupant",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Accident to nonpowered aircraft causing injury to occupant\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "V97",
+      "label": "Other specified air transport accidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other specified air transport accidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W12",
+      "label": "Fall on and from scaffolding",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Fall on and from scaffolding\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W13",
+      "label": "Fall from, out of or through building or structure",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Fall from, out of or through building or structure\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W28",
+      "label": "Contact with powered lawnmower",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Contact with powered lawnmower\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W29",
+      "label": "Contact with other powered hand tools and household machinery",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Contact with other powered hand tools and household machinery\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W44",
+      "label": "Foreign body entering into or through eye or natural orifice",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Foreign body entering into or through eye or natural orifice\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W45",
+      "label": "Foreign body or object entering through skin",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Foreign body or object entering through skin\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W65",
+      "label": "Drowning and submersion while in bath-tub",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Drowning and submersion while in bath-tub\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W66",
+      "label": "Drowning and submersion following fall into bath-tub",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Drowning and submersion following fall into bath-tub\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W84",
+      "label": "Unspecified threat to breathing",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified threat to breathing\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "W85",
+      "label": "Exposure to electric transmission lines",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Exposure to electric transmission lines\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X02",
+      "label": "Exposure to controlled fire in building or structure",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Exposure to controlled fire in building or structure\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 3,
+      "pubmed_counts": {
+        "total": 0,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 1
+    },
+    {
+      "code": "X04",
+      "label": "Exposure to ignition of highly flammable material",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Exposure to ignition of highly flammable material\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X05",
+      "label": "Exposure to ignition or melting of nightwear",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Exposure to ignition or melting of nightwear\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X19",
+      "label": "Contact with other and unspecified heat and hot substances",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Contact with other and unspecified heat and hot substances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X21",
+      "label": "Contact with venomous spiders",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Contact with venomous spiders\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X22",
+      "label": "Contact with scorpions",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Contact with scorpions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X35",
+      "label": "Victim of volcanic eruption",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Victim of volcanic eruption\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X37",
+      "label": "Victim of cataclysmic storm",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Victim of cataclysmic storm\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X38",
+      "label": "Victim of flood",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Victim of flood\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X51",
+      "label": "Travel and motion",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Travel and motion\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X53",
+      "label": "Lack of food",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Lack of food\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X54",
+      "label": "Lack of water",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Lack of water\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X69",
+      "label": "Intentional self-poisoning by and exposure to other and unspecified chemicals and noxious substances",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Intentional self-poisoning by and exposure to other and unspecified chemicals and noxious substances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X71",
+      "label": "Intentional self-harm by drowning and submersion",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Intentional self-harm by drowning and submersion\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X72",
+      "label": "Intentional self-harm by handgun discharge",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Intentional self-harm by handgun discharge\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X85",
+      "label": "Assault by drugs, medicaments and biological substances",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Assault by drugs, medicaments and biological substances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X87",
+      "label": "Assault by pesticides",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Assault by pesticides\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "X88",
+      "label": "Assault by gases and vapours",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Assault by gases and vapours\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y01",
+      "label": "Assault by pushing from high place",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Assault by pushing from high place\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y03",
+      "label": "Assault by crashing of motor vehicle",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Assault by crashing of motor vehicle\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y04",
+      "label": "Assault by bodily force",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Assault by bodily force\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y17",
+      "label": "Poisoning by and exposure to carbon monoxide and other gases and vapours, undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Poisoning by and exposure to carbon monoxide and other gases and vapours, undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y18",
+      "label": "Poisoning by and exposure to pesticides, undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Poisoning by and exposure to pesticides, undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 2,
+      "pubmed_counts": {
+        "total": 0,
+        "2016_2020": 0,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 2
+    },
+    {
+      "code": "Y19",
+      "label": "Poisoning by and exposure to other and unspecified chemicals and noxious substances, undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Poisoning by and exposure to other and unspecified chemicals and noxious substances, undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y20",
+      "label": "Hanging, strangulation and suffocation, undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Hanging, strangulation and suffocation, undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y33",
+      "label": "Other specified events, undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other specified events, undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y34",
+      "label": "Unspecified event, undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Unspecified event, undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y35",
+      "label": "Legal intervention",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Legal intervention\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y36",
+      "label": "Operations of war",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Operations of war\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y52",
+      "label": "Agents primarily affecting the cardiovascular system",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Agents primarily affecting the cardiovascular system\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y53",
+      "label": "Agents primarily affecting the gastrointestinal system",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Agents primarily affecting the gastrointestinal system\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y54",
+      "label": "Agents primarily affecting water-balance and mineral and uric acid metabolism",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Agents primarily affecting water-balance and mineral and uric acid metabolism\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y55",
+      "label": "Agents primarily acting on smooth and skeletal muscles and the respiratory system",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Agents primarily acting on smooth and skeletal muscles and the respiratory system\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y70",
+      "label": "Anaesthesiology devices associated with adverse incidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Anaesthesiology devices associated with adverse incidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y71",
+      "label": "Cardiovascular devices associated with adverse incidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Cardiovascular devices associated with adverse incidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y72",
+      "label": "Otorhinolaryngological devices associated with adverse incidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Otorhinolaryngological devices associated with adverse incidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y73",
+      "label": "Gastroenterology and urology devices associated with adverse incidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Gastroenterology and urology devices associated with adverse incidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y86",
+      "label": "Sequelae of other accidents",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sequelae of other accidents\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y87",
+      "label": "Sequelae of intentional self-harm, assault and events of undetermined intent",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sequelae of intentional self-harm, assault and events of undetermined intent\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y88",
+      "label": "Sequelae with surgical and medical care as external cause",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sequelae with surgical and medical care as external cause\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Y89",
+      "label": "Sequelae of other external causes",
+      "chapter": "XX",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Sequelae of other external causes\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z09",
+      "label": "Follow-up examination after treatment for conditions other than malignant neoplasms",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Follow-up examination after treatment for conditions other than malignant neoplasms\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z10",
+      "label": "Routine general health check-up of defined subpopulation",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Routine general health check-up of defined subpopulation\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z11",
+      "label": "Special screening examination for infectious and parasitic diseases",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Special screening examination for infectious and parasitic diseases\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z12",
+      "label": "Special screening examination for neoplasms",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Special screening examination for neoplasms\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z31",
+      "label": "Procreative management",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Procreative management\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z32",
+      "label": "Pregnancy examination and test",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pregnancy examination and test\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z33",
+      "label": "Pregnant state, incidental",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Pregnant state, incidental\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z34",
+      "label": "Supervision of normal pregnancy",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Supervision of normal pregnancy\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z47",
+      "label": "Other orthopaedic follow-up care",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other orthopaedic follow-up care\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z48",
+      "label": "Other surgical follow-up care",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other surgical follow-up care\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z49",
+      "label": "Care involving dialysis",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Care involving dialysis\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z50",
+      "label": "Care involving use of rehabilitation procedures",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Care involving use of rehabilitation procedures\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z63",
+      "label": "Other problems related to primary support group, including family circumstances",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Other problems related to primary support group, including family circumstances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z64",
+      "label": "Problems related to certain psychosocial circumstances",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Problems related to certain psychosocial circumstances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z65",
+      "label": "Problems related to other psychosocial circumstances",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Problems related to other psychosocial circumstances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z70",
+      "label": "Counselling related to sexual attitude, behaviour and orientation",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Counselling related to sexual attitude, behaviour and orientation\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z86",
+      "label": "Personal history of certain other diseases",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Personal history of certain other diseases\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z87",
+      "label": "Personal history of other diseases and conditions",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Personal history of other diseases and conditions\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z88",
+      "label": "Personal history of allergy to drugs, medicaments and biological substances",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Personal history of allergy to drugs, medicaments and biological substances\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "Z89",
+      "label": "Acquired absence of limb",
+      "chapter": "XXI",
+      "non_disease_or_special": true,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Acquired absence of limb\")",
+      "query_basis": "icd_label_title_abstract",
+      "pubmed_missing_queries": 4,
+      "pubmed_counts": {
+        "total": null,
+        "2016_2020": null,
+        "2021_2025": null,
+        "2026_ytd": null
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "C34",
+      "label": "Malignant neoplasm of bronchus and lung",
+      "chapter": "II",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Malignant neoplasm of bronchus and lung\" OR TITLE_ABS:\"lung cancer\" OR TITLE_ABS:\"lung carcinoma\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 411616,
+        "2016_2020": 77647,
+        "2021_2025": 97635,
+        "2026_ytd": 20977
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G20",
+      "label": "Parkinson disease",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Parkinson disease\" OR TITLE_ABS:\"Parkinson s disease\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 164343,
+        "2016_2020": 33849,
+        "2021_2025": 45410,
+        "2026_ytd": 11027
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "chapter": "VI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Alzheimer dementia\" OR TITLE_ABS:\"Alzheimer disease\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 239974,
+        "2016_2020": 47071,
+        "2021_2025": 70242,
+        "2026_ytd": 18477
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "H40",
+      "label": "Glaucoma",
+      "chapter": "VII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Glaucoma\" OR TITLE_ABS:\"glaucoma\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 94350,
+        "2016_2020": 15352,
+        "2021_2025": 19106,
+        "2026_ytd": 4403
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I21",
+      "label": "Acute myocardial infarction",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Acute myocardial infarction\" OR TITLE_ABS:\"acute myocardial infarction\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 230044,
+        "2016_2020": 30172,
+        "2021_2025": 30688,
+        "2026_ytd": 5505
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "chapter": "IX",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Cerebral infarction\" OR TITLE_ABS:\"cerebral infarction\" OR TITLE_ABS:\"ischaemic stroke\" OR TITLE_ABS:\"ischemic stroke\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 148460,
+        "2016_2020": 30811,
+        "2021_2025": 45543,
+        "2026_ytd": 11355
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "J45",
+      "label": "Asthma",
+      "chapter": "X",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Asthma\" OR TITLE_ABS:\"asthma\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 224268,
+        "2016_2020": 34056,
+        "2021_2025": 38842,
+        "2026_ytd": 8392
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "K50",
+      "label": "Crohn disease [regional enteritis]",
+      "chapter": "XI",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Crohn disease regional enteritis\" OR TITLE_ABS:\"Crohn disease\" OR TITLE_ABS:\"Crohn s disease\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 76777,
+        "2016_2020": 13542,
+        "2021_2025": 16975,
+        "2026_ytd": 3876
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "L40",
+      "label": "Psoriasis",
+      "chapter": "XII",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Psoriasis\" OR TITLE_ABS:\"psoriasis\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 75800,
+        "2016_2020": 14174,
+        "2021_2025": 19320,
+        "2026_ytd": 4358
+      },
+      "pubmed_warning_queries": 0
+    },
+    {
+      "code": "N18",
+      "label": "Chronic kidney disease",
+      "chapter": "XIV",
+      "non_disease_or_special": false,
+      "query_base": "SRC:MED AND (TITLE_ABS:\"Chronic kidney disease\" OR TITLE_ABS:\"chronic kidney disease\" OR TITLE_ABS:\"chronic renal failure\")",
+      "query_basis": "seed_title_abstract",
+      "pubmed_missing_queries": 0,
+      "pubmed_counts": {
+        "total": 217515,
+        "2016_2020": 41969,
+        "2021_2025": 53567,
+        "2026_ytd": 13606
+      },
+      "pubmed_warning_queries": 0
+    }
+  ],
+  "date_field": "FIRST_PDATE",
+  "synonym_expansion": false
+}

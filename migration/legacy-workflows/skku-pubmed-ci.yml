@@ -1,0 +1,603 @@
+name: SKKU PubMed CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/skku_pubmed_*.py"
+      - "tests/test_skku_pubmed.py"
+      - "notebooks/SKKU_PubMed_Lineage.ipynb"
+      - ".github/workflows/skku-pubmed-ci.yml"
+  pull_request:
+    paths:
+      - "src/skku_pubmed_*.py"
+      - "tests/test_skku_pubmed.py"
+      - "notebooks/SKKU_PubMed_Lineage.ipynb"
+      - ".github/workflows/skku-pubmed-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skku-pubmed-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    name: Unit / Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: python -m pip install "networkx>=3.2,<4"
+
+      - name: Compile scripts
+        run: |
+          python -m py_compile \
+            src/skku_pubmed_lineage.py \
+            src/skku_pubmed_domain.py \
+            src/skku_pubmed_annotation.py \
+            src/skku_pubmed_seed_profiles.py \
+            src/skku_pubmed_author_followup.py \
+            src/skku_pubmed_researcher_network.py \
+            src/skku_pubmed_research_communities.py
+
+      - name: Run deterministic unit tests
+        run: python -m unittest discover -s tests -p "test_skku_pubmed.py" -v
+
+      - name: Validate one-cell notebook structure
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("notebooks/SKKU_PubMed_Lineage.ipynb")
+          nb = json.loads(path.read_text(encoding="utf-8"))
+          code_cells = [c for c in nb.get("cells", []) if c.get("cell_type") == "code"]
+          assert len(nb.get("cells", [])) == 1, f"expected exactly 1 cell, got {len(nb.get('cells', []))}"
+          assert len(code_cells) == 1, f"expected exactly 1 code cell, got {len(code_cells)}"
+          source = "".join(code_cells[0].get("source", []))
+          compile(source, str(path), "exec")
+          print("one-cell notebook: OK")
+          PY
+
+  pubmed-smoke:
+    name: Live PubMed smoke
+    needs: unit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NCBI_EMAIL: github-actions-bot@users.noreply.github.com
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install "networkx>=3.2,<4"
+
+      - name: Live PubMed affiliation search and fetch
+        shell: bash
+        run: |
+          set -euo pipefail
+          ok=0
+          for attempt in 1 2 3; do
+            echo "PubMed smoke attempt $attempt/3"
+            if python src/skku_pubmed_lineage.py \
+              --start-year 2020 \
+              --end-year 2026 \
+              --max-results 100 \
+              --skip-citations \
+              --topic-threshold 0.30 \
+              --output-dir /tmp/skku_pubmed_lineage; then
+              ok=1
+              break
+            fi
+            sleep $((attempt * 5))
+          done
+          test "$ok" -eq 1
+
+      - name: Validate PubMed outputs
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_pubmed_lineage")
+          required = [
+              "query.txt", "papers.json", "edges.json",
+              "papers.csv", "edges.csv", "lineage.md",
+              "lineage.html", "summary.json",
+          ]
+          for name in required:
+              path = root / name
+              assert path.exists(), f"missing output: {path}"
+
+          papers = json.loads((root / "papers.json").read_text(encoding="utf-8"))
+          summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
+          assert summary["pubmed_total_hits"] >= len(papers)
+          assert summary["verified_papers"] == len(papers)
+          print("PubMed output validation:", summary)
+          PY
+
+      - name: Live partitioned pagination crawl
+        run: |
+          python src/skku_pubmed_lineage.py \
+            --start-year 2025 \
+            --end-year 2026 \
+            --all-results \
+            --max-results 25 \
+            --page-size 7 \
+            --skip-citations \
+            --topic-threshold 0.30 \
+            --output-dir /tmp/skku_paged_smoke
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_paged_smoke")
+          summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
+          checkpoint = json.loads(
+              (root / "crawl_checkpoint.json").read_text(encoding="utf-8")
+          )
+          windows = json.loads(
+              (root / "crawl_windows.json").read_text(encoding="utf-8")
+          )
+
+          assert summary["retrieval_mode"] == "partitioned_all_results", summary
+          assert summary["retrieved_pmids"] == 25, summary
+          assert summary["pubmed_total_hits"] >= 25, summary
+          assert summary["crawl_windows"] >= 1, summary
+          assert len(checkpoint["retrieved_pmids"]) == 25, checkpoint
+          assert len(windows) >= 1, windows
+          assert any(
+              item["retrieved_target"] > 7
+              for item in windows
+          ), windows
+          print("Partitioned crawl validation:", summary)
+          print("Crawl windows:", windows)
+          PY
+
+      - name: Discover a real SKKU ORCID with multiple PubMed papers
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          sys.path.insert(0, "src")
+          from skku_pubmed_lineage import PubMedClient
+
+          source = Path("/tmp/skku_pubmed_lineage/papers.json")
+          papers = json.loads(source.read_text(encoding="utf-8"))
+          client = PubMedClient(os.environ["NCBI_EMAIL"], os.environ.get("NCBI_API_KEY", ""))
+
+          candidates = []
+          for paper in papers:
+              for author in paper.get("authors", []):
+                  orcid = (author.get("orcid") or "").replace("https://orcid.org/", "").strip()
+                  if not author.get("is_skku") or not orcid:
+                      continue
+                  candidates.append((paper, author, orcid))
+
+          assert candidates, (
+              "No ORCID was present in the live SKKU sample. "
+              "Increase --max-results or widen the year range."
+          )
+
+          selected = None
+          checked = set()
+          for paper, author, orcid in candidates:
+              if orcid in checked:
+                  continue
+              checked.add(orcid)
+              if len(checked) > 12:
+                  break
+
+              query = f'"orcid {orcid}"[auid] AND 2000:2026[dp]'
+              count, ids = client.search(query, 10)
+              if count < 2 or len(ids) < 2:
+                  continue
+
+              idset = set(ids)
+              citation_pair = None
+              for newer in ids:
+                  refs = client.links(newer, "pubmed_pubmed_refs")
+                  older_hits = sorted(refs & idset)
+                  if older_hits:
+                      citation_pair = (older_hits[0], newer)
+                      break
+
+              if citation_pair:
+                  selected = (paper, author, orcid, count, ids, citation_pair)
+                  break
+
+          assert selected is not None, (
+              f"Checked {len(checked)} real SKKU ORCIDs but none had an internal "
+              "direct citation among the first 10 PubMed papers."
+          )
+
+          paper, author, orcid, count, ids, citation_pair = selected
+
+          # Build a one-author seed so the follow-up stage must track exactly
+          # the ORCID that passed the live PubMed [auid] search above.
+          seed = dict(paper)
+          seed["authors"] = [author]
+          seed["skku_authors"] = [author["name"]]
+          seed["skku_orcids"] = [orcid]
+          seed["skku_affiliation_evidence"] = [
+              f'{author["name"]}: {aff}'
+              for aff in author.get("affiliations", [])
+              if "sungkyunkwan" in aff.lower() or "skku" in aff.lower()
+          ]
+
+          out = Path("/tmp/skku_orcid_seed.json")
+          out.write_text(json.dumps([seed], ensure_ascii=False, indent=2), encoding="utf-8")
+
+          selection = {
+              "name": author["name"],
+              "orcid": orcid,
+              "seed_pmid": paper["pmid"],
+              "pubmed_count": count,
+              "sample_pmids": ids[:5],
+              "expected_direct_citation": {
+                  "source": citation_pair[0],
+                  "target": citation_pair[1],
+              },
+          }
+          Path("/tmp/skku_orcid_selection.json").write_text(
+              json.dumps(selection, ensure_ascii=False, indent=2),
+              encoding="utf-8",
+          )
+          print("Selected live ORCID:", selection)
+          PY
+
+      - name: End-to-end ORCID continuation must return multiple real papers
+        run: |
+          python src/skku_pubmed_author_followup.py \
+            --seed-json /tmp/skku_orcid_seed.json \
+            --start-year 2000 \
+            --end-year 2026 \
+            --max-authors 1 \
+            --max-per-author 10 \
+            --with-citations \
+            --max-citation-checks 10 \
+            --output-dir /tmp/skku_pubmed_followup
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_pubmed_followup")
+          summary = json.loads((root / "summary.json").read_text(encoding="utf-8"))
+          selection = json.loads(
+              Path("/tmp/skku_orcid_selection.json").read_text(encoding="utf-8")
+          )
+          papers = json.loads((root / "lineage_papers.json").read_text(encoding="utf-8"))
+          lineage_edges = json.loads((root / "lineage_edges.json").read_text(encoding="utf-8"))
+          annotations = json.loads((root / "paper_annotations.json").read_text(encoding="utf-8"))
+
+          assert summary["tracked_researchers"] == 1, summary
+          assert summary["high_confidence_orcid"] == 1, summary
+          assert summary["unique_followed_papers"] >= 2, summary
+          assert len(papers) >= 2, papers
+          assert all(selection["name"] in p["tracked_authors"] for p in papers), papers
+          assert summary["strong_direct_lineage"] >= 1, summary
+          assert summary["annotated_papers"] == summary["unique_followed_papers"], summary
+          assert len(annotations) == len(papers), (len(annotations), len(papers))
+          assert all(a["research_stage"] for a in annotations), annotations
+          assert all(a["research_question"] for a in annotations), annotations
+
+          n = max(1, summary["annotated_papers"])
+          assert summary["papers_with_disease_terms"] / n >= 0.80, summary
+          assert summary["papers_with_methods"] / n >= 0.60, summary
+          assert summary["papers_with_data_types"] / n >= 0.60, summary
+          assert (root / "paper_annotations.csv").exists()
+          assert (root / "paper_annotations.json").exists()
+          assert (root / "lineage_edges.csv").exists()
+          assert (root / "lineage_edges.json").exists()
+          assert (root / "researcher_summary.csv").exists()
+          assert (root / "researcher_summary.json").exists()
+          assert (root / "research_trajectory.html").exists()
+          assert (root / "continuation.md").exists()
+
+          trajectories = json.loads(
+              (root / "researcher_summary.json").read_text(encoding="utf-8")
+          )
+          assert summary["researcher_trajectories"] == len(trajectories), summary
+          assert summary["researcher_trajectories"] >= 1, summary
+          assert trajectories[0]["paper_count"] >= 2, trajectories[0]
+          assert trajectories[0]["stage_path"], trajectories[0]
+
+          trajectory_html = (root / "research_trajectory.html").read_text(encoding="utf-8")
+          assert "vis-network" in trajectory_html
+          assert selection["name"] in trajectory_html
+
+          expected = selection["expected_direct_citation"]
+          matching = [
+              e for e in lineage_edges
+              if e["source"] == expected["source"]
+              and e["target"] == expected["target"]
+              and e["relation"] in {
+                  "direct_citation_continuation",
+                  "direct_citation_same_author",
+              }
+          ]
+          assert matching, {
+              "expected": expected,
+              "lineage_edges": lineage_edges,
+          }
+          assert matching[0]["source_stage"], matching[0]
+          assert matching[0]["target_stage"], matching[0]
+          assert matching[0]["progression"], matching[0]
+
+          print("Live ORCID selection:", selection)
+          print("Continuation output validation:", summary)
+          print("Strong lineage match:", matching[0])
+          print("Annotation coverage:", {
+              "annotated": summary["annotated_papers"],
+              "with_methods": summary["papers_with_methods"],
+              "with_data": summary["papers_with_data_types"],
+              "with_disease": summary["papers_with_disease_terms"],
+              "stages": summary["research_stages"],
+          })
+          print("Researcher trajectory:", trajectories[0])
+          print("Matched PMIDs:", [p["pmid"] for p in papers])
+          PY
+
+      - name: Build researcher-level network
+        run: |
+          python src/skku_pubmed_researcher_network.py \
+            --input-dir /tmp/skku_pubmed_followup \
+            --topic-threshold 0.30
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_pubmed_followup")
+          summary = json.loads(
+              (root / "researcher_network_summary.json").read_text(encoding="utf-8")
+          )
+          nodes = json.loads(
+              (root / "researcher_network_nodes.json").read_text(encoding="utf-8")
+          )
+          edges = json.loads(
+              (root / "researcher_network_edges.json").read_text(encoding="utf-8")
+          )
+
+          assert summary["researchers"] == len(nodes), summary
+          assert (root / "researcher_network_nodes.csv").exists()
+          assert (root / "researcher_network_edges.csv").exists()
+          assert (root / "researcher_network.html").exists()
+          html = (root / "researcher_network.html").read_text(encoding="utf-8")
+          assert "vis-network" in html
+          assert "thematic_overlap" in html
+          print("Researcher network validation:", summary)
+          print("Top network edges:", edges[:5])
+          PY
+
+      - name: Build live full-corpus seed community map
+        run: |
+          python src/skku_pubmed_seed_profiles.py \
+            --papers-json /tmp/skku_pubmed_lineage/papers.json \
+            --output-dir /tmp/skku_seed_map
+
+          python src/skku_pubmed_researcher_network.py \
+            --input-dir /tmp/skku_seed_map \
+            --skip-thematic \
+            --topic-threshold 0.30
+
+          python src/skku_pubmed_research_communities.py \
+            --input-dir /tmp/skku_seed_map \
+            --min-edge-score 0.65 \
+            --strong-edge-score 0.85
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_seed_map")
+          profile = json.loads(
+              (root / "seed_profile_summary.json").read_text(encoding="utf-8")
+          )
+          network = json.loads(
+              (root / "researcher_network_summary.json").read_text(encoding="utf-8")
+          )
+          communities = json.loads(
+              (root / "research_community_summary.json").read_text(encoding="utf-8")
+          )
+          edges = json.loads(
+              (root / "researcher_network_edges.json").read_text(encoding="utf-8")
+          )
+
+          assert profile["seed_papers"] >= 50, profile
+          assert profile["researchers"] >= 2, profile
+          assert profile["papers_with_multiple_skku_researchers"] >= 1, profile
+          assert network["researchers"] == profile["researchers"], (network, profile)
+          assert network["thematic_enabled"] is False, network
+          assert network["network_edges"] >= 1, network
+          assert edges, edges
+          assert communities["researchers"] == profile["researchers"], communities
+          assert communities["communities"] >= 1, communities
+          assert (root / "researcher_network.html").exists()
+          assert (root / "research_community_map.html").exists()
+
+          print("Full seed profile validation:", profile)
+          print("Full seed network validation:", network)
+          print("Full seed communities:", communities)
+          print("Top observed edges:", edges[:5])
+          PY
+
+      - name: Discover live multi-researcher SKKU seed
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          papers = json.loads(
+              Path("/tmp/skku_pubmed_lineage/papers.json").read_text(encoding="utf-8")
+          )
+
+          selected = None
+          for paper in papers:
+              authors = []
+              seen = set()
+              for author in paper.get("authors", []):
+                  orcid = (author.get("orcid") or "").replace("https://orcid.org/", "").strip()
+                  if not author.get("is_skku") or not orcid or orcid in seen:
+                      continue
+                  seen.add(orcid)
+                  authors.append(author)
+              if len(authors) >= 2:
+                  selected = (paper, authors[:2])
+                  break
+
+          assert selected is not None, (
+              "No live SKKU paper with >=2 ORCID-tagged SKKU authors was found "
+              "in the current PubMed smoke sample."
+          )
+
+          paper, authors = selected
+          seed = dict(paper)
+          seed["authors"] = authors
+          seed["skku_authors"] = [a["name"] for a in authors]
+          seed["skku_orcids"] = [
+              (a.get("orcid") or "").replace("https://orcid.org/", "").strip()
+              for a in authors
+          ]
+          seed["skku_affiliation_evidence"] = [
+              f'{a["name"]}: {aff}'
+              for a in authors
+              for aff in a.get("affiliations", [])
+              if "sungkyunkwan" in aff.lower() or "skku" in aff.lower()
+          ]
+
+          Path("/tmp/skku_multi_seed.json").write_text(
+              json.dumps([seed], ensure_ascii=False, indent=2),
+              encoding="utf-8",
+          )
+          print("Multi-researcher seed:", {
+              "pmid": paper["pmid"],
+              "authors": seed["skku_authors"],
+              "orcids": seed["skku_orcids"],
+          })
+          PY
+
+      - name: Live multi-researcher network must contain collaboration edge
+        run: |
+          python src/skku_pubmed_author_followup.py \
+            --seed-json /tmp/skku_multi_seed.json \
+            --start-year 2000 \
+            --end-year 2026 \
+            --max-authors 2 \
+            --max-per-author 10 \
+            --output-dir /tmp/skku_multi_followup
+
+          python src/skku_pubmed_researcher_network.py \
+            --input-dir /tmp/skku_multi_followup \
+            --topic-threshold 0.30
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_multi_followup")
+          summary = json.loads(
+              (root / "researcher_network_summary.json").read_text(encoding="utf-8")
+          )
+          edges = json.loads(
+              (root / "researcher_network_edges.json").read_text(encoding="utf-8")
+          )
+
+          assert summary["researchers"] == 2, summary
+          collaboration_edges = [
+              e for e in edges
+              if e["relation"] in {"collaboration", "collaboration+citation"}
+              and e["shared_papers"] >= 1
+          ]
+          assert collaboration_edges, {
+              "summary": summary,
+              "edges": edges,
+          }
+          print("Live multi-researcher network:", summary)
+          print("Collaboration edge:", collaboration_edges[0])
+          PY
+
+      - name: Live research community clustering
+        run: |
+          python src/skku_pubmed_research_communities.py \
+            --input-dir /tmp/skku_multi_followup \
+            --min-edge-score 0.65 \
+            --strong-edge-score 0.85
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("/tmp/skku_multi_followup")
+          summary = json.loads(
+              (root / "research_community_summary.json").read_text(encoding="utf-8")
+          )
+          communities = json.loads(
+              (root / "research_communities.json").read_text(encoding="utf-8")
+          )
+          members = json.loads(
+              (root / "researcher_community_membership.json").read_text(encoding="utf-8")
+          )
+
+          assert summary["researchers"] == 2, summary
+          assert summary["communities"] == 1, summary
+          assert summary["multi_researcher_communities"] == 1, summary
+          assert summary["largest_community_size"] == 2, summary
+          assert len(communities) == 1, communities
+          assert communities[0]["researcher_count"] == 2, communities[0]
+          assert communities[0]["hub_researcher"], communities[0]
+          assert communities[0]["label"], communities[0]
+          assert sum(m["role"] == "hub" for m in members) == 1, members
+          assert (root / "research_communities.csv").exists()
+          assert (root / "researcher_community_membership.csv").exists()
+          assert (root / "community_edges.csv").exists()
+          assert (root / "research_community_map.html").exists()
+          html = (root / "research_community_map.html").read_text(encoding="utf-8")
+          assert "vis-network" in html
+          assert "not a confirmed PI/lab head" in html
+
+          print("Live research community:", summary)
+          print("Community:", communities[0])
+          print("Members:", members)
+          PY
+
+      - name: Upload smoke outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skku-pubmed-smoke-output
+          path: |
+            /tmp/skku_pubmed_lineage
+            /tmp/skku_pubmed_followup
+            /tmp/skku_paged_smoke
+            /tmp/skku_seed_map
+            /tmp/skku_orcid_seed.json
+            /tmp/skku_orcid_selection.json
+            /tmp/skku_multi_seed.json
+            /tmp/skku_multi_followup
+          if-no-files-found: warn
