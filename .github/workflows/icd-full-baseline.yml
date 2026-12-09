@@ -1,0 +1,110 @@
+name: ICD full inventory baseline
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/icd-full-baseline.yml'
+  schedule:
+    - cron: '5 2 10 12 *' # one-time 2026-12-10 UTC; date gate below
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: icd-pubmed-screen
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      permitted: ${{ steps.date.outputs.permitted }}
+    steps:
+      - name: One-time schedule gate
+        id: date
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = pull_request ] || { [ "$EVENT" = schedule ] && [ "$(date -u +%F)" != 2026-12-10 ]; }; then
+            echo 'permitted=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'permitted=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+      - run: python src/icd_literature_screen.py selftest
+      - if: steps.date.outputs.permitted == 'true'
+        run: python src/icd_literature_screen.py prepare --manifest out/manifest.json
+      - uses: actions/upload-artifact@v4
+        if: steps.date.outputs.permitted == 'true'
+        with:
+          name: full-icd-manifest
+          path: out/manifest.json
+  collect:
+    needs: prepare
+    if: needs.prepare.outputs.permitted == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-icd-manifest
+          path: out
+      - name: Respect NCBI large-job window
+        run: |
+          python - <<'PY'
+          import datetime as d
+          from zoneinfo import ZoneInfo
+          while True:
+              now = d.datetime.now(ZoneInfo("America/New_York"))
+              if now.weekday() >= 5 or now.hour >= 21 or now.hour < 4:
+                  break
+              print("Outside large-job start window; stopping without API requests.")
+              raise SystemExit(1)
+          PY
+      - name: Collect inside permitted window
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          PYTHONPATH=src python - <<'PY'
+          import datetime as d, os, argparse
+          from zoneinfo import ZoneInfo
+          import icd_literature_screen as m
+          original = m.download
+          def guarded(url, limit):
+              now = d.datetime.now(ZoneInfo("America/New_York"))
+              if now.weekday() < 5 and not (now.hour >= 21 or now.hour < 5):
+                  raise SystemExit("NCBI window ended; preserve partial records")
+              return original(url, limit)
+          m.download = guarded
+          shard = int(os.environ["SHARD"])
+          m.batch(argparse.Namespace(manifest="out/manifest.json",mode="all",shard=shard,shards=16,output=f"out/part-{shard}.jsonl"))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-icd-part-${{ matrix.shard }}
+          path: out/part-*.jsonl
+  aggregate:
+    needs: [prepare, collect]
+    if: always() && needs.prepare.result == 'success' && needs.prepare.outputs.permitted == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-icd-manifest
+          path: out
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: full-icd-part-*
+          path: parts
+          merge-multiple: true
+      - run: python src/icd_literature_screen.py aggregate --manifest out/manifest.json --mode all --input-dir parts --output-dir results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-icd-results
+          path: results/
