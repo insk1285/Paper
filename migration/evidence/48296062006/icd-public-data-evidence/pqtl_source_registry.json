@@ -1,0 +1,18 @@
+[
+  {
+    "resource": "UKB-PPP",
+    "doi": "10.1038/s41586-023-06592-6",
+    "url": "https://registry.opendata.aws/ukbppp/",
+    "access": "controlled_access_review",
+    "data": "population-specific pQTL summary statistics",
+    "notes": "Protein-level instrument, ancestry, genome build and reuse approval still required."
+  },
+  {
+    "resource": "UKB-PPP Synapse",
+    "doi": "10.7303/syn51364943",
+    "url": "https://www.synapse.org/#!Synapse:syn51364943/",
+    "access": "terms_and_access_review",
+    "data": "pGWAS metadata and summary statistics",
+    "notes": "Same project as UKB-PPP; not an independent replication cohort."
+  }
+]

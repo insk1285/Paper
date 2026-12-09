@@ -1,0 +1,97 @@
+﻿code,label,technology,mapping_status,observed,total_publications,peer_count,peer_codes,same_chapter_peers,status,peer_median_rate_per_1000,expected_peer_scaled,observed_expected_ratio,absolute_shortfall,interpretation
+C34,Malignant neoplasm of bronchus and lung,gwas,seed_candidate,1235,411611,3,E11;G30;N18,0,candidate_gap,13.9832,5755.658,0.21457,4520.658,provisional
+C34,Malignant neoplasm of bronchus and lung,mr,seed_candidate,614,411611,3,E11;G30;N18,0,no_screening_gap,5.0505,2078.861,0.29535,1464.861,provisional
+C34,Malignant neoplasm of bronchus and lung,transcriptomics,seed_candidate,7500,411611,3,E11;G30;N18,0,no_screening_gap,8.8981,3662.564,2.04775,0,provisional
+C34,Malignant neoplasm of bronchus and lung,proteomics,seed_candidate,2891,411611,3,E11;G30;N18,0,no_screening_gap,5.89,2424.396,1.19246,0,provisional
+C34,Malignant neoplasm of bronchus and lung,metabolomics,seed_candidate,1144,411611,3,E11;G30;N18,0,no_screening_gap,5.9131,2433.914,0.47002,1289.914,provisional
+C34,Malignant neoplasm of bronchus and lung,single_cell,seed_candidate,1392,411611,3,E11;G30;N18,0,no_screening_gap,1.1221,461.856,3.01392,0,provisional
+C34,Malignant neoplasm of bronchus and lung,spatial,seed_candidate,344,411611,3,E11;G30;N18,0,no_screening_gap,0.2988,123.002,2.79671,0,provisional
+C34,Malignant neoplasm of bronchus and lung,multiomics,seed_candidate,1178,411611,3,E11;G30;N18,0,no_screening_gap,2.1145,870.368,1.35345,0,provisional
+E11,Type 2 diabetes mellitus,gwas,seed_candidate,4100,293208,4,N18;C34;I63;G20,0,no_screening_gap,5.1692,1515.644,2.70512,0,provisional
+E11,Type 2 diabetes mellitus,mr,seed_candidate,1847,293208,4,N18;C34;I63;G20,0,no_screening_gap,2.8875,846.642,2.18156,0,provisional
+E11,Type 2 diabetes mellitus,transcriptomics,seed_candidate,2609,293208,4,N18;C34;I63;G20,0,no_screening_gap,10.7045,3138.654,0.83125,529.654,provisional
+E11,Type 2 diabetes mellitus,proteomics,seed_candidate,1727,293208,4,N18;C34;I63;G20,0,no_screening_gap,5.8963,1728.84,0.99894,1.84,provisional
+E11,Type 2 diabetes mellitus,metabolomics,seed_candidate,2716,293208,4,N18;C34;I63;G20,0,no_screening_gap,3.9205,1149.515,2.36273,0,provisional
+E11,Type 2 diabetes mellitus,single_cell,seed_candidate,329,293208,4,N18;C34;I63;G20,0,no_screening_gap,1.455,426.627,0.77117,97.627,provisional
+E11,Type 2 diabetes mellitus,spatial,seed_candidate,43,293208,4,N18;C34;I63;G20,0,no_screening_gap,0.4131,121.122,0.35502,78.122,provisional
+E11,Type 2 diabetes mellitus,multiomics,seed_candidate,620,293208,4,N18;C34;I63;G20,0,no_screening_gap,1.7465,512.078,1.21075,0,provisional
+G20,Parkinson disease,gwas,seed_candidate,1601,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,6.6574,1094.102,1.4633,0,provisional
+G20,Parkinson disease,mr,seed_candidate,563,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,3.8362,630.453,0.89301,67.453,provisional
+G20,Parkinson disease,transcriptomics,seed_candidate,2024,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,8.2013,1347.821,1.50168,0,provisional
+G20,Parkinson disease,proteomics,seed_candidate,1551,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,4.5935,754.913,2.05454,0,provisional
+G20,Parkinson disease,metabolomics,seed_candidate,702,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,3.9205,644.303,1.08955,0,provisional
+G20,Parkinson disease,single_cell,seed_candidate,217,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,1.0989,180.601,1.20154,0,provisional
+G20,Parkinson disease,spatial,seed_candidate,76,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,0.2298,37.772,2.01209,0,provisional
+G20,Parkinson disease,multiomics,seed_candidate,346,164343,6,I63;N18;J45;G30;I21;E11,1,no_screening_gap,1.3292,218.443,1.58394,0,provisional
+G30,Alzheimer disease,gwas,seed_candidate,3645,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,6.5992,1583.648,2.30165,0,provisional
+G30,Alzheimer disease,mr,seed_candidate,1212,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,2.6219,629.179,1.92632,0,provisional
+G30,Alzheimer disease,transcriptomics,seed_candidate,5228,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,9.0934,2182.17,2.39578,0,provisional
+G30,Alzheimer disease,proteomics,seed_candidate,4035,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,4.769,1144.427,3.52578,0,provisional
+G30,Alzheimer disease,metabolomics,seed_candidate,1419,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,3.57,856.704,1.65635,0,provisional
+G30,Alzheimer disease,single_cell,seed_candidate,602,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,1.3204,316.864,1.89987,0,provisional
+G30,Alzheimer disease,spatial,seed_candidate,282,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,0.3637,87.287,3.23073,0,provisional
+G30,Alzheimer disease,multiomics,seed_candidate,937,239974,5,G20;N18;C34;I63;J45,1,no_screening_gap,1.3876,332.983,2.81396,0,provisional
+H40,Glaucoma,gwas,seed_candidate,556,94350,3,L40;K50;M32,0,no_screening_gap,9.9613,939.848,0.59159,383.848,provisional
+H40,Glaucoma,mr,seed_candidate,209,94350,3,L40;K50;M32,0,no_screening_gap,5.5013,519.049,0.40266,310.049,provisional
+H40,Glaucoma,transcriptomics,seed_candidate,438,94350,3,L40;K50;M32,0,no_screening_gap,12.8855,1215.748,0.36027,777.748,provisional
+H40,Glaucoma,proteomics,seed_candidate,373,94350,3,L40;K50;M32,0,no_screening_gap,4.6238,436.254,0.85501,63.254,provisional
+H40,Glaucoma,metabolomics,seed_candidate,137,94350,3,L40;K50;M32,0,no_screening_gap,2.7441,258.902,0.52916,121.902,provisional
+H40,Glaucoma,single_cell,seed_candidate,80,94350,3,L40;K50;M32,0,no_screening_gap,2.9873,281.855,0.28383,201.855,provisional
+H40,Glaucoma,spatial,seed_candidate,13,94350,3,L40;K50;M32,0,no_screening_gap,0.547,51.613,0.25187,38.613,provisional
+H40,Glaucoma,multiomics,seed_candidate,61,94350,3,L40;K50;M32,0,no_screening_gap,2.0053,189.198,0.32241,128.198,provisional
+I21,Acute myocardial infarction,gwas,seed_candidate,429,230044,4,J45;N18;G20;I63,1,no_screening_gap,6.6574,1531.502,0.28012,1102.502,provisional
+I21,Acute myocardial infarction,mr,seed_candidate,269,230044,4,J45;N18;G20;I63,1,no_screening_gap,3.0238,695.61,0.38671,426.61,provisional
+I21,Acute myocardial infarction,transcriptomics,seed_candidate,1046,230044,4,J45;N18;G20;I63,1,no_screening_gap,8.2989,1909.109,0.5479,863.109,provisional
+I21,Acute myocardial infarction,proteomics,seed_candidate,551,230044,4,J45;N18;G20;I63,1,no_screening_gap,4.5935,1056.713,0.52143,505.713,provisional
+I21,Acute myocardial infarction,metabolomics,seed_candidate,293,230044,4,J45;N18;G20;I63,1,no_screening_gap,3.9205,901.882,0.32488,608.882,provisional
+I21,Acute myocardial infarction,single_cell,seed_candidate,200,230044,4,J45;N18;G20;I63,1,no_screening_gap,1.1981,275.615,0.72565,75.615,provisional
+I21,Acute myocardial infarction,spatial,seed_candidate,37,230044,4,J45;N18;G20;I63,1,no_screening_gap,0.3313,76.209,0.4855,39.209,provisional
+I21,Acute myocardial infarction,multiomics,seed_candidate,81,230044,4,J45;N18;G20;I63,1,no_screening_gap,1.3292,305.772,0.2649,224.772,provisional
+I63,Cerebral infarction,gwas,seed_candidate,997,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,8.1705,1212.997,0.82193,215.997,provisional
+I63,Cerebral infarction,mr,seed_candidate,838,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,3.0238,448.915,1.86672,0,provisional
+I63,Cerebral infarction,transcriptomics,seed_candidate,1350,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,8.2013,1217.56,1.10877,0,provisional
+I63,Cerebral infarction,proteomics,seed_candidate,708,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,5.1541,765.17,0.92528,57.17,provisional
+I63,Cerebral infarction,metabolomics,seed_candidate,530,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,4.2713,634.112,0.83582,104.112,provisional
+I63,Cerebral infarction,single_cell,seed_candidate,236,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,1.0989,163.147,1.44655,0,provisional
+I63,Cerebral infarction,spatial,seed_candidate,54,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,0.2298,34.121,1.58259,0,provisional
+I63,Cerebral infarction,multiomics,seed_candidate,206,148460,6,G20;N18;J45;I21;G30;E11,1,no_screening_gap,1.6881,250.612,0.82199,44.612,provisional
+J45,Asthma,gwas,seed_candidate,1480,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,6.7156,1506.097,0.98267,26.097,provisional
+J45,Asthma,mr,seed_candidate,588,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,3.4258,768.289,0.76534,180.289,provisional
+J45,Asthma,transcriptomics,seed_candidate,1683,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,9.0934,2039.349,0.82526,356.349,provisional
+J45,Asthma,proteomics,seed_candidate,694,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,4.769,1069.525,0.64889,375.525,provisional
+J45,Asthma,metabolomics,seed_candidate,727,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,4.271,957.842,0.759,230.842,provisional
+J45,Asthma,single_cell,seed_candidate,235,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,1.3204,296.126,0.79358,61.126,provisional
+J45,Asthma,spatial,seed_candidate,20,224268,5,I21;N18;I63;G20;G30,0,candidate_gap,0.3637,81.574,0.24518,61.574,provisional
+J45,Asthma,multiomics,seed_candidate,285,224268,5,I21;N18;I63;G20;G30,0,no_screening_gap,1.3876,311.19,0.91584,26.19,provisional
+K50,Crohn disease [regional enteritis],gwas,seed_candidate,1217,76777,3,H40;M32;L40,0,no_screening_gap,9.8417,755.615,1.61061,0,provisional
+K50,Crohn disease [regional enteritis],mr,seed_candidate,444,76777,3,H40;M32;L40,0,no_screening_gap,3.7026,284.276,1.56187,0,provisional
+K50,Crohn disease [regional enteritis],transcriptomics,seed_candidate,880,76777,3,H40;M32;L40,0,no_screening_gap,12.8855,989.311,0.88951,109.311,provisional
+K50,Crohn disease [regional enteritis],proteomics,seed_candidate,355,76777,3,H40;M32;L40,0,no_screening_gap,4.4327,340.331,1.0431,0,provisional
+K50,Crohn disease [regional enteritis],metabolomics,seed_candidate,384,76777,3,H40;M32;L40,0,no_screening_gap,2.3457,180.095,2.13221,0,provisional
+K50,Crohn disease [regional enteritis],single_cell,seed_candidate,192,76777,3,H40;M32;L40,0,no_screening_gap,2.9873,229.359,0.83712,37.359,provisional
+K50,Crohn disease [regional enteritis],spatial,seed_candidate,42,76777,3,H40;M32;L40,0,no_screening_gap,0.3366,25.843,1.62518,0,provisional
+K50,Crohn disease [regional enteritis],multiomics,seed_candidate,198,76777,3,H40;M32;L40,0,no_screening_gap,1.6094,123.563,1.60242,0,provisional
+L40,Psoriasis,gwas,seed_candidate,746,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,mr,seed_candidate,417,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,transcriptomics,seed_candidate,1212,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,proteomics,seed_candidate,336,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,metabolomics,seed_candidate,208,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,single_cell,seed_candidate,257,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,spatial,seed_candidate,73,75800,2,H40;K50,0,insufficient_peers,,,,,
+L40,Psoriasis,multiomics,seed_candidate,152,75800,2,H40;K50,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,gwas,seed_candidate,947,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,mr,seed_candidate,352,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,transcriptomics,seed_candidate,1225,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,proteomics,seed_candidate,469,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,metabolomics,seed_candidate,223,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,single_cell,seed_candidate,284,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,spatial,seed_candidate,32,95068,2,K50;H40,0,insufficient_peers,,,,,
+M32,Systemic lupus erythematosus,multiomics,seed_candidate,153,95068,2,K50;H40,0,insufficient_peers,,,,,
+N18,Chronic kidney disease,gwas,seed_candidate,788,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,6.7156,1460.747,0.53945,672.747,provisional
+N18,Chronic kidney disease,mr,seed_candidate,511,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,3.4258,745.155,0.68576,234.155,provisional
+N18,Chronic kidney disease,transcriptomics,seed_candidate,1383,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,9.0934,1977.942,0.69921,594.942,provisional
+N18,Chronic kidney disease,proteomics,seed_candidate,961,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,5.89,1281.167,0.7501,320.167,provisional
+N18,Chronic kidney disease,metabolomics,seed_candidate,929,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,3.57,776.525,1.19636,0,provisional
+N18,Chronic kidney disease,single_cell,seed_candidate,234,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,1.3204,287.209,0.81474,53.209,provisional
+N18,Chronic kidney disease,spatial,seed_candidate,65,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,0.3637,79.118,0.82156,14.118,provisional
+N18,Chronic kidney disease,multiomics,seed_candidate,267,217515,7,G20;I63;J45;I21;E11;G30;C34,0,no_screening_gap,2.1054,457.946,0.58304,190.946,provisional

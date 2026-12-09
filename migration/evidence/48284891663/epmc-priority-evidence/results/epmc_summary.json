@@ -1,0 +1,22 @@
+{
+  "version": "icd-epmc-screen-v1",
+  "plan_sha256": "5f216a8873a5d33a765771c92626e176dec2a469a9dd6c77b5d9ad6029d3ad10",
+  "corpus": "med",
+  "scope": "priority",
+  "snapshot_date": "2026-12-09",
+  "target_codes": 297,
+  "expected_queries": 1188,
+  "ok_queries": 44,
+  "query_status": {
+    "ok": 44,
+    "request_error": 1,
+    "rate_or_access_stop": 1,
+    "missing": 1142
+  },
+  "complete_codes": 10,
+  "consistent_codes": 10,
+  "pubmed_replacement_records": 0,
+  "validated_mappings": 0,
+  "validated_novelty_claims": 0,
+  "note": "Separate engine counts; shared MED corpus is not independent evidence. Zeros require scope and synonym review."
+}

@@ -1,0 +1,269 @@
+[
+  {
+    "code": "J45",
+    "status": "metadata_candidates",
+    "query": "gse[ETYP] AND \"Homo sapiens\"[ORGN] AND (\"Asthma\"[All Fields])",
+    "count": 545,
+    "sampled_series": [
+      {
+        "accession": "GSE353571",
+        "title": "Type-2 Mediated and Pre-existing Autophagy Facilitates RV-A16 Infection in Airway Epithelial Cells",
+        "summary": "Asthma impacts millions of people globally, with viral infections, including rhinovirus (RV), recognized as drivers of worsening asthma symptoms and exacerbations.  However, the underlying mechanisms that promote severe lower airway disease, specifically in asthma patients, are unclear. Autophagic membranes, which are upregulated in asthmatic airway epithelial cells (AECs) and increased by Type-2 (T2) immune responses, have been reported to interact with viral replication. However, little is known about how pre-existing autophagy under T2 conditions intersects with the viral, in particular rhinoviral, life cycle, because prior studies typically focused on viral-induced autophagy. To address this gap, primary human AECs were infected with RV-A16.  RV replication was higher under IL-13 conditions, with the increase localized to membrane/organelle fraction. Together, these findings support that RV-A16 utilized pre-existing, IL-13-driven autophagic membranes positive for microtubule-associated protein 1 light chain 3 (LC3+) for genome replication. Formation of these replication organelles then promoted extracellular release of RV in LC3+ extracellular vesicles (EcVs). Similar increases in EcV-associated RV were observed in nasal lavage of children with upper respiratory symptoms, supporting potential clinical relevance. These observations provide novel insights into how pathologic changes in T2-differentiated asthmatic AECs may provide the ideal environment for RV replication, transmission and potentially asthma exacerbations, while identifying novel therapeutic targets.",
+        "sample_count": 8,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE353571"
+      },
+      {
+        "accession": "GSE338268",
+        "title": "RNAseq analysis of hTERT lung fibroblasts treated with ERK1/2 modulating compounds",
+        "summary": "Asthma pathogenesis involves excessive proliferation and extracellular matrix production by lung fibroblasts (LF) and airway smooth muscle (ASM) cells, leading to airway remodeling (AR) that is poorly managed by the current therapies.  The extracellular signal‑regulated kinases 1 and 2 (ERK1/2) are key mediators of mitogenic signaling downstream of inflammatory cytokines and growth factors, making them attractive therapeutic targets. However, global ERK1/2 inhibition has shown limited clinical efficacy. We previously identified SF-3-030, an ERK1/2 modulator that forms a covalent adduct with a unique cysteine near a substrate docking site and selectively regulates components of the activator protein-1 (AP-1) transcription factor. Here, we report the computational design of SF-3-030 analogs using site identification by ligand competitive saturation (SILCS) and their functional characterization in human LF. Eight of the 17 compounds inhibited platelet-derived growth factor (PDGF)-mediated LF proliferation and cyclin D1 expression. Active compounds differentially regulated PDGF-induction of AP-1 components: two compounds suppressed c-FOS, FRA1, and FOSB whereas others selectively inhibited FRA1. The active compounds did not disrupt ERK-dependent negative feedback observed with an ATP-competitive inhibitor. Transcriptomic analysis revealed downregulation of genes associated with fibroblast proliferation, connective tissue production, inflammatory cytokines, and regulatory pathways. A significant overlap with genes downregulated by BVD-523 supports the functional efficacy of ERK1/2 modulation without complete kinase inhibition. These findings identify a novel class of ERK1/2 modulators with therapeutic potential to effectively mitigate fibrotic airway remodeling in asthma.",
+        "sample_count": 21,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE338268"
+      },
+      {
+        "accession": "GSE354481",
+        "title": "Candidate Biomarkers Associated with Severity in Pediatric Severe Asthma",
+        "summary": "Asthma severity in children with severe asthma (SA) is clinically heterogeneous. In this exploratory, hypothesis-generating study, we therefore aimed to identify candidate genes associated with severity in pediatric severe asthma. Two severe-group samples (B5 and B9) were excluded as transcriptomic outliers, leaving 24 samples (17 mild, 7 severe) for the final analysis. Differentially expressed genes were identified with DEGseq (fold change >= 2 and adjusted P-value <= 0.001) to nominate candidate severity-associated transcripts.",
+        "sample_count": 24,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE354481"
+      },
+      {
+        "accession": "GSE252637",
+        "title": "17q21 variants disturb mucosal host defense in childhood asthma",
+        "summary": "The 17q21 susceptibility locus is the best validated genetic risk factor for childhood-onset asthma. To elucidate biologic targets addressing the increased susceptibility to viral infections associated with the 17q21-mediated clinical phenotype. We discovered that a heterozygous mutation in wheezing children carrying variants for the 17q21 SNP rs72163891 was sufficient to induce genotype- and asthma/wheeze phenotype-dependent increased mucosal expression of the 17q21-encoded gene GSDMB. Increased GSDMB expression was associated with an induction of a type-1 pro-inflammatory, cell-lytic immune- and NK-signature involving key genes of an IFN-type-II-signature (IFNG, IDO1, FASLG), as opposed to a reduction of IFN-type-I and type-III gene expression signatures at mRNA and protein level.",
+        "sample_count": 254,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252637"
+      },
+      {
+        "accession": "GSE350122",
+        "title": "Exploratory serum microRNA and exhaled cytokine profiles in TDI-induced occupational asthma",
+        "summary": "Toluene diisocyanate (TDI) is a major low-molecular-weight cause of occupational asthma (OA), but the molecular features associated with TDI-induced OA remain incompletely characterized. Because circulating microRNAs (miRNAs) and airway inflammatory mediators may provide complementary information on systemic and local responses, this exploratory study assessed serum miRNA profiles together with cytokines measured in exhaled breath condensate (EBC). Subjects with TDI-induced OA confirmed by specific inhalation challenge were compared with patients with non-occupational allergic asthma and healthy donors. Serum miRNAs were assessed by next-generation sequencing in healthy donors and allergic asthma and by a focused qPCR panel in TDI-induced OA and healthy donors. EBC inflammatory mediators and clinical and functional parameters were also evaluated. The study included subjects with TDI-induced OA, patients with allergic asthma, and  healthy donors. FeNO differed among groups and was highest in TDI-induced OA. In the focused qPCR analysis, miR-130a-3p showed a nominal 1.9-fold difference between TDI-induced OA and healthy donors (unadjusted p=0.030), but this association did not remain significant after Benjamini–Hochberg correction (adjusted p=0.99). No miRNA identified by sequencing remained significant after false-discovery-rate correction. Lower concentrations of several cytokines were measured in EBC from subjects with TDI-induced OA compared with healthy donors. These findings should be considered hypothesis-generating. The nominal serum miR-130a-3p signal and the EBC cytokine differences represent separate exploratory observations; the present cross-sectional study does not establish a direct or causal relationship between circulating miRNAs and airway cytokines. Larger, independently validated and longitudinal studies are required to determine whether these molecular patterns are reproducible and clinically informative.",
+        "sample_count": 30,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE350122"
+      },
+      {
+        "accession": "GSE349255",
+        "title": "A cross-week analysis of urinary extracellular vesicles after respiratory tract exposure intervention in a cohort of isocyanate-exposed workers",
+        "summary": "Emerging evidence suggests that urinary extracellular vesicles (EVs) may serve as indicators of systemic health; however, the utility of urinary EVs and their cargo for assessing systemic pathophysiology, especially in the context of occupational exposures, has received limited attention. Here, in a small well-characterized group of factory workers with potential inhalational exposure to methylene diphenyl diisocyanate, we determined the utility of different types of urinary EV cargo to monitor the impact of inhalational exposure. EVs were purified from spot urine samples of the same individual collected before and one week after implementation of an organic vapor cartridge respirator intervention (pre-RESP and post-RESP, respectively). Among EV-associated mRNA, non-coding RNA, and protein cargo, EV-mRNA most effectively captured exposure-related biological changes. Differentially enriched EV-mRNAs between the pre-RESP and the post-RESP groups were significantly associated with pathways involved in asthma and lung inflammation. In the Integrated Human Lung Cell Atlas, the pre-RESP-specific EV-mRNA signature was significantly associated with hypersensitivity pneumonitis and chronic obstructive pulmonary disease among the 20 disease phenotypes represented in the atlas, whereas no such association was observed for the post-RESP signature. These findings demonstrate that urinary EVs can be reliably isolated from field samples of occupationally exposed workers and suggest that EV-mRNA cargo may serve as noninvasive biomarker for monitoring systemic responses to respiratory exposures.",
+        "sample_count": 10,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE349255"
+      },
+      {
+        "accession": "GSE314289",
+        "title": "Viral replication and interferon responses in bronchial epithelia is enhanced by Th17 cells",
+        "summary": "Infections with human rhinoviruses are the most common trigger of asthma exacerbations in children and adults.1 Asthma endotypes range from type-2 (T2) to non-T2.2 While allergic airway inflammation in T2 asthma is well studied, the mechanisms of airway inflammation and signaling in non-T2 endotypes are poorly understood, especially during viral infections. Non-T2 asthma is hypothesized to be in part driven by an IL-17-mediated pathway through Th17 cells causing neutrophilic inflammation.2 Th17 cells arise in response to bacterial and fungal antigens, function in autoimmune and inflammatory conditions, and coordinate neutrophilic inflammation during human rhinovirus infections.3 Co-culture of Th17 cells with bronchial fibroblasts leads to an increase in IL-17 production, as well as IL-6, IL-1β, and IL-23, however, effects on epithelial gene expression were not investigated.4 Increased Th17 cells and related cytokines have been observed in the bronchial mucosa of adults with severe asthma with frequent exacerbations in association with increased epithelial neutrophils.5 Accordingly, airway epithelial-Th17 cell crosstalk may underpin a pathogenic mechanism in non-T2 asthma, particularly in the setting of viral-triggered exacerbations. However, how Th17 cell crosstalk with the airway epithelium alters innate immune and inflammatory responses to rhinovirus infection remains uninvestigated. We hypothesized that Th17 cells in co-culture with human BECs from children with asthma would alter innate immune responses by both Th17 and BECs following rhinovirus infection.",
+        "sample_count": 120,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314289"
+      },
+      {
+        "accession": "GSE338526",
+        "title": "The IL-9R/Arg1 pathway promotes polyamine metabolism in human airway macrophages",
+        "summary": "To understand how CD43-/+ macrophages change their transcriptional signatures in the context of allergic inflammation, we performed bulk RNA sequencing using flow-sorted CD43- and CD43+ human BAL macrophages from healthy control and asthmatic patients. Principal Component Analysis (PCA) indicated the CD43- macrophage samples from asthmatic patients were distinct from the CD43- macrophages of healthy control patients, and both were separated from the CD43+ macrophage populations that clustered together. We also observed a profound transcriptional response unique to the CD43- macrophages during asthma, and only a small fraction of genes was altered in CD43+ macrophages when comparing asthmatic samples to control. Asthmatic samples had broader impact on the upregulated genes compared to healthy control samples (Fig. s5A). The asthmatic group exhibits a strong upregulation of several key immune and inflammatory genes—including chemokines like CCL18, CCL23, CCL24, and CXCL9, as well as MARCKS and C5AR1—paired with the upregulation of transcription factors such as CEBPB, MAF, and MAFB. Conversely, the control cohort displays a distinct signature characterized by the upregulation of a smaller subset of genes, most notably IKBKG and TLR7, highlighting a distinct molecular shift in macrophage activation and signaling between healthy controls and asthmatic states.",
+        "sample_count": 8,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE338526"
+      },
+      {
+        "accession": "GSE328314",
+        "title": "Tonsillar expression quantitative trait loci verify and expand genetic contributors to childhood atopic diseases [RNA-seq]",
+        "summary": "The spectrum of causal variants, mechanisms, and immunologic gene networks that influence pediatric atopic traits are not completely understood. Human genetic variation associated with transcript abundance (eQTLs) can help to advance our understanding, yet prior work has focused on profiling immune cell populations collected from peripheral blood primarily in adult populations, leaving uncharacterized tissue-resident lymphocytes collected from children. Here, we paired genotyping with gene expression profiling across four populations of tonsil-derived immune cell-types – including previously uncharacterized germinal center B cells – collected from 103 children across development (ages 1-18). Using these data, we report cell-type specific gene networks and identify 13,393 eGenes (1,793 eGenes not previously reported in similar datasets) influenced by 27,603 eQTLs (5,199 not previously reported). We link discovered eQTLs to associations identified in pediatric and adult asthma and atopy traits, nominating 78 eGenes like TRAF3, ZBTB10 and JAZF1 in disease relevant cell-types. Our resource is freely available and exemplifies the importance of discovery in native tissues and across human development.",
+        "sample_count": 418,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328314"
+      },
+      {
+        "accession": "GSE328305",
+        "title": "Tonsillar expression quantitative trait loci verify and expand genetic contributors to childhood atopic diseases [genotyping]",
+        "summary": "The spectrum of causal variants, mechanisms, and immunologic gene networks that influence pediatric atopic traits are not completely understood. Human genetic variation associated with transcript abundance (eQTLs) can help to advance our understanding, yet prior work has focused on profiling immune cell populations collected from peripheral blood primarily in adult populations, leaving uncharacterized tissue-resident lymphocytes collected from children. Here, we paired genotyping with gene expression profiling across four populations of tonsil-derived immune cell-types – including previously uncharacterized germinal center B cells – collected from 103 children across development (ages 1-18). Using these data, we report cell-type specific gene networks and identify 13,393 eGenes (1,793 eGenes not previously reported in similar datasets) influenced by 27,603 eQTLs (5,199 not previously reported). We link discovered eQTLs to associations identified in pediatric and adult asthma and atopy traits, nominating 78 eGenes like TRAF3, ZBTB10 and JAZF1 in disease relevant cell-types. Our resource is freely available and exemplifies the importance of discovery in native tissues and across human development.",
+        "sample_count": 105,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328305"
+      }
+    ],
+    "dataset_access_verified": false
+  },
+  {
+    "code": "E11",
+    "status": "metadata_candidates",
+    "query": "gse[ETYP] AND \"Homo sapiens\"[ORGN] AND (\"Diabetes Mellitus, Type 2\"[All Fields] OR \"Type 2 diabetes mellitus\"[All Fields])",
+    "count": 260,
+    "sampled_series": [
+      {
+        "accession": "GSE305976",
+        "title": "Single-cell transcriptome analysis of oral squamous cell carcinoma with type 2 diabetes mellitus",
+        "summary": "Type 2 diabetes mellitus (T2DM) exacerbates the prognosis of oral squamous cell carcinoma (OSCC), increasing recurrence rates and reducing survival rates. To elucidate how T2DM remodels the tumor microenvironment (TME) of OSCC, we performed single-cell RNA sequencing (scRNA-seq) analysis on tumor and normal adjacent  tissues (NAT) from OSCC patients with or without T2DM to characterize the TME composition and cellular interactions at single-cell resolution.",
+        "sample_count": 16,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305976"
+      },
+      {
+        "accession": "GSE314041",
+        "title": "Effect of obesity- and diabetes type II-like milieus on human primary vascular smooth muscle cells (from male donors)",
+        "summary": "RNAsequencing was performed for human primary aortic (HAoSMC) from male donors after exposing them to obesity-associated stress factors.",
+        "sample_count": 14,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314041"
+      },
+      {
+        "accession": "GSE328887",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [ASO]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 40,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328887"
+      },
+      {
+        "accession": "GSE314423",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [endoBID]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 96,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314423"
+      },
+      {
+        "accession": "GSE314422",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [incellSHAPEPool1]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 4,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314422"
+      },
+      {
+        "accession": "GSE314421",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [invitroSHAPEPool1]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 2,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314421"
+      },
+      {
+        "accession": "GSE314420",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [directRNA]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 7,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314420"
+      },
+      {
+        "accession": "GSE314419",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [invitroSHAPEPool1]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 4,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314419"
+      },
+      {
+        "accession": "GSE314391",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [invitroBIDpool2]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 8,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314391"
+      },
+      {
+        "accession": "GSE314389",
+        "title": "RNA  sequence, structure, and cell type specific features drive pseudouridylation by PUS7 [incellBIDPool1]",
+        "summary": "Pseudouridines are abundant mRNA modifications that can impact splicing, translation, and stability to tune gene expression. PUS7 is one of the major mRNA pseudouridine synthases whose dysregulation leads to neurodevelopmental disorders and cancer, underscoring the critical function of PUS7-dependent pseudouridines. Beyond a short and degenerate consensus sequence, the molecular mechanisms underlying PUS7-mediated pseudouridylation remain unknown. A lack of targeted, high-throughput pseudouridine detection methods limits simultaneous interrogation of PUS7 regulatory features across many experimental conditions. We developed novel Nanopore sequencing tools, including Nano-Mod-Amp, to reveal pseudouridine stoichiometry, its RNA structural context, and dependence on PUS7 levels at specific sites across biological conditions. We established that RNA sequence and structural features are important for efficient mRNA modification by PUS7. Perturbing structure through mutations or antisense oligos modulates pseudouridylation levels. Pseudouridines are largely responsive to PUS7 protein levels, demonstrating the regulatory potential of varying PUS7 levels across cellular conditions. Conversely, PUS7 activity is also regulated in a cell-type specific manner, independent of PUS7 expression levels in a manner consistent with regulation by RNA structure and RNA binding proteins.  Together, we uncovered regulatory features guiding PUS7 activity using new Nanopore sequencing tools, enabling site specific modulation of PUS7-dependent pseudouridines. Our framework can be applied to other RNA-modifying enzymes to query the regulation of the epitranscriptome.",
+        "sample_count": 66,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314389"
+      }
+    ],
+    "dataset_access_verified": false
+  },
+  {
+    "code": "I21",
+    "status": "metadata_candidates",
+    "query": "gse[ETYP] AND \"Homo sapiens\"[ORGN] AND (\"Acute myocardial infarction\"[All Fields])",
+    "count": 77,
+    "sampled_series": [
+      {
+        "accession": "GSE317022",
+        "title": "DNA methylation mediates MBSR induced cardioprotection in patients after PCI",
+        "summary": "Background: Mindfulness-Based Stress Reduction (MBSR) improves well-being in patients with acute myocardial infarction (AMI), but its molecular cardioprotective mechanisms remain unclear.",
+        "sample_count": 15,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE317022"
+      },
+      {
+        "accession": "GSE313527",
+        "title": "Plasma Extracellular Vesicle Modulate Immune Cell Transcriptional Responses Following Acute Myocardial Infarction",
+        "summary": "Plasma extracellular vesicles (EVs) increase during acute myocardial infarction (MI), correlate with myocardial injury, and mobilise immune cells from the spleen to the circulation. These cells are transcriptionally activated even before tissue recruitment, yet the mechanisms driving this priming are unclear. We show that plasma EVs isolated at hospital presentation with MI are enriched in miRNA‑320b. Endothelial cells upregulate miRNA‑320b in EVs following inflammatory stimulation. Target gene pathway analysis revealed enrichment in adhesion and cytokine signalling. Endothelial EVs promoted monocyte adhesion and induced IL6 and TNF mRNA expression in macrophages while dampening cytokine secretion. RNA-sequencing of MI patient neutrophils and monocytes confirmed significant enrichment of miRNA‑320b targets. Peripheral blood mononuclear cells treated with MI EVs showed similar gene regulation. These findings suggest that EV‑mediated transfer of miRNA‑320b primes immune cells for adhesion and cytokine signalling. Understanding this axis may enable therapeutic immunomodulation of immune cells to improve repair following MI.",
+        "sample_count": 74,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313527"
+      },
+      {
+        "accession": "GSE290367",
+        "title": "Single-cell multiomic integration identifies widespread, cell-type resolved fetal reactivation in the diseased human heart",
+        "summary": "Background: As the first organ to develop in utero, the human heart undergoes extensive molecular, structural and metabolic remodeling during development and must sustain its function throughout life.  Results: We generate an integrated multiomic atlas of human cardiac cells, combining newly generated and publicly available single-nucleus RNA sequencing datasets from 299 donors and single nucleus ATAC-seq datasets from 106 donors. Developmental and disease-associated processes drive far more extensive molecular remodeling than sex-associated or aging-dependent effects. Across nearly all cardiac cell types, developmental and disease-driven changes exhibit strong overlap at both the transcriptomic and epigenomic levels, revealing widespread reactivation of fetal-associated gene programs beyond cardiomyocytes. Both cardiac development and disease show convergent shifts in intercellular communication, including increased TGFβ signaling. Integration of gene expression and chromatin accessibility data reveals putative cell-type–specific transcriptional factors driving fetal reactivation in major cardiac diseases. Spatial transcriptomics data orthogonally identifies localization of this fetal reactivation signature within spatially distinct niches in ischemic and fibrotic zones of acute myocardial infarction. Finally, we construct a cell-type–resolved enhancer-to-gene linkage map that refines the association of dilated and hypertrophic cardiomyopathy genetic risk loci to downstream target genes.  Conclusions: This study presents a comprehensive multimodal, cell-type–resolved atlas of the human heart, providing a foundation for understanding human cardiac gene regulation across the human lifespan and in cardiac diseases.",
+        "sample_count": 90,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290367"
+      },
+      {
+        "accession": "GSE305516",
+        "title": "ALDH2/eIF3E Interaction Modulates Protein Translation Critical for Cardiomyocyte Ferroptosis in Acute Myocardial Ischemia Injury",
+        "summary": "BACKGROUND: As an iron-dependent form of regulated cell death caused by lipid peroxidation, ferroptosis has been implicated in ischemic injury, but the underlying mechanisms in acute myocardial infarction (AMI) remain poorly defined. Acetaldehyde dehydrogenase 2 (ALDH2) catalyzes detoxification of lipid aldehydes derived from lipid peroxidation and acetaldehydes from alcohol consumption. The Glu504Lys polymorphism of ALDH2 (rs671, ALDH2*2), affecting around 40% of East Asians, is associated with increased risk of MI. This study aims to investigate the role of ALDH2*2 and ferroptosis in AMI. METHODS: A Chinese cohort of 177 acute heart failure patients with ALDH2 wild type and ALDH2*2 was enrolled. The MI mouse model of left anterior descending (LAD) coronary artery ligation was conducted on wild-type, ALDH2*2, and mice with cardiomyocyte-specific knockdown of eukaryotic translation initiation factor 3 subunit E (eIF3E) by adeno-associated virus. The lipid peroxidation products were measured by mass spectrometry-based lipidomics and metabolomics in human plasma, mouse serum samples, mouse heart tissues, and primary cardiac myocytes. RESULTS: Human ALDH2*2 carriers exhibit more severe heart failure post-AMI with features of ferroptosis in plasma through lipidomic analysis, characterized by increased bioactive lipids and decreased antioxidants, such as Coenzyme Q10 (CoQ10) and tetrahydrobiopterin (BH4). Similar features were observed in MI mouse models of ALDH2*2, whereas ferroptosis inhibition by Fer-1 significantly improved heart functions and reversed ferroptosis markers. Importantly, ALDH2*2 significantly decreased ALDH2 protein levels, while ferroptosis-related markers, including Transferrin receptor (TFRC) and Acyl-CoA synthetase long-chain family member 4 (ACSL4), were notably upregulated in the infarct heart tissues. Mechanistically, ALDH2 physically interacts with the eIF3 complex via the eIF3E factor, which prevents the eIF3E-eIF4G1-mRNA assembly. The ALDH2*2 variant causes ALDH2 deficiency, disrupting its interaction with the eIF3 complex through releasing the bound eIF3E to assemble an eIF3E-eIF4G1-mRNA ternary complex, thereby driving selective translation of mRNAs (e.g., TFRC, ACSL4, and UAP1) containing the GAGGACR (R: represents A/G) motif to promote ferroptosis. Consistently, cardiomyocyte-specific eIF3E knockdown restored ALDH2*2 cardiac function by attenuating ferroptosis in MI. CONCLUSIONS: ALDH2*2 aggravates acute heart failure post-MI through promoting the selective translation of mRNAs containing the GAGGACR motif, thereby driving cardiomyocytes ferroptosis. Targeting ferroptosis represents a potential therapeutic option for mitigating MI injury, especially for ALDH2*2 carriers.  Key Words: ALDH2, myocardial infarction, eIF3E, ferroptosis, protein translation",
+        "sample_count": 8,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305516"
+      },
+      {
+        "accession": "GSE283390",
+        "title": "Plasma small extracellular vesicles of ischemic cardiomyopathy aggravate ventricular remodeling post-myocardial infarction through miR-223-3p-mediated dysfunction in regulatory T cells",
+        "summary": "Ischemic cardiomyopathy (ICM), caused by acute myocardial infarction (AMI), is the most common type of chronic heart failure (HF). Treg cells, maintaining peripheral immune tolerance, are dysfunctional in ICM mice. The mechanism of dysfunctional Treg cells in ICM remains unclear. Furthermore, small extracellular vesicles (sEVs) are significant in intracellular communication and tissue homeostasis. This study tends to illustrate whether plasma sEVs of ICM promote the dysfunctional state of Treg cells through miRNA and thus aggravate cardiac remodeling.In ICM patients, the number of Treg cells was increased while Foxp3 mean fluorescence intensity (MFI) was decreased in peripheral blood, indicating a dysfunctional phenotype of Treg cells. miR-223-3p, identified by sequencing using plasma sEVs of ICM patients, was upregulated and negatively correlated with blood Treg cell number. Additionally, the number of cardiac Treg cells of ICM mice was increased while Foxp3 MFI was decreased. Furthermore, plasma sEVs from ICM mice aggravate ventricular remodeling in mice post-AMI. Besides, ICM-sEVs decreased the number of Treg cells while miR-223-3p knockdown increased the number of them and promoted the expression of Foxp3 in vitro.Plasma sEVs of ICM aggravate ventricular remodeling post-AMI through miR-223-3p-mediated Treg cells dysfunction in ICM.",
+        "sample_count": 12,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283390"
+      },
+      {
+        "accession": "GSE291605",
+        "title": "Human Brain Cell-Type-Specific Aging Clocks Based on Single-Nuclei Transcriptomics",
+        "summary": "Aging is the primary risk factor for most neurodegenerative diseases, yet the cell-type-specific progression of brain aging remains poorly understood. Here, human cell-type-specific transcriptomic aging clocks are developed using high-quality single-nucleus RNA sequencing data from post mortem human prefrontal cortex tissue of 31 donors aged 18–94 years, encompassing 73,941 high-quality nuclei. Distinct transcriptomic changes are observed across major cell types, including upregulation of inflammatory response genes in microglia from older samples. Aging clocks trained on each major cell type accurately predict chronological age, capture biologically relevant pathways, and remain robust in independent single-nucleus RNA-sequencing datasets, underscoring their broad applicability. Notably, cell-type-specific age acceleration is identified in individuals with Alzheimer's disease and schizophrenia, suggesting altered aging trajectories in these conditions. These findings demonstrate the feasibility of cell-type-specific transcriptomic clocks to measure biological aging in the human brain and highlight potential mechanisms of selective vulnerability in neurodegenerative diseases.",
+        "sample_count": 31,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291605"
+      },
+      {
+        "accession": "GSE304470",
+        "title": "Gene Expression of mobPBSC After FVA3-Ang1 Priming",
+        "summary": "The FVA3-Ang1 priming strategy was evaluated with a dual focus—safety assessment via modifications in cell characteristics and enhancement of therapeutic efficacy through augmented angiogenic potential. Gene expression patterns were analyzed by total RNA sequencing of mobPBSCs collected from patients diagnosed with acute myocardial infarction.",
+        "sample_count": 9,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE304470"
+      },
+      {
+        "accession": "GSE279975",
+        "title": "Clinical utility and biological function of Transfer RNA-derived small RNAs in Patients with Acute Coronary Syndrome [RNA-seq]",
+        "summary": "Acute coronary syndrome (ACS) is one of the leading causes of death worldwide. Aberrant expression of Transfer RNA-derived small RNAs  (tsRNA)  contributed to various human disease. However, the clincal utility and biological function of tsRNA in ACS are largely unknown. High throughput sequencing revealed a landscape of novel sncRNAs in the human PBMCs. tsRNAs represented a characteristic expression pattern in responding to acute coronary syndrome;  tRF-Gly-GCC-06 and tRF-Lys-CTT-02 were significantly up-regulated in patients with unstable angina(UA) and acute myocardial infarction(AMI). Both of the two tRFs demonstrated reasonable diagnostic accuracy for ACS detection. tRF-Gly-GCC-06 and tRF-Lys-CTT-02 upregulation were independent predictors of an increased risk of ACS. Both of the two tRFs expression levels show a significantly positive correlation with Gensini score.Our study identified novel tsRNA alterations  associated with ACS and provided potential clinical  biomarkers and therapeutic targets.",
+        "sample_count": 8,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279975"
+      },
+      {
+        "accession": "GSE279974",
+        "title": "Clinical utility and biological function of Transfer RNA-derived small RNAs in Patients with Acute Coronary Syndrome [ncRNA-seq]",
+        "summary": "Acute coronary syndrome (ACS) is one of the leading causes of death worldwide. Aberrant expression of Transfer RNA-derived small RNAs  (tsRNA)  contributed to various human disease. However, the clincal utility and biological function of tsRNA in ACS are largely unknown. High throughput sequencing revealed a landscape of novel sncRNAs in the human PBMCs. tsRNAs represented a characteristic expression pattern in responding to acute coronary syndrome;  tRF-Gly-GCC-06 and tRF-Lys-CTT-02 were significantly up-regulated in patients with unstable angina(UA) and acute myocardial infarction(AMI). Both of the two tRFs demonstrated reasonable diagnostic accuracy for ACS detection. tRF-Gly-GCC-06 and tRF-Lys-CTT-02 upregulation were independent predictors of an increased risk of ACS. Both of the two tRFs expression levels show a significantly positive correlation with Gensini score.Our study identified novel tsRNA alterations  associated with ACS and provided potential clinical  biomarkers and therapeutic targets.",
+        "sample_count": 36,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279974"
+      },
+      {
+        "accession": "GSE200572",
+        "title": "Expression data from plasma of early-onset acute myocardial infarction patients and health control",
+        "summary": "CircRNAs are a new class of noncoding RNA and play regulatory roles in a variety of human diseases. However, the clinical significance of circRNAs in early-onset acute myocardial infarction (AMI) remains unknown. Therefore, we sought to explore the expression profile of circRNAs in early-onset AMI. Microarray was used to screen differentially expressed circRNAs between early-onset AMI patients and matched healthy controls.",
+        "sample_count": 10,
+        "pubmed_ids": [],
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200572"
+      }
+    ],
+    "dataset_access_verified": false
+  }
+]

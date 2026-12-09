@@ -1,0 +1,2887 @@
+[
+  {
+    "code": "C34",
+    "question": "gwas_eas",
+    "query_sha256": "637de3bad97172c25349e8483dbd472dc4f0d52e27a6d571bdea208e5916bd16",
+    "unique_papers": 19,
+    "papers": [
+      {
+        "identifiers": [
+          "doi:10.1038/ng.3892",
+          "pmid:28604730"
+        ],
+        "records": [
+          {
+            "pmid": "28604730",
+            "doi": "10.1038/ng.3892",
+            "title": "Large-scale association analysis identifies new lung cancer susceptibility loci and heterogeneity in genetic susceptibility across histological subtypes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": false,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": true,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/28604730/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41698-019-0086-1",
+          "pmid:31069257"
+        ],
+        "records": [
+          {
+            "pmid": "31069257",
+            "doi": "10.1038/s41698-019-0086-1",
+            "title": "Precision oncology of lung cancer: genetic and genomic differences in Chinese population.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/31069257/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/s2213-2600(19)30144-4",
+          "pmid:31326317"
+        ],
+        "records": [
+          {
+            "pmid": "31326317",
+            "doi": "10.1016/S2213-2600(19)30144-4",
+            "title": "Identification of risk loci and a polygenic risk score for lung cancer: a large-scale prospective cohort study in Chinese populations.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "METHODS",
+              "FINDINGS",
+              "INTERPRETATION",
+              "FUNDING"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/31326317/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41588-020-0640-3",
+          "pmid:32514122"
+        ],
+        "records": [
+          {
+            "pmid": "32514122",
+            "doi": "10.1038/s41588-020-0640-3",
+            "title": "Large-scale genome-wide association study in a Japanese population identifies novel susceptibility loci across different diseases.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/32514122/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1186/s13148-020-00907-4",
+          "pmid:32762727"
+        ],
+        "records": [
+          {
+            "pmid": "32762727",
+            "doi": "10.1186/s13148-020-00907-4",
+            "title": "Genome-wide methylation patterns predict clinical benefit of immunotherapy in lung cancer.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": false,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": true,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/32762727/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/j.semarthrit.2021.03.015",
+          "pmid:33932788"
+        ],
+        "records": [
+          {
+            "pmid": "33932788",
+            "doi": "10.1016/j.semarthrit.2021.03.015",
+            "title": "Rheumatoid arthritis and risk of lung cancer: Meta-analysis and Mendelian randomization study.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": false,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": true,
+            "structured_section_labels": [
+              "OBJECTIVE",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSION"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/33932788/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/j.ccell.2022.08.013",
+          "pmid:36113475"
+        ],
+        "records": [
+          {
+            "pmid": "36113475",
+            "doi": "10.1016/j.ccell.2022.08.013",
+            "title": "Analyses of rare predisposing variants of lung cancer in 6,004 whole genomes in Chinese.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": false,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/36113475/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1158/0008-5472.can-22-3184",
+          "pmid:36939399"
+        ],
+        "records": [
+          {
+            "pmid": "36939399",
+            "doi": "10.1158/0008-5472.CAN-22-3184",
+            "title": "Genome-Wide Splicing Quantitative Expression Locus Analysis Identifies Causal Risk Variants for Non-Small Cell Lung Cancer.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "UNLABELLED",
+              "SIGNIFICANCE"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/36939399/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41467-023-38196-z",
+          "pmid:37236969"
+        ],
+        "records": [
+          {
+            "pmid": "37236969",
+            "doi": "10.1038/s41467-023-38196-z",
+            "title": "Genome-wide association study of lung adenocarcinoma in East Asia and comparison with a European population.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": true,
+              "eqtl": true,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37236969/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41467-023-39136-7",
+          "pmid:37340002"
+        ],
+        "records": [
+          {
+            "pmid": "37340002",
+            "doi": "10.1038/s41467-023-39136-7",
+            "title": "Pan-cancer and cross-population genome-wide association studies dissect shared genetic backgrounds underlying carcinogenesis.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37340002/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41588-023-01563-z",
+          "pmid:37985822"
+        ],
+        "records": [
+          {
+            "pmid": "37985822",
+            "doi": "10.1038/s41588-023-01563-z",
+            "title": "Multi-ancestry genome-wide association study of cannabis use disorder yields insight into disease biology and public health implications.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37985822/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1101/2024.06.26.24309127",
+          "pmid:38978671"
+        ],
+        "records": [
+          {
+            "pmid": "38978671",
+            "doi": "10.1101/2024.06.26.24309127",
+            "title": "Stratifying Lung Adenocarcinoma Risk with Multi-ancestry Polygenic Risk Scores in East Asian Never-Smokers.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": true
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/38978671/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41467-024-51824-6",
+          "pmid:39261450"
+        ],
+        "records": [
+          {
+            "pmid": "39261450",
+            "doi": "10.1038/s41467-024-51824-6",
+            "title": "An observational and genetic investigation into the association between psoriasis and risk of malignancy.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": true,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39261450/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41467-024-52356-9",
+          "pmid:39266564"
+        ],
+        "records": [
+          {
+            "pmid": "39266564",
+            "doi": "10.1038/s41467-024-52356-9",
+            "title": "Context-aware single-cell multiomics approach identifies cell-type-specific lung cancer susceptibility genes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": true,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": true,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39266564/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41467-024-52129-4",
+          "pmid:39366959"
+        ],
+        "records": [
+          {
+            "pmid": "39366959",
+            "doi": "10.1038/s41467-024-52129-4",
+            "title": "Multi-ancestry GWAS meta-analyses of lung cancer reveal susceptibility loci and elucidate smoking-independent genetic risk.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": true
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39366959/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1001/jamanetworkopen.2024.57079",
+          "pmid:39878978"
+        ],
+        "records": [
+          {
+            "pmid": "39878978",
+            "doi": "10.1001/jamanetworkopen.2024.57079",
+            "title": "Sensitivity to Environmental Stress and Adversity and Lung Cancer.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "IMPORTANCE",
+              "OBJECTIVE",
+              "DESIGN, SETTING, AND PARTICIPANTS",
+              "EXPOSURES",
+              "MAIN OUTCOMES AND MEASURES",
+              "RESULTS",
+              "CONCLUSIONS AND RELEVANCE"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39878978/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41388-025-03338-8",
+          "pmid:40205015"
+        ],
+        "records": [
+          {
+            "pmid": "40205015",
+            "doi": "10.1038/s41388-025-03338-8",
+            "title": "Transcriptome-wide association study of alternative polyadenylation identifies susceptibility genes in non-small cell lung cancer.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": true,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": true,
+              "tissue": true,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/40205015/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1093/hmg/ddaf059",
+          "pmid:40341939"
+        ],
+        "records": [
+          {
+            "pmid": "40341939",
+            "doi": "10.1093/hmg/ddaf059",
+            "title": "Genome-wide association study for lung cancer in 6531 African Americans reveals new susceptibility loci.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/40341939/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1097/js9.0000000000002448",
+          "pmid:40676822"
+        ],
+        "records": [
+          {
+            "pmid": "40676822",
+            "doi": "10.1097/JS9.0000000000002448",
+            "title": "Bidirectional mendelian randomization and single-cell sequencing reveal T cell-mediated causal links between COPD and lung adenocarcinoma.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": false,
+              "european": false,
+              "single_cell": true,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/40676822/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      }
+    ],
+    "review_status": "manual_review_required",
+    "overlapping_prior_study": null,
+    "validated_novelty": false,
+    "searches": {
+      "focused": {
+        "status": "ok",
+        "query": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+        "total": 175,
+        "retrieved_ids": [
+          "32514122",
+          "31326317",
+          "38978671",
+          "37340002",
+          "37236969",
+          "40205015",
+          "31069257",
+          "33932788",
+          "37985822",
+          "39878978"
+        ],
+        "truncated": true
+      },
+      "broad": {
+        "status": "ok",
+        "query": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))",
+        "total": 12332,
+        "retrieved_ids": [
+          "39366959",
+          "32762727",
+          "36113475",
+          "28604730",
+          "39266564",
+          "40676822",
+          "36939399",
+          "39261450",
+          "40341939",
+          "31326317"
+        ],
+        "truncated": true
+      }
+    },
+    "retrieved_at": "2026-12-09T11:59:08.852784+00:00",
+    "retrieval_complete": false,
+    "sampled_papers": 19,
+    "potential_overlap_papers": 8
+  },
+  {
+    "code": "E11",
+    "question": "gwas_eas",
+    "query_sha256": "f178a92f74a4afded99d6f614708bdd064c1977c558cdb0d135fee401326d376",
+    "unique_papers": 15,
+    "papers": [
+      {
+        "identifiers": [
+          "doi:10.1038/nature11450",
+          "pmid:23023125"
+        ],
+        "records": [
+          {
+            "pmid": "23023125",
+            "doi": "10.1038/nature11450",
+            "title": "A metagenome-wide association study of gut microbiota in type 2 diabetes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": false,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/23023125/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.2337/db12-1077",
+          "pmid:23300278"
+        ],
+        "records": [
+          {
+            "pmid": "23300278",
+            "doi": "10.2337/db12-1077",
+            "title": "Genome-wide association study identifies a novel locus contributing to type 2 diabetes susceptibility in Sikhs of Punjabi origin from India.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/23300278/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1093/hmg/ddt399",
+          "pmid:23945395"
+        ],
+        "records": [
+          {
+            "pmid": "23945395",
+            "doi": "10.1093/hmg/ddt399",
+            "title": "Genome-wide association study identifies three novel loci for type 2 diabetes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/23945395/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1111/1753-0407.12323",
+          "pmid:26119161"
+        ],
+        "records": [
+          {
+            "pmid": "26119161",
+            "doi": "10.1111/1753-0407.12323",
+            "title": "Genetic markers of type 2 diabetes: Progress in genome-wide association studies and clinical application for risk prediction.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/26119161/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/ncomms10531",
+          "pmid:26818947"
+        ],
+        "records": [
+          {
+            "pmid": "26818947",
+            "doi": "10.1038/ncomms10531",
+            "title": "Genome-wide association studies in the Japanese population identify seven novel loci for type 2 diabetes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/26818947/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.3390/ijerph13060574",
+          "pmid:27294943"
+        ],
+        "records": [
+          {
+            "pmid": "27294943",
+            "doi": "10.3390/ijerph13060574",
+            "title": "Association between IGF2BP2 Polymorphisms and Type 2 Diabetes Mellitus: A Case-Control Study and Meta-Analysis.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "MATERIALS AND METHODS",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/27294943/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41598-017-12873-8",
+          "pmid:28970525"
+        ],
+        "records": [
+          {
+            "pmid": "28970525",
+            "doi": "10.1038/s41598-017-12873-8",
+            "title": "A pathway analysis of genome-wide association study highlights novel type 2 diabetes risk pathways.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/28970525/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.2337/db17-0914",
+          "pmid:29703844"
+        ],
+        "records": [
+          {
+            "pmid": "29703844",
+            "doi": "10.2337/db17-0914",
+            "title": "A Genome-Wide Association Study of Diabetic Kidney Disease in Subjects With Type 2 Diabetes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/29703844/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1007/s00125-019-4880-7",
+          "pmid:31049640"
+        ],
+        "records": [
+          {
+            "pmid": "31049640",
+            "doi": "10.1007/s00125-019-4880-7",
+            "title": "Genome-wide association study of type 2 diabetes in Africa.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "AIMS/HYPOTHESIS",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSIONS/INTERPRETATION"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/31049640/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41586-020-2263-3",
+          "pmid:32499647"
+        ],
+        "records": [
+          {
+            "pmid": "32499647",
+            "doi": "10.1038/s41586-020-2263-3",
+            "title": "Identification of type 2 diabetes loci in 433,540 East Asian individuals.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/32499647/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1093/hmg/ddad093",
+          "pmid:37364045"
+        ],
+        "records": [
+          {
+            "pmid": "37364045",
+            "doi": "10.1093/hmg/ddad093",
+            "title": "Stratified genome-wide association analysis of type 2 diabetes reveals subgroups with genetic and environmental heterogeneity.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37364045/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.7554/elife.86514",
+          "pmid:37461309"
+        ],
+        "records": [
+          {
+            "pmid": "37461309",
+            "doi": "10.7554/eLife.86514",
+            "title": "Genetic insights into ossification of the posterior longitudinal ligament of the spine.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": true,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37461309/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/j.eclinm.2023.102236",
+          "pmid:37767193"
+        ],
+        "records": [
+          {
+            "pmid": "37767193",
+            "doi": "10.1016/j.eclinm.2023.102236",
+            "title": "Social isolation, loneliness, and incident type 2 diabetes mellitus: results from two large prospective cohorts in Europe and East Asia and Mendelian randomization.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "METHODS",
+              "FINDINGS",
+              "INTERPRETATION",
+              "FUNDING"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37767193/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.3389/fendo.2023.1308561",
+          "pmid:38234424"
+        ],
+        "records": [
+          {
+            "pmid": "38234424",
+            "doi": "10.3389/fendo.2023.1308561",
+            "title": "Inverse association between type 2 diabetes and hepatocellular carcinoma in East Asian populations.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": true,
+            "structured_section_labels": [
+              "AIMS",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSION"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/38234424/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41591-024-02865-3",
+          "pmid:38443691"
+        ],
+        "records": [
+          {
+            "pmid": "38443691",
+            "doi": "10.1038/s41591-024-02865-3",
+            "title": "Multi-ancestry polygenic mechanisms of type 2 diabetes.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": true,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/38443691/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      }
+    ],
+    "review_status": "manual_review_required",
+    "overlapping_prior_study": null,
+    "validated_novelty": false,
+    "searches": {
+      "focused": {
+        "status": "ok",
+        "query": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+        "total": 500,
+        "retrieved_ids": [
+          "37767193",
+          "38443691",
+          "23023125",
+          "38234424",
+          "27294943",
+          "26818947",
+          "32499647",
+          "23945395",
+          "23300278",
+          "37461309"
+        ],
+        "truncated": true
+      },
+      "broad": {
+        "status": "ok",
+        "query": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))",
+        "total": 18858,
+        "retrieved_ids": [
+          "38443691",
+          "31049640",
+          "38234424",
+          "28970525",
+          "27294943",
+          "37364045",
+          "26818947",
+          "29703844",
+          "32499647",
+          "26119161"
+        ],
+        "truncated": true
+      }
+    },
+    "retrieved_at": "2026-12-09T11:59:11.899005+00:00",
+    "retrieval_complete": false,
+    "sampled_papers": 15,
+    "potential_overlap_papers": 8
+  },
+  {
+    "code": "G20",
+    "question": "gwas_eas",
+    "query_sha256": "d6c7d2fed4f62c4074d0f70790aeb2a1484549f91384fa9d038b47dcc7fddd9c",
+    "unique_papers": 20,
+    "papers": [
+      {
+        "identifiers": [
+          "doi:10.1038/ng.3043",
+          "pmid:25064009"
+        ],
+        "records": [
+          {
+            "pmid": "25064009",
+            "doi": "10.1038/ng.3043",
+            "title": "Large-scale meta-analysis of genome-wide association data identifies six new risk loci for Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/25064009/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1007/s10286-014-0267-5",
+          "pmid:25687905"
+        ],
+        "records": [
+          {
+            "pmid": "25687905",
+            "doi": "10.1007/s10286-014-0267-5",
+            "title": "Multiple system atrophy: the application of genetics in understanding etiology.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": true
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/25687905/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1002/mds.27802",
+          "pmid:31412427"
+        ],
+        "records": [
+          {
+            "pmid": "31412427",
+            "doi": "10.1002/mds.27802",
+            "title": "Update of the MDS research criteria for prodromal Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/31412427/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/s1474-4422(19)30287-x",
+          "pmid:31521533"
+        ],
+        "records": [
+          {
+            "pmid": "31521533",
+            "doi": "10.1016/S1474-4422(19)30287-X",
+            "title": "The genetic architecture of Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": true,
+              "single_cell": true,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/31521533/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/s1474-4422(19)30320-5",
+          "pmid:31701892"
+        ],
+        "records": [
+          {
+            "pmid": "31701892",
+            "doi": "10.1016/S1474-4422(19)30320-5",
+            "title": "Identification of novel risk loci, causal insights, and heritable risk for Parkinson's disease: a meta-analysis of genome-wide association studies.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": true,
+              "single_cell": true,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": true,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "METHODS",
+              "FINDINGS",
+              "INTERPRETATION",
+              "FUNDING"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/31701892/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1002/mds.29069",
+          "pmid:35616254"
+        ],
+        "records": [
+          {
+            "pmid": "35616254",
+            "doi": "10.1002/mds.29069",
+            "title": "Genetic Determinants of Survival in Parkinson's Disease in the Asian Population.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": true,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "OBJECTIVE",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/35616254/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1126/science.abk0637",
+          "pmid:35981040"
+        ],
+        "records": [
+          {
+            "pmid": "35981040",
+            "doi": "10.1126/science.abk0637",
+            "title": "GPNMB confers risk for Parkinson's disease through interaction with α-synuclein.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": true,
+              "eqtl": true,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": true,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/35981040/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/j.celrep.2022.111852",
+          "pmid:36543134"
+        ],
+        "records": [
+          {
+            "pmid": "36543134",
+            "doi": "10.1016/j.celrep.2022.111852",
+            "title": "MED13 and glycolysis are conserved modifiers of α-synuclein-associated neurodegeneration.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/36543134/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1016/j.bbrc.2022.12.082",
+          "pmid:36621149"
+        ],
+        "records": [
+          {
+            "pmid": "36621149",
+            "doi": "10.1016/j.bbrc.2022.12.082",
+            "title": "Extracellular transportation of α-synuclein by HLA class II molecules.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/36621149/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41531-023-00456-6",
+          "pmid:36759515"
+        ],
+        "records": [
+          {
+            "pmid": "36759515",
+            "doi": "10.1038/s41531-023-00456-6",
+            "title": "Genome-wide association study using whole-genome sequencing identifies risk loci for Parkinson's disease in Chinese population.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/36759515/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1002/mds.29372",
+          "pmid:37061877"
+        ],
+        "records": [
+          {
+            "pmid": "37061877",
+            "doi": "10.1002/mds.29372",
+            "title": "Lack of Association between TWNK Rare Variants and Parkinson's Disease in a Chinese Cohort.",
+            "abstract_available": false,
+            "method_term_cues": {
+              "gwas": false,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37061877/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41531-023-00580-3",
+          "pmid:37805635"
+        ],
+        "records": [
+          {
+            "pmid": "37805635",
+            "doi": "10.1038/s41531-023-00580-3",
+            "title": "Ethnicity- and sex-specific genome wide association study on Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": true,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37805635/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41588-023-01584-8",
+          "pmid:38155330"
+        ],
+        "records": [
+          {
+            "pmid": "38155330",
+            "doi": "10.1038/s41588-023-01584-8",
+            "title": "Multi-ancestry genome-wide association meta-analysis of Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/38155330/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1093/gerona/glae155",
+          "pmid:38875006"
+        ],
+        "records": [
+          {
+            "pmid": "38875006",
+            "doi": "10.1093/gerona/glae155",
+            "title": "GWAS Identifies DPP6 as Risk Gene of Cognitive Decline in Parkinson's Disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": true,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/38875006/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1002/mds.29960",
+          "pmid:39132902"
+        ],
+        "records": [
+          {
+            "pmid": "39132902",
+            "doi": "10.1002/mds.29960",
+            "title": "Dopamine Pathway and Parkinson's Risk Variants Are Associated with Levodopa-Induced Dyskinesia.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": true,
+            "structured_section_labels": [
+              "BACKGROUND",
+              "OBJECTIVES",
+              "METHODS",
+              "RESULTS",
+              "CONCLUSIONS"
+            ],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39132902/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.3389/fncel.2024.1437144",
+          "pmid:39301216"
+        ],
+        "records": [
+          {
+            "pmid": "39301216",
+            "doi": "10.3389/fncel.2024.1437144",
+            "title": "Synaptic Vesicle Glycoprotein 2C: a role in Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": true,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39301216/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.3390/ijms252212379",
+          "pmid:39596444"
+        ],
+        "records": [
+          {
+            "pmid": "39596444",
+            "doi": "10.3390/ijms252212379",
+            "title": "Parkinson's Disease: Biomarkers for Diagnosis and Disease Progression.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": true,
+              "prognosis": true,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39596444/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1101/2024.12.13.24318996",
+          "pmid:39711693"
+        ],
+        "records": [
+          {
+            "pmid": "39711693",
+            "doi": "10.1101/2024.12.13.24318996",
+            "title": "Prioritizing Parkinson's disease risk genes in genome-wide association loci.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39711693/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1038/s41598-024-82470-z",
+          "pmid:39730760"
+        ],
+        "records": [
+          {
+            "pmid": "39730760",
+            "doi": "10.1038/s41598-024-82470-z",
+            "title": "Multi-omics analysis reveals the genetic aging landscape of Parkinson's disease.",
+            "abstract_available": true,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": true,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": true,
+              "east_asian": false,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "broader_context_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/39730760/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      },
+      {
+        "identifiers": [
+          "doi:10.1002/mds.30291",
+          "pmid:40605529"
+        ],
+        "records": [
+          {
+            "pmid": "40605529",
+            "doi": "10.1002/mds.30291",
+            "title": "Validation of Genome-Wide Association Study (GWAS)-Identified Risk Loci for Parkinson's Disease in the Chinese Population.",
+            "abstract_available": false,
+            "method_term_cues": {
+              "gwas": true,
+              "mr": false,
+              "pqtl": false,
+              "coloc": false,
+              "eqtl": false,
+              "east_asian": true,
+              "european": false,
+              "single_cell": false,
+              "spatial": false,
+              "olink": false,
+              "proteomics": false,
+              "metabolomics": false,
+              "biomarker": false,
+              "prognosis": false,
+              "tissue": false,
+              "drug": false,
+              "validation": false
+            },
+            "priority": "potential_overlap_review",
+            "limitations_cue_present": false,
+            "structured_section_labels": [],
+            "overlap_decision": null,
+            "novelty_validated": false,
+            "source": "https://pubmed.ncbi.nlm.nih.gov/40605529/"
+          }
+        ],
+        "review_fields": {
+          "phenotype": null,
+          "population": null,
+          "exposure": null,
+          "outcome": null,
+          "method": null,
+          "cohort": null,
+          "limitations": null,
+          "overlap_decision": null
+        }
+      }
+    ],
+    "review_status": "manual_review_required",
+    "overlapping_prior_study": null,
+    "validated_novelty": false,
+    "searches": {
+      "focused": {
+        "status": "ok",
+        "query": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+        "total": 170,
+        "retrieved_ids": [
+          "38155330",
+          "36759515",
+          "39711693",
+          "25687905",
+          "35616254",
+          "37061877",
+          "38875006",
+          "37805635",
+          "39301216",
+          "40605529"
+        ],
+        "truncated": true
+      },
+      "broad": {
+        "status": "ok",
+        "query": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))",
+        "total": 4940,
+        "retrieved_ids": [
+          "31521533",
+          "31701892",
+          "39596444",
+          "35981040",
+          "31412427",
+          "39132902",
+          "25064009",
+          "36621149",
+          "36543134",
+          "39730760"
+        ],
+        "truncated": true
+      }
+    },
+    "retrieved_at": "2026-12-09T11:59:14.885899+00:00",
+    "retrieval_complete": false,
+    "sampled_papers": 20,
+    "potential_overlap_papers": 9
+  }
+]

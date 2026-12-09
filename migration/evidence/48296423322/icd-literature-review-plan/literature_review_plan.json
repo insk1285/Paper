@@ -1,0 +1,2018 @@
+[
+  {
+    "code": "C34",
+    "question": "gwas_eas",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "637de3bad97172c25349e8483dbd472dc4f0d52e27a6d571bdea208e5916bd16",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "pqtl_mr",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "7fec7aa5522129862685559c7b4ac859723ba31b195d6ecc51024b31f029549c",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "mr_coloc",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "f1c344b28ebefe79415311cbb4669f2c739eb8813edf1544f9e042c08c62fe09",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "eqtl_tissue",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "1d958eda5c6e5546b7058430d28c3352c55bb37b3ab23a9271b06f5d830f8d92",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "gwas_single_cell",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "91326b91b7b0da62c87c77deb86061e7834d85d556173300a04b533d35b487ab",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "single_cell_spatial",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "ae5ac3526ec26c4cf247e3f86ff3c24b269de665300d18db5da4ac5d889aa7cc",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "olink_biomarker",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "c7330ef74ccfc2d56087ded867c475affeafff77af6161417a1307f067afd253",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "proteomics_metabolomics",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "8acb274e67b3132869a9443c6948423d7185fd28877e367de026368a4ee88422",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "gwas_eur_eas",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "d3518d0c82cd546c1f5cc0bc99ce45486b85b0b3e4b92a8bb9e9bb77830777aa",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "omics_independent_validation",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "2053d6ca30f4f533c03aa103e138f03858983c0b42c470a4279fb1cc90e4459b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "biomarker_prognosis",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "fa83700062d2517c19f51b0e51d6c792005a7f5e34cfcf1dea87b7604b6d4e1f",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "C34",
+    "question": "drug_target_mr",
+    "label": "Malignant neoplasm of bronchus and lung",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Lung Neoplasms\"[MeSH Terms] OR \"lung cancer\"[tiab] OR \"lung carcinoma\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "111a1a3a259c50544c99c25ee23d42fd42707d29de44106a7b2eca9ae349685d",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "gwas_eas",
+    "label": "Type 2 diabetes mellitus",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "f178a92f74a4afded99d6f614708bdd064c1977c558cdb0d135fee401326d376",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "pqtl_mr",
+    "label": "Type 2 diabetes mellitus",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "3fe857435caa0f55cb75cc95029b4854474bd81f16a36ca6b99f1f9fda6bbec0",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "mr_coloc",
+    "label": "Type 2 diabetes mellitus",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "1f20cde23db72b735fc818d6d18658177374c5499b8b125eb92566fc4f62f8a3",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "eqtl_tissue",
+    "label": "Type 2 diabetes mellitus",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "7709d85ea44c5252f7501dfd762ad235fd34ce597ba1e5af9794a72e852074f5",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "gwas_single_cell",
+    "label": "Type 2 diabetes mellitus",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "ece9e655117095bda01871390b3c03bbb3f23dc74216d71f12a4aa7b03d7e108",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "single_cell_spatial",
+    "label": "Type 2 diabetes mellitus",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "555acff5f0f3c42145dce278adfdb411e17827fbd83f7cf28ed53279e02f0c4f",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "olink_biomarker",
+    "label": "Type 2 diabetes mellitus",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "fbc18cbbf54b3bdacedbbaf4693638f65dcd41640548d294264f5f241ecb49fe",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "proteomics_metabolomics",
+    "label": "Type 2 diabetes mellitus",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "1df8bf548725efcc7c89c6306d6b718d3541abfc7364dd20abb2c8c24196ba90",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "gwas_eur_eas",
+    "label": "Type 2 diabetes mellitus",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "878ec1f28fd6057350c4aff091d808f0c977bf3afb649eda0cbdb5a56ebec774",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "omics_independent_validation",
+    "label": "Type 2 diabetes mellitus",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "29124e3e7582a18ca779565e2dbd324af02698ca9cb521b1fb45106de6699bcf",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "biomarker_prognosis",
+    "label": "Type 2 diabetes mellitus",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "7c3aabdb2085f783237fddd9ab0710b253a663286f00ea758931afc194d5ef97",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "E11",
+    "question": "drug_target_mr",
+    "label": "Type 2 diabetes mellitus",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms] OR \"type 2 diabetes\"[tiab] OR \"type II diabetes\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "56da0aab57a85fe77dad367c555935a030d06db931cdc26d6bfbb43598106aa2",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "gwas_eas",
+    "label": "Parkinson disease",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "d6c7d2fed4f62c4074d0f70790aeb2a1484549f91384fa9d038b47dcc7fddd9c",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "pqtl_mr",
+    "label": "Parkinson disease",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "a9532872ca0dd4d003e46c26e4231809214ed803dfbf485133bfde0176425238",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "mr_coloc",
+    "label": "Parkinson disease",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "64f36897570eee96474c0aa5649f862f0814e46e6e8bc468f7be470e638dcc43",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "eqtl_tissue",
+    "label": "Parkinson disease",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "9dee6c94b18fcc66a2d0ab7a8643fdbb617e464bb4babbc01c86b95771781544",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "gwas_single_cell",
+    "label": "Parkinson disease",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "df4a22c272d4d261adcb1c6f8cb1db2ce96b0d00fbc5cdc3213cc5b60bf78da4",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "single_cell_spatial",
+    "label": "Parkinson disease",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "bb4be075e212fa5a83354b9e3e0676398ba680996d87dc70a1435d34d81d5aeb",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "olink_biomarker",
+    "label": "Parkinson disease",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "7617f4ab07cf177ff7e5a2fe9df68783a89b8f9cbaa50d89079591e641429364",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "proteomics_metabolomics",
+    "label": "Parkinson disease",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "a12c7c2b36a4fff7edf174cb693f3538934f842e3538d27ce4a818fb3b8d666e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "gwas_eur_eas",
+    "label": "Parkinson disease",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "9741bfbc093db1a95d3ba84a6849f5999a0b7996c973dcbb4d6000c10c51f6ec",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "omics_independent_validation",
+    "label": "Parkinson disease",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "d5e24fa627818c61c77e9ea0b3627c1869ede7c67cad76bcb0119a692b1e7d66",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "biomarker_prognosis",
+    "label": "Parkinson disease",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "04485f63d50d22308b47481a50680b1e90d69b6e96cfd14b4fbbc863a16686db",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G20",
+    "question": "drug_target_mr",
+    "label": "Parkinson disease",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Parkinson Disease\"[MeSH Terms] OR \"Parkinson disease\"[tiab] OR \"Parkinson s disease\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "c434ef3e08938b974b912fc61cdd753aa0a97680572d868ed1ca59a333613950",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "gwas_eas",
+    "label": "Alzheimer disease",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "f945e9890da5df1e8b513175e01303a3c6c844c32ce8042720da4211d22e26ad",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "pqtl_mr",
+    "label": "Alzheimer disease",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "89f432a70456969ab9721ae393b8812522fd1f3bc4660ba8418057bb13f19184",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "mr_coloc",
+    "label": "Alzheimer disease",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "7b4feb1b5ba1e1c32e871160b09f0713433dd3bda665b198bc599901c0f0bfa5",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "eqtl_tissue",
+    "label": "Alzheimer disease",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "ef83ba663b9ab645e0c18a8db5897d1a8ccc3c7388bf163185bfefa74d61b05b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "gwas_single_cell",
+    "label": "Alzheimer disease",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "ab4e9f32761d1f143b1ff167999e6e288a90c0279fe4161319070391817cf3ed",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "single_cell_spatial",
+    "label": "Alzheimer disease",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "148efc4f3a3a2d31ac1b0f6beebed46cfb98c3472fcf2abbf01607ff5a6e41ef",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "olink_biomarker",
+    "label": "Alzheimer disease",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "83072e53c13dbbaf6931be57fc28bc8d20d02af3ef694095b363c0af9ce1393c",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "proteomics_metabolomics",
+    "label": "Alzheimer disease",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "230d9aa825beb42906945b90d41eb721baa8825879a376dba11901b56bd7cda1",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "gwas_eur_eas",
+    "label": "Alzheimer disease",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "ec59a05e715c148a8ebb1a00156ae034f12c87dcef9e39fa78b6798368054c86",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "omics_independent_validation",
+    "label": "Alzheimer disease",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "75199a3d219ab6e9ff3d226e21116500c92a95fb95d587dc1711f077063d969f",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "biomarker_prognosis",
+    "label": "Alzheimer disease",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "d8c1b68a104e199b8b084ca1a58b470907270907021e3e8d35518d648afbcb08",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "G30",
+    "question": "drug_target_mr",
+    "label": "Alzheimer disease",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Alzheimer Disease\"[MeSH Terms] OR \"Alzheimer disease\"[tiab] OR \"Alzheimer dementia\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "0eee8f5db9c92ac77fcfdd98ddd513446e0064a178969b4bbe24338ce596ce9b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "gwas_eas",
+    "label": "Glaucoma",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "49036e504d6debefb6c5fcac773fc8ae6bdfeb27fcc5291d686a572892a0c444",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "pqtl_mr",
+    "label": "Glaucoma",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "ac0763df01c1cb24d12e7cb3a4459d8e480e60a1fc2e5f0000ecd66ca8e46859",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "mr_coloc",
+    "label": "Glaucoma",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "bef966016c35032408d7787bd0c16d558769a56d4ea1a97df0eebf31187d3a61",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "eqtl_tissue",
+    "label": "Glaucoma",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "13e50e2eab21b6c5e2350ca410bccaf9ca4fc7898027627fcf1c24648d801205",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "gwas_single_cell",
+    "label": "Glaucoma",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "8333d52a4ff551f91028a8f4034ff2c6c22a3cd8d7542911610c5b1cfbcc7240",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "single_cell_spatial",
+    "label": "Glaucoma",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "8af3fe1ba4ffbab5c47336fe96ea0a27a31ccb89444a242b2f83a1c2ccd8f3be",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "olink_biomarker",
+    "label": "Glaucoma",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "d080839d6d246277cc848c19dada52ac4df66eeaa2b002ccf7b43e61fa6a8b03",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "proteomics_metabolomics",
+    "label": "Glaucoma",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "3097d723d7e2fc69815ebc43e89fcf158da713479f952f4ea13a3d5c4b825a65",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "gwas_eur_eas",
+    "label": "Glaucoma",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "c4f4479a5e36f32a8c9f45cb388f4427900d1048d231d1e7dfbefca85c929b28",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "omics_independent_validation",
+    "label": "Glaucoma",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "b82995bcab992f21742b2834d5c3bb03100f004512c1d8b064adcc67b31dcf2b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "biomarker_prognosis",
+    "label": "Glaucoma",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "9e3bbfbb49db5b59652a83430118869f2fa35716bbecbcfeca2f23caee557a11",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "H40",
+    "question": "drug_target_mr",
+    "label": "Glaucoma",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Glaucoma\"[MeSH Terms] OR glaucoma[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "701ad6b31ca0fa9eb46708fbe4103d781477aa39e31be058f7474bc599f2e34b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "gwas_eas",
+    "label": "Acute myocardial infarction",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "7cc724f094fd134117bd6e3fe0102606979187d97c9f72416881e940794f4cef",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "pqtl_mr",
+    "label": "Acute myocardial infarction",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "f78ed295980900801243b7abbac379e20a634502749d262e2d24f7dc48f795bb",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "mr_coloc",
+    "label": "Acute myocardial infarction",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "c5482ff5c708ad7063deb813780e3c12e699330b75bae56c1ea3f58da029432b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "eqtl_tissue",
+    "label": "Acute myocardial infarction",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "1ad76704b111ca20efa4bdc4690a616671055e7a9a444f5906f85a7e9a7f03ef",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "gwas_single_cell",
+    "label": "Acute myocardial infarction",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "c34ca8480f21296ebf212e0baa626ccf8f1ef37ec9b90d8055cdb6a7c9fcd0a7",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "single_cell_spatial",
+    "label": "Acute myocardial infarction",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "5bb2bb9372146823309d905eae95e10215c35a14c610c911731da7fd177a87bb",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "olink_biomarker",
+    "label": "Acute myocardial infarction",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "cdf22a58e39fb220b6ed7f4625efdff6ac24eb16e7e869c50466a1b04b36e753",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "proteomics_metabolomics",
+    "label": "Acute myocardial infarction",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "73e9b4c2a441440f28b262f284c4fd2b5faa99c558cc92857fb869c1598bcbd8",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "gwas_eur_eas",
+    "label": "Acute myocardial infarction",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "d3d68a1f344f4e04015856cedfb34f3fb8bdb9ed04c7d05c9f638a601a3cec4f",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "omics_independent_validation",
+    "label": "Acute myocardial infarction",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "98514f7c97fdc10f48306ec7cb7bfd4e832873d5b613f6ed62d50cf4355c8274",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "biomarker_prognosis",
+    "label": "Acute myocardial infarction",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "9154dc031d2c694c247966172d4f2ec63281b8375c388e72df70f40b284cfd60",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I21",
+    "question": "drug_target_mr",
+    "label": "Acute myocardial infarction",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Myocardial Infarction\"[MeSH Terms] OR \"acute myocardial infarction\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "97d7a2f4fa43e207920b0b8ec3c85e11d0a6212fe2400f557e3f95887d1b822c",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "gwas_eas",
+    "label": "Cerebral infarction",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "6cc46d826c535b5040ec2ce1ef999c102c3705de26aeec0d790b56cb3e80ffc1",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "pqtl_mr",
+    "label": "Cerebral infarction",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "571dae693467052aa384c11e9293dee10b99b9c2e736283987dea57ec994d0b7",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "mr_coloc",
+    "label": "Cerebral infarction",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "095524ab7a4099a15496092c9b3fe567874eba7be048e88551d7495340750ea4",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "eqtl_tissue",
+    "label": "Cerebral infarction",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "ca4e8ee094b7411cfc046015ac630ca934591faf3d8f98d9f32beaba5f295eb7",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "gwas_single_cell",
+    "label": "Cerebral infarction",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "f2832634fe6d10821ab234b5cce9021d3ff429cf02210af834e959ecd4f24f5e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "single_cell_spatial",
+    "label": "Cerebral infarction",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "ebc493202e7893f71bab4426379715c44a4f05c6f9ac566de256151dbf67d31e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "olink_biomarker",
+    "label": "Cerebral infarction",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "c396cc3ccb9d4b164dd09c10f41ae1af72f0f7fd9c3fa1fdd35ece82912fadbc",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "proteomics_metabolomics",
+    "label": "Cerebral infarction",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "ce3de5f39aade0cd63458963911b7b0c8fef0c605d6511f1577a2f515eee33ea",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "gwas_eur_eas",
+    "label": "Cerebral infarction",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "021180a386ef1c81b7250037d35ad5428ae306018348ba8befc038531219dc33",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "omics_independent_validation",
+    "label": "Cerebral infarction",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "30357ea9b08be0ebc123866b4142cf636a8b7fa550f6e61fe8e4b17e37541488",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "biomarker_prognosis",
+    "label": "Cerebral infarction",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "e8d28ffcd98efb087765ceabe0922efb220e9c791732f29f96722bebb0c92f76",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "I63",
+    "question": "drug_target_mr",
+    "label": "Cerebral infarction",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Brain Infarction\"[MeSH Terms] OR \"cerebral infarction\"[tiab] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "729143d8284087c9dbaf1634aa09dccef4dcb55602407c18a421bd310bb3da43",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "gwas_eas",
+    "label": "Asthma",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "655b9c7923fa133c701b54742fda0468026bd669889dbd022e55d6d81dc8699a",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "pqtl_mr",
+    "label": "Asthma",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "b00a702fdabd98991bb56d0dbe6025b407077d41f5fac83037374f633b1889ba",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "mr_coloc",
+    "label": "Asthma",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "8157e9822deb2176e6d42019721a640b1d04dc619101e7f07ed017bde7802f4e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "eqtl_tissue",
+    "label": "Asthma",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "62337bffff92c8b148888329521ad7f8df73dd23f3032bceeaa8ce210c1b4d6f",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "gwas_single_cell",
+    "label": "Asthma",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "b972b94ba2d06a5d4c4ba9cee0638b19fc1917df1286ed04c8218ff09c6a3123",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "single_cell_spatial",
+    "label": "Asthma",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "7cf475516c6b50a87817a6556d0868bc512ecd9ad150717ccba352c2542e7eab",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "olink_biomarker",
+    "label": "Asthma",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "56f56b9c376fb4a91d33653b1f10cb79e625d6eea5d19b170a3229e0937160a0",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "proteomics_metabolomics",
+    "label": "Asthma",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "3e0d1bcd891fef9257ae8251113b03520d773b8512e64fdec7c1dd9a3e1c61a7",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "gwas_eur_eas",
+    "label": "Asthma",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "4c8287a538daa09db08653c33c7b141cd94376590f2fc0282588c205dd65779d",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "omics_independent_validation",
+    "label": "Asthma",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "d659455f236dc1d11f4facf434ef85e8c66062198f912d6409d6e7ef2450827c",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "biomarker_prognosis",
+    "label": "Asthma",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "f1e9100d6230ec4b0dd8fa1c5369fe9fcfcd03feaee916b0b72696ca153d9647",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "J45",
+    "question": "drug_target_mr",
+    "label": "Asthma",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Asthma\"[MeSH Terms] OR asthma[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "f0a4181789385bbbd1510f33c10b59500d8de4c169c16212e213b433052969bc",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "gwas_eas",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "eb83dd20994908e9526c565814c319b34498400a6977d61717def799d4a759ec",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "pqtl_mr",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "ec29ae3d58d97812693af6c81e7a8b4b9f2ab7725d7daf49a840a4a76687d571",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "mr_coloc",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "e2441a8999ad23beb5b04962a5d329a5d114668af2b09f1f6bcf5eaddaf057a1",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "eqtl_tissue",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "c4f580a458f36ffa869bb6a9407440c028eee33d85f7517c485f79a02c5ccc22",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "gwas_single_cell",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "041f93af3ae9ce6c3f61d7eacc7b208562f851fcb8609286b16f37f3566409de",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "single_cell_spatial",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "a8a5afa09b2a1e29591c8f3cdedc8e6ea49d4fce5a3d8b6743dc85b493ae17db",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "olink_biomarker",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "2f913090d47e48c7d2915fa947d73e9d1cb98683012a4447dbac4b86e2875835",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "proteomics_metabolomics",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "eed540c43aab940a6daf69709ef1e39de94bc30fea30354ccea1e7f415e79f95",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "gwas_eur_eas",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "d4cc7dae691a654bae235b1e5733de1d97643421a0b4e26c677c51f278c0c8f1",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "omics_independent_validation",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "2f2bc41421a5236e48a1b3e39a9ff17ad2c12e344ba91a66cfb395230c541e2e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "biomarker_prognosis",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "16c5998ad0b192326934a64c88675ffa27fa587ff0c15a089f1338d912c3d023",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "K50",
+    "question": "drug_target_mr",
+    "label": "Crohn disease [regional enteritis]",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Crohn Disease\"[MeSH Terms] OR \"Crohn disease\"[tiab] OR \"Crohn s disease\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "0e32f3b62b5ab1e522aefef8ef309111768acd3ece01809db7a8c18aca507579",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "gwas_eas",
+    "label": "Psoriasis",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "8eee132d35361ee9e12f44b6ff193e34e3e2fa63dad97056012c554df081e1b4",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "pqtl_mr",
+    "label": "Psoriasis",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "bff0c29d4e66e2d5e2e625aa738abe3903c57112947a33fa71edfd003159380e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "mr_coloc",
+    "label": "Psoriasis",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "7515fe3a1158a3950a61696995d80b57f0e87c08f2d06bf4579efffe0cebc4c0",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "eqtl_tissue",
+    "label": "Psoriasis",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "59849ec7cc060fa1b81f5213fc9b39231b58e366b7b523d235215587f858d8eb",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "gwas_single_cell",
+    "label": "Psoriasis",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "578aaf588188181c28336eaad1046567f4816c86613d90ade3390c358dad4246",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "single_cell_spatial",
+    "label": "Psoriasis",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "ae11c3af2f917839dca716f0e4eb5f30eb646037e663593ea3931af4c3153e82",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "olink_biomarker",
+    "label": "Psoriasis",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "7bd1cc28cee67e529cbf809a17be527b50a8c0704a7b21c7e886df4fad5bc776",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "proteomics_metabolomics",
+    "label": "Psoriasis",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "44f421c3327b2509ead731e730c99045818f03a0d757173183ec666795f0c729",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "gwas_eur_eas",
+    "label": "Psoriasis",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "9bed53eead31370901282d80341a42298b7ce9ddef76a9efb3c620feee92ad08",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "omics_independent_validation",
+    "label": "Psoriasis",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "3e6413b385268c61805e7d498d30670c230571a28994485650cbce9856441e65",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "biomarker_prognosis",
+    "label": "Psoriasis",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "5f09618aea682e34120a6cd228d2da0600e47742d88b504337e5236da46e805f",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "L40",
+    "question": "drug_target_mr",
+    "label": "Psoriasis",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Psoriasis\"[MeSH Terms] OR psoriasis[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "9af9a6e3db4df5fa8e6f6d8c758ddd08fc6d68c9f1398d068355ee1c8cc67ae5",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "gwas_eas",
+    "label": "Systemic lupus erythematosus",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "1f562d8b105abaa64765e5336875c072dcdcfd288e4bf3d156221940b9343bce",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "pqtl_mr",
+    "label": "Systemic lupus erythematosus",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "679916f940430f391c92908fbdb6237e7dea59560b95319ebfed42e5f0479974",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "mr_coloc",
+    "label": "Systemic lupus erythematosus",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "91b051c2e4baae02c9b2910e8fdae1ec3ecf8e7b86e483979459bc85297a7eb1",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "eqtl_tissue",
+    "label": "Systemic lupus erythematosus",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "3ff7887e12c4d2c5d1ee8f82c78ba42a8faf0ebb079d12574179cf2f7bccb836",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "gwas_single_cell",
+    "label": "Systemic lupus erythematosus",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "e94ba105e2fac25c4aada294793259d9bd4503008c5826f91bdd86ead402fb8d",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "single_cell_spatial",
+    "label": "Systemic lupus erythematosus",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "4816d8bc00b3a61b0d3d714c0b7856de24f78c30f40103c9c6947a9ff16dc2b0",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "olink_biomarker",
+    "label": "Systemic lupus erythematosus",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "2c5f3563e63874aeaf325918c6ce4086336892fc02a915788286ad3339a265af",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "proteomics_metabolomics",
+    "label": "Systemic lupus erythematosus",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "a6958fdb9d71074b40a1f25ae5c1c958ef927b9f4020069ebfd5d6388a9de975",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "gwas_eur_eas",
+    "label": "Systemic lupus erythematosus",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "be520711956a6dcde7c5a1d3d9ec2f3891608d60b4ff14632bea65d3eb1f179d",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "omics_independent_validation",
+    "label": "Systemic lupus erythematosus",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "896060ef67d0b30be27cedeb1d9a5ef8fa22a1e0344e3451ffde09f13b7aaeeb",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "biomarker_prognosis",
+    "label": "Systemic lupus erythematosus",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "794ea6b814484552d75063eace4a09c61a2889bf252c9f0417e2cac4da403850",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "M32",
+    "question": "drug_target_mr",
+    "label": "Systemic lupus erythematosus",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms] OR \"systemic lupus erythematosus\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "00c6a868e28110370e8286c471f73e05cc834bec98601eec707ab3ec9b6dca0e",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "gwas_eas",
+    "label": "Chronic kidney disease",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "87c66cb712167bc19a03193a8e16283e16fed9244e8152a1c094111672ed6f17",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "pqtl_mr",
+    "label": "Chronic kidney disease",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((pQTL[tiab] OR pQTLs[tiab] OR \"protein quantitative trait locus\"[tiab] OR \"protein quantitative trait loci\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "2e03d9151af6e00cce934bbe7d6b9342cc6f1e0f404600b322c70e7b6cdb7605",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "mr_coloc",
+    "label": "Chronic kidney disease",
+    "design": "MR/colocalization",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) OR ((colocalization[tiab] OR colocalisation[tiab] OR coloc[tiab])))"
+    },
+    "query_sha256": "d72b594e11d60cceeb505ec877df6893fd4105bd353406cfa1d0a6d5011dcd55",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "eqtl_tissue",
+    "label": "Chronic kidney disease",
+    "design": "eQTL",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) AND ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((eQTL[tiab] OR eQTLs[tiab] OR \"expression quantitative trait locus\"[tiab] OR \"expression quantitative trait loci\"[tiab])) OR ((tissue[tiab] OR tissues[tiab] OR \"tissue-specific\"[tiab] OR \"organ-specific\"[tiab])))"
+    },
+    "query_sha256": "cdbf1117ace49ed459fc5e05db7624e0a3335cf946ff97742e1f842bbfb957aa",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "gwas_single_cell",
+    "label": "Chronic kidney disease",
+    "design": "GWAS/scRNA",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])))"
+    },
+    "query_sha256": "44923d1666d97491991b003e82343576c1f2ea88176ecd59648f4a37a15cd3cb",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "single_cell_spatial",
+    "label": "Chronic kidney disease",
+    "design": "Spatial/scRNA",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) OR ((\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])))"
+    },
+    "query_sha256": "2a8a360ba68f55ea10e284e53147c491184c5dd542bbd70fe742d013e6e9e973",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "olink_biomarker",
+    "label": "Chronic kidney disease",
+    "design": "Proteomics",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (Olink[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((Olink[tiab]) OR ((biomarker[tiab] OR biomarkers[tiab])))"
+    },
+    "query_sha256": "72fe0aa46636131980bb5779f9b65544201704a6cd2a8f235fd68b834f8e5f8b",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "proteomics_metabolomics",
+    "label": "Chronic kidney disease",
+    "design": "Multiomics",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND ((metabolom*[tiab] OR metabonom*[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) OR ((metabolom*[tiab] OR metabonom*[tiab])))"
+    },
+    "query_sha256": "c481480c43c455a0fb9afe398fe0eedee478f83f8ab82b43c582790b44192e81",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "gwas_eur_eas",
+    "label": "Chronic kidney disease",
+    "design": "GWAS",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) AND ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) OR ((\"European ancestry\"[tiab] OR \"European descent\"[tiab] OR \"European population\"[tiab] OR \"European populations\"[tiab])) OR ((\"East Asian\"[tiab] OR \"East Asians\"[tiab] OR \"East Asia\"[tiab] OR Korean[tiab] OR Japanese[tiab] OR Chinese[tiab] OR Taiwanese[tiab] OR \"East Asian ancestry\"[tiab])))"
+    },
+    "query_sha256": "3bf97e320df4a5e6e8bc3689d44ba24d4fe16f711b95b81edbc13b5ba8c87dda",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "omics_independent_validation",
+    "label": "Chronic kidney disease",
+    "design": "Omics",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) AND ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((((proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab]) OR (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab]) OR (metabolom*[tiab] OR metabonom*[tiab]))) OR ((\"independent cohort\"[tiab] OR \"independent cohorts\"[tiab] OR \"external validation\"[tiab] OR \"replication cohort\"[tiab] OR \"independent replication\"[tiab])))"
+    },
+    "query_sha256": "b8a693504bfda4a84406708211d6d5b14ca3a1ca737badba8acfc8a68823dd0d",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "biomarker_prognosis",
+    "label": "Chronic kidney disease",
+    "design": "Prognosis",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((biomarker[tiab] OR biomarkers[tiab])) AND ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((biomarker[tiab] OR biomarkers[tiab])) OR ((\"Prognosis\"[MeSH Terms] OR prognosis[tiab] OR prognostic[tiab] OR survival[tiab])))"
+    },
+    "query_sha256": "0aa0a80b1b0a79f67430516597c31c9a4f1e116001517a4857422bc9359744a9",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  },
+  {
+    "code": "N18",
+    "question": "drug_target_mr",
+    "label": "Chronic kidney disease",
+    "design": "MR",
+    "queries": {
+      "focused": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND ((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) AND ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab]))",
+      "broad": "(\"Renal Insufficiency, Chronic\"[MeSH Terms] OR \"chronic kidney disease\"[tiab] OR \"chronic renal failure\"[tiab]) AND (((\"drug target\"[tiab] OR \"drug targets\"[tiab] OR \"drug-target\"[tiab] OR \"therapeutic target\"[tiab] OR \"therapeutic targets\"[tiab])) OR ((\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])))"
+    },
+    "query_sha256": "e6e0b85a2ec9180a8ae8232abf9e40b9e491ea28e736fcf8b87f180343fabcb5",
+    "date_scope": "all publication years",
+    "review_status": "pending",
+    "overlapping_prior_study": null
+  }
+]
