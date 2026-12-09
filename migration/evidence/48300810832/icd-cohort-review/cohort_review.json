@@ -1,0 +1,2969 @@
+{
+  "version": "icd-cohort-validation-v1",
+  "candidates": [
+    {
+      "code": "E11",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "drug_target_mr",
+      "required_roles": [
+        "target_qtl",
+        "outcome_gwas",
+        "replication_qtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:target_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_qtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "eqtl_tissue",
+      "required_roles": [
+        "tissue_eqtl",
+        "outcome_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:tissue_eqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "mr_coloc",
+      "required_roles": [
+        "exposure_qtl",
+        "outcome_gwas",
+        "ld_reference"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:exposure_qtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:ld_reference",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "pqtl_mr",
+      "required_roles": [
+        "pqtl",
+        "outcome_gwas",
+        "replication_pqtl"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:pqtl",
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:replication_pqtl",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "gwas_eas",
+      "required_roles": [
+        "gwas_eas",
+        "replication_gwas"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:replication_gwas",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "gwas_eur_eas",
+      "required_roles": [
+        "gwas_eur",
+        "gwas_eas",
+        "ancestry_ld"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:gwas_eur",
+        "missing_reviewed_role:gwas_eas",
+        "missing_reviewed_role:ancestry_ld",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "gwas_single_cell",
+      "required_roles": [
+        "outcome_gwas",
+        "single_cell"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:outcome_gwas",
+        "missing_reviewed_role:single_cell",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "C34",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "E11",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G20",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "G30",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "H40",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I21",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "I63",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "J45",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "K50",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "L40",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "M32",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "biomarker_prognosis",
+      "required_roles": [
+        "biomarker",
+        "longitudinal_outcomes",
+        "validation_cohort"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:biomarker",
+        "missing_reviewed_role:longitudinal_outcomes",
+        "missing_reviewed_role:validation_cohort",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "olink_biomarker",
+      "required_roles": [
+        "olink_proteomics",
+        "phenotype",
+        "replication_proteomics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:olink_proteomics",
+        "missing_reviewed_role:phenotype",
+        "missing_reviewed_role:replication_proteomics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "omics_independent_validation",
+      "required_roles": [
+        "discovery_omics",
+        "replication_omics"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:discovery_omics",
+        "missing_reviewed_role:replication_omics",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "proteomics_metabolomics",
+      "required_roles": [
+        "proteomics",
+        "metabolomics",
+        "matched_samples"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:proteomics",
+        "missing_reviewed_role:metabolomics",
+        "missing_reviewed_role:matched_samples",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    },
+    {
+      "code": "N18",
+      "question": "single_cell_spatial",
+      "required_roles": [
+        "single_cell",
+        "spatial",
+        "independent_donors"
+      ],
+      "reviewed_roles": [],
+      "datasets": [],
+      "reviewed_independent_pairs": [],
+      "holds": [
+        "missing_reviewed_role:single_cell",
+        "missing_reviewed_role:spatial",
+        "missing_reviewed_role:independent_donors",
+        "independent_replication_unverified"
+      ],
+      "data_review_complete": false,
+      "novelty_validated": false,
+      "status": "hold"
+    }
+  ],
+  "summary": {
+    "candidate_count": 144,
+    "held": 144,
+    "data_review_complete": 0,
+    "reviewed_independent_pairs": 0,
+    "hold_reasons": {
+      "missing_reviewed_role:target_qtl": 12,
+      "missing_reviewed_role:outcome_gwas": 60,
+      "missing_reviewed_role:replication_qtl": 12,
+      "independent_replication_unverified": 144,
+      "missing_reviewed_role:tissue_eqtl": 12,
+      "missing_reviewed_role:exposure_qtl": 12,
+      "missing_reviewed_role:ld_reference": 12,
+      "missing_reviewed_role:pqtl": 12,
+      "missing_reviewed_role:replication_pqtl": 12,
+      "missing_reviewed_role:single_cell": 24,
+      "missing_reviewed_role:gwas_eas": 24,
+      "missing_reviewed_role:replication_gwas": 12,
+      "missing_reviewed_role:gwas_eur": 12,
+      "missing_reviewed_role:ancestry_ld": 12,
+      "missing_reviewed_role:olink_proteomics": 12,
+      "missing_reviewed_role:phenotype": 12,
+      "missing_reviewed_role:replication_proteomics": 12,
+      "missing_reviewed_role:discovery_omics": 12,
+      "missing_reviewed_role:replication_omics": 12,
+      "missing_reviewed_role:proteomics": 12,
+      "missing_reviewed_role:metabolomics": 12,
+      "missing_reviewed_role:matched_samples": 12,
+      "missing_reviewed_role:spatial": 12,
+      "missing_reviewed_role:independent_donors": 12,
+      "missing_reviewed_role:biomarker": 12,
+      "missing_reviewed_role:longitudinal_outcomes": 12,
+      "missing_reviewed_role:validation_cohort": 12
+    },
+    "validated_novelty_claims": 0
+  }
+}

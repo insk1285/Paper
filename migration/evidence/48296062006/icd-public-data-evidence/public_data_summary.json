@@ -1,0 +1,27 @@
+{
+  "retrieved_at": "2026-12-09T11:54:18.307558+00:00",
+  "icd_source_sha256": "344c571aa9aed3b9ad1c80261b7828c45cfb5fc0b1a5da64aecef354dff5b3d9",
+  "gwas_source": null,
+  "gwas_error": "GWAS bulk download failed: https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/gwas-catalog-download-studies-v1.0.3.1.txt: HTTP Error 404: Not Found; https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/gwas-catalog-download-studies-v1.0.3.1.tsv: <urlopen error [Errno 111] Connection refused>; https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/gwas-catalog-studies_ontology-annotated_v1.0.2.1.tsv: HTTP Error 404: Not Found",
+  "gwas_sha256": null,
+  "gwas_source_studies": 0,
+  "eligible_inventory_codes": 1298,
+  "gwas_codes_with_candidates": 0,
+  "gwas_codes_with_reported_summary_stats": 0,
+  "gwas_code_study_pairs": 0,
+  "pilot_codes": [
+    "J45",
+    "E11",
+    "I21"
+  ],
+  "geo_status": {
+    "metadata_candidates": 3
+  },
+  "opentargets_status": {
+    "association_metadata": 3
+  },
+  "pqtl_registry_entries": 2,
+  "independent_pqtl_projects": 1,
+  "verified_dataset_access": 0,
+  "validated_novelty_claims": 0
+}

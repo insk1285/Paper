@@ -4,3 +4,9 @@ results/
 shards/
 result/
 merged/
+
+# Runtime secrets (do not commit)
+.env.openclaw
+
+# Generated offline review output
+migration/offline-output/

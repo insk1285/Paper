@@ -1,0 +1,15 @@
+{
+  "version": "icd10-who-2019-pubmed-screen-v1",
+  "mode": "all",
+  "snapshot_date": "2026-12-09",
+  "inventory_codes": 2090,
+  "selected_codes": 2090,
+  "codes_with_all_queries_returned": 1803,
+  "codes_with_all_queries_clean": 419,
+  "expected_queries": 8360,
+  "ok_queries": 2471,
+  "warning_queries": 4744,
+  "missing_or_error_queries": 1145,
+  "validated_icd_mapping_codes": 0,
+  "note": "Counts are overlapping screening query hits, not validated disease prevalence or novelty."
+}

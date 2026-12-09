@@ -1,0 +1,113 @@
+name: ICD full inventory baseline
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/icd-full-baseline.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icd-full-baseline.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-pubmed-screen
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      permitted: ${{ steps.date.outputs.permitted }}
+    steps:
+      - name: One-time push gate
+        id: date
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = pull_request ] || { [ "$EVENT" = push ] && [ "$(TZ=Asia/Seoul date +%F)" != 2026-12-09 ] && [ "${{ github.run_attempt }}" = 1 ]; }; then
+            echo 'permitted=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'permitted=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+      - run: python src/icd_literature_screen.py selftest
+      - if: steps.date.outputs.permitted == 'true'
+        run: python src/icd_literature_screen.py prepare --snapshot 2026-12-09 --manifest out/manifest.json
+      - uses: actions/upload-artifact@v4
+        if: steps.date.outputs.permitted == 'true'
+        with:
+          name: full-icd-manifest
+          path: out/manifest.json
+          overwrite: true
+  collect:
+    needs: prepare
+    if: needs.prepare.outputs.permitted == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-icd-manifest
+          path: out
+      - name: Restore partial checkpoint on retry
+        if: github.run_attempt > 1
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: full-icd-part-${{ matrix.shard }}
+          path: out
+      - name: Initialize checkpoint
+        run: touch out/part-${{ matrix.shard }}.jsonl
+      - name: Collect inside permitted window
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          PYTHONPATH=src python - <<'PY'
+          import datetime as d, os, argparse
+          from zoneinfo import ZoneInfo
+          import icd_literature_screen as m
+          original = m.download
+          def guarded(url, limit):
+              now = d.datetime.now(ZoneInfo("America/New_York"))
+              if now.weekday() < 5 and not (now.hour >= 21 or now.hour < 5):
+                  raise SystemExit("NCBI window ended; preserve partial records")
+              return original(url, limit)
+          m.download = guarded
+          shard = int(os.environ["SHARD"])
+          m.batch(argparse.Namespace(manifest="out/manifest.json",mode="all",shard=shard,shards=16,output=f"out/part-{shard}.jsonl"))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-icd-part-${{ matrix.shard }}
+          path: out/part-*.jsonl
+          overwrite: true
+  aggregate:
+    needs: [prepare, collect]
+    if: always() && needs.prepare.result == 'success' && needs.prepare.outputs.permitted == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-icd-manifest
+          path: out
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: full-icd-part-*
+          path: parts
+          merge-multiple: true
+      - run: python src/icd_literature_screen.py aggregate --manifest out/manifest.json --mode all --input-dir parts --output-dir results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-icd-results
+          path: results/
+          overwrite: true

@@ -1,0 +1,257 @@
+[
+  {
+    "code": "J45",
+    "status": "association_metadata",
+    "release": "26.12",
+    "disease": {
+      "id": "MONDO_0004979",
+      "name": "asthma",
+      "associatedTargets": {
+        "count": 7822,
+        "rows": [
+          {
+            "score": 0.749209867804847,
+            "target": {
+              "id": "ENSG00000143631",
+              "approvedSymbol": "FLG"
+            }
+          },
+          {
+            "score": 0.7407860354842551,
+            "target": {
+              "id": "ENSG00000077238",
+              "approvedSymbol": "IL4R"
+            }
+          },
+          {
+            "score": 0.7322719456611497,
+            "target": {
+              "id": "ENSG00000113525",
+              "approvedSymbol": "IL5"
+            }
+          },
+          {
+            "score": 0.7301573491033303,
+            "target": {
+              "id": "ENSG00000145777",
+              "approvedSymbol": "TSLP"
+            }
+          },
+          {
+            "score": 0.7242430665972159,
+            "target": {
+              "id": "ENSG00000137033",
+              "approvedSymbol": "IL33"
+            }
+          },
+          {
+            "score": 0.7058486569401352,
+            "target": {
+              "id": "ENSG00000163485",
+              "approvedSymbol": "ADORA1"
+            }
+          },
+          {
+            "score": 0.6996485073755309,
+            "target": {
+              "id": "ENSG00000169194",
+              "approvedSymbol": "IL13"
+            }
+          },
+          {
+            "score": 0.6719638837539083,
+            "target": {
+              "id": "ENSG00000113448",
+              "approvedSymbol": "PDE4D"
+            }
+          },
+          {
+            "score": 0.6344521397893006,
+            "target": {
+              "id": "ENSG00000113580",
+              "approvedSymbol": "NR3C1"
+            }
+          },
+          {
+            "score": 0.6338373506764464,
+            "target": {
+              "id": "ENSG00000181072",
+              "approvedSymbol": "CHRM2"
+            }
+          }
+        ]
+      }
+    },
+    "causal_targets_verified": 0
+  },
+  {
+    "code": "E11",
+    "status": "association_metadata",
+    "release": "26.12",
+    "disease": {
+      "id": "MONDO_0005148",
+      "name": "type 2 diabetes mellitus",
+      "associatedTargets": {
+        "count": 10796,
+        "rows": [
+          {
+            "score": 0.8731086573274727,
+            "target": {
+              "id": "ENSG00000187486",
+              "approvedSymbol": "KCNJ11"
+            }
+          },
+          {
+            "score": 0.8724948895470636,
+            "target": {
+              "id": "ENSG00000006071",
+              "approvedSymbol": "ABCC8"
+            }
+          },
+          {
+            "score": 0.8648852753329012,
+            "target": {
+              "id": "ENSG00000106633",
+              "approvedSymbol": "GCK"
+            }
+          },
+          {
+            "score": 0.8595024708396408,
+            "target": {
+              "id": "ENSG00000132170",
+              "approvedSymbol": "PPARG"
+            }
+          },
+          {
+            "score": 0.850370257362948,
+            "target": {
+              "id": "ENSG00000135100",
+              "approvedSymbol": "HNF1A"
+            }
+          },
+          {
+            "score": 0.7729641063830588,
+            "target": {
+              "id": "ENSG00000171105",
+              "approvedSymbol": "INSR"
+            }
+          },
+          {
+            "score": 0.7688337506951642,
+            "target": {
+              "id": "ENSG00000275410",
+              "approvedSymbol": "HNF1B"
+            }
+          },
+          {
+            "score": 0.7677099481570564,
+            "target": {
+              "id": "ENSG00000101076",
+              "approvedSymbol": "HNF4A"
+            }
+          },
+          {
+            "score": 0.7628462038405618,
+            "target": {
+              "id": "ENSG00000112164",
+              "approvedSymbol": "GLP1R"
+            }
+          },
+          {
+            "score": 0.7597450607286806,
+            "target": {
+              "id": "ENSG00000109501",
+              "approvedSymbol": "WFS1"
+            }
+          }
+        ]
+      }
+    },
+    "causal_targets_verified": 0
+  },
+  {
+    "code": "I21",
+    "status": "association_metadata",
+    "release": "26.12",
+    "disease": {
+      "id": "MONDO_0004781",
+      "name": "acute myocardial infarction",
+      "associatedTargets": {
+        "count": 2986,
+        "rows": [
+          {
+            "score": 0.6149253438690498,
+            "target": {
+              "id": "ENSG00000169313",
+              "approvedSymbol": "P2RY12"
+            }
+          },
+          {
+            "score": 0.5795278623866692,
+            "target": {
+              "id": "ENSG00000104368",
+              "approvedSymbol": "PLAT"
+            }
+          },
+          {
+            "score": 0.5158703320104008,
+            "target": {
+              "id": "ENSG00000073756",
+              "approvedSymbol": "PTGS2"
+            }
+          },
+          {
+            "score": 0.5088753438482918,
+            "target": {
+              "id": "ENSG00000095303",
+              "approvedSymbol": "PTGS1"
+            }
+          },
+          {
+            "score": 0.4310081516943596,
+            "target": {
+              "id": "ENSG00000130203",
+              "approvedSymbol": "APOE"
+            }
+          },
+          {
+            "score": 0.41267174043781263,
+            "target": {
+              "id": "ENSG00000130164",
+              "approvedSymbol": "LDLR"
+            }
+          },
+          {
+            "score": 0.3999761003650533,
+            "target": {
+              "id": "ENSG00000198670",
+              "approvedSymbol": "LPA"
+            }
+          },
+          {
+            "score": 0.37254079247757393,
+            "target": {
+              "id": "ENSG00000169174",
+              "approvedSymbol": "PCSK9"
+            }
+          },
+          {
+            "score": 0.36454737701520196,
+            "target": {
+              "id": "ENSG00000134243",
+              "approvedSymbol": "SORT1"
+            }
+          },
+          {
+            "score": 0.3504976803445508,
+            "target": {
+              "id": "ENSG00000111252",
+              "approvedSymbol": "SH2B3"
+            }
+          }
+        ]
+      }
+    },
+    "causal_targets_verified": 0
+  }
+]
