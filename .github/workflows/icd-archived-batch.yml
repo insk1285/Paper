@@ -1,0 +1,138 @@
+name: ICD archived maturity and gap sensitivity
+on:
+  pull_request:
+    paths: ['.github/workflows/icd-archived-batch.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  maturity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit all 2090 categories and build provisional peer sets
+        run: |
+          set -euo pipefail
+          A=migration/evidence/48265583773
+          python src/icd_baseline_audit.py --manifest "$A/full-icd-manifest/manifest.json" --parts "$A" --output result/audit
+          python - <<'PY'
+          import csv,json,math,statistics,collections
+          from pathlib import Path
+          a=Path("migration/evidence/48265583773")
+          def read(p):
+              with p.open(encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
+          manifest=json.loads((a/"full-icd-manifest/manifest.json").read_text())
+          mapping={r["code"]:r for r in manifest["rows"]}
+          baseline=read(a/"full-icd-results/icd_pubmed_counts.csv")
+          audit={r["code"]:r for r in read(Path("result/audit/baseline_repair_queue.csv"))}
+          assert len(mapping)==len(audit)==len(baseline)==2090
+          pool=[];holds=collections.Counter()
+          for r in baseline:
+              c=r["code"];decision=audit[c]["decision"]
+              if decision!="clean_provisional":
+                  holds[decision]+=1;continue
+              v={k:int(r[k]) for k in ("total","2016_2020","2021_2025","2026_ytd")}
+              if min(v[k] for k in ("total","2016_2020","2021_2025"))<=0:
+                  holds["zero_volume_or_growth_denominator"]+=1;continue
+              if v["2016_2020"]+v["2021_2025"]+v["2026_ytd"]>v["total"]:
+                  holds["count_inconsistent"]+=1;continue
+              pool.append(dict(code=c,label=r["label"],chapter=r["chapter"],block=mapping[c]["parent"],**v,
+                  growth_ratio=v["2021_2025"]/v["2016_2020"]))
+          assert len(pool)+sum(holds.values())==2090
+          features={r["code"]:(math.log(r["total"]),math.log(r["2021_2025"]),math.log(r["growth_ratio"])) for r in pool}
+          comparisons=[]
+          for r in pool:
+              close=[]
+              for p in pool:
+                  if p["code"]==r["code"]:continue
+                  ds=[abs(x-y) for x,y in zip(features[r["code"]],features[p["code"]])]
+                  if max(ds)<=math.log(2):
+                      close.append((math.sqrt(sum(d*d for d in ds)/3),p["code"],p))
+              close.sort(key=lambda x:(x[0],x[1]))
+              for scope in ("global","chapter","block"):
+                  candidates=[(d,c) for d,c,p in close if scope=="global" or (scope=="chapter" and p["chapter"]==r["chapter"]) or (scope=="block" and p["block"]==r["block"])][:10]
+                  comparisons.append(dict(code=r["code"],label=r["label"],chapter=r["chapter"],scope=scope,peer_count=len(candidates),peer_codes=";".join(c for d,c in candidates),total=r["total"],recent=r["2021_2025"],growth_ratio=round(r["growth_ratio"],5),peer_status="provisional_peers" if len(candidates)>=3 else "insufficient_peers",mapping_validated=False,technology_gap_status="not_evaluable_no_technology_counts",clinical_intensity_available=False))
+          out=Path("result")
+          with (out/"maturity_peer_inventory.csv").open("w",encoding="utf-8-sig",newline="") as f:
+              w=csv.DictWriter(f,fieldnames=list(comparisons[0]));w.writeheader();w.writerows(comparisons)
+          summary=dict(inventory=2090,clean_provisional_codes=367,eligible_nonzero_consistent_codes=len(pool),holds=dict(holds),scope_rows=len(comparisons),peers_at_least_3={s:sum(r["scope"]==s and r["peer_count"]>=3 for r in comparisons) for s in ("global","chapter","block")},validated_mappings=0,new_literature_requests=0,validated_novelty_claims=0)
+          assert len(comparisons)==3*len(pool)
+          (out/"maturity_summary.json").write_text(json.dumps(summary,indent=2))
+          print("MATURITY_SUMMARY",json.dumps(summary))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-archived-maturity
+          path: result/
+          if-no-files-found: error
+  candidate-sensitivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassess four provisional gaps using archived papers and peer sensitivity
+        run: |
+          set -euo pipefail
+          python migration/run_offline_review.py
+          python - <<'PY'
+          import csv,json,statistics,math
+          from pathlib import Path
+          def read(p):
+              with open(p,encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
+          a=Path("migration/evidence")
+          pilot={r["code"]:r for r in read(a/"48261013954/icd-results/icd_pubmed_counts.csv")}
+          questions={(r["code"],r["question"]):r for r in read(a/"48262035004/icd-question-results/question_counts.csv")}
+          literature=json.loads((a/"48296872962/icd-abstract-review-pilot/abstract_review.json").read_text())
+          source=json.loads(Path("migration/offline-output/archived_review.json").read_text())
+          results=[]
+          for scope,rows in (("technology",source["technology_gaps"]),("question",source["question_gaps"])):
+              for g in rows:
+                  code=g["code"];name=g.get("technology") or g["question"]
+                  t=pilot[code]
+                  peers=g["peer_codes"].split(";") if isinstance(g["peer_codes"],str) else g["peer_codes"]
+                  n=int(g["observed"])
+                  if scope=="technology":
+                      denominator=int(t["total"])
+                      rates={p:int(pilot[p]["tech_"+name])/int(pilot[p]["total"]) for p in peers}
+                  else:
+                      denominator=int(g["recent_total"])
+                      rates={p:int(questions[p,name]["intersection"])/int(questions[p,name]["recent_total"]) for p in peers}
+                  def evaluate(ids):
+                      exp=denominator*statistics.median(rates[p] for p in ids) if ids else None
+                      ratio=n/exp if exp else None
+                      passed=len(ids)>=3 and sum(rates[p]>0 for p in ids)>=3 and exp is not None and exp>=10 and ratio is not None and ratio<=.25
+                      return dict(peer_count=len(ids),expected=round(exp,3) if exp is not None else None,ratio=round(ratio,5) if ratio is not None else None,status="insufficient_peers" if len(ids)<3 else "candidate_gap" if passed else "not_supported")
+                  primary=evaluate(peers)
+                  loo=[dict(omitted=p,**evaluate([q for q in peers if q!=p])) for p in peers]
+                  chapter=evaluate([p for p in peers if pilot[p]["chapter"]==t["chapter"]])
+                  tight=[]
+                  for p in peers:
+                      q=pilot[p]
+                      d=[abs(math.log(int(t[k])/int(q[k]))) for k in ("total","2021_2025")]
+                      d.append(abs(math.log((int(t["2021_2025"])/int(t["2016_2020"]))/(int(q["2021_2025"])/int(q["2016_2020"])))))
+                      if max(d)<=math.log(1.5):tight.append(p)
+                  narrower=evaluate(tight)
+                  # C34 gwas_eas is related, not identical, to the all-ancestry GWAS count gap.
+                  linked=[p for p in literature if p["code"]==code and (p["question"]==name or (name=="gwas" and p["question"]=="gwas_eas"))]
+                  papers=[]
+                  for p in linked:
+                      for group in p["papers"]:
+                          for r in group["records"]:
+                              if r["priority"]=="potential_overlap_review":
+                                  papers.append(dict(pmid=r["pmid"],doi=r["doi"],title=r["title"],source=r["source"],review_status="manual_required"))
+                  robust=all(x["status"]=="candidate_gap" for x in loo)
+                  row=dict(code=code,label=g["label"],scope=scope,question=name,observed=n,denominator=denominator,primary=primary,leave_one_out=loo,all_leave_one_out_supported=robust,same_chapter=chapter,tighter_maturity_caliper=narrower,related_literature_packets=len(linked),related_literature_potential_overlap=papers,literature_relationship="related_question_only" if name=="gwas" and linked else "same_question" if linked else "no_archived_abstract_packet",review_status="hold_pending_mapping_peer_literature_review",validated_novelty=False)
+                  results.append(row)
+                  print("SENSITIVITY_RESULT",json.dumps({k:v for k,v in row.items() if k!="related_literature_potential_overlap"}))
+          assert len(results)==4 and all(r["primary"]["status"]=="candidate_gap" for r in results)
+          summary=dict(candidates=len(results),robust_to_all_leave_one_out=sum(r["all_leave_one_out_supported"] for r in results),same_chapter_supported=sum(r["same_chapter"]["status"]=="candidate_gap" for r in results),tighter_caliper_supported=sum(r["tighter_maturity_caliper"]["status"]=="candidate_gap" for r in results),related_literature_packets=sum(r["related_literature_packets"] for r in results),validated_novelty_claims=0,new_literature_requests=0)
+          out=Path("result");out.mkdir(exist_ok=True)
+          (out/"candidate_sensitivity.json").write_text(json.dumps({"summary":summary,"candidates":results},indent=2,ensure_ascii=False))
+          print("SENSITIVITY_SUMMARY",json.dumps(summary))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-archived-gap-sensitivity
+          path: result/
+          if-no-files-found: error
