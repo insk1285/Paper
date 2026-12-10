@@ -1,0 +1,65 @@
+name: ICD offline research workbench
+on:
+  pull_request:
+    paths: ['src/icd_offline_batch.py','tests/test_icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
+  push:
+    branches: [main]
+    paths: ['src/icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        mode: [quality, profile, papers, gaps, feasibility, priority]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test offline workbench
+        run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_offline_batch.py'
+      - name: Execute offline mode
+        run: PYTHONPATH=src python src/icd_offline_batch.py ${{ matrix.mode }} --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-offline-${{ matrix.mode }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
+  consolidate:
+    runs-on: ubuntu-latest
+    needs: offline
+    timeout-minutes: 5
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: icd-offline-*
+          path: artifacts
+      - name: Check all six outputs
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          expected={"quality","profile","papers","gaps","feasibility","priority"}
+          rows={}
+          for p in Path("artifacts").glob("*/summary.json"):
+              s=json.loads(p.read_text());assert s["mode"] not in rows
+              rows[s["mode"]]=s
+          assert set(rows)==expected and len({s["source_manifest_sha256"] for s in rows.values()})==1
+          assert all(s["new_network_requests"]==s["validated_novelty_claims"]==0 for s in rows.values())
+          assert rows["profile"]["categories"]==2090 and rows["quality"]["queries_reviewed"]==5889
+          assert rows["papers"]["sampled_packet_papers"]==54
+          assert rows["gaps"]["question_rows"]==144 and rows["feasibility"]["roles"]==384
+          out=Path("result");out.mkdir()
+          (out/"workbench_summary.json").write_text(json.dumps(rows,indent=2)+"\n")
+          print("WORKBENCH_SUMMARY",json.dumps(rows))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-workbench-summary
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
