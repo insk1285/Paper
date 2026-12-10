@@ -1,0 +1,19 @@
+name: ICD archived research concepts
+on:
+  pull_request:
+    paths: ['research/icd/**','src/icd_archived_concepts.py','.github/workflows/icd-archived-concepts.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python src/icd_archived_concepts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-archived-research-dossiers
+          path: result/
+          if-no-files-found: error
