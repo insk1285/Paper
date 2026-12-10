@@ -1,0 +1,60 @@
+name: ICD destination checkpoint collection
+on:
+  pull_request:
+    paths: ['src/icd_checkpoint_collect.py','.github/workflows/icd-checkpoint-collection.yml']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/icd-checkpoint-collection.yml']
+  workflow_dispatch:
+    inputs:
+      resume_run:
+        description: 'Latest prior live collection run ID'
+        type: string
+        required: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-pubmed-screen
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'insk1285/Paper'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NCBI_EMAIL: ${{ vars.NCBI_EMAIL }}
+      RESUME_RUN: ${{ inputs.resume_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore pinned successful plans
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48373709930" | jq -e '.conclusion=="success" and .head_sha=="03c82f231b4e5b3d3a558c75cabca0354154753b"'
+          gh run download 48373709930 --name icd-exact-recovery-plan --dir plan/recovery
+          gh run download 48373709930 --name icd-mapping-and-priority-plan --dir plan/precision
+          mkdir -p result
+      - name: Prevent duplicate live collection
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/main
+          prior=$(gh run list --workflow icd-checkpoint-collection.yml --limit 100 --json databaseId,event,status | jq -r --argjson id "$GITHUB_RUN_ID" '[.[]|select(.databaseId!=$id and .event!="pull_request")][0].databaseId // empty')
+          if [ -n "$prior" ]; then
+            test "$prior" = "$RESUME_RUN"
+            gh run download "$prior" --name icd-destination-checkpoint --dir result
+          fi
+      - name: Validate plan or execute bounded collection
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then args+=(--dry-run); fi
+          PYTHONPATH=src python src/icd_checkpoint_collect.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-destination-checkpoint
+          path: result/
+          overwrite: true
+          retention-days: 90
