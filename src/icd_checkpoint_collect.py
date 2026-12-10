@@ -1,0 +1,94 @@
+"""Checkpointed destination-only PubMed collection."""
+import argparse, datetime as dt, hashlib, json, os, time
+import urllib.error, urllib.parse, urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from icd_precision_screen import queries
+
+def key(t): return (t["kind"],t["code"],t["metric"],t["query"])
+def in_window():
+    n=dt.datetime.now(ZoneInfo("America/New_York"))
+    return n.weekday()>=5 or n.hour>=21 or n.hour<5
+
+def make_tasks(root):
+    tasks=[]
+    for p in sorted((root/"recovery").glob("recover-shard-*.json")):
+        for r in json.loads(p.read_text()):
+            if not r["special_scope"]:
+                tasks.append(dict(kind="baseline",code=r["code"],metric=r["metric"],query=r["query"]))
+    assert len(tasks)==648
+    p=json.loads((root/"precision/priority_precision_manifest.json").read_text())
+    assert len(p["rows"])==p["category_count"]==18
+    assert all(not r["validated"] and not r["non_disease_or_special"] for r in p["rows"])
+    priority=[dict(kind="precision",code=r["code"],metric=k,query=q) for r in p["rows"] for k,q in queries(r,p["snapshot_date"]).items()]
+    assert len(priority)==234
+    tasks=priority+tasks
+    assert len(set(map(key,tasks)))==882
+    return tasks
+
+def digest(tasks):
+    return hashlib.sha256(json.dumps(tasks,sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
+
+def restore(path,tasks,h):
+    allowed=set(map(key,tasks));done={}
+    for line in path.read_text().splitlines():
+        r=json.loads(line)
+        if r["plan_sha256"]!=h or key(r) not in allowed: raise ValueError("checkpoint mismatch")
+        if r["status"] in ("ok","query_warning"):
+            if type(r["count"]) is not int or r["count"]<0: raise ValueError("invalid count")
+            done[key(r)]=r
+    return done
+
+def fetch(q):
+    params=dict(db="pubmed",term=q,retmode="json",retmax=0,tool="ICDResearchEvidence")
+    if os.environ.get("NCBI_EMAIL"):params["email"]=os.environ["NCBI_EMAIL"]
+    url="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?"+urllib.parse.urlencode(params)
+    time.sleep(1.2)
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0"})
+        with urllib.request.urlopen(req,timeout=45) as f: raw=f.read(2000001)
+        if len(raw)>2000000:raise ValueError("oversized")
+        d=json.loads(raw)
+        if d.get("error"):raise ValueError(str(d["error"]))
+        r=d["esearchresult"];n=int(r["count"])
+        if n<0:raise ValueError("negative count")
+        w=r.get("warninglist",{});e=r.get("errorlist",{})
+        return dict(status="query_warning" if w or e else "ok",count=n,warnings=w,query_errors=e,query_translation=r.get("querytranslation",""),response_sha256=hashlib.sha256(raw).hexdigest())
+    except urllib.error.HTTPError as e:
+        return dict(status="source_stop",count=None,http_status=e.code,retry_after=e.headers.get("Retry-After"))
+    except (OSError,ValueError,KeyError,TypeError) as e:
+        return dict(status="source_stop",count=None,error=str(e))
+
+def reconcile():
+    url="https://api.github.com/repos/kimtk94/Paper_AI_Assistant/actions/workflows/icd-baseline-recovery.yml/runs?per_page=100"
+    req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0","Accept":"application/vnd.github+json"})
+    with urllib.request.urlopen(req,timeout=30) as f:d=json.load(f)
+    return d["total_count"]<=len(d["workflow_runs"]) and not any(r["event"] in ("schedule","workflow_dispatch") for r in d["workflow_runs"])
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--dry-run",action="store_true");p.add_argument("--plan",type=Path,default=Path("plan"));p.add_argument("--output",type=Path,default=Path("result"));a=p.parse_args()
+    assert os.environ.get("GITHUB_REPOSITORY") in (None,"insk1285/Paper")
+    tasks=make_tasks(a.plan);h=digest(tasks);a.output.mkdir(exist_ok=True,parents=True)
+    path=a.output/"checkpoint.jsonl";path.touch(exist_ok=True)
+    done=restore(path,tasks,h);restored=len(done);attempts=0;stop="dry_run" if a.dry_run else "complete"
+    baseline_allowed=False
+    if not a.dry_run and in_window():
+        try:baseline_allowed=reconcile()
+        except (OSError,ValueError,KeyError):pass
+    if not a.dry_run:
+        with path.open("a",encoding="utf-8") as f:
+            for t in tasks:
+                if key(t) in done:continue
+                if not in_window():stop="outside_ncbi_window";break
+                if t["kind"]=="baseline" and not baseline_allowed:stop="source_reconciliation_required";break
+                r=fetch(t["query"]);attempts+=1
+                row=dict(t,plan_sha256=h,retrieved_at=dt.datetime.now(dt.timezone.utc).isoformat(),**r)
+                f.write(json.dumps(row,ensure_ascii=False)+"\n");f.flush()
+                if r["status"]=="source_stop":stop="source_stop";break
+                done[key(t)]=row
+                if attempts%25==0:print("COLLECTION_PROGRESS",len(done),len(tasks),flush=True)
+    s=dict(planned=len(tasks),restored=restored,new_attempts=attempts,clean=sum(r["status"]=="ok" for r in done.values()),warnings=sum(r["status"]=="query_warning" for r in done.values()),baseline_returned=sum(r["kind"]=="baseline" for r in done.values()),precision_returned=sum(r["kind"]=="precision" for r in done.values()),remaining=len(tasks)-len(done),stop=stop,plan_sha256=h,validated_mappings=0,validated_novelty_claims=0)
+    (a.output/"summary.json").write_text(json.dumps(s,indent=2)+"\n")
+    print("COLLECTION_SUMMARY",json.dumps(s),flush=True)
+    return 0 if a.dry_run or not s["remaining"] else 2
+if __name__=="__main__":raise SystemExit(main())
