@@ -181,8 +181,9 @@ def feasibility(root,out):
     return {"packets":len(rows),"roles":len(a["roles"]),"metadata_dispositions":a["summary"]["metadata_dispositions"],
         "verified_roles":0,"verified_dataset_access":0,"validated_novelty":0}
 
-def shortlist(plan,review,peers,limit=100):
+def shortlist(plan,review,peers,limit=None):
     by=keyed(plan["rows"]);rv=keyed(review);peer={(r["code"],r["scope"]):r for r in peers}
+    if limit is None:limit=len(by)
     def n(c,scope):return int(peer.get((c,scope),{}).get("peer_count",0))
     selected=[];used=set()
     def add(c,reason):
@@ -206,15 +207,9 @@ def shortlist(plan,review,peers,limit=100):
     return selected
 
 def priority(root,out):
-    m,counts,_,_=inputs(root);plan,review,peers,_=mapping(root,m,counts)
-    rows=shortlist(plan,review,peers)
-    if not rows:raise ValueError("no provisional mapping candidates")
-    csvout(out,"priority_disease_queue.csv",rows)
-    emit(out,"priority_mapping_manifest.json",{**plan,"category_count":len(rows),"rows":[keyed(plan["rows"])[r["code"]] for r in rows],
-        "note":"Offline priority queue only. Separate live-collection approval, no duplicate requests."})
-    return {"requested":100,"selected":len(rows),"mapping_candidates":len(plan["rows"]),"chapter_counts":dict(C.Counter(r["chapter"] for r in rows)),
-        "target_codes_selected":[r["code"] for r in rows if r["code"] in TARGETS],"baseline_clean":sum(r["baseline_clean"] for r in rows),
-        "mapping_validated":0,"live_queries_started":0}
+    from icd_full_scope import run_full_scope
+    m,counts,_,queue=inputs(root);plan,review,peers,_=mapping(root,m,counts)
+    return run_full_scope(m,plan,review,shortlist(plan,review,peers),queue,root,out,GAP_TYPES)
 
 MODES={"quality":quality,"profile":profile,"papers":papers,"gaps":gaps,"feasibility":feasibility,"priority":priority}
 def main():

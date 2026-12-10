@@ -1,10 +1,10 @@
 name: ICD offline research workbench
 on:
   pull_request:
-    paths: ['src/icd_offline_batch.py','tests/test_icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
+    paths: ['src/icd_offline_batch.py','src/icd_full_scope.py','tests/test_icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
   push:
     branches: [main]
-    paths: ['src/icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
+    paths: ['src/icd_offline_batch.py','src/icd_full_scope.py','.github/workflows/icd-offline-workbench.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -53,6 +53,12 @@ jobs:
           assert rows["profile"]["categories"]==2090 and rows["quality"]["queries_reviewed"]==5889
           assert rows["papers"]["sampled_packet_papers"]==54
           assert rows["gaps"]["question_rows"]==144 and rows["feasibility"]["roles"]==384
+          scope=rows["priority"]
+          assert scope["requested"]==scope["selected"]==2090
+          assert len(scope["chapter_counts"])==22 and sum(scope["scope_counts"].values())==2090
+          assert scope["scope_counts"]["special_scope_review"]==792
+          assert scope["question_registry_rows"]==25080 and scope["technology_registry_rows"]==16720
+          assert scope["live_queries_started"]==scope["mapping_validated"]==0
           out=Path("result");out.mkdir()
           (out/"workbench_summary.json").write_text(json.dumps(rows,indent=2)+"\n")
           print("WORKBENCH_SUMMARY",json.dumps(rows))
