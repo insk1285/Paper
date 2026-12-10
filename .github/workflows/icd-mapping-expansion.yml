@@ -1,0 +1,92 @@
+name: ICD mapping expansion and query reconciliation
+on:
+  pull_request:
+    paths: ['src/icd_mapping_expansion.py','tests/test_icd_mapping_expansion.py','.github/workflows/icd-mapping-expansion.yml']
+  push:
+    branches: [main]
+    paths: ['src/icd_mapping_expansion.py','.github/workflows/icd-mapping-expansion.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mapping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        track: [disease_mechanism_clinical, symptom_phenotype, injury_poisoning_sequelae, external_cause_prevention_exposure, health_status_services, special_purpose_scope_review]
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_mapping_expansion.py'
+      - run: PYTHONPATH=src python src/icd_mapping_expansion.py --track ${{ matrix.track }} --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-map-${{ matrix.track }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
+  reconciliation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore exact pinned successful collection plans
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48373709930" | jq -e '.conclusion=="success" and .head_sha=="03c82f231b4e5b3d3a558c75cabca0354154753b"'
+          gh run download 48373709930 --name icd-exact-recovery-plan --dir plan/recovery
+          gh run download 48373709930 --name icd-mapping-and-priority-plan --dir plan/precision
+      - run: PYTHONPATH=src python src/icd_mapping_expansion.py --plan-root plan --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-map-reconciliation
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
+  consolidate:
+    runs-on: ubuntu-latest
+    needs: [mapping, reconciliation]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: icd-map-*
+          path: artifacts
+      - name: Verify all codes and publish consolidated coverage
+        run: |
+          python - <<'PY'
+          import json,collections
+          from pathlib import Path
+          root=Path("artifacts")
+          summaries=[json.loads(p.read_text()) for p in root.glob("*/summary.json")]
+          mapping=[s for s in summaries if s["mode"]=="mapping_packets"]
+          rec=[s for s in summaries if s["mode"]=="reconcile"]
+          rows=[r for p in root.glob("*/mapping_packets.json") for r in json.loads(p.read_text())]
+          manifest=json.loads(Path("migration/evidence/48265583773/full-icd-manifest/manifest.json").read_text())
+          assert len(rows)==len({r["code"] for r in rows})==2090
+          assert {r["code"] for r in rows}=={r["code"] for r in manifest["rows"]}
+          assert len(mapping)==6 and len(rec)==1 and rec[0]["planned_exact_queries"]==8288
+          assert sum(s["existing_provisional"] for s in mapping)==224
+          assert all(s["validated_mappings"]==s["new_pubmed_requests"]==0 for s in summaries)
+          assert all(not r["validated_mapping"] and r["dispatch_status"].startswith("hold") for r in rows)
+          out=Path("result");out.mkdir()
+          summary={"categories":len(rows),"tracks":len(mapping),"mapping":mapping,"reconciliation":rec[0],
+             "existing_provisional":224,"new_literal_drafts":sum(s["new_literal_drafts"] for s in mapping),
+             "new_codes_with_ontology_or_lexical_evidence":sum(s["new_codes_with_ontology_or_lexical_evidence"] for s in mapping),
+             "reserved_codes":sum(s["reserved_codes"] for s in mapping),"validated_mappings":0,"new_pubmed_requests":0}
+          (out/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
+          (out/"all_mapping_packets.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n")
+          print("MAPPING_EXPANSION_TOTAL",json.dumps(summary))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-mapping-expansion-summary
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
