@@ -1,0 +1,131 @@
+name: ICD archived mapping and recovery plans
+on:
+  pull_request:
+    paths: ['.github/workflows/icd-recovery-plan.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mapping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python src/icd_baseline_followup.py --selftest
+      - name: Rebuild exact-lexical and ontology-supported query candidates
+        run: |
+          set -euo pipefail
+          A=migration/evidence
+          python src/icd_baseline_followup.py --baseline "$A/48265583773" --ontology "$A/48264663303" --baseline-run 48265583773 --ontology-run 48264663303 --output result
+          python - <<'PY'
+          import csv,collections,json,math,hashlib
+          from pathlib import Path
+          a=Path("migration/evidence")
+          o=Path("result")
+          def read(p):
+              with p.open(encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
+          plan=json.loads((o/"precision_manifest.json").read_text())
+          audit={r["code"]:r for r in read(a/"48281236248/baseline-audit/baseline_repair_queue.csv")}
+          baseline={r["code"]:r for r in read(a/"48265583773/full-icd-results/icd_pubmed_counts.csv")}
+          review=read(o/"mapping_review.csv")
+          ready={r["code"]:r for r in plan["rows"]}
+          assert len(review)==len(audit)==len(baseline)==2090
+          assert len(ready)==len(plan["rows"]) and not any(r["validated"] for r in ready.values())
+          matrix=collections.Counter((audit[r["code"]]["decision"],r["query_plan_status"]) for r in review)
+          rows=[]
+          for r in review:
+              c=r["code"]
+              rows.append(dict(r,baseline_audit_status=audit[c]["decision"],query_candidate_available=c in ready,validated_mapping=False))
+          with (o/"mapping_repair_inventory.csv").open("w",encoding="utf-8-sig",newline="") as f:
+              w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+          def features(c):
+              if audit[c]["decision"]!="clean_provisional":return None
+              r=baseline[c]
+              v=[int(r[k]) for k in ("total","2016_2020","2021_2025")]
+              if min(v)<=0 or v[1]+v[2]>v[0]:return None
+              return math.log(v[0]),math.log(v[2]),math.log(v[2]/v[1])
+          selected={}
+          peers=[]
+          # The original gap findings are exploratory. The goal is to enlarge the
+          # peer pool, not to treat title-query counts as equivalent to curated counts.
+          for target in ("H40","J45","C34"):
+              v=features(target)
+              if target in ready:selected.setdefault(target,set()).add("target:"+target)
+              candidate=[]
+              if v is not None:
+                  for c in ready:
+                      if c==target:continue
+                      u=features(c)
+                      if u is None:continue
+                      delta=[abs(x-y) for x,y in zip(v,u)]
+                      if max(delta)>math.log(2):continue
+                      candidate.append((math.sqrt(sum(d*d for d in delta)/3),c))
+              candidate.sort()
+              for scope in ("chapter","global"):
+                  eligible=[(d,c) for d,c in candidate if scope=="global" or baseline[c]["chapter"]==baseline[target]["chapter"]][:10]
+                  for d,c in eligible:
+                      selected.setdefault(c,set()).add(target+":"+scope)
+                      peers.append(dict(target=target,peer=c,scope=scope,distance=round(d,7),mapping_status=ready[c]["mapping_status"],validated=False))
+              print("PEER_EXPANSION",json.dumps(dict(target=target,baseline_clean=v is not None,target_query_ready=target in ready,global_peers=sum(p["target"]==target and p["scope"]=="global" for p in peers),same_chapter_peers=sum(p["target"]==target and p["scope"]=="chapter" for p in peers))))
+          subset=dict(plan,category_count=len(selected),rows=[ready[c] for c in sorted(selected)],note="Priority provisional query plan; recount before any technique comparison.")
+          (o/"priority_precision_manifest.json").write_text(json.dumps(subset,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          (o/"priority_peer_plan.json").write_text(json.dumps({"targets":["H40","J45","C34"],"peers":peers,"reasons":{c:sorted(v) for c,v in selected.items()}},indent=2))
+          summary=dict(inventory=2090,query_plan_codes=len(ready),planned_precision_queries=13*len(ready),priority_codes=len(selected),priority_precision_queries=13*len(selected),repair_candidates_with_query_plan=sum(audit[c]["decision"]=="mapping_repair_required" for c in ready),zero_check_candidates_with_query_plan=sum(audit[c]["decision"]=="verify_zero_with_synonyms" for c in ready),mapping_audit_matrix=[dict(audit_status=k[0],query_status=k[1],count=v) for k,v in sorted(matrix.items())],validated_mappings=0,new_literature_requests=0)
+          (o/"mapping_plan_summary.json").write_text(json.dumps(summary,indent=2))
+          print("MAPPING_PLAN_SUMMARY",json.dumps(summary))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-mapping-and-priority-plan
+          path: result/
+          if-no-files-found: error
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract exact missing queries and reconcile checkpoint inventory
+        run: |
+          set -euo pipefail
+          PYTHONPATH=src python - <<'PY'
+          import collections,json,hashlib
+          from pathlib import Path
+          from icd_literature_screen import build_queries
+          from icd_baseline_audit import classify
+          a=Path("migration/evidence/48265583773")
+          m=json.loads((a/"full-icd-manifest/manifest.json").read_text())
+          expected={}
+          for i,row in enumerate(m["rows"]):
+              for metric,query in build_queries(row,m["snapshot_date"],"all").items():
+                  expected[(row["code"],metric,query)]=(i%16,row["non_disease_or_special"])
+          assert len(expected)==8360
+          records={};file_hashes={}
+          for shard in range(16):
+              p=a/f"full-icd-part-{shard}"/f"part-{shard}.jsonl"
+              raw=p.read_bytes();file_hashes[str(shard)]=hashlib.sha256(raw).hexdigest()
+              for line in raw.decode("utf-8").splitlines():
+                  r=json.loads(line);k=(r["code"],r["metric"],r["query"])
+                  assert k in expected and expected[k][0]==shard,k
+                  assert r["source_sha256"]==m["source_sha256"] and r["snapshot_date"]==m["snapshot_date"]
+                  records[k]=r
+          queue=[];classes=collections.Counter()
+          for k,(shard,special) in sorted(expected.items()):
+              r=records.get(k);kind=classify(r);classes[kind]+=1
+              if kind=="missing_or_error":
+                  queue.append(dict(code=k[0],metric=k[1],query=k[2],shard=shard,special_scope=special,prior_status=r.get("status") if r else "absent"))
+          assert len(queue)==1145
+          assert len(records)==7215
+          by_shard=collections.Counter(q["shard"] for q in queue)
+          by_scope=collections.Counter("special_scope" if q["special_scope"] else "disease_scope" for q in queue)
+          out=Path("result");out.mkdir()
+          for shard in sorted(by_shard):
+              (out/f"recover-shard-{shard}.json").write_text(json.dumps([q for q in queue if q["shard"]==shard],ensure_ascii=False,indent=2))
+          summary=dict(expected_queries=len(expected),archived_records=len(records),missing_queries=len(queue),missing_codes=len(set(q["code"] for q in queue)),missing_by_shard=dict(by_shard),missing_by_scope=dict(by_scope),status_counts=dict(classes),archive_sha256=file_hashes,source_repository="kimtk94/Paper_AI_Assistant",baseline_run=48265583773,requires_source_recovery_reconciliation_before_network=True,new_literature_requests=0)
+          (out/"recovery_plan_summary.json").write_text(json.dumps(summary,indent=2))
+          print("RECOVERY_PLAN_SUMMARY",json.dumps(summary))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-exact-recovery-plan
+          path: result/
+          if-no-files-found: error
