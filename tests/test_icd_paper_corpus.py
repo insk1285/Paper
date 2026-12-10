@@ -18,3 +18,34 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(set(r["abstract_mechanism_cues"]),{"oxidative_stress","cell_death"})
         self.assertFalse(r["mechanism_validated"])
         self.assertNotIn("abstract_sections",r)
+
+    def test_monotonic_checkpoint_growth(self):
+        import tempfile
+        from pathlib import Path
+        from icd_paper_corpus import load_state,write
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"state.json"
+            s=load_state(p,"stable",{"1":{}})
+            s["records"]={"1":{"pmid":"1"}};s["stop"]="complete";write(p,s)
+            g=load_state(p,"stable",{"1":{},"2":{}})
+            self.assertEqual(g["known_ids"],["1","2"])
+            self.assertEqual(g["stop"],"batch_limit")
+            self.assertEqual(g["records"],s["records"])
+            write(p,g)
+            with self.assertRaises(ValueError):load_state(p,"stable",{"1":{}})
+            with self.assertRaises(ValueError):load_state(p,"wrong",{"1":{},"2":{}})
+    def test_legacy_checkpoint_migration_holds(self):
+        import tempfile
+        from pathlib import Path
+        from icd_paper_corpus import load_state,write
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"state.json"
+            write(p,{"plan_sha256":"old","stop":"source_stop","records":{"1":{"pmid":"1"}}})
+            g=load_state(p,"new",{"1":{},"2":{}},"old")
+            self.assertEqual(g["version"],2)
+            self.assertEqual(g["stop"],"source_stop")
+            with self.assertRaises(ValueError):load_state(p,"new",{"1":{}},"other")
+    def test_limitation_cues_are_not_inferences(self):
+        r=annotate({"pmid":"1","doi":"","title":"Test","abstract_sections":[{"text":"Further studies are needed given the small sample size."}],"publication_types":[],"mesh":[]})
+        self.assertEqual(set(r["limitation_term_cues"]),{"future_research","small_sample"})
+        self.assertFalse(r["novelty_validated"])

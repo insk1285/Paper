@@ -5,6 +5,7 @@ from pathlib import Path
 from icd_checkpoint_collect import in_window, make_tasks, digest, restore, check_resume, sample_ids
 from icd_abstract_review import parse_xml, PATTERNS
 from icd_biological_review import CUES, TISSUES
+from icd_literature_evidence import identifiers
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
 MAX_IDS=100
@@ -37,6 +38,14 @@ def add_checkpoint(index,done):
             entry["links"].append({"code":r["code"],"metric":r["metric"],"kind":r["kind"],
                 "query_sha256":hash_text(r["query"]),"source":"checkpoint_pmid_sample","sample_complete":r["sample_complete"]})
     return index
+LIMITATIONS={
+    "small_sample":r"\bsmall sample(?: size)?\b",
+    "validation_needed":r"\b(?:requires? validation|further validation|independent validation needed)\b",
+    "future_research":r"\b(?:further studies|future research|additional studies)\b",
+    "observational_design":r"\b(?:observational study|cross.sectional study|retrospective study)\b",
+    "confounding":r"\b(?:residual confounding|unmeasured confound\w*)\b",
+    "generalizability":r"\b(?:limited generalizability|limited generalisability|generalizability is limited)\b",
+}
 def annotate(r):
     title=r["title"];abstract=" ".join(s["text"] for s in r["abstract_sections"])
     return {"pmid":r["pmid"],"doi":r["doi"],"title":title,"abstract_available":bool(abstract),
@@ -44,6 +53,7 @@ def annotate(r):
         "title_mechanism_cues":hits(title,CUES),"abstract_mechanism_cues":hits(abstract,CUES),
         "title_tissue_cues":hits(title,TISSUES),"abstract_tissue_cues":hits(abstract,TISSUES),
         "method_term_cues":hits(title+" "+abstract,PATTERNS),
+        "limitation_term_cues":hits(abstract,LIMITATIONS),
         "publication_types":r["publication_types"],"mesh":r["mesh"],
         "source":"https://pubmed.ncbi.nlm.nih.gov/"+r["pmid"]+"/",
         "mechanism_validated":False,"disease_scope_validated":False,"novelty_validated":False}
@@ -63,16 +73,28 @@ def request(ids):
     return [annotate(r)|{"retrieved_at":stamp,"response_sha256":hashlib.sha256(raw).hexdigest()} for r in records]
 def corpus_digest(index,plan_digest):
     return hash_text(json.dumps({"plan":plan_digest,"ids":sorted(index)},sort_keys=True,separators=(",",":")))
-def load_state(path,h,index):
-    if not path.exists():return {"plan_sha256":h,"stop":"new","records":{}}
+def load_state(path,h,index,legacy_h=None):
+    current=set(index)
+    if not path.exists():return {"version":2,"plan_sha256":h,"known_ids":sorted(current),"stop":"new","records":{}}
     s=json.loads(path.read_text())
-    if s["plan_sha256"]!=h or not set(s["records"])<=set(index):raise ValueError("paper checkpoint mismatch")
+    if not set(s["records"])<=current:raise ValueError("paper records missing from current index")
     if any(k!=r["pmid"] for k,r in s["records"].items()):raise ValueError("paper identity mismatch")
     if s["stop"] not in {"new","in_flight","source_stop","outside_ncbi_window","batch_limit","complete"}:
         raise ValueError("invalid paper stop reason")
+    if s.get("version")==2:
+        if s["plan_sha256"]!=h:raise ValueError("paper plan mismatch")
+        prior=s["known_ids"]
+        if len(prior)!=len(set(prior)) or not set(s["records"])<=set(prior) or not set(prior)<=current:
+            raise ValueError("paper index shrank or is inconsistent")
+    elif "version" not in s and legacy_h is not None and s["plan_sha256"]==legacy_h:
+        # Legacy state was bound to the exact initial corpus. Only migrate that exact digest.
+        s["version"]=2;s["plan_sha256"]=h
+    else:raise ValueError("unrecognized paper checkpoint lineage")
+    s["known_ids"]=sorted(current)
+    if s["stop"]=="complete" and len(s["records"])<len(current):s["stop"]="batch_limit"
     return s
-def enrich(index,h,path,scheduled):
-    s=load_state(path,h,index)
+def enrich(index,h,path,scheduled,legacy_h=None):
+    s=load_state(path,h,index,legacy_h)
     if scheduled and s["stop"] in {"in_flight","source_stop"}:return s,0
     pending=[x for x in sorted(index,key=lambda x:(not bool(index[x]["archived_titles"]),int(x))) if x not in s["records"]]
     attempts=0
@@ -103,6 +125,21 @@ def main():
     if a.live:check_resume(summary,tasks,h,done)
     elif summary["stop"]!="dry_run":raise ValueError("expected dry run")
     add_checkpoint(index,done)
+    initial_ids=len(index)
+    legacy_h=corpus_digest(index,h)
+    # Revalidate the expansion checkpoint against the exact frozen query plan.
+    from icd_staged_expansion import plan_rows,plan_hash,get_state
+    work=out/"expansion"
+    rows=plan_rows([json.loads(line) for line in (work/"query_reconciliation.jsonl").read_text().splitlines()])
+    eh=plan_hash(rows,h)
+    expansion_summary=json.loads((work/"expansion_summary.json").read_text())
+    if expansion_summary["plan_sha256"]!=eh:raise ValueError("expansion summary lineage mismatch")
+    expansion=get_state(work/"checkpoint.json",eh,rows)
+    if len(expansion["records"])!=expansion_summary["new_queries_returned"]:raise ValueError("expansion summary count mismatch")
+    metric_by={r["query_sha256"]:";".join(r["metrics"]) for r in rows}
+    extra={k:r|{"kind":"expansion","metric":metric_by[k]} for k,r in expansion["records"].items()}
+    add_checkpoint(index,extra)
+    stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]
     for r in index.values():
@@ -111,14 +148,48 @@ def main():
                 "tissue_title_cues":hits(title,TISSUES),"archived_method_cues":r["archived_method_cues"],
                 "validated":False})
     write(out/"archived_paper_title_cues.json",title_rows)
-    state={"records":{},"stop":"dry_run" if not a.live else "count_phase_incomplete"};attempts=0
+    path=out/"paper_checkpoint.json";attempts=0
+    state=load_state(path,stable_h,index,legacy_h) if a.live else {"records":{},"stop":"dry_run"}
     if a.live and summary["stop"]=="complete" and summary["remaining"]==0:
-        state,attempts=enrich(index,corpus_digest(index,h),out/"paper_checkpoint.json",a.scheduled)
+        state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h)
+    elif a.live:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
     write(out/"paper_derived_evidence.json",records)
-    codes={x["code"] for r in index.values() for x in r["links"]}
+    # DOI aliases are recorded separately. Multiple PMIDs for one DOI are a review flag,
+    # not a license to erase a publication or merge distinct records.
+    doi_index=C.defaultdict(set);doi_by_pmid=C.defaultdict(set)
+    for pmid,entry in index.items():
+        dois=entry["archived_dois"]+([state["records"][pmid].get("doi")] if pmid in state["records"] else [])
+        for doi in dois:
+            for ident in identifiers({"doi":doi}):
+                if ident.startswith("doi:"):
+                    doi_index[ident[4:]].add(pmid);doi_by_pmid[pmid].add(ident[4:])
+    doi_rows=[{"doi":doi,"pmids":sorted(ids),"identity_review_required":len(ids)>1} for doi,ids in sorted(doi_index.items())]
+    write(out/"doi_index.json",doi_rows)
+    identity_conflicts=[{"pmid":p,"dois":sorted(ds)} for p,ds in sorted(doi_by_pmid.items()) if len(ds)>1]
+    write(out/"paper_identity_conflicts.json",identity_conflicts)
+    by_code=C.defaultdict(set)
+    for pmid,entry in index.items():
+        for link in entry["links"]:by_code[link["code"]].add(pmid)
+    manifest=json.loads(Path("migration/evidence/48265583773/full-icd-manifest/manifest.json").read_text())
+    if not set(by_code)<={r["code"] for r in manifest["rows"]}:raise ValueError("unknown ICD paper link")
+    profiles=[]
+    for row in manifest["rows"]:
+        ids=by_code[row["code"]];enriched=ids & set(state["records"])
+        profiles.append({"code":row["code"],"label":row["label"],"chapter":row["chapter"],
+            "sampled_pmids":len(ids),"enriched_pmids":len(enriched),
+            "abstracts_available":sum(state["records"][x]["abstract_available"] for x in enriched),
+            "limitation_cue_pmids":sum(bool(state["records"][x].get("limitation_term_cues")) for x in enriched),
+            "status":"sample_review_required" if ids else "not_sampled",
+            "validated_novelty":False,"validated_mechanism":False})
+    assert len(profiles)==2090
+    write(out/"icd_paper_coverage.json",profiles)
+    codes=set(by_code)
     s={"archived_unique_pmids":archived,"unique_pmid_index":len(index),"additional_sampled_pmids":len(index)-archived,
-       "linked_icd_codes":len(codes),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),
+       "linked_icd_codes":len(codes),"initial_phase_pmids":initial_ids,"additional_expansion_pmids":len(index)-initial_ids,
+       "unique_doi_aliases":len(doi_rows),"doi_multiple_pmid_review":sum(r["identity_review_required"] for r in doi_rows),
+       "pmid_multiple_doi_review":len(identity_conflicts),"icd_coverage_rows":len(profiles),
+       "limitation_cue_records":sum(bool(r.get("limitation_term_cues")) for r in records),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),
        "paper_records_enriched":len(records),"abstracts_available":sum(r["abstract_available"] for r in records),
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
        "efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
