@@ -1,0 +1,273 @@
+{
+  "version": "icd-archived-concepts-v1",
+  "source_scope": "existing repository archive only",
+  "notes": "All six are analyst-proposed hypotheses. None are validated novel, causally established, or data-ready. The question IDs are source protocol anchors, not exact equivalence.",
+  "concepts": [
+    {
+      "id": "H40-01",
+      "code": "H40",
+      "question": "omics_independent_validation",
+      "priority": "P0",
+      "basis": "gap_screen_only",
+      "title": "Independent replication of a primary open-angle glaucoma molecular signature",
+      "hypothesis": "A prespecified molecular signature discovered in one primary open-angle glaucoma cohort has reproducible association direction and magnitude in a non-overlapping cohort with a comparable biospecimen and assay.",
+      "population": "Primary open-angle glaucoma, with a prespecified diagnostic definition and exclusion of secondary or angle-closure glaucoma.",
+      "comparison": "Cases versus clinically examined controls; use a discovery cohort and independent case-control replication cohort.",
+      "exposure": "Locked transcript or protein features, measured in the same tissue or biospecimen across cohorts. Do not pool blood and ocular tissue as equivalent.",
+      "endpoint": "Replication effect estimates, directional concordance and confidence intervals for prespecified features; diagnostic discrimination is secondary.",
+      "analysis": [
+        "Harmonize diagnosis, age, sex, tissue, assay, medications and batch before testing.",
+        "Use donor-level differential expression or adjusted protein regression in discovery; control FDR.",
+        "Lock feature identities, directions and thresholds before replication; report all attempted features.",
+        "Estimate replication effects and heterogeneity; treat cross-tissue results as separate mechanistic triangulation."
+      ],
+      "novelty_question": "Does independent replication address a specific failure of prior studies, rather than repeating an existing validated signature?",
+      "gap_anchor": {
+        "scope": "question",
+        "name": "omics_independent_validation"
+      },
+      "pmids": [],
+      "geo_accessions": [],
+      "required_data": [
+        "Disease-specific discovery matrix with participant identifiers and covariates",
+        "Independent replication matrix with equivalent phenotype, biospecimen and assay",
+        "Documented participant provenance and overlap review"
+      ],
+      "stop_rules": [
+        "No suitable independent cohort",
+        "No comparable assay or sample type",
+        "Existing prior study already validates the same signature and comparison"
+      ],
+      "evidence_limit": "Archived co-mention gap only; no disease-specific paper packet or verified dataset.",
+      "next_step": "Review the exact prior-study scope and identify an independent cohort; do not select features from the replication set.",
+      "novelty_validated": false,
+      "dataset_access_verified": false,
+      "analysis_executed": false,
+      "status": "hold_pending_review"
+    },
+    {
+      "id": "H40-02",
+      "code": "H40",
+      "question": "biomarker_prognosis",
+      "priority": "P0",
+      "basis": "gap_screen_only",
+      "title": "Baseline molecular markers of visual-field progression in primary open-angle glaucoma",
+      "hypothesis": "A baseline molecular marker is associated with subsequent confirmed visual-field progression after adjustment for established clinical predictors among patients with primary open-angle glaucoma.",
+      "population": "Patients with primary open-angle glaucoma and repeated standardized visual-field examinations; define time zero at molecular sampling.",
+      "comparison": "Higher versus lower baseline molecular marker values on a prespecified continuous scale; compare clinical-only and clinical-plus-marker analyses.",
+      "exposure": "Baseline protein or RNA marker measured before progression; candidate selection frozen before validation.",
+      "endpoint": "Time to confirmed visual-field progression using a prespecified clinical algorithm. Retinal nerve fiber layer slope is a secondary endpoint, analyzed separately.",
+      "analysis": [
+        "Prespecify progression criteria, time origin, censoring and minimum examination quality.",
+        "Fit adjusted Cox model with age, baseline visual-field severity, intraocular pressure and treatment history; assess proportional hazards and informative follow-up.",
+        "Evaluate added prognostic value only with optimism correction and an independent validation cohort; report calibration and discrimination with uncertainty.",
+        "Check treatment changes, missingness and competing events; avoid treating repeated eyes as independent participants."
+      ],
+      "novelty_question": "Is the same marker already prospectively associated with confirmed visual-field progression after clinical adjustment and externally validated?",
+      "gap_anchor": {
+        "scope": "question",
+        "name": "biomarker_prognosis"
+      },
+      "pmids": [],
+      "geo_accessions": [],
+      "required_data": [
+        "Baseline molecular measurements with dated collection",
+        "Longitudinal visual fields and treatment history",
+        "Events, follow-up and external validation cohort"
+      ],
+      "stop_rules": [
+        "Cross-sectional diagnosis data only",
+        "Outcome definition or time ordering unavailable",
+        "Inadequate progression events or preexisting identical externally validated study"
+      ],
+      "evidence_limit": "Archived co-mention gap only; no verified longitudinal molecular cohort or direct paper packet.",
+      "next_step": "Confirm progression definition, cohort availability and event count before power calculation.",
+      "novelty_validated": false,
+      "dataset_access_verified": false,
+      "analysis_executed": false,
+      "status": "hold_pending_review"
+    },
+    {
+      "id": "G20-01",
+      "code": "G20",
+      "question": "gwas_eas",
+      "priority": "P0",
+      "basis": "archived_paper_metadata",
+      "title": "Distinguish susceptibility loci from cognitive progression loci in Parkinson disease",
+      "hypothesis": "Genetic susceptibility effects for Parkinson disease need not predict subsequent cognitive decline within affected patients; prespecified progression loci may show different associations after accounting for ancestry and baseline disease severity.",
+      "population": "Clinically diagnosed Parkinson disease patients, with incident or clearly defined baseline and longitudinal cognitive assessment; East Asian discovery preferred where compatible data exist.",
+      "comparison": "Susceptibility case-control genetic effects versus within-case cognitive progression effects; compare across ancestry only after phenotype and allele harmonization.",
+      "exposure": "Prespecified susceptibility and progression variants from archived evidence, including DPP6-associated loci only if exact variant and effect allele are verified; GPNMB is mechanistic context, not a presumed progression marker.",
+      "endpoint": "Within-patient cognitive decline, defined by repeated assessment or time to a prespecified confirmed cognitive outcome; susceptibility effect is a separate comparator.",
+      "analysis": [
+        "Extract exact SNPs, effect alleles, build, ancestry, progression phenotype and prior cohort membership.",
+        "Estimate association using a longitudinal mixed model or survival model appropriate to the actual endpoint.",
+        "Compare prespecified effect directions and uncertainty, not P-value significance alone; assess index-event bias and survival selection.",
+        "Seek replication in an independent PD progression cohort with matching endpoint; no PRS clinical claims without validation."
+      ],
+      "novelty_question": "Has the same susceptibility-versus-progression comparison already been performed with independent replication and matched cognitive endpoints?",
+      "gap_anchor": null,
+      "pmids": [
+        "35981040",
+        "35616254",
+        "38875006",
+        "38155330",
+        "39596444"
+      ],
+      "geo_accessions": [],
+      "required_data": [
+        "PD susceptibility GWAS effect estimates",
+        "PD longitudinal cognitive progression variant effects or participant-level genotypes and outcomes",
+        "Ancestry matched LD and independent progression validation"
+      ],
+      "stop_rules": [
+        "Only PD case-control GWAS available",
+        "Progression endpoints cannot be harmonized",
+        "Variant, allele or cohort overlap unresolved"
+      ],
+      "evidence_limit": "Five archived titles and method cues, not full-text reviewed; no validated dataset access.",
+      "next_step": "Extract variant-level and outcome definitions from the named studies when access is available; prioritize cognitive progression over nonspecific GWAS.",
+      "novelty_validated": false,
+      "dataset_access_verified": false,
+      "analysis_executed": false,
+      "status": "hold_pending_review"
+    },
+    {
+      "id": "J45-01",
+      "code": "J45",
+      "question": "gwas_single_cell",
+      "priority": "P0",
+      "basis": "archived_geo_metadata",
+      "title": "17q21/GSDMB and epithelial interferon response in childhood asthma",
+      "hypothesis": "GSDMB-associated genetic variation is linked to a reproducible airway epithelial interferon-response signature under relevant viral or inflammatory conditions; context and tissue dependence must be explicitly tested.",
+      "population": "Childhood asthma or wheeze cohorts with genotypes and epithelial transcriptomic measurements; define asthma and wheeze strata separately.",
+      "comparison": "Genotype groups within the primary dataset and predefined inflammatory or viral exposure contexts; functional dataset comparison is triangulation, not independent replication.",
+      "exposure": "17q21 variation and GSDMB expression; rs72163891 is a metadata-derived candidate requiring genotype, allele and build confirmation.",
+      "endpoint": "Prespecified interferon response gene-set expression at donor level, with GSDMB expression as a secondary mechanistic association.",
+      "analysis": [
+        "Audit GSE252637 sample/participant linkage, genotype annotation, tissue, clinical labels and RNA-seq data availability.",
+        "Use participant-level adjusted regression or genotype-by-condition interaction only if supported by design; assess linkage disequilibrium and cell composition.",
+        "Compare direction of IFN-response signatures in GSE314289 as functional context if cell type and contrast are compatible.",
+        "Treat GSE328314/GSE328305 as paired candidate resources from one study, not two independent cohorts or interchangeable airway tissues."
+      ],
+      "novelty_question": "Does the exact genotype-by-context comparison add to the existing GSDMB host-defense study rather than reanalyzing its original result?",
+      "gap_anchor": null,
+      "pmids": [],
+      "geo_accessions": [
+        "GSE252637",
+        "GSE314289",
+        "GSE328314",
+        "GSE328305"
+      ],
+      "required_data": [
+        "Genotype-to-RNA sample linkage and exact variant alleles",
+        "Donor-level expression and exposure context",
+        "Independent airway cohort if replication is claimed"
+      ],
+      "stop_rules": [
+        "No linked genotype-expression data",
+        "Study already reports the same genotype-by-context result",
+        "Tissue or donor context incompatible for replication"
+      ],
+      "evidence_limit": "GEO titles and archived summaries only; accession metadata are not proof of available data or a verified single-cell assay.",
+      "next_step": "Inspect GSE252637 sample schema and primary study question first; only then decide a bulk or single-cell approach.",
+      "novelty_validated": false,
+      "dataset_access_verified": false,
+      "analysis_executed": false,
+      "status": "hold_pending_review"
+    },
+    {
+      "id": "C34-01",
+      "code": "C34",
+      "question": "gwas_eur_eas",
+      "priority": "P1",
+      "basis": "archived_paper_metadata",
+      "title": "Smoking-stratified genetic and regulatory heterogeneity in lung adenocarcinoma",
+      "hypothesis": "A prespecified subset of susceptibility loci may differ in effect or regulatory context between East Asian never-smokers and appropriately matched comparator strata after controlling phenotype and ancestry differences.",
+      "population": "Histologically confirmed lung adenocarcinoma with defined never-smoking strata and compatible case-control definitions.",
+      "comparison": "Never-smoker versus smoker strata within ancestry if both are available; EAS versus EUR within matched smoking and histology strata as a separate comparison.",
+      "exposure": "Locked previously reported susceptibility variants and candidate regulatory features; exact loci must be extracted from the studies.",
+      "endpoint": "Stratum-specific log odds ratios and heterogeneity estimates; colocalization posterior probabilities for relevant QTL as secondary evidence.",
+      "analysis": [
+        "Review archived EAS/EUR GWAS, smoking-independent meta-analysis, PRS and cell-type studies for direct overlap before designing an extension.",
+        "Harmonize genome build, alleles, MAF, imputation, ancestry-specific LD and histology.",
+        "Test effect heterogeneity without conflating smoking and ancestry; account for participant overlap.",
+        "If justified by new comparison, test relevant eQTL/sQTL colocalization with multi-signal sensitivity and independent validation."
+      ],
+      "novelty_question": "Can a distinct smoking-by-ancestry or tissue-specific question be defined beyond existing 2023-2024 ancestry, PRS and cell-context studies?",
+      "gap_anchor": {
+        "scope": "technology",
+        "name": "gwas"
+      },
+      "pmids": [
+        "37236969",
+        "38978671",
+        "39266564",
+        "39366959",
+        "36939399",
+        "31326317"
+      ],
+      "geo_accessions": [],
+      "required_data": [
+        "Smoking and histology stratified GWAS statistics",
+        "Comparable ancestry-specific LD and relevant QTL",
+        "Cohort overlap metadata"
+      ],
+      "stop_rules": [
+        "No separable smoking and ancestry strata",
+        "Same analysis already published",
+        "GWAS/QTL access or phenotype harmonization unresolved"
+      ],
+      "evidence_limit": "Strong prior overlap signals; original all-ancestry GWAS gap is fragile and does not establish a subtype-specific gap.",
+      "next_step": "Conduct overlap review of the six archived paper records and abandon a generic EAS GWAS as a stand-alone novelty claim.",
+      "novelty_validated": false,
+      "dataset_access_verified": false,
+      "analysis_executed": false,
+      "status": "hold_pending_review"
+    },
+    {
+      "id": "E11-01",
+      "code": "E11",
+      "question": "gwas_eas",
+      "priority": "P1",
+      "basis": "archived_paper_metadata",
+      "title": "Differentiate type 2 diabetes susceptibility from diabetic kidney disease susceptibility",
+      "hypothesis": "Some type 2 diabetes risk loci may have different association patterns with kidney complications among patients with type 2 diabetes; shared associations require evaluation of case selection and kidney phenotype.",
+      "population": "East Asian type 2 diabetes patients with prespecified chronic kidney disease or diabetic kidney disease phenotype; clinically comparable T2D patients without kidney disease.",
+      "comparison": "Population T2D case-control susceptibility estimates versus within-T2D kidney complication estimates. Cross-ancestry comparisons only with compatible definitions.",
+      "exposure": "Prespecified T2D-associated variants and kidney-related variants; exact variants and alleles to be reviewed before selection.",
+      "endpoint": "Within-T2D kidney complication association, with eGFR decline and albuminuria analyzed separately if available.",
+      "analysis": [
+        "Review existing EAS T2D GWAS, DKD GWAS and multi-ancestry mechanism papers for overlap.",
+        "Define kidney outcome and ascertainment; avoid mixing diabetic etiology with any CKD without sensitivity analysis.",
+        "Harmonize variant and ancestry definitions; examine selection/index-event bias and sample overlap.",
+        "Estimate association and effect heterogeneity; require independent replication and avoid assuming T2D causality from a within-case association."
+      ],
+      "novelty_question": "Is a matched EAS susceptibility-versus-complication comparison with a consistent kidney phenotype and independent replication genuinely missing?",
+      "gap_anchor": null,
+      "pmids": [
+        "32499647",
+        "29703844",
+        "38443691",
+        "37364045"
+      ],
+      "geo_accessions": [],
+      "required_data": [
+        "EAS T2D GWAS statistics",
+        "Within-T2D DKD association statistics or participant-level data with kidney phenotyping",
+        "LD and participant provenance"
+      ],
+      "stop_rules": [
+        "DKD definition inconsistent",
+        "No appropriate within-T2D comparator",
+        "Prior work covers the same comparison"
+      ],
+      "evidence_limit": "Archived titles and cues support a hypothesis only; no GWAS data files verified.",
+      "next_step": "Verify DKD phenotype and ancestry in the archived paper records before requesting data.",
+      "novelty_validated": false,
+      "dataset_access_verified": false,
+      "analysis_executed": false,
+      "status": "hold_pending_review"
+    }
+  ]
+}
