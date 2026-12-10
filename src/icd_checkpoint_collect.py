@@ -6,8 +6,9 @@ from zoneinfo import ZoneInfo
 from icd_precision_screen import queries
 
 def key(t): return (t["kind"],t["code"],t["metric"],t["query"])
-def in_window():
-    n=dt.datetime.now(ZoneInfo("America/New_York"))
+def in_window(now=None):
+    tz=ZoneInfo("America/New_York")
+    n=dt.datetime.now(tz) if now is None else now.astimezone(tz)
     return n.weekday()>=5 or n.hour>=21 or n.hour<5
 
 def make_tasks(root):
@@ -39,6 +40,27 @@ def restore(path,tasks,h):
             done[key(r)]=r
     return done
 
+def check_resume(summary, tasks, h, done):
+    """Fail closed on mismatched or incomplete checkpoint metadata."""
+    if summary.get("plan_sha256")!=h or summary.get("planned")!=len(tasks):
+        raise ValueError("checkpoint summary plan mismatch")
+    expected={"remaining":len(tasks)-len(done),
+              "clean":sum(r["status"]=="ok" for r in done.values()),
+              "warnings":sum(r["status"]=="query_warning" for r in done.values()),
+              "baseline_returned":sum(r["kind"]=="baseline" for r in done.values()),
+              "precision_returned":sum(r["kind"]=="precision" for r in done.values())}
+    if any(summary.get(k)!=v for k,v in expected.items()):
+        raise ValueError("checkpoint summary count mismatch")
+    if summary.get("stop") not in {"complete","outside_ncbi_window","source_stop","source_reconciliation_required"}:
+        raise ValueError("unknown prior stop reason")
+    if (summary["stop"]=="complete")!=(expected["remaining"]==0):
+        raise ValueError("checkpoint completion mismatch")
+
+def scheduled_hold(summary):
+    # Source errors and legacy-source uncertainty need explicit manual review.
+    return summary is not None and summary["stop"] in {
+        "source_stop", "source_reconciliation_required"}
+
 def fetch(q):
     params=dict(db="pubmed",term=q,retmode="json",retmax=0,tool="ICDResearchEvidence")
     if os.environ.get("NCBI_EMAIL"):params["email"]=os.environ["NCBI_EMAIL"]
@@ -66,11 +88,20 @@ def reconcile():
     return d["total_count"]<=len(d["workflow_runs"]) and not any(r["event"] in ("schedule","workflow_dispatch") for r in d["workflow_runs"])
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--dry-run",action="store_true");p.add_argument("--plan",type=Path,default=Path("plan"));p.add_argument("--output",type=Path,default=Path("result"));a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--dry-run",action="store_true");p.add_argument("--scheduled",action="store_true");p.add_argument("--plan",type=Path,default=Path("plan"));p.add_argument("--output",type=Path,default=Path("result"));a=p.parse_args()
     assert os.environ.get("GITHUB_REPOSITORY") in (None,"insk1285/Paper")
     tasks=make_tasks(a.plan);h=digest(tasks);a.output.mkdir(exist_ok=True,parents=True)
-    path=a.output/"checkpoint.jsonl";path.touch(exist_ok=True)
-    done=restore(path,tasks,h);restored=len(done);attempts=0;stop="dry_run" if a.dry_run else "complete"
+    path=a.output/"checkpoint.jsonl"; prior_path=a.output/"summary.json"
+    if path.exists()!=prior_path.exists():
+        raise ValueError("checkpoint and summary must be restored together")
+    prior=json.loads(prior_path.read_text()) if prior_path.exists() else None
+    path.touch(exist_ok=True)
+    done=restore(path,tasks,h)
+    if prior is not None:check_resume(prior,tasks,h,done)
+    if a.scheduled and scheduled_hold(prior):
+        print("COLLECTION_HOLD",prior["stop"],"manual source review required",flush=True)
+        return 0
+    restored=len(done);attempts=0;stop="dry_run" if a.dry_run else "complete"
     baseline_allowed=False
     if not a.dry_run and in_window():
         try:baseline_allowed=reconcile()
@@ -90,5 +121,5 @@ def main():
     s=dict(planned=len(tasks),restored=restored,new_attempts=attempts,clean=sum(r["status"]=="ok" for r in done.values()),warnings=sum(r["status"]=="query_warning" for r in done.values()),baseline_returned=sum(r["kind"]=="baseline" for r in done.values()),precision_returned=sum(r["kind"]=="precision" for r in done.values()),remaining=len(tasks)-len(done),stop=stop,plan_sha256=h,validated_mappings=0,validated_novelty_claims=0)
     (a.output/"summary.json").write_text(json.dumps(s,indent=2)+"\n")
     print("COLLECTION_SUMMARY",json.dumps(s),flush=True)
-    return 0 if a.dry_run or not s["remaining"] else 2
+    return 0 if a.dry_run or not s["remaining"] or stop=="outside_ncbi_window" else 2
 if __name__=="__main__":raise SystemExit(main())
