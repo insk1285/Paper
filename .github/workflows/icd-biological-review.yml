@@ -1,0 +1,62 @@
+name: ICD biological review and pinned MeSH evidence
+on:
+  pull_request:
+    paths: ['src/icd_biological_review.py','src/icd_mesh_full_review.py','tests/test_icd_biological_review.py','.github/workflows/icd-biological-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [biology, mesh]
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_biological_review.py'
+      - name: Execute review
+        run: |
+          if [ "${{ matrix.mode }}" = biology ]; then
+            PYTHONPATH=src python src/icd_biological_review.py --output result
+          else
+            PYTHONPATH=src python src/icd_mesh_full_review.py --output result
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-bioreview-${{ matrix.mode }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
+  consolidate:
+    needs: review
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: icd-bioreview-*
+          path: artifacts
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows={s["mode"]:s for p in Path("artifacts").glob("*/summary.json") for s in [json.loads(p.read_text())]}
+          b,m=rows["biology"],rows["mesh"]
+          assert set(rows)=={"biology","mesh"}
+          assert b["categories"]==m["categories"]==2090
+          assert b["mechanism_slots"]==33440 and b["method_slots"]==41800 and b["gene_handoff_codes"]==2090
+          assert b["validated_mechanisms"]==b["validated_applicability"]==b["validated_gene_links"]==m["validated_mappings"]==0
+          assert b["new_pubmed_requests"]==m["new_pubmed_requests"]==0
+          assert m["source_status"] in {"unavailable","hash_mismatch_hold","pinned_source_verified"}
+          if m["source_status"]!="pinned_source_verified":assert m["candidate_codes"]==0
+          o=Path("result");o.mkdir()
+          (o/"summary.json").write_text(json.dumps(rows,indent=2))
+          print("BIOLOGY_MESH_TOTAL",json.dumps(rows))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-bioreview-summary
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
