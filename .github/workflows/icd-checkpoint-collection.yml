@@ -1,7 +1,7 @@
 name: ICD destination checkpoint collection
 on:
   pull_request:
-    paths: ['src/icd_checkpoint_collect.py','tests/test_icd_checkpoint_resume.py','.github/workflows/icd-checkpoint-collection.yml']
+    paths: ['src/icd_checkpoint_collect.py','src/icd_paper_corpus.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
   schedule:
     # 21:37 EST / 22:37 EDT. Collector also rechecks the actual ET window.
     - cron: '37 2 * * *'
@@ -29,7 +29,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test resume safety and timezone boundaries
-        run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_checkpoint_resume.py'
+        run: |
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_checkpoint_resume.py'
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_corpus.py'
       - name: Restore pinned successful plans
         run: |
           set -euo pipefail
@@ -58,6 +60,13 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then args+=(--dry-run); fi
           if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
           PYTHONPATH=src python src/icd_checkpoint_collect.py "${args[@]}"
+      - name: Index sampled PMIDs and enrich bounded abstract batches
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--live); fi
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
+          PYTHONPATH=src python src/icd_paper_corpus.py --plan plan --output result "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

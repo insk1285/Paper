@@ -61,8 +61,14 @@ def scheduled_hold(summary):
     return summary is not None and summary["stop"] in {
         "source_stop", "source_reconciliation_required"}
 
+def sample_ids(payload,count):
+    ids=payload.get("idlist")
+    if not isinstance(ids,list) or len(ids)>min(10,count) or any(not isinstance(x,str) or not x.isdigit() or int(x)<=0 for x in ids) or len(set(ids))!=len(ids):
+        raise ValueError("invalid PMID sample")
+    return ids
+
 def fetch(q):
-    params=dict(db="pubmed",term=q,retmode="json",retmax=0,tool="ICDResearchEvidence")
+    params=dict(db="pubmed",term=q,retmode="json",retmax=10,sort="relevance",tool="ICDResearchEvidence")
     if os.environ.get("NCBI_EMAIL"):params["email"]=os.environ["NCBI_EMAIL"]
     url="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?"+urllib.parse.urlencode(params)
     time.sleep(1.2)
@@ -75,7 +81,8 @@ def fetch(q):
         r=d["esearchresult"];n=int(r["count"])
         if n<0:raise ValueError("negative count")
         w=r.get("warninglist",{});e=r.get("errorlist",{})
-        return dict(status="query_warning" if w or e else "ok",count=n,warnings=w,query_errors=e,query_translation=r.get("querytranslation",""),response_sha256=hashlib.sha256(raw).hexdigest())
+        ids=sample_ids(r,n) if not w and not e else []
+        return dict(status="query_warning" if w or e else "ok",count=n,warnings=w,query_errors=e,query_translation=r.get("querytranslation",""),response_sha256=hashlib.sha256(raw).hexdigest(),sample_pmids=ids,sample_complete=not w and not e and n==len(ids),sample_sort="relevance")
     except urllib.error.HTTPError as e:
         return dict(status="source_stop",count=None,http_status=e.code,retry_after=e.headers.get("Retry-After"))
     except (OSError,ValueError,KeyError,TypeError) as e:

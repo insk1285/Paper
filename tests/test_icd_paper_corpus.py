@@ -1,0 +1,20 @@
+import unittest
+from icd_checkpoint_collect import sample_ids
+from icd_paper_corpus import archive_index, add_checkpoint, annotate, corpus_digest
+class CorpusTests(unittest.TestCase):
+    def test_id_sampling(self):
+        self.assertEqual(sample_ids({"idlist":["123","456"]},20),["123","456"])
+        for ids in (["abc"],["123","123"],["0"],None):
+            with self.assertRaises(ValueError):sample_ids({"idlist":ids},20)
+    def test_archive_and_checkpoint_links(self):
+        r={"pmid":"1","title":"Asthma","doi":"10.1/a","method_term_cues":{"gwas":True}}
+        idx=archive_index([{"code":"J45","question":"gwas_eas","papers":[{"records":[r]}]}])
+        add_checkpoint(idx,{1:{"status":"ok","sample_pmids":["1","2"],"count":10,"code":"A00","metric":"total","kind":"baseline","query":"x","sample_complete":False}})
+        self.assertEqual(len(idx),2)
+        self.assertEqual(len(idx["1"]["links"]),2)
+        self.assertEqual(corpus_digest(idx,"h"),corpus_digest(dict(reversed(list(idx.items()))),"h"))
+    def test_abstract_cues_are_not_claims(self):
+        r=annotate({"pmid":"1","doi":"","title":"Asthma","abstract_sections":[{"text":"Oxidative stress and apoptosis."}],"publication_types":[],"mesh":[]})
+        self.assertEqual(set(r["abstract_mechanism_cues"]),{"oxidative_stress","cell_death"})
+        self.assertFalse(r["mechanism_validated"])
+        self.assertNotIn("abstract_sections",r)
