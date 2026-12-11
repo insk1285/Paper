@@ -15,8 +15,8 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: icd-pubmed-screen
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('icd-pubmed-pr-{0}', github.event.pull_request.number) || 'icd-pubmed-screen' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   collect:
     if: github.repository == 'insk1285/Paper'
@@ -61,13 +61,6 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then args+=(--dry-run); fi
           if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
           PYTHONPATH=src python src/icd_checkpoint_collect.py "${args[@]}"
-      - name: Index sampled PMIDs and enrich bounded abstract batches
-        run: |
-          set -euo pipefail
-          args=()
-          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--live); fi
-          if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
-          PYTHONPATH=src python src/icd_paper_corpus.py --plan plan --output result "${args[@]}"
       - name: Build or execute staged expansion after original collection
         run: |
           set -euo pipefail
@@ -75,6 +68,13 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--live); fi
           if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
           PYTHONPATH=src python src/icd_staged_expansion.py --plan plan --output result "${args[@]}"
+      - name: Index sampled PMIDs and enrich bounded abstract batches
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--live); fi
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
+          PYTHONPATH=src python src/icd_paper_corpus.py --plan plan --output result "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

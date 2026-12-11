@@ -5,14 +5,51 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('icd-archive-pr-{0}', github.event.pull_request.number) || format('icd-archive-manual-{0}', github.run_id) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   review:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python migration/run_offline_review.py
+        with:
+          fetch-depth: 2
+      - name: Check archived evidence dependency changes
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then
+            echo "run_full=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          test -n "$BASE_SHA"
+          if ! git cat-file -e "$BASE_SHA^{commit}"; then
+            git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          fi
+          # Archived review imports only Python standard library. Its complete
+          # repository dependency set is migration/**, its script, and this workflow.
+          set +e
+          git diff --quiet "$BASE_SHA" HEAD -- migration/ src/icd_archived_review.py .github/workflows/icd-offline-review.yml
+          rc=$?
+          set -e
+          case "$rc" in
+            0)
+              echo "run_full=false" >> "$GITHUB_OUTPUT"
+              echo "ARCHIVE_REVIEW_SKIPPED unchanged archive and review dependencies"
+              ;;
+            1) echo "run_full=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "Cannot determine archive change scope" >&2; exit "$rc" ;;
+          esac
+      - name: Verify archived evidence and reproduce archived review
+        if: steps.scope.outputs.run_full == 'true'
+        run: python migration/run_offline_review.py
       - uses: actions/upload-artifact@v4
+        if: steps.scope.outputs.run_full == 'true'
         with:
           name: icd-archived-review
           path: migration/offline-output/
+          if-no-files-found: error
