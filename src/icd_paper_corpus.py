@@ -113,6 +113,24 @@ def enrich(index,h,path,scheduled,legacy_h=None):
     else:s["stop"]="complete" if len(s["records"])==len(index) else "batch_limit"
     write(path,s)
     return s,attempts
+def coverage_profiles(manifest,index,records):
+    by_code=C.defaultdict(set)
+    for pmid,entry in index.items():
+        for link in entry["links"]:by_code[link["code"]].add(pmid)
+    if not set(by_code)<={r["code"] for r in manifest["rows"]}:raise ValueError("unknown ICD paper link")
+    profiles=[]
+    for row in manifest["rows"]:
+        ids=by_code.get(row["code"],set());enriched=ids & set(records)
+        profiles.append({"code":row["code"],"label":row["label"],"chapter":row["chapter"],
+            "sampled_pmids":len(ids),"enriched_pmids":len(enriched),
+            "abstracts_available":sum(records[x]["abstract_available"] for x in enriched),
+            "limitation_cue_pmids":sum(bool(records[x].get("limitation_term_cues")) for x in enriched),
+            "status":"sample_review_required" if ids else "not_sampled",
+            "validated_novelty":False,"validated_mechanism":False})
+    linked=len(by_code)
+    if linked!=sum(r["sampled_pmids"]>0 for r in profiles):raise ValueError("ICD coverage count mismatch")
+    return profiles,linked
+
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--plan",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True);p.add_argument("--live",action="store_true");p.add_argument("--scheduled",action="store_true")
@@ -168,25 +186,13 @@ def main():
     write(out/"doi_index.json",doi_rows)
     identity_conflicts=[{"pmid":p,"dois":sorted(ds)} for p,ds in sorted(doi_by_pmid.items()) if len(ds)>1]
     write(out/"paper_identity_conflicts.json",identity_conflicts)
-    by_code=C.defaultdict(set)
-    for pmid,entry in index.items():
-        for link in entry["links"]:by_code[link["code"]].add(pmid)
     manifest=json.loads(Path("migration/evidence/48265583773/full-icd-manifest/manifest.json").read_text())
-    if not set(by_code)<={r["code"] for r in manifest["rows"]}:raise ValueError("unknown ICD paper link")
-    profiles=[]
-    for row in manifest["rows"]:
-        ids=by_code[row["code"]];enriched=ids & set(state["records"])
-        profiles.append({"code":row["code"],"label":row["label"],"chapter":row["chapter"],
-            "sampled_pmids":len(ids),"enriched_pmids":len(enriched),
-            "abstracts_available":sum(state["records"][x]["abstract_available"] for x in enriched),
-            "limitation_cue_pmids":sum(bool(state["records"][x].get("limitation_term_cues")) for x in enriched),
-            "status":"sample_review_required" if ids else "not_sampled",
-            "validated_novelty":False,"validated_mechanism":False})
+    profiles,linked=coverage_profiles(manifest,index,state["records"])
     assert len(profiles)==2090
+    if not a.live:assert archived==54 and linked==3 and len(index)==54
     write(out/"icd_paper_coverage.json",profiles)
-    codes=set(by_code)
     s={"archived_unique_pmids":archived,"unique_pmid_index":len(index),"additional_sampled_pmids":len(index)-archived,
-       "linked_icd_codes":len(codes),"initial_phase_pmids":initial_ids,"additional_expansion_pmids":len(index)-initial_ids,
+       "linked_icd_codes":linked,"initial_phase_pmids":initial_ids,"additional_expansion_pmids":len(index)-initial_ids,
        "unique_doi_aliases":len(doi_rows),"doi_multiple_pmid_review":sum(r["identity_review_required"] for r in doi_rows),
        "pmid_multiple_doi_review":len(identity_conflicts),"icd_coverage_rows":len(profiles),
        "limitation_cue_records":sum(bool(r.get("limitation_term_cues")) for r in records),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),

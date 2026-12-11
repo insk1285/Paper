@@ -15,8 +15,8 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: icd-pubmed-screen
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('icd-pubmed-pr-{0}', github.event.pull_request.number) || 'icd-pubmed-screen' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   collect:
     if: github.repository == 'insk1285/Paper'

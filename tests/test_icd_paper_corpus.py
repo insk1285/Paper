@@ -49,3 +49,15 @@ class CorpusTests(unittest.TestCase):
         r=annotate({"pmid":"1","doi":"","title":"Test","abstract_sections":[{"text":"Further studies are needed given the small sample size."}],"publication_types":[],"mesh":[]})
         self.assertEqual(set(r["limitation_term_cues"]),{"future_research","small_sample"})
         self.assertFalse(r["novelty_validated"])
+
+    def test_coverage_excludes_unsampled_categories(self):
+        from icd_paper_corpus import coverage_profiles
+        m={"rows":[{"code":c,"label":c,"chapter":"I"} for c in ["A00","A01","A02"]]}
+        index={"1":{"links":[{"code":"A00"},{"code":"A01"},{"code":"A00"}]},
+               "2":{"links":[{"code":"A00"}]}}
+        rows,linked=coverage_profiles(m,index,{"1":{"abstract_available":True,"limitation_term_cues":["small_sample"]}})
+        self.assertEqual(linked,2)
+        self.assertEqual([r["sampled_pmids"] for r in rows],[2,1,0])
+        self.assertEqual(rows[2]["status"],"not_sampled")
+        self.assertEqual(rows[0]["enriched_pmids"],1)
+        self.assertEqual(rows[1]["limitation_cue_pmids"],1)
