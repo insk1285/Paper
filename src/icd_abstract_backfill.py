@@ -78,3 +78,73 @@ def progress(records,holds):
         "subtype_abstract_records":sum(subtype_complete(r) for r in records.values()),
         "subtype_abstract_backfill_pending":sum(p not in holds and r.get("abstract_available") and not subtype_complete(r) for p,r in records.items()),
         "legacy_abstract_backfill_held":len(holds)}
+
+
+def pending_learning(index,records,unresolved,holds,carryover=()):
+    """Disjoint actionable/held states; completed metadata is not full-text learning."""
+    new=set(index)-set(records)-set(unresolved)
+    legacy=eligible_backfill(records,holds)
+    if not isinstance(carryover,(tuple,list)) or len(carryover)!=len(set(carryover)) or not set(carryover)<=set(index):
+        raise ValueError("invalid learning carryover identities")
+    carried=[p for p in carryover if p in new or p in legacy]
+    return {"metadata_pending_pmids":sorted(new,key=int),
+        "abstract_backfill_pending_pmids":sorted(legacy,key=int),
+        "carryover_pmids":carried,
+        "source_review_pmids":sorted(unresolved,key=int),
+        "structure_review_pmids":sorted(holds,key=int),
+        "summary":{"metadata_pending":len(new),"abstract_backfill_pending":len(legacy),
+            "actionable_pending":len(new)+len(legacy),"carryover_pending":len(carried),
+            "source_review_hold":len(unresolved),"structure_review_hold":len(holds),
+            "metadata_available":len(records),
+            "metadata_with_no_abstract":sum(not r.get("abstract_available") for r in records.values()),
+            "completed_current_abstract_rules":sum(bool(r.get("abstract_available")) and p not in legacy and p not in holds for p,r in records.items())}}
+
+def choose_incremental(index,records,unresolved,holds,groups,limit=400,first=(),discovery_groups=(),carryover=(),prior_known_ids=None):
+    """Mix unfinished work, new arrivals and missing abstract layers in one tranche.
+
+    Recovery remains first; normal carryover is bounded to half the budget.
+    Reserve one fifth for new arrivals when available. Existing mixed selection
+    supplies the rest without re-fetching completed records or held PMIDs.
+    """
+    if limit<1:raise ValueError("invalid tranche limit")
+    q=pending_learning(index,records,unresolved,holds,carryover)
+    new=set(q["metadata_pending_pmids"]);legacy=set(q["abstract_backfill_pending_pmids"])
+    old_ids=set(prior_known_ids) if prior_known_ids is not None else set(index)
+    if not old_ids<=set(index):raise ValueError("prior paper index shrank")
+    fresh=new-old_ids
+    recovery=list(dict.fromkeys(p for p in first if p in new or p in legacy))[:limit]
+    # Reserve room for fresh arrivals even when the previous tranche was cut short.
+    remaining=limit-len(recovery)
+    carry_limit=min(remaining,max(0,limit//2-len(recovery)))
+    carried=[p for p in q["carryover_pmids"] if p not in recovery][:carry_limit]
+    fresh_limit=min(remaining-len(carried),limit//5)
+    fresh_ids=[]
+    eligible=fresh-set(recovery)-set(carried)
+    if fresh_limit and eligible:
+        fresh_ids,_=choose_pending({p:index[p] for p in eligible},{},{},groups,fresh_limit)
+    # Interleave prior unfinished selections and new arrivals so elapsed limits
+    # do not postpone every new PMID to the end of a long tranche.
+    a,b=C.deque(carried),C.deque(fresh_ids)
+    prefix=list(recovery)
+    while a or b:
+        for _ in range(min(3,len(a))):prefix.append(a.popleft())
+        if b:prefix.append(b.popleft())
+    chosen,stats=choose_mixed(index,records,unresolved,holds,groups,limit,prefix,discovery_groups)
+    # Keep an explicitly reviewed failed request intact. Distribute the selected
+    # backfills through the rest instead of leaving them all after the new IDs.
+    tail=chosen[len(recovery):]
+    n=C.deque(p for p in tail if p in new);o=C.deque(p for p in tail if p in legacy)
+    old_n=len(o);used=0;ordered=list(recovery)
+    for i in range(len(tail)):
+        if o and (not n or used*len(tail)<(i+1)*old_n):
+            ordered.append(o.popleft());used+=1
+        else:ordered.append(n.popleft())
+    if len(ordered)!=len(set(ordered)) or set(ordered)!=set(chosen):
+        raise ValueError("incremental selection lost or duplicated a PMID")
+    stats.update(recovery_first_pmids=len(recovery),
+        carried_selected_pmids=len(set(ordered)&set(q["carryover_pmids"])),
+        reserved_fresh_pmids=len(fresh_ids),newly_indexed_selected_pmids=len(set(ordered)&fresh),
+        older_metadata_selected_pmids=len(set(ordered)&(new&old_ids)),
+        newly_indexed_pending_before=len(fresh),older_metadata_pending_before=len(new&old_ids),
+        carryover_pending_before=len(q["carryover_pmids"]))
+    return ordered,stats

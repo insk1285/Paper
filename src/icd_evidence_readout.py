@@ -226,10 +226,14 @@ def main():
     write(a.output/"query_count_evidence_review.json",query_quality)
     priority_groups=groups_from_gaps(index,gaps,expanded_gaps,priority_adapter(questions),literal_tech,priority_adapter(literal_questions))
     unresolved=state.get("unresolved_pmids",{})
-    from icd_abstract_backfill import choose_mixed,progress as backfill_progress
+    from icd_abstract_backfill import choose_incremental,pending_learning,progress as backfill_progress
     structure_holds=state.get("structure_review_pmids",{})
     from icd_paper_corpus import MAX_IDS
-    next_ids,selection=choose_mixed(index,records,unresolved,structure_holds,priority_groups,limit=MAX_IDS,discovery_groups=subtype_groups(active_subtype,estate))
+    carryover=state.get("learning_carryover_pmids",[])
+    learning=pending_learning(index,records,unresolved,structure_holds,carryover)
+    learning["last_batch"]=state.get("last_learning_batch")
+    write(a.output/"pending_learning_queue.json",learning)
+    next_ids,selection=choose_incremental(index,records,unresolved,structure_holds,priority_groups,limit=MAX_IDS,discovery_groups=subtype_groups(active_subtype,estate),carryover=carryover)
     backfill=backfill_progress(records,structure_holds)
     priority=priority_progress(priority_groups,records,unresolved)
     write(a.output/"candidate_priority_preview.json",{"progress":priority,"selection":selection,"next_pmids":next_ids,"groups":priority_groups})
@@ -296,7 +300,7 @@ def main():
     rs=list(records.values())
     report={"source_run":a.source_run,"new_pubmed_requests":0,"source_diagnostic":diagnose(state),
         "initial_responses":len(done),"initial_clean":c["clean"],"initial_warnings":c["warnings"],
-        "initial_remaining":c["remaining"],"unique_pmids":len(index),"linked_codes":sum(r["sampled_pmids"]>0 for r in rows),
+        "initial_remaining":c["remaining"],"incremental_learning_queue":learning["summary"],"last_learning_batch":learning["last_batch"],"unique_pmids":len(index),"linked_codes":sum(r["sampled_pmids"]>0 for r in rows),
         "enriched_records":len(records),"unresolved_pmids":len(state.get("unresolved_pmids",{})),"abstracts_available":sum(r["abstract_available"] for r in rs),
         "mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in rs),
         "limitation_cue_records":sum(bool(r["limitation_term_cues"]) for r in rs),
