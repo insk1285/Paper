@@ -1,0 +1,45 @@
+name: ICD uploaded paper evidence and full-scope planning
+on:
+  pull_request:
+    paths: ['src/icd_evidence_readout.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
+  workflow_run:
+    workflows: ['ICD destination checkpoint collection']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      source_run:
+        type: string
+        default: '48952508101'
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  readout:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'workflow_run' || ((github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure') && (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch') && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.source_run || '48952508101' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_evidence_readout.py'
+      - name: Restore trusted collection artifact and exact plans
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" | jq -e '.name=="ICD destination checkpoint collection" and .head_branch=="main" and .status=="completed" and (.conclusion=="success" or .conclusion=="failure") and (.event=="schedule" or .event=="workflow_dispatch")'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48373709930" | jq -e '.conclusion=="success" and .head_sha=="03c82f231b4e5b3d3a558c75cabca0354154753b"'
+          gh run download 48373709930 --name icd-exact-recovery-plan --dir plan/recovery
+          gh run download 48373709930 --name icd-mapping-and-priority-plan --dir plan/precision
+          gh run download "$SOURCE_RUN" --name icd-destination-checkpoint --dir checkpoint
+      - name: Read actual paper evidence without calling PubMed
+        run: PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint checkpoint --source-run "$SOURCE_RUN" --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-evidence-readout-${{ env.SOURCE_RUN }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
