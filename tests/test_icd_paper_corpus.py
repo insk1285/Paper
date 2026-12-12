@@ -153,3 +153,57 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(r["research_structure"]["status"],"section_cues_extracted")
         self.assertEqual(r["research_structure"]["sample_size_mentions"][0]["count"],45)
         self.assertNotIn("abstract_sections",r)
+
+    def test_expanded_serial_enrichment_capacity(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from icd_paper_corpus import enrich,MAX_IDS,BATCH
+        def answer(ids):
+            return {"records":[{"pmid":p} for p in ids],"missing_pmids":[]}
+        self.assertEqual(MAX_IDS,1200)
+        self.assertEqual(BATCH,20)
+        with TemporaryDirectory() as d:
+            path=Path(d)/"state.json"
+            index={str(i):{"archived_titles":[]} for i in range(1,MAX_IDS+2)}
+            with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=answer) as request:
+                state,n=enrich(index,"h",path,False)
+                self.assertEqual(n,MAX_IDS//BATCH)
+                self.assertEqual(len(state["records"]),MAX_IDS)
+                self.assertEqual(state["paper_batch_stop_reason"],"id_budget")
+                self.assertTrue(all(len(c.args[0])==BATCH for c in request.call_args_list))
+                state,n=enrich(index,"h",path,True)
+                self.assertEqual(n,1)
+                self.assertEqual(len(state["records"]),MAX_IDS+1)
+                self.assertEqual(state["stop"],"complete")
+                self.assertNotIn("paper_batch_stop_reason",state)
+    def test_enrichment_elapsed_budget_resumes(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from icd_paper_corpus import enrich,MAX_ENRICH_SECONDS
+        def answer(ids):
+            return {"records":[{"pmid":p} for p in ids],"missing_pmids":[]}
+        with TemporaryDirectory() as d:
+            path=Path(d)/"state.json"
+            index={str(i):{"archived_titles":[]} for i in range(1,42)}
+            with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=answer),patch("icd_paper_corpus.time.monotonic",side_effect=[0,MAX_ENRICH_SECONDS]):
+                state,n=enrich(index,"h",path,False)
+                self.assertEqual(n,1)
+                self.assertEqual(len(state["records"]),20)
+                self.assertEqual(state["stop"],"batch_limit")
+                self.assertEqual(state["paper_batch_stop_reason"],"elapsed_budget")
+                self.assertNotIn("in_flight_pmids",state)
+            with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=answer):
+                state,n=enrich(index,"h",path,True)
+                self.assertEqual(n,2)
+                self.assertEqual(len(state["records"]),41)
+    def test_undercovered_codes_first_and_multi_code_deduplicated(self):
+        from icd_paper_priority import choose_pending
+        def e(*codes):
+            return {"archived_titles":[],"links":[{"code":c} for c in codes]}
+        index={"1":e("A"),"2":e("A"),"3":e("A"),"4":e("A","Z"),"5":e("Y")}
+        chosen,stats=choose_pending(index,{"1":{},"2":{}},{},[],limit=2)
+        self.assertEqual(set(chosen),{"4","5"})
+        self.assertEqual(stats["selected_general_pmids"],2)
+        self.assertEqual(index["4"]["links"],[{"code":"A"},{"code":"Z"}])

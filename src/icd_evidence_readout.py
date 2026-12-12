@@ -228,7 +228,8 @@ def main():
     unresolved=state.get("unresolved_pmids",{})
     from icd_abstract_backfill import choose_mixed,progress as backfill_progress
     structure_holds=state.get("structure_review_pmids",{})
-    next_ids,selection=choose_mixed(index,records,unresolved,structure_holds,priority_groups,discovery_groups=subtype_groups(active_subtype,estate))
+    from icd_paper_corpus import MAX_IDS
+    next_ids,selection=choose_mixed(index,records,unresolved,structure_holds,priority_groups,limit=MAX_IDS,discovery_groups=subtype_groups(active_subtype,estate))
     backfill=backfill_progress(records,structure_holds)
     priority=priority_progress(priority_groups,records,unresolved)
     write(a.output/"candidate_priority_preview.json",{"progress":priority,"selection":selection,"next_pmids":next_ids,"groups":priority_groups})
