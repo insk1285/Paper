@@ -241,6 +241,11 @@ def main():
     if repair_summary(repair,expansion)!=expansion_summary.get("repair_discovery",repair_summary(None,{})):
         raise ValueError("repair summary mismatch")
     append_repair(index,repair,expansion)
+    from icd_atlas_collection import restore as restore_atlas,old_hashes,summarize as atlas_summary,append_index as append_atlas
+    atlas=restore_atlas(expansion,h,old_hashes(tasks,rows,literal,repair))
+    if atlas_summary(atlas,expansion)!=expansion_summary.get("atlas_discovery",atlas_summary(None,{})):
+        raise ValueError("atlas discovery summary mismatch")
+    append_atlas(index,atlas,expansion)
     stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]

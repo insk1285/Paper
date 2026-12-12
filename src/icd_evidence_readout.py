@@ -162,6 +162,13 @@ def main():
     if repair_summary(active_repair,estate)!=e.get("repair_discovery",repair_summary(None,{})):
         raise ValueError("repair summary mismatch")
     append_repair(index,active_repair,estate)
+    from icd_atlas_collection import restore as restore_atlas,old_hashes,summarize as atlas_summary,append_index as append_atlas,phenotype_evidence
+    active_atlas=restore_atlas(estate,h,old_hashes(tasks,expanded,active_literal,active_repair))
+    if atlas_summary(active_atlas,estate)!=e.get("atlas_discovery",atlas_summary(None,{})):
+        raise ValueError("atlas discovery summary mismatch")
+    append_atlas(index,active_atlas,estate)
+    phenotype=phenotype_evidence(active_atlas,estate)
+    write(a.output/"subphenotype_discovery_evidence.json",phenotype)
     ps=read_json(out/"paper_summary.json")
     state=load_state(out/"paper_checkpoint.json",hash_text(h+":"+eh),index,legacy)
     records=state["records"]
@@ -251,7 +258,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}
