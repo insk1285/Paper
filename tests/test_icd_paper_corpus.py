@@ -147,3 +147,9 @@ class CorpusTests(unittest.TestCase):
         g={"code":"A00","technology":"mr","metric_source":{"query_sha256":"target"},"ratio":.1,
            "leave_one_out_all_supported":True,"same_chapter":{"status":"insufficient_peers"}}
         self.assertEqual(groups_from_gaps(index,{"candidate_gaps":[g]})[0]["pmids"],["1"])
+
+    def test_new_ingestion_extracts_structured_metadata(self):
+        r=annotate({"pmid":"1","doi":"","title":"Study","abstract_sections":[{"label":"METHODS","text":"A cohort study of 45 patients."}],"publication_types":[],"mesh":[]})
+        self.assertEqual(r["research_structure"]["status"],"section_cues_extracted")
+        self.assertEqual(r["research_structure"]["sample_size_mentions"][0]["count"],45)
+        self.assertNotIn("abstract_sections",r)

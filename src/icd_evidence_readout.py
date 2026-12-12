@@ -166,8 +166,14 @@ def main():
     candidates=candidate_packets(gaps,index,records)
     from icd_paper_priority import groups_from_gaps,choose_pending,progress as priority_progress
     original={(r["code"],r["query"]):r for r in done.values()}
-    expanded_gaps=analyze(expansion_data(expanded,original,estate["records"]),labels)
-    priority_groups=groups_from_gaps(index,gaps,expanded_gaps)
+    from icd_research_intelligence import question_data,analyze_questions,priority_adapter,build_registry
+    from icd_paper_structure import summarize as summarize_structure
+    precision=expansion_data(expanded,original,estate["records"])
+    expanded_gaps=analyze(precision,labels)
+    questions=analyze_questions(question_data(expanded,original,estate["records"]),precision,labels)
+    # The expanded pool is the primary evolving candidate set. Pilot remains a separate reference.
+    candidates=candidate_packets(expanded_gaps,index,records)
+    priority_groups=groups_from_gaps(index,gaps,expanded_gaps,priority_adapter(questions))
     unresolved=state.get("unresolved_pmids",{})
     next_ids,selection=choose_pending(index,records,unresolved,priority_groups)
     priority=priority_progress(priority_groups,records,unresolved)
@@ -175,7 +181,13 @@ def main():
     from icd_full_scope_reuse import build_scope_review
     from icd_dataset_feasibility import join as dataset_join
     scope=build_scope_review(packets,drafts,done,expanded,estate["records"])
-    datasets=dataset_join(candidates,read_json(Path("research/icd/public_dataset_registry.json")))
+    dataset_registry=read_json(Path("research/icd/public_dataset_registry.json"))
+    datasets=dataset_join(candidates,dataset_registry)
+    intelligence=build_registry(scope,rows,index,records,expanded_gaps,questions,dataset_registry)
+    knowledge=summarize_structure(index,records)
+    write(a.output/"all_icd_research_intelligence.json",intelligence)
+    write(a.output/"question_gap_review.json",questions)
+    write(a.output/"paper_knowledge_registry.json",knowledge)
     write(a.output/"full_scope_exact_reuse_review.json",scope)
     write(a.output/"candidate_dataset_feasibility.json",datasets)
     write(a.output/"research_candidate_review.json",candidates)
@@ -198,7 +210,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "research_intelligence":intelligence["summary"],"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}

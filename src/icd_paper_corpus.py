@@ -7,6 +7,7 @@ from icd_abstract_review import parse_xml, PATTERNS
 from icd_biological_review import CUES, TISSUES
 from icd_literature_evidence import identifiers
 from icd_paper_priority import groups_from_gaps, choose_pending, progress as priority_progress
+from icd_paper_structure import extract as extract_research_structure
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
 MAX_IDS=400
@@ -51,6 +52,7 @@ def annotate(r):
     title=r["title"];abstract=" ".join(s["text"] for s in r["abstract_sections"])
     return {"pmid":r["pmid"],"doi":r["doi"],"title":title,"abstract_available":bool(abstract),
         "abstract_sha256":hash_text(abstract) if abstract else None,
+        "research_structure":extract_research_structure(r),
         "title_mechanism_cues":hits(title,CUES),"abstract_mechanism_cues":hits(abstract,CUES),
         "title_tissue_cues":hits(title,TISSUES),"abstract_tissue_cues":hits(abstract,TISSUES),
         "method_term_cues":hits(title+" "+abstract,PATTERNS),
@@ -239,8 +241,11 @@ def main():
     labels={r["code"]:r for r in manifest["rows"]}
     pilot=analyze(initial_data(tasks,done),labels)
     original={(r["code"],r["query"]):r for r in done.values()}
-    expanded_gaps=analyze(expansion_data(rows,original,expansion["records"]),labels)
-    priority_groups=groups_from_gaps(index,pilot,expanded_gaps)
+    from icd_research_intelligence import question_data,analyze_questions,priority_adapter
+    precision=expansion_data(rows,original,expansion["records"])
+    expanded_gaps=analyze(precision,labels)
+    questions=analyze_questions(question_data(rows,original,expansion["records"]),precision,labels)
+    priority_groups=groups_from_gaps(index,pilot,expanded_gaps,priority_adapter(questions))
     path=out/"paper_checkpoint.json";attempts=0
     state=load_state(path,stable_h,index,legacy_h) if a.live else {"records":{},"stop":"dry_run"}
     # Process a bounded PMID batch after each successful count tranche,
