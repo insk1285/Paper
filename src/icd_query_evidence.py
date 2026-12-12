@@ -46,7 +46,8 @@ def canonical(text):
         args=[]
         for x in (a,b):
             args.extend(x[1] if x[0]==op else [x])
-        return (op,tuple(sorted(args,key=repr)))
+        unique=sorted(set(args),key=repr)
+        return unique[0] if len(unique)==1 else (op,tuple(unique))
     def primary():
         nonlocal pos
         if pos>=len(tokens):raise ValueError("incomplete expression")
@@ -67,13 +68,24 @@ def canonical(text):
     if pos!=len(tokens):raise ValueError("trailing tokens")
     return result
 
+def only_no_items(warnings,errors):
+    """The actual ESearch payload includes empty arrays for warning categories.
+    Reject any unknown field or nonempty phrase warning. Do not erase raw data.
+    """
+    if not isinstance(warnings,dict) or errors!={}:
+        return False
+    if not set(warnings)<={"outputmessages","phrasesignored","quotedphrasesnotfound"}:
+        return False
+    return (warnings.get("outputmessages")==["No items found."] and
+            all(warnings.get(k,[])==[] for k in ("phrasesignored","quotedphrasesnotfound")))
+
 def classify(row,query=None,allow_zero=True):
     if not row:return "missing",None
     n=row.get("count")
     if type(n) is not int or n<0:return "invalid_count_or_source_hold",None
     if row.get("status")=="ok":return "source_clean",n
     if row.get("status")!="query_warning":return "source_hold",None
-    if row.get("query_errors")!={} or row.get("warnings")!={"outputmessages":["No items found."]}:
+    if not only_no_items(row.get("warnings"),row.get("query_errors")):
         return "query_warning_requires_review",None
     if n!=0 or row.get("sample_pmids")!=[]:
         return "zero_notice_inconsistent",None
@@ -124,7 +136,7 @@ def audit(done,state):
             "raw_warnings":sum(r["status"]=="query_warning" for r in records),
             "accepted_zero_notices":counts["zero_hits_exact_translation"],"analysis_usable":usable,
             "analysis_hold":len(records)-usable,"quality_counts":dict(counts)}
-    return {"summary":{"policy_version":"explicit_boolean_zero_v1","pools":summaries,
+    return {"summary":{"policy_version":"explicit_boolean_zero_v2","pools":summaries,
          "accepted_zero_notices":sum(x["accepted_zero_notices"] for x in summaries.values()),
          "analysis_usable":sum(x["analysis_usable"] for x in summaries.values()),
          "analysis_hold":sum(x["analysis_hold"] for x in summaries.values()),

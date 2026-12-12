@@ -81,9 +81,11 @@ def fetch(q):
         r=d["esearchresult"];n=int(r["count"])
         if n<0:raise ValueError("negative count")
         w=r.get("warninglist",{});e=r.get("errorlist",{})
-        ids=sample_ids(r,n) if not w and not e else []
+        from icd_query_evidence import classify,only_no_items
+        # For a candidate zero, validate the actual returned sample rather than
+        # silently discarding IDs. Other warnings remain untrusted.
+        ids=sample_ids(r,n) if (not w and not e) or (n==0 and only_no_items(w,e)) else []
         answer=dict(status="query_warning" if w or e else "ok",count=n,warnings=w,query_errors=e,query_translation=r.get("querytranslation",""),response_sha256=hashlib.sha256(raw).hexdigest(),sample_pmids=ids,sample_complete=not w and not e and n==len(ids),sample_sort="relevance")
-        from icd_query_evidence import classify
         answer["count_evidence_status"]=classify(answer,q)[0]
         return answer
     except urllib.error.HTTPError as e:

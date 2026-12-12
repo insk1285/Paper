@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      SOURCE_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.source_run || '48955798349' }}
+      SOURCE_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.source_run || '48964298298' }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_evidence_readout.py'
@@ -45,6 +45,30 @@ jobs:
           gh run download "$SOURCE_RUN" --name icd-destination-checkpoint --dir checkpoint
       - name: Read actual paper evidence without calling PubMed
         run: PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint checkpoint --source-run "$SOURCE_RUN" --output result
+      - name: Verify real latest-checkpoint zero-notice regression
+        if: env.SOURCE_RUN == '48964298298'
+        run: |
+          PYTHONPATH=src python - <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter
+          report=json.loads(Path("result/summary.json").read_text())
+          evidence=json.loads(Path("result/query_count_evidence_review.json").read_text())
+          summary=evidence["summary"]
+          assert report["source_run"]==48964298298
+          assert sum(x["returned"] for x in summary["pools"].values())==2906
+          assert sum(x["raw_warnings"] for x in summary["pools"].values())==969
+          assert summary["pools"]["mapped"]["accepted_zero_notices"]>0
+          assert summary["pools"]["literal"]["accepted_zero_notices"]>0
+          assert 0<summary["accepted_zero_notices"]<=622
+          rows=evidence["warning_rows"]
+          assert len(rows)==969
+          assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))
+          assert sum(bool(r["warnings"].get("quotedphrasesnotfound")) for r in rows)==347
+          assert all(r["raw_status"]=="query_warning" for r in rows)
+          assert report["new_pubmed_requests"]==0 and report["validated_novelty"]==0
+          print("ACTUAL_ZERO_REGRESSION",json.dumps({"source":report["source_run"],"accepted":summary["accepted_zero_notices"],"remaining":summary["analysis_hold"],"quality":dict(Counter(r["quality"] for r in rows))},sort_keys=True))
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: icd-evidence-readout-${{ env.SOURCE_RUN }}
