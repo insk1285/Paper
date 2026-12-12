@@ -223,5 +223,432 @@
     "reviewed_on": "2026-12-12",
     "reference_review_level": "publication_abstract_reviewed",
     "clinical_assignment_validated": false
+  },
+  {
+    "id": "t2d_partitioned_polygenic_scores",
+    "codes": [
+      "E11"
+    ],
+    "axis": "germline",
+    "scheme_type": "genetic_pathway_scores",
+    "scope": "Type 2 diabetes risk-locus pathway scores; overlapping genetic components, not hard patient labels",
+    "assay": "Partitioned polygenic scores based on 94 loci and 47 traits in the original five-cluster system",
+    "labels": [
+      "Beta-cell",
+      "Proinsulin",
+      "Obesity",
+      "Lipodystrophy",
+      "Liver/lipid"
+    ],
+    "disease_terms": [
+      "type 2 diabetes",
+      "type II diabetes",
+      "T2D"
+    ],
+    "source_pmids": [
+      "35085396"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/35085396/"
+    ],
+    "exclusive": "overlap_possible",
+    "caution": "Cross-sectional associations in 454,193 people across 13 cohorts; distinguish genetic pathway scores from clinical clustering and causal effects.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "2022 partitioned score analysis of original five genetic clusters",
+    "population": "CHARGE cohorts and UK Biobank",
+    "specimen": "genotype data",
+    "study_design": "multi-cohort cross-sectional genetic score association",
+    "study_size": {
+      "participants": 454193,
+      "cohorts": 13
+    },
+    "aliases": {
+      "Beta-cell": "beta-cell cluster",
+      "Proinsulin": "proinsulin cluster",
+      "Obesity": "obesity cluster",
+      "Lipodystrophy": "lipodystrophy cluster",
+      "Liver/lipid": "liver/lipid cluster"
+    }
+  },
+  {
+    "id": "ad_csf_proteome_five_2024",
+    "codes": [
+      "G30"
+    ],
+    "axis": "proteome",
+    "scheme_type": "study_specific_protein_classifier",
+    "scope": "Biomarker-defined Alzheimer disease; CSF protein patterns in the reported cohorts",
+    "assay": "Mass spectrometry CSF proteomics, 1058 proteins",
+    "labels": [
+      "Subtype 1: neuronal hyperplasticity",
+      "Subtype 2: innate immune activation",
+      "Subtype 3: RNA dysregulation",
+      "Subtype 4: choroid plexus dysfunction",
+      "Subtype 5: blood-brain barrier impairment"
+    ],
+    "disease_terms": [
+      "Alzheimer disease",
+      "Alzheimer's disease"
+    ],
+    "source_pmids": [
+      "38195725"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38195725/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Numbered classes belong to the 2024 study, not a universal AD taxonomy. Do not align by number with another classifier.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Tijms 2024",
+    "population": "AD and controls",
+    "specimen": "cerebrospinal fluid",
+    "study_design": "proteomic subtype discovery and characterization",
+    "study_size": {
+      "ad": 419,
+      "controls": 187
+    }
+  },
+  {
+    "id": "ad_proteome_three_2026",
+    "codes": [
+      "G30"
+    ],
+    "axis": "proteome",
+    "scheme_type": "study_specific_protein_classifier",
+    "scope": "AD protein-defined research classes in the 2026 study",
+    "assay": "Proteomics of 6361 proteins and machine learning; independent cohort validation reported",
+    "labels": [
+      "Subtype 1: RNA metabolism",
+      "Subtype 2: axonogenesis",
+      "Subtype 3: catabolic processes"
+    ],
+    "disease_terms": [
+      "Alzheimer disease",
+      "Alzheimer's disease"
+    ],
+    "source_pmids": [
+      "41650025"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/41650025/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Do not match numbered labels with Tijms 2024 or infer identical subjects or assay thresholds.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "PMID 41650025",
+    "specimen": "CSF-related proteomics; verify exact cohort-level assays",
+    "study_design": "proteomic machine learning and validation",
+    "study_size": {
+      "validation_cohorts": 3
+    }
+  },
+  {
+    "id": "sepsis_srs_cap_2016",
+    "codes": [
+      "A40",
+      "A41"
+    ],
+    "axis": "transcriptome",
+    "scheme_type": "host_response_endotype",
+    "scope": "Community-acquired pneumonia-associated sepsis in ICU, not all organisms or sepsis ICD codes",
+    "assay": "Peripheral blood leukocyte transcriptomics; published seven-gene classifier",
+    "labels": [
+      "SRS1",
+      "SRS2"
+    ],
+    "disease_terms": [
+      "sepsis",
+      "septic"
+    ],
+    "source_pmids": [
+      "26917434"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26917434/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Host response is context- and time-dependent. A40/A41 are provisional cross-references only; organism-specific applicability and classifier transfer require review.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Davenport 2016",
+    "population": "ICU sepsis associated with community-acquired pneumonia",
+    "specimen": "peripheral blood leukocytes",
+    "study_design": "prospective discovery and validation",
+    "aliases": {
+      "SRS1": "SRS1",
+      "SRS2": "SRS2"
+    }
+  },
+  {
+    "id": "ra_synovial_pathotypes_2019",
+    "codes": [
+      "M05",
+      "M06"
+    ],
+    "axis": "immune",
+    "scheme_type": "tissue_cellular_molecular_pathotype",
+    "scope": "Early treatment-naive RA synovium; not synonymous with seropositivity",
+    "assay": "Synovial immunohistology and NanoString expression",
+    "labels": [
+      "Lympho-myeloid",
+      "Diffuse-myeloid",
+      "Pauci-immune"
+    ],
+    "disease_terms": [
+      "rheumatoid arthritis"
+    ],
+    "source_pmids": [
+      "30878974"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/30878974/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Three tissue pathotypes, not three mutually exclusive lifelong patient types. Serologic ICD links are provisional.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Humby 2019",
+    "population": "early untreated RA",
+    "specimen": "synovial biopsy",
+    "study_design": "longitudinal cohort",
+    "study_size": {
+      "participants": 144
+    },
+    "aliases": {
+      "Lympho-myeloid": "lympho-myeloid",
+      "Diffuse-myeloid": "diffuse-myeloid",
+      "Pauci-immune": "pauci-immune"
+    }
+  },
+  {
+    "id": "ra_ctap_2023",
+    "codes": [
+      "M05",
+      "M06"
+    ],
+    "axis": "cell_spatial",
+    "scheme_type": "cell_abundance_tissue_classifier",
+    "scope": "Moderate-to-high activity RA synovial tissue; donor and specimen identities distinct",
+    "assay": "Multimodal single-cell transcriptome, surface proteins and histology",
+    "labels": [
+      "CTAP-EFM",
+      "CTAP-F",
+      "CTAP-TF",
+      "CTAP-TB",
+      "CTAP-TM",
+      "CTAP-M"
+    ],
+    "disease_terms": [
+      "rheumatoid arthritis"
+    ],
+    "source_pmids": [
+      "37938773"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37938773/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "CTAPs reflect tissue composition and may change after treatment; not equivalent to Humby pathotypes or fixed genotype classes.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_full_text_and_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Nature 2023 doi:10.1038/s41586-023-06708-y",
+    "population": "RA synovium plus OA comparison",
+    "specimen": "synovial tissue",
+    "study_design": "multi-modal single-cell atlas and tissue classification",
+    "study_size": {
+      "donors_including_oa": 79,
+      "cells_after_qc": 314011
+    },
+    "aliases": {
+      "CTAP-EFM": "CTAP-EFM",
+      "CTAP-F": "CTAP-F",
+      "CTAP-TF": "CTAP-TF",
+      "CTAP-TB": "CTAP-TB",
+      "CTAP-TM": "CTAP-TM",
+      "CTAP-M": "CTAP-M"
+    }
+  },
+  {
+    "id": "ards_inflammatory_lca_2014",
+    "codes": [
+      "J80"
+    ],
+    "axis": "immune",
+    "scheme_type": "clinical_biomarker_hybrid",
+    "scope": "Adult ARDS trial populations",
+    "assay": "Latent class modeling of clinical and biological data",
+    "labels": [
+      "Phenotype 1",
+      "Phenotype 2 (hyperinflammatory)"
+    ],
+    "disease_terms": [
+      "acute respiratory distress syndrome",
+      "ARDS"
+    ],
+    "source_pmids": [
+      "24853585"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/24853585/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Hybrid clinical-biomarker subphenotypes, not a purely molecular classifier. Class 1 must not be inferred to have no inflammation.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Calfee 2014",
+    "population": "ARMA and ALVEOLI trials",
+    "specimen": "plasma biomarkers plus clinical data",
+    "study_design": "secondary analysis of two randomized trials",
+    "study_size": {
+      "participants": 1022,
+      "arma": 473,
+      "alveoli": 549
+    }
+  },
+  {
+    "id": "gastric_tcga_2014",
+    "codes": [
+      "C16"
+    ],
+    "axis": "multiomics",
+    "scheme_type": "integrated_tumor_classifier",
+    "scope": "Primary gastric adenocarcinoma only",
+    "assay": "TCGA integrated molecular profiling",
+    "labels": [
+      "EBV-positive",
+      "Microsatellite unstable",
+      "Genomically stable",
+      "Chromosomal instability"
+    ],
+    "disease_terms": [
+      "gastric adenocarcinoma",
+      "gastric cancer",
+      "stomach cancer"
+    ],
+    "source_pmids": [
+      "25079317"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25079317/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Do not generalize to gastric lymphoma, neuroendocrine tumor, or every histologic subtype.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "TCGA Nature 2014",
+    "specimen": "primary gastric adenocarcinoma",
+    "study_design": "integrated molecular characterization",
+    "study_size": {
+      "tumors": 295
+    },
+    "aliases": {
+      "EBV-positive": "EBV-positive",
+      "Microsatellite unstable": "microsatellite unstable",
+      "Genomically stable": "genomically stable",
+      "Chromosomal instability": "chromosomal instability"
+    }
+  },
+  {
+    "id": "endometrial_tcga_2013",
+    "codes": [
+      "C54"
+    ],
+    "axis": "multiomics",
+    "scheme_type": "integrated_tumor_classifier",
+    "scope": "Endometrial carcinoma, not all corpus uteri malignancies",
+    "assay": "Integrated genomic, transcriptomic and proteomic profiling",
+    "labels": [
+      "POLE ultramutated",
+      "MSI hypermutated",
+      "Copy-number low",
+      "Copy-number high"
+    ],
+    "disease_terms": [
+      "endometrial carcinoma",
+      "endometrial cancer"
+    ],
+    "source_pmids": [
+      "23636398"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/23636398/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Original TCGA research classes are not automatically interchangeable with clinical surrogate molecular classifiers.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "child_code": "C54.1",
+    "study_version": "TCGA Nature 2013",
+    "specimen": "endometrial carcinoma",
+    "study_design": "integrated tumor profiling",
+    "study_size": {
+      "tumors": 373
+    },
+    "aliases": {
+      "POLE ultramutated": "POLE ultramutated",
+      "MSI hypermutated": "MSI hypermutated",
+      "Copy-number low": "copy-number low",
+      "Copy-number high": "copy-number high"
+    }
+  },
+  {
+    "id": "medulloblastoma_consensus_2012",
+    "codes": [
+      "C71"
+    ],
+    "axis": "transcriptome",
+    "scheme_type": "consensus_expression_subgroups",
+    "scope": "Medulloblastoma of cerebellum only",
+    "assay": "Expression profiling plus genomic evidence, 2012 consensus",
+    "labels": [
+      "WNT",
+      "SHH",
+      "Group 3",
+      "Group 4"
+    ],
+    "disease_terms": [
+      "medulloblastoma"
+    ],
+    "source_pmids": [
+      "22134537",
+      "22358457",
+      "35489737"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/22134537/",
+      "https://pubmed.ncbi.nlm.nih.gov/22358457/",
+      "https://pubmed.ncbi.nlm.nih.gov/35489737/"
+    ],
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Historical four core subgroups; contemporary classification subdivides them further. Do not apply to other brain tumors.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "child_code": "C71.6",
+    "study_version": "2012 consensus plus 2012 meta-analysis and 2022 review",
+    "specimen": "medulloblastoma tumor tissue",
+    "study_design": "consensus and meta-analysis",
+    "study_size": {
+      "meta_analysis_cases": 550,
+      "comparison_cases": 402
+    },
+    "aliases": {
+      "WNT": "WNT subgroup",
+      "SHH": "SHH subgroup",
+      "Group 3": "Group 3",
+      "Group 4": "Group 4"
+    }
   }
 ]
