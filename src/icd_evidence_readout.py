@@ -195,6 +195,14 @@ def main():
     from icd_literal_scope_plan import build_plan as literal_plan
     literal=literal_plan(manifest,scope,packets,historical(root,manifest),tasks,done,expanded,estate["records"])
     write(a.output/"additional_literal_scope_plan.json",literal)
+    from icd_scope_repair_review import run as repair_review
+    from icd_mechanism_evidence import special_registry,mechanism_registry
+    repair=repair_review(root,manifest,scope,literal,tasks,done,expanded,active_literal,estate["records"],estate.get("literal_records",{}))
+    special=special_registry(manifest,scope,rows)
+    mechanisms=mechanism_registry(manifest,index,records)
+    write(a.output/"scope_repair_evidence_review.json",repair)
+    write(a.output/"special_scope_research_questions.json",special)
+    write(a.output/"mechanism_abstract_evidence_registry.json",mechanisms)
     frozen_preview=active_literal if active_literal is not None else freeze(root,tasks,done,expanded,h) if len(done)==882 else None
     literal_collection=literal_summary(frozen_preview,estate)
     literal_collection["active"]=active_literal is not None
@@ -230,7 +238,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}
