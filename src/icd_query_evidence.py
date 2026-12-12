@@ -11,7 +11,7 @@ import hashlib
 FIELDS={"tiab":"tiab","title/abstract":"tiab","mesh terms":"mesh","mesh terms:noexp":"mesh:noexp",
         "publication type":"pt","pt":"pt","date - publication":"dp","pdat":"dp"}
 DATE=r'(?:"\d{4}/\d{2}/\d{2}"|\d{4}/\d{2}/\d{2})'
-RANGE=re.compile(r"("+DATE+r")\s*:\s*("+DATE+r")\s*\[([^\]]+)\]",re.I)
+RANGE=re.compile(r"("+DATE+r")\s*(?:\[([^\]]+)\]\s*)?:\s*("+DATE+r")\s*\[([^\]]+)\]",re.I)
 ATOM=re.compile(r'("(?:[^"]+)"|[A-Za-z0-9_.*-]+)\s*\[([^\]]+)\]')
 BOOL=re.compile(r"(AND|OR|NOT)\b",re.I)
 HASH=re.compile(r"^[0-9a-f]{64}$")
@@ -24,8 +24,8 @@ def canonical(text):
         if text[i] in "()":
             tokens.append(text[i]);i+=1;continue
         if (m:=RANGE.match(text,i)):
-            if FIELDS.get(m[3].strip().casefold())!="dp":raise ValueError("unknown date field")
-            tokens.append(("date",m[1].strip('"'),m[2].strip('"')));i=m.end();continue
+            if FIELDS.get(m[4].strip().casefold())!="dp" or (m[2] is not None and FIELDS.get(m[2].strip().casefold())!="dp"):raise ValueError("unknown date field")
+            tokens.append(("date",m[1].strip('"'),m[3].strip('"')));i=m.end();continue
         if (m:=ATOM.match(text,i)):
             field=FIELDS.get(m[2].strip().casefold())
             if field is None or field=="dp":raise ValueError("unknown term field")
