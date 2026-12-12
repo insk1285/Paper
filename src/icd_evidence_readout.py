@@ -174,6 +174,13 @@ def main():
     if subtype_summary(active_subtype,estate)!=e.get('subtype_discovery',subtype_summary(None,{})):
         raise ValueError('subtype discovery summary mismatch')
     append_subtype(index,active_subtype,estate)
+    from icd_repair_followup_collection import restore as restore_followup,prior_hashes as followup_hashes,archive_hashes as followup_archive,summarize as followup_summary,append_index as append_followup,build as build_followup,activate as activate_followup
+    fprior=followup_hashes(tasks,expanded,active_literal,active_repair,active_atlas,active_subtype)
+    farchive=followup_archive(manifest) if active_repair else set()
+    active_followup=restore_followup(estate,active_repair,fprior,farchive)
+    if followup_summary(active_followup,active_repair,estate)!=e.get('repair_followup_discovery',followup_summary(None,None,{})):
+        raise ValueError('repair followup summary mismatch')
+    append_followup(index,active_followup,estate)
     phenotype=phenotype_evidence(active_atlas,estate)
     write(a.output/"subphenotype_discovery_evidence.json",phenotype)
     ps=read_json(out/"paper_summary.json")
@@ -249,6 +256,10 @@ def main():
     followup=repair_followup(active_repair,estate,known_hashes,{hash_text(q) for _,q in historical(root,manifest)},index,records)
     write(a.output/"repair_collection_readiness.json",repair_collection)
     write(a.output/"repair_discovery_plan.json",repair_preview)
+    preview_followup=active_followup or (build_followup(active_repair,fprior,farchive) if active_repair and active_subtype else None)
+    fsummary=followup_summary(preview_followup,active_repair,estate)
+    fsummary["active"]=active_followup is not None
+    write(a.output/"repair_followup_activation_preview.json",{"summary":fsummary,"plan":preview_followup})
     write(a.output/"repair_held_followup.json",followup)
     write(a.output/"literal_extension_readiness.json",literal_collection)
     write(a.output/"literal_technology_gap_review.json",literal_tech)
@@ -263,6 +274,9 @@ def main():
     from icd_subtype_research import build as subtype_research,load_features
     subtype_detail=subtype_research(manifest,packets,subtype,load_features(),subtype_hashes(tasks,expanded,active_literal,active_repair,active_atlas)|{r['query_sha256'] for r in active_subtype['rows']} if active_subtype else subtype_hashes(tasks,expanded,active_literal,active_repair,active_atlas))
     write(a.output/"molecular_subtype_research.json",subtype_detail)
+    from icd_disease_scope_review import build as scope_review
+    scope_detail=scope_review(manifest,index,records,subtype,subtype_detail,mechanisms)
+    write(a.output/"disease_scope_and_subtype_study_review.json",scope_detail)
     write(a.output/"all_icd_research_intelligence.json",intelligence)
     write(a.output/"question_gap_review.json",questions)
     write(a.output/"paper_knowledge_registry.json",knowledge)
@@ -288,7 +302,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"molecular_subtype_evidence":subtype["summary"],"molecular_subtype_research":subtype_detail["summary"],"subtype_discovery_collection":subtype_summary(active_subtype,estate),"subtype_discovery_evidence":typing_discovery["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"repair_followup_activation":fsummary,"disease_scope_review":scope_detail["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"molecular_subtype_evidence":subtype["summary"],"molecular_subtype_research":subtype_detail["summary"],"subtype_discovery_collection":subtype_summary(active_subtype,estate),"subtype_discovery_evidence":typing_discovery["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}

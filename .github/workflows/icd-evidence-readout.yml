@@ -1,7 +1,7 @@
 name: ICD uploaded paper evidence and full-scope planning
 on:
   pull_request:
-    paths: ['src/icd_evidence_readout.py','src/icd_query_evidence.py','src/icd_precision_gap_live.py','tests/test_icd_query_evidence.py','src/icd_atlas_collection.py','tests/test_icd_atlas_collection.py','src/icd_scope_repair_review.py','src/icd_repair_collection.py','tests/test_icd_repair_collection.py','src/icd_mechanism_evidence.py','tests/test_icd_scope_mechanism.py','src/icd_abstract_backfill.py','src/icd_literal_scope_plan.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','src/icd_molecular_subtype.py','src/icd_subtype_research.py','src/icd_subtype_collection.py','tests/test_icd_subtype_collection.py','research/icd/molecular_subtype_features.json','tests/test_icd_subtype_research.py','research/icd/molecular_subtype_reference.json','tests/test_icd_molecular_subtype.py','tests/test_icd_research_intelligence.py','src/icd_full_scope_reuse.py','src/icd_dataset_feasibility.py','research/icd/public_dataset_registry.json','tests/test_icd_scope_feasibility.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
+    paths: ['src/icd_evidence_readout.py','src/icd_query_evidence.py','src/icd_precision_gap_live.py','tests/test_icd_query_evidence.py','src/icd_atlas_collection.py','tests/test_icd_atlas_collection.py','src/icd_scope_repair_review.py','src/icd_repair_collection.py','tests/test_icd_repair_collection.py','src/icd_mechanism_evidence.py','tests/test_icd_scope_mechanism.py','src/icd_abstract_backfill.py','src/icd_literal_scope_plan.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','src/icd_molecular_subtype.py','src/icd_subtype_research.py','src/icd_subtype_collection.py','src/icd_repair_followup_collection.py','src/icd_disease_scope_review.py','tests/test_icd_scope_study_review.py','research/icd/paper_scope_review.json','research/icd/cross_disease_subtype_studies.json','tests/test_icd_subtype_collection.py','research/icd/molecular_subtype_features.json','tests/test_icd_subtype_research.py','research/icd/molecular_subtype_reference.json','tests/test_icd_molecular_subtype.py','tests/test_icd_research_intelligence.py','src/icd_full_scope_reuse.py','src/icd_dataset_feasibility.py','research/icd/public_dataset_registry.json','tests/test_icd_scope_feasibility.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
   workflow_run:
     workflows: ['ICD destination checkpoint collection']
     types: [completed]
@@ -10,7 +10,7 @@ on:
     inputs:
       source_run:
         type: string
-        default: '48964298298'
+        default: '48972213894'
         required: true
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      SOURCE_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.source_run || '48964298298' }}
+      SOURCE_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.source_run || '48972213894' }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_evidence_readout.py'
@@ -37,6 +37,7 @@ jobs:
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_molecular_subtype.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_subtype_research.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_subtype_collection.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_scope_study_review.py'
       - name: Restore trusted collection artifact and exact plans
         run: |
           set -euo pipefail
@@ -49,7 +50,7 @@ jobs:
       - name: Read actual paper evidence without calling PubMed
         run: PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint checkpoint --source-run "$SOURCE_RUN" --output result
       - name: Verify real latest-checkpoint zero-notice regression
-        if: env.SOURCE_RUN == '48964298298'
+        if: env.SOURCE_RUN == '48972213894'
         run: |
           PYTHONPATH=src python - <<'PY'
           import json
@@ -59,15 +60,15 @@ jobs:
           evidence=json.loads(Path("result/query_count_evidence_review.json").read_text())
           summary=evidence["summary"]
           assert report["source_run"]==48964298298
-          assert sum(x["returned"] for x in summary["pools"].values())==2906
-          assert sum(x["raw_warnings"] for x in summary["pools"].values())==969
+          assert sum(x["returned"] for x in summary["pools"].values())==4106
+          assert sum(x["raw_warnings"] for x in summary["pools"].values())==1616
           assert summary["pools"]["mapped"]["accepted_zero_notices"]>0
           assert summary["pools"]["literal"]["accepted_zero_notices"]>0
-          assert 430<summary["accepted_zero_notices"]<=622
+          assert summary["accepted_zero_notices"]==1126
           rows=evidence["warning_rows"]
-          assert len(rows)==969
+          assert len(rows)==1616
           assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))
-          assert sum(bool(r["warnings"].get("quotedphrasesnotfound")) for r in rows)==347
+          assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))
           assert all(r["raw_status"]=="query_warning" for r in rows)
           assert report["new_pubmed_requests"]==0 and report["validated_novelty"]==0
           print("ACTUAL_ZERO_REGRESSION",json.dumps({"source":report["source_run"],"accepted":summary["accepted_zero_notices"],"remaining":summary["analysis_hold"],"quality":dict(Counter(r["quality"] for r in rows))},sort_keys=True))

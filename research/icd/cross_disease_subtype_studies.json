@@ -1,0 +1,45 @@
+[
+  {
+    "id": "pannda_2026",
+    "source_pmid": "41875888",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41875888/",
+    "scope": "Six neurodegenerative disorders; 2279 brain samples, not independent participant count",
+    "disease_names": [
+      "Alzheimer disease",
+      "Lewy body dementia",
+      "FTLD-TDP",
+      "progressive supranuclear palsy",
+      "vascular dementia",
+      "Parkinson disease"
+    ],
+    "provisional_codes": [
+      "G30",
+      "G20",
+      "F01"
+    ],
+    "assay": "deep proteomics, insoluble proteome, phosphorylation, ubiquitination",
+    "reported_subtype_counts": [
+      {
+        "disease": "Alzheimer disease",
+        "count": 3
+      },
+      {
+        "disease": "Lewy body dementia",
+        "count": 4
+      }
+    ],
+    "features": [
+      {
+        "feature": "GPNMB",
+        "context": "microglial and lysosomal activation"
+      },
+      {
+        "feature": "NPTX2",
+        "context": "synaptic regulation"
+      }
+    ],
+    "resource": "https://penglab.shinyapps.io/pannda",
+    "independent_replication_verified": false,
+    "validated_shared_causal_mechanism": false
+  }
+]

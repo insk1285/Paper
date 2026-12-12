@@ -251,6 +251,12 @@ def main():
     if subtype_summary(subtype,expansion)!=expansion_summary.get('subtype_discovery',subtype_summary(None,{})):
         raise ValueError('subtype discovery summary mismatch')
     append_subtype(index,subtype,expansion)
+    from icd_repair_followup_collection import restore as restore_followup,prior_hashes as followup_hashes,archive_hashes as followup_archive,summarize as followup_summary,append_index as append_followup
+    fm=json.loads(Path('migration/evidence/48265583773/full-icd-manifest/manifest.json').read_text())
+    followup=restore_followup(expansion,repair,followup_hashes(tasks,rows,literal,repair,atlas,subtype),followup_archive(fm) if repair else set())
+    if followup_summary(followup,repair,expansion)!=expansion_summary.get('repair_followup_discovery',followup_summary(None,None,{})):
+        raise ValueError('repair followup summary mismatch')
+    append_followup(index,followup,expansion)
     stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]
