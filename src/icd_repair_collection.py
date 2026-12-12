@@ -179,11 +179,12 @@ def followup(plan,state,existing_hashes,archive_hashes,index,papers):
     """Generate held precision families only after clean baseline responses."""
     from icd_full_scope import grouped_queries
     from icd_staged_expansion import baseline_metric
+    from icd_query_evidence import analysis_count
     if plan is None:return {"summary":{"technical_pass_codes":0,"held_followup_queries":0,"codes_with_abstracts":0,"dispatch_authorized":0},"codes":[],"queries":[]}
     rs=records(plan,state);by=C.defaultdict(dict)
     for r in plan["rows"]:
         hit=rs.get(r["query_sha256"])
-        v=hit.get("count") if hit and hit["status"]=="ok" else None
+        v=analysis_count(hit,r["query"])
         by[r["code"]][r["metric"]]=v if type(v) is int and v>=0 else None
     used=set(existing_hashes)|set(archive_hashes)|{r["query_sha256"] for r in plan["rows"]}
     ids=C.defaultdict(set)

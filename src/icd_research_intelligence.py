@@ -3,7 +3,7 @@ import collections as C
 import math,statistics
 from icd_question_counts import QUESTIONS
 from icd_precision_gap_live import TECH,features,CALIPERS
-from icd_staged_expansion import result_count
+from icd_query_evidence import plan_count
 
 ROLES={
  "gwas_eas":("ancestry_specific_GWAS","independent_East_Asian_replication","phenotype_harmonization"),
@@ -20,15 +20,15 @@ ROLES={
  "drug_target_mr":("target_specific_genetic_instruments","disease_GWAS","colocalization_and_safety_review"),
 }
 
-def question_data(rows,original,records):
+def question_data(rows,original,records,allow_zero=True):
     result=C.defaultdict(dict)
     for row in rows:
         for alias in row["metrics"]:
             if not alias.startswith("question:"):continue
             m=alias.split(":",1)[1];code=row["code"]
             if m in result[code]:raise ValueError("duplicate question metric")
-            value=result_count(row,original,records)
-            result[code][m]={"count":value,"query_sha256":row["query_sha256"],"source":row["reconciliation_status"]}
+            value,quality=plan_count(row,original,records,allow_zero)
+            result[code][m]={"count":value,"query_sha256":row["query_sha256"],"source":row["reconciliation_status"],"count_evidence_status":quality}
     expected={"recent_total"}|set(QUESTIONS)|{f"{q}_component_{i}" for q,terms in QUESTIONS.items() for i in range(1,len(terms)+1)}
     if any(set(v)!=expected for v in result.values()):raise ValueError("incomplete question inventory")
     return result
@@ -115,6 +115,8 @@ def build_registry(scope,coverage,index,records,technology,questions,dataset_reg
                     "special_track_review" if special else "hold_mapping_scope_review" if row["scope_basis"]!="existing_provisional" else "hold_missing_or_warning")
                 metric=r.get("metric_source") if r else None
                 ids=by_query.get((c,metric["query_sha256"]),set()) if metric else set()
+                conflict=bool(r and r.get("observed")==0 and ids)
+                if r and r.get("observed")==0:ids=set()
                 available=ids & set(records)
                 abstracts={p for p in available if records[p].get("abstract_available")}
                 d=datasets.get((c,name),[]) if family=="technology" else []
@@ -125,6 +127,7 @@ def build_registry(scope,coverage,index,records,technology,questions,dataset_reg
                     "ratio":r.get("ratio") if r else None,"conditional_ratio":r.get("conditional_ratio") if r else None,
                     "exact_query_sha256":metric["query_sha256"] if metric else None,
                     "exact_query_pmids":len(ids),"abstract_available_exact_query_pmids":len(abstracts),
+                    "count_evidence_status":metric.get("count_evidence_status") if metric else None,"zero_with_prior_sample_conflict":conflict,
                     "source_records":len(d),"mapping_validated":False,"validated_novelty":False}
                 slots.append(slot);ch["research_slots"]+=1;ch["screened_slots"]+=status in {"no_screening_gap","candidate_gap"}
                 if status=="candidate_gap":
@@ -134,7 +137,8 @@ def build_registry(scope,coverage,index,records,technology,questions,dataset_reg
                     # Missing evidence is a gate, not a low score or a claim of scientific novelty.
                     missing=["disease_mapping_review","biological_applicability_review","independent_dataset_verification","manual_paper_overlap_review"]
                     if not same:missing.append("same_chapter_peer_support")
-                    if not abstracts:missing.append("direct_abstract_review")
+                    if not abstracts:missing.append("related_literature_and_search_scope_review" if r.get("observed")==0 else "direct_abstract_review")
+                    if conflict:missing.append("zero_count_prior_sample_conflict_review")
                     if not loo:missing.append("leave_one_out_sensitivity")
                     candidate=slot|{"same_chapter_supported":same,"leave_one_out_supported":loo,
                         "direct_pmids":sorted(ids,key=int),"direct_abstract_pmids":sorted(abstracts,key=int),

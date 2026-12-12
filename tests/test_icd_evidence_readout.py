@@ -19,10 +19,10 @@ class Readout(unittest.TestCase):
     def test_candidate_packet_direct_query_not_broad_disease_hit(self):
         from icd_evidence_readout import candidate_packets
         g={"code":"A00","label":"Cholera","technology":"gwas","observed":2,"expected":20,"ratio":.1,
-           "leave_one_out_all_supported":True,"same_chapter":{"status":"insufficient_peers"}}
-        index={"1":{"links":[{"code":"A00","metric":"tech_gwas"}]},
+           "leave_one_out_all_supported":True,"same_chapter":{"status":"insufficient_peers"},"metric_source":{"query_sha256":"exact"}}
+        index={"1":{"links":[{"code":"A00","metric":"tech_gwas","query_sha256":"exact"}]},
                "2":{"links":[{"code":"A00","metric":"total"}]},
-               "3":{"links":[{"code":"A01","metric":"tech_gwas"}]}}
+               "3":{"links":[{"code":"A01","metric":"tech_gwas","query_sha256":"exact"}]}}
         rows=candidate_packets({"candidate_gaps":[g]},index,{"1":{"title":"Study","abstract_available":True}})
         self.assertEqual(rows[0]["exact_technology_query_pmids"],1)
         self.assertEqual(rows[0]["all_disease_linked_pmids"],2)
