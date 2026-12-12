@@ -4,10 +4,11 @@ from pathlib import Path
 from icd_checkpoint_collect import in_window
 from icd_paper_corpus import write
 
-MAX_ROUNDS=3
-# A round may take up to two 20-minute query stages plus one bounded
-# EFetch stage. Do not start another round late in the 150-minute job.
-START_DEADLINE_SECONDS=65*60
+MAX_ROUNDS=6
+# A round may take up to two 20-minute query stages plus a bounded
+# EFetch stage and local extraction. Leave 90 minutes for the last
+# round, checkpoint upload and overhead in the 300-minute job.
+START_DEADLINE_SECONDS=210*60
 SOURCE_HOLDS={"source_stop","in_flight","source_reconciliation_required"}
 CHAIN_HOLDS={"source_hold","stage_failure","in_flight","checkpoint_regression"}
 STAGES=("icd_checkpoint_collect","icd_staged_expansion","icd_paper_corpus")

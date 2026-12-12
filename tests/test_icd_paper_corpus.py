@@ -272,3 +272,27 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(chosen[:20],first)
         self.assertEqual(stats["recovery_first_pmids"],20)
         self.assertEqual(len(chosen),40)
+
+    def test_offline_worker_output_matches_serial(self):
+        from concurrent.futures import ProcessPoolExecutor
+        from unittest.mock import patch
+        import icd_paper_corpus as c
+        raw=("<PubmedArticleSet>"+ "".join(f"<PubmedArticle><MedlineCitation><PMID>{i}</PMID><Article><ArticleTitle>Study</ArticleTitle><Abstract><AbstractText>Immune response and apoptosis.</AbstractText></Abstract></Article></MedlineCitation></PubmedArticle>" for i in range(1,9))+"</PubmedArticleSet>").encode()
+        ids=[str(i) for i in range(1,9)]
+        a=c.decode_batch(raw,ids)
+        with ProcessPoolExecutor(max_workers=4) as pool:
+            with patch.object(c,"_ANNOTATION_POOL",pool):
+                b=c.decode_batch(raw,ids)
+        self.assertEqual(a["response_sha256"],b["response_sha256"])
+        self.assertEqual(a["missing_pmids"],b["missing_pmids"])
+        self.assertEqual([{k:v for k,v in r.items() if k!="retrieved_at"} for r in a["records"]],
+                         [{k:v for k,v in r.items() if k!="retrieved_at"} for r in b["records"]])
+    def test_offline_worker_bounds(self):
+        import os
+        from unittest.mock import patch
+        from icd_paper_corpus import annotation_workers
+        for value in ["0","5","bad"]:
+            with patch.dict(os.environ,{"ICD_OFFLINE_ANNOTATION_WORKERS":value}):
+                with self.assertRaises(ValueError):annotation_workers()
+        with patch.dict(os.environ,{"ICD_OFFLINE_ANNOTATION_WORKERS":"4"}):
+            self.assertEqual(annotation_workers(),4)

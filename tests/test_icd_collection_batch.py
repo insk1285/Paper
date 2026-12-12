@@ -1,6 +1,6 @@
 import tempfile, unittest
 from pathlib import Path
-from icd_collection_batch import run_chain, STAGES, read, MAX_ROUNDS
+from icd_collection_batch import run_chain, STAGES, read, MAX_ROUNDS, START_DEADLINE_SECONDS
 from icd_paper_corpus import write
 
 class BatchChain(unittest.TestCase):
@@ -25,9 +25,9 @@ class BatchChain(unittest.TestCase):
     def test_manual_then_guarded_serial_rounds(self):
         self.assertEqual(self.run_batch(),0)
         self.assertEqual([x[0] for x in self.calls],list(STAGES)*MAX_ROUNDS)
-        self.assertEqual([x[1] for x in self.calls],[False]*3+[True]*6)
-        self.assertEqual(read(self.out,"batch_chain_summary.json")["rounds_completed"],3)
-        self.assertEqual(read(self.out,"summary.json")["remaining"],348)
+        self.assertEqual([x[1] for x in self.calls],[False]*len(STAGES)+[True]*len(STAGES)*(MAX_ROUNDS-1))
+        self.assertEqual(read(self.out,"batch_chain_summary.json")["rounds_completed"],MAX_ROUNDS)
+        self.assertEqual(read(self.out,"summary.json")["remaining"],648-100*MAX_ROUNDS)
     def test_scheduled_hold_no_requests(self):
         write(self.out/"paper_checkpoint.json",{"stop":"in_flight"})
         self.assertEqual(self.run_batch(scheduled=True),2)
@@ -62,7 +62,7 @@ class BatchChain(unittest.TestCase):
         self.assertEqual(len(self.calls),3)
         self.assertEqual(read(self.out,"batch_chain_summary.json")["stop"],"no_progress_review")
     def test_time_budget_stops_next_round(self):
-        ticks=iter([0,4000])
+        ticks=iter([0,START_DEADLINE_SECONDS])
         self.assertEqual(self.run_batch(clock=lambda:next(ticks)),0)
         self.assertEqual(len(self.calls),3)
         self.assertEqual(read(self.out,"batch_chain_summary.json")["stop"],"batch_time_limit")
