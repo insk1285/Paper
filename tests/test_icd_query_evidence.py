@@ -1,5 +1,5 @@
 import unittest
-from icd_query_evidence import canonical,classify,audit,plan_count
+from icd_query_evidence import canonical,classify,audit,plan_count,only_no_items
 from icd_precision_gap_live import analyze
 from icd_evidence_readout import candidate_packets
 
@@ -14,6 +14,20 @@ class ZeroEvidenceTests(unittest.TestCase):
         self.assertEqual(classify(row()),("zero_hits_exact_translation",0))
         self.assertEqual(classify(row(),allow_zero=False)[1],None)
         self.assertEqual(row()["status"],"query_warning")
+    def test_actual_esearch_empty_warning_arrays(self):
+        warnings={"phrasesignored":[],"quotedphrasesnotfound":[],"outputmessages":["No items found."]}
+        r=row(warnings=warnings)
+        self.assertEqual(classify(r),("zero_hits_exact_translation",0))
+        self.assertEqual(r["warnings"],warnings)
+        self.assertEqual(classify(r,allow_zero=False)[1],None)
+        for changes in ({"quotedphrasesnotfound":["Cholera"]},{"phrasesignored":["Cholera"]},
+                        {"unknown_warning":[]},{"quotedphrasesnotfound":None},
+                        {"phrasesignored":""},{"outputmessages":["No items found.","Other message"]}):
+            self.assertIsNone(classify(row(warnings=warnings|changes))[1])
+        self.assertIsNone(classify(row(warnings=warnings,query_errors=None))[1])
+    def test_duplicate_identical_or_terms_are_idempotent(self):
+        self.assertEqual(canonical('("Pulmonary Embolism"[tiab] OR "pulmonary embolism"[Title/Abstract])'),canonical('"pulmonary embolism"[tiab]'))
+        self.assertNotEqual(canonical('("Pulmonary Embolism"[MeSH Terms:noexp] OR "pulmonary embolism"[tiab])'),canonical('"pulmonary embolism"[tiab]'))
     def test_other_warnings_and_errors_stay_held(self):
         for changes in ({"warnings":{"outputmessages":["No items found."],"quotedphrasesnotfound":["Cholera"]}},
                         {"query_errors":{"phrasesnotfound":["x"]}},{"count":1},{"sample_pmids":["1"]},
