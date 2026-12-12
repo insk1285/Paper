@@ -31,10 +31,13 @@ def choose_pending(index,records,unresolved,groups,limit=400,first=()):
     if limit<1:raise ValueError("invalid tranche limit")
     order=lambda x:(not bool(index[x].get("archived_titles")),int(x))
     pending=sorted(set(index)-set(records)-set(unresolved),key=order)
+    linked={p:sorted({l["code"] for l in r.get("links",[])}) for p,r in index.items()}
+    coverage=C.Counter(c for p in records for c in linked.get(p,[]))
     remaining=set(pending);chosen=[]
     def take(pmid):
         if pmid in remaining and len(chosen)<limit:
             chosen.append(pmid);remaining.remove(pmid)
+            coverage.update(linked[pmid])
     for pmid in first:take(pmid)
     replay_count=len(chosen)
     # Fair round-robin over candidate questions, not a single highest-ranked
@@ -55,11 +58,13 @@ def choose_pending(index,records,unresolved,groups,limit=400,first=()):
     code_queues=C.defaultdict(C.deque)
     for pmid in pending:
         if pmid not in remaining or pmid in pool:continue
-        codes=sorted({l["code"] for l in index[pmid].get("links",[])})
-        code_queues[codes[0] if codes else ""].append(pmid)
+        codes=linked[pmid]
+        # Multi-code scheduling uses the least-covered linked category.
+        # Do not mutate any original query links.
+        code_queues[min(codes,key=lambda c:(coverage[c],c)) if codes else ""].append(pmid)
     while len(chosen)<limit:
         progressed=False
-        for code in sorted(code_queues):
+        for code in sorted(code_queues,key=lambda c:(coverage[c],c)):
             q=code_queues[code]
             while q and q[0] not in remaining:q.popleft()
             if q and len(chosen)<limit:

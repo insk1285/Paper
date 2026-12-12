@@ -11,8 +11,9 @@ from icd_paper_structure import extract as extract_research_structure
 from icd_abstract_backfill import choose_mixed,apply_record,eligible_backfill,progress as backfill_progress
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
-MAX_IDS=400
+MAX_IDS=1200
 BATCH=20
+MAX_ENRICH_SECONDS=360
 def write(path,obj):
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -152,8 +153,13 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_g
     pending,selection=choose_mixed(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous,discovery_groups)
     s["last_priority_selection"]=selection
     attempts=0
+    start=time.monotonic()
+    s.pop("paper_batch_stop_reason",None)
     for i in range(0,min(len(pending),MAX_IDS),BATCH):
         if not in_window():s["stop"]="outside_ncbi_window";break
+        # More serial batches, not a faster request rate.
+        if attempts and time.monotonic()-start>=MAX_ENRICH_SECONDS:
+            s["stop"]="batch_limit";s["paper_batch_stop_reason"]="elapsed_budget";break
         batch=pending[i:i+BATCH]
         s["stop"]="in_flight";s["in_flight_pmids"]=batch;write(path,s)
         attempts+=1
@@ -185,6 +191,7 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_g
     else:
         complete=len(s["records"])+len(unresolved)==len(index) and not eligible_backfill(s["records"],holds)
         s["stop"]=("complete_or_review_hold" if unresolved or holds else "complete") if complete else "batch_limit"
+        if not complete:s["paper_batch_stop_reason"]="id_budget"
     write(path,s)
     return s,attempts
 def coverage_profiles(manifest,index,records):
@@ -325,7 +332,10 @@ def main():
        "limitation_cue_records":sum(bool(r.get("limitation_term_cues")) for r in records),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),
        "paper_records_enriched":len(records),"unresolved_pmids":len(unresolved),"pending_pmids":len(index)-len(records)-len(unresolved),"abstracts_available":sum(r["abstract_available"] for r in records),
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
-       "candidate_priority":priority,**backfill,"efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
+       "candidate_priority":priority,**backfill,"efetch_attempts":attempts,
+       "efetch_max_ids_per_round":MAX_IDS,"efetch_max_seconds_per_round":MAX_ENRICH_SECONDS,
+       "paper_batch_stop_reason":state.get("paper_batch_stop_reason"),
+       "stop":state["stop"],"count_phase_remaining":summary["remaining"],
        "validated_gene_links":0,"validated_mechanisms":0,"validated_novelty":0}
     write(out/"paper_summary.json",s);print("PAPER_CORPUS_SUMMARY",json.dumps(s))
     return 2 if a.live and state["stop"] in {"source_stop","in_flight"} else 0
