@@ -25,3 +25,17 @@ class LiveGapTests(unittest.TestCase):
         r=analyze(data,labels)
         self.assertEqual(r["summary"]["candidate_gaps"],7)
         self.assertEqual(r["summary"]["status_counts"]["hold_warning_or_denominator"],1)
+
+    def test_same_chapter_independent_peer_selection(self):
+        data={c:fixture(2 if c=="TARGET" else 40) for c in ["TARGET"]+[f"A{i:02}" for i in range(10)]+["Z1","Z2","Z3","Z4"]}
+        labels={c:{"label":c,"chapter":"I" if c=="TARGET" or c.startswith("Z") else "II"} for c in data}
+        result=analyze(data,labels)
+        row=next(r for r in result["candidate_gaps"] if r["code"]=="TARGET" and r["technology"]=="gwas")
+        self.assertEqual(row["peers"],[f"A{i:02}" for i in range(10)])
+        self.assertEqual(row["same_chapter"]["peers"],["Z1","Z2","Z3","Z4"])
+        self.assertEqual(row["same_chapter"]["status"],"candidate_gap")
+        self.assertTrue(row["same_chapter_leave_one_out_all_supported"])
+        data["Z4"]["tech_gwas"]=record(0,"query_warning")
+        row=next(r for r in analyze(data,labels)["candidate_gaps"] if r["code"]=="TARGET" and r["technology"]=="gwas")
+        self.assertEqual(row["same_chapter"]["peers"],["Z1","Z2","Z3"])
+        self.assertFalse(row["same_chapter_leave_one_out_all_supported"])
