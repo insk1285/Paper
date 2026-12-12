@@ -51,3 +51,20 @@ class ResumeSafety(unittest.TestCase):
         h=digest(tasks)
         check_resume(dict(plan_sha256=h,planned=1,remaining=1,clean=0,warnings=0,
              baseline_returned=0,precision_returned=0,stop="batch_limit"),tasks,h,{})
+
+    def test_gate_unknown_event_and_changed_state(self):
+        from icd_checkpoint_collect import cutover_diagnostic
+        r={"id":5,"head_sha":"a","status":"completed","conclusion":"failure","event":"schedule"}
+        receipt={"workflow_id":10,"required_state":"disabled_manually","reconciled_live_runs":[r]}
+        w={"id":10,"state":"disabled_manually"}
+        self.assertEqual(cutover_diagnostic(receipt,w,{"total_count":2,"workflow_runs":[r,r|{"id":6,"event":"repository_dispatch"}]})["reason"],"unreviewed_run_history")
+        self.assertEqual(cutover_diagnostic(receipt,w|{"state":"active"},{"total_count":1,"workflow_runs":[r]})["reason"],"workflow_not_disabled")
+
+    def test_authenticated_gate_fails_closed_on_http_error(self):
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        from icd_checkpoint_collect import reconcile
+        with patch.dict("os.environ",{"GH_TOKEN":"unit-test-token"}),patch("icd_checkpoint_collect.github_get",side_effect=HTTPError("https://api.github.com",403,"forbidden",{"X-RateLimit-Remaining":"0"},None)) as get:
+            self.assertFalse(reconcile())
+            self.assertEqual(get.call_count,1)
+            self.assertEqual(get.call_args.args[1],"unit-test-token")

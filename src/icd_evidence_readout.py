@@ -95,6 +95,44 @@ def scope_plan(root,manifest,counts,queue,original_tasks,done,expanded,index_row
     if len(packets)!=2090 or len({(r["code"],r["query"]) for r in drafts})!=len(drafts):raise ValueError("scope coverage mismatch")
     return packets,drafts
 
+def candidate_packets(gaps,index,records):
+    """Attach actual sampled paper identities, never infer causal novelty from cues."""
+    roles={
+      "gwas":["discovery_GWAS_summary_statistics","independent_ancestry_matched_GWAS","phenotype_definition"],
+      "mr":["exposure_instruments","outcome_GWAS","independent_replication_and_colocalization"],
+      "single_cell":["disease_and_control_single_cell_expression","independent_cell_type_validation","tissue_metadata"],
+      "spatial":["disease_and_control_spatial_expression","independent_tissue_validation","histology_annotation"],
+      "transcriptomics":["disease_and_control_expression","independent_expression_cohort","clinical_covariates"],
+      "proteomics":["discovery_protein_measurements","independent_proteomic_validation","platform_and_sample_metadata"],
+      "metabolomics":["discovery_metabolite_measurements","independent_metabolomic_validation","platform_and_sample_metadata"],
+      "multiomics":["matched_multimodal_discovery_cohort","independent_validation_cohort","sample_pairing_metadata"]}
+    out=[]
+    for g in gaps["candidate_gaps"]:
+        code=g["code"];tech=g["technology"];metric="tech_"+tech
+        linked=[];direct=[]
+        for pmid,row in index.items():
+            links=[x for x in row["links"] if x["code"]==code]
+            if not links:continue
+            linked.append(pmid)
+            if any(metric==l.get("metric") or "precision:"+metric in l.get("metric","").split(";") for l in links):direct.append(pmid)
+        refs=[]
+        for pmid in sorted(set(direct),key=lambda x:int(x)):
+            p=records.get(pmid,{})
+            refs.append({"pmid":pmid,"url":"https://pubmed.ncbi.nlm.nih.gov/"+pmid+"/",
+                 "title":p.get("title"),"abstract_available":bool(p.get("abstract_available")),
+                 "method_cues":p.get("method_term_cues",[]),"limitation_cues":p.get("limitation_term_cues",[]),
+                 "evidence_status":"abstract_cue_review_required" if p.get("abstract_available") else "metadata_or_pmid_only"})
+        out.append({"code":code,"label":g["label"],"technology":tech,"observed":g["observed"],
+            "expected":g["expected"],"ratio":g["ratio"],"leave_one_out_supported":g["leave_one_out_all_supported"],
+            "same_chapter_supported":g["same_chapter"]["status"]=="candidate_gap",
+            "all_disease_linked_pmids":len(set(linked)),"exact_technology_query_pmids":len(refs),
+            "enriched_exact_query_pmids":sum(r["pmid"] in records for r in refs),
+            "abstract_available_exact_query_pmids":sum(r["abstract_available"] for r in refs),
+            "exact_query_references":refs,"dataset_roles":[{"role":r,"status":"unverified"} for r in roles[tech]],
+            "review_status":"hold_same_chapter_applicability_data_access_manual_paper_review",
+            "validated_novelty":False})
+    return out
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--plan",type=Path,required=True);p.add_argument("--checkpoint",type=Path,required=True)
@@ -125,6 +163,8 @@ def main():
     packets,drafts=scope_plan(root,manifest,counts,queue,tasks,done,expanded,rows)
     labels=keyed(manifest["rows"])
     gaps=analyze(initial_data(tasks,done),labels)
+    candidates=candidate_packets(gaps,index,records)
+    write(a.output/"research_candidate_review.json",candidates)
     write(a.output/"precision_gap_review.json",gaps)
     write(a.output/"icd_evidence_review.json",rows)
     write(a.output/"paper_priority_review.json",priority)
@@ -143,9 +183,14 @@ def main():
         "priority_scope_counts":dict(C.Counter(r["status"] for r in packets)),
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
-        "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"validated_novelty":0,"validated_mappings":0}
+        "precision_gap_candidates":gaps["summary"]["candidate_gaps"],
+        "candidate_review_packets":len(candidates),
+        "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
+        "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
+        "validated_novelty":0,"validated_mappings":0}
     if a.source_run==48952508101:
         assert (report["initial_responses"],report["unique_pmids"],report["linked_codes"],report["enriched_records"],report["abstracts_available"])==(634,2973,69,220,127)
     write(a.output/"summary.json",report)
     print("ICD_EVIDENCE_READOUT",json.dumps(report,ensure_ascii=False))
+    print("ICD_RESEARCH_CANDIDATE_REVIEW",json.dumps([{k:v for k,v in r.items() if k not in {"exact_query_references","dataset_roles"}} for r in candidates],ensure_ascii=False))
 if __name__=="__main__":main()

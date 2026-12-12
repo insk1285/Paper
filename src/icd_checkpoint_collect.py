@@ -88,26 +88,61 @@ def fetch(q):
     except (OSError,ValueError,KeyError,TypeError) as e:
         return dict(status="source_stop",count=None,error=str(e))
 
-def cutover_ready(receipt,workflow,history):
-    # A reviewed historical failure is not an active competing collector.
-    # Unknown/new runs, reenabling, in-flight work or incomplete history remain held.
-    if workflow.get("id")!=receipt["workflow_id"] or workflow.get("state")!=receipt["required_state"]:return False
+def cutover_diagnostic(receipt,workflow,history):
+    if workflow.get("id")!=receipt["workflow_id"]:
+        return {"ready":False,"reason":"workflow_identity_mismatch"}
+    if workflow.get("state")!=receipt["required_state"]:
+        return {"ready":False,"reason":"workflow_not_disabled","observed_state":workflow.get("state")}
     runs=history["workflow_runs"]
-    if history["total_count"]>len(runs) or any(r["status"]!="completed" for r in runs):return False
-    observed={r["id"]:r for r in runs if r["event"] in {"schedule","workflow_dispatch","push","workflow_run"}}
+    if history["total_count"]!=len(runs) or any(r["status"]!="completed" for r in runs):
+        return {"ready":False,"reason":"incomplete_or_active_history","returned":len(runs),"total":history["total_count"]}
+    # Every non-PR event is conservatively treated as potentially live.
+    observed={r["id"]:r for r in runs if r["event"]!="pull_request"}
     expected={r["id"]:r for r in receipt["reconciled_live_runs"]}
-    if set(observed)!=set(expected):return False
-    return all(all(observed[k].get(f)==r[f] for f in ("head_sha","status","conclusion")) for k,r in expected.items())
+    if set(observed)!=set(expected):
+        return {"ready":False,"reason":"unreviewed_run_history","observed_ids":sorted(observed),"expected_ids":sorted(expected)}
+    if any(any(observed[k].get(f)!=r[f] for f in ("head_sha","status","conclusion")) for k,r in expected.items()):
+        return {"ready":False,"reason":"reviewed_run_metadata_changed"}
+    return {"ready":True,"reason":"verified_disabled_and_reconciled","reviewed_live_runs":sorted(expected)}
+
+def cutover_ready(receipt,workflow,history):
+    return cutover_diagnostic(receipt,workflow,history)["ready"]
+
+def github_get(url,token):
+    # Restrict credential use to GitHub's API; never follow redirects with it.
+    if urllib.parse.urlsplit(url).netloc!="api.github.com" or not url.startswith("https://api.github.com/repos/kimtk94/Paper_AI_Assistant/actions/workflows/"):
+        raise ValueError("unexpected GitHub API endpoint")
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self,*args,**kwargs):return None
+    headers={"User-Agent":"ICDResearchEvidence/1.0","Accept":"application/vnd.github+json",
+             "X-GitHub-Api-Version":"2022-11-28"}
+    if token:headers["Authorization"]="Bearer "+token
+    req=urllib.request.Request(url,headers=headers)
+    with urllib.request.build_opener(NoRedirect()).open(req,timeout=30) as f:
+        raw=f.read(2000001)
+    if len(raw)>2000000:raise ValueError("GitHub response too large")
+    return json.loads(raw)
 
 def reconcile():
     receipt=json.loads((Path(__file__).resolve().parents[1]/"ops/icd_legacy_cutover.json").read_text())
     if receipt["original_plan_sha256"]!="2113d64fd2d1bd7b93cd02e9ce151dbd16b373b40cef1374b1b5b337a69d3de5" or receipt["baseline_plan_count"]!=648 or receipt["exact_matches_to_remaining_baseline"]!=0:
+        print("LEGACY_SOURCE_GATE",json.dumps({"ready":False,"reason":"receipt_plan_mismatch"}),flush=True)
         return False
     base="https://api.github.com/repos/"+receipt["repository"]+"/actions/workflows/"+receipt["workflow"]
-    def get(url):
-        req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0","Accept":"application/vnd.github+json"})
-        with urllib.request.urlopen(req,timeout=30) as f:return json.load(f)
-    return cutover_ready(receipt,get(base),get(base+"/runs?per_page=100"))
+    token=os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    stage="workflow"
+    try:
+        workflow=github_get(base,token)
+        stage="history"
+        history=github_get(base+"/runs?per_page=100",token)
+        result=cutover_diagnostic(receipt,workflow,history)
+    except urllib.error.HTTPError as exc:
+        result={"ready":False,"reason":"github_api_http_error","stage":stage,"http_status":exc.code,
+                "rate_remaining":exc.headers.get("X-RateLimit-Remaining") if exc.headers else None}
+    except (OSError,ValueError,KeyError,TypeError):
+        result={"ready":False,"reason":"github_api_or_schema_error","stage":stage}
+    print("LEGACY_SOURCE_GATE",json.dumps(result|{"authenticated":bool(token)}),flush=True)
+    return result["ready"]
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--dry-run",action="store_true");p.add_argument("--scheduled",action="store_true");p.add_argument("--plan",type=Path,default=Path("plan"));p.add_argument("--output",type=Path,default=Path("result"));a=p.parse_args()

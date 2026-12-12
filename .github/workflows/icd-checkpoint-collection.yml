@@ -36,6 +36,9 @@ jobs:
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_corpus.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_staged_expansion.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_collection_batch.py'
+      - name: Verify authenticated legacy-source read access (PR only)
+        if: github.event_name == 'pull_request'
+        run: PYTHONPATH=src python -c 'from icd_checkpoint_collect import reconcile; raise SystemExit(0 if reconcile() else 2)'
       - name: Restore pinned successful plans
         run: |
           set -euo pipefail
