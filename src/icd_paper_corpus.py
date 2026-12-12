@@ -2,13 +2,13 @@
 import argparse, collections as C, datetime as dt, hashlib, json, os, re, time
 import urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
-from icd_checkpoint_collect import in_window, make_tasks, digest, restore, check_resume, sample_ids
+from icd_checkpoint_collect import in_window, make_tasks, digest, restore, check_resume, sample_ids, reconcile as source_reconcile
 from icd_abstract_review import parse_xml, PATTERNS
 from icd_biological_review import CUES, TISSUES
 from icd_literature_evidence import identifiers
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
-MAX_IDS=100
+MAX_IDS=400
 BATCH=20
 def write(path,obj):
     tmp=path.with_suffix(path.suffix+".tmp")
@@ -168,8 +168,15 @@ def main():
     write(out/"archived_paper_title_cues.json",title_rows)
     path=out/"paper_checkpoint.json";attempts=0
     state=load_state(path,stable_h,index,legacy_h) if a.live else {"records":{},"stop":"dry_run"}
-    if a.live and summary["stop"]=="complete" and summary["remaining"]==0:
-        state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h)
+    # Process a bounded PMID batch after each successful count tranche,
+    # without waiting for every count query or sending concurrent requests.
+    safe_count=summary["stop"] in {"complete","batch_limit"}
+    safe_expansion=expansion_summary["stop"] in {"initial_882_incomplete","batch_limit","complete_or_review_hold","outside_ncbi_window"}
+    if a.live and safe_count and safe_expansion and in_window():
+        try:allowed=source_reconcile()
+        except (OSError,ValueError,KeyError):allowed=False
+        if allowed:state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h)
+        else:state={**state,"stop":"source_reconciliation_required"}
     elif a.live:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
     write(out/"paper_derived_evidence.json",records)

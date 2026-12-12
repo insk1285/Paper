@@ -1,0 +1,36 @@
+{
+  "repository": "kimtk94/Paper_AI_Assistant",
+  "workflow": "icd-baseline-recovery.yml",
+  "workflow_id": 446765718,
+  "required_state": "disabled_manually",
+  "reconciled_live_runs": [
+    {
+      "id": 48596791106,
+      "head_sha": "af5255bc19019381e843862efe1bcd94131db2a7",
+      "status": "completed",
+      "conclusion": "failure",
+      "artifact_ids": [
+        16427918065,
+        16429027591,
+        16427234238,
+        16427969290
+      ],
+      "jobs": [
+        149331719067,
+        149331719169,
+        149331719089,
+        149331719224
+      ],
+      "observed_stop": "NCBI window ended; preserve partial records"
+    }
+  ],
+  "legacy_rows": 935,
+  "legacy_clean": 313,
+  "legacy_warnings": 622,
+  "exact_matches_to_remaining_baseline": 0,
+  "baseline_plan_count": 648,
+  "original_plan_sha256": "2113d64fd2d1bd7b93cd02e9ce151dbd16b373b40cef1374b1b5b337a69d3de5",
+  "reviewed_on": "2026-12-12",
+  "destination_checkpoint_run": 48928676744,
+  "precision_responses": 234
+}

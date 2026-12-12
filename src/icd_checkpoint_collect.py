@@ -51,7 +51,7 @@ def check_resume(summary, tasks, h, done):
               "precision_returned":sum(r["kind"]=="precision" for r in done.values())}
     if any(summary.get(k)!=v for k,v in expected.items()):
         raise ValueError("checkpoint summary count mismatch")
-    if summary.get("stop") not in {"complete","outside_ncbi_window","source_stop","source_reconciliation_required"}:
+    if summary.get("stop") not in {"complete","outside_ncbi_window","source_stop","source_reconciliation_required","batch_limit"}:
         raise ValueError("unknown prior stop reason")
     if (summary["stop"]=="complete")!=(expected["remaining"]==0):
         raise ValueError("checkpoint completion mismatch")
@@ -88,11 +88,26 @@ def fetch(q):
     except (OSError,ValueError,KeyError,TypeError) as e:
         return dict(status="source_stop",count=None,error=str(e))
 
+def cutover_ready(receipt,workflow,history):
+    # A reviewed historical failure is not an active competing collector.
+    # Unknown/new runs, reenabling, in-flight work or incomplete history remain held.
+    if workflow.get("id")!=receipt["workflow_id"] or workflow.get("state")!=receipt["required_state"]:return False
+    runs=history["workflow_runs"]
+    if history["total_count"]>len(runs) or any(r["status"]!="completed" for r in runs):return False
+    observed={r["id"]:r for r in runs if r["event"] in {"schedule","workflow_dispatch","push","workflow_run"}}
+    expected={r["id"]:r for r in receipt["reconciled_live_runs"]}
+    if set(observed)!=set(expected):return False
+    return all(all(observed[k].get(f)==r[f] for f in ("head_sha","status","conclusion")) for k,r in expected.items())
+
 def reconcile():
-    url="https://api.github.com/repos/kimtk94/Paper_AI_Assistant/actions/workflows/icd-baseline-recovery.yml/runs?per_page=100"
-    req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0","Accept":"application/vnd.github+json"})
-    with urllib.request.urlopen(req,timeout=30) as f:d=json.load(f)
-    return d["total_count"]<=len(d["workflow_runs"]) and not any(r["event"] in ("schedule","workflow_dispatch") for r in d["workflow_runs"])
+    receipt=json.loads((Path(__file__).resolve().parents[1]/"ops/icd_legacy_cutover.json").read_text())
+    if receipt["original_plan_sha256"]!="2113d64fd2d1bd7b93cd02e9ce151dbd16b373b40cef1374b1b5b337a69d3de5" or receipt["baseline_plan_count"]!=648 or receipt["exact_matches_to_remaining_baseline"]!=0:
+        return False
+    base="https://api.github.com/repos/"+receipt["repository"]+"/actions/workflows/"+receipt["workflow"]
+    def get(url):
+        req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0","Accept":"application/vnd.github+json"})
+        with urllib.request.urlopen(req,timeout=30) as f:return json.load(f)
+    return cutover_ready(receipt,get(base),get(base+"/runs?per_page=100"))
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--dry-run",action="store_true");p.add_argument("--scheduled",action="store_true");p.add_argument("--plan",type=Path,default=Path("plan"));p.add_argument("--output",type=Path,default=Path("result"));a=p.parse_args()
@@ -114,9 +129,11 @@ def main():
         try:baseline_allowed=reconcile()
         except (OSError,ValueError,KeyError):pass
     if not a.dry_run:
+        started=time.monotonic()
         with path.open("a",encoding="utf-8") as f:
             for t in tasks:
                 if key(t) in done:continue
+                if attempts>=400 or time.monotonic()-started>=1200:stop="batch_limit";break
                 if not in_window():stop="outside_ncbi_window";break
                 if t["kind"]=="baseline" and not baseline_allowed:stop="source_reconciliation_required";break
                 r=fetch(t["query"]);attempts+=1
@@ -128,5 +145,5 @@ def main():
     s=dict(planned=len(tasks),restored=restored,new_attempts=attempts,clean=sum(r["status"]=="ok" for r in done.values()),warnings=sum(r["status"]=="query_warning" for r in done.values()),baseline_returned=sum(r["kind"]=="baseline" for r in done.values()),precision_returned=sum(r["kind"]=="precision" for r in done.values()),remaining=len(tasks)-len(done),stop=stop,plan_sha256=h,validated_mappings=0,validated_novelty_claims=0)
     (a.output/"summary.json").write_text(json.dumps(s,indent=2)+"\n")
     print("COLLECTION_SUMMARY",json.dumps(s),flush=True)
-    return 0 if a.dry_run or not s["remaining"] or stop=="outside_ncbi_window" else 2
+    return 0 if a.dry_run or not s["remaining"] or stop in {"outside_ncbi_window","batch_limit"} else 2
 if __name__=="__main__":raise SystemExit(main())
