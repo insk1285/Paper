@@ -1,15 +1,16 @@
 """Bounded legacy abstract backfill, sharing the existing serial EFetch budget."""
 from icd_paper_priority import choose_pending
+from icd_molecular_subtype import complete as subtype_complete
 
 def eligible_backfill(records,holds):
-    return {p for p,r in records.items() if r.get("abstract_available") and not r.get("research_structure") and p not in holds}
+    return {p for p,r in records.items() if r.get("abstract_available") and (not r.get("research_structure") or not subtype_complete(r)) and p not in holds}
 
 def choose_mixed(index,records,unresolved,holds,groups,limit=400,first=()):
     legacy=eligible_backfill(records,holds)
     new=set(index)-set(records)-set(unresolved)
     first_ids=list(dict.fromkeys(p for p in first if p in new or p in legacy))[:limit]
     exact={p for g in groups for p in g["pmids"]}
-    priority=lambda p:(p not in exact,not bool(records[p].get("limitation_term_cues")),int(p))
+    priority=lambda p:(p not in exact,bool(records[p].get("research_structure")),not bool(records[p].get("limitation_term_cues")),int(p))
     old=sorted(legacy-set(first_ids),key=priority)
     first_old=sum(p in legacy for p in first_ids)
     first_new=sum(p in new for p in first_ids)
@@ -44,16 +45,21 @@ def apply_record(records,holds,record):
         raise ValueError("unplanned record replacement")
     # Only add the new structure if the source abstract content is exactly
     # the same. Keep the previously obtained metadata and evidence unchanged.
-    if record.get("abstract_sha256")!=old.get("abstract_sha256") or not record.get("abstract_available") or not record.get("research_structure"):
+    if record.get("abstract_sha256")!=old.get("abstract_sha256") or not record.get("abstract_available") or not record.get("research_structure") or not subtype_complete(record):
         holds[p]={"reason":"abstract_changed_or_unavailable_review_required",
             "prior_abstract_sha256":old.get("abstract_sha256"),
             "new_abstract_sha256":record.get("abstract_sha256"),
             "retrieved_at":record.get("retrieved_at"),"response_sha256":record.get("response_sha256")}
         return
-    records[p]=old|{"research_structure":record["research_structure"],
+    # Preserve an existing structure; add only the missing subtype evidence.
+    structure=old.get("research_structure") or record["research_structure"]
+    structure=structure|{"molecular_subtyping":record["research_structure"]["molecular_subtyping"]}
+    records[p]=old|{"research_structure":structure,
         "structure_backfill_provenance":{"retrieved_at":record.get("retrieved_at"),"response_sha256":record.get("response_sha256"),"abstract_sha256":record.get("abstract_sha256")}}
 
 def progress(records,holds):
     return {"structured_abstract_records":sum(r.get("research_structure",{}).get("status")=="section_cues_extracted" for r in records.values()),
-        "legacy_abstract_backfill_pending":len(eligible_backfill(records,holds)),
+        "legacy_abstract_backfill_pending":sum(p not in holds and r.get("abstract_available") and not r.get("research_structure") for p,r in records.items()),
+        "subtype_abstract_records":sum(subtype_complete(r) for r in records.values()),
+        "subtype_abstract_backfill_pending":sum(p not in holds and r.get("abstract_available") and not subtype_complete(r) for p,r in records.items()),
         "legacy_abstract_backfill_held":len(holds)}

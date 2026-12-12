@@ -1,0 +1,227 @@
+[
+  {
+    "id": "breast_intrinsic_expression",
+    "codes": [
+      "C50"
+    ],
+    "scope": "Invasive breast cancer; scope and assay must match the study",
+    "axis": "transcriptome",
+    "scheme_type": "expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "PAM50 or explicitly specified intrinsic expression classifier",
+    "source_pmids": [
+      "19204204",
+      "25908555"
+    ],
+    "labels": [
+      "Luminal A",
+      "Luminal B",
+      "HER2-enriched",
+      "Basal-like"
+    ],
+    "disease_terms": [
+      "breast cancer",
+      "breast carcinoma",
+      "breast tumor"
+    ],
+    "caution": "Intrinsic expression subtypes are not interchangeable with clinical ER/PR/HER2 or triple-negative groups.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/19204204/",
+      "https://pubmed.ncbi.nlm.nih.gov/25908555/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "crc_consensus_molecular",
+    "codes": [
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "scope": "Colorectal cancer; do not extrapolate to other gastrointestinal cancers",
+    "axis": "transcriptome",
+    "scheme_type": "consensus_expression_classifier",
+    "exclusive": "classifier_specific_with_unclassified",
+    "assay": "CMS transcriptomic classifier with version and confidence recorded",
+    "source_pmids": [
+      "26457759"
+    ],
+    "labels": [
+      "CMS1",
+      "CMS2",
+      "CMS3",
+      "CMS4"
+    ],
+    "disease_terms": [
+      "colorectal cancer",
+      "colorectal carcinoma",
+      "colon cancer",
+      "rectal cancer"
+    ],
+    "caution": "Mixed and unclassified cases exist; stromal admixture and specimen site can influence assignment.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26457759/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "dlbcl_cell_of_origin",
+    "codes": [
+      "C83"
+    ],
+    "child_code": "C83.3",
+    "scope": "Diffuse large B-cell lymphoma only; not all non-follicular lymphoma",
+    "axis": "cell_spatial",
+    "scheme_type": "cell_of_origin_expression_classifier",
+    "exclusive": "classifier_specific_with_unclassified",
+    "assay": "Gene expression-based cell-of-origin assay",
+    "source_pmids": [
+      "10676951"
+    ],
+    "labels": [
+      "Germinal center B-cell-like",
+      "Activated B-cell-like"
+    ],
+    "disease_terms": [
+      "diffuse large B-cell lymphoma",
+      "DLBCL"
+    ],
+    "caution": "COO expression classification and genetic taxonomies are separate; immunohistochemical surrogates are not automatically equivalent.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/10676951/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "asthma_type2_endotype",
+    "codes": [
+      "J45"
+    ],
+    "scope": "Asthma inflammatory endotypes; specimen, treatment and time point matter",
+    "axis": "immune",
+    "scheme_type": "mechanistic_endotype",
+    "exclusive": "study_specific_not_fixed",
+    "assay": "Type 2 biomarkers and/or expression with study-specific thresholds",
+    "source_pmids": [
+      "39363766"
+    ],
+    "labels": [
+      "Type 2-high",
+      "Type 2-low"
+    ],
+    "disease_terms": [
+      "asthma",
+      "asthmatic"
+    ],
+    "caution": "Low measured T2 signal is not necessarily a single non-T2 mechanism; treatment and sampling affect measurement.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39363766/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "cftr_variant_function",
+    "codes": [
+      "E84"
+    ],
+    "scope": "Functional classification of CFTR variants, not patient-level mutually exclusive subtype assignment",
+    "axis": "germline",
+    "scheme_type": "variant_function_classification",
+    "exclusive": "overlap_possible",
+    "assay": "Variant-specific functional evidence; record genotype, alleles and assay",
+    "source_pmids": [
+      "39051188"
+    ],
+    "labels": [
+      "CFTR synthesis defect",
+      "CFTR processing defect",
+      "CFTR gating defect",
+      "CFTR conductance defect",
+      "CFTR reduced expression",
+      "CFTR stability defect"
+    ],
+    "disease_terms": [
+      "cystic fibrosis",
+      "CFTR"
+    ],
+    "caution": "One variant may have several functional effects; variant class is not a complete individual patient endotype.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39051188/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "sle_candidate_programs",
+    "codes": [
+      "M32"
+    ],
+    "scope": "SLE research-stage overlapping molecular programs",
+    "axis": "immune",
+    "scheme_type": "overlapping_candidate_programs",
+    "exclusive": "overlap_possible",
+    "assay": "Blood or tissue transcriptomics with compartment, timing and activity recorded",
+    "source_pmids": [
+      "42973874",
+      "37845772"
+    ],
+    "labels": [
+      "Interferon program",
+      "B cell/plasmablast program",
+      "Neutrophil/NET program",
+      "Immunometabolic program"
+    ],
+    "disease_terms": [
+      "systemic lupus erythematosus",
+      "lupus"
+    ],
+    "caution": "These are overlapping research programs, not a validated fixed clinical classifier; published clustering taxonomies differ.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42973874/",
+      "https://pubmed.ncbi.nlm.nih.gov/37845772/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "pd_genotype_stratification",
+    "codes": [
+      "G20"
+    ],
+    "scope": "Parkinson disease genetic strata; not a complete disease taxonomy",
+    "axis": "germline",
+    "scheme_type": "genetic_stratification",
+    "exclusive": "overlap_possible",
+    "assay": "Variant-level genetic testing and separate molecular/pathology phenotype assessment",
+    "source_pmids": [
+      "42074567"
+    ],
+    "labels": [
+      "LRRK2 variant stratum",
+      "GBA1 variant stratum",
+      "SNCA variant stratum"
+    ],
+    "disease_terms": [
+      "Parkinson disease",
+      "Parkinson's disease",
+      "Parkinsonism"
+    ],
+    "caution": "Association between genotype and pathological/clinical subtype does not make all variant carriers one mutually exclusive molecular disease subtype.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42074567/"
+    ],
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  }
+]

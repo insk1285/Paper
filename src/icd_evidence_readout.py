@@ -250,6 +250,9 @@ def main():
     datasets=dataset_join(candidates,dataset_registry)
     intelligence=build_registry(scope,rows,index,records,all_tech,all_questions,dataset_registry)
     knowledge=summarize_structure(index,records)
+    from icd_molecular_subtype import registry as subtype_registry
+    subtype=subtype_registry(manifest,index,records,phenotype)
+    write(a.output/"molecular_subtype_evidence.json",subtype)
     write(a.output/"all_icd_research_intelligence.json",intelligence)
     write(a.output/"question_gap_review.json",questions)
     write(a.output/"paper_knowledge_registry.json",knowledge)
@@ -275,7 +278,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"molecular_subtype_evidence":subtype["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}

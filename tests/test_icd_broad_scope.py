@@ -13,14 +13,14 @@ class BroadScopeTests(unittest.TestCase):
     def test_backfill_preserves_original(self):
         old={"pmid":"1","title":"original","abstract_available":True,"abstract_sha256":"a"}
         records={"1":old};holds={}
-        new={"pmid":"1","title":"changed title","abstract_available":True,"abstract_sha256":"a","research_structure":{"status":"section_cues_extracted"}}
+        new={"pmid":"1","title":"changed title","abstract_available":True,"abstract_sha256":"a","research_structure":{"status":"section_cues_extracted","molecular_subtyping":{"version":1,"status":"abstract_cues_extracted"}}}
         apply_record(records,holds,new)
         self.assertEqual(records["1"]["title"],"original")
         self.assertEqual(progress(records,holds)["structured_abstract_records"],1)
         self.assertEqual(eligible_backfill(records,holds),set())
     def test_changed_content_held(self):
         records={"1":{"abstract_available":True,"abstract_sha256":"a"}};holds={}
-        apply_record(records,holds,{"pmid":"1","abstract_sha256":"b","abstract_available":True,"research_structure":{"status":"section_cues_extracted"}})
+        apply_record(records,holds,{"pmid":"1","abstract_sha256":"b","abstract_available":True,"research_structure":{"status":"section_cues_extracted","molecular_subtyping":{"version":1,"status":"abstract_cues_extracted"}}})
         self.assertEqual(records["1"]["abstract_sha256"],"a")
         self.assertEqual(set(holds),{"1"})
         self.assertEqual(eligible_backfill(records,holds),set())
