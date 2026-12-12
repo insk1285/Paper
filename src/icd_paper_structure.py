@@ -72,7 +72,8 @@ def extract(record):
     full=" ".join(t for _,t in grouped)
     kinds={k for k,_ in grouped}
     methods=" ".join(t for k,t in grouped if k=="methods")
-    return {"version":VERSION,"status":"section_cues_extracted" if full else "no_abstract_returned",
+    from icd_molecular_subtype import extract as extract_subtypes
+    return {"molecular_subtyping":extract_subtypes(record),"version":VERSION,"status":"section_cues_extracted" if full else "no_abstract_returned",
             "section_labels":labels,"explicit_sections":sorted(kinds-{"unstructured","mixed_label"}),
             "objective_cue":bool(re.search(r"\b(aim(?:ed)? to|objective(?: was)? to|we sought to|we investigated|we examined)\b",full,re.I)),
             "design_cues":tags(full,DESIGNS),"method_section_design_cues":tags(methods,DESIGNS),
