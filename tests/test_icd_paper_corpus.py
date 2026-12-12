@@ -61,3 +61,53 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(rows[2]["status"],"not_sampled")
         self.assertEqual(rows[0]["enriched_pmids"],1)
         self.assertEqual(rows[1]["limitation_cue_pmids"],1)
+
+    def test_decode_partial_and_identity_errors(self):
+        from icd_paper_corpus import decode_batch,BatchIdentityError
+        def article(p):
+            return f"<PubmedArticle><MedlineCitation><PMID>{p}</PMID><Article><ArticleTitle>Study</ArticleTitle><Abstract><AbstractText>Immune response.</AbstractText></Abstract></Article></MedlineCitation></PubmedArticle>"
+        def wrap(*items):return ("<PubmedArticleSet>"+"".join(items)+"</PubmedArticleSet>").encode()
+        r=decode_batch(wrap(article("1")),["1","2"])
+        self.assertEqual([x["pmid"] for x in r["records"]],["1"])
+        self.assertEqual(r["missing_pmids"],["2"])
+        book="<PubmedBookArticle><BookDocument><PMID>2</PMID><Book><BookTitle>Book</BookTitle></Book></BookDocument></PubmedBookArticle>"
+        r=decode_batch(wrap(article("1"),book),["1","2"])
+        self.assertEqual(r["missing_pmids"],[])
+        self.assertEqual(r["records"][1]["title"],"Book")
+        for raw,reason in [(wrap(),"efetch_empty_batch"),(wrap(article("1"),article("1")),"efetch_duplicate_pmid"),(wrap(article("3")),"efetch_unrequested_pmid")]:
+            with self.assertRaises(BatchIdentityError) as e:decode_batch(raw,["1","2"])
+            self.assertEqual(e.exception.details["category"],reason)
+        with self.assertRaises(ValueError):decode_batch(wrap("<ERROR>source error</ERROR>"),["1"])
+    def test_partial_quarantine_and_no_automatic_refetch(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from icd_paper_corpus import enrich,write
+        with TemporaryDirectory() as d:
+            path=Path(d)/"state.json"
+            index={str(i):{"archived_titles":[]} for i in range(1,5)}
+            answer={"records":[{"pmid":str(i)} for i in range(1,4)],"missing_pmids":["4"],"response_sha256":"h","retrieved_at":"t"}
+            with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",return_value=answer) as request:
+                state,attempts=enrich(index,"h",path,False)
+                self.assertEqual(attempts,1);self.assertEqual(state["stop"],"complete_or_review_hold")
+                self.assertEqual(set(state["records"]),{"1","2","3"})
+                self.assertEqual(set(state["unresolved_pmids"]),{"4"})
+                state,attempts=enrich(index,"h",path,True)
+                self.assertEqual(attempts,0);self.assertEqual(request.call_count,1)
+    def test_reviewed_legacy_batch_priority(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from icd_paper_corpus import enrich,write
+        with TemporaryDirectory() as d:
+            path=Path(d)/"state.json"
+            old=[str(i) for i in range(100,125)]
+            index={x:{"archived_titles":[]} for x in old+["1"]}
+            write(path,{"version":2,"known_ids":old,"plan_sha256":"h","stop":"source_stop","source_error":"incomplete or duplicate efetch","records":{}})
+            with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=ValueError("source failure")) as request:
+                state,n=enrich(index,"h",path,True)
+                self.assertEqual(n,0)
+                state,n=enrich(index,"h",path,False)
+                self.assertEqual(n,1);self.assertEqual(request.call_args.args[0],old[:20])
+                self.assertEqual(state["in_flight_pmids"],old[:20])
+                self.assertEqual(state["stop"],"source_stop")
