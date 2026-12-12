@@ -152,6 +152,11 @@ def main():
     legacy=corpus_digest(index,h)
     metrics={r["query_sha256"]:";".join(r["metrics"]) for r in expanded}
     add_checkpoint(index,{k:r|{"kind":"expansion","metric":metrics[k]} for k,r in estate["records"].items()})
+    from icd_literal_collection import freeze,restore_plan,append_index,summary as literal_summary,analyze_pool,combine
+    active_literal=restore_plan(out/"expansion",estate,tasks,expanded,h)
+    if literal_summary(active_literal,estate)!=e.get("literal_extension",literal_summary(None,{})):
+        raise ValueError("literal extension summary mismatch")
+    append_index(index,active_literal,estate)
     ps=read_json(out/"paper_summary.json")
     state=load_state(out/"paper_checkpoint.json",hash_text(h+":"+eh),index,legacy)
     records=state["records"]
@@ -172,8 +177,11 @@ def main():
     expanded_gaps=analyze(precision,labels)
     questions=analyze_questions(question_data(expanded,original,estate["records"]),precision,labels)
     # The expanded pool is the primary evolving candidate set. Pilot remains a separate reference.
-    candidates=candidate_packets(expanded_gaps,index,records)
-    priority_groups=groups_from_gaps(index,gaps,expanded_gaps,priority_adapter(questions))
+    literal_tech,literal_questions=analyze_pool(active_literal,estate,labels)
+    all_tech=combine(expanded_gaps,literal_tech)
+    all_questions=combine(questions,literal_questions)
+    candidates=candidate_packets(all_tech,index,records)
+    priority_groups=groups_from_gaps(index,gaps,expanded_gaps,priority_adapter(questions),literal_tech,priority_adapter(literal_questions))
     unresolved=state.get("unresolved_pmids",{})
     from icd_abstract_backfill import choose_mixed,progress as backfill_progress
     structure_holds=state.get("structure_review_pmids",{})
@@ -187,9 +195,15 @@ def main():
     from icd_literal_scope_plan import build_plan as literal_plan
     literal=literal_plan(manifest,scope,packets,historical(root,manifest),tasks,done,expanded,estate["records"])
     write(a.output/"additional_literal_scope_plan.json",literal)
+    frozen_preview=active_literal if active_literal is not None else freeze(root,tasks,done,expanded,h) if len(done)==882 else None
+    literal_collection=literal_summary(frozen_preview,estate)
+    literal_collection["active"]=active_literal is not None
+    write(a.output/"literal_extension_readiness.json",literal_collection)
+    write(a.output/"literal_technology_gap_review.json",literal_tech)
+    write(a.output/"literal_question_gap_review.json",literal_questions)
     dataset_registry=read_json(Path("research/icd/public_dataset_registry.json"))
     datasets=dataset_join(candidates,dataset_registry)
-    intelligence=build_registry(scope,rows,index,records,expanded_gaps,questions,dataset_registry)
+    intelligence=build_registry(scope,rows,index,records,all_tech,all_questions,dataset_registry)
     knowledge=summarize_structure(index,records)
     write(a.output/"all_icd_research_intelligence.json",intelligence)
     write(a.output/"question_gap_review.json",questions)
@@ -216,7 +230,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}

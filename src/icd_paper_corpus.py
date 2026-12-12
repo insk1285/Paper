@@ -231,6 +231,11 @@ def main():
     metric_by={r["query_sha256"]:";".join(r["metrics"]) for r in rows}
     extra={k:r|{"kind":"expansion","metric":metric_by[k]} for k,r in expansion["records"].items()}
     add_checkpoint(index,extra)
+    from icd_literal_collection import restore_plan,append_index,summary as literal_summary,analyze_pool
+    literal=restore_plan(work,expansion,tasks,rows,h)
+    if literal_summary(literal,expansion)!=expansion_summary.get("literal_extension",literal_summary(None,{})):
+        raise ValueError("literal extension summary mismatch")
+    append_index(index,literal,expansion)
     stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]
@@ -251,7 +256,8 @@ def main():
     precision=expansion_data(rows,original,expansion["records"])
     expanded_gaps=analyze(precision,labels)
     questions=analyze_questions(question_data(rows,original,expansion["records"]),precision,labels)
-    priority_groups=groups_from_gaps(index,pilot,expanded_gaps,priority_adapter(questions))
+    literal_tech,literal_questions=analyze_pool(literal,expansion,labels)
+    priority_groups=groups_from_gaps(index,pilot,expanded_gaps,priority_adapter(questions),literal_tech,priority_adapter(literal_questions))
     path=out/"paper_checkpoint.json";attempts=0
     state=load_state(path,stable_h,index,legacy_h) if a.live else {"records":{},"stop":"dry_run"}
     # Process a bounded PMID batch after each successful count tranche,
