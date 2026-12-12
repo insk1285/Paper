@@ -18,6 +18,7 @@ def diagnose(state):
     http=re.search(r"\bHTTP Error (\d{3})\b",message)
     if reason not in {"source_stop","in_flight","source_reconciliation_required"}:
         category="no_paper_source_hold"
+    elif state.get("source_diagnostic",{}).get("category") in {"efetch_empty_batch","efetch_duplicate_pmid","efetch_unrequested_pmid","efetch_large_partial_batch"}:category=state["source_diagnostic"]["category"]
     elif http:category="http_"+http.group(1)
     elif message=="incomplete or duplicate efetch":category="efetch_record_identity_or_completeness"
     elif message=="unexpected XML":category="unexpected_xml"
@@ -134,7 +135,7 @@ def main():
     report={"source_run":a.source_run,"new_pubmed_requests":0,"source_diagnostic":diagnose(state),
         "initial_responses":len(done),"initial_clean":c["clean"],"initial_warnings":c["warnings"],
         "initial_remaining":c["remaining"],"unique_pmids":len(index),"linked_codes":sum(r["sampled_pmids"]>0 for r in rows),
-        "enriched_records":len(records),"abstracts_available":sum(r["abstract_available"] for r in rs),
+        "enriched_records":len(records),"unresolved_pmids":len(state.get("unresolved_pmids",{})),"abstracts_available":sum(r["abstract_available"] for r in rs),
         "mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in rs),
         "limitation_cue_records":sum(bool(r["limitation_term_cues"]) for r in rs),
         "method_cues":cue_counts(rs,"method_term_cues"),"mechanism_cues":cue_counts(rs,"abstract_mechanism_cues"),

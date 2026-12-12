@@ -57,6 +57,40 @@ def annotate(r):
         "publication_types":r["publication_types"],"mesh":r["mesh"],
         "source":"https://pubmed.ncbi.nlm.nih.gov/"+r["pmid"]+"/",
         "mechanism_validated":False,"disease_scope_validated":False,"novelty_validated":False}
+class BatchIdentityError(ValueError):
+    def __init__(self,category,ids,received):
+        super().__init__(category)
+        self.details={"category":category,"requested_pmids":list(ids),"received_pmids":list(received)}
+
+def decode_batch(raw,ids):
+    """Accept only identity-checked PubMed records; never count a missing ID as retrieved."""
+    root=ET.fromstring(raw)
+    if root.tag!="PubmedArticleSet" or any(x.tag not in {"PubmedArticle","PubmedBookArticle"} for x in root) or root.find(".//ERROR") is not None:
+        raise ValueError("unexpected XML")
+    records=parse_xml(raw)
+    def xt(element):return "".join(element.itertext()).strip() if element is not None else ""
+    # Book/chapter records have a different XML layout from journal articles.
+    for item in root.findall("PubmedBookArticle"):
+        doc=item.find("BookDocument")
+        if doc is None:raise ValueError("invalid book document")
+        pmid=xt(doc.find("PMID"))
+        if not pmid.isdigit() or int(pmid)<=0:raise ValueError("invalid book PMID")
+        doi=next((xt(x) for x in doc.findall("ArticleIdList/ArticleId") if x.get("IdType")=="doi"),"")
+        records.append({"pmid":pmid,"doi":doi,
+            "title":xt(doc.find("ArticleTitle")) or xt(doc.find("Book/BookTitle")),
+            "abstract_sections":[{"label":x.get("Label",""),"text":xt(x)} for x in doc.findall("Abstract/AbstractText")],
+            "publication_types":[xt(x) for x in doc.findall("PublicationType")],
+            "mesh":[]})
+    received=[r["pmid"] for r in records]
+    if not received:raise BatchIdentityError("efetch_empty_batch",ids,received)
+    if len(received)!=len(set(received)):raise BatchIdentityError("efetch_duplicate_pmid",ids,received)
+    if not set(received)<=set(ids):raise BatchIdentityError("efetch_unrequested_pmid",ids,received)
+    missing=[x for x in ids if x not in set(received)]
+    stamp=dt.datetime.now(dt.timezone.utc).isoformat()
+    sha=hashlib.sha256(raw).hexdigest()
+    return {"records":[annotate(r)|{"retrieved_at":stamp,"response_sha256":sha} for r in records],
+            "missing_pmids":missing,"response_sha256":sha,"retrieved_at":stamp}
+
 def request(ids):
     if not in_window():raise RuntimeError("outside_ncbi_window")
     params={"db":"pubmed","id":",".join(ids),"retmode":"xml","tool":"ICDResearchEvidence"}
@@ -67,10 +101,7 @@ def request(ids):
     req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0"})
     with urllib.request.urlopen(req,timeout=45) as f:raw=f.read(8000001)
     if len(raw)>8000000:raise ValueError("oversized efetch")
-    records=parse_xml(raw)
-    if len(records)!=len(ids) or {r["pmid"] for r in records}!=set(ids):raise ValueError("incomplete or duplicate efetch")
-    stamp=dt.datetime.now(dt.timezone.utc).isoformat()
-    return [annotate(r)|{"retrieved_at":stamp,"response_sha256":hashlib.sha256(raw).hexdigest()} for r in records]
+    return decode_batch(raw,ids)
 def corpus_digest(index,plan_digest):
     return hash_text(json.dumps({"plan":plan_digest,"ids":sorted(index)},sort_keys=True,separators=(",",":")))
 def load_state(path,h,index,legacy_h=None):
@@ -79,7 +110,7 @@ def load_state(path,h,index,legacy_h=None):
     s=json.loads(path.read_text())
     if not set(s["records"])<=current:raise ValueError("paper records missing from current index")
     if any(k!=r["pmid"] for k,r in s["records"].items()):raise ValueError("paper identity mismatch")
-    if s["stop"] not in {"new","in_flight","source_stop","outside_ncbi_window","batch_limit","complete"}:
+    if s["stop"] not in {"new","in_flight","source_stop","outside_ncbi_window","batch_limit","complete","complete_or_review_hold"}:
         raise ValueError("invalid paper stop reason")
     if s.get("version")==2:
         if s["plan_sha256"]!=h:raise ValueError("paper plan mismatch")
@@ -90,27 +121,58 @@ def load_state(path,h,index,legacy_h=None):
         # Legacy state was bound to the exact initial corpus. Only migrate that exact digest.
         s["version"]=2;s["plan_sha256"]=h
     else:raise ValueError("unrecognized paper checkpoint lineage")
+    unresolved=s.setdefault("unresolved_pmids",{})
+    if not isinstance(unresolved,dict) or not set(unresolved)<=current or set(unresolved)&set(s["records"]):raise ValueError("unresolved PMID lineage mismatch")
     s["known_ids"]=sorted(current)
-    if s["stop"]=="complete" and len(s["records"])<len(current):s["stop"]="batch_limit"
+    if s["stop"] in {"complete","complete_or_review_hold"} and len(s["records"])+len(unresolved)<len(current):s["stop"]="batch_limit"
     return s
 def enrich(index,h,path,scheduled,legacy_h=None):
+    prior=json.loads(path.read_text()) if path.exists() else {}
     s=load_state(path,h,index,legacy_h)
     if scheduled and s["stop"] in {"in_flight","source_stop"}:return s,0
-    pending=[x for x in sorted(index,key=lambda x:(not bool(index[x]["archived_titles"]),int(x))) if x not in s["records"]]
+    unresolved=s.setdefault("unresolved_pmids",{})
+    order=lambda x:(not bool(index[x]["archived_titles"]),int(x))
+    pending=[x for x in sorted(index,key=order) if x not in s["records"] and x not in unresolved]
+    # The reviewed legacy identity mismatch did not record in-flight IDs.
+    # On an explicit manual resume, reconstruct its original next 20 IDs
+    # from the prior known corpus, even if new ESearch samples were added.
+    if not scheduled and prior.get("stop")=="source_stop" and prior.get("source_error")=="incomplete or duplicate efetch":
+        old=set(prior.get("known_ids",[]))
+        previous=[x for x in pending if x in old][:BATCH]
+        pending=previous+[x for x in pending if x not in set(previous)]
+        s["reviewed_legacy_failed_batch"]=previous
     attempts=0
     for i in range(0,min(len(pending),MAX_IDS),BATCH):
         if not in_window():s["stop"]="outside_ncbi_window";break
         batch=pending[i:i+BATCH]
-        s["stop"]="in_flight";write(path,s)
+        s["stop"]="in_flight";s["in_flight_pmids"]=batch;write(path,s)
         attempts+=1
-        try:records=request(batch)
+        try:answer=request(batch)
+        except BatchIdentityError as e:
+            s["stop"]="source_stop";s["source_error"]=str(e);s["source_diagnostic"]=e.details;break
         except RuntimeError as e:
-            s["stop"]="outside_ncbi_window" if str(e)=="outside_ncbi_window" else "source_stop";break
+            s["stop"]="outside_ncbi_window" if str(e)=="outside_ncbi_window" else "source_stop"
+            if s["stop"]=="source_stop":s["source_error"]=str(e)
+            break
         except (OSError,ValueError,KeyError,TypeError,AttributeError,ET.ParseError) as e:
             s["stop"]="source_stop";s["source_error"]=str(e);break
-        for r in records:s["records"][r["pmid"]]=r
-        s.pop("source_error",None);s["stop"]="batch_limit";write(path,s)
-    else:s["stop"]="complete" if len(s["records"])==len(index) else "batch_limit"
+        for r in answer["records"]:s["records"][r["pmid"]]=r
+        missing=answer["missing_pmids"]
+        for pmid in missing:
+            unresolved[pmid]={"reason":"requested_but_not_returned_review_required",
+                "response_sha256":answer["response_sha256"],"retrieved_at":answer["retrieved_at"],
+                "requested_pmids":batch}
+        s.pop("source_error",None);s.pop("source_diagnostic",None);s.pop("in_flight_pmids",None)
+        # Small valid partial responses retain all verified records and isolate
+        # missing IDs from future automatic requests. Larger missing batches
+        # stop for manual source review; no immediate or automatic retry.
+        if len(missing)>max(1,len(batch)//10):
+            s["stop"]="source_stop";s["source_error"]="efetch_large_partial_batch"
+            s["source_diagnostic"]={"category":"efetch_large_partial_batch","requested_pmids":batch,"missing_pmids":missing}
+            write(path,s);break
+        s["stop"]="batch_limit";write(path,s)
+    else:
+        s["stop"]=("complete_or_review_hold" if unresolved else "complete") if len(s["records"])+len(unresolved)==len(index) else "batch_limit"
     write(path,s)
     return s,attempts
 def coverage_profiles(manifest,index,records):
@@ -179,7 +241,9 @@ def main():
         else:state={**state,"stop":"source_reconciliation_required"}
     elif a.live:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
+    unresolved=state.get("unresolved_pmids",{})
     write(out/"paper_derived_evidence.json",records)
+    write(out/"paper_unresolved_pmids.json",unresolved)
     # DOI aliases are recorded separately. Multiple PMIDs for one DOI are a review flag,
     # not a license to erase a publication or merge distinct records.
     doi_index=C.defaultdict(set);doi_by_pmid=C.defaultdict(set)
@@ -203,7 +267,7 @@ def main():
        "unique_doi_aliases":len(doi_rows),"doi_multiple_pmid_review":sum(r["identity_review_required"] for r in doi_rows),
        "pmid_multiple_doi_review":len(identity_conflicts),"icd_coverage_rows":len(profiles),
        "limitation_cue_records":sum(bool(r.get("limitation_term_cues")) for r in records),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),
-       "paper_records_enriched":len(records),"abstracts_available":sum(r["abstract_available"] for r in records),
+       "paper_records_enriched":len(records),"unresolved_pmids":len(unresolved),"pending_pmids":len(index)-len(records)-len(unresolved),"abstracts_available":sum(r["abstract_available"] for r in records),
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
        "efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
        "validated_gene_links":0,"validated_mechanisms":0,"validated_novelty":0}

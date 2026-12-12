@@ -40,8 +40,8 @@ def finished(out):
     return (c.get("stop")=="complete" and e.get("stop")=="complete_or_review_hold"
         and e.get("remaining_baseline_queries")==0
         and e.get("remaining_method_queries_technical_gate_pass")==0
-        and p.get("stop")=="complete"
-        and p.get("paper_records_enriched")==p.get("unique_pmid_index"))
+        and p.get("stop") in {"complete","complete_or_review_hold"}
+        and p.get("paper_records_enriched",0)+p.get("unresolved_pmids",0)==p.get("unique_pmid_index"))
 
 def call_stage(stage,plan,out,scheduled,dry):
     args=[sys.executable,str(Path(__file__).with_name(stage+".py")),"--plan",str(plan),"--output",str(out)]
