@@ -175,12 +175,18 @@ def main():
     candidates=candidate_packets(expanded_gaps,index,records)
     priority_groups=groups_from_gaps(index,gaps,expanded_gaps,priority_adapter(questions))
     unresolved=state.get("unresolved_pmids",{})
-    next_ids,selection=choose_pending(index,records,unresolved,priority_groups)
+    from icd_abstract_backfill import choose_mixed,progress as backfill_progress
+    structure_holds=state.get("structure_review_pmids",{})
+    next_ids,selection=choose_mixed(index,records,unresolved,structure_holds,priority_groups)
+    backfill=backfill_progress(records,structure_holds)
     priority=priority_progress(priority_groups,records,unresolved)
     write(a.output/"candidate_priority_preview.json",{"progress":priority,"selection":selection,"next_pmids":next_ids,"groups":priority_groups})
     from icd_full_scope_reuse import build_scope_review
     from icd_dataset_feasibility import join as dataset_join
     scope=build_scope_review(packets,drafts,done,expanded,estate["records"])
+    from icd_literal_scope_plan import build_plan as literal_plan
+    literal=literal_plan(manifest,scope,packets,historical(root,manifest),tasks,done,expanded,estate["records"])
+    write(a.output/"additional_literal_scope_plan.json",literal)
     dataset_registry=read_json(Path("research/icd/public_dataset_registry.json"))
     datasets=dataset_join(candidates,dataset_registry)
     intelligence=build_registry(scope,rows,index,records,expanded_gaps,questions,dataset_registry)
@@ -210,7 +216,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "research_intelligence":intelligence["summary"],"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}
