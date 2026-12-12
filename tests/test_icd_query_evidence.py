@@ -28,6 +28,14 @@ class ZeroEvidenceTests(unittest.TestCase):
     def test_duplicate_identical_or_terms_are_idempotent(self):
         self.assertEqual(canonical('("Pulmonary Embolism"[tiab] OR "pulmonary embolism"[Title/Abstract])'),canonical('"pulmonary embolism"[tiab]'))
         self.assertNotEqual(canonical('("Pulmonary Embolism"[MeSH Terms:noexp] OR "pulmonary embolism"[tiab])'),canonical('"pulmonary embolism"[tiab]'))
+    def test_documented_field_specific_translation(self):
+        self.assertEqual(canonical('proteom*[tiab]'),canonical('"proteom*"[Title/Abstract]'))
+        self.assertNotEqual(canonical('pro*[tiab]'),canonical('"pro*"[Title/Abstract]'))
+        self.assertNotEqual(canonical('proteom*[tiab]'),canonical('"proteom"[tiab]'))
+        self.assertEqual(canonical('"Dysentery, Bacillary"[tiab]'),canonical('"dysentery bacillary"[Title/Abstract]'))
+        self.assertNotEqual(canonical('"Dysentery, Bacillary"[MeSH Terms:noexp]'),canonical('"dysentery bacillary"[MeSH Terms:noexp]'))
+        self.assertNotEqual(canonical('"drug target"[tiab]'),canonical('"drug-target"[tiab]'))
+        self.assertNotEqual(canonical('"Dysentery, Bacillary"[tiab]'),canonical('"bacillary dysentery"[tiab]'))
     def test_other_warnings_and_errors_stay_held(self):
         for changes in ({"warnings":{"outputmessages":["No items found."],"quotedphrasesnotfound":["Cholera"]}},
                         {"query_errors":{"phrasesnotfound":["x"]}},{"count":1},{"sample_pmids":["1"]},

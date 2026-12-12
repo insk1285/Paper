@@ -60,7 +60,7 @@ jobs:
           assert sum(x["raw_warnings"] for x in summary["pools"].values())==969
           assert summary["pools"]["mapped"]["accepted_zero_notices"]>0
           assert summary["pools"]["literal"]["accepted_zero_notices"]>0
-          assert 0<summary["accepted_zero_notices"]<=622
+          assert 430<summary["accepted_zero_notices"]<=622
           rows=evidence["warning_rows"]
           assert len(rows)==969
           assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))

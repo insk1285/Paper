@@ -33,7 +33,11 @@ def canonical(text):
             term=" ".join(term.strip('"').split()).casefold()
             # Quote formatting of a single non-wildcard word can differ,
             # but phrase and wildcard matching must not be broadened.
-            kind="term" if re.fullmatch(r"[a-z0-9_.-]+",term) else "quoted" if quoted else "bare"
+            # NLM documents comma-to-space conversion and explicit-field wildcard syntax.
+            # Restrict punctuation normalization to quoted TIAB phrases; never MeSH.
+            if field=="tiab" and quoted:
+                term=" ".join(term.replace(","," ").split())
+            kind="wildcard" if field=="tiab" and re.fullmatch(r"[a-z0-9]{4,}\*",term) else "term" if re.fullmatch(r"[a-z0-9_.-]+",term) else "quoted" if quoted else "bare"
             tokens.append((kind,field,term));i=m.end();continue
         if (m:=BOOL.match(text,i)):
             tokens.append(m[1].upper());i=m.end();continue
@@ -136,7 +140,7 @@ def audit(done,state):
             "raw_warnings":sum(r["status"]=="query_warning" for r in records),
             "accepted_zero_notices":counts["zero_hits_exact_translation"],"analysis_usable":usable,
             "analysis_hold":len(records)-usable,"quality_counts":dict(counts)}
-    return {"summary":{"policy_version":"explicit_boolean_zero_v2","pools":summaries,
+    return {"summary":{"policy_version":"explicit_boolean_zero_v3","pools":summaries,
          "accepted_zero_notices":sum(x["accepted_zero_notices"] for x in summaries.values()),
          "analysis_usable":sum(x["analysis_usable"] for x in summaries.values()),
          "analysis_hold":sum(x["analysis_hold"] for x in summaries.values()),
