@@ -1,0 +1,68 @@
+import tempfile, unittest
+from pathlib import Path
+from icd_collection_batch import run_chain, STAGES, read, MAX_ROUNDS
+from icd_paper_corpus import write
+
+class BatchChain(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.out=Path(self.temp.name)
+        (self.out/"expansion").mkdir()
+        write(self.out/"summary.json",{"planned":882,"remaining":648,"stop":"batch_limit"})
+        write(self.out/"expansion/expansion_summary.json",{"new_queries_returned":0,"stop":"initial_882_incomplete"})
+        write(self.out/"paper_summary.json",{"paper_records_enriched":0,"stop":"batch_limit","unique_pmid_index":1901})
+        self.calls=[]
+    def runner(self,stage,plan,out,scheduled,dry):
+        self.calls.append((stage,scheduled,dry))
+        if stage==STAGES[0]:
+            x=read(out,"summary.json");x["remaining"]-=100;write(out/"summary.json",x)
+        elif stage==STAGES[2]:
+            x=read(out,"paper_summary.json");x["paper_records_enriched"]+=20;write(out/"paper_summary.json",x)
+        return 0
+    def run_batch(self,**kw):
+        return run_chain(self.out,self.out,runner=kw.pop("runner",self.runner),window=kw.pop("window",lambda:True),**kw)
+    def test_manual_then_guarded_serial_rounds(self):
+        self.assertEqual(self.run_batch(),0)
+        self.assertEqual([x[0] for x in self.calls],list(STAGES)*MAX_ROUNDS)
+        self.assertEqual([x[1] for x in self.calls],[False]*3+[True]*6)
+        self.assertEqual(read(self.out,"batch_chain_summary.json")["rounds_completed"],3)
+        self.assertEqual(read(self.out,"summary.json")["remaining"],348)
+    def test_scheduled_hold_no_requests(self):
+        write(self.out/"paper_checkpoint.json",{"stop":"in_flight"})
+        self.assertEqual(self.run_batch(scheduled=True),2)
+        self.assertEqual(self.calls,[])
+    def test_closed_window_no_requests(self):
+        self.assertEqual(self.run_batch(scheduled=True,window=lambda:False),0)
+        self.assertEqual(self.calls,[])
+    def test_failure_stops_before_next_stage(self):
+        def fail(stage,plan,out,scheduled,dry):
+            self.calls.append(stage)
+            return 2
+        self.assertEqual(self.run_batch(runner=fail),2)
+        self.assertEqual(self.calls,[STAGES[0]])
+        self.calls=[]
+        self.assertEqual(self.run_batch(scheduled=True),2)
+        self.assertEqual(self.calls,[])
+    def test_dry_run_exactly_one_round(self):
+        self.assertEqual(self.run_batch(dry=True),0)
+        self.assertEqual(len(self.calls),3)
+    def test_source_reconciliation_hold_even_exit_zero(self):
+        def fail(stage,plan,out,scheduled,dry):
+            self.calls.append(stage)
+            if stage==STAGES[0]:
+                write(out/"summary.json",{"planned":882,"remaining":648,"stop":"source_reconciliation_required"})
+            return 0
+        self.assertEqual(self.run_batch(runner=fail),2)
+        self.assertEqual(self.calls,[STAGES[0]])
+    def test_no_progress_does_not_loop(self):
+        def idle(stage,plan,out,scheduled,dry):
+            self.calls.append(stage);return 0
+        self.assertEqual(self.run_batch(runner=idle),0)
+        self.assertEqual(len(self.calls),3)
+        self.assertEqual(read(self.out,"batch_chain_summary.json")["stop"],"no_progress_review")
+    def test_time_budget_stops_next_round(self):
+        ticks=iter([0,4000])
+        self.assertEqual(self.run_batch(clock=lambda:next(ticks)),0)
+        self.assertEqual(len(self.calls),3)
+        self.assertEqual(read(self.out,"batch_chain_summary.json")["stop"],"batch_time_limit")

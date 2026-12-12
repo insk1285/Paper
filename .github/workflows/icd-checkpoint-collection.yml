@@ -1,10 +1,12 @@
 name: ICD destination checkpoint collection
 on:
   pull_request:
-    paths: ['ops/icd_legacy_cutover.json','src/icd_checkpoint_collect.py','src/icd_paper_corpus.py','src/icd_staged_expansion.py','tests/test_icd_staged_expansion.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
+    paths: ['ops/icd_legacy_cutover.json','src/icd_checkpoint_collect.py','src/icd_collection_batch.py','tests/test_icd_collection_batch.py','src/icd_paper_corpus.py','src/icd_staged_expansion.py','tests/test_icd_staged_expansion.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
   schedule:
-    # 21:37 EST / 22:37 EDT. Collector also rechecks the actual ET window.
-    - cron: '37 2 * * *'
+    # Three daily off-peak slots; additional UTC weekend slots.
+    # Every tranche and request still checks America/New_York.
+    - cron: '37 2,5,8 * * *'
+    - cron: '37 11,14,17,20,23 * * 0,6'
   workflow_dispatch:
     inputs:
       resume_run:
@@ -33,6 +35,7 @@ jobs:
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_checkpoint_resume.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_corpus.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_staged_expansion.py'
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_collection_batch.py'
       - name: Restore pinned successful plans
         run: |
           set -euo pipefail
@@ -45,7 +48,7 @@ jobs:
         run: |
           set -euo pipefail
           test "$GITHUB_REF" = refs/heads/main
-          prior=$(gh run list --workflow icd-checkpoint-collection.yml --limit 100 --json databaseId,event,status | jq -r --argjson id "$GITHUB_RUN_ID" '[.[]|select(.databaseId!=$id and .event!="pull_request")][0].databaseId // empty')
+          prior=$(gh run list --workflow icd-checkpoint-collection.yml --limit 100 --json databaseId,event,status,number | jq -r --argjson n "$GITHUB_RUN_NUMBER" '[.[]|select(.number<$n and .event!="pull_request")]|sort_by(.number)|last|.databaseId // empty')
           if [ -n "$prior" ]; then
             if [ "$GITHUB_EVENT_NAME" != schedule ]; then test "$prior" = "$RESUME_RUN"; fi
             gh api "repos/$GITHUB_REPOSITORY/actions/runs/$prior" | jq -e '.status=="completed"'
@@ -54,44 +57,13 @@ jobs:
           elif [ -n "$RESUME_RUN" ]; then
             echo "Resume ID supplied but no prior live run found" >&2; exit 1
           fi
-      - name: Preserve source-stop holds across collection stages
-        id: source_hold
-        run: |
-          python - <<'PY'
-          import json,os
-          from pathlib import Path
-          held=False
-          if os.environ["GITHUB_EVENT_NAME"]=="schedule":
-              for p in (Path("result/paper_checkpoint.json"),Path("result/expansion/checkpoint.json")):
-                  if p.exists() and json.loads(p.read_text())["stop"] in {"in_flight","source_stop","source_reconciliation_required"}:
-                      held=True
-          with open(os.environ["GITHUB_OUTPUT"],"a") as f:f.write("held="+str(held).lower()+"\n")
-          print("CROSS_STAGE_SOURCE_HOLD",held)
-          PY
-      - name: Validate plan or execute bounded collection
-        if: steps.source_hold.outputs.held != 'true'
+      - name: Execute up to three sequential checkpoint batches
         run: |
           set -euo pipefail
           args=()
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then args+=(--dry-run); fi
           if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
-          PYTHONPATH=src python src/icd_checkpoint_collect.py "${args[@]}"
-      - name: Build or execute staged expansion after original collection
-        if: steps.source_hold.outputs.held != 'true'
-        run: |
-          set -euo pipefail
-          args=()
-          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--live); fi
-          if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
-          PYTHONPATH=src python src/icd_staged_expansion.py --plan plan --output result "${args[@]}"
-      - name: Index sampled PMIDs and enrich bounded abstract batches
-        if: steps.source_hold.outputs.held != 'true'
-        run: |
-          set -euo pipefail
-          args=()
-          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then args+=(--live); fi
-          if [ "$GITHUB_EVENT_NAME" = schedule ]; then args+=(--scheduled); fi
-          PYTHONPATH=src python src/icd_paper_corpus.py --plan plan --output result "${args[@]}"
+          PYTHONPATH=src python src/icd_collection_batch.py --plan plan --output result "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

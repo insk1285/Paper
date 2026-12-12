@@ -1,0 +1,116 @@
+"""Serial, bounded collection batches. No new PubMed client or parallelism."""
+import argparse, json, subprocess, sys, time
+from pathlib import Path
+from icd_checkpoint_collect import in_window
+from icd_paper_corpus import write
+
+MAX_ROUNDS=3
+# A round may take up to two 20-minute query stages plus one bounded
+# EFetch stage. Do not start another round late in the 150-minute job.
+START_DEADLINE_SECONDS=65*60
+SOURCE_HOLDS={"source_stop","in_flight","source_reconciliation_required"}
+CHAIN_HOLDS={"source_hold","stage_failure","in_flight","checkpoint_regression"}
+STAGES=("icd_checkpoint_collect","icd_staged_expansion","icd_paper_corpus")
+SUMMARY_FILES=("summary.json","expansion/expansion_summary.json","paper_summary.json")
+STATE_FILES=("expansion/checkpoint.json","paper_checkpoint.json")
+
+def read(out,name):
+    p=out/name
+    return json.loads(p.read_text()) if p.exists() else {}
+
+def snapshots(out):
+    return [read(out,n) for n in SUMMARY_FILES]
+
+def hold(out,include_chain=True):
+    for n in SUMMARY_FILES+STATE_FILES:
+        reason=read(out,n).get("stop")
+        if reason in SOURCE_HOLDS:return {"file":n,"reason":reason}
+    if include_chain:
+        reason=read(out,"batch_chain_summary.json").get("stop")
+        if reason in CHAIN_HOLDS:return {"file":"batch_chain_summary.json","reason":reason}
+    return None
+
+def counts(out):
+    c,e,p=snapshots(out)
+    return (c.get("planned",0)-c.get("remaining",0),e.get("new_queries_returned",0),
+            p.get("paper_records_enriched",0))
+
+def finished(out):
+    c,e,p=snapshots(out)
+    return (c.get("stop")=="complete" and e.get("stop")=="complete_or_review_hold"
+        and e.get("remaining_baseline_queries")==0
+        and e.get("remaining_method_queries_technical_gate_pass")==0
+        and p.get("stop")=="complete"
+        and p.get("paper_records_enriched")==p.get("unique_pmid_index"))
+
+def call_stage(stage,plan,out,scheduled,dry):
+    args=[sys.executable,str(Path(__file__).with_name(stage+".py")),"--plan",str(plan),"--output",str(out)]
+    if dry and stage==STAGES[0]:args.append("--dry-run")
+    if not dry and stage!=STAGES[0]:args.append("--live")
+    if scheduled:args.append("--scheduled")
+    return subprocess.run(args,check=False).returncode
+
+def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_window,clock=time.monotonic):
+    out.mkdir(parents=True,exist_ok=True)
+    history=[];start=clock()
+    before=counts(out)
+    def save(stop,**extra):
+        result=dict(stop=stop,rounds_completed=len(history),rounds=history,
+            count_responses=counts(out)[0],expansion_responses=counts(out)[1],
+            paper_records_enriched=counts(out)[2],max_rounds=1 if dry else MAX_ROUNDS,
+            new_pubmed_client=False,**extra)
+        write(out/"batch_chain_summary.json",result)
+        print("ICD_BATCH_CHAIN",json.dumps(result),flush=True)
+        return result
+    if not dry and scheduled and (h:=hold(out)):
+        save("source_hold",hold=h);return 2
+    for i in range(1,(1 if dry else MAX_ROUNDS)+1):
+        if not dry and not window():
+            save("outside_ncbi_window");return 0
+        if not dry and i>1 and clock()-start>=START_DEADLINE_SECONDS:
+            save("batch_time_limit");return 0
+        # A manual first round has already passed the exact prior-run check.
+        # Every subsequent round uses the same fail-closed scheduled guards.
+        auto=scheduled or i>1
+        for stage in STAGES:
+            save("in_flight",round=i,stage=stage)
+            rc=runner(stage,plan,out,auto,dry)
+            if rc:
+                save("stage_failure",round=i,stage=stage,returncode=rc);return rc
+            if not dry:
+                # Inspect only the stage just completed (other stages may hold
+                # stale summaries during an explicitly reviewed manual resume).
+                idx=STAGES.index(stage)
+                reason=read(out,SUMMARY_FILES[idx]).get("stop")
+                if reason in SOURCE_HOLDS:
+                    save("source_hold",round=i,stage=stage,hold={"file":SUMMARY_FILES[idx],"reason":reason});return 2
+        after=counts(out)
+        if any(a<b for a,b in zip(after,before)):
+            save("checkpoint_regression",round=i);return 2
+        delta=[a-b for a,b in zip(after,before)]
+        history.append({"round":i,"new_count_responses":delta[0],
+            "new_expansion_responses":delta[1],"new_paper_records":delta[2]})
+        before=after
+        if dry:
+            save("dry_run");return 0
+        if h:=hold(out,include_chain=False):
+            save("source_hold",hold=h);return 2
+        if finished(out):
+            save("complete_or_review_hold");return 0
+        if not window():
+            save("outside_ncbi_window");return 0
+        if not any(delta):
+            save("no_progress_review");return 0
+        save("round_complete")
+    save("batch_limit")
+    return 0
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--plan",type=Path,required=True)
+    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--scheduled",action="store_true")
+    p.add_argument("--dry-run",action="store_true")
+    a=p.parse_args()
+    return run_chain(a.plan,a.output,a.scheduled,a.dry_run)
+if __name__=="__main__":raise SystemExit(main())
