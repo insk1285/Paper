@@ -8,6 +8,7 @@ from pathlib import Path
 from icd_checkpoint_collect import make_tasks, digest, restore, check_resume
 from icd_staged_expansion import plan_rows, plan_hash, get_state, result_count
 from icd_paper_corpus import write, hash_text
+from icd_query_evidence import classify,plan_count
 
 BASE=("total","2016_2020","2021_2025","2026_ytd","tech_clinical_trial")
 TECH=("gwas","mr","transcriptomics","proteomics","metabolomics","single_cell","spatial","multiomics")
@@ -72,20 +73,21 @@ def analyze(data,labels):
         validated_novelty=0,validated_mappings=0)
     return {"summary":summary,"candidate_gaps":gaps,"comparisons":results}
 
-def initial_data(tasks,done):
+def initial_data(tasks,done,allow_zero=True):
     data=C.defaultdict(dict)
     for t in tasks:
         if t["kind"]!="precision":continue
         if t["metric"] not in METRICS:raise ValueError("unexpected precision metric")
         k=(t["kind"],t["code"],t["metric"],t["query"]);r=done.get(k)
         if t["metric"] in data[t["code"]]:raise ValueError("duplicate precision metric")
-        data[t["code"]][t["metric"]]=dict(count=r["count"] if r else None,
-            status=r["status"] if r else "missing",source="initial_checkpoint",
+        quality,value=classify(r,t["query"],allow_zero)
+        data[t["code"]][t["metric"]]=dict(count=value,
+            status="ok" if value is not None else "missing_or_warning",source="initial_checkpoint",count_evidence_status=quality,
             query_sha256=hash_text(t["query"]),response_sha256=r.get("response_sha256") if r else None)
     if len(data)!=18 or any(set(x)!=set(METRICS) for x in data.values()):raise ValueError("precision inventory changed")
     return data
 
-def expansion_data(rows,original,records):
+def expansion_data(rows,original,records,allow_zero=True):
     data=C.defaultdict(dict)
     for row in rows:
         for alias in row["metrics"]:
@@ -94,9 +96,9 @@ def expansion_data(rows,original,records):
             if m not in METRICS:continue
             c=row["code"]
             if m in data[c]:raise ValueError("duplicate expanded precision metric")
-            value=result_count(row,original,records)
+            value,quality=plan_count(row,original,records,allow_zero)
             data[c][m]=dict(count=value,status="ok" if value is not None else "missing_or_warning",
-                source=row["reconciliation_status"],query_sha256=row["query_sha256"])
+                source=row["reconciliation_status"],query_sha256=row["query_sha256"],count_evidence_status=quality)
     if len(data)!=224 or any(set(x)!=set(METRICS) for x in data.values()):raise ValueError("expanded precision inventory changed")
     return data
 
@@ -128,8 +130,9 @@ def main():
         write(a.output/"expanded_precision_review.json",expanded)
     if a.source_run==48928676744:
         # Reproduce the observed 18-code result, not a generic fixed result for future runs.
-        assert pilot["summary"]["status_counts"]=={"no_screening_gap":116,"insufficient_peers":8,"candidate_gap":17,"hold_warning_or_denominator":3}
-        assert pilot["summary"]["leave_one_out_supported"]==11
+        strict_pilot=analyze(initial_data(tasks,done,allow_zero=False),labels)
+        assert strict_pilot["summary"]["status_counts"]=={"no_screening_gap":116,"insufficient_peers":8,"candidate_gap":17,"hold_warning_or_denominator":3}
+        assert strict_pilot["summary"]["leave_one_out_supported"]==11
     out={"source_run":a.source_run,"source_count_stop":summary["stop"],"pilot":pilot["summary"],
          "expanded":expanded["summary"] if expanded else None,"new_pubmed_requests":0,"validated_novelty":0}
     write(a.output/"summary.json",out)

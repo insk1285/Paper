@@ -9,6 +9,8 @@ def groups_from_gaps(index,*gap_reports):
     groups={}
     for report in gap_reports:
         for r in report["candidate_gaps"]:
+            # A zero-hit query has no direct current papers. Context review is separate.
+            if r.get("observed")==0:continue
             source=r["metric_source"];q=source["query_sha256"]
             key=(r["code"],r["technology"],q)
             rank=(not (r["same_chapter"]["status"]=="candidate_gap"),

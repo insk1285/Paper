@@ -156,22 +156,23 @@ def append_index(index,plan,state):
     metrics={r["query_sha256"]:";".join(r["metrics"]) for r in plan["rows"]}
     add_checkpoint(index,{h:r|{"kind":"literal_extension","metric":metrics[h]} for h,r in state_records(plan,state).items()})
 
-def analyze_pool(plan,state,labels):
+def analyze_pool(plan,state,labels,allow_zero=True):
     from icd_precision_gap_live import analyze,METRICS
     from icd_research_intelligence import analyze_questions
     from icd_question_counts import QUESTIONS
+    from icd_query_evidence import classify
     if plan is None:
         return {"summary":{"codes":0,"comparisons":0,"candidate_gaps":0},"comparisons":[],"candidate_gaps":[]},{"summary":{"codes":0,"comparisons":0,"candidate_gaps":0},"comparisons":[],"candidate_gaps":[]}
     precision=C.defaultdict(dict);questions=C.defaultdict(dict);records=state_records(plan,state)
     for r in plan["rows"]:
         result=records.get(r["query_sha256"])
-        v=r["count"] if r["evidence_status"] in CLEAN else result["count"] if result and result["status"]=="ok" else None
+        quality,v=("pinned_clean_baseline",r["count"]) if r["evidence_status"] in CLEAN else classify(result,r["query"],allow_zero)
         for alias in r["metrics"]:
             family,m=alias.split(":",1)
             dest=precision if family=="precision" else questions
             if m in dest[r["code"]]:raise ValueError("duplicate literal metric")
             dest[r["code"]][m]={"count":v,"status":"ok" if v is not None else "missing_or_warning",
-                "query_sha256":r["query_sha256"],"source":r["evidence_status"],"scope_basis":"WHO_label_literal_tiab"}
+                "query_sha256":r["query_sha256"],"source":r["evidence_status"],"scope_basis":"WHO_label_literal_tiab","count_evidence_status":quality}
     expected={"recent_total"}|set(QUESTIONS)|{f"{q}_component_{i}" for q,terms in QUESTIONS.items() for i in range(1,len(terms)+1)}
     if len(precision)!=POOL_SIZE or set(precision)!=set(questions) or any(set(v)!=set(METRICS) for v in precision.values()) or any(set(v)!=expected for v in questions.values()):
         raise ValueError("literal metric inventory mismatch")

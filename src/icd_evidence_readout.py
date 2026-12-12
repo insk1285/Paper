@@ -114,7 +114,8 @@ def candidate_packets(gaps,index,records):
             links=[x for x in row["links"] if x["code"]==code]
             if not links:continue
             linked.append(pmid)
-            if any(metric==l.get("metric") or "precision:"+metric in l.get("metric","").split(";") for l in links):direct.append(pmid)
+            exact_hash=g.get("metric_source",{}).get("query_sha256")
+            if g["observed"]!=0 and exact_hash and any(l.get("query_sha256")==exact_hash for l in links):direct.append(pmid)
         refs=[]
         for pmid in sorted(set(direct),key=lambda x:int(x)):
             p=records.get(pmid,{})
@@ -124,6 +125,7 @@ def candidate_packets(gaps,index,records):
                  "evidence_status":"abstract_cue_review_required" if p.get("abstract_available") else "metadata_or_pmid_only"})
         out.append({"code":code,"label":g["label"],"technology":tech,"observed":g["observed"],
             "expected":g["expected"],"ratio":g["ratio"],"leave_one_out_supported":g["leave_one_out_all_supported"],
+            "count_evidence_status":g.get("metric_source",{}).get("count_evidence_status"),"zero_hit_context_review_required":g["observed"]==0,
             "same_chapter_supported":g["same_chapter"]["status"]=="candidate_gap",
             "all_disease_linked_pmids":len(set(linked)),"exact_technology_query_pmids":len(refs),
             "enriched_exact_query_pmids":sum(r["pmid"] in records for r in refs),
@@ -193,6 +195,21 @@ def main():
     all_tech=combine(expanded_gaps,literal_tech)
     all_questions=combine(questions,literal_questions)
     candidates=candidate_packets(all_tech,index,records)
+    from icd_query_evidence import audit as audit_query_quality
+    query_quality=audit_query_quality(done,estate)
+    strict_precision=expansion_data(expanded,original,estate["records"],allow_zero=False)
+    strict_tech=analyze(strict_precision,labels)
+    strict_questions=analyze_questions(question_data(expanded,original,estate["records"],allow_zero=False),strict_precision,labels)
+    strict_literal_tech,strict_literal_questions=analyze_pool(active_literal,estate,labels,allow_zero=False)
+    def compare_gaps(before,after,field):
+        a={(r["code"],r[field]) for r in before["candidate_gaps"]};b={(r["code"],r[field]) for r in after["candidate_gaps"]}
+        return {"strict_candidate_gaps":len(a),"corrected_candidate_gaps":len(b),"added":len(b-a),"removed":len(a-b),
+                "new_zero_count_candidates":sum(r.get("observed")==0 for r in after["candidate_gaps"]),
+                "strict_status_counts":before["summary"].get("status_counts",{}),"corrected_status_counts":after["summary"].get("status_counts",{})}
+    query_quality["summary"]["sensitivity"]={"mapped_technology":compare_gaps(strict_tech,expanded_gaps,"technology"),
+        "mapped_questions":compare_gaps(strict_questions,questions,"question"),"literal_technology":compare_gaps(strict_literal_tech,literal_tech,"technology"),
+        "literal_questions":compare_gaps(strict_literal_questions,literal_questions,"question")}
+    write(a.output/"query_count_evidence_review.json",query_quality)
     priority_groups=groups_from_gaps(index,gaps,expanded_gaps,priority_adapter(questions),literal_tech,priority_adapter(literal_questions))
     unresolved=state.get("unresolved_pmids",{})
     from icd_abstract_backfill import choose_mixed,progress as backfill_progress
@@ -258,7 +275,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}

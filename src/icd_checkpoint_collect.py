@@ -82,7 +82,10 @@ def fetch(q):
         if n<0:raise ValueError("negative count")
         w=r.get("warninglist",{});e=r.get("errorlist",{})
         ids=sample_ids(r,n) if not w and not e else []
-        return dict(status="query_warning" if w or e else "ok",count=n,warnings=w,query_errors=e,query_translation=r.get("querytranslation",""),response_sha256=hashlib.sha256(raw).hexdigest(),sample_pmids=ids,sample_complete=not w and not e and n==len(ids),sample_sort="relevance")
+        answer=dict(status="query_warning" if w or e else "ok",count=n,warnings=w,query_errors=e,query_translation=r.get("querytranslation",""),response_sha256=hashlib.sha256(raw).hexdigest(),sample_pmids=ids,sample_complete=not w and not e and n==len(ids),sample_sort="relevance")
+        from icd_query_evidence import classify
+        answer["count_evidence_status"]=classify(answer,q)[0]
+        return answer
     except urllib.error.HTTPError as e:
         return dict(status="source_stop",count=None,http_status=e.code,retry_after=e.headers.get("Retry-After"))
     except (OSError,ValueError,KeyError,TypeError) as e:
