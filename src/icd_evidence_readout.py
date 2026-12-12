@@ -277,6 +277,9 @@ def main():
     from icd_disease_scope_review import build as scope_review
     scope_detail=scope_review(manifest,index,records,subtype,subtype_detail,mechanisms)
     write(a.output/"disease_scope_and_subtype_study_review.json",scope_detail)
+    from icd_research_transfer import build as transfer_dossiers
+    transfers=transfer_dossiers(all_tech,all_questions,intelligence,index,records,scope_detail,dataset_registry,a.source_run)
+    write(a.output/"research_transfer_dossiers.json",transfers)
     write(a.output/"all_icd_research_intelligence.json",intelligence)
     write(a.output/"question_gap_review.json",questions)
     write(a.output/"paper_knowledge_registry.json",knowledge)
@@ -305,10 +308,13 @@ def main():
         "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"repair_followup_activation":fsummary,"disease_scope_review":scope_detail["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"molecular_subtype_evidence":subtype["summary"],"molecular_subtype_research":subtype_detail["summary"],"subtype_discovery_collection":subtype_summary(active_subtype,estate),"subtype_discovery_evidence":typing_discovery["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
-        "validated_novelty":0,"validated_mappings":0}
+        "research_transfer_dossiers":transfers["summary"],"validated_novelty":0,"validated_mappings":0}
     if a.source_run==48952508101:
         assert (report["initial_responses"],report["unique_pmids"],report["linked_codes"],report["enriched_records"],report["abstracts_available"])==(634,2973,69,220,127)
     write(a.output/"summary.json",report)
     print("ICD_EVIDENCE_READOUT",json.dumps(report,ensure_ascii=False))
+    print("ICD_RESEARCH_TRANSFER",json.dumps({"summary":transfers["summary"],"candidates":[
+        {k:r[k] for k in ("code","research_type","observed","expected","same_chapter_status","target_scope_anchored_abstracts","donor_method_review_leads","remaining_gates")}
+        for r in transfers["dossiers"]]},ensure_ascii=False))
     print("ICD_RESEARCH_CANDIDATE_REVIEW",json.dumps([{k:v for k,v in r.items() if k not in {"exact_query_references","dataset_roles"}} for r in candidates],ensure_ascii=False))
 if __name__=="__main__":main()

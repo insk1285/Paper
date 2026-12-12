@@ -58,11 +58,17 @@ def analyze(data,labels):
                 if all(x<=limit for x,limit in zip(ds,CALIPERS)):
                     distance=math.sqrt(sum((x/l)**2 for x,l in zip(ds,CALIPERS))/4)
                     candidates.append((distance,p))
-            peers=[p for _,p in sorted(candidates)[:10]]
+            ordered=[p for _,p in sorted(candidates)]
+            peers=ordered[:10]
+            same=[p for p in ordered if labels[p]["chapter"]==labels[c]["chapter"]][:10]
             out=evaluate(data,c,t,peers)
             row.update(rate_per_1000=round(v/den*1000,4),**out)
             if out["status"]=="candidate_gap":
-                row["same_chapter"]=evaluate(data,c,t,[p for p in peers if labels[p]["chapter"]==labels[c]["chapter"]])
+                # Select within the entire eligible chapter, not just the global top ten.
+                row["same_chapter"]=evaluate(data,c,t,same)
+                row["same_chapter_leave_one_out_all_supported"]=(
+                    row["same_chapter"]["status"]=="candidate_gap" and
+                    all(evaluate(data,c,t,[p for p in same if p!=q])["status"]=="candidate_gap" for q in same))
                 row["leave_one_out_all_supported"]=all(evaluate(data,c,t,[p for p in peers if p!=q])["status"]=="candidate_gap" for q in peers)
             results.append(row)
     gaps=sorted([r for r in results if r["status"]=="candidate_gap"],key=lambda r:(r["ratio"],r["code"],r["technology"]))

@@ -1,0 +1,7 @@
+# ICD matched research transfer dossiers
+
+The primary endpoint is discovery of scientifically plausible research questions across 2,090 categories, not individual disease model completion.
+
+For each candidate in the mapped or literal comparison pool, produce a target-to-donor dossier linked to exact query SHA-256, observed/expected counts, independent same-chapter peer selection, leave-one-out sensitivity, exact-query PMID samples, scope-reviewed target context, higher-rate donor references, known target/donor dataset records, and method-specific research design/checklist templates (all eight technology and twelve combined-question slots). Keep literal and mapped pools separate. Distinguish shared PMID links, current zero counts with historical samples, source-reviewed scope versus lexical anchors, and abstract cue evidence versus verified study findings. A different PMID does not establish independent cohorts. Context samples never become exact-query evidence. Do not treat source absence as novelty; no promotion of any scientific or dataset gate.
+
+Output research_transfer_dossiers.json and compact ICD_RESEARCH_TRANSFER log on each existing offline evidence readout. The actual source checkpoint remains pinned by the existing workflow. No new PubMed requests, scheduling, collection quotas or live model runs. Unit tests cover independent same-chapter selection, warning exclusions, exact query identities, shared-PMID exclusion from distinct donor counts, zero-hit conflicts and template coverage.
