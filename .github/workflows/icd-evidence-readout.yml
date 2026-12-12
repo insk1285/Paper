@@ -1,7 +1,7 @@
 name: ICD uploaded paper evidence and full-scope planning
 on:
   pull_request:
-    paths: ['src/icd_evidence_readout.py','src/icd_query_evidence.py','src/icd_precision_gap_live.py','tests/test_icd_query_evidence.py','src/icd_atlas_collection.py','tests/test_icd_atlas_collection.py','src/icd_scope_repair_review.py','src/icd_repair_collection.py','tests/test_icd_repair_collection.py','src/icd_mechanism_evidence.py','tests/test_icd_scope_mechanism.py','src/icd_abstract_backfill.py','src/icd_literal_scope_plan.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','src/icd_molecular_subtype.py','src/icd_subtype_research.py','src/icd_subtype_collection.py','src/icd_repair_followup_collection.py','src/icd_disease_scope_review.py','tests/test_icd_scope_study_review.py','research/icd/paper_scope_review.json','research/icd/cross_disease_subtype_studies.json','tests/test_icd_subtype_collection.py','research/icd/molecular_subtype_features.json','tests/test_icd_subtype_research.py','research/icd/molecular_subtype_reference.json','tests/test_icd_molecular_subtype.py','tests/test_icd_research_intelligence.py','src/icd_full_scope_reuse.py','src/icd_dataset_feasibility.py','research/icd/public_dataset_registry.json','tests/test_icd_scope_feasibility.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
+    paths: ['src/icd_learning_growth.py','tests/test_icd_learning_growth.py','src/icd_research_transfer.py','src/icd_evidence_readout.py','src/icd_query_evidence.py','src/icd_precision_gap_live.py','tests/test_icd_query_evidence.py','src/icd_atlas_collection.py','tests/test_icd_atlas_collection.py','src/icd_scope_repair_review.py','src/icd_repair_collection.py','tests/test_icd_repair_collection.py','src/icd_mechanism_evidence.py','tests/test_icd_scope_mechanism.py','src/icd_abstract_backfill.py','src/icd_literal_scope_plan.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','src/icd_molecular_subtype.py','src/icd_subtype_research.py','src/icd_subtype_collection.py','src/icd_repair_followup_collection.py','src/icd_disease_scope_review.py','tests/test_icd_scope_study_review.py','research/icd/paper_scope_review.json','research/icd/cross_disease_subtype_studies.json','tests/test_icd_subtype_collection.py','research/icd/molecular_subtype_features.json','tests/test_icd_subtype_research.py','research/icd/molecular_subtype_reference.json','tests/test_icd_molecular_subtype.py','tests/test_icd_research_intelligence.py','src/icd_full_scope_reuse.py','src/icd_dataset_feasibility.py','research/icd/public_dataset_registry.json','tests/test_icd_scope_feasibility.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
   workflow_run:
     workflows: ['ICD destination checkpoint collection']
     types: [completed]
@@ -38,6 +38,7 @@ jobs:
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_subtype_research.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_subtype_collection.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_scope_study_review.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_learning_growth.py'
       - name: Restore trusted collection artifact and exact plans
         run: |
           set -euo pipefail
@@ -49,6 +50,35 @@ jobs:
           gh run download "$SOURCE_RUN" --name icd-destination-checkpoint --dir checkpoint
       - name: Read actual paper evidence without calling PubMed
         run: PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint checkpoint --source-run "$SOURCE_RUN" --output result
+      - name: Compare successive collection checkpoints with identical analysis code
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          repo=os.environ["GITHUB_REPOSITORY"]
+          run=int(os.environ["SOURCE_RUN"])
+          def api(path):
+              return json.loads(subprocess.check_output(["gh","api",path]))
+          current=api(f"repos/{repo}/actions/runs/{run}")
+          runs=api(f"repos/{repo}/actions/workflows/{current['workflow_id']}/runs?branch=main&per_page=100")["workflow_runs"]
+          prior=None
+          candidates=sorted((r for r in runs if r["id"]!=run and r["created_at"]<current["created_at"] and r["head_branch"]=="main" and r["status"]=="completed" and r["conclusion"]=="success" and r["event"] in ("schedule","workflow_dispatch")),key=lambda r:(r["created_at"],r["id"]),reverse=True)
+          for candidate in candidates:
+              artifacts=api(f"repos/{repo}/actions/runs/{candidate['id']}/artifacts")["artifacts"]
+              if any(a["name"]=="icd-destination-checkpoint" and not a["expired"] for a in artifacts):
+                  prior=candidate["id"]
+                  break
+          Path("previous_source.json").write_text(json.dumps({"source_run":run,"previous_source_run":prior}))
+          PY
+          PRIOR=$(python -c 'import json;print(json.load(open("previous_source.json"))["previous_source_run"] or "")')
+          if [[ -n "$PRIOR" ]]; then
+            gh run download "$PRIOR" --name icd-destination-checkpoint --dir previous-checkpoint
+            PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint previous-checkpoint --source-run "$PRIOR" --output previous-result
+            PYTHONPATH=src python src/icd_learning_growth.py --current result/learning_snapshot.json --previous previous-result/learning_snapshot.json --output result/learning_growth.json
+          else
+            PYTHONPATH=src python src/icd_learning_growth.py --current result/learning_snapshot.json --output result/learning_growth.json
+          fi
       - name: Verify real latest-checkpoint zero-notice regression
         if: env.SOURCE_RUN == '48972213894'
         run: |

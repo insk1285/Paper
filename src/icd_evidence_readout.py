@@ -311,6 +311,9 @@ def main():
         "research_transfer_dossiers":transfers["summary"],"validated_novelty":0,"validated_mappings":0}
     if a.source_run==48952508101:
         assert (report["initial_responses"],report["unique_pmids"],report["linked_codes"],report["enriched_records"],report["abstracts_available"])==(634,2973,69,220,127)
+    from icd_learning_growth import snapshot
+    learning=snapshot(a.source_run,index,records,scope_detail,intelligence,transfers,subtype)
+    write(a.output/"learning_snapshot.json",learning)
     write(a.output/"summary.json",report)
     print("ICD_EVIDENCE_READOUT",json.dumps(report,ensure_ascii=False))
     print("ICD_RESEARCH_TRANSFER",json.dumps({"summary":transfers["summary"],"candidates":[
