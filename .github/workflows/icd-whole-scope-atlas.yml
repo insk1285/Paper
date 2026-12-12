@@ -1,0 +1,38 @@
+name: ICD entire scope research atlas
+on:
+  pull_request:
+    paths: ['src/icd_whole_scope_atlas.py','tests/test_icd_whole_scope_atlas.py','.github/workflows/icd-whole-scope-atlas.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  atlas:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_whole_scope_atlas.py'
+      - name: Restore pinned official scope and actual collection results
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48963489668" | jq -e '.conclusion=="success" and .head_sha=="74c77276e12b6f530818c7ceaa52f9d120acab27"'
+          gh run download 48963489668 --name icd-official-scope-review --dir official
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48963192893" | jq -e '.conclusion=="success" and .head_sha=="276a5531bb731adb712a82dec38669f073447cb7"'
+          gh run download 48963192893 --name icd-evidence-readout-48955798349 --dir review
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48955798349" | jq -e '.conclusion=="success" and .head_sha=="f25cb6af1a6885b1ad3fa59c205f26906790bfa9"'
+          gh run download 48955798349 --name icd-destination-checkpoint --dir checkpoint
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48373709930" | jq -e '.conclusion=="success" and .head_sha=="03c82f231b4e5b3d3a558c75cabca0354154753b"'
+          gh run download 48373709930 --name icd-exact-recovery-plan --dir plan/recovery
+          gh run download 48373709930 --name icd-mapping-and-priority-plan --dir plan/precision
+      - name: Analyze every official ICD category and scoped phenotype
+        run: PYTHONPATH=src python src/icd_whole_scope_atlas.py --official official --review review --plan plan --checkpoint checkpoint --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-entire-scope-atlas
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
