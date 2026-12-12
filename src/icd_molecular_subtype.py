@@ -12,7 +12,7 @@ import json
 import re
 from pathlib import Path
 
-VERSION=1
+VERSION=2
 AXES={
  "germline":r"\b(germline|genotyp\w*|genetic variant\w*|pathogenic variant\w*|allele\w*|inherited mutation\w*|CFTR)\b",
  "somatic":r"\b(somatic mutation\w*|somatic variant\w*|copy.number alteration\w*|mutational signature\w*|tumou?r mutation\w*|fusion gene\w*)\b",
@@ -53,6 +53,7 @@ def references():
     for r in rows:
         if r["axis"] not in AXES or not r["source_pmids"] or any(not p.isdigit() for p in r["source_pmids"]):
             raise ValueError("invalid subtype reference")
+        if not set(r.get("aliases",{}))<=set(r["labels"]):raise ValueError("unknown subtype alias")
         if r["clinical_assignment_validated"] or len(set(r["labels"]))!=len(r["labels"]):
             raise ValueError("unreviewed clinical classification")
     return rows
@@ -83,7 +84,8 @@ def extract(record,schemes=None):
         for scheme in schemes:
             if not any(mention(text,d) for d in scheme["disease_terms"]):continue
             # Only seed-specific aliases with disease context in same section.
-            matched=[label for label,pat in ALIASES.get(scheme["id"],{}).items() if re.search(pat,text,re.I)]
+            aliases=ALIASES.get(scheme["id"],{})|{label:r"(?<!\w)"+re.escape(alias)+r"(?!\w)" for label,alias in scheme.get("aliases",{}).items()}
+            matched=[label for label,pat in aliases.items() if re.search(pat,text,re.I)]
             if matched:
                 named.append({"scheme_id":scheme["id"],"labels":sorted(matched),"section":section,
                               "evidence":"named_label_and_disease_comention"})

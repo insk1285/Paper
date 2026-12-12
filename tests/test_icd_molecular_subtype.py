@@ -31,7 +31,7 @@ class Subtypes(unittest.TestCase):
         old={"pmid":"1","title":"old","abstract_available":True,"abstract_sha256":"x",
              "research_structure":{"status":"section_cues_extracted","design_cues":["cohort"]}}
         new=old|{"title":"new","research_structure":{"status":"section_cues_extracted","design_cues":["trial"],
-             "molecular_subtyping":{"version":1,"status":"abstract_cues_extracted"}}}
+             "molecular_subtyping":{"version":2,"status":"abstract_cues_extracted"}}}
         rs={"1":old};holds={}
         self.assertEqual(eligible_backfill(rs,holds),{"1"})
         apply_record(rs,holds,new)
