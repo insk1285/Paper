@@ -73,9 +73,10 @@ def get_state(path,h,rows):
         raise ValueError("unknown expansion state")
     return s
 
-def execute(rows,original,state,path,scheduled,literal=None,repair=None):
+def execute(rows,original,state,path,scheduled,literal=None,repair=None,atlas=None):
     from icd_literal_collection import pending_rows
-    from icd_repair_collection import pending as pending_repair,queue as repair_queue
+    from icd_repair_collection import pending as pending_repair
+    from icd_atlas_collection import pending as pending_atlas,queue as atlas_queue
     if scheduled and state["stop"] in {"in_flight","source_stop","source_reconciliation_required"}:
         return 0
     if not in_window():state["stop"]="outside_ncbi_window";write(path,state);return 0
@@ -87,7 +88,7 @@ def execute(rows,original,state,path,scheduled,literal=None,repair=None):
     candidates=[r for r in rows if r["reconciliation_status"]=="no_archived_match"]
     baseline=[r for r in candidates if baseline_metric(r) and r["query_sha256"] not in records]
     pending=baseline
-    extra=[];fix=[]
+    extra=[];fix=[];broad=[]
     if not pending:
         eligible=gates(rows,original,records)
         pending=[r for r in candidates if not baseline_metric(r) and r["query_sha256"] not in records and eligible.get(r["code"])=="technical_baseline_pass"]
@@ -96,8 +97,9 @@ def execute(rows,original,state,path,scheduled,literal=None,repair=None):
         pending=order_method_bundles(pending,rows,records,{r["code"]:r["chapter"] for r in manifest["rows"]})
         extra=pending_rows(literal,state)
         fix=pending_repair(repair,state)
+        broad=pending_atlas(atlas,state)
     first=state.get("in_flight_query_sha256") if not scheduled and state["stop"] in {"in_flight","source_stop","source_reconciliation_required"} else None
-    queue=repair_queue(pending,extra,fix,MAX_REQUESTS,first)
+    queue=atlas_queue(pending,extra,fix,broad,MAX_REQUESTS,first)
     for kind,row in queue:
         if not in_window():state["stop"]="outside_ncbi_window";break
         if attempts>=MAX_REQUESTS or time.monotonic()-start>=MAX_SECONDS:state["stop"]="batch_limit";break
@@ -105,12 +107,12 @@ def execute(rows,original,state,path,scheduled,literal=None,repair=None):
         answer=fetch(row["query"]);attempts+=1
         if answer["status"]=="source_stop":
             state["stop"]="source_stop";state["source_error"]=answer;break
-        target=records if kind=="existing" else state["literal_records"] if kind=="literal" else state["repair_records"]
+        target=records if kind=="existing" else state["literal_records"] if kind=="literal" else state["repair_records"] if kind=="repair" else state["atlas_records"]
         target[row["query_sha256"]]={**answer,"code":row["code"],"query":row["query"],"query_sha256":row["query_sha256"]}
         state.pop("in_flight_query_sha256",None);state.pop("in_flight_scope",None);state.pop("source_error",None)
         state["stop"]="batch_limit";write(path,state)
     else:
-        state["stop"]="batch_limit" if len(pending)+len(extra)+len(fix)>len(queue) or (pending and baseline) else "complete_or_review_hold"
+        state["stop"]="batch_limit" if len(pending)+len(extra)+len(fix)+len(broad)>len(queue) or (pending and baseline) else "complete_or_review_hold"
     write(path,state)
     return attempts
 
@@ -132,6 +134,8 @@ def main():
     literal=restore_plan(work,state,original_tasks,rows,original_hash)
     from icd_repair_collection import freeze as freeze_repair,restore as restore_repair,activate as activate_repair,summarize as repair_summary,append_index as append_repair
     repair=restore_repair(state,original_tasks,rows,literal,original_hash)
+    from icd_atlas_collection import restore as restore_atlas,freeze as freeze_atlas,activate as activate_atlas,old_hashes,summarize as atlas_summary,append_index as append_atlas,phenotype_evidence
+    atlas=restore_atlas(state,original_hash,old_hashes(original_tasks,rows,literal,repair))
     if a.live and original_summary["stop"]=="complete" and original_summary["remaining"]==0:
         # Existing holds remain untouched until explicitly reviewed.
         if literal is None and state["stop"] not in {"in_flight","source_stop","source_reconciliation_required"}:
@@ -140,7 +144,10 @@ def main():
         if repair is None and literal is not None and state["stop"] not in {"in_flight","source_stop","source_reconciliation_required"}:
             repair=activate_repair(state,freeze_repair(Path("migration/evidence"),original_tasks,done,rows,literal,original_hash))
             write(path,state)
-        attempts=execute(rows,original,state,path,a.scheduled,literal,repair)
+        if atlas is None and literal is not None and repair is not None and state["stop"] not in {"in_flight","source_stop","source_reconciliation_required"} and Path("atlas/summary.json").exists():
+            atlas=activate_atlas(state,freeze_atlas(Path("atlas"),Path("migration/evidence"),original_tasks,rows,literal,repair,original_hash))
+            write(path,state)
+        attempts=execute(rows,original,state,path,a.scheduled,literal,repair,atlas)
         stop=state["stop"]
     else:stop="initial_882_incomplete" if a.live else "dry_run"
     status=gates(rows,original,state["records"])
@@ -152,6 +159,10 @@ def main():
     add_checkpoint(index,{i:r for i,r in enumerate(extra)})
     append_index(index,literal,state)
     append_repair(index,repair,state)
+    append_atlas(index,atlas,state)
+    atlas_status=atlas_summary(atlas,state)
+    write(work/"atlas_summary.json",atlas_status)
+    write(work/"subphenotype_evidence.json",phenotype_evidence(atlas,state))
     repair_status=repair_summary(repair,state)
     write(work/"repair_summary.json",repair_status)
     literal_status=literal_summary(literal,state)
@@ -163,7 +174,7 @@ def main():
        "new_queries_returned":len(state["records"]),"new_queries_clean":sum(r["status"]=="ok" for r in state["records"].values()),
        "remaining_new_queries":len(pending),"remaining_baseline_queries":sum(baseline_metric(r) is not None for r in pending),
        "remaining_method_queries_technical_gate_pass":sum(not baseline_metric(r) and status[r["code"]]=="technical_baseline_pass" for r in pending),
-       "unique_pmid_index":len(index),"literal_extension":literal_status,"repair_discovery":repair_status,"attempts_this_run":attempts,"stop":stop,"plan_sha256":h,
+       "unique_pmid_index":len(index),"literal_extension":literal_status,"repair_discovery":repair_status,"atlas_discovery":atlas_status,"attempts_this_run":attempts,"stop":stop,"plan_sha256":h,
        "validated_mappings":0,"validated_novelty":0}
     write(work/"expansion_summary.json",summary);print("STAGED_EXPANSION_SUMMARY",json.dumps(summary))
     return 2 if stop in {"source_stop","in_flight","source_reconciliation_required"} else 0
