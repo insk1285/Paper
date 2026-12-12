@@ -159,7 +159,7 @@ def main():
     if stored!=index or ps["unique_pmid_index"]!=len(index) or ps["paper_records_enriched"]!=len(records):raise ValueError("paper evidence mismatch")
     derived={r["pmid"]:r for r in read_json(out/"paper_derived_evidence.json")}
     if derived!=records:raise ValueError("derived paper records mismatch")
-    rows,priority=review(index,records,manifest)
+    rows,paper_priority=review(index,records,manifest)
     packets,drafts=scope_plan(root,manifest,counts,queue,tasks,done,expanded,rows)
     labels=keyed(manifest["rows"])
     gaps=analyze(initial_data(tasks,done),labels)
@@ -172,10 +172,16 @@ def main():
     next_ids,selection=choose_pending(index,records,unresolved,priority_groups)
     priority=priority_progress(priority_groups,records,unresolved)
     write(a.output/"candidate_priority_preview.json",{"progress":priority,"selection":selection,"next_pmids":next_ids,"groups":priority_groups})
+    from icd_full_scope_reuse import build_scope_review
+    from icd_dataset_feasibility import join as dataset_join
+    scope=build_scope_review(packets,drafts,done,expanded,estate["records"])
+    datasets=dataset_join(candidates,read_json(Path("research/icd/public_dataset_registry.json")))
+    write(a.output/"full_scope_exact_reuse_review.json",scope)
+    write(a.output/"candidate_dataset_feasibility.json",datasets)
     write(a.output/"research_candidate_review.json",candidates)
     write(a.output/"precision_gap_review.json",gaps)
     write(a.output/"icd_evidence_review.json",rows)
-    write(a.output/"paper_priority_review.json",priority)
+    write(a.output/"paper_priority_review.json",paper_priority)
     write(a.output/"full_scope_collection_registry.json",packets)
     with (a.output/"held_full_scope_baseline_queries.jsonl").open("w",encoding="utf-8") as f:
         for r in drafts:f.write(json.dumps(r,ensure_ascii=False)+"\n")
@@ -187,11 +193,11 @@ def main():
         "mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in rs),
         "limitation_cue_records":sum(bool(r["limitation_term_cues"]) for r in rs),
         "method_cues":cue_counts(rs,"method_term_cues"),"mechanism_cues":cue_counts(rs,"abstract_mechanism_cues"),
-        "limitation_cues":cue_counts(rs,"limitation_term_cues"),"priority_paper_candidates":len(priority),
+        "limitation_cues":cue_counts(rs,"limitation_term_cues"),"priority_paper_candidates":len(paper_priority),
         "priority_scope_counts":dict(C.Counter(r["status"] for r in packets)),
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
-        "precision_gap_candidates":gaps["summary"]["candidate_gaps"],
+        "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
         "candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
