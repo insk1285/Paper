@@ -59,7 +59,7 @@ jobs:
           report=json.loads(Path("result/summary.json").read_text())
           evidence=json.loads(Path("result/query_count_evidence_review.json").read_text())
           summary=evidence["summary"]
-          assert report["source_run"]==48964298298
+          assert report["source_run"]==48972213894
           assert sum(x["returned"] for x in summary["pools"].values())==4106
           assert sum(x["raw_warnings"] for x in summary["pools"].values())==1616
           assert summary["pools"]["mapped"]["accepted_zero_notices"]>0
@@ -68,9 +68,13 @@ jobs:
           rows=evidence["warning_rows"]
           assert len(rows)==1616
           assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))
-          assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))
           assert all(r["raw_status"]=="query_warning" for r in rows)
           assert report["new_pubmed_requests"]==0 and report["validated_novelty"]==0
+          assert report["molecular_subtype_evidence"]["reviewed_reference_schemes"]==23
+          assert report["molecular_subtype_research"]["reference_labels"]==77
+          assert report["disease_scope_review"]["typing_paper_dossiers"]>=153
+          assert report["repair_followup_activation"]["eligible_codes"]==5
+          assert report["repair_followup_activation"]["returned"]==0
           print("ACTUAL_ZERO_REGRESSION",json.dumps({"source":report["source_run"],"accepted":summary["accepted_zero_notices"],"remaining":summary["analysis_hold"],"quality":dict(Counter(r["quality"] for r in rows))},sort_keys=True))
           PY
       - uses: actions/upload-artifact@v4
