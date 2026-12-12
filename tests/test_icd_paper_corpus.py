@@ -111,3 +111,39 @@ class CorpusTests(unittest.TestCase):
                 self.assertEqual(n,1);self.assertEqual(request.call_args.args[0],old[:20])
                 self.assertEqual(state["in_flight_pmids"],old[:20])
                 self.assertEqual(state["stop"],"source_stop")
+
+    def test_exact_priority_and_general_reserve(self):
+        from icd_paper_priority import groups_from_gaps,choose_pending,progress
+        def entry(code,q):
+            return {"archived_titles":[],"links":[{"code":code,"query_sha256":q}]}
+        index={str(i):entry("A00","gwas") if i<=8 else entry("B00","mr") if i<=16 else entry("C00","total") for i in range(1,31)}
+        def gap(code,tech,q):
+            return {"code":code,"technology":tech,"metric_source":{"query_sha256":q},"ratio":.2,
+               "leave_one_out_all_supported":True,"same_chapter":{"status":"insufficient_peers"}}
+        gaps={"candidate_gaps":[gap("A00","gwas","gwas"),gap("B00","mr","mr")]}
+        groups=groups_from_gaps(index,gaps,gaps)
+        self.assertEqual(len(groups),2)
+        chosen,s=choose_pending(index,{"1":{}},{"9":{}},groups,limit=10)
+        self.assertEqual(len(chosen),10);self.assertEqual(len(set(chosen)),10)
+        self.assertEqual(chosen[:4],["2","10","3","11"])
+        self.assertEqual(s["selected_exact_candidate_pmids"],5)
+        self.assertEqual(s["selected_general_pmids"],5)
+        self.assertNotIn("1",chosen);self.assertNotIn("9",chosen)
+        p=progress(groups,{"1":{"abstract_available":True}},{"9":{}})
+        self.assertEqual(p["exact_candidate_pmids"],16)
+        self.assertEqual(p["exact_candidate_pending"],14)
+    def test_priority_respects_reviewed_first_batch(self):
+        from icd_paper_priority import choose_pending
+        index={str(i):{"archived_titles":[],"links":[]} for i in range(1,31)}
+        groups=[{"pmids":["1","2","3","4"]}]
+        chosen,_=choose_pending(index,{},{"21":{}},groups,limit=10,first=["20","21","22"])
+        self.assertEqual(chosen[:2],["20","22"])
+        self.assertNotIn("21",chosen)
+    def test_priority_never_uses_broad_query_as_exact(self):
+        from icd_paper_priority import groups_from_gaps
+        index={"1":{"links":[{"code":"A00","query_sha256":"target"}]},
+               "2":{"links":[{"code":"A00","query_sha256":"total"}]},
+               "3":{"links":[{"code":"A01","query_sha256":"target"}]}}
+        g={"code":"A00","technology":"mr","metric_source":{"query_sha256":"target"},"ratio":.1,
+           "leave_one_out_all_supported":True,"same_chapter":{"status":"insufficient_peers"}}
+        self.assertEqual(groups_from_gaps(index,{"candidate_gaps":[g]})[0]["pmids"],["1"])

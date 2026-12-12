@@ -1,7 +1,7 @@
 name: ICD uploaded paper evidence and full-scope planning
 on:
   pull_request:
-    paths: ['src/icd_evidence_readout.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
+    paths: ['src/icd_evidence_readout.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
   workflow_run:
     workflows: ['ICD destination checkpoint collection']
     types: [completed]

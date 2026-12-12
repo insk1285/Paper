@@ -6,6 +6,7 @@ from icd_checkpoint_collect import in_window, make_tasks, digest, restore, check
 from icd_abstract_review import parse_xml, PATTERNS
 from icd_biological_review import CUES, TISSUES
 from icd_literature_evidence import identifiers
+from icd_paper_priority import groups_from_gaps, choose_pending, progress as priority_progress
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
 MAX_IDS=400
@@ -126,21 +127,24 @@ def load_state(path,h,index,legacy_h=None):
     s["known_ids"]=sorted(current)
     if s["stop"] in {"complete","complete_or_review_hold"} and len(s["records"])+len(unresolved)<len(current):s["stop"]="batch_limit"
     return s
-def enrich(index,h,path,scheduled,legacy_h=None):
+def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
     prior=json.loads(path.read_text()) if path.exists() else {}
     s=load_state(path,h,index,legacy_h)
     if scheduled and s["stop"] in {"in_flight","source_stop"}:return s,0
     unresolved=s.setdefault("unresolved_pmids",{})
     order=lambda x:(not bool(index[x]["archived_titles"]),int(x))
     pending=[x for x in sorted(index,key=order) if x not in s["records"] and x not in unresolved]
-    # The reviewed legacy identity mismatch did not record in-flight IDs.
-    # On an explicit manual resume, reconstruct its original next 20 IDs
-    # from the prior known corpus, even if new ESearch samples were added.
+    # Preserve the original order for the reviewed legacy identity mismatch.
+    # Explicit manual review is still required; do not automatically retry.
+    previous=[]
     if not scheduled and prior.get("stop")=="source_stop" and prior.get("source_error")=="incomplete or duplicate efetch":
         old=set(prior.get("known_ids",[]))
         previous=[x for x in pending if x in old][:BATCH]
-        pending=previous+[x for x in pending if x not in set(previous)]
         s["reviewed_legacy_failed_batch"]=previous
+    elif not scheduled and prior.get("stop") in {"source_stop","in_flight"}:
+        previous=[x for x in prior.get("in_flight_pmids",[]) if x in set(pending)]
+    pending,selection=choose_pending(index,s["records"],unresolved,priority_groups or [],MAX_IDS,previous)
+    s["last_priority_selection"]=selection
     attempts=0
     for i in range(0,min(len(pending),MAX_IDS),BATCH):
         if not in_window():s["stop"]="outside_ncbi_window";break
@@ -228,6 +232,15 @@ def main():
                 "tissue_title_cues":hits(title,TISSUES),"archived_method_cues":r["archived_method_cues"],
                 "validated":False})
     write(out/"archived_paper_title_cues.json",title_rows)
+    # Derive priorities from the same reviewed, exact-query count analysis.
+    # Import lazily to avoid circular imports in the analysis modules.
+    from icd_precision_gap_live import analyze,initial_data,expansion_data
+    manifest=json.loads(Path("migration/evidence/48265583773/full-icd-manifest/manifest.json").read_text())
+    labels={r["code"]:r for r in manifest["rows"]}
+    pilot=analyze(initial_data(tasks,done),labels)
+    original={(r["code"],r["query"]):r for r in done.values()}
+    expanded_gaps=analyze(expansion_data(rows,original,expansion["records"]),labels)
+    priority_groups=groups_from_gaps(index,pilot,expanded_gaps)
     path=out/"paper_checkpoint.json";attempts=0
     state=load_state(path,stable_h,index,legacy_h) if a.live else {"records":{},"stop":"dry_run"}
     # Process a bounded PMID batch after each successful count tranche,
@@ -237,13 +250,15 @@ def main():
     if a.live and safe_count and safe_expansion and in_window():
         try:allowed=source_reconcile()
         except (OSError,ValueError,KeyError):allowed=False
-        if allowed:state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h)
+        if allowed:state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups)
         else:state={**state,"stop":"source_reconciliation_required"}
     elif a.live:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
     unresolved=state.get("unresolved_pmids",{})
     write(out/"paper_derived_evidence.json",records)
     write(out/"paper_unresolved_pmids.json",unresolved)
+    priority=priority_progress(priority_groups,state["records"],unresolved)
+    write(out/"paper_priority_queue.json",{"progress":priority,"groups":priority_groups,"last_selection":state.get("last_priority_selection")})
     # DOI aliases are recorded separately. Multiple PMIDs for one DOI are a review flag,
     # not a license to erase a publication or merge distinct records.
     doi_index=C.defaultdict(set);doi_by_pmid=C.defaultdict(set)
@@ -269,7 +284,7 @@ def main():
        "limitation_cue_records":sum(bool(r.get("limitation_term_cues")) for r in records),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),
        "paper_records_enriched":len(records),"unresolved_pmids":len(unresolved),"pending_pmids":len(index)-len(records)-len(unresolved),"abstracts_available":sum(r["abstract_available"] for r in records),
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
-       "efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
+       "candidate_priority":priority,"efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
        "validated_gene_links":0,"validated_mechanisms":0,"validated_novelty":0}
     write(out/"paper_summary.json",s);print("PAPER_CORPUS_SUMMARY",json.dumps(s))
     return 2 if a.live and state["stop"] in {"source_stop","in_flight"} else 0
