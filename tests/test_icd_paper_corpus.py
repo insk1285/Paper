@@ -207,3 +207,68 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(set(chosen),{"4","5"})
         self.assertEqual(stats["selected_general_pmids"],2)
         self.assertEqual(index["4"]["links"],[{"code":"A"},{"code":"Z"}])
+
+
+    def test_incremental_selection_mixes_three_work_types(self):
+        from icd_abstract_backfill import choose_incremental
+        idx={str(i):{"archived_titles":[],"links":[{"code":"A"}]} for i in range(1,61)}
+        rec={str(i):{"pmid":str(i),"abstract_available":False} for i in range(1,11)}
+        rec["11"]={"pmid":"11","abstract_available":True}
+        pending,stats=choose_incremental(idx,rec,{"12":{}},{},[],limit=20,
+            carryover=[str(i) for i in range(13,33)],prior_known_ids=[str(i) for i in range(1,51)])
+        self.assertEqual(len(pending),20)
+        self.assertEqual(len(set(pending)),20)
+        self.assertGreaterEqual(stats["carried_selected_pmids"],10)
+        self.assertGreaterEqual(stats["newly_indexed_selected_pmids"],4)
+        self.assertEqual(stats["selected_backfill_pmids"],1)
+        self.assertEqual(pending[0],"11")
+        self.assertTrue(set(pending[:10])&set(str(i) for i in range(51,61)))
+        self.assertFalse(set(pending)&set(str(i) for i in range(1,11)))
+        self.assertNotIn("12",pending)
+    def test_incremental_carryover_survives_elapsed_limit_and_new_arrivals(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from icd_paper_corpus import enrich,MAX_ENRICH_SECONDS
+        def answer(ids):
+            return {"records":[{"pmid":p} for p in ids],"missing_pmids":[]}
+        with TemporaryDirectory() as d:
+            path=Path(d)/"state.json"
+            index={str(i):{"archived_titles":[]} for i in range(1,61)}
+            with patch("icd_paper_corpus.MAX_IDS",40),patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=answer),patch("icd_paper_corpus.time.monotonic",side_effect=[0,MAX_ENRICH_SECONDS]):
+                s,_=enrich(index,"h",path,False)
+            self.assertEqual(len(s["records"]),20)
+            self.assertEqual(s["learning_carryover_pmids"],[str(i) for i in range(21,41)])
+            self.assertEqual(s["last_learning_batch"]["older_pending_enriched"],20)
+            index.update({str(i):{"archived_titles":[]} for i in range(61,81)})
+            with patch("icd_paper_corpus.MAX_IDS",40),patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=answer) as fetch:
+                s,_=enrich(index,"h",path,True)
+                requested=[p for c in fetch.call_args_list for p in c.args[0]]
+            self.assertEqual(len(requested),40)
+            self.assertFalse(set(requested)&set(str(i) for i in range(1,21)))
+            self.assertTrue(set(str(i) for i in range(21,41))<=set(requested))
+            self.assertGreaterEqual(s["last_learning_batch"]["newly_indexed_enriched"],8)
+            self.assertEqual(s["last_learning_batch"]["older_pending_enriched"]+s["last_learning_batch"]["newly_indexed_enriched"],40)
+            self.assertEqual(s["learning_carryover_pmids"],[])
+    def test_pending_learning_separates_holds_and_completed(self):
+        from icd_abstract_backfill import pending_learning
+        idx={str(i):{} for i in range(1,7)}
+        rec={"1":{"abstract_available":False},"2":{"abstract_available":True},"3":{"abstract_available":True}}
+        q=pending_learning(idx,rec,{"4":{}},{"3":{}},["1","2","4","5"])
+        self.assertEqual(q["metadata_pending_pmids"],["5","6"])
+        self.assertEqual(q["abstract_backfill_pending_pmids"],["2"])
+        self.assertEqual(q["carryover_pmids"],["2","5"])
+        self.assertEqual(q["summary"]["actionable_pending"],3)
+        self.assertEqual(q["summary"]["metadata_with_no_abstract"],1)
+        self.assertEqual(q["summary"]["structure_review_hold"],1)
+        with self.assertRaises(ValueError):
+            pending_learning(idx,rec,{},{},["999"])
+    def test_reviewed_failed_batch_order_preserved_with_incremental_queue(self):
+        from icd_abstract_backfill import choose_incremental
+        idx={str(i):{"archived_titles":[]} for i in range(1,61)}
+        rec={"1":{"abstract_available":True}}
+        first=[str(i) for i in range(20,40)]
+        chosen,stats=choose_incremental(idx,rec,{},{},[],40,first=first,carryover=["1","40"],prior_known_ids=[str(i) for i in range(1,51)])
+        self.assertEqual(chosen[:20],first)
+        self.assertEqual(stats["recovery_first_pmids"],20)
+        self.assertEqual(len(chosen),40)

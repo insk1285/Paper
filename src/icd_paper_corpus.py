@@ -8,7 +8,7 @@ from icd_biological_review import CUES, TISSUES
 from icd_literature_evidence import identifiers
 from icd_paper_priority import groups_from_gaps, choose_pending, progress as priority_progress
 from icd_paper_structure import extract as extract_research_structure
-from icd_abstract_backfill import choose_mixed,apply_record,eligible_backfill,progress as backfill_progress
+from icd_abstract_backfill import choose_incremental,pending_learning,apply_record,eligible_backfill,progress as backfill_progress
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
 MAX_IDS=1200
@@ -150,8 +150,18 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_g
         s["reviewed_legacy_failed_batch"]=previous
     elif not scheduled and prior.get("stop") in {"source_stop","in_flight"}:
         previous=[x for x in prior.get("in_flight_pmids",[]) if x in set(pending)|eligible_backfill(s["records"],holds)]
-    pending,selection=choose_mixed(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous,discovery_groups)
+    carryover=s.get("learning_carryover_pmids",[])
+    prior_known_ids=prior.get("known_ids")
+    pending,selection=choose_incremental(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous,discovery_groups,carryover,prior_known_ids)
+    q=pending_learning(index,s["records"],unresolved,holds,carryover)
+    s["learning_carryover_pmids"]=list(dict.fromkeys(q["carryover_pmids"]+pending))
     s["last_priority_selection"]=selection
+    new_before=set(q["metadata_pending_pmids"])
+    fresh=new_before-set(prior_known_ids) if prior_known_ids is not None else set()
+    backfill_before=set(q["abstract_backfill_pending_pmids"])
+    s["last_learning_batch"]={"selected":len(pending),"newly_indexed_enriched":0,
+        "older_pending_enriched":0,"abstract_backfill_completed":0,"new_review_holds":0,
+        "unattempted_or_unresolved_selection":len(pending)}
     attempts=0
     start=time.monotonic()
     s.pop("paper_batch_stop_reason",None)
@@ -179,6 +189,16 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_g
             target[pmid]={"reason":"requested_but_not_returned_review_required",
                 "response_sha256":answer["response_sha256"],"retrieved_at":answer["retrieved_at"],
                 "requested_pmids":batch}
+        returned={r["pmid"] for r in answer["records"]}
+        finished_backfill=(returned&backfill_before)-eligible_backfill({p:s["records"][p] for p in returned&backfill_before},holds)-set(holds)
+        stats=s["last_learning_batch"]
+        stats["newly_indexed_enriched"]+=len(returned&fresh)
+        stats["older_pending_enriched"]+=len(returned&(new_before-fresh))
+        stats["abstract_backfill_completed"]+=len(finished_backfill)
+        stats["new_review_holds"]+=len((set(batch)&set(holds))|set(missing))
+        stats["unattempted_or_unresolved_selection"]-=len(batch)
+        batch_set=set(batch)
+        s["learning_carryover_pmids"]=[p for p in s["learning_carryover_pmids"] if p not in batch_set]
         s.pop("source_error",None);s.pop("source_diagnostic",None);s.pop("in_flight_pmids",None)
         # Small valid partial responses retain all verified records and isolate
         # missing IDs from future automatic requests. Larger missing batches
@@ -306,6 +326,9 @@ def main():
     backfill=backfill_progress(state["records"],structure_holds)
     write(out/"paper_structure_review_holds.json",structure_holds)
     priority=priority_progress(priority_groups,state["records"],unresolved)
+    learning=pending_learning(index,state["records"],unresolved,structure_holds,state.get("learning_carryover_pmids",[]))
+    learning["last_batch"]=state.get("last_learning_batch")
+    write(out/"pending_learning_queue.json",learning)
     write(out/"paper_priority_queue.json",{"progress":priority,"groups":priority_groups,"last_selection":state.get("last_priority_selection")})
     # DOI aliases are recorded separately. Multiple PMIDs for one DOI are a review flag,
     # not a license to erase a publication or merge distinct records.
@@ -333,6 +356,7 @@ def main():
        "paper_records_enriched":len(records),"unresolved_pmids":len(unresolved),"pending_pmids":len(index)-len(records)-len(unresolved),"abstracts_available":sum(r["abstract_available"] for r in records),
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
        "candidate_priority":priority,**backfill,"efetch_attempts":attempts,
+       "incremental_learning_queue":learning["summary"],"last_learning_batch":learning["last_batch"],
        "efetch_max_ids_per_round":MAX_IDS,"efetch_max_seconds_per_round":MAX_ENRICH_SECONDS,
        "paper_batch_stop_reason":state.get("paper_batch_stop_reason"),
        "stop":state["stop"],"count_phase_remaining":summary["remaining"],
