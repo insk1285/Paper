@@ -137,7 +137,7 @@ def registry(manifest,index,records,phenotype=None,schemes=None):
         ids=links[code];special=cat["non_disease_or_special"]
         abstract_ids={p for p in ids if records[p].get("abstract_available")}
         extracted=ids&evaluated
-        anchors=by[code]
+        anchors=by.get(code,[])
         for axis in AXES:
             refs=sorted(axis_refs[(code,axis)],key=int)
             seed=[s["id"] for s in anchors if s["axis"]==axis]
@@ -160,7 +160,7 @@ def registry(manifest,index,records,phenotype=None,schemes=None):
     summary={"codes":len(categories),"disease_codes":sum(not r["non_disease_or_special"] for r in categories.values()),
              "special_codes":sum(r["non_disease_or_special"] for r in categories.values()),"axis_slots":len(rows),
              "axis_status_counts":dict(C.Counter(r["status"] for r in rows)),
-             "reviewed_reference_schemes":len(schemes),"codes_with_reference_schemes":len(by),
+             "reviewed_reference_schemes":len(schemes),"codes_with_reference_schemes":sum(bool(r["scheme_ids"]) for r in code_rows),
              "reference_labels":sum(len(s["labels"]) for s in schemes),"reference_pmids":len({p for s in schemes for p in s["source_pmids"]}),
              "papers_scanned":len(records),"papers_with_typing_or_named_cues":len(paper_rows),
              "codes_with_typing_axis_cues":sum(r["axes_with_cues"]>0 for r in code_rows),

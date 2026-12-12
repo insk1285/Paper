@@ -17,6 +17,7 @@ class Subtypes(unittest.TestCase):
         index={"1":{"links":[{"code":"J45"},{"code":"J46"},{"code":"Z00"}]}}
         out=registry(manifest,index,{"1":p},schemes=seed)
         self.assertEqual(out["summary"]["axis_slots"],4*len(AXES))
+        self.assertEqual(out["summary"]["codes_with_reference_schemes"],1)
         self.assertEqual(out["summary"]["paper_named_scheme_links"],1)
         self.assertEqual(out["paper_evidence"][0]["named_mentions"][0]["code"],"J45")
         self.assertTrue(all(r["status"]=="special_scope_requires_underlying_disease" for r in out["axis_evidence"] if r["code"]=="Z00"))
