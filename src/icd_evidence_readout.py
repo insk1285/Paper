@@ -164,6 +164,14 @@ def main():
     labels=keyed(manifest["rows"])
     gaps=analyze(initial_data(tasks,done),labels)
     candidates=candidate_packets(gaps,index,records)
+    from icd_paper_priority import groups_from_gaps,choose_pending,progress as priority_progress
+    original={(r["code"],r["query"]):r for r in done.values()}
+    expanded_gaps=analyze(expansion_data(expanded,original,estate["records"]),labels)
+    priority_groups=groups_from_gaps(index,gaps,expanded_gaps)
+    unresolved=state.get("unresolved_pmids",{})
+    next_ids,selection=choose_pending(index,records,unresolved,priority_groups)
+    priority=priority_progress(priority_groups,records,unresolved)
+    write(a.output/"candidate_priority_preview.json",{"progress":priority,"selection":selection,"next_pmids":next_ids,"groups":priority_groups})
     write(a.output/"research_candidate_review.json",candidates)
     write(a.output/"precision_gap_review.json",gaps)
     write(a.output/"icd_evidence_review.json",rows)
@@ -184,7 +192,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],
-        "candidate_review_packets":len(candidates),
+        "candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}
