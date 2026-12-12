@@ -33,7 +33,7 @@ def hold(out,include_chain=True):
 def counts(out):
     c,e,p=snapshots(out)
     return (c.get("planned",0)-c.get("remaining",0),e.get("new_queries_returned",0),
-            p.get("paper_records_enriched",0),p.get("structured_abstract_records",0),p.get("legacy_abstract_backfill_held",0),e.get("literal_extension",{}).get("new_queries_returned",0),e.get("repair_discovery",{}).get("returned",0),e.get("atlas_discovery",{}).get("returned",0),p.get("subtype_abstract_records",0))
+            p.get("paper_records_enriched",0),p.get("structured_abstract_records",0),p.get("legacy_abstract_backfill_held",0),e.get("literal_extension",{}).get("new_queries_returned",0),e.get("repair_discovery",{}).get("returned",0),e.get("atlas_discovery",{}).get("returned",0),p.get("subtype_abstract_records",0),e.get("subtype_discovery",{}).get("returned",0))
 
 def finished(out):
     c,e,p=snapshots(out)
@@ -43,6 +43,7 @@ def finished(out):
         and e.get("literal_extension",{}).get("remaining_new_queries",0)==0
         and e.get("repair_discovery",{}).get("remaining",0)==0
         and e.get("atlas_discovery",{}).get("eligible_remaining",0)==0
+        and e.get("subtype_discovery",{}).get("remaining",0)==0
         and p.get("stop") in {"complete","complete_or_review_hold"}
         and p.get("paper_records_enriched",0)+p.get("unresolved_pmids",0)==p.get("unique_pmid_index")
         and p.get("legacy_abstract_backfill_pending",0)==0 and p.get("subtype_abstract_backfill_pending",0)==0)
@@ -61,7 +62,7 @@ def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_win
     def save(stop,**extra):
         result=dict(stop=stop,rounds_completed=len(history),rounds=history,
             count_responses=counts(out)[0],expansion_responses=counts(out)[1],
-            paper_records_enriched=counts(out)[2],structured_abstract_records=counts(out)[3],legacy_abstract_backfill_held=counts(out)[4],literal_responses=counts(out)[5],repair_responses=counts(out)[6],atlas_responses=counts(out)[7],subtype_abstract_records=counts(out)[8],max_rounds=1 if dry else MAX_ROUNDS,
+            paper_records_enriched=counts(out)[2],structured_abstract_records=counts(out)[3],legacy_abstract_backfill_held=counts(out)[4],literal_responses=counts(out)[5],repair_responses=counts(out)[6],atlas_responses=counts(out)[7],subtype_abstract_records=counts(out)[8],subtype_query_responses=counts(out)[9],max_rounds=1 if dry else MAX_ROUNDS,
             new_pubmed_client=False,**extra)
         write(out/"batch_chain_summary.json",result)
         print("ICD_BATCH_CHAIN",json.dumps(result),flush=True)
@@ -94,7 +95,7 @@ def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_win
         delta=[a-b for a,b in zip(after,before)]
         history.append({"round":i,"new_count_responses":delta[0],
             "new_expansion_responses":delta[1],"new_paper_records":delta[2],
-            "new_structured_abstracts":delta[3],"new_structure_review_holds":delta[4],"new_literal_responses":delta[5],"new_repair_responses":delta[6],"new_atlas_responses":delta[7],"new_subtype_abstracts":delta[8]})
+            "new_structured_abstracts":delta[3],"new_structure_review_holds":delta[4],"new_literal_responses":delta[5],"new_repair_responses":delta[6],"new_atlas_responses":delta[7],"new_subtype_abstracts":delta[8],"new_subtype_queries":delta[9]})
         before=after
         if dry:
             save("dry_run");return 0

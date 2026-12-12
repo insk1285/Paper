@@ -169,11 +169,18 @@ def main():
     if atlas_summary(active_atlas,estate)!=e.get("atlas_discovery",atlas_summary(None,{})):
         raise ValueError("atlas discovery summary mismatch")
     append_atlas(index,active_atlas,estate)
+    from icd_subtype_collection import restore as restore_subtype,hashes as subtype_hashes,summarize as subtype_summary,append_index as append_subtype,evidence as subtype_evidence,groups as subtype_groups
+    active_subtype=restore_subtype(estate,h,subtype_hashes(tasks,expanded,active_literal,active_repair,active_atlas))
+    if subtype_summary(active_subtype,estate)!=e.get('subtype_discovery',subtype_summary(None,{})):
+        raise ValueError('subtype discovery summary mismatch')
+    append_subtype(index,active_subtype,estate)
     phenotype=phenotype_evidence(active_atlas,estate)
     write(a.output/"subphenotype_discovery_evidence.json",phenotype)
     ps=read_json(out/"paper_summary.json")
     state=load_state(out/"paper_checkpoint.json",hash_text(h+":"+eh),index,legacy)
     records=state["records"]
+    typing_discovery=subtype_evidence(active_subtype,estate,records)
+    write(a.output/'molecular_subtype_discovery_evidence.json',typing_discovery)
     stored={r["pmid"]:r for r in read_json(out/"paper_index.json")}
     if stored!=index or ps["unique_pmid_index"]!=len(index) or ps["paper_records_enriched"]!=len(records):raise ValueError("paper evidence mismatch")
     derived={r["pmid"]:r for r in read_json(out/"paper_derived_evidence.json")}
@@ -214,7 +221,7 @@ def main():
     unresolved=state.get("unresolved_pmids",{})
     from icd_abstract_backfill import choose_mixed,progress as backfill_progress
     structure_holds=state.get("structure_review_pmids",{})
-    next_ids,selection=choose_mixed(index,records,unresolved,structure_holds,priority_groups)
+    next_ids,selection=choose_mixed(index,records,unresolved,structure_holds,priority_groups,discovery_groups=subtype_groups(active_subtype,estate))
     backfill=backfill_progress(records,structure_holds)
     priority=priority_progress(priority_groups,records,unresolved)
     write(a.output/"candidate_priority_preview.json",{"progress":priority,"selection":selection,"next_pmids":next_ids,"groups":priority_groups})
@@ -254,7 +261,7 @@ def main():
     subtype=subtype_registry(manifest,index,records,phenotype)
     write(a.output/"molecular_subtype_evidence.json",subtype)
     from icd_subtype_research import build as subtype_research,load_features
-    subtype_detail=subtype_research(manifest,packets,subtype,load_features(),known_hashes)
+    subtype_detail=subtype_research(manifest,packets,subtype,load_features(),subtype_hashes(tasks,expanded,active_literal,active_repair,active_atlas)|{r['query_sha256'] for r in active_subtype['rows']} if active_subtype else subtype_hashes(tasks,expanded,active_literal,active_repair,active_atlas))
     write(a.output/"molecular_subtype_research.json",subtype_detail)
     write(a.output/"all_icd_research_intelligence.json",intelligence)
     write(a.output/"question_gap_review.json",questions)
@@ -281,7 +288,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"molecular_subtype_evidence":subtype["summary"],"molecular_subtype_research":subtype_detail["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "query_count_evidence":query_quality["summary"],"research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"atlas_discovery":atlas_summary(active_atlas,estate),"subphenotype_evidence":phenotype["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"molecular_subtype_evidence":subtype["summary"],"molecular_subtype_research":subtype_detail["summary"],"subtype_discovery_collection":subtype_summary(active_subtype,estate),"subtype_discovery_evidence":typing_discovery["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}
