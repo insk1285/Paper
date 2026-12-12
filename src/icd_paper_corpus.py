@@ -236,6 +236,11 @@ def main():
     if literal_summary(literal,expansion)!=expansion_summary.get("literal_extension",literal_summary(None,{})):
         raise ValueError("literal extension summary mismatch")
     append_index(index,literal,expansion)
+    from icd_repair_collection import restore as restore_repair,append_index as append_repair,summarize as repair_summary
+    repair=restore_repair(expansion,tasks,rows,literal,h)
+    if repair_summary(repair,expansion)!=expansion_summary.get("repair_discovery",repair_summary(None,{})):
+        raise ValueError("repair summary mismatch")
+    append_repair(index,repair,expansion)
     stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]
