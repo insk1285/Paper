@@ -120,6 +120,7 @@ def build_registry(scope,coverage,index,records,technology,questions,dataset_reg
                 d=datasets.get((c,name),[]) if family=="technology" else []
                 slot={"code":c,"label":row["label"],"chapter":row["chapter"],"track":row["track"],"family":family,
                     "research_type":name,"baseline_status":row["baseline_status"],"screen_status":status,
+                    "comparison_scope":r.get("comparison_scope","mapped_provisional") if r else None,
                     "observed":r.get("observed") if r else None,"expected":r.get("expected") if r else None,
                     "ratio":r.get("ratio") if r else None,"conditional_ratio":r.get("conditional_ratio") if r else None,
                     "exact_query_sha256":metric["query_sha256"] if metric else None,

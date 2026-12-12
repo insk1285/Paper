@@ -1,7 +1,7 @@
 name: ICD destination checkpoint collection
 on:
   pull_request:
-    paths: ['ops/icd_legacy_cutover.json','src/icd_checkpoint_collect.py','src/icd_collection_batch.py','tests/test_icd_collection_batch.py','src/icd_paper_corpus.py','src/icd_abstract_backfill.py','src/icd_balanced_query_order.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','tests/test_icd_research_intelligence.py','src/icd_paper_priority.py','src/icd_staged_expansion.py','tests/test_icd_staged_expansion.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
+    paths: ['ops/icd_legacy_cutover.json','src/icd_checkpoint_collect.py','src/icd_collection_batch.py','tests/test_icd_collection_batch.py','src/icd_paper_corpus.py','src/icd_abstract_backfill.py','src/icd_balanced_query_order.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','tests/test_icd_research_intelligence.py','src/icd_paper_priority.py','src/icd_staged_expansion.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_staged_expansion.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
   schedule:
     # Three daily off-peak slots; additional UTC weekend slots.
     # Every tranche and request still checks America/New_York.
@@ -38,6 +38,7 @@ jobs:
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_collection_batch.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_research_intelligence.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_broad_scope.py'
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_literal_collection.py'
       - name: Verify authenticated legacy-source read access (PR only)
         if: github.event_name == 'pull_request'
         run: PYTHONPATH=src python -c 'from icd_checkpoint_collect import reconcile; raise SystemExit(0 if reconcile() else 2)'
