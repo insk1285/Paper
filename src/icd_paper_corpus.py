@@ -2,6 +2,7 @@
 import argparse, collections as C, datetime as dt, hashlib, json, os, re, time
 import urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
+from concurrent.futures import ProcessPoolExecutor
 from icd_checkpoint_collect import in_window, make_tasks, digest, restore, check_resume, sample_ids, reconcile as source_reconcile
 from icd_abstract_review import parse_xml, PATTERNS
 from icd_biological_review import CUES, TISSUES
@@ -14,6 +15,19 @@ ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_
 MAX_IDS=1200
 BATCH=20
 MAX_ENRICH_SECONDS=360
+MAX_OFFLINE_WORKERS=4
+_ANNOTATION_POOL=None
+
+def annotation_workers():
+    n=int(os.environ.get("ICD_OFFLINE_ANNOTATION_WORKERS","1"))
+    if not 1<=n<=MAX_OFFLINE_WORKERS:raise ValueError("invalid offline annotation worker count")
+    return n
+
+def annotate_records(records):
+    # Workers receive already downloaded, identity-checked records only.
+    # They never make PubMed requests or write checkpoints.
+    if _ANNOTATION_POOL is None:return [annotate(r) for r in records]
+    return list(_ANNOTATION_POOL.map(annotate,records))
 def write(path,obj):
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -93,7 +107,7 @@ def decode_batch(raw,ids):
     missing=[x for x in ids if x not in set(received)]
     stamp=dt.datetime.now(dt.timezone.utc).isoformat()
     sha=hashlib.sha256(raw).hexdigest()
-    return {"records":[annotate(r)|{"retrieved_at":stamp,"response_sha256":sha} for r in records],
+    return {"records":[r|{"retrieved_at":stamp,"response_sha256":sha} for r in annotate_records(records)],
             "missing_pmids":missing,"response_sha256":sha,"retrieved_at":stamp}
 
 def request(ids):
@@ -315,7 +329,18 @@ def main():
     if a.live and safe_count and safe_expansion and in_window():
         try:allowed=source_reconcile()
         except (OSError,ValueError,KeyError):allowed=False
-        if allowed:state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups,subtype_groups(subtype,expansion))
+        if allowed:
+            global _ANNOTATION_POOL
+            workers=annotation_workers()
+            if workers==1:
+                state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups,subtype_groups(subtype,expansion))
+            else:
+                with ProcessPoolExecutor(max_workers=workers) as pool:
+                    _ANNOTATION_POOL=pool
+                    try:
+                        state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups,subtype_groups(subtype,expansion))
+                    finally:
+                        _ANNOTATION_POOL=None
         else:state={**state,"stop":"source_reconciliation_required"}
     elif a.live:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
@@ -357,6 +382,7 @@ def main():
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
        "candidate_priority":priority,**backfill,"efetch_attempts":attempts,
        "incremental_learning_queue":learning["summary"],"last_learning_batch":learning["last_batch"],
+       "offline_annotation_workers_configured":annotation_workers() if a.live else 1,
        "efetch_max_ids_per_round":MAX_IDS,"efetch_max_seconds_per_round":MAX_ENRICH_SECONDS,
        "paper_batch_stop_reason":state.get("paper_batch_stop_reason"),
        "stop":state["stop"],"count_phase_remaining":summary["remaining"],
