@@ -8,6 +8,7 @@ from icd_biological_review import CUES, TISSUES
 from icd_literature_evidence import identifiers
 from icd_paper_priority import groups_from_gaps, choose_pending, progress as priority_progress
 from icd_paper_structure import extract as extract_research_structure
+from icd_abstract_backfill import choose_mixed,apply_record,eligible_backfill,progress as backfill_progress
 
 ARCHIVE=Path("migration/evidence/48296872962/icd-abstract-review-pilot/abstract_review.json")
 MAX_IDS=400
@@ -126,14 +127,17 @@ def load_state(path,h,index,legacy_h=None):
     else:raise ValueError("unrecognized paper checkpoint lineage")
     unresolved=s.setdefault("unresolved_pmids",{})
     if not isinstance(unresolved,dict) or not set(unresolved)<=current or set(unresolved)&set(s["records"]):raise ValueError("unresolved PMID lineage mismatch")
+    holds=s.setdefault("structure_review_pmids",{})
+    if not isinstance(holds,dict) or not set(holds)<=set(s["records"]):raise ValueError("structure backfill lineage mismatch")
     s["known_ids"]=sorted(current)
-    if s["stop"] in {"complete","complete_or_review_hold"} and len(s["records"])+len(unresolved)<len(current):s["stop"]="batch_limit"
+    if s["stop"] in {"complete","complete_or_review_hold"} and (len(s["records"])+len(unresolved)<len(current) or eligible_backfill(s["records"],holds)):s["stop"]="batch_limit"
     return s
 def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
     prior=json.loads(path.read_text()) if path.exists() else {}
     s=load_state(path,h,index,legacy_h)
     if scheduled and s["stop"] in {"in_flight","source_stop"}:return s,0
     unresolved=s.setdefault("unresolved_pmids",{})
+    holds=s.setdefault("structure_review_pmids",{})
     order=lambda x:(not bool(index[x]["archived_titles"]),int(x))
     pending=[x for x in sorted(index,key=order) if x not in s["records"] and x not in unresolved]
     # Preserve the original order for the reviewed legacy identity mismatch.
@@ -144,8 +148,8 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
         previous=[x for x in pending if x in old][:BATCH]
         s["reviewed_legacy_failed_batch"]=previous
     elif not scheduled and prior.get("stop") in {"source_stop","in_flight"}:
-        previous=[x for x in prior.get("in_flight_pmids",[]) if x in set(pending)]
-    pending,selection=choose_pending(index,s["records"],unresolved,priority_groups or [],MAX_IDS,previous)
+        previous=[x for x in prior.get("in_flight_pmids",[]) if x in set(pending)|eligible_backfill(s["records"],holds)]
+    pending,selection=choose_mixed(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous)
     s["last_priority_selection"]=selection
     attempts=0
     for i in range(0,min(len(pending),MAX_IDS),BATCH):
@@ -162,10 +166,11 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
             break
         except (OSError,ValueError,KeyError,TypeError,AttributeError,ET.ParseError) as e:
             s["stop"]="source_stop";s["source_error"]=str(e);break
-        for r in answer["records"]:s["records"][r["pmid"]]=r
+        for r in answer["records"]:apply_record(s["records"],holds,r)
         missing=answer["missing_pmids"]
         for pmid in missing:
-            unresolved[pmid]={"reason":"requested_but_not_returned_review_required",
+            target=holds if pmid in s["records"] else unresolved
+            target[pmid]={"reason":"requested_but_not_returned_review_required",
                 "response_sha256":answer["response_sha256"],"retrieved_at":answer["retrieved_at"],
                 "requested_pmids":batch}
         s.pop("source_error",None);s.pop("source_diagnostic",None);s.pop("in_flight_pmids",None)
@@ -178,7 +183,8 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
             write(path,s);break
         s["stop"]="batch_limit";write(path,s)
     else:
-        s["stop"]=("complete_or_review_hold" if unresolved else "complete") if len(s["records"])+len(unresolved)==len(index) else "batch_limit"
+        complete=len(s["records"])+len(unresolved)==len(index) and not eligible_backfill(s["records"],holds)
+        s["stop"]=("complete_or_review_hold" if unresolved or holds else "complete") if complete else "batch_limit"
     write(path,s)
     return s,attempts
 def coverage_profiles(manifest,index,records):
@@ -262,6 +268,9 @@ def main():
     unresolved=state.get("unresolved_pmids",{})
     write(out/"paper_derived_evidence.json",records)
     write(out/"paper_unresolved_pmids.json",unresolved)
+    structure_holds=state.get("structure_review_pmids",{})
+    backfill=backfill_progress(state["records"],structure_holds)
+    write(out/"paper_structure_review_holds.json",structure_holds)
     priority=priority_progress(priority_groups,state["records"],unresolved)
     write(out/"paper_priority_queue.json",{"progress":priority,"groups":priority_groups,"last_selection":state.get("last_priority_selection")})
     # DOI aliases are recorded separately. Multiple PMIDs for one DOI are a review flag,
@@ -289,7 +298,7 @@ def main():
        "limitation_cue_records":sum(bool(r.get("limitation_term_cues")) for r in records),"archived_title_cues":sum(bool(r["mechanism_title_cues"]) for r in title_rows),
        "paper_records_enriched":len(records),"unresolved_pmids":len(unresolved),"pending_pmids":len(index)-len(records)-len(unresolved),"abstracts_available":sum(r["abstract_available"] for r in records),
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
-       "candidate_priority":priority,"efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
+       "candidate_priority":priority,**backfill,"efetch_attempts":attempts,"stop":state["stop"],"count_phase_remaining":summary["remaining"],
        "validated_gene_links":0,"validated_mechanisms":0,"validated_novelty":0}
     write(out/"paper_summary.json",s);print("PAPER_CORPUS_SUMMARY",json.dumps(s))
     return 2 if a.live and state["stop"] in {"source_stop","in_flight"} else 0

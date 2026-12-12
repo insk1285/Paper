@@ -89,6 +89,9 @@ def execute(rows,original,state,path,scheduled):
     if not pending:
         eligible=gates(rows,original,records)
         pending=[r for r in candidates if not baseline_metric(r) and r["query_sha256"] not in records and eligible.get(r["code"])=="technical_baseline_pass"]
+        from icd_balanced_query_order import order_method_bundles
+        manifest=json.loads(Path("migration/evidence/48265583773/full-icd-manifest/manifest.json").read_text())
+        pending=order_method_bundles(pending,rows,records,{r["code"]:r["chapter"] for r in manifest["rows"]})
     for row in pending:
         if not in_window():state["stop"]="outside_ncbi_window";break
         if attempts>=MAX_REQUESTS or time.monotonic()-start>=MAX_SECONDS:state["stop"]="batch_limit";break
