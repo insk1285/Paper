@@ -157,6 +157,11 @@ def main():
     if literal_summary(active_literal,estate)!=e.get("literal_extension",literal_summary(None,{})):
         raise ValueError("literal extension summary mismatch")
     append_index(index,active_literal,estate)
+    from icd_repair_collection import restore as restore_repair,append_index as append_repair,summarize as repair_summary,freeze as freeze_repair,followup as repair_followup
+    active_repair=restore_repair(estate,tasks,expanded,active_literal,h)
+    if repair_summary(active_repair,estate)!=e.get("repair_discovery",repair_summary(None,{})):
+        raise ValueError("repair summary mismatch")
+    append_repair(index,active_repair,estate)
     ps=read_json(out/"paper_summary.json")
     state=load_state(out/"paper_checkpoint.json",hash_text(h+":"+eh),index,legacy)
     records=state["records"]
@@ -206,6 +211,14 @@ def main():
     frozen_preview=active_literal if active_literal is not None else freeze(root,tasks,done,expanded,h) if len(done)==882 else None
     literal_collection=literal_summary(frozen_preview,estate)
     literal_collection["active"]=active_literal is not None
+    repair_preview=active_repair if active_repair is not None else freeze_repair(root,tasks,done,expanded,frozen_preview,h) if frozen_preview is not None else None
+    repair_collection=repair_summary(repair_preview,estate)
+    repair_collection["active"]=active_repair is not None
+    known_hashes={hash_text(r["query"]) for r in tasks}|{r["query_sha256"] for r in expanded+(frozen_preview["rows"] if frozen_preview else [])}
+    followup=repair_followup(active_repair,estate,known_hashes,{hash_text(q) for _,q in historical(root,manifest)},index,records)
+    write(a.output/"repair_collection_readiness.json",repair_collection)
+    write(a.output/"repair_discovery_plan.json",repair_preview)
+    write(a.output/"repair_held_followup.json",followup)
     write(a.output/"literal_extension_readiness.json",literal_collection)
     write(a.output/"literal_technology_gap_review.json",literal_tech)
     write(a.output/"literal_question_gap_review.json",literal_questions)
@@ -238,7 +251,7 @@ def main():
         "held_baseline_queries":len(drafts),"draft_reconciliation_counts":dict(C.Counter(r["reconciliation_status"] for r in drafts)),
         "held_special_queries":sum(r["track"]!="disease_mechanism_clinical" for r in drafts),
         "precision_gap_candidates":gaps["summary"]["candidate_gaps"],"full_scope_exact_reuse":scope["summary"],"dataset_feasibility":datasets["summary"],
-        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
+        "research_intelligence":intelligence["summary"],"additional_literal_scope_plan":literal["summary"],"scope_repair_review":repair["summary"],"repair_discovery_collection":repair_collection,"repair_followup":followup["summary"],"special_scope_research":special["summary"],"mechanism_evidence":mechanisms["summary"],"literal_extension_collection":literal_collection,"literal_technology_gap_review":literal_tech["summary"],"literal_question_gap_review":literal_questions["summary"],"abstract_backfill":backfill,"question_gap_review":questions["summary"],"paper_knowledge":knowledge["summary"],"expanded_technology_gap_candidates":expanded_gaps["summary"]["candidate_gaps"],"candidate_review_packets":len(candidates),"candidate_priority":priority,"candidate_priority_next_selection":selection,
         "candidates_with_exact_query_abstracts":sum(x["abstract_available_exact_query_pmids"]>0 for x in candidates),
         "candidate_dataset_roles":sum(len(x["dataset_roles"]) for x in candidates),
         "validated_novelty":0,"validated_mappings":0}

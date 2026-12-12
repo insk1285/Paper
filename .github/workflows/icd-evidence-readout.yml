@@ -1,7 +1,7 @@
 name: ICD uploaded paper evidence and full-scope planning
 on:
   pull_request:
-    paths: ['src/icd_evidence_readout.py','src/icd_scope_repair_review.py','src/icd_mechanism_evidence.py','tests/test_icd_scope_mechanism.py','src/icd_abstract_backfill.py','src/icd_literal_scope_plan.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','tests/test_icd_research_intelligence.py','src/icd_full_scope_reuse.py','src/icd_dataset_feasibility.py','research/icd/public_dataset_registry.json','tests/test_icd_scope_feasibility.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
+    paths: ['src/icd_evidence_readout.py','src/icd_scope_repair_review.py','src/icd_repair_collection.py','tests/test_icd_repair_collection.py','src/icd_mechanism_evidence.py','tests/test_icd_scope_mechanism.py','src/icd_abstract_backfill.py','src/icd_literal_scope_plan.py','src/icd_literal_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','tests/test_icd_research_intelligence.py','src/icd_full_scope_reuse.py','src/icd_dataset_feasibility.py','research/icd/public_dataset_registry.json','tests/test_icd_scope_feasibility.py','src/icd_paper_priority.py','tests/test_icd_evidence_readout.py','.github/workflows/icd-evidence-readout.yml']
   workflow_run:
     workflows: ['ICD destination checkpoint collection']
     types: [completed]
@@ -31,6 +31,7 @@ jobs:
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_broad_scope.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_literal_collection.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_scope_mechanism.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_repair_collection.py'
       - name: Restore trusted collection artifact and exact plans
         run: |
           set -euo pipefail
