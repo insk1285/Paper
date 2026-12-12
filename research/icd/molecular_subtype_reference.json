@@ -650,5 +650,224 @@
       "Group 3": "Group 3",
       "Group 4": "Group 4"
     }
+  },
+  {
+    "id": "t1d_tmz_2024",
+    "codes": [
+      "E10"
+    ],
+    "axis": "cell_spatial",
+    "scope": "Stage 3 type 1 diabetes; systemic immune-response strata in the study cohort",
+    "assay": "PBMC single-cell RNA-seq; 13 immune-cell-specific pseudobulk TMZ scores; k-means",
+    "labels": [
+      "High systemic immune response",
+      "Intermediate systemic immune response",
+      "Low systemic immune response"
+    ],
+    "disease_terms": [
+      "type 1 diabetes",
+      "type 1 diabetes mellitus"
+    ],
+    "source_pmids": [
+      "38539228"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/38539228/"
+    ],
+    "scheme_type": "study_specific_molecular_stratification",
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Control and case distributions overlap. Not equivalent to a stable genetic endotype or diagnostic classifier.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_full_text_and_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Honardoost 2024 Fig. 5",
+    "specimen": "PBMC",
+    "study_size": {
+      "cases": 46,
+      "controls": 31
+    },
+    "study_design": "cross-sectional",
+    "aliases": {}
+  },
+  {
+    "id": "schizophrenia_blood_clusters_2024",
+    "codes": [
+      "F20"
+    ],
+    "axis": "transcriptome",
+    "scope": "Schizophrenia blood expression in five public datasets",
+    "assay": "Discovery k-means on differential genes; ribosome and ubiquitin-proteasome features",
+    "labels": [
+      "Cluster I",
+      "Cluster II"
+    ],
+    "disease_terms": [
+      "schizophrenia"
+    ],
+    "source_pmids": [
+      "39609319"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/39609319/"
+    ],
+    "scheme_type": "study_specific_molecular_stratification",
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Cluster I/II are study-specific, not shared labels. Cross-sectional, potential medication and leukocyte-composition confounding; external case prediction does not independently prove identical subtype assignment.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_full_text_and_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Dor and Hertzberg 2024",
+    "specimen": "blood",
+    "study_size": {
+      "patients": 212,
+      "controls": 186,
+      "datasets": 5,
+      "discovery_cluster_I": 33,
+      "discovery_cluster_II": 73
+    },
+    "study_design": "public dataset secondary analysis"
+  },
+  {
+    "id": "eoe_edp_endotypes_2018",
+    "codes": [
+      "K20"
+    ],
+    "axis": "transcriptome",
+    "scope": "Active eosinophilic esophagitis only; not all esophagitis",
+    "assay": "Esophageal biopsy EoE diagnostic panel and published clustering/prediction classifier",
+    "labels": [
+      "EoEe1",
+      "EoEe2",
+      "EoEe3"
+    ],
+    "disease_terms": [
+      "eosinophilic esophagitis",
+      "eosinophilic oesophagitis"
+    ],
+    "source_pmids": [
+      "29730081",
+      "42059451"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/29730081/",
+      "https://pubmed.ncbi.nlm.nih.gov/42059451/"
+    ],
+    "scheme_type": "study_specific_molecular_stratification",
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Replicated panel endotypes; associations differ by cohort; after treatment expression shifts. K20 is a parent-scope cross-reference, not equivalence.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Shoda 2018; Dellon 2026 replication",
+    "specimen": "esophageal biopsy",
+    "aliases": {
+      "EoEe1": "EoEe1",
+      "EoEe2": "EoEe2",
+      "EoEe3": "EoEe3"
+    }
+  },
+  {
+    "id": "eoe_bulk_clusters_2026",
+    "codes": [
+      "K20"
+    ],
+    "axis": "transcriptome",
+    "scope": "Newly diagnosed eosinophilic esophagitis in topical steroid trial",
+    "assay": "Bulk RNA-seq consensus clustering of 1500 most variable genes",
+    "labels": [
+      "Cluster 1",
+      "Cluster 2"
+    ],
+    "disease_terms": [
+      "eosinophilic esophagitis",
+      "eosinophilic oesophagitis"
+    ],
+    "source_pmids": [
+      "42059451"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42059451/"
+    ],
+    "scheme_type": "study_specific_molecular_stratification",
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Two predominant clusters in this analysis; not equivalent to EDP groups. Post-treatment groups did not persist. Numerical labels remain study-local.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Dellon 2026 bulk RNA-seq",
+    "specimen": "pre/post-treatment esophageal biopsies",
+    "study_design": "secondary trial specimen analysis"
+  },
+  {
+    "id": "ptc_braf_ras_like_2023",
+    "codes": [
+      "C73"
+    ],
+    "axis": "transcriptome",
+    "scope": "Papillary thyroid carcinoma only, not thyroiditis or every thyroid malignancy",
+    "assay": "TCGA RNA-seq expression classification with progression-stratified differential expression and cell deconvolution",
+    "labels": [
+      "BRAF-like",
+      "RAS-like"
+    ],
+    "disease_terms": [
+      "papillary thyroid carcinoma",
+      "papillary thyroid cancer"
+    ],
+    "source_pmids": [
+      "37461149"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37461149/"
+    ],
+    "scheme_type": "study_specific_molecular_stratification",
+    "exclusive": "classifier_specific_with_unclassified",
+    "caution": "Expression classes are not synonymous with individual mutation status. Thyroiditis was a covariate, not the target disease.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "Lim 2023",
+    "specimen": "primary PTC tumor",
+    "study_size": {
+      "patients": 503
+    },
+    "aliases": {
+      "BRAF-like": "BRAF-like",
+      "RAS-like": "RAS-like"
+    }
+  },
+  {
+    "id": "apa_kcnj5_mutational_strata_2020",
+    "codes": [
+      "E26"
+    ],
+    "axis": "somatic",
+    "scope": "Aldosterone-producing adenoma subset of primary aldosteronism",
+    "assay": "Sequencing after CYP11B2 immunohistochemistry with histology and steroid profiling",
+    "labels": [
+      "KCNJ5-mutated APA",
+      "Other mutational groups"
+    ],
+    "disease_terms": [
+      "aldosterone-producing adenoma",
+      "aldosterone producing adenoma"
+    ],
+    "source_pmids": [
+      "32114847"
+    ],
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32114847/"
+    ],
+    "scheme_type": "somatic_variant_stratification",
+    "exclusive": "study_specific_comparator",
+    "caution": "Comparative mutation strata, not a complete taxonomy of hyperaldosteronism or secondary hypertension. Steroid profile did not predict mutation status.",
+    "reviewed_on": "2026-12-12",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "study_version": "De Sousa 2020",
+    "specimen": "adrenal tissue",
+    "study_size": {
+      "patients": 49
+    }
   }
 ]

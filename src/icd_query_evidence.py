@@ -123,7 +123,7 @@ def plan_count(row,original,records,allow_zero=True):
 def audit(done,state):
     pools={"initial":list(done.values()),"mapped":list(state.get("records",{}).values()),
            "literal":list(state.get("literal_records",{}).values()),"repair":list(state.get("repair_records",{}).values()),
-           "atlas":list(state.get("atlas_records",{}).values()),"subtype":list(state.get("subtype_records",{}).values())}
+           "atlas":list(state.get("atlas_records",{}).values()),"subtype":list(state.get("subtype_records",{}).values()),"repair_followup":list(state.get("repair_followup_records",{}).values())}
     rows=[];summaries={}
     for pool,records in pools.items():
         counts=C.Counter()
