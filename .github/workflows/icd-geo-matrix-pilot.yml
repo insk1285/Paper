@@ -1,0 +1,27 @@
+name: ICD public expression matrix pilot
+on:
+  pull_request:
+    paths: ['src/icd_geo_matrix_pilot.py','tests/test_icd_geo_matrix_pilot.py','.github/workflows/icd-geo-matrix-pilot.yml','research/icd/public_dataset_registry.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: icd-geo-matrix-pilot
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_geo_matrix_pilot.py'
+      - name: Inspect four reviewed public GEO matrices
+        run: PYTHONPATH=src python src/icd_geo_matrix_pilot.py --output result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-geo-matrix-pilot
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
