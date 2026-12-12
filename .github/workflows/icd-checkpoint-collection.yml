@@ -1,7 +1,7 @@
 name: ICD destination checkpoint collection
 on:
   pull_request:
-    paths: ['ops/icd_legacy_cutover.json','src/icd_checkpoint_collect.py','src/icd_query_evidence.py','src/icd_precision_gap_live.py','tests/test_icd_query_evidence.py','src/icd_collection_batch.py','tests/test_icd_collection_batch.py','src/icd_paper_corpus.py','src/icd_abstract_backfill.py','src/icd_balanced_query_order.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','src/icd_molecular_subtype.py','src/icd_subtype_research.py','research/icd/molecular_subtype_features.json','tests/test_icd_subtype_research.py','research/icd/molecular_subtype_reference.json','tests/test_icd_molecular_subtype.py','tests/test_icd_research_intelligence.py','src/icd_paper_priority.py','src/icd_staged_expansion.py','src/icd_literal_collection.py','src/icd_repair_collection.py','src/icd_atlas_collection.py','tests/test_icd_atlas_collection.py','tests/test_icd_repair_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_staged_expansion.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
+    paths: ['ops/icd_legacy_cutover.json','src/icd_checkpoint_collect.py','src/icd_query_evidence.py','src/icd_precision_gap_live.py','tests/test_icd_query_evidence.py','src/icd_collection_batch.py','tests/test_icd_collection_batch.py','src/icd_paper_corpus.py','src/icd_abstract_backfill.py','src/icd_balanced_query_order.py','tests/test_icd_broad_scope.py','src/icd_research_intelligence.py','src/icd_paper_structure.py','src/icd_molecular_subtype.py','src/icd_subtype_research.py','src/icd_subtype_collection.py','src/icd_subtype_preflight.py','tests/test_icd_subtype_collection.py','research/icd/molecular_subtype_features.json','tests/test_icd_subtype_research.py','research/icd/molecular_subtype_reference.json','tests/test_icd_molecular_subtype.py','tests/test_icd_research_intelligence.py','src/icd_paper_priority.py','src/icd_staged_expansion.py','src/icd_literal_collection.py','src/icd_repair_collection.py','src/icd_atlas_collection.py','tests/test_icd_atlas_collection.py','tests/test_icd_repair_collection.py','tests/test_icd_literal_collection.py','tests/test_icd_staged_expansion.py','tests/test_icd_checkpoint_resume.py','tests/test_icd_paper_corpus.py','.github/workflows/icd-checkpoint-collection.yml']
   schedule:
     # Three daily off-peak slots; additional UTC weekend slots.
     # Every tranche and request still checks America/New_York.
@@ -44,6 +44,7 @@ jobs:
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_query_evidence.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_molecular_subtype.py'
           PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_subtype_research.py'
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_subtype_collection.py'
       - name: Verify authenticated legacy-source read access (PR only)
         if: github.event_name == 'pull_request'
         run: PYTHONPATH=src python -c 'from icd_checkpoint_collect import reconcile; raise SystemExit(0 if reconcile() else 2)'
@@ -75,6 +76,29 @@ jobs:
           if [ -f result/expansion/checkpoint.json ] && jq -e '.atlas_plan != null' result/expansion/checkpoint.json >/dev/null; then exit 0; fi
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/48963780920" | jq -e '.conclusion=="success" and .head_sha=="0a8fd243ad9f8e95fac39c9f9f8b27384ac945ef"'
           gh run download 48963780920 --name icd-entire-scope-atlas --dir atlas
+      - name: Restore reviewed subtype discovery inventory
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          if [ -f result/expansion/checkpoint.json ] && jq -e '.subtype_plan != null' result/expansion/checkpoint.json >/dev/null; then exit 0; fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48971639667" | jq -e '.conclusion=="success" and .head_sha=="bc6e52959ca18e0b9e837b569371fd7c2e732989"'
+          gh run download 48971639667 --name icd-evidence-readout-48964298298 --dir subtype-review
+      - name: Preflight actual subtype inventory and isolated routing (PR only)
+        if: github.event_name == 'pull_request'
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48971639667" | jq -e '.conclusion=="success" and .head_sha=="bc6e52959ca18e0b9e837b569371fd7c2e732989"'
+          gh run download 48971639667 --name icd-evidence-readout-48964298298 --dir subtype-review
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48964298298" | jq -e '.conclusion=="success" and .head_sha=="7f90b6ac74ef2cc861e4dcd911df9e173d17c3cf"'
+          gh run download 48964298298 --name icd-destination-checkpoint --dir preflight-checkpoint
+          PYTHONPATH=src python src/icd_subtype_preflight.py --review subtype-review --plan plan --checkpoint preflight-checkpoint --output preflight-result
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'pull_request'
+        with:
+          name: icd-subtype-collection-preflight
+          path: preflight-result/
+          if-no-files-found: error
+          retention-days: 90
       - name: Execute up to three sequential checkpoint batches
         run: |
           set -euo pipefail

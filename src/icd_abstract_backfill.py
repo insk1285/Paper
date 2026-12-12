@@ -1,11 +1,12 @@
 """Bounded legacy abstract backfill, sharing the existing serial EFetch budget."""
+import collections as C
 from icd_paper_priority import choose_pending
 from icd_molecular_subtype import complete as subtype_complete
 
 def eligible_backfill(records,holds):
     return {p for p,r in records.items() if r.get("abstract_available") and (not r.get("research_structure") or not subtype_complete(r)) and p not in holds}
 
-def choose_mixed(index,records,unresolved,holds,groups,limit=400,first=()):
+def choose_mixed(index,records,unresolved,holds,groups,limit=400,first=(),discovery_groups=()):
     legacy=eligible_backfill(records,holds)
     new=set(index)-set(records)-set(unresolved)
     first_ids=list(dict.fromkeys(p for p in first if p in new or p in legacy))[:limit]
@@ -21,11 +22,24 @@ def choose_mixed(index,records,unresolved,holds,groups,limit=400,first=()):
     reserve=max(reserve,min(len(old),remaining,max(0,remaining-(len(new)-first_new))))
     selected_old=old[:reserve]
     extra_limit=remaining-len(selected_old)
-    extra=[]
-    selection={}
+    # Dedicate at most 10% of the total PMID tranche to new subtype
+    # discovery samples. Keep existing candidate statistics independent.
+    discovery_ids={p for g in discovery_groups for p in g["pmids"]}
+    eligible_new=new-set(first_ids);selected_discovery=[]
+    queues=[C.deque(p for p in g["pmids"] if p in eligible_new) for g in discovery_groups]
+    cap=min(extra_limit,max(0,limit//10-sum(p in discovery_ids and p in new for p in first_ids)))
+    while len(selected_discovery)<cap:
+        progressed=False
+        for queue in queues:
+            while queue and queue[0] not in eligible_new:queue.popleft()
+            if queue and len(selected_discovery)<cap:
+                p=queue.popleft();eligible_new.remove(p);selected_discovery.append(p);progressed=True
+        if not progressed:break
+    extra_limit-=len(selected_discovery)
+    extra=[];selection={}
     if extra_limit:
-        extra,selection=choose_pending(index,records|{p:{} for p in first_ids if p in new},unresolved,groups,extra_limit)
-    chosen=first_ids+extra+selected_old
+        extra,selection=choose_pending(index,records|{p:{} for p in first_ids+selected_discovery if p in new},unresolved,groups,extra_limit)
+    chosen=first_ids+selected_discovery+extra+selected_old
     if len(chosen)<limit:
         chosen+=old[reserve:reserve+limit-len(chosen)]
     if len(chosen)!=len(set(chosen)) or len(chosen)>limit:
@@ -33,7 +47,8 @@ def choose_mixed(index,records,unresolved,holds,groups,limit=400,first=()):
     return chosen,{"selected_pmids":len(chosen),"selected_new_pmids":sum(p in new for p in chosen),
         "selected_backfill_pmids":sum(p in legacy for p in chosen),
         "selected_exact_candidate_pmids":sum(p in exact for p in chosen),
-        "recovery_first_pmids":len(first_ids),"legacy_backfill_pending_before":len(legacy)}
+        "recovery_first_pmids":len(first_ids),"legacy_backfill_pending_before":len(legacy),
+        "reserved_subtype_discovery_pmids":len(selected_discovery),"selected_subtype_discovery_pmids":sum(p in discovery_ids for p in chosen)}
 
 def apply_record(records,holds,record):
     p=record["pmid"]

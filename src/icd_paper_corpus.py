@@ -132,7 +132,7 @@ def load_state(path,h,index,legacy_h=None):
     s["known_ids"]=sorted(current)
     if s["stop"] in {"complete","complete_or_review_hold"} and (len(s["records"])+len(unresolved)<len(current) or eligible_backfill(s["records"],holds)):s["stop"]="batch_limit"
     return s
-def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
+def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_groups=()):
     prior=json.loads(path.read_text()) if path.exists() else {}
     s=load_state(path,h,index,legacy_h)
     if scheduled and s["stop"] in {"in_flight","source_stop"}:return s,0
@@ -149,7 +149,7 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None):
         s["reviewed_legacy_failed_batch"]=previous
     elif not scheduled and prior.get("stop") in {"source_stop","in_flight"}:
         previous=[x for x in prior.get("in_flight_pmids",[]) if x in set(pending)|eligible_backfill(s["records"],holds)]
-    pending,selection=choose_mixed(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous)
+    pending,selection=choose_mixed(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous,discovery_groups)
     s["last_priority_selection"]=selection
     attempts=0
     for i in range(0,min(len(pending),MAX_IDS),BATCH):
@@ -246,6 +246,11 @@ def main():
     if atlas_summary(atlas,expansion)!=expansion_summary.get("atlas_discovery",atlas_summary(None,{})):
         raise ValueError("atlas discovery summary mismatch")
     append_atlas(index,atlas,expansion)
+    from icd_subtype_collection import restore as restore_subtype,hashes as subtype_hashes,summarize as subtype_summary,append_index as append_subtype,groups as subtype_groups
+    subtype=restore_subtype(expansion,h,subtype_hashes(tasks,rows,literal,repair,atlas))
+    if subtype_summary(subtype,expansion)!=expansion_summary.get('subtype_discovery',subtype_summary(None,{})):
+        raise ValueError('subtype discovery summary mismatch')
+    append_subtype(index,subtype,expansion)
     stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]
@@ -277,7 +282,7 @@ def main():
     if a.live and safe_count and safe_expansion and in_window():
         try:allowed=source_reconcile()
         except (OSError,ValueError,KeyError):allowed=False
-        if allowed:state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups)
+        if allowed:state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups,subtype_groups(subtype,expansion))
         else:state={**state,"stop":"source_reconciliation_required"}
     elif a.live:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
