@@ -1,0 +1,1426 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Eight scoped first-pass reviews using source-specific abstracts, selected sections and public regulator records. No full-text plus supplements, parent completion or validated novelty. All eight move on after documenting overlap or missing specific evidence; no forced new question.",
+  "sources": [
+    {
+      "id": "cd_gimats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31474370/",
+      "date": "2019-08-29",
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Single-cell analysis identifies a cellular module associated with resistance to anti-TNF therapy in Crohn lesions.",
+      "limitation": "Association is not validated treatment-specific prediction, and tissue sites differ."
+    },
+    {
+      "id": "cd_risa_biopsy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30032288/",
+      "date": "2018",
+      "role": "nested_mechanistic_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "106 phase2 biopsy participants; colonic and ileal transcriptomic changes under risankizumab, including IL23/IL17 and tissue turnover, linked with endoscopic response.",
+      "limitation": "Nested and on-treatment changes, not pretreatment prediction or independent validation."
+    },
+    {
+      "id": "cd_sequence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39018531/",
+      "date": "2024",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Anti-TNF inadequate/intolerant CD; 520 full ITT efficacy population. Week48 endoscopic remission 31.8% vs16.2%, adjusted difference 15.6pp (95% CI 8.4-22.9).",
+      "limitation": "Week24 clinical noninferiority and week48 endoscopic superiority distinct; no universal drug ranking."
+    },
+    {
+      "id": "cd_ole",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41344313/",
+      "date": "2025",
+      "role": "extension",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "SEQUENCE open-label risankizumab extension interim report describes continued efficacy.",
+      "limitation": "Same trial, not independent randomized comparison."
+    },
+    {
+      "id": "fsgs_duet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30361325/",
+      "date": "2018-11",
+      "role": "early_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "109 randomized,96 week8 evaluable; dual ET/AT1 blockade proteinuria reduction45% vs19% pooled doses, p=.006.",
+      "limitation": "DUET publication after DUPLEX April2018 start; early biochemical response not eGFR efficacy."
+    },
+    {
+      "id": "fsgs_duplex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37921461/",
+      "date": "2023",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "371 randomized; 36-week partial proteinuria remission42% vs26%, p=.009; 108-week total eGFR slope difference0.3 (95% CI -1.7 to2.4).",
+      "limitation": "Overall eGFR primary nonsignificant. FSGS pattern is heterogeneous; subset and regulatory indications separate."
+    },
+    {
+      "id": "fsgs_fda",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/first-fda-approved-treatment-patients-focal-segmental-glomerulosclerosis-rare-kidney-condition",
+      "date": "2026-04-13",
+      "role": "regulatory",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "FDA approves sparsentan for proteinuria reduction in FSGS without nephrotic syndrome, age >=8; REMS for hepatotoxicity.",
+      "limitation": "Specific US indication and endpoint, not general proof of significant overall eGFR benefit or nephrotic FSGS approval."
+    },
+    {
+      "id": "fsgs_orphan",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=410113",
+      "date": "2026-04-13",
+      "role": "regulatory_record",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Orphan designation 2015-01-05; approved labeled indication and date confirm narrow FSGS population.",
+      "limitation": "Regulatory source, not independent randomized evidence."
+    },
+    {
+      "id": "fsgs_apol1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36920755/",
+      "date": "2023-03-16",
+      "role": "early_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Phase2 inaxaplin studied proteinuric kidney disease with two APOL1 risk variants.",
+      "limitation": "Genotype-specific approach; not all FSGS, publication after AMPLITUDE initiation."
+    },
+    {
+      "id": "fsgs_apol1_update",
+      "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-announces-positive-results-phase-2b-amplified-study",
+      "date": "2026-09-22",
+      "role": "company_topline",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Company reports AMPLIFIED proteinuria signals in modest-proteinuria and T2D-associated AMKD and completion of AMPLITUDE enrollment.",
+      "limitation": "Company announcement only, not peer-reviewed confirmatory trial or regulatory approval."
+    },
+    {
+      "id": "fsgs_boundary",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098654/",
+      "date": "2026",
+      "role": "perspective",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Postapproval perspective proposes phenotype-specific boundary integrating genetics, chronicity and proteinuria response.",
+      "limitation": "Perspective not independent outcome validation. Broad phenotype selection already proposed."
+    },
+    {
+      "id": "t1d_tn10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31180194/",
+      "date": "2019",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "76 relatives with high-risk dysglycemia and autoantibodies randomized; diagnosis HR .41 (95% CI .22-.78); KLRG1+TIGIT+ CD8 enrichment.",
+      "limitation": "Stage2 prevention context; exploratory HLA/autoantibody subgroups not proven predictive interactions."
+    },
+    {
+      "id": "t1d_protect",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2308743",
+      "date": "2023",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "328 newly diagnosed children/adolescents; stimulated C-peptide difference .13 pmol/ml at week78 (95% CI .09-.17), p<.001; key secondary outcomes not significantly different.",
+      "limitation": "ITT hierarchy and stage3 distinct from TN10 prevention."
+    },
+    {
+      "id": "t1d_pp",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42720752/",
+      "date": "2026",
+      "role": "nested_per_protocol",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "275 of328 PROTECT PP; C-peptide difference .14, insulin dose -0.17 U/kg/day, TIR +6.17%; HLA/autoantibody analyses reported.",
+      "limitation": "PP subset excludes participants postrandomization; different estimand, not independent confirmatory ITT comparison."
+    },
+    {
+      "id": "t1d_fda",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3",
+      "date": "2026-06-15",
+      "role": "regulatory",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "June12 accelerated approval to delay endogenous insulin decline in eligible recently diagnosed stage3 ages8-17; confirmatory clinical benefit study ongoing; boxed warning viral reactivation.",
+      "limitation": "US regulatory action based on surrogate. Does not demonstrate all clinical outcomes or non-autoimmune efficacy."
+    },
+    {
+      "id": "ga_oaks_derby",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37865470/",
+      "date": "2023",
+      "role": "primary_trials",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "1258 enrolled across OAKS/DERBY. At24 months monthly/every-other-month lesion growth reductions22/18% and19/16%; no key visual-function endpoint differences. DERBY 12-month primary contrast not significant.",
+      "limitation": "Structural outcome distinct from function; exudative AMD increased; no direct drug ranking."
+    },
+    {
+      "id": "ga_gather2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41407269/",
+      "date": "2025",
+      "role": "followup_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "GATHER2 C5 inhibition 447 randomized per publication, non-center-point GA. Two-year results show continued area-growth reduction; active arms rerandomized at12 months.",
+      "limitation": "Dosing groups at year2 and population differ from OAKS/DERBY. No head-to-head comparison."
+    },
+    {
+      "id": "ga_fovea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40449644/",
+      "date": "2025",
+      "role": "nested_posthoc",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "OAKS/DERBY posthoc assesses visual acuity and quality of life by lesion distance from foveal center.",
+      "limitation": "Same trials; post hoc stratification, not independent confirmation of functional benefit."
+    },
+    {
+      "id": "glaucoma_lopg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21257146/",
+      "date": "2011",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Low-pressure glaucoma n178 randomized; brimonidine less visual-field progression than timolol but adverse-event dropout28.3% vs11.4%.",
+      "limitation": "Differential attrition threatens comparison; no definitive neuroprotection inference."
+    },
+    {
+      "id": "glaucoma_bri",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31188229/",
+      "date": "2019",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Single-center open-angle glaucoma study: 56 included eyes, primary MD slope difference p=.59; differential dropout.",
+      "limitation": "Small, not identical to low-pressure trial."
+    },
+    {
+      "id": "glaucoma_nam",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34792559/",
+      "date": "2021",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Phase2 randomized 42,32 completed. Short-term improving visual-field test locations median15 vs7, p=.005; MD/VFI not significant.",
+      "limitation": "Combined nicotinamide/pyruvate, short followup; not demonstrated sustained neuroprotection."
+    },
+    {
+      "id": "glaucoma_naming",
+      "url": "https://clinicaltrials.gov/study/NCT05405868",
+      "date": "2024",
+      "role": "registry",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Phase3 NAMinG tests longer-term visual-field loss, safety and mitochondrial context.",
+      "limitation": "Protocol, not result. Current registry readback retained separately."
+    },
+    {
+      "id": "glaucoma_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42739057/",
+      "date": "2026",
+      "role": "systematic_review",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "13 reports from8 unique studies; short-term signals and inconsistent field outcomes; evidence insufficient for sustained neuroprotection.",
+      "limitation": "Heterogeneous small studies, no pooling; not recommendation for supplementation."
+    },
+    {
+      "id": "glaucoma_safety",
+      "url": "https://www.aao.org/education/clinical-statement/american-glaucoma-society-american-academy-of-opht",
+      "date": "2025",
+      "role": "professional_safety_statement",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "AGS/AAO cautions against high-dose nicotinamide outside monitored trials due to liver injury risk.",
+      "limitation": "Clinical safety context, not a therapeutic recommendation from this research."
+    },
+    {
+      "id": "graves_cd40",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31512728/",
+      "date": "2019",
+      "role": "early_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Open-label n15 iscalimab: complete CD40 engagement, biochemical response7/15, four responders relapsed, six required rescue ATD.",
+      "limitation": "No comparator; antibody concentration change and durable remission not interchangeable."
+    },
+    {
+      "id": "graves_k170",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35088429/",
+      "date": "2022",
+      "role": "early_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "18 ATD-stable GD patients in K1-70 TSHR blocking antibody phase1; pharmacodynamic thyroid effects.",
+      "limitation": "Safety/PD open-label, not demonstrated durable drug-free remission."
+    },
+    {
+      "id": "graves_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13530974/",
+      "date": "2026",
+      "role": "review",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Reviews CD20, CD40/CD40L, BAFF, FcRn and TSHR strategies; imeroprubart phase2b trials NCT07018323/NCT06727604 identified.",
+      "limitation": "Current review, registry readbacks for these two not performed in batch; results unadjudicated."
+    },
+    {
+      "id": "graves_relapse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42136380/",
+      "date": "2026",
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "TRAb/TSH/age associated with relapse after low-dose ATD withdrawal; prediction AUC .61-.63.",
+      "limitation": "Retrospective, limited discrimination; independent validation needed."
+    },
+    {
+      "id": "graves_tsi",
+      "url": "https://link.springer.com/article/10.1186/s12902-026-02695-z",
+      "date": "2026-10-28",
+      "role": "observational_accepted_article",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "330 retrospective GD patients, TSI vs TRAb monitoring and relapse association; ChiCTR2500100774 reported.",
+      "limitation": "Accepted article; no direct registry readback, no prospective validated rule."
+    },
+    {
+      "id": "mash_maestro",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38324483/",
+      "date": "2024",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "966 primary analysis; resmetirom improves 52-week MASH resolution/no fibrosis worsening and fibrosis-stage improvement/no activity worsening. 100mg rates29.9%/25.9% vs9.7%/14.2%.",
+      "limitation": "Biopsy surrogates, not long-term event proof."
+    },
+    {
+      "id": "mash_f23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42527732/",
+      "date": "2026",
+      "role": "nested_posthoc",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "917 F2-F3 subset of MAESTRO; results consistent with primary population.",
+      "limitation": "Same trial; not independent."
+    },
+    {
+      "id": "mash_qfib",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41895606/",
+      "date": "2026",
+      "role": "nested_mechanistic",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Digital pathology qFibrosis and region-specific collagen features examined; portal/zone2 correlations with fibrosis measures.",
+      "limitation": "Prespecified and post hoc analyses distinct, same trial. Generic spatial fibrosis response question already investigated."
+    },
+    {
+      "id": "mash_essence",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2413258",
+      "date": "2025-04-30",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "1197 randomized overall, ongoing semaglutide phase3; interim histological benefits and weight difference reported.",
+      "limitation": "Interim endpoints, different population/design from resmetirom; no direct ranking or clinical-event proof."
+    },
+    {
+      "id": "hbv_bclear",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36346079/",
+      "date": "2022",
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "457 ITT; fixed-duration ASO bepirovirsen led to sustained HBsAg/HBV DNA loss in9-10% in 24-week regimen groups.",
+      "limitation": "Phase2b, NA background strata, wide uncertainty."
+    },
+    {
+      "id": "hbv_bwell",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42206582/",
+      "date": "2026-05-28",
+      "role": "primary_trials",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Selected noncirrhotic NA-treated adults; functional cure at week72 in127/650 vs0/328 and106/570 vs0/286; severe adverse events and ALT elevations more frequent.",
+      "limitation": "Endpoint 24 weeks after eligible NA cessation; not eradication of viral reservoirs or long-term outcome proof."
+    },
+    {
+      "id": "hbv_letter",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMc2609821",
+      "date": "2026-09-23",
+      "role": "commentary",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Raises durability limitation of 24-week off-NA functional cure and persistence of viral DNA.",
+      "limitation": "Commentary, not new clinical data."
+    },
+    {
+      "id": "hbv_marker_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41810109/",
+      "date": "2026",
+      "role": "systematic_review",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "38 studies PEG-IFN context; baseline and week24 HBsAg change among better functional-cure predictors.",
+      "limitation": "Not bepirovirsen-specific; heterogeneous evidence."
+    },
+    {
+      "id": "hbv_long_na",
+      "url": "https://link.springer.com/article/10.1007/s00535-026-02415-3",
+      "date": "2026",
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_sections",
+      "finding": "Long-term NA derivation843 and validation1781; HBeAg loss or low HBsAg relates to seroclearance, landmark/time-dependent analyses.",
+      "limitation": "Background NA therapy and long-term outcome differ from finite-duration ASO; prediction already studied."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "CD_K50",
+      "code_candidate": "K50",
+      "scope": "Moderate/severe Crohn disease, anti-TNF failure/intolerance and lesion site explicit.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "IL23-related immune activation, epithelial barrier and stromal remodeling."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Ileal/colonic location, behavior, prior treatment; GIMATS cellular module not universal patient subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "GIMATS resistance module and phase2 mucosal RNA study already exist."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2018 and 2019 papers precede September2020 SEQUENCE; public sequence not private rationale."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AbbVie SEQUENCE active-comparator week48 endoscopic superiority; extension not independent."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare UC S1P and EoE epithelial recovery; tissue site and treatment mechanism distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic transcriptomic remission and resistance questions overlap, no distinct new one selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Check baseline predictive interactions and site-specific external validation before new hypothesis."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "cd_gimats",
+        "cd_risa_biopsy",
+        "cd_sequence",
+        "cd_ole"
+      ],
+      "registry_ids": [
+        "NCT04524611"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "FSGS_N06_CONTEXT",
+      "code_candidate": "N06",
+      "scope": "Proteinuric FSGS, a histological pattern. N06 is provisional isolated-proteinuria context only; phenotype and nephritic/nephrotic coding must be verified, not a categorical assignment.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Podocyte injury, maladaptive glomerular hemodynamics and genetic/other causes differ; dual endothelin/AT1 or APOL1 pathway approaches."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Nephrotic/non-nephrotic clinical presentation, primary/genetic/adaptive causes, APOL1 and chronicity axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "DUET and DUPLEX show proteinuria effect; overall long-term eGFR primary null; APOL1 selected trials distinct."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "DUET paper November2018 after DUPLEX start; 2015 orphan designation documented but not sponsor decision."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Travere 2026 FDA indication limited to proteinuria reduction age>=8 without nephrotic syndrome; Vertex APOL1 ongoing confirmatory development; no universal FSGS benefit."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare prior IgAN and ADPKD proteinuria/function discordance; different initiating disease."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Residual decline despite proteinuria response remains broad, phenotype-specific selection already proposed."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "2026 perspective specifically integrates clinical syndrome, genetics and chronicity. Review direct longitudinal studies and code mapping before new question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "fsgs_duet",
+        "fsgs_duplex",
+        "fsgs_fda",
+        "fsgs_orphan",
+        "fsgs_apol1",
+        "fsgs_apol1_update",
+        "fsgs_boundary"
+      ],
+      "registry_ids": [
+        "NCT03493685",
+        "NCT05312879"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "T1D_E10",
+      "code_candidate": "E10",
+      "scope": "Autoimmune type1 diabetes, stage2 and recently diagnosed stage3 children/adolescents kept separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "T-cell mediated beta-cell injury, insulin production loss; CD3 modulation and residual beta-cell reserve."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Stage, age, HLA/autoantibodies, residual C-peptide; not universal predictive subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "TN10 delays progression; PROTECT preserves C-peptide; 2026 PP analyses also assess TIR/insulin and immunogenetic strata."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "TN10 publication May2019 after PROTECT April2019 start; earlier CD3 literature needs separate dated review."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Provention/Sanofi stage3 2026 accelerated approval based on C-peptide with clinical-benefit confirmation pending; viral reactivation warning. Stage2 prevention distinct."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare immune modulation in Graves and tissue-function preservation across diseases; not transfer drugs or biomarkers."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic HLA response and C-peptide/clinical outcome comparisons overlap; no fresh specific question selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review postapproval confirmatory protocol and actual independent cohorts before proposing new interaction."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "t1d_tn10",
+        "t1d_protect",
+        "t1d_pp",
+        "t1d_fda"
+      ],
+      "registry_ids": [
+        "NCT01030861",
+        "NCT03875729"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "GA_H35",
+      "code_candidate": "H35",
+      "scope": "Geographic atrophy secondary to AMD, not all retinal disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Complement-associated retinal/RPE injury and tissue loss; lesion growth and visual function depend on anatomy."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Foveal involvement/distance, lesion area and phenotype, complement genetic context; no assigned molecular response subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "OAKS/DERBY structural effect with functional secondary null; GATHER2 and foveal-distance post hoc already examine distinct contexts."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier complement genetics/phase2 development context not independently dated this pass."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Apellis C3 and C5 aptamer programs have separate populations/outcomes; DERBY12-month primary null and later signals; exudation risk."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare IgAN complement injury but distinct compartments and endpoints."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Location-dependent structure/function discordance already directly addressed by post hoc."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Do not register broad structural-versus-visual prediction question without independent longitudinal protocol and comparator."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ga_oaks_derby",
+        "ga_gather2",
+        "ga_fovea"
+      ],
+      "registry_ids": [
+        "NCT03525613",
+        "NCT03525600",
+        "NCT04435366"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "GLAUCOMA_H40",
+      "code_candidate": "H40",
+      "scope": "Open-angle and low-pressure glaucoma, not angle closure or secondary glaucoma.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "IOP and optic nerve susceptibility; retinal ganglion cell bioenergetics proposed."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Pressure context, structural/field damage, progression and metabolic susceptibility; not established molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Brimonidine trials have discordant endpoints/dropout; NAM/pyruvate short-term phase2; 2026 review finds inadequate long-term evidence."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier IOP-lowering care and metabolic model literature motivate NAMinG, full antecedent chronology pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "NAMinG phase3 already investigates sustained progression and safety; AAO/AGS caution on liver toxicity."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare neural functional reserve in HD/ALS; distinct retinal injury drivers."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic NAD-related neuroprotection and long-term progression already trial question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Do not propose duplicate NAM efficacy or unmonitored use; await actual trial results and exact biomarker protocols."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "glaucoma_lopg",
+        "glaucoma_bri",
+        "glaucoma_nam",
+        "glaucoma_naming",
+        "glaucoma_review",
+        "glaucoma_safety"
+      ],
+      "registry_ids": [
+        "NCT03797469",
+        "NCT05405868"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "GRAVES_E05",
+      "code_candidate": "E05",
+      "scope": "Graves autoimmune hyperthyroidism, separate orbitopathy and other thyrotoxicosis causes.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Stimulating TSHR antibodies; upstream autoreactive B-cell activation and IgG recycling distinct from direct receptor blockade."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Antibody functional/assay state, thyroid hormone, disease duration and orbitopathy; not a fixed molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "CD40 engagement with subset response/relapse, K1-70 PD, 2026 relapse studies compare TRAb and TSI."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Existing antithyroid therapy and immunobiology; prestart CD40 source chronology still open."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Novartis iscalimab n15 uncontrolled; FcRn phase2b programs identified by 2026 review, not directly verified; receptor blockade phase1."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare CSU serum activation and T1D immune modulation; thyroid functional outcomes distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Relapse prediction from antibody levels and treatment-state markers already investigated; no new distinct model selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "2026 TSI/TRAb and relapse models direct overlap; exact new assay/independent validation required."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "graves_cd40",
+        "graves_k170",
+        "graves_review",
+        "graves_relapse",
+        "graves_tsi"
+      ],
+      "registry_ids": [
+        "NCT02713256"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "MASH_K76",
+      "code_candidate": "K76",
+      "scope": "Biopsy-defined MASH with fibrosis, not all liver disease or cirrhosis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Metabolic lipid injury, inflammation and matrix remodeling; liver-directed THRbeta and GLP1-linked metabolic intervention differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Fibrosis stage, metabolic risk, histologic activity and tissue distribution, not fixed response subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "MAESTRO biopsy effects; 2026 F2/F3 and qFibrosis analyses already quantify spatial collagen changes."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical metabolic interventions and phase2 programs require dated prestart appraisal."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Madrigal resmetirom and Novo semaglutide trial endpoints/time/populations distinct; ongoing longer-term outcomes."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare PSC/PBC fibrosis but different initiating injury, and obesity-associated HFpEF metabolic outcomes."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic spatial fibrosis regression and metabolic/structural discordance already actively studied."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Check ongoing clinical outcome studies and individual-level prior analysis before distinct hypothesis."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "mash_maestro",
+        "mash_f23",
+        "mash_qfib",
+        "mash_essence"
+      ],
+      "registry_ids": [
+        "NCT03900429",
+        "NCT04822181"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    },
+    {
+      "id": "HBV_B18",
+      "code_candidate": "B18",
+      "scope": "Chronic HBV infection, selected noncirrhotic NA-treated B-Well population; other hepatitis separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Persistent HBV transcripts and antigen production; suppressing replication, reducing antigen and durable off-therapy control are distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "HBeAg, HBsAg levels, cirrhosis and therapy history; trial eligibility not validated response class."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "B-Clear and B-Well, 2026 durability commentary and independent long-NA observational predictor study."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "B-Clear 2022 publication precedes Dec2022 B-Well initiation; exact antecedent molecular and protocol records still to review."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "GSK ASO two phase3 positive functional-cure outcomes at week72 in selected patients; ALT and safety context; not eradication or permanent cure."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare other chronic infection clinical recovery/marker discordance without conflating pathogen biology."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Long-term durability and residual risk remain, but generic HBsAg predictor already studied."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Check exact B-Well follow-up and competing predictive models before proposing a specific new question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "hbv_bclear",
+        "hbv_bwell",
+        "hbv_letter",
+        "hbv_marker_review",
+        "hbv_long_na"
+      ],
+      "registry_ids": [
+        "NCT04449029",
+        "NCT05630807",
+        "NCT05630820"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped review and remaining evidence gates recorded; advance rather than impose a new question. Reopen on relevant source updates."
+    }
+  ],
+  "other_registry_publication_links": [
+    {
+      "id": "ChiCTR2500100774",
+      "source_id": "graves_tsi",
+      "registry_direct_readback": false
+    }
+  ],
+  "registry_readbacks": [
+    {
+      "nct_id": "NCT04524611",
+      "sha256": "ae4b2d3de86f517d1c3dab56626e6c743de2c5b2d520e8af02d88fdcd1e2cabe",
+      "title": "Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adult Participants With Moderate to Severe Crohn's Disease (CD)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2020-09-30",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "AbbVie",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 527,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Crohn's Disease (CD)"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving Clinical Remission at Week 24",
+          "timeFrame": "Week 24"
+        },
+        {
+          "measure": "Percentage of Participants Achieving Endoscopic Remission",
+          "timeFrame": "Week 48"
+        },
+        {
+          "measure": "Number of Participants Reporting Adverse Events",
+          "timeFrame": "Up to 220 Weeks"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04524611",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03493685",
+      "sha256": "7ad5b18d97c70523fdec038454d0e6ba3e8e686bf6062fe68fce388cdedda91a",
+      "title": "Study of Sparsentan in Patients With Primary Focal Segmental Glomerulosclerosis (FSGS)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-04-17",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Travere Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 371,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Focal Segmental Glomerulosclerosis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Slope of Estimated Glomerular Filtration Rate (eGFR)",
+          "timeFrame": "From Day 1 to Week 108"
+        },
+        {
+          "measure": "Percentage of Participants Achieving FSGS Partial Remission Endpoint (FPRE)",
+          "timeFrame": "Week 36"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03493685",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05312879",
+      "sha256": "4313c1b7c7dbccf29db113c338860d4b7a1b40f37be0b1690f68f13ba4a8e119",
+      "title": "Phase 2/3 Adaptive Study of VX-147 in Adult and Pediatric Participants With APOL1-Mediated Proteinuric Kidney Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2022-03-30",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Vertex Pharmaceuticals Incorporated",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 522,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Proteinuric Kidney Disease"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Part A: Percent Change From Baseline in Urine Protein to Creatinine Ratio (UPCR) at Week 48 (Assessed at the Week 48 Interim Analysis)",
+          "timeFrame": "From Baseline to Week 48"
+        },
+        {
+          "measure": "Part A: Estimated Glomerular Filtration Rate (eGFR) Slope Assessed at Interim Analysis",
+          "timeFrame": "From Baseline Through >= Week 48"
+        },
+        {
+          "measure": "Part A: eGFR Slope Assessed at Final Analysis",
+          "timeFrame": "From Baseline Through Study Completion (At least 2 years of eGFR data assessed at the final analysis)"
+        },
+        {
+          "measure": "Part B: Safety and Tolerability as Assessed by Number of Participants With Adverse events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Day 1 Through Study Completion (Approximately 4 Years After the Last Participant Enrolls)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05312879",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT01030861",
+      "sha256": "6af4b6a4507f227faa2e22ed726b827f62953dc575a0eecc70d27a1a3c250f86",
+      "title": "Teplizumab for Prevention of Type 1 Diabetes In Relatives \"At-Risk\"",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2010-08",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        "class": "NIH"
+      },
+      "enrollment": {
+        "count": 76,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Autoantibody Positive",
+        "Non-diabetic Relatives at Risk for Type 1 Diabetes",
+        "High Risk",
+        "Impaired Glucose Tolerance"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Rate of New Diabetes Per Year",
+          "timeFrame": "During follow-up, median 745 days, range 74 to 2683"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT01030861",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03875729",
+      "sha256": "eb5c61387931d54e6d55d74a6a332bc46a6594cf9d18204aff75b3166a8a28bd",
+      "title": "Recent-Onset Type 1 Diabetes Trial Evaluating Efficacy and Safety of Teplizumab",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-04-05",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Provention Bio, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 328,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Type 1 Diabetes Mellitus"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Change in C-peptide ln(AUC+1) Standardized by Duration of the Mixed Meal Tolerance Test (MMTT)",
+          "timeFrame": "Baseline to Week 78"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03875729",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03525613",
+      "sha256": "bdf6bd5a309931cd3e7c22dbb10bbabdaa33ff42c8306b95e0cade64a3d72d37",
+      "title": "A Study to Compare the Efficacy and Safety of Intravitreal APL-2 Therapy With Sham Injections in Patients With Geographic Atrophy (GA) Secondary to Age-Related Macular Degeneration",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-08-31",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Apellis Pharmaceuticals, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 637,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Least Squares (LS) Mean Change From Baseline in Total Area of GA Lesions in the Study Eye at Month 12",
+          "timeFrame": "Baseline (screening) and Month 12"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03525613",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03525600",
+      "sha256": "5a2610f05df32ee3a63343ff092a67f5fff93f18af1ba2fbdcc984dbaa151094",
+      "title": "Study to Compare the Efficacy and Safety of Intravitreal APL-2 Therapy With Sham Injections in Patients With Geographic Atrophy (GA) Secondary to Age-Related Macular Degeneration",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-08-31",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Apellis Pharmaceuticals, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 621,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Geographic Atrophy"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Least Squares (LS) Mean Change From Baseline in Total Area of GA Lesions in the Study Eye at Month 12",
+          "timeFrame": "Baseline (screening) and Month 12"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03525600",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04435366",
+      "sha256": "d49ac30f7f2e36aa12d5f2cf4ff8d1b976baae45ac43978f1475b9a35eef5a00",
+      "title": "A Phase 3 Safety and Efficacy Study of Intravitreal Administration of Zimura (Complement C5 Inhibitor)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2020-06-22",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "IVERIC bio, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 448,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Geographic Atrophy",
+        "Macular Degeneration"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "The Mean Rate of Growth (Slope) Estimated Based on GA Area Measured by Autofluorescence (FAF) at 3 Time Points: Baseline, Month 6, and Month 12",
+          "timeFrame": "Baseline to month 12"
+        },
+        {
+          "measure": "The Mean Rate of Growth (Slope) Estimated Based on GA Area Measured by FAF at 5 Timepoints: Baseline, Month 6, Month 12, Month 18, and Month 24",
+          "timeFrame": "Baseline to month 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04435366",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03797469",
+      "sha256": "1c8aa724b9591cf090fa7552c18c4ae2bb31b76be5a17f68c989f7e5c5d5fed8",
+      "title": "Nutritional Supplements and Performance During Visual Field Testing (B3 Vitamin)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-04-15",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Columbia University",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 32,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Visual Field Defect, Peripheral",
+        "Glaucoma, Open-Angle"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Change in 24-2 visual field test",
+          "timeFrame": "Up to 20 weeks"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03797469",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05405868",
+      "sha256": "d1f3e5c216fb123ed9a739f163275f1d6026c40e756e4edf4b4aa0c8cde9d34d",
+      "title": "Nicotinamide in Glaucoma (NAMinG): A Randomised, Placebo-controlled, Multi-centre, Phase III Trial",
+      "status": "RECRUITING",
+      "start": {
+        "date": "2024-01-18",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "University College, London",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 496,
+        "type": "ESTIMATED"
+      },
+      "conditions": [
+        "Glaucoma, Open-Angle"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "The difference between the treatment arms in change of Visual Field (VF) mean deviation (MD) at 27 months measured by the Humphrey Visual Field Analyser test",
+          "timeFrame": "Month 27; end of trial treatment"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05405868",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02713256",
+      "sha256": "661bf4da2936ae9cb19c71ebeb77c2a1b9ac2d08a3b984b7f4bdace5e504f18e",
+      "title": "A Study to Evaluate the Safety and Effect of CFZ533 on Patients With Graves' Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2016-04-19",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 15,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Graves' Disease"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Whose Thyroid Stimulating Hormone (TSH) Levels Normalize After 12 Week Treatment",
+          "timeFrame": "12 week (DAY 85)"
+        },
+        {
+          "measure": "Percentage of Participants Whose Total Triiodothyronine (Total T3) Levels Decrease After 12 Week Treatment",
+          "timeFrame": "12 week (DAY 85)"
+        },
+        {
+          "measure": "Percentage of Participants Whose Free Thyroxine (Free T4) Levels Decrease After 12 Week Treatment",
+          "timeFrame": "12 week (DAY 85)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02713256",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03900429",
+      "sha256": "fed84f97702ab912901575e612ae36311b4badcacd9cc001fa8076e3699be97a",
+      "title": "A Phase 3 Study to Evaluate the Efficacy and Safety of MGL-3196 (Resmetirom) in Patients With NASH and Fibrosis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2019-03-28",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Madrigal Pharmaceuticals, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 1759,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "NASH - Nonalcoholic Steatohepatitis"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Week 52 Dual Primary Objectives: To determine the effect of 80 or 100 mg MGL-3196 vs matching placebo on liver biopsy (NASH CRN score) at Week 52 compared with Baseline",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Month 54 Primary Objective: Time to experiencing an adjudicated Composite Clinical Outcome event (Final Primary Endpoint, at 54 months)",
+          "timeFrame": "up to 54 months"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03900429",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04822181",
+      "sha256": "e9606a6f584d46d4a33bf230172e5280386ef4d0b100b8244729e40e875e8b9e",
+      "title": "Research Study on Whether Semaglutide Works in People With Non-alcoholic Steatohepatitis (NASH)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2021-04-01",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 1205,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Non-alcoholic Steatohepatitis"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Resolution of steatohepatitis and no worsening of liver fibrosis (Yes/No)",
+          "timeFrame": "From randomisation (week 0) to week 72"
+        },
+        {
+          "measure": "Part 1: Improvement in liver fibrosis and no worsening of steatohepatitis (Yes/No)",
+          "timeFrame": "From randomisation (week 0) to week 72"
+        },
+        {
+          "measure": "Part 2: Cirrhosis-free survival (Yes/No)",
+          "timeFrame": "From randomisation (week 0) to week 240"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04822181",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04449029",
+      "sha256": "8a9af37a111ec741dcb9db7dbb65d8797eb127c388810484fd1c68a8ce849bfd",
+      "title": "A Study of GSK3228836 in Participants With Chronic Hepatitis B (CHB)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2020-07-27",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "GlaxoSmithKline",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 457,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Hepatitis B"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Achieving Sustained Virologic Response (SVR)",
+          "timeFrame": "Up to Week 48"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04449029",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05630807",
+      "sha256": "970991d0174c320719888fceffe8d0d5b6eda7bac52b73a24820aff3c8a23ed8",
+      "title": "Study of Bepirovirsen in Nucleos(t)Ide Analogue-treated Participants With Chronic Hepatitis B (B-Well 1)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-12-07",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "GlaxoSmithKline",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 981,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Chronic Hepatitis B",
+        "Hepatitis B, Chronic"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Number of participants achieving functional cure (FC) with baseline HBsAg ≤3000 IU/mL",
+          "timeFrame": "Up to 72 weeks"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05630807",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05630820",
+      "sha256": "415141112195e7d5f8643c5d68a73a7aa24dcb6eb6b6bd1e8dacc38091f1f950",
+      "title": "Study of Bepirovirsen in Nucleos(t)Ide Analogue-treated Participants With Chronic Hepatitis B (B-Well 2)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-12-06",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "GlaxoSmithKline",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 857,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Chronic Hepatitis B",
+        "Hepatitis B, Chronic"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Achieving Functional Cure (FC) After Discontinuation of All Chronic Hepatitis B Virus (HBV) Treatment With Baseline Hepatitis B Surface Antigen (HBsAg) Less Than or Equal to (<=) 3000 International Unit Per Milliliter(IU/mL)",
+          "timeFrame": "At 72 weeks"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05630820",
+      "readback_date": "2026-12-13"
+    }
+  ],
+  "registry_population_notes": [
+    {
+      "nct_id": "NCT04524611",
+      "registry_enrollment": 527,
+      "published_full_itt_efficacy_population": 520,
+      "note": "Registry count differs from efficacy population; no invented disposition."
+    },
+    {
+      "nct_id": "NCT03875729",
+      "registry_enrollment": 328,
+      "primary_itt": 328,
+      "per_protocol_2026": 275,
+      "note": "Same trial, different analysis population."
+    },
+    {
+      "nct_id": "NCT04435366",
+      "registry_enrollment": 448,
+      "published_randomized": 447,
+      "note": "Difference not reconciled."
+    },
+    {
+      "nct_id": "NCT03797469",
+      "registry_enrollment": 32,
+      "published_randomized": 42,
+      "completed": 32,
+      "note": "Registry enrollment differs from publication randomization; do not use registry count as randomized population."
+    },
+    {
+      "nct_id": "NCT03900429",
+      "registry_enrollment": 1759,
+      "first_primary_analysis": 966,
+      "f2_f3_nested_subset": 917,
+      "note": "Ongoing study and published analysis sets differ."
+    },
+    {
+      "nct_id": "NCT04822181",
+      "registry_enrollment": 1205,
+      "published_overall_randomized": 1197,
+      "note": "Registry and publication counts differ."
+    },
+    {
+      "nct_id": "NCT05630807",
+      "registry_enrollment": 981,
+      "published_primary_population": 978,
+      "note": "Registry and published denominators retained separately."
+    },
+    {
+      "nct_id": "NCT05630820",
+      "registry_enrollment": 857,
+      "published_primary_population": 856,
+      "note": "Registry and published denominators retained separately."
+    }
+  ]
+}

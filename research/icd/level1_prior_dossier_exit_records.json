@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-12-13",
-  "purpose": "Apply exit rubric to previously reviewed dossiers without new source appraisal. Inherited source claims not independently reverified in Batch14. Preserve conditional/held questions separately.",
+  "purpose": "Apply exit rubric to previously reviewed dossiers, including other worker PR #84, without claiming new source appraisal. Preserve original question IDs and source hashes.",
   "records": [
     {
       "id": "EXIT_HS_L73_2",
@@ -622,6 +622,207 @@
       "validated_novelty": false,
       "research_ready": false,
       "prior_dossier_json_sha256": "492a4326f8b10424fada3d107ed78b4e56352713afb1dee5ad8e54cabb243999"
+    },
+    {
+      "id": "EXIT_PAH_I27",
+      "code_candidate": "I27",
+      "scope": "Group 1 PAH only; heritable BMPR2-associated and other etiologies kept separate, not all pulmonary hypertension.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Distinguish pathway imbalance and established RV injury."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Heritable BMPR2 variants and other etiologies; domain not validated response subtype."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Preclinical remodeling and clinical hemodynamics assessed; human histology unresolved."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2020 preclinical paper precedes STELLAR, PULSAR publication follows start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Distinct PULSAR, STELLAR, ZENITH, HYPERION endpoints and selected backgrounds; vasodilator comparator evidence nonrandomized."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "PAH and endocrine hypertension share remodeling endpoints but not initiating mechanisms or treatments."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible domain-by-distal-resistance relationship remains provisional and hard to test."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct 2026 variant response and resistance studies narrow the question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "PAH_domain_distal_pvr_link"
+      ],
+      "inherited_dossier_id": "PAH_I27",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch15.json",
+      "prior_dossier_json_sha256": "08b83fe81f07f3d6239a244855be614fca1ec4e8f9bc5af56aff0f639904d8db",
+      "source_ids": [
+        "pah_activin_model",
+        "pah_pulsar",
+        "pah_stellar",
+        "pah_stellar_registry",
+        "pah_zenith",
+        "pah_hyperion",
+        "pah_stellar_hemodynamic",
+        "pah_bmpr2_review",
+        "pah_bmpr2_domain",
+        "pah_distal_pvr",
+        "pah_eligibility",
+        "pah_early_ntprobnp"
+      ],
+      "exit_reason": "PR #84 previously merged scope; source claims inherited, not freshly reverified in Batch16. Retain original conditional/held question IDs.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_ADPKD_Q61",
+      "code_candidate": "Q61",
+      "scope": "Genetically/clinically established ADPKD; other cystic kidney diseases not included.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Cyst initiation, expansion and functional loss separated."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "PKD1/2, mutation class and Mayo risk are distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "2026 urine studies and established risk frameworks directly relevant."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Preclinical precedent clear; verify trial start dates and compound history."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "TEMPO imaging and REPRISE function outcomes; tolerability and extension limitations retained."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Like other chronic organ injury, proximal target response does not imply complete function recovery."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Incremental prospective combined biomarker value beyond existing model not established from reviewed evidence."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Search exact combined panel and independent longitudinal cohorts."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "PKD_landmark_tubular_function_increment"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_dossier_id": "ADPKD_Q61",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch15.json",
+      "prior_dossier_json_sha256": "08b83fe81f07f3d6239a244855be614fca1ec4e8f9bc5af56aff0f639904d8db",
+      "source_ids": [
+        "pkd_model_2003",
+        "pkd_model_2004",
+        "pkd_tempo",
+        "pkd_reprise",
+        "pkd_extension",
+        "pkd_risk_consensus",
+        "pkd_uosm_mediation",
+        "pkd_uosm_trajectory",
+        "pkd_urine_tubular",
+        "pkd_meda"
+      ],
+      "exit_reason": "PR #84 previously merged scope; source claims inherited, not freshly reverified in Batch16. Retain original conditional/held question IDs.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_PA_E26",
+      "code_candidate": "E26",
+      "scope": "Primary aldosteronism; unilateral APA and bilateral disease separate; not generic resistant hypertension or secondary hyperaldosteronism.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Ion channel and steroidogenic signaling linked to aldosterone; downstream injury distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Genotype and lateralization are not interchangeable; no patient assignment."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Existing postoperative risk and vascular phenotyping studies identified."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "SPARK publication precedes BaxPA phase 3 start; public evidence chronology only."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Surgery, MR blockade and ASI strategies differ; no BaxPA result on reviewed snapshot."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Vascular remodeling may be shared, but PAH vascular bed and driver differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct question on persistent BP justified without exact existing cohort comparison."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Generic stiffness and persistent BP prediction excluded on direct overlap."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_dossier_id": "PA_E26",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch15.json",
+      "prior_dossier_json_sha256": "08b83fe81f07f3d6239a244855be614fca1ec4e8f9bc5af56aff0f639904d8db",
+      "source_ids": [
+        "pa_genetics",
+        "pa_paso",
+        "pa_genotype_outcomes",
+        "pa_brazil",
+        "pa_persistent_score",
+        "pa_pwv",
+        "pa_carotid",
+        "pa_spark",
+        "pa_spark_conference",
+        "pa_baxpa_registry"
+      ],
+      "exit_reason": "PR #84 previously merged scope; source claims inherited, not freshly reverified in Batch16. Retain original conditional/held question IDs.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
     }
   ]
 }

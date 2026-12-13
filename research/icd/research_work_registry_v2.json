@@ -14,7 +14,8 @@
       "id": "A02",
       "area": "disease",
       "title": "Incremental paper acquisition",
-      "status": "in_progress"
+      "status": "in_progress",
+      "evidence": "Other-linked clinical PMID metadata 201600/201605 acquired. 25029 priority abstracts routed from 261 of previously academic-evidence-missing disease codes; not confirmed disease evidence."
     },
     {
       "id": "A03",
@@ -34,7 +35,7 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "37 scoped exit records (28 fresh Level1, 9 inherited prior dossiers), 10 added infectious/cardiovascular/hematologic disease scopes. Parent completion remains zero."
+      "evidence": "48 scoped exit records (36 fresh Level1,12 inherited); 5 additional previously reviewed scopes await exit rubric, one overlapping D57 scope retained separately. 273 source-ready and 972 additional academic-source routes. Parent completion remains zero."
     },
     {
       "id": "A06",
@@ -99,7 +100,7 @@
       "area": "clinical",
       "title": "Approved, ongoing and negative evidence comparison",
       "status": "in_progress",
-      "evidence": "ESCAPE-NA1 and NEXT negative primary outcomes; CLEAR CRP reduction without MACE benefit; noninferiority antifungal results and nested follow-up endpoints separately appraised."
+      "evidence": "2026 FDA approval scope independently verified for FSGS sparsentan (proteinuria, non-nephrotic) and recent pediatric stage3 T1D teplizumab (accelerated approval, C-peptide). HBV phase3 functional cure not eradication."
     },
     {
       "id": "B09",
@@ -113,7 +114,7 @@
       "area": "clinical",
       "title": "Clinical paper acquisition and appraisal",
       "status": "in_progress",
-      "evidence": "Direct-result abstracts acquired: 37071 of 38935; remaining other-linked metadata acquisition dispatched; full text and source appraisal pending."
+      "evidence": "Other-linked chronology collection 201600 metadata; 248158 role links routed with date bounds (2916 still unresolved), source scope unvalidated. 25029 priority abstracts pending."
     },
     {
       "id": "C01",
@@ -133,14 +134,14 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "18 mechanism-first question leads cumulatively (13 prior +5 Level1); 12 conditional, 6 held. One new dengue observational question conditional on exact prior overlap and independent cohort. Nine move-on decisions, no forced quota."
+      "evidence": "26 mechanism-first question leads across all current main source records (21 mechanism questions and 5 Level1); 16 conditional,10 held, zero validated novelty. 13 Level1 conditional code routes; parallel worker scopes and questions not silently lost."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "37 scoped exit records preserve novelty followup. TECTONIC, 2026 IMerge clonal burden analysis and 2026 AML clonal selection directly constrain prior generic research questions; no validated novelty."
+      "evidence": "48 scoped exit records preserve overlap and uncertainty. Latest FSGS phenotype-selection, GA foveal posthoc, PROTECT PP, Graves relapse studies overlap broad questions."
     },
     {
       "id": "D01",
@@ -179,7 +180,7 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch15/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch16/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
   }
 }

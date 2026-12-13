@@ -1,0 +1,79 @@
+name: ICD other-linked priority abstract acquisition
+on:
+  pull_request:
+    paths:
+      - 'src/icd_other_linked_learning_inventory.py'
+      - 'tests/test_icd_other_linked_learning_inventory.py'
+      - '.github/workflows/icd-other-linked-priority-abstracts.yml'
+      - 'research/icd/evidence/other_linked_learning_inventory_batch16/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_other_linked_learning_inventory.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_level1_learning_routes.py'
+  acquire:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    concurrency:
+      group: icd-clinical-chronology-ncbi
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PIN: research/icd/evidence/other_linked_learning_inventory_batch16
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore exact successful main source artifacts
+        run: |
+          set -euo pipefail
+          verify_restore() {
+            local id="$1" workflow="$2" artifact="$3" dest="$4"
+            [[ "$id" =~ ^[0-9]+$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" | jq -e --arg w "$workflow" '.name==$w and .head_branch=="main" and .conclusion=="success" and .head_repository.full_name==.repository.full_name'
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" | jq -e --arg a "$artifact" '[.artifacts[]|select(.expired==false and .name==$a)]|length==1'
+            gh run download "$id" --repo "$GITHUB_REPOSITORY" --name "$artifact" --dir "$dest"
+          }
+          verify_restore 49113569550 'ICD clinical publication chronology and source review' 'icd-clinical-chronology-other_linked-49088886949-49113569550' chrono
+          verify_restore 49088083553 'ICD clinical mechanism and competitive landscape' 'icd-clinical-mechanism-landscape-49087122468' landscape
+          verify_restore 49115214479 'ICD acquired paper digest' 'icd-paper-digest-49110662377' digest
+      - name: Rebuild full inventory and confirm priority identity
+        run: |
+          set -euo pipefail
+          PYTHONPATH=src python src/icd_other_linked_learning_inventory.py inventory --chronology chrono --landscape landscape --digest digest --learning-routes research/icd/evidence/level1_learning_batch15/disease_learning_routes.jsonl --output inventory
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          def read(p): return json.loads(Path(p).read_text(encoding="utf-8"))
+          pin=Path("research/icd/evidence/other_linked_learning_inventory_batch16")
+          actual=read("inventory/priority_abstract_ids.json")
+          assert actual==read(pin/"priority_abstract_ids.json"), "priority identity mismatch"
+          a,b=read("inventory/summary.json"),read(pin/"summary.json")
+          for k in ("requested","metadata_returned","links","paper_routes","link_scope_routes","publication_timing_counts","priority_abstract_pmids","missing_codes_with_priority_abstract_candidate"):
+              assert a[k]==b[k], k
+          for k,h in b["source_hashes"].items():
+              if k!="learning_routes":
+                  assert a["source_hashes"][k]==h, k
+          print("Verified priority PMID identities:",len(actual))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-other-linked-learning-inventory-${{ github.run_id }}
+          path: inventory/
+          retention-days: 90
+          if-no-files-found: error
+      - name: Collect all scope-priority abstracts
+        run: PYTHONPATH=src python src/icd_other_linked_learning_inventory.py acquire --inventory inventory --output abstracts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-other-linked-priority-abstracts-${{ github.run_id }}
+          path: abstracts/
+          retention-days: 90
+          if-no-files-found: warn
