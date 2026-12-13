@@ -1,0 +1,42 @@
+[
+  {
+    "nct_id": "NCT04578834",
+    "endpoint": "annual eGFR slope, final primary",
+    "active": -3.1,
+    "placebo": -6.12,
+    "difference": 3.02,
+    "unit": "mL/min/1.73m2/year",
+    "source_id": "iga_factorb3",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "nct_id": "NCT05248646",
+    "endpoint": "annual eGFR slope, key secondary",
+    "active": 0.3,
+    "placebo": -4.2,
+    "difference": 4.5,
+    "unit": "mL/min/1.73m2/year",
+    "source_id": "iga_april3",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "nct_id": "NCT04620733",
+    "endpoint": "biochemical response month12",
+    "active": 61.7,
+    "placebo": 20.0,
+    "difference": 41.7,
+    "unit": "percentage points",
+    "source_id": "pbc_response",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "nct_id": "NCT04526665",
+    "endpoint": "biochemical response week52",
+    "active": 51,
+    "placebo": 4,
+    "difference": 47,
+    "unit": "percentage points",
+    "source_id": "pbc_elative",
+    "cross_trial_ranking_valid": false
+  }
+]

@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Discovery from mechanism and unmet questions, separate from the 101 legacy candidates; no fixed quota or public-data veto.",
+  "source_appraisal_note": "Abstract or explicitly selected article sections; not full paper plus supplement appraisal. All research questions remain hypotheses. The retracted source and notice are provenance only.",
+  "sources": [
+    {
+      "id": "hs_tls",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39662091/",
+      "year": 2024,
+      "level": "abstract",
+      "finding": "Human lesion multiomics and TLS-on-chip: fibroblast TNF-CXCL13/CCL19 feedback and local antibody-producing cells; early TNF blockade suppresses aggregation in model.",
+      "limitation": "External scientific precedent before HB0043 start, not proof of its private development decision."
+    },
+    {
+      "id": "hs_hb0043",
+      "url": "https://www.nature.com/articles/s41392-026-02886-z",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "finding": "11 HS and 8 controls in scRNA, spatial analysis of 11 HS lesions; IL17A/IL36gamma perturbation, inflammatory fibroblast/neutrophil and epithelial hub; 15 pooled open-label dose escalation patients, week16 mean AN decrease 82.13%, HiSCR50 100%, HiSCR75 80%; ultrasound measured through week24.",
+      "limitation": "Small uncontrolled, safety primary, efficacy secondary. Spatial and perturbation results not proof of durable remission or comparative benefit; publication after study start."
+    },
+    {
+      "id": "hs_early",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41722764/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Spatial 156 ROIs, early B/T17 activation and neutrophil infiltration prior to late structural phenotype inferred from stage comparison; early CXCL13 source mainly T cells.",
+      "limitation": "Cross-sectional stage inference, not within-person temporal tracking; ROIs are not independent patients."
+    },
+    {
+      "id": "hs_niches",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42914005/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Migratory S100-positive keratinocytes, COL6A5-positive papillary and APOD-positive immune-associated fibroblast niches.",
+      "limitation": "Predicted ligand-receptor communication not direct causal proof; no treatment trajectory reported in abstract."
+    },
+    {
+      "id": "hs_tunnel",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13660994/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "finding": "Tunnel vs overlying epidermis shows 576 DEGs, IL17A and retinoic acid-associated expression, epithelial identity.",
+      "limitation": "Within-tissue comparison; not longitudinal treatment response or recurrence."
+    },
+    {
+      "id": "hs_korean",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41587127/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Korean managed-access cohort 25, paired lesion RNA-seq 3; treatment-associated epidermal/keratinocyte pathway changes.",
+      "limitation": "Uncontrolled small tissue subset; does not establish differential treatment prediction."
+    },
+    {
+      "id": "hs_extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39611771/",
+      "year": 2024,
+      "level": "abstract",
+      "finding": "Randomized withdrawal in week52 HiSCR responders: loss-of-response primary endpoint not met at week104; HiSCR maintained in many at defined loss of response.",
+      "limitation": "Selected core responders, endpoint definition matters, not proof of universal lack of efficacy."
+    },
+    {
+      "id": "hs_remission",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42823605/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "540-patient cohort; 19 sustained remitters off adalimumab, 6 relapses; clinical predictors include low baseline tunnel burden.",
+      "limitation": "Observational and selected remission subgroup; molecular incremental value not established."
+    },
+    {
+      "id": "hs_us",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42960977/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Ultrasound grade and railway sign associated with response failure.",
+      "limitation": "Existing imaging prognostic comparator; not an independent molecular validation."
+    },
+    {
+      "id": "hs_nma",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40062409/",
+      "year": 2025,
+      "level": "abstract",
+      "finding": "Indirect network comparison across PIONEER, SUNSHINE/SUNRISE and BE HEARD; no direct phase3 comparison.",
+      "limitation": "Do not rank agents by cross-trial numbers or indirect estimate alone."
+    },
+    {
+      "id": "iga_glom",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28814945/",
+      "year": 2017,
+      "level": "abstract",
+      "finding": "Laser-microdissected glomerular LC-MS/MS found complement abundance associated with subsequent progression.",
+      "limitation": "Observational, complement abundance is not a specific alternative-pathway activity measure or treatment interaction."
+    },
+    {
+      "id": "iga_april",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26986150/",
+      "year": 2016,
+      "level": "abstract",
+      "finding": "166 IgAN vs 77 controls, B-cell expression subset and in vitro functional studies link APRIL to Gd-IgA1.",
+      "limitation": "Preclinical/human observational precedent; does not prove internal Otsuka decision or predict individual clinical response."
+    },
+    {
+      "id": "iga_factorb2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37914086/",
+      "year": 2023,
+      "level": "abstract",
+      "finding": "Phase2 iptacopan decreases plasma Bb, urinary C5b-9 and proteinuria; phase3 already ongoing when published.",
+      "limitation": "Post-phase3-start publication, not pre-start public rationale; pharmacodynamics not baseline predictor."
+    },
+    {
+      "id": "iga_factorb3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41910396/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "APPLAUSE final analysis n477, annual eGFR slope -3.10 vs -6.12; difference 3.02 (95% CI 2.02 to 4.01); serious infections 6.7% vs 2.1%.",
+      "limitation": "Different enrollment total in registry; analysis population, not entire record. Do not compare efficacy directly with other trials."
+    },
+    {
+      "id": "iga_april3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "VISIONARY final n510, annual 24-month eGFR slope 0.3 vs -4.2; difference 4.5 (95% CI 3.6 to 5.4); prespecified key secondary outcome.",
+      "limitation": "Registry total 530; publication analysis 510, verify disposition. No head-to-head comparison with factor B inhibition."
+    },
+    {
+      "id": "iga_east_asia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144300/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "APPLAUSE exploratory East Asian subgroup n182, eGFR slope difference 2.88 (95% CI 1.30 to 4.46).",
+      "limitation": "Nested original RCT subgroup, not an independent Asian validation or proof of ancestry interaction."
+    },
+    {
+      "id": "iga_urine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37020564/",
+      "year": 2023,
+      "level": "abstract",
+      "finding": "Urine proteome 50 IgAN, 50 MN, 68 healthy; ELISA in 45 IgAN; complement proteins correlate with eGFR and histologic injury.",
+      "limitation": "Proteinuria and renal injury can influence urinary abundance; association not treatment-specific mechanism."
+    },
+    {
+      "id": "iga_longitudinal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40008348/",
+      "year": 2025,
+      "level": "abstract",
+      "finding": "65 IgAN and 31 IgAVN, median 10.8y follow-up; urinary C4c associated with fibrosis and eGFR trajectory; PTX3/MBL with active pathology.",
+      "limitation": "Mixed disease cohort; chronicity marker already proposed; no randomized predictive interaction."
+    },
+    {
+      "id": "iga_fibrosis",
+      "url": "https://link.springer.com/article/10.1186/s12882-026-05464-1",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "GEO reanalysis and mouse model explore macrophage-myofibroblast transition in early IgAN fibrosis.",
+      "limitation": "Reused cross-sectional data and mouse validation; trajectory inference not human lineage tracing."
+    },
+    {
+      "id": "iga_framework",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13587349/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "finding": "Review proposes upstream IgA, immune complex, renal complement/injury and outcome layers for therapy-oriented monitoring.",
+      "limitation": "Conceptual framework already published; not evidence that marker-based treatment selection is validated."
+    },
+    {
+      "id": "iga_baff",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42587279/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Seven randomized BAFF/APRIL studies n1590, no head-to-head comparison.",
+      "limitation": "Indirect network synthesis cannot replace randomized treatment interaction."
+    },
+    {
+      "id": "pbc_sel_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28818518/",
+      "year": 2017,
+      "level": "abstract",
+      "finding": "Earlier randomized selective PPARdelta proof-of-concept in inadequate UDCA responders.",
+      "limitation": "Pre-start context for RESPONSE; early dose and safety context must be appraised before clinical extrapolation."
+    },
+    {
+      "id": "pbc_enhance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37386786/",
+      "year": 2023,
+      "level": "abstract",
+      "finding": "ENHANCE stopped early following safety concern from separate NASH study; blinded endpoint time changed to month3; publication reports biochemical and itch improvement.",
+      "limitation": "Trial chronology and current registry COMPLETED label differ in meaning; post-RESPONSE-start publication, not pre-start published evidence."
+    },
+    {
+      "id": "pbc_response",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2312100",
+      "year": 2024,
+      "level": "selected_main_text_sections",
+      "finding": "193 randomized and treated; biochemical response 61.7% vs20%; itch NRS change -3.2 vs -1.7 among baseline moderate/severe; no meaningful liver stiffness/ELF changes by month12.",
+      "limitation": "Surrogate biochemistry not long-term histology or clinical outcome. Study funded by CymaBay; current registry sponsor Gilead; no ownership inference beyond source."
+    },
+    {
+      "id": "pbc_elative",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37962077/",
+      "year": 2023,
+      "level": "abstract",
+      "finding": "161 randomized, elafibranor biochemical response 51% vs4%; itch difference -0.78 (95% CI -1.99 to 0.42).",
+      "limitation": "Nonsignificant itch endpoint is not equivalence or direct evidence of drug difference vs seladelpar; timing and populations differ."
+    },
+    {
+      "id": "pbc_il31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38117036/",
+      "year": 2023,
+      "level": "abstract",
+      "finding": "ENHANCE 161 samples across placebo and doses, 55 healthy; IL31 change correlates with bile acids and itch improvement.",
+      "limitation": "Secondary analysis of shared trial, correlation not proof of mediation; online Dec2023."
+    },
+    {
+      "id": "pbc_metabolome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42798953/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "ENHANCE 160 fasting paired samples and 1474 metabolites; acylcarnitines/FA oxidation changes, targeted assay and model expression support.",
+      "limitation": "Same ENHANCE cohort as prior analyses, not independent replication. Generic seladelpar metabolomics is already done."
+    },
+    {
+      "id": "pbc_glisten",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41173016/",
+      "year": 2025,
+      "level": "abstract",
+      "finding": "GLISTEN n238; ileal bile acid transporter inhibition, 24-week itch difference -0.72 (95% CI -1.15 to -0.28); GI adverse events more frequent.",
+      "limitation": "Itch treatment endpoint not proof of fibrosis benefit, no cross-study drug ranking."
+    },
+    {
+      "id": "pbc_glisten_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43012812/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Three RCTs n407, pooled itch mean difference -0.71; modest mean benefit and discontinuation/tolerability concerns.",
+      "limitation": "Secondary synthesis includes GLISTEN; distinguish average between-group effect from individual clinically meaningful change."
+    },
+    {
+      "id": "pbc_th1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39375367/",
+      "year": 2024,
+      "level": "abstract",
+      "finding": "Human liver scRNA identifies resident Th1-like JAK-STAT program; mouse perturbation reduces inflammation.",
+      "limitation": "Human association and mouse perturbation, not proven human clinical benefit."
+    },
+    {
+      "id": "pbc_ferroptosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42351634/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Public human scRNA, tissue staining and mouse models investigate macrophage calpain/ACSL4 ferroptosis.",
+      "limitation": "Reused human data and model intervention; not independently replicated human outcome."
+    },
+    {
+      "id": "pbc_genetic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126915/",
+      "year": 2026,
+      "level": "abstract",
+      "finding": "Cross-tissue MR and transcriptional analyses prioritize CD27+ unswitched memory B cells and 11-gene signature.",
+      "limitation": "Inference and potential source reuse; no proof of causal therapy or longitudinal patient response."
+    },
+    {
+      "id": "pbc_retracted",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39800023/",
+      "year": 2025,
+      "level": "retracted_excluded",
+      "finding": "PubMed explicitly marks SHISA5 PBC study retracted; linked notice PMID42629206.",
+      "limitation": "Exclude from support, retain only as provenance/negative quality flag."
+    },
+    {
+      "id": "pbc_retraction_notice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42629206/",
+      "year": 2026,
+      "level": "retraction_notice",
+      "finding": "Retraction notice linked by PubMed to PMID39800023.",
+      "limitation": "Do not infer specific reasons without reviewing notice."
+    },
+    {
+      "id": "biliary_atlas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/41963321/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "finding": "Mouse DDC cholestasis spatial/multimodal atlas: cDC2B-gammadelta T17 interaction with experimental perturbation; human liver reference dataset GSE280852.",
+      "limitation": "Mouse injury model distinct from autoimmune PBC and PSC. Human GSE is pseudonormal liver only."
+    },
+    {
+      "id": "biliary_geo",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE280852",
+      "year": 2026,
+      "level": "repository_metadata",
+      "finding": "Six pseudonormal human liver samples, all control titles.",
+      "limitation": "Not a PBC/PSC outcome cohort; no patient treatment data; reference expression only."
+    },
+    {
+      "id": "pbc_guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42914292/",
+      "year": 2026,
+      "level": "guideline_abstract",
+      "finding": "Separates disease progression/risk assessment, PPAR treatment and symptom management, including pruritus.",
+      "limitation": "Clinical context; not primary mechanistic evidence."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "HS_L73_2",
+      "code_candidate": "L73",
+      "scope": "Hidradenitis suppurativa (L73.2), not all follicular disorders.",
+      "pathogenesis": "Follicular epithelial dysfunction and inflammatory recruitment are associated with lesion initiation; in advanced disease epithelialized tunnels, fibroblast niches and local lymphoid organization sustain inflammation and remodeling. Stage observations are not proven within-patient sequence.",
+      "molecular_axes": [
+        "early inflammatory nodule versus established epithelialized tunnel (lesion-stage axis)",
+        "IL17/IL36-responsive epithelial-neutrophil-fibroblast circuit",
+        "TNF-linked stromal/TLS circuit and B-cell activation",
+        "inflammatory activity versus scar/structural tunnel burden"
+      ],
+      "historical_environment": "Prior TNF and IL17 biologic development and surgery for established structure; 2024 human TLS functional study is documented external pre-start precedent. 2026 HB0043 article describes integrated mechanistic rationale retrospectively, not dated pre-start publication.",
+      "trials": [
+        {
+          "nct_id": "NCT06895499",
+          "asset": "HB0043",
+          "target": "IL17A and IL36R",
+          "source_ids": [
+            "hs_hb0043"
+          ],
+          "evidence_type": "nonrandomized proof of concept, safety primary",
+          "published_analysis_n": 15,
+          "registry_start": {
+            "date": "2025-03-19",
+            "type": "ACTUAL"
+          },
+          "registry_status": "RECRUITING",
+          "registered_enrollment": {
+            "count": 15,
+            "type": "ESTIMATED"
+          },
+          "lead_sponsor_readback": {
+            "name": "Shanghai Huaota Biopharmaceutical Co., Ltd.",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": false,
+          "registry_readback_sha256": "3a195de2cbee84481a7fe4cbc91bd417675dc7edbce0fd5313b68d599cf5f72e",
+          "registered_minus_published_analysis_n": 0
+        }
+      ],
+      "counterevidence": "Secukinumab withdrawal extension failed its specified loss-of-response endpoint; imaging and clinical predictors of sustained remission already studied. Do not infer persistent tunnel implies active inflammation; Doppler and structural dimensions differ.",
+      "source_ids": [
+        "hs_tls",
+        "hs_hb0043",
+        "hs_early",
+        "hs_niches",
+        "hs_tunnel",
+        "hs_korean",
+        "hs_extension",
+        "hs_remission",
+        "hs_us",
+        "hs_nma"
+      ],
+      "icd_parent_label": "Other follicular disorders",
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "IGAN_N02_CONTEXT",
+      "code_candidate": "N02",
+      "scope": "Biopsy-confirmed primary IgA nephropathy; N02 is provisional parent context, coding may depend on manifestation; not all recurrent hematuria or IgAVN.",
+      "pathogenesis": "Gd-IgA1 production, autoantibody and immune complexes, mesangial deposition, complement activation and renal inflammation are separable processes. Later injury and fibrosis contribute to renal decline; neither serum nor urinary abundance alone identifies causal tissue activity.",
+      "molecular_axes": [
+        "upstream APRIL/BAFF and pathogenic IgA immune complex generation",
+        "downstream alternative/lectin complement activation and glomerular inflammation",
+        "tubulointerstitial injury and fibrosis/chronicity"
+      ],
+      "historical_environment": "2016 APRIL human and functional study, 2017 glomerular proteomics preceded phase3 trials. Phase2 iptacopan publication 2023 followed APPLAUSE start; cannot label pre-start published rationale. Individual treatment selection is a different question from average treatment effect.",
+      "trials": [
+        {
+          "nct_id": "NCT04578834",
+          "asset": "iptacopan",
+          "target": "CFB",
+          "source_ids": [
+            "iga_factorb3"
+          ],
+          "evidence_type": "randomized 24-month final primary eGFR slope",
+          "published_analysis_n": 477,
+          "registry_start": {
+            "date": "2021-01-25",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 517,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Novartis Pharmaceuticals",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "c35572cba117719f42ee64755f1039fe9b656add31f330c589775d61805d6770",
+          "registered_minus_published_analysis_n": 40
+        },
+        {
+          "nct_id": "NCT05248646",
+          "asset": "sibeprenlimab",
+          "target": "TNFSF13/APRIL",
+          "source_ids": [
+            "iga_april3"
+          ],
+          "evidence_type": "randomized final 24-month key secondary eGFR slope",
+          "published_analysis_n": 510,
+          "registry_start": {
+            "date": "2022-03-15",
+            "type": "ACTUAL"
+          },
+          "registry_status": "ACTIVE_NOT_RECRUITING",
+          "registered_enrollment": {
+            "count": 530,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": false,
+          "registry_readback_sha256": "bb4d9652b9baceed8b27d6778912a7394d6d97a30a5c411628eab155d1c33bea",
+          "registered_minus_published_analysis_n": 20
+        }
+      ],
+      "counterevidence": "2026 therapy-oriented biomarker framework already proposes pathway-matched monitoring; urinary complement/chronicity markers were studied longitudinally. Neither pathway marker nor cross-trial average response establishes comparative benefit or predictive interaction.",
+      "source_ids": [
+        "iga_glom",
+        "iga_april",
+        "iga_factorb2",
+        "iga_factorb3",
+        "iga_april3",
+        "iga_east_asia",
+        "iga_urine",
+        "iga_longitudinal",
+        "iga_fibrosis",
+        "iga_framework",
+        "iga_baff"
+      ],
+      "icd_parent_label": "Recurrent and persistent haematuria",
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "PBC_K74_3",
+      "code_candidate": "K74",
+      "scope": "Primary biliary cholangitis (K74.3), not generic cirrhosis, PSC or drug-induced cholestasis.",
+      "pathogenesis": "Autoimmune small bile duct injury, cholestasis, metabolic bile acid regulation and tissue inflammation/fibrosis are related but not interchangeable. Pruritus is a distinct symptom axis.",
+      "molecular_axes": [
+        "PPARdelta versus PPARalpha/delta mediated metabolic programs",
+        "bile acid and IL31-associated pruritus",
+        "liver resident Th1/JAK-STAT and macrophage lipid peroxidation",
+        "biochemical response versus structural progression and patient-reported symptoms"
+      ],
+      "historical_environment": "2017 seladelpar phase2 preceded RESPONSE 2021 start. Prior ENHANCE early stop and later publications provide context but are not pre-start published proof; 2024 trial reports CymaBay funding, current registry reports Gilead. Elafibranor active follow-up status does not negate published results.",
+      "trials": [
+        {
+          "nct_id": "NCT04620733",
+          "asset": "seladelpar",
+          "target": "PPARD",
+          "source_ids": [
+            "pbc_response"
+          ],
+          "evidence_type": "randomized biochemical response and separate pruritus outcome",
+          "published_analysis_n": 193,
+          "registry_start": {
+            "date": "2021-04-21",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 193,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Gilead Sciences",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "73d9e26a7aaf18a5506c19fccec58009e84cb96dab302434e7457ba1eaf42722",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT04526665",
+          "asset": "elafibranor",
+          "target": "PPARA/PPARD",
+          "source_ids": [
+            "pbc_elative"
+          ],
+          "evidence_type": "randomized biochemical response, nonsignificant itch contrast",
+          "published_analysis_n": 161,
+          "registry_start": {
+            "date": "2020-09-24",
+            "type": "ACTUAL"
+          },
+          "registry_status": "ACTIVE_NOT_RECRUITING",
+          "registered_enrollment": {
+            "count": 161,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Ipsen",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "d4dc034f11e6a5344e4ac79b3675d1fc3baed73bae26d20055c85a62f943b06a",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT03602560",
+          "asset": "seladelpar",
+          "target": "PPARD",
+          "source_ids": [
+            "pbc_enhance",
+            "pbc_il31",
+            "pbc_metabolome"
+          ],
+          "evidence_type": "same underlying trial and secondary biospecimen analyses; not independent replication",
+          "published_analysis_n": null,
+          "registry_start": {
+            "date": "2018-10-01",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 265,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Gilead Sciences",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "fae02f727fabcefa177dd679ceee3283b756b597f220d4a543f3034fa395f626"
+        }
+      ],
+      "counterevidence": "2026 paired metabolomics and prior IL31/bile acid analysis already address metabolic and symptomatic response. Liver stiffness and ELF did not meaningfully change over 12 months in RESPONSE. SHISA5 source is retracted and excluded.",
+      "source_ids": [
+        "pbc_sel_phase2",
+        "pbc_enhance",
+        "pbc_response",
+        "pbc_elative",
+        "pbc_il31",
+        "pbc_metabolome",
+        "pbc_glisten",
+        "pbc_glisten_meta",
+        "pbc_th1",
+        "pbc_ferroptosis",
+        "pbc_genetic",
+        "pbc_guideline"
+      ],
+      "icd_parent_label": "Fibrosis and cirrhosis of liver",
+      "icd_scope_mapping_validated": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "HS_structural_inflammatory_discordance",
+      "code_candidates": [
+        "L73"
+      ],
+      "scope": "Clinically characterized HS tunnels, early and advanced lesions separate",
+      "phenomenon": "Clinical inflammatory response can diverge from sonographic structural persistence; model tissue organization separately from inflammation.",
+      "existing_overlap": "HB0043 already measures ultrasound regression and multiomics, early stage spatial work and 2026 imaging/remission predictors exist. Generic IL17/IL36 discovery, tunnel imaging and recurrence prediction are not new.",
+      "question": "Within initially matched tunnel burden and treatment class, does a prespecified fibroblast/epithelial matrix remodeling state add independent prediction of structural persistence after early inflammatory control, beyond ultrasound and clinical predictors?",
+      "design": "Prospective lesion-level imaging at baseline, 12–16 weeks and 24–52 weeks; hierarchical patient/lesion model, standardized inflammatory and structural ultrasound outcomes, fixed tissue or minimally invasive molecular score, independent center. Biopsy only when clinically justified; use randomized comparison for treatment-specific interactions.",
+      "primary_endpoint": "Persistent or recurrent sonographically defined epithelialized tunnel at week52 among prespecified landmark population; account for excision and dropout; distinguish active Doppler signal.",
+      "falsifier": "No incremental value beyond baseline tunnel burden, railway sign, Doppler, BMI and clinical response, or no independent replication.",
+      "decision": "conditional_source_and_protocol_review",
+      "evidence_ids": [
+        "hs_hb0043",
+        "hs_early",
+        "hs_niches",
+        "hs_tunnel",
+        "hs_remission",
+        "hs_us",
+        "hs_extension"
+      ],
+      "next_evidence": "Review individual longitudinal response evidence and competing protocols; choose locked markers before evaluating new cohort.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "IGAN_pathway_specific_interaction",
+      "code_candidates": [
+        "N02"
+      ],
+      "scope": "Biopsy-confirmed primary IgAN with comparable clinical eligibility",
+      "phenomenon": "Upstream IgA and downstream complement therapies act at different points in the disease model; both improve outcomes in separate RCTs.",
+      "existing_overlap": "Pathway-matched biomarker monitoring is already proposed, urinary CFB/C4c and Gd-IgA1 are already studied; direct comparative predictive evidence not established by reviewed sources.",
+      "question": "Does a prespecified baseline upstream-to-downstream activity pattern modify randomized treatment benefit within each trial, after accounting for chronicity, rather than simply predict baseline risk?",
+      "design": "Analyze consented individual trial biospecimens with prespecified treatment-by-marker interaction and uncertainty; validate independently; match assay and endpoints before any cross-trial synthesis. Head-to-head selection requires comparative randomization.",
+      "primary_endpoint": "Interaction on harmonized 24-month eGFR slope; distinguish APPLAUSE final primary and VISIONARY key secondary.",
+      "falsifier": "No reproducible interaction, marker only prognostic, or no harmonized eligible independent study.",
+      "decision": "hold_for_individual_trial_biomarkers_and_overlap",
+      "evidence_ids": [
+        "iga_april",
+        "iga_glom",
+        "iga_factorb3",
+        "iga_april3",
+        "iga_framework",
+        "iga_urine",
+        "iga_longitudinal"
+      ],
+      "next_evidence": "Seek trial biospecimen protocols and already published subgroup interaction analyses. Do not substitute observational prediction or treatment allocation for interaction.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "IGAN_residual_chronicity",
+      "code_candidates": [
+        "N02"
+      ],
+      "scope": "Primary IgAN with proteinuria reduction during standardized treatment; not IgAVN or all CKD",
+      "phenomenon": "Short-term proteinuria response and long-term eGFR trajectory need not be identical; chronic remodeling may persist.",
+      "existing_overlap": "Existing urinary complement C4c/chronicity longitudinal study and 2026 macrophage/fibrosis work already cover general fibrosis biomarkers.",
+      "question": "Among patients meeting a prespecified early proteinuria-response landmark, does a locked tubular injury/remodeling trajectory add independent prognosis for subsequent renal functional decline beyond histologic chronicity, eGFR and proteinuria?",
+      "design": "Longitudinal matched urine and clinical measurements with independently defined cohorts, baseline MEST-C or chronicity when available; landmark, treatment and informative missingness handled explicitly. Do not infer cell lineage from urinary proteins.",
+      "primary_endpoint": "Post-landmark eGFR slope and kidney outcome separately, with competing death and treatment changes considered.",
+      "falsifier": "No replicated additional calibrated prediction beyond existing clinical/histologic and urinary complement markers.",
+      "decision": "conditional_source_and_protocol_review",
+      "evidence_ids": [
+        "iga_factorb3",
+        "iga_april3",
+        "iga_urine",
+        "iga_longitudinal",
+        "iga_fibrosis",
+        "iga_framework"
+      ],
+      "next_evidence": "Confirm actual longitudinal response cohorts and exact prior prediction models; independent cohort or new experiment required.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PBC_symptom_injury_discordance",
+      "code_candidates": [
+        "K74"
+      ],
+      "scope": "PBC with persistent itch, stratified by biochemical and clinical response; exclude other causes of itch.",
+      "phenomenon": "Cholestatic biochemical response, symptom change and tissue fibrosis are separate outcomes.",
+      "existing_overlap": "RESPONSE, ELATIVE, GLISTEN already assess itch; ENHANCE IL31 and 1474-metabolite profiling already link metabolic and symptom mechanisms; generic PPAR metabolomics/IL31 is not novel.",
+      "question": "In biochemical responders with persistent pruritus, can a locked multi-axis signature distinguish sustained symptoms from liver progression risk beyond bile acids, IL31, ALP, bilirubin and clinical risk scores?",
+      "design": "Independent prospective repeated symptom diaries and matched blood, prespecified discordant response groups; compare against existing IL31/bile acid and clinical models; separate symptom and progression endpoints and account for symptom-directed therapy, liver stage and missingness.",
+      "primary_endpoint": "Persistent clinically measured pruritus at prespecified month6 among biochemical response landmark; progression measured separately, not inferred from itch.",
+      "falsifier": "No additional independent predictive information or discordance explained by baseline severity, therapy and existing markers.",
+      "decision": "conditional_source_and_protocol_review",
+      "evidence_ids": [
+        "pbc_response",
+        "pbc_elative",
+        "pbc_il31",
+        "pbc_metabolome",
+        "pbc_glisten",
+        "pbc_glisten_meta",
+        "pbc_guideline"
+      ],
+      "next_evidence": "Reconcile ENHANCE sample overlap and existing joint phenotype analyses; confirm independent data and protocol differentiation.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HS_PBC_local_stromal_transfer",
+      "code_candidates": [
+        "L73",
+        "K74"
+      ],
+      "scope": "Cross-disease mechanistic lead only, not drug repurposing",
+      "phenomenon": "HS tunnel has epithelial-fibroblast cytokine circuits; biliary injury has local immune/stromal circuits with different epithelial tissue and immune drivers.",
+      "existing_overlap": "PBC Th1/JAK-STAT, macrophage ferroptosis and B-cell programs studied; DDC cholestasis cDC2-gammadeltaT17 circuit is model-specific. Human reference dataset is pseudonormal.",
+      "question": "Do donor-level spatial epithelial-stromal neighborhood associations have a reproducible common matrix-remodeling module after accounting for tissue, inflammation and cell identity, while preserving disease-specific initiating signals?",
+      "design": "Separate within-disease comparisons first; use independent diseased/control tissue with compatible cell identities and anatomical compartments, then compare effect direction. Perturbation experiments required for shared causal mechanism.",
+      "primary_endpoint": "Replicated within-disease donor-level state associations, not pooled cell count or shared gene-list overlap.",
+      "falsifier": "Apparent overlap driven by generic inflammation, tissue composition, or source cohort; no matching diseased human tissue.",
+      "decision": "hold_for_disease_matched_human_tissue",
+      "evidence_ids": [
+        "hs_tls",
+        "hs_hb0043",
+        "hs_niches",
+        "pbc_th1",
+        "pbc_ferroptosis",
+        "pbc_genetic",
+        "biliary_atlas",
+        "biliary_geo"
+      ],
+      "next_evidence": "GSE280852 only six pseudonormal liver reference samples; acquire PBC-specific and HS disease cohorts independently, no assumption IL17 blockade transfers.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "legacy_comparison": {
+    "digest_actions_run": 49115214479,
+    "baseline_candidates": 101,
+    "baseline_overlap_parent_codes": [],
+    "baseline_reviewed": 42,
+    "new_discovery_ids": [
+      "HS_PBC_local_stromal_transfer",
+      "HS_structural_inflammatory_discordance",
+      "IGAN_pathway_specific_interaction",
+      "IGAN_residual_chronicity",
+      "PBC_symptom_injury_discordance"
+    ]
+  },
+  "excluded_sources": [
+    "pbc_retracted",
+    "pbc_retraction_notice"
+  ],
+  "dataset_receipt": "evidence/mechanism_driven_discovery_batch10/geo_reference_scope.json",
+  "registry_receipt": "evidence/mechanism_driven_discovery_batch10/trial_registry_readbacks.json"
+}
