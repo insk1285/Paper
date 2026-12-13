@@ -34,7 +34,7 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "27 distinct parent-code scoped exit records (18 fresh Level1 reviews, 9 inherited prior dossiers). 290 academic source-ready routes and 981 acquisition routes remain in the pinned snapshots; no parent scientific completion."
+      "evidence": "37 scoped exit records (28 fresh Level1, 9 inherited prior dossiers), 10 added infectious/cardiovascular/hematologic disease scopes. Parent completion remains zero."
     },
     {
       "id": "A06",
@@ -61,7 +61,7 @@
       "area": "clinical",
       "title": "International registries and preclinical programs",
       "status": "in_progress",
-      "evidence": "First direct EU trial result appraisal (EudraCT 2020-004612-97, no NCT listed); global registry coverage not complete."
+      "evidence": "AMBITION and dexamethasone publications linked to ISRCTN IDs; registry readback pending. One wrong NCT rejected; EU registry evidence retained."
     },
     {
       "id": "B03",
@@ -92,14 +92,14 @@
       "area": "clinical",
       "title": "Pre-start scientific rationale and original gap",
       "status": "in_progress",
-      "evidence": "19 new registry readbacks, documented publication-versus-start timing. SOURCE versus SUNRISE and TULIP endpoint differences appraised without inferring private sponsor rationale."
+      "evidence": "17 direct CT.gov readbacks, 2026 TECTONIC after exploratory CANTOS evidence, PSD95 primate evidence before NA1, BCL11A before CLIMB and R-2HG before AGILE; preserve chronology and source scope."
     },
     {
       "id": "B08",
       "area": "clinical",
       "title": "Approved, ongoing and negative evidence comparison",
       "status": "in_progress",
-      "evidence": "2026 SUNRISE recruitment termination despite positive published primary outcome; GLADIATOR primary null despite prior ELEVATE success; no automatic failure label."
+      "evidence": "ESCAPE-NA1 and NEXT negative primary outcomes; CLEAR CRP reduction without MACE benefit; noninferiority antifungal results and nested follow-up endpoints separately appraised."
     },
     {
       "id": "B09",
@@ -120,7 +120,7 @@
       "area": "discovery",
       "title": "Cross-disease molecular transfer evidence",
       "status": "in_progress",
-      "evidence": "Cross-disease immune memory already addressed by 2026 review; distinct tissue contexts maintained. Anti-TNF stromal association not assumed to transfer to S1P modulation."
+      "evidence": "Clonal hematopoiesis compared across coronary disease, MDS, AML without conflating diagnosis or therapeutic transfer. Infection immune protection and tissue injury distinguish clinical contexts."
     },
     {
       "id": "C02",
@@ -133,14 +133,14 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "17 mechanism-first question leads cumulatively (13 prior plus 4 Level1 conditional leads); 11 conditional and 6 held, no validated novelty. Ten current scoped reviews yield 2 new leads; 9 inherited exit records add none."
+      "evidence": "18 mechanism-first question leads cumulatively (13 prior +5 Level1); 12 conditional, 6 held. One new dengue observational question conditional on exact prior overlap and independent cohort. Nine move-on decisions, no forced quota."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "Scoped overlap/counterevidence and novelty followup recorded for all 27 exit records; 42 of 101 legacy questions previously reviewed; no validated novelty."
+      "evidence": "37 scoped exit records preserve novelty followup. TECTONIC, 2026 IMerge clonal burden analysis and 2026 AML clonal selection directly constrain prior generic research questions; no validated novelty."
     },
     {
       "id": "D01",
@@ -179,7 +179,7 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch14/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch15/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
   }
 }

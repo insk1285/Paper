@@ -1,0 +1,134 @@
+{
+  "disease_categories": 1298,
+  "special_categories_excluded_from_mechanism_denominator": 792,
+  "criteria_routes": 10384,
+  "criteria_state_counts": {
+    "pathogenesis": {
+      "source_candidate_only": 271,
+      "source_missing_or_unmapped": 990,
+      "scoped_review": 28,
+      "inherited_scoped_review": 9
+    },
+    "molecular_subtype": {
+      "source_candidate_only": 221,
+      "source_missing_or_unmapped": 1040,
+      "scoped_review": 28,
+      "inherited_scoped_review": 9
+    },
+    "academic_knowledge": {
+      "source_candidate_only": 280,
+      "source_missing_or_unmapped": 981,
+      "scoped_review": 28,
+      "inherited_scoped_review": 9
+    },
+    "clinical_origin": {
+      "source_candidate_only": 586,
+      "source_missing_or_unmapped": 675,
+      "followup_required": 16,
+      "scoped_review": 12,
+      "inherited_scoped_review": 9
+    },
+    "clinical_outcomes_competition": {
+      "source_candidate_only": 586,
+      "source_missing_or_unmapped": 675,
+      "scoped_review": 28,
+      "inherited_scoped_review": 9
+    },
+    "cross_disease": {
+      "source_candidate_only": 412,
+      "source_missing_or_unmapped": 849,
+      "scoped_review": 20,
+      "followup_required": 17
+    },
+    "research_gap": {
+      "source_candidate_only": 260,
+      "source_missing_or_unmapped": 1001,
+      "scoped_review": 5,
+      "followup_required": 25,
+      "inherited_scoped_review": 7
+    },
+    "preliminary_novelty": {
+      "source_missing_or_unmapped": 1251,
+      "followup_required": 37,
+      "source_candidate_only": 10
+    }
+  },
+  "route_counts": {
+    "source_appraisal_ready": 280,
+    "retrieve_and_scope_academic_sources": 981,
+    "level2_conditional": 12,
+    "move_on_existing_overlap": 20,
+    "move_on_missing_specific_gap": 3,
+    "move_on_missing_evidence": 2
+  },
+  "academic_candidate_codes": 306,
+  "clinical_candidate_codes": 622,
+  "subtype_reference_codes": 33,
+  "prior_mechanism_dossier_codes": 9,
+  "legacy_review_codes": 10,
+  "scoped_new_level1_review_codes": 10,
+  "scoped_new_dispositions": {
+    "move_on_existing_overlap": 8,
+    "level2_conditional": 1,
+    "move_on_missing_specific_gap": 1
+  },
+  "cumulative_fresh_scoped_review_codes": 28,
+  "inherited_exit_record_codes": 9,
+  "cumulative_scoped_exit_record_codes": 37,
+  "level2_new_conditional_questions": 1,
+  "cumulative_level1_conditional_questions": 5,
+  "inherited_conditional_questions_routed": 7,
+  "source_records_reviewed_in_batch": 56,
+  "registry_records_verified": 17,
+  "level1_batches": [
+    {
+      "file": "level1_learning_batch13.json",
+      "sha256": "f9201dde87249a72af28648feb48245bb6b1ec1c3ac7ae57a25a34387d01ff2d",
+      "scoped_codes": 8,
+      "source_records": 35,
+      "registry_records": 12,
+      "dispositions": {
+        "level2_conditional": 2,
+        "move_on_existing_overlap": 5,
+        "move_on_missing_specific_gap": 1
+      },
+      "conditional_questions": 2
+    },
+    {
+      "file": "level1_learning_batch14.json",
+      "sha256": "c8e7204fb28a8e6d2800bdc0487e62690ae05cd9355ffd3ab70c59c7b6efbbd1",
+      "scoped_codes": 10,
+      "source_records": 46,
+      "registry_records": 19,
+      "dispositions": {
+        "move_on_existing_overlap": 7,
+        "move_on_missing_specific_gap": 1,
+        "level2_conditional": 2
+      },
+      "conditional_questions": 2
+    },
+    {
+      "file": "level1_learning_batch15.json",
+      "sha256": "67944ad249b0b0941a182d296e055a0d423e5c8355c927332250ef9a84d4bd5c",
+      "scoped_codes": 10,
+      "source_records": 56,
+      "registry_records": 17,
+      "dispositions": {
+        "move_on_existing_overlap": 8,
+        "level2_conditional": 1,
+        "move_on_missing_specific_gap": 1
+      },
+      "conditional_questions": 1
+    }
+  ],
+  "parent_disease_learning_complete": 0,
+  "validated_novelty": 0,
+  "research_ready": 0,
+  "source_digest_summary_sha256": "5c190cc9f9de86646385e98e113017955f9ebbd177f10b521b7c3a908ecd9189",
+  "source_clinical_atlas_summary_sha256": "d181ce717f51707958beeedd21b47879b391357dc7b29bd16d9fd96b70ae1c29",
+  "source_category_knowledge_sha256": "cadaae530e89ace4438f503c7d452d48eb4e7caa6b249fd061168e817af6bd98",
+  "source_atlas_sha256": "467f14c9ef94907cb8cfd0f76961dde99bcdd8b753de6410903921d2df80a5cc",
+  "digest_source_run": 49110662377,
+  "clinical_atlas_literature_source_run": 49095732789,
+  "notes": "Different snapshot ages intentionally preserved. All routes are qualitative work queues, not science completion. Special categories remain in original Atlas."
+}
