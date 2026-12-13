@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Compare coagulation-related disease mechanisms, distinct endpoint and commercial development outcomes; breadth-first learning without forced question quota.",
+  "source_appraisal_note": "Reviewed abstracts, selected HTML sections, official registry excerpts/history, regulator pages, CMS listing, sponsor announcements and secondary EU registry mirror. Not full-text-plus-supplement completion or complete global clinical pipeline. Exact actual starts for several trials not verified. EU mirror and official indexed CT.gov status differ; global completion/results not inferred. No independent participant data or treatment recommendation. Reused cohorts and corporate reports not independent primary studies.",
+  "sources": [
+    {
+      "id": "af_fxi_deficiency",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18268095/",
+      "date": "2008-04-15",
+      "level": "abstract",
+      "finding": "115 adults with severe inherited FXI deficiency had one observed ischemic stroke versus 8.56 expected after adjustment; MI incidence was not reduced.",
+      "limitation": "Historical population comparison, not randomized; lifelong deficiency is not equivalent to pharmacologic inhibition or AF-specific benefit."
+    },
+    {
+      "id": "af_fxi_cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28039189/",
+      "date": "2017",
+      "level": "abstract",
+      "finding": "Historical cohort of 10193 tested adults: FXI deficiency associated with lower cardiovascular composite and VTE rates; VTE adjusted HR .26 (CI .08-.84).",
+      "limitation": "Testing-selected retrospective population, residual confounding, composite not AF-specific."
+    },
+    {
+      "id": "af_mechanism",
+      "url": "https://academic.oup.com/esc/book/54238/chapter-abstract/422448357",
+      "date": "2023-10",
+      "level": "reference_chapter_abstract",
+      "finding": "Atrial remodeling, reduced contractility, endothelial dysfunction, abnormal coagulation and fibrinolysis contribute to left atrial thrombosis.",
+      "limitation": "Narrative mechanistic synthesis, not validated FXI response classification."
+    },
+    {
+      "id": "af_pacific",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35385695/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "PACIFIC-AF NCT04218266 randomized 755, treated analysis 753; assessed bleeding and FXIa inhibition against apixaban.",
+      "limitation": "Phase 2 bleeding-focused trial not powered to establish stroke prevention noninferiority."
+    },
+    {
+      "id": "af_oceanic",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2407105",
+      "date": "2024-09-01",
+      "level": "abstract",
+      "finding": "Bayer-funded OCEANIC-AF n14810 ITT; stroke/systemic embolism 98 vs 26, HR 3.79 (CI 2.46-5.83); major bleeding 17 vs 53, HR .32 (CI .18-.55); stopped prematurely.",
+      "limitation": "Clinical efficacy failure at studied regimen; short stopped-trial follow-up; no general inference of all FXIa inhibitor failure."
+    },
+    {
+      "id": "af_oceanic_registry",
+      "url": "https://clinicaltrials.gov/study/NCT05643573?a=7&tab=history",
+      "date": "registry update 2024-12-09",
+      "level": "official_registry_history",
+      "finding": "Bayer sponsor, terminated on IDMC recommendation.",
+      "limitation": "History snapshot, precise actual start and registry enrollment not extracted."
+    },
+    {
+      "id": "af_prior_oac",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40136309/",
+      "date": "2025-03-26",
+      "level": "abstract_and_selected_results",
+      "finding": "OCEANIC-AF secondary analysis n2493 OAC-naive and 12317 experienced: smaller excess embolic risk in naive subgroup, similar bleeding reduction pattern.",
+      "limitation": "Same stopped trial; subgroup is not proof of noninferiority or causal explanation, no treatment-selection recommendation."
+    },
+    {
+      "id": "af_stroke",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2513880",
+      "date": "2026-04-15",
+      "level": "abstract",
+      "finding": "OCEANIC-STROKE n12327 noncardioembolic stroke/high-risk TIA receiving antiplatelet therapy: ischemic stroke HR .74 (CI .65-.84); major bleeding HR 1.10 (CI .85-1.44); Bayer-funded.",
+      "limitation": "Different disease, comparator and background therapy from AF; not direct test of differential molecular dependence or equivalent safety."
+    },
+    {
+      "id": "af_librexia_registry",
+      "url": "https://clinicaltrials.gov/study/NCT05757869",
+      "date": "reviewed 2026-12-13",
+      "level": "official_registry_page_excerpt",
+      "finding": "Janssen Research & Development sponsor; phase 3 milvexian vs apixaban, active not recruiting on indexed official record.",
+      "limitation": "Exact latest update and actual completion not verified from excerpt."
+    },
+    {
+      "id": "af_librexia_company",
+      "url": "https://www.jnjmedicalconnect.com/products/milvexian/medical-content/clinical-trial-overview",
+      "date": "2026-11-19",
+      "level": "sponsor_pipeline",
+      "finding": "BMS and J&J collaboration; LIBREXIA-AF listed ongoing, LIBREXIA-ACS discontinued; investigational asset.",
+      "limitation": "Sponsor snapshot, not confirmatory efficacy or definitive December 13 worldwide status."
+    },
+    {
+      "id": "af_librexia_eu_mirror",
+      "url": "https://ctis.eu/trial/2022-501419-15-00",
+      "date": "mirror updated 2026-12-12",
+      "level": "secondary_registry_mirror",
+      "finding": "EU mirror reports trial end 2026-12-04 and recruitment dates; different status from indexed CT.gov record.",
+      "limitation": "EU mirror is not direct official CTIS readback; territorial/status/update differences unresolved; do not equate with global completion or results."
+    },
+    {
+      "id": "af_acs_esc",
+      "url": "https://www.escardio.org/news/press/press-releases/milvexian-did-not-reduce-cardiovascular-events-in-the-librexia-acs-trial/",
+      "date": "2026-08-29",
+      "level": "professional_society_report",
+      "finding": "LIBREXIA-ACS showed no reduction in major cardiovascular events compared with placebo on antiplatelet background.",
+      "limitation": "Different disease/comparator, society report not full primary trial appraisal."
+    },
+    {
+      "id": "af_laa_fxi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41022131/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "36 cases with prior left atrial appendage thrombus of unknown origin and 36 matched controls: higher FXI and associations with clot characteristics; longitudinal recurrence examined.",
+      "limitation": "Not an AF-specific randomized population; post-resolution sampling, selection and small sample. No validated treatment predictor."
+    },
+    {
+      "id": "af_breakthrough_review",
+      "url": "https://www.bmj.com/content/394/bmj-2025-084905",
+      "date": "2026",
+      "level": "review_selected_sections",
+      "finding": "Reviews heterogeneous causes of stroke despite anticoagulation and candidate imaging/coagulation markers; notes limitations of LAA risk models.",
+      "limitation": "Synthesis; not independent validation or new primary mechanism proof."
+    },
+    {
+      "id": "ha_aav_early",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29224506/",
+      "date": "2017-12-09 online",
+      "level": "abstract_and_bibliographic_record",
+      "finding": "Early BioMarin AAV5 FVIII gene transfer clinical report established public precursor context.",
+      "limitation": "Small early clinical study; numerical estimates not extracted in this pass, no private development decision inferred."
+    },
+    {
+      "id": "ha_haven3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30157389/",
+      "date": "2018",
+      "level": "abstract",
+      "finding": "HAVEN3 enrolled 152; randomized episodic-treatment groups had treated-bleed ABRs 1.5 and 1.3 vs 38.2 without prophylaxis.",
+      "limitation": "Randomized subset 89; other participants form nonrandomized prior-prophylaxis comparison. Not comparative efficacy versus gene therapy."
+    },
+    {
+      "id": "ha_emi_fda",
+      "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-emicizumab-kxwh-hemophilia-or-without-factor-viii-inhibitors",
+      "date": "2018-10-04",
+      "level": "regulator_announcement",
+      "finding": "Genentech emicizumab expanded US indication to congenital HA with or without FVIII inhibitors, based on HAVEN3/4.",
+      "limitation": "Historical approval, not present global label or treatment recommendation."
+    },
+    {
+      "id": "ha_gener8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35294811/",
+      "date": "2022-03-17",
+      "level": "abstract",
+      "finding": "BioMarin-funded GENEr8-1 NCT03370913: endogenous FVIII expression and reduced bleeding/concentrate utilization versus prior prophylaxis.",
+      "limitation": "Single arm, within-participant historical comparison; distinct selected adult severe HA without inhibitors."
+    },
+    {
+      "id": "ha_gener8_5yr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42064204/",
+      "date": "2026-03-27 online",
+      "level": "abstract",
+      "finding": "134 treated,128 completed five years; rollover n112 treated ABR reduction 83.3% vs baseline across evaluation period; week260 median FVIII 6.2 IU/dL in 132 mITT; 25/134 resumed prophylaxis over follow-up.",
+      "limitation": "Same GENEr8-1 cohort, no randomized contemporary control; return to prophylaxis incorporates clinical/lifestyle decisions, not direct measure of loss of efficacy."
+    },
+    {
+      "id": "ha_roctavian_fda",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/roctavian",
+      "date": "2023-06-30 approval letter listed",
+      "level": "regulator_page",
+      "finding": "FDA original approval documentation for severe adult congenital HA with specified absence of pre-existing AAV5 antibodies; BioMarin manufacturer.",
+      "limitation": "Historical approval documentation does not establish commercial availability or current formal authorization status in all jurisdictions."
+    },
+    {
+      "id": "ha_withdraw",
+      "url": "https://www.biomarin.com/news/company-statements/biomarin-voluntarily-withdraws-roctavian-from-the-market/",
+      "date": "2026-02-23",
+      "level": "sponsor_announcement",
+      "finding": "BioMarin announced voluntary market withdrawal following unsuccessful search for buyer; company stated decision unrelated to efficacy or safety.",
+      "limitation": "Company-reported commercial motivation; not clinical endpoint failure, safety recall or proof of regulatory revocation."
+    },
+    {
+      "id": "ha_withdraw_status",
+      "url": "https://medical.biomarin.com/en-us/hemophilia-a/",
+      "date": "2026-05-29 effective withdrawal stated",
+      "level": "sponsor_medical_page",
+      "finding": "BioMarin medical page reports market withdrawal as of May 29, 2026.",
+      "limitation": "Commercial status per sponsor; jurisdiction-specific formal authorizations not independently reconciled."
+    },
+    {
+      "id": "ha_haven_joint",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35905294/",
+      "date": "2022-07-29",
+      "level": "abstract",
+      "finding": "HAVEN3 secondary joint-health analysis: clinical assessments under emicizumab, 117 biomarker samples/participants reported; target-joint subgroup n71 showed sustained HJHS improvements.",
+      "limitation": "Same trial; subgroup and biomarkers exploratory, no independent longitudinal predictive validation."
+    },
+    {
+      "id": "ha_resolve",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42659051/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "52 severe congenital HA patients, 298 joints, retrospective switch cohort; among joints with baseline hypertrophic synovium 53.7% improved/resolved, 38.8% persisted and 7.5% worsened; baseline structural injury associated with persistence.",
+      "limitation": "Joint observations nested within patients; nonrandomized switch and baseline disease; no causal treatment comparison."
+    },
+    {
+      "id": "ha_jade",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41552748/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "44 adults with HA or HB and arthropathy, 264 joints; prospective serial ultrasound and serum remodeling biomarkers including PRO-C4; dynamic joint changes and hemarthrosis-associated PRO-C4 change.",
+      "limitation": "Mixed HA/HB, sparse hemarthrosis, nested joints; association with change not independent prospective prognostic model."
+    },
+    {
+      "id": "ha_korea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008410/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Korean retrospective severe HA cohort: target-joint resolution 62/71 evaluable patients; treated joint bleeds occurred in target joints or established arthropathy.",
+      "limitation": "Clinical target-joint resolution is not anatomical repair; no independent molecular outcome-linked data access verified."
+    },
+    {
+      "id": "pts_inflammation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19277412/",
+      "date": "2009",
+      "level": "abstract",
+      "finding": "387 DVT patients followed two years; 307 month-four specimens. IL6 and ICAM1 above-median measurements associated with PTS.",
+      "limitation": "Measurement can overlap emerging clinical disease, associations not prospective pre-event validation or causal intervention evidence."
+    },
+    {
+      "id": "pts_attract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29211671/",
+      "date": "2017-12-07",
+      "level": "abstract_and_selected_results",
+      "finding": "ATTRACT NCT00790335 n692 acute proximal DVT: incident PTS 47% vs 48%, RR .96 (CI .82-1.11), P=.56; early major bleeding 1.7% vs .3%.",
+      "limitation": "Primary null; intervention for acute DVT prevention, not treatment of established iliac-obstructive PTS."
+    },
+    {
+      "id": "pts_attract_us",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31354089/",
+      "date": "2019",
+      "level": "abstract",
+      "finding": "ATTRACT ultrasound secondary analysis: less residual thrombus after intervention but similar valvular reflux; residual common femoral vein obstruction and reflux associated with later PTS severity.",
+      "limitation": "Reuses randomized cohort, small reflux substudy n126, postrandomization associations not causal mediation."
+    },
+    {
+      "id": "pts_ctract_cms",
+      "url": "https://www.cms.gov/medicare/coverage/ide/approved-ide-studies-items/g170161-nct03250247-",
+      "date": "2018-02-27",
+      "level": "official_CMS_study_listing",
+      "finding": "Washington University School of Medicine sponsor; CMS IDE coverage approval for C-TRACT NCT03250247.",
+      "limitation": "Coverage date not actual trial first enrollment, clinical success or commercial device approval."
+    },
+    {
+      "id": "pts_ctract_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03250247?tab=history",
+      "date": "2026-01-28 registry update",
+      "level": "official_registry_history",
+      "finding": "Washington University sponsor, active not recruiting on snapshot, initial record August 2017.",
+      "limitation": "January snapshot predates April publication; no assumption of present study status, no results posted on snapshot not equivalent to unpublished results."
+    },
+    {
+      "id": "pts_ctract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41972998/",
+      "date": "2026-04-13 online",
+      "level": "abstract",
+      "finding": "225 randomized moderate/severe established PTS with iliac obstruction; adjusted six-month VCSS difference -2.0, P=.001; venous QoL difference +14.5; bleeding 11.6% vs 3.6%. NHLBI and others funded.",
+      "limitation": "Intervention package includes stenting and enhanced antithrombotic therapy; effect not isolated stent mechanism, any bleeding distinct from major bleeding. Six-month outcomes only."
+    },
+    {
+      "id": "pts_models",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38045217/",
+      "date": "2023",
+      "level": "systematic_review_abstract",
+      "finding": "Review found 13 PTS risk models lacked external validation for routine implementation in reviewed literature.",
+      "limitation": "Historical review, does not establish no validation exists by 2026."
+    },
+    {
+      "id": "pts_biomarkers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37620994/",
+      "date": "2023",
+      "level": "systematic_review_abstract",
+      "finding": "Review of 46 biomarkers found ICAM1 consistent, D-dimer/IL6/CRP heterogeneous; candidate inflammation, fibrinolysis and remodeling markers.",
+      "limitation": "Heterogeneous timing, populations and assays; no validated universal panel."
+    },
+    {
+      "id": "pts_panel_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40992691/",
+      "date": "2025 online; 2026 issue",
+      "level": "review_abstract",
+      "finding": "Review explicitly proposes age/BMI-adjusted multimarker inflammation/coagulation/adhesion/remodeling/metabolic panel with imaging for incident PTS prediction.",
+      "limitation": "Generic combined panel already proposed; recommendation not proof of clinical validation."
+    },
+    {
+      "id": "pts_ml",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41515581/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Dual-center prospective n193 unprovoked DVT cohort, 70/30 split survival ML; hyperuricemia included, authors call for external validation.",
+      "limitation": "Internal holdout not independent external validation; high performance needs leakage and calibration appraisal."
+    },
+    {
+      "id": "pts_stent_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42849871/",
+      "date": "2026",
+      "level": "systematic_review_abstract",
+      "finding": "13 studies n1450; 12-month primary patency 84% in PTS vs 98% in nonthrombotic iliac lesions; symptom improvements with low/very-low certainty.",
+      "limitation": "Heterogeneous randomized and single-arm evidence, etiology comparison not causal or direct individualized predictor."
+    },
+    {
+      "id": "pts_restenosis_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737709/",
+      "date": "2026-07-31",
+      "level": "review_abstract",
+      "finding": "Review explicitly examines combined inflammatory, microRNA and coagulation-fibrosis biomarkers for iliac stent restenosis; limited clinical validation.",
+      "limitation": "Mixed indications and evidence types; proposed thresholds not ready for care; restenosis different from clinical symptom response."
+    },
+    {
+      "id": "pts_ariva_qol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42568863/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "ARIVA secondary analysis of clinical outcomes following stenting: PTS severity and QoL improved; sex and baseline severity associated with QoL.",
+      "limitation": "Secondary analysis of stented trial participants, not randomized comparison of stenting versus no stenting; no independent molecular predictive result."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "AF_I48",
+      "code_candidate": "I48",
+      "scope": "AF at stroke risk; cardioembolic prevention separate from noncardioembolic stroke and acute coronary syndrome. I48 is provisional parent context.",
+      "pathogenesis": "Atrial cardiopathy, abnormal flow and coagulation activation interact. FXIa inhibition changes hemostasis but clinical embolic prevention and bleeding are distinct.",
+      "molecular_axes": [
+        "FXI/FXIa",
+        "FXa",
+        "thrombin",
+        "atrial fibrosis and LAA flow",
+        "endothelial and fibrinolytic state",
+        "prior anticoagulation"
+      ],
+      "historical_environment": "2008 and 2017 inherited/low FXI observational evidence preceded PACIFIC-AF conduct in 2020–21; 2022 safety-focused phase 2 report preceded 2024 phase 3 failure publication. Exact official phase3 initiation date not recovered; no private decision inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT04218266",
+          "asset": "asundexian PACIFIC-AF",
+          "published_randomized": 755,
+          "source_ids": [
+            "af_pacific"
+          ]
+        },
+        {
+          "nct_id": "NCT05643573",
+          "asset": "asundexian OCEANIC-AF",
+          "sponsor": "Bayer",
+          "published_itt": 14810,
+          "registry_status": "terminated on IDMC recommendation",
+          "source_ids": [
+            "af_oceanic",
+            "af_oceanic_registry",
+            "af_prior_oac"
+          ]
+        },
+        {
+          "nct_id": "NCT05686070",
+          "asset": "asundexian OCEANIC-STROKE",
+          "funding_report": "Bayer",
+          "published_randomized": 12327,
+          "context_only": true,
+          "source_ids": [
+            "af_stroke"
+          ]
+        },
+        {
+          "nct_id": "NCT05757869",
+          "asset": "milvexian LIBREXIA-AF",
+          "sponsor": "Janssen Research & Development",
+          "collaboration": "BMS/J&J",
+          "source_ids": [
+            "af_librexia_registry",
+            "af_librexia_company",
+            "af_librexia_eu_mirror"
+          ]
+        }
+      ],
+      "counterevidence": "Positive secondary stroke prevention vs AF failure and negative ACS report are context-specific; prior OAC subgroup already analyzed, FXI/LAA associations and risk models already studied. Do not attribute differences to one molecular cause or rank treatments across trials.",
+      "source_ids": [
+        "af_fxi_deficiency",
+        "af_fxi_cohort",
+        "af_mechanism",
+        "af_pacific",
+        "af_oceanic",
+        "af_oceanic_registry",
+        "af_prior_oac",
+        "af_stroke",
+        "af_librexia_registry",
+        "af_librexia_company",
+        "af_librexia_eu_mirror",
+        "af_acs_esc",
+        "af_laa_fxi",
+        "af_breakthrough_review"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Atrial substrate and coagulation activation differentiated from rhythm and clinical embolism."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Thrombotic, atrial and exposure variables, not validated response endotypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Historical FXI observations, LAA work and clinical evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Public precedent established; exact phase3 initiation and direct corporate history incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AF trial stopped, positive noncardioembolic context, other agent investigational; EU/global statuses unresolved."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Same drug, distinct populations/comparators. No mechanistic causality inferred from cross-trial comparison."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct AF marker question established without full trial correlative and competing mechanism review."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Existing prior-OAC and thrombus marker work precludes generic questions."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HA_D66",
+      "code_candidate": "D66",
+      "scope": "Congenital A hemophilia; severe disease, FVIII inhibitor status, adult gene therapy eligibility and arthropathy distinguished; acquired HA and HB not pooled.",
+      "pathogenesis": "F8-related FVIII deficiency impairs coagulation amplification. Factor replacement, bispecific mimetic and endogenous FVIII expression address hemostatic function; recurrent bleeding and established joint injury are distinct.",
+      "molecular_axes": [
+        "F8",
+        "FVIII functional activity",
+        "FVIII inhibitor status",
+        "AAV5 antibody eligibility",
+        "hemarthrosis",
+        "synovial hypertrophy and remodeling biomarkers"
+      ],
+      "historical_environment": "2017 early gene transfer publication and 2022 pivotal report provide public clinical chronology; 2023 US original approval, 2026 sponsor-announced commercial withdrawal and published five-year efficacy separately recorded. Exact GENEr8 initiation not recovered.",
+      "trials": [
+        {
+          "nct_id": "NCT02847637",
+          "asset": "emicizumab HAVEN3",
+          "developer_report": "Genentech",
+          "published_enrollment": 152,
+          "published_randomized_subset": 89,
+          "source_ids": [
+            "ha_haven3",
+            "ha_emi_fda",
+            "ha_haven_joint"
+          ]
+        },
+        {
+          "nct_id": "NCT03020160",
+          "asset": "emicizumab HAVEN4",
+          "developer_report": "Genentech",
+          "source_ids": [
+            "ha_emi_fda"
+          ]
+        },
+        {
+          "nct_id": "NCT03370913",
+          "asset": "valoctocogene roxaparvovec GENEr8-1",
+          "funding_report": "BioMarin",
+          "published_treated": 134,
+          "published_five_year_complete": 128,
+          "source_ids": [
+            "ha_gener8",
+            "ha_gener8_5yr",
+            "ha_roctavian_fda",
+            "ha_withdraw",
+            "ha_withdraw_status"
+          ]
+        }
+      ],
+      "counterevidence": "Clinical hemostatic efficacy and commercial withdrawal distinct. Direct HAVEN3, RESOLVE, JADE and Korean real-world studies address joint changes, biomarkers and bleed outcomes; no generic novel joint biomarker claim.",
+      "source_ids": [
+        "ha_aav_early",
+        "ha_haven3",
+        "ha_emi_fda",
+        "ha_gener8",
+        "ha_gener8_5yr",
+        "ha_roctavian_fda",
+        "ha_withdraw",
+        "ha_withdraw_status",
+        "ha_haven_joint",
+        "ha_resolve",
+        "ha_jade",
+        "ha_korea"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Defined FVIII deficiency versus downstream joint pathology."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Severity, inhibitor and vector eligibility distinct axes; not response subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Five-year gene therapy and joint cohort evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Clinical publication sequence established, exact registry start pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Bleeding benefit, safety, prophylaxis return and market withdrawal independently tracked."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Coagulation enhancement contrasts with AF inhibition; molecular pathway shared but clinical objectives opposite."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Specific longitudinal joint biomarker increment beyond structural baseline and bleeding history requires exact overlap check."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct imaging and remodeling studies constrain novelty; independent data unconfirmed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PTS_I87",
+      "code_candidate": "I87",
+      "scope": "Post-thrombotic syndrome (I87.0 candidate); incident PTS after acute DVT separate from established moderate/severe PTS with iliac obstruction; other chronic venous disease separate.",
+      "pathogenesis": "Residual venous obstruction, valvular dysfunction, venous hypertension, inflammation and remodeling contribute to chronic morbidity. Patency, symptoms and QoL are separate outcome axes.",
+      "molecular_axes": [
+        "ICAM1",
+        "IL6/IL10",
+        "fibrinolysis and D-dimer",
+        "matrix remodeling",
+        "residual obstruction and reflux",
+        "thrombotic versus nonthrombotic lesion"
+      ],
+      "historical_environment": "2009 inflammatory marker cohort and 2017 ATTRACT report precede 2018 CMS coverage approval for C-TRACT; initial C-TRACT registration in August 2017 predates ATTRACT publication. Do not infer ATTRACT published result caused initiation. C-TRACT 2026 positive clinical outcome, bleeding increased.",
+      "trials": [
+        {
+          "nct_id": "NCT00790335",
+          "asset": "ATTRACT catheter-directed thrombus removal",
+          "funding_report": "NHLBI and others",
+          "published_randomized": 692,
+          "source_ids": [
+            "pts_attract",
+            "pts_attract_us"
+          ]
+        },
+        {
+          "nct_id": "NCT03250247",
+          "asset": "C-TRACT endovascular therapy and enhanced antithrombotic strategy",
+          "sponsor": "Washington University School of Medicine",
+          "published_randomized": 225,
+          "source_ids": [
+            "pts_ctract",
+            "pts_ctract_cms",
+            "pts_ctract_registry"
+          ]
+        }
+      ],
+      "counterevidence": "Multiple reviews and prediction models already address incident PTS multimarker models; stent restenosis biomarker review and ARIVA clinical outcomes constrain generic post-stent questions. Clinical response and patency separate; no full comparative commercial device landscape claimed.",
+      "source_ids": [
+        "pts_inflammation",
+        "pts_attract",
+        "pts_attract_us",
+        "pts_ctract_cms",
+        "pts_ctract_registry",
+        "pts_ctract",
+        "pts_models",
+        "pts_biomarkers",
+        "pts_panel_review",
+        "pts_ml",
+        "pts_stent_meta",
+        "pts_restenosis_review",
+        "pts_ariva_qol"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Separate residual obstruction, reflux and inflammatory remodeling."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Etiology, anatomy and inflammatory measures; no validated molecular classification."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Longitudinal, RCT, biomarker review and stent meta-analysis evidence."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Official CMS date and registry history distinguished from actual enrollment; historical trial chronology."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Prevention trial primary null versus established PTS treatment strategy benefit; bleeding definitions differ."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "AF and PTS share thrombotic history but arterial embolism and chronic venous remodeling distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact evidence for prognostic increment of existing biomarker panels for clinical response after established PTS intervention remains unresolved."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Generic biomarkers and restenosis prediction already explored; specific symptom outcome and independent validation gate."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "PTS_established_symptom_increment",
+      "code_candidates": [
+        "I87"
+      ],
+      "scope": "Existing clinically collected independent established PTS cohorts with pre-intervention specimens, objective obstruction and subsequent symptoms; not acute DVT incident PTS.",
+      "phenomenon": "C-TRACT clinical benefit occurs in selected obstructive PTS but bleeding increases; patent stent and symptom outcomes are distinct.",
+      "existing_overlap": "Prior biomarker reviews explicitly propose combined panels for incident PTS and restenosis; ARIVA and C-TRACT clinical outcomes already reported. Exact molecular incremental prediction for symptom trajectory not exhaustively reviewed.",
+      "question": "Has a prespecified baseline inflammation/remodeling panel been independently validated to improve subsequent symptom and QoL prediction beyond baseline severity, anatomy and documented venous patency in established PTS?",
+      "design": "Evidence-only overlap gate; if unresolved, analysis of consented existing longitudinal data, pre-outcome timing, distinguish baseline from post-treatment patency and avoid post-outcome leakage, separate symptom and safety outcomes. No intervention allocation; causal treatment prediction requires randomized interaction evidence.",
+      "primary_endpoint": "Direct overlap and cohort availability decision; if justified external incremental prognosis of prespecified clinical severity outcome.",
+      "falsifier": "Existing direct validation, unavailable linked independent specimens and outcomes, or no incremental calibration/prediction.",
+      "decision": "conditional_exact_overlap_and_data_review",
+      "evidence_ids": [
+        "pts_ctract",
+        "pts_attract_us",
+        "pts_panel_review",
+        "pts_restenosis_review",
+        "pts_ariva_qol"
+      ],
+      "next_evidence": "Check C-TRACT and ARIVA correlative publications and consented specimen availability; existing incident PTS and restenosis models are not interchangeable with symptom prediction.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Does FXI deficiency reduce vascular events?",
+      "reason": "Historical direct observational evidence.",
+      "evidence_ids": [
+        "af_fxi_deficiency",
+        "af_fxi_cohort"
+      ]
+    },
+    {
+      "question": "Does asundexian provide safer equivalent stroke prevention in AF?",
+      "reason": "Direct phase3 failure for efficacy despite lower bleeding.",
+      "evidence_ids": [
+        "af_oceanic"
+      ]
+    },
+    {
+      "question": "Does prior OAC use modify observed AF trial results?",
+      "reason": "Direct secondary analysis already published.",
+      "evidence_ids": [
+        "af_prior_oac"
+      ]
+    },
+    {
+      "question": "Do FXI levels relate to LAA thrombus?",
+      "reason": "Direct small case-control study; not AF treatment prediction.",
+      "evidence_ids": [
+        "af_laa_fxi"
+      ]
+    },
+    {
+      "question": "Does gene therapy reduce HA bleeding over five years?",
+      "reason": "GENEr8-1 final follow-up already reported.",
+      "evidence_ids": [
+        "ha_gener8_5yr"
+      ]
+    },
+    {
+      "question": "Does emicizumab improve joint outcomes?",
+      "reason": "HAVEN3 and direct observational cohort studies.",
+      "evidence_ids": [
+        "ha_haven_joint",
+        "ha_resolve",
+        "ha_korea"
+      ]
+    },
+    {
+      "question": "Do joint imaging and remodeling biomarkers track arthropathy?",
+      "reason": "Direct longitudinal JADE study.",
+      "evidence_ids": [
+        "ha_jade"
+      ]
+    },
+    {
+      "question": "Can acute clot removal prevent PTS?",
+      "reason": "ATTRACT directly examined; primary null.",
+      "evidence_ids": [
+        "pts_attract",
+        "pts_attract_us"
+      ]
+    },
+    {
+      "question": "Does stenting-based strategy improve established obstructive PTS symptoms?",
+      "reason": "2026 randomized C-TRACT direct result.",
+      "evidence_ids": [
+        "pts_ctract"
+      ]
+    },
+    {
+      "question": "Can inflammation and imaging biomarker panels predict incident PTS or restenosis?",
+      "reason": "Prior specific reviews and prediction research; new generic proposal overlaps.",
+      "evidence_ids": [
+        "pts_panel_review",
+        "pts_biomarkers",
+        "pts_ml",
+        "pts_restenosis_review"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 39,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 9,
+    "unique_trial_ids": 9,
+    "official_registry_records": 3,
+    "official_CMS_study_listing_records": 1,
+    "new_question_candidates": 1,
+    "conditional": 1,
+    "hold": 0,
+    "generic_questions_excluded": 10,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
