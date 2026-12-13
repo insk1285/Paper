@@ -1,7 +1,7 @@
 name: ICD acquired paper digest
 on:
   pull_request:
-    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','research/icd/evidence/GSE311180_20261213/verified_manifest.json','ops/ICD_SOURCE_OBSERVATION_REUSE.md','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','src/icd_source_access.py','tests/test_icd_source_access.py','research/icd/source_access_checkpoint.json','ops/ICD_FULL_TEXT_SOURCE_ACCESS.md','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
+    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','research/icd/evidence/GSE311180_20261213/verified_manifest.json','ops/ICD_SOURCE_OBSERVATION_REUSE.md','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','src/icd_source_access.py','tests/test_icd_source_access.py','research/icd/source_access_checkpoint.json','src/icd_pmc_cloud_acquisition.py','tests/test_icd_pmc_cloud_acquisition.py','research/icd/pmc_cloud_acquisition_checkpoint.json','ops/ICD_PMC_CLOUD_ACQUISITION.md','ops/ICD_FULL_TEXT_SOURCE_ACCESS.md','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
   workflow_run:
     workflows: ['ICD uploaded paper evidence and full-scope planning']
     types: [completed]
@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49097209864' }}
+      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49110726074' }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_digest.py'
@@ -30,6 +30,7 @@ jobs:
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_candidate_feasibility_review.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_qualitative_assessment.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_source_access.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_pmc_cloud_acquisition.py'
       - name: Restore verified readout and collection checkpoints
         run: |
           set -euo pipefail
@@ -169,6 +170,33 @@ jobs:
               assert s["pilot_operator_readback_rows"]==10 and s["pending_source_lookup"]==9729
               assert s["source_hold"]["type"]=="TimeoutError" and len(s["source_hold"]["batch_pmids"])==80
               print("ICD_ACTUAL_SOURCE_ACCESS_AND_APPRAISAL_VERIFIED",json.dumps({"source_run":s["source_run"],"review_pmids":s["review_pmids"],"access_counts":s["access_status_counts"],"recorded_appraisals":q["recorded_appraisal_scope_rows"],"domain_findings":q["recorded_domain_findings"],"source_observations":q["source_observation_count"],"source_hold":s["source_hold"]["type"],"validated_novelty":0}))
+          PY
+      - name: Replay verified PMC cloud acquisition receipts offline
+        run: |
+          mkdir -p result/pmc_cloud
+          cp research/icd/pmc_cloud_acquisition_checkpoint.json result/pmc_cloud/checkpoint.json
+          PYTHONPATH=src python src/icd_pmc_cloud_acquisition.py --digest result --access-checkpoint research/icd/source_access_checkpoint.json --output result/pmc_cloud --store unmounted_TH_cache
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path("result/pmc_cloud/summary.json").read_text())
+          a=json.loads(Path("result/source_access/summary.json").read_text())
+          q=json.loads(Path("result/qualitative/summary.json").read_text())
+          assert s["source_run"]==a["source_run"]==q["source_run"]
+          assert s["verified_local_xml"]==s["attempted"]==s["full_text_appraised"]==s["validated_novelty"]==0
+          assert s["recorded_TH_xml_receipts"]<=s["processed_pmids"]<=s["candidate_pmids"]
+          assert s["stop"]=="offline_only"
+          cp=json.loads(Path("research/icd/pmc_cloud_acquisition_checkpoint.json").read_text())
+          if s["source_run"]==49110662377 and len(cp["records"])==17 and len(json.loads(Path("research/icd/qualitative_evidence_appraisals.json").read_text())["appraisals"])==10:
+              assert a["review_pmids"]==9739 and a["pending_source_lookup"]==9709
+              assert a["source_hold"]["type"]=="TimeoutError"
+              assert s["candidate_pmids"]==s["processed_pmids"]==17
+              assert s["recorded_TH_xml_receipts"]==1 and s["recorded_TH_xml_bytes"]==100921
+              assert s["status_counts"]=={"article_verification_unresolved":1,"license_review_required":15,"oa_xml_retrieved_sections_indexed":1}
+              assert q["recorded_appraisal_scope_rows"]==3 and q["recorded_domain_findings"]==27
+              assert q["source_observation_count"]==29 and q["stale_appraisal_scope_rows"]==7
+              assert cp["records"]["33502483"]["xml_sha256"]=="7ee18c00ed19fbcbc47f3880db2d8fa3f5c3a81ac796ae86e48cf101465c397f"
+              print("ICD_ACTUAL_PMC_CLOUD_RECEIPTS_VERIFIED",json.dumps({"source_run":s["source_run"],"access_resolved":30,"cloud_reviewed":17,"recorded_TH_xml_receipts":1,"domain_findings":27,"source_observations":29,"verified_local_xml_in_ci":0,"validated_novelty":0}))
           PY
       - uses: actions/upload-artifact@v4
         with:

@@ -798,6 +798,83 @@
           "phenotype_scope"
         ]
       }
+    },
+    {
+      "pmid": "33502483",
+      "code": "J80",
+      "assessment_identity_sha256": "9fc464141274045fb06dce25847790ddc9bbe3be53726a3c002efedc9d0c000c",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Verified CC BY 4.0 JATS XML retained on TH; selected Methods, Results and limitations reviewed with section locators. Supplement not acquired; no full-text completion or causal validation.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49110662377,
+      "source_access_status": "licensed_xml_saved_on_TH_supplement_unreviewed",
+      "source_xml_sha256": "7ee18c00ed19fbcbc47f3880db2d8fa3f5c3a81ac796ae86e48cf101465c397f",
+      "review_scope": "Selected full-text Methods, Results, Strengths and Limitations, Conclusions; table/figure references; not complete supplemental review",
+      "next_evidence_actions": [
+        "Acquire permitted supplement and instrument statistics.",
+        "Reconcile cohort provenance and external replication.",
+        "Review exact prior overlap before proposing new MR; user leads MR."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Methods: MEARDS GWAS",
+          "rationale": "Berlin-defined adult ARDS versus at-risk ICU controls, not general population or other respiratory failure."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Methods: mQTL analysis; MEARDS GWAS; Functional Validation Analysis; Table",
+          "rationale": "mQTL 7824 European adults; MEARDS 403 ARDS and 1227 at-risk controls; separate 83 age/sex-matched pairs for measured serum mannose, reported not overlapping GWAS samples."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Methods: mQTL and functional validation",
+          "rationale": "Blood metabolite QTL plus GWAS; measured serum metabolites at ICU recruitment by mass spectrometry; distinguish direct measurements and genetic proxies."
+        },
+        "effects_and_uncertainty": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Results: Serum Metabolites and ARDS Risk; Figure 2B; Functional Validation Stage, Figure 3",
+          "rationale": "Reported mannose OR per SD 0.64 (95% CI 0.53-0.78) in genetic analysis, adjusted measured-serum OR 0.67 (0.46-0.97). Five metabolites pass Bonferroni discovery; three retain nominal significance after sensitivity analyses. These are reported associations, not independently reproduced causal effects."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Methods: Functional Validation Analysis; Discussion: Strengths and Limitations",
+          "rationale": "83 matched pairs from same MEARDS cohort but described as non-overlapping GWAS samples; direct assay validation is not independent genetic replication or a geographically independent cohort. Verify sample provenance and supplements."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Methods: Statistical Analysis; eAppendix and eTables 3-6 references",
+          "rationale": "GSMR, genome-wide instrument threshold, HEIDI, LD and Bonferroni described; multiple sensitivity methods reported. Exact instruments, summary statistics, supplement and code not retrieved."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Results: discovery/functional validation/mortality; Discussion",
+          "rationale": "Published mQTL-MR plus measured mannose and mortality analysis already exists; generic metabolite-to-ARDS MR or mannose biomarker study is not intrinsically novel."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+          "locator": "Methods: cohort inclusion; Discussion: Strengths and Limitations",
+          "rationale": "Single ICU-admission measurement, limited ancestry, residual confounding and unknown metabolites; other disease outcomes require independent endpoint, instrument and population review. No treatment efficacy inference."
+        }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "f91e04465a9094fb4984791bb92bf0d94a06a2d5294b9a266dae0a0dfa0b913c",
+        "scope_status": "reference_scheme_disease_title_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope",
+          "population_and_design"
+        ]
+      }
     }
   ]
 }
