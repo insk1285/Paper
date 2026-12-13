@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "cases": [
+    {
+      "nct_id": "NCT03745287",
+      "start": "2018-11-27",
+      "registry_status": "COMPLETED",
+      "sponsor": "Vertex Pharmaceuticals Incorporated",
+      "collaborators": [
+        "CRISPR Therapeutics"
+      ],
+      "asset": "exagamglogene autotemcel",
+      "scope": "Severe sickle cell disease, not all hemoglobinopathies",
+      "codes": [
+        "D57"
+      ],
+      "route": "regulatory_approval_with_published_outcome",
+      "molecular_context": "Erythroid-specific BCL11A enhancer disruption reactivates fetal hemoglobin; it is not direct repair of HBB.",
+      "original_gap": "Inherited variation in fetal hemoglobin suggested that erythroid-restricted regulatory editing might address sickling without directly correcting HBB. Pre-start genetic and functional studies support this scientific trajectory, not proof of a private sponsor decision.",
+      "outcome": "US initial approval for sickle cell disease with recurrent VOC on 2023-12-08. The 2024 single-arm report observed 29/30 evaluable participants free from severe VOC for at least 12 months (44 infused at that analysis). Do not generalize to lifelong organ recovery.",
+      "known_overlap": "BCL11A enhancer/HbF reactivation and transfer to transfusion-dependent beta-thalassemia are already established development strategies; FDA also lists TDT. Existing trial includes HbF, hemolysis and patient-reported endpoints.",
+      "residual_question": "Among patients with durable HbF restoration, which pre-existing organ injury and cell-state programs explain heterogeneous long-term recovery independently of HbF and conditioning exposure?",
+      "new_experiment_option": "Longitudinal organ-specific phenotyping, erythroid and immune cell states, hemolysis and conditioning covariates with independent cohorts; do not infer efficacy from a cross-sectional atlas.",
+      "falsifier": "No additional reproducible prognostic information beyond established severity, HbF, age and conditioning.",
+      "sources": [
+        {
+          "date": "2013-10-11",
+          "role": "pre_start_primary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24115442/",
+          "finding": "Genetic variation and lineage-restricted enhancer evidence."
+        },
+        {
+          "date": "2015-09-16",
+          "role": "pre_start_primary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26375006/",
+          "finding": "Functional enhancer dissection."
+        },
+        {
+          "date": "2023-12-08",
+          "role": "regulatory",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+          "finding": "Initial approval."
+        },
+        {
+          "date": "2024-04-24",
+          "role": "post_start_primary_result",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+          "finding": "Single-group severe VOC outcome; analysis denominator 30."
+        },
+        {
+          "date": null,
+          "role": "current_regulatory_scope",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy",
+          "finding": "Current product scope includes SCD and TDT."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "nct_id": "NCT05312879",
+      "start": "2022-03-30",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Vertex Pharmaceuticals Incorporated",
+      "asset": "inaxaplin (VX-147)",
+      "scope": "APOL1-mediated proteinuric kidney disease; cross-cutting genotype-defined phenotype, not a single confirmed ICD category",
+      "codes": [],
+      "route": "active_genetically_defined_development",
+      "molecular_context": "APOL1 risk variants and toxic gain-of-function; direct APOL1 inhibition. Incomplete penetrance and inflammation-induced second hits are already established concepts.",
+      "original_gap": "The 2010 genetic association and 2021 sponsor phase 2 proof-of-concept motivated genotype-directed therapy rather than treating all proteinuric diseases as a single mechanism.",
+      "outcome": "2021 sponsor reported 47.6% mean UPCR reduction at week 13 from baseline in phase 2; publication followed in 2023. September 2026 AMPLIFIED sponsor results in separate cohorts: modest proteinuria -42.7% UACR and type 2 diabetes -17.3% (95% CI -36.3 to 7.2). Not a randomized cross-cohort comparison. AMPLITUDE enrollment completed; interim analysis expected early 2027, not observed pivotal outcome.",
+      "known_overlap": "APOL1 second-hit, podocyte stress and inflammatory mechanisms already studied; AMPLIFIED already expands into diabetes. Do not present either as novel.",
+      "residual_question": "Can a prespecified genotype-by-renal cell-state signature distinguish APOL1-driven injury from comorbid diabetic injury and explain incremental longitudinal progression beyond baseline albuminuria and eGFR?",
+      "new_experiment_option": "Ancestry-aware genotype and longitudinal kidney phenotype cohorts, compartment-specific expression and protein/activity measurements; treatment interaction needs randomized data. Model inflammatory second hits and competing disease mechanisms.",
+      "falsifier": "No replicable added value versus clinical and genetic predictors; apparent signal explained by severity or cohort composition.",
+      "sources": [
+        {
+          "date": "2010-07-15",
+          "role": "pre_start_primary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20647424/",
+          "finding": "Risk variants associated with FSGS and hypertension-attributed kidney failure."
+        },
+        {
+          "date": "2021-12-01",
+          "role": "pre_start_sponsor",
+          "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-announces-positive-results-phase-2-study-vx-147-apol1",
+          "finding": "Company stated intent to proceed to pivotal development."
+        },
+        {
+          "date": "2023-03-16",
+          "role": "post_start_prior_trial_publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36920755/",
+          "finding": "Published direct channel inhibition and phase 2 findings."
+        },
+        {
+          "date": "2026-09-22",
+          "role": "post_start_related_trial_sponsor",
+          "url": "https://news.vrtx.com/news-releases/news-release-details/vertex-announces-positive-results-phase-2b-amplified-study",
+          "finding": "Separate cohort results and AMPLITUDE enrollment."
+        },
+        {
+          "date": "2026-07-21",
+          "role": "overlap_review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42480070/",
+          "finding": "Existing second-hit mechanisms and therapeutic approaches."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "nct_id": "NCT03887455",
+      "start": "2019-03-27",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Eisai Inc.",
+      "collaborators": [
+        "Biogen"
+      ],
+      "asset": "lecanemab",
+      "scope": "Amyloid-confirmed early Alzheimer disease; core randomized trial distinct from extension",
+      "codes": [
+        "G30"
+      ],
+      "route": "regulatory_approval_with_published_outcome",
+      "molecular_context": "Amyloid-beta protofibril-directed antibody; amyloid clearance is not equivalent to recovery of cognition.",
+      "original_gap": "The 2017 phase II primary Bayesian criterion was not met; 2018 later analysis showed clinical and amyloid signals, leading to a confirmatory program. Preserve negative and positive prior evidence.",
+      "outcome": "Core Clarity AD 1,795 participants: 18-month CDR-SB change 1.21 versus 1.66, difference -0.45. FDA traditional approval July 2023. Extension status does not mean core outcome pending.",
+      "known_overlap": "APOE-associated ARIA risk and tau-associated clinical trajectories are already studied; a 2026 treated-only tau cohort cannot establish treatment-effect modification.",
+      "residual_question": "Do joint baseline tau, vascular injury and glial states explain residual functional decline beyond amyloid reduction and established clinical predictors? Distinguish prognostic prediction from treatment interaction.",
+      "new_experiment_option": "Longitudinal imaging and molecular markers with prespecified endpoint and held-out cohort; randomized comparator required for treatment-specific interaction.",
+      "falsifier": "No replicated incremental prediction, or association explained by baseline severity, selection or measurement time.",
+      "sources": [
+        {
+          "date": "2017-12-21",
+          "role": "pre_start_negative_sponsor",
+          "url": "https://investors.biogen.com/node/17516",
+          "finding": "Phase II primary Bayesian criterion not met."
+        },
+        {
+          "date": "2018-07-05",
+          "role": "pre_start_sponsor",
+          "url": "https://investors.biogen.com/news-releases/news-release-details/eisai-and-biogen-announce-positive-topline-results-final",
+          "finding": "Later 18-month analysis supported continued development."
+        },
+        {
+          "date": "2022-11-29",
+          "role": "post_start_primary_result",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36449413/",
+          "finding": "Core randomized outcome and ARIA."
+        },
+        {
+          "date": "2023-07-06",
+          "role": "regulatory",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-converts-novel-alzheimers-disease-treatment-traditional-approval",
+          "finding": "Traditional approval after confirmatory clinical benefit."
+        },
+        {
+          "date": null,
+          "role": "overlap_primary",
+          "url": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/dad2.70487",
+          "finding": "Treated-only tau association is prognostic, not a demonstrated treatment interaction."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    }
+  ]
+}

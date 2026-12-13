@@ -1,0 +1,70 @@
+name: ICD integrated disease and clinical research-gap atlas
+on:
+  pull_request:
+    paths:
+      - 'src/icd_integrated_gap_atlas.py'
+      - 'tests/test_icd_integrated_gap_atlas.py'
+      - 'research/icd/research_work_registry_v2.json'
+      - 'research/icd/clinical_balanced_origin_appraisals.json'
+      - '.github/workflows/icd-integrated-gap-atlas.yml'
+  workflow_dispatch:
+    inputs:
+      digest_run:
+        description: Successful main paper digest run ID
+        type: string
+        required: true
+      synthesis_run:
+        description: Successful main clinical literature synthesis run ID
+        type: string
+        required: true
+      landscape_run:
+        description: Successful main mechanism landscape run ID
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-integrated-gap-atlas-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_integrated_gap_atlas.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  atlas:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DIGEST: ${{ inputs.digest_run }}
+      SYNTHESIS: ${{ inputs.synthesis_run }}
+      LANDSCAPE: ${{ inputs.landscape_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified source artifacts
+        run: |
+          set -euo pipefail
+          [[ "$DIGEST" =~ ^[0-9]+$ && "$SYNTHESIS" =~ ^[0-9]+$ && "$LANDSCAPE" =~ ^[0-9]+$ ]]
+          verify() {
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1" | jq -e --arg name "$2" '.name==$name and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_dispatch" or .event=="workflow_run")'
+          }
+          verify "$DIGEST" "ICD acquired paper digest"
+          verify "$SYNTHESIS" "ICD clinical literature research-gap synthesis"
+          verify "$LANDSCAPE" "ICD clinical mechanism and competitive landscape"
+          da=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$DIGEST/artifacts" | jq -er '[.artifacts[]|select(.expired==false and (.name|test("^icd-paper-digest-[0-9]+$")))]|if length==1 then .[0].name else error("expected one digest artifact") end')
+          sa=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SYNTHESIS/artifacts" | jq -er '[.artifacts[]|select(.expired==false and (.name|test("^icd-clinical-literature-gap-[0-9]+-[0-9]+$")))]|if length==1 then .[0].name else error("expected one synthesis artifact") end')
+          gh run download "$DIGEST" --repo "$GITHUB_REPOSITORY" --name "$da" --dir digest
+          gh run download "$SYNTHESIS" --repo "$GITHUB_REPOSITORY" --name "$sa" --dir synthesis
+          gh run download "$LANDSCAPE" --repo "$GITHUB_REPOSITORY" --name "icd-clinical-mechanism-landscape-$SYNTHESIS" --dir landscape
+      - run: python src/icd_integrated_gap_atlas.py --digest digest --synthesis synthesis --landscape landscape --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-integrated-gap-atlas-${{ inputs.digest_run }}-${{ inputs.landscape_run }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
