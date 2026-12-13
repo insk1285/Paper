@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Learn pancreatic and gallbladder disease mechanisms, clinical outcomes and development gaps; no forced question quota.",
+  "source_appraisal_note": "Published abstracts, selected HTML sections, secondary registry mirror, sponsor announcement/pipeline and GEO metadata. Direct ClinicalTrials.gov readback failed (rendered shell/API access error); trial identifiers publication-reported. Some research programs are academic, not commercial. No full-text-plus-supplement completion, independent patient data or expression analysis, no clinical recommendation. Source records can share trial/cohort populations.",
+  "sources": [
+    {
+      "id": "ap_orai1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25917787/",
+      "date": "2015",
+      "level": "abstract",
+      "finding": "Human and mouse acinar-cell studies and three murine AP models implicated sustained ORAI1-mediated calcium entry in acinar injury. Inhibitor experiments supported the pathway as a candidate target.",
+      "limitation": "Cell and animal evidence, not human clinical efficacy; preclinical compound identity and sponsor-private decisions not inferred."
+    },
+    {
+      "id": "ap_ca_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40537399/",
+      "date": "2025",
+      "level": "review_abstract",
+      "finding": "Review links calcium overload, mitochondrial dysfunction, ER stress, autophagic dysfunction and inflammation; identifies clinical ORAI pathway research.",
+      "limitation": "Synthesis rather than independent primary evidence; disease etiology and severity differ."
+    },
+    {
+      "id": "ap_carpo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41938843/",
+      "date": "2026-02-23 online",
+      "level": "abstract_and_selected_results",
+      "finding": "CalciMedica-funded CARPO NCT04681066: 216 assigned during March 2021–April 2024. Time to solid food tolerance did not differ in overall population. Higher hematocrit or CT severity subgroups showed signals; exploratory hierarchical win ratio 1.64 (CI 1.03–2.61).",
+      "limitation": "Primary null; subgroups and secondary outcomes do not establish confirmatory efficacy. First enrollment period reported by publication, not direct registry readback."
+    },
+    {
+      "id": "ap_carpo_mirror",
+      "url": "https://www.arca.inc/tools/clinical-trial-tracker/NCT04681066",
+      "date": "reviewed 2026-12-13; mirror as of 2026-12-05",
+      "level": "secondary_registry_mirror",
+      "finding": "Mirror lists CalciMedica, completed trial, start 2021-03-24 and enrollment 216.",
+      "limitation": "Direct ClinicalTrials.gov rendered only shell and API not accessible. Mirror date not independently verified official record."
+    },
+    {
+      "id": "ap_next_design",
+      "url": "https://ir.calcimedica.com/news-releases/news-release-details/calcimedica-announces-fda-alignment-phase-2b-trial-design-auxora",
+      "date": "2026-07-29",
+      "level": "sponsor_announcement",
+      "finding": "CalciMedica announced FDA alignment on planned phase 2b design, new-onset severe respiratory failure primary endpoint and LDH enrichment evaluation.",
+      "limitation": "Sponsor report of regulatory discussion, not approval, efficacy, or confirmation of enrollment."
+    },
+    {
+      "id": "ap_pipeline",
+      "url": "https://calcimedica.com/pipeline",
+      "date": "reviewed 2026-12-13",
+      "level": "sponsor_pipeline",
+      "finding": "Acute pancreatitis follow-on phase 2b planned, initiation contingent on additional funding; investigational candidate not approved.",
+      "limitation": "Pipeline snapshot, not evidence that planned trial has commenced."
+    },
+    {
+      "id": "ap_waterfall",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36103415/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "WATERFALL NCT04381169 stopped after interim n249; aggressive vs moderate resuscitation did not significantly reduce progression to moderately severe/severe AP (22.1% vs 17.3%), and fluid overload was higher (20.5% vs 6.3%).",
+      "limitation": "Clinical fluid strategy, distinct from CRAC-targeted drug; population and safety outcomes cannot establish molecular interaction."
+    },
+    {
+      "id": "ap_fluid_korea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42897479/",
+      "date": "2026-07-24",
+      "level": "abstract",
+      "finding": "Korean monthly cluster-randomized pragmatic study KCT0007422, 66 early AP participants. No significant between-group SIRS difference at 24 h; acid-base differences observed.",
+      "limitation": "Single center, small clusters and early/non-overt-severe population; not direct comparative evidence with CARPO."
+    },
+    {
+      "id": "ap_lipid_registry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40946766/",
+      "date": "2025-09-12 online; 2026 issue",
+      "level": "abstract",
+      "finding": "Prospectively collected registry n3878, including n2327 hypertriglyceridemic AP. Metabolic and lipid indices related to severity in this etiologic subgroup.",
+      "limitation": "Single center, selected thresholds and nonlinear relations; no universal cutoffs or externally validated treatment predictor."
+    },
+    {
+      "id": "ap_organ_model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42771601/",
+      "date": "2026-09-22",
+      "level": "abstract_and_selected_methods",
+      "finding": "Higher-risk AP organ failure prediction models developed in MIMIC-IV and externally evaluated using two Chinese tertiary-hospital cohorts; admission variables used.",
+      "limitation": "Excluded mild AP; ICU/high-dependency context, cohort shift and model calibration matter. No molecular augmentation evaluated in reviewed excerpt."
+    },
+    {
+      "id": "ap_endothelial_tnf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42236225/",
+      "date": "2026",
+      "level": "abstract_and_selected_results",
+      "finding": "Human severe AP tissue n8, clinical cohort n153, and experimental models identified an immune-endothelial injury axis involving TNF-alpha, ULBP/NKG2D and CD8 cells. Admission TNF-alpha associated with endothelial injury markers and clinical severity.",
+      "limitation": "Surgical tissue selection, selected severe disease and correlation limit generalization; animal intervention is not clinical proof. No treatment recommendation."
+    },
+    {
+      "id": "ap_endothelial_prediction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42676544/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Prospective AP cohort n100 investigated serial endothelial biomarkers and clinical deterioration; biomarker cutoffs derived within a conventionally treated subgroup n32.",
+      "limitation": "Small outcome-defined groups; nonrandomized adjunctive intervention and selection bias; no proof of treatment causality or independent external validation."
+    },
+    {
+      "id": "cp_genetics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42303027/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "INSPPIRE pediatric study reports risk variants in PRSS1, CTRC and SPINK1 associated with progression to chronic pancreatitis; multiple other genes implicated.",
+      "limitation": "Pediatric acute recurrent/CP cohort, variant ascertainment and external population reference; do not extrapolate to adult pain-response phenotypes."
+    },
+    {
+      "id": "cp_acinar",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34523348/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Single-cell analysis of five pancreatic-resection participants identified acinar heterogeneity and transitional/dedifferentiated cell states.",
+      "limitation": "Selected late surgical disease and small sample; cell clusters are not independent patient endotypes."
+    },
+    {
+      "id": "cp_spatial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33212097/",
+      "date": "2020 online",
+      "level": "abstract",
+      "finding": "Single-nucleus and in-situ sequencing of human pancreas described acinar populations and CP tissue neighborhoods involving macrophages and activated stellate cells.",
+      "limitation": "Tissue atlas and cell proximity associations, not causal patient pain prediction or treatment selection."
+    },
+    {
+      "id": "cp_immune",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34702715/",
+      "date": "2021-10-26 online; 2022 issue",
+      "level": "abstract",
+      "finding": "CITE-seq/TCR study of hereditary versus idiopathic CP identified differential CCR6-positive CD4 T-cell and CCL20 monocyte signals, with functional/flow validation in a second CP cohort.",
+      "limitation": "Selected pancreatectomy patients; etiology not a general molecular endotype, functional assay not clinical response proof."
+    },
+    {
+      "id": "cp_geo",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165045",
+      "date": "public 2021-09-01",
+      "level": "repository_metadata_readback",
+      "finding": "GEO records 34 GSM entries across 12 BL labels: 12 RNA, 10 CITE and 12 TCR entries. Study description states 5 hereditary, 4 idiopathic and 3 control donors. Five BL RNA entries repeat Her1 title text.",
+      "limitation": "Assay libraries and repeated label text cannot be interpreted as independent individuals. Donor mapping needs sample-level confirmation; no linked longitudinal pain outcome or expression download verified."
+    },
+    {
+      "id": "cp_stroma",
+      "url": "https://www.nature.com/articles/s41556-026-02057-w",
+      "date": "2026",
+      "level": "selected_results",
+      "finding": "Pancreatitis versus PDAC epithelial-fibroblast comparison found different inflammatory and myofibroblastic programs; integrated published snRNA data included three CP and four PDAC samples.",
+      "limitation": "Model and reused small tissue datasets; not independent validation or clinical pain outcomes."
+    },
+    {
+      "id": "cp_escape",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31961419/",
+      "date": "2020",
+      "level": "abstract",
+      "finding": "ESCAPE ISRCTN45877994: 88 randomized obstructive painful CP patients; integrated 18-month Izbicki pain scores 37 vs 49, difference -12 (CI -22 to -2) for early surgery versus endoscopy-first.",
+      "limitation": "Specific dilated-duct population and treatment context; no inference for nonobstructive pain or universal surgical benefit."
+    },
+    {
+      "id": "cp_escape_long",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39565607/",
+      "date": "2024 online; 2025 issue",
+      "level": "abstract",
+      "finding": "Long-term ESCAPE follow-up n86 evaluable, mean 98 months; pain scores 33 vs 51, complete pain relief 14/31 vs 6/30. Ductal clearance subgroup did not show better pain outcomes.",
+      "limitation": "Same trial, survivor/follow-up selection and postrandomization subgroup; not independent replication or causal duct-clearance contrast."
+    },
+    {
+      "id": "cp_pregabalin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40689827/",
+      "date": "2026-03-01 issue",
+      "level": "abstract",
+      "finding": "55 randomized painful CP patients without significant obstruction or ongoing inflammatory mass; 12-week pain benefit versus placebo. Exploratory QST parameters did not predict response.",
+      "limitation": "Small trial and adverse effects; negative exploratory prediction is not definitive absence of interaction. Different population from ESCAPE."
+    },
+    {
+      "id": "cp_nepert",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42749363/",
+      "date": "2026-09-16",
+      "level": "abstract",
+      "finding": "NCT05042284, 107 randomized; 12-week between-group Izbicki change -2.5 (CI -9.3 to 4.2), P=.49 for non-enteric-coated pancreatic enzymes versus placebo.",
+      "limitation": "Primary pain endpoint null; not a conclusion about indicated exocrine insufficiency treatment."
+    },
+    {
+      "id": "cp_qst_clusters",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42032416/",
+      "date": "2026-04-24",
+      "level": "abstract",
+      "finding": "264 CP participants clustered into sensitized n100 and nonsensitized n164 phenotypes; differences in physical/social functioning and fatigue.",
+      "limitation": "Cross-sectional algorithm-derived clusters; no independent longitudinal clinical response classifier."
+    },
+    {
+      "id": "cp_qst_multicenter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41951523/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "451 participants (251 CP, 200 controls) across two Indian centers showed widespread hyperalgesia measures and center-specific values.",
+      "limitation": "Cross-sectional comparison and different centers; possible overlap with other Indian studies not verified."
+    },
+    {
+      "id": "cp_qst_long",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41842672/",
+      "date": "2026",
+      "level": "abstract_and_selected_methods",
+      "finding": "Three-year prospective study n84 (35 recurrent AP and 49 CP); QST phenotype changed in 46% within first year and changes associated with pain interference and QoL.",
+      "limitation": "Mixed disease cohort, longitudinal association rather than externally calibrated treatment response prediction."
+    },
+    {
+      "id": "gs_gwas",
+      "url": "https://www.nature.com/articles/s41467-026-78644-0",
+      "date": "2026-10-22",
+      "level": "abstract",
+      "finding": "Trans-ancestry gallstone GWAS meta-analysis 100856 cases and 1596602 controls identified 116 risk loci (59 reported novel), with replication of compelling signals in All of Us.",
+      "limitation": "Susceptibility associations and colocalization do not identify symptom causality or individual response to surgery."
+    },
+    {
+      "id": "gs_baria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42888205/",
+      "date": "2026-10-16 online",
+      "level": "abstract",
+      "finding": "BARIA multi-omics study of 108 women with obesity (39 gallstone cases and 69 controls) combined stool, plasma and tissue measurements; VAT showed 57 differentially expressed genes, plasma bile-acid differences, limited microbiome differences.",
+      "limitation": "Cross-sectional selected female surgical cohort; no causality, no incident symptomatic outcome prediction. Data on reasonable request, no access verified."
+    },
+    {
+      "id": "gs_microbiome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41295300/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Integrated genetic, dietary and animal multi-omics study described microbiota/metabolite associations with gallstone disease.",
+      "limitation": "Mixed evidence types and animal model; not prospective clinical prediction or intervention proof."
+    },
+    {
+      "id": "gs_cbd_pilot",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42798203/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Pilot ERCP bile study reported nominal microbial and bile-acid differences in common bile duct stone cases, but none of the key associations survived FDR correction.",
+      "limitation": "CBD stones not gallbladder cholesterol stones; small selected procedural cohort and multiple testing. Preserve negative evidence."
+    },
+    {
+      "id": "gs_cgall",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38084426/",
+      "date": "2023-12-06",
+      "level": "abstract",
+      "finding": "C-GALL ISRCTN55215960, 434 randomized uncomplicated symptomatic gallstones; 18-month SF-36 bodily-pain AUC difference 0.0 (CI -1.7 to 1.7). Crossover and surgery uptake differed.",
+      "limitation": "Pragmatic strategy comparison, not equivalence proof for all outcomes or complicated biliary disease."
+    },
+    {
+      "id": "gs_cgall_hta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38943314/",
+      "date": "2024-06",
+      "level": "abstract",
+      "finding": "Same C-GALL trial: at 24 months 29.5% vs 70.5% had surgery; condition-specific QoL favored surgery despite no primary generic bodily-pain difference. NIHR funding.",
+      "limitation": "Same cohort, longer follow-up; distinct endpoint and timing. Not independent trial."
+    },
+    {
+      "id": "gs_secure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39167382/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "SECURE NTR4022, n1067 randomized; five-year pain-free state 62.8% versus 61.2% among observed participants; restrictive strategy did not demonstrate noninferiority. After cholecystectomy about 63% pain-free.",
+      "limitation": "Missing follow-up and postrandomization operation subset; no causal inference from operated-only comparison."
+    },
+    {
+      "id": "gs_perfect",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32889877/",
+      "date": "2020 online",
+      "level": "abstract",
+      "finding": "PERFECT NTR-7307 prospective n401; FD/IBS present in 34.9%. After cholecystectomy pain-free proportions 40.7% in FD/IBS group vs 64.4% otherwise.",
+      "limitation": "Observational clinical symptom overlap; not molecular prediction or randomized treatment interaction."
+    },
+    {
+      "id": "gs_success",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34379080/",
+      "date": "2021-08-11 online",
+      "level": "abstract_and_selected_results",
+      "finding": "SUCCESS/SECURE cohorts n1561 developed and externally validated clinical pain-reduction model; external C statistic .74 (CI .70-.78).",
+      "limitation": "External cohort partly shares hospitals at different times; conditional on undergoing surgery, not proof of who benefits versus no surgery."
+    },
+    {
+      "id": "gs_success_long",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40440684/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Five-year SUCCESS/SECURE model, same parent cohorts, external C statistic .75 (CI .70-.79) for clinically relevant pain reduction.",
+      "limitation": "Same two source cohorts and selected operated participants; no independent new cohort or molecular incremental value established."
+    },
+    {
+      "id": "gs_upgrade",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34715031/",
+      "date": "2021-10-27 online",
+      "level": "abstract",
+      "finding": "UPGRADE NL5954 n985 randomized after bariatric surgery; symptomatic gallstones 31/475 vs 47/484, RR .67 (CI .43-1.04; P=.071); prespecified baseline stone-status interaction reported. Public research funding and Zambon material support.",
+      "limitation": "Overall primary endpoint not significant; subgroup and surgery-type context; prevention, not treatment of existing symptomatic stones."
+    },
+    {
+      "id": "gs_upgrade_markers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37186289/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "UPGRADE secondary analysis n513; small ALP change but most metabolic and inflammatory blood marker changes did not differ.",
+      "limitation": "Same trial subset, not independent replication; routine biochemical markers not bile-acid multi-omics."
+    },
+    {
+      "id": "gs_upgrade_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42380928/",
+      "date": "2026",
+      "level": "systematic_review_abstract",
+      "finding": "Ten randomized trials, 3575 participants; pooled reduction in gallstone formation and symptomatic disease after bariatric surgery; cholecystectomy rate difference not significant.",
+      "limitation": "Includes prior trials, endpoint and population differences; not direct refutation of UPGRADE overall symptomatic primary null."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "AP_K85",
+      "code_candidate": "K85",
+      "scope": "Acute pancreatitis, with AP plus SIRS and severe AP separately identified; biliary, alcohol-related and hypertriglyceridemic etiologies not pooled for causal response claims.",
+      "pathogenesis": "Acinar calcium dysregulation, organelle stress and inflammatory injury can drive local and systemic complications. Endothelial injury and organ failure are downstream states, not identical to initiating causes.",
+      "molecular_axes": [
+        "ORAI1/CRAC",
+        "calcium and mitochondrial stress",
+        "TNF-alpha/ULBP/NKG2D immune-endothelial axis",
+        "etiology-specific lipid indices",
+        "SIRS and persistent organ failure"
+      ],
+      "historical_environment": "2015 preclinical human acinar and animal evidence preceded 2021 CARPO enrollment. CARPO publication 2026 primary null; later sponsor-announced redesigned phase 2b and funding dependency are distinct from confirmed registration or approval.",
+      "trials": [
+        {
+          "nct_id": "NCT04681066",
+          "asset": "zegocractin",
+          "target": "CRAC channel",
+          "funding_report": "CalciMedica",
+          "registry_start_secondary_mirror": "2021-03-24",
+          "published_randomized": 216,
+          "source_ids": [
+            "ap_carpo",
+            "ap_carpo_mirror",
+            "ap_next_design",
+            "ap_pipeline"
+          ]
+        },
+        {
+          "nct_id": "NCT04381169",
+          "asset": "fluid resuscitation strategies",
+          "funding_report": "Instituto de Salud Carlos III and others",
+          "published_interim_n": 249,
+          "source_ids": [
+            "ap_waterfall"
+          ]
+        },
+        {
+          "registry_id": "KCT0007422",
+          "registry_system": "Korea CRIS",
+          "asset": "crystalloid comparison",
+          "published_enrollment": 66,
+          "source_ids": [
+            "ap_fluid_korea"
+          ]
+        }
+      ],
+      "counterevidence": "Clinical organ failure prediction, endothelial markers and lipid indices already studied. CARPO primary null; enrichment not confirmed. No inference that preclinical anti-inflammatory effect establishes human efficacy.",
+      "source_ids": [
+        "ap_orai1",
+        "ap_ca_review",
+        "ap_carpo",
+        "ap_carpo_mirror",
+        "ap_next_design",
+        "ap_pipeline",
+        "ap_waterfall",
+        "ap_fluid_korea",
+        "ap_lipid_registry",
+        "ap_organ_model",
+        "ap_endothelial_tnf",
+        "ap_endothelial_prediction"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Separate acinar initiating injury and subsequent immune-endothelial dysfunction."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Etiology, severity and inflammatory markers are distinct axes; no automatic assignment."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct human tissue, clinical cohort and organ-failure prediction evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2015 mechanistic publication predates CARPO enrollment; private decision not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Primary-null CARPO and WATERFALL safety finding distinguished from planned development and supportive care trials."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Acute versus chronic pancreatitis injury/repair differ; common biliary trigger not equivalent to gallstone symptoms."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Incremental external value of an early endothelial panel beyond validated clinical organ-failure model needs exact overlap review."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing direct endothelial marker and severity studies strongly constrain generic novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CP_K86",
+      "code_candidate": "K86",
+      "scope": "Chronic pancreatitis (including obstructive and nonobstructive pain, hereditary/idiopathic etiologies); provisional K86 context not all other pancreatic disorders.",
+      "pathogenesis": "Persistent fibroinflammation, acinar injury and altered tissue organization coexist with ductal pathology and variable pain processing. Inherited risk, tissue state and nociceptive response are not interchangeable.",
+      "molecular_axes": [
+        "PRSS1/SPINK1/CTRC/CFTR risk context",
+        "acinar transitional states",
+        "CCR6–CCL20 immune crosstalk",
+        "stellate-cell activation",
+        "duct obstruction",
+        "dynamic QST pain phenotypes"
+      ],
+      "historical_environment": "Academic trials address intervention timing, central pain modulation and enzyme-associated hypotheses. ESCAPE enrolled 2011–2018; 2026 pregabalin and NEPERT reports address different symptomatic CP settings. No unverified commercial development chronology inferred.",
+      "trials": [
+        {
+          "registry_id": "ISRCTN45877994",
+          "registry_system": "ISRCTN",
+          "asset": "early surgery versus endoscopy-first",
+          "published_randomized": 88,
+          "source_ids": [
+            "cp_escape",
+            "cp_escape_long"
+          ]
+        },
+        {
+          "nct_id": "NCT05042284",
+          "asset": "non-enteric-coated pancreatic enzyme replacement",
+          "published_randomized": 107,
+          "source_ids": [
+            "cp_nepert"
+          ]
+        },
+        {
+          "registry_id": null,
+          "registry_system": "not retrieved",
+          "asset": "adjunctive pregabalin",
+          "published_randomized": 55,
+          "source_ids": [
+            "cp_pregabalin"
+          ]
+        }
+      ],
+      "counterevidence": "QST prediction failed in small pregabalin trial, QST phenotypes dynamically changed in longitudinal study, and duct clearance did not explain long-term pain in ESCAPE subgroup. Existing hereditary/idiopathic immune atlas and CP/PDAC comparison exclude generic single-cell rediscovery.",
+      "source_ids": [
+        "cp_genetics",
+        "cp_acinar",
+        "cp_spatial",
+        "cp_immune",
+        "cp_geo",
+        "cp_stroma",
+        "cp_escape",
+        "cp_escape_long",
+        "cp_pregabalin",
+        "cp_nepert",
+        "cp_qst_clusters",
+        "cp_qst_multicenter",
+        "cp_qst_long"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Fibroinflammation and altered pain processing distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Hereditary/idiopathic risk, tissue cell states and dynamic pain phenotypes differentiated."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct single-cell/CITE/TCR and longitudinal pain evidence identified."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical academic trial context known, registry/sponsor chronology incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Surgery, pregabalin and enzyme trials have distinct inclusion and outcomes; primary null and exploratory negative prediction retained."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "CP and PDAC fibroblast differences already compared, not evidence of individual malignant progression."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact independent longitudinal joint structural/QST prediction or tissue-outcome link needs verification."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct prior dynamic QST and immune state work; no generic subgroup novelty."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CHOLELITHIASIS_K80",
+      "code_candidate": "K80",
+      "scope": "Uncomplicated symptomatic gallbladder stones; obesity-related formation and post-bariatric prevention separate; CBD stones, cholecystitis, cholangitis and pancreatitis not merged.",
+      "pathogenesis": "Cholesterol/bile composition, transport, gallbladder function and metabolic context contribute to stone formation. Stone presence does not by itself determine whether abdominal pain is biliary.",
+      "molecular_axes": [
+        "bile acids and cholesterol transport",
+        "ABCG1 tissue expression and polygenic susceptibility",
+        "visceral adipose tissue",
+        "microbiome/metabolite associations",
+        "biliary colic versus FD/IBS"
+      ],
+      "historical_environment": "C-GALL and SECURE academic strategies evaluate symptom selection; UPGRADE recruited 2017–2018 to test prevention after bariatric surgery. Mechanistic multi-omics findings in 2026 postdate these studies, not evidence of private pre-start rationale.",
+      "trials": [
+        {
+          "registry_id": "ISRCTN55215960",
+          "registry_system": "ISRCTN",
+          "asset": "cholecystectomy versus conservative management",
+          "funding_report": "NIHR HTA",
+          "published_randomized": 434,
+          "source_ids": [
+            "gs_cgall",
+            "gs_cgall_hta"
+          ]
+        },
+        {
+          "registry_id": "NTR4022",
+          "registry_system": "Netherlands Trial Register",
+          "asset": "restrictive selection versus usual care",
+          "published_randomized": 1067,
+          "source_ids": [
+            "gs_secure",
+            "gs_success",
+            "gs_success_long"
+          ]
+        },
+        {
+          "registry_id": "NTR-7307",
+          "registry_system": "Netherlands Trial Register",
+          "asset": "PERFECT observational clinical study",
+          "published_enrollment": 401,
+          "source_ids": [
+            "gs_perfect"
+          ]
+        },
+        {
+          "registry_id": "NL5954",
+          "registry_system": "Netherlands Trial Register",
+          "asset": "ursodeoxycholic acid prophylaxis",
+          "funding_report": "Dutch public research and institutional funding; Zambon supplied materials",
+          "published_randomized": 985,
+          "source_ids": [
+            "gs_upgrade",
+            "gs_upgrade_markers"
+          ]
+        }
+      ],
+      "counterevidence": "Large genetic and human multi-omics studies exist. CBD bile pilot negative after FDR; C-GALL primary null, SECURE noninferiority not established, and clinical pain prediction independently evaluated. Prevention differs from existing-stone symptom relief.",
+      "source_ids": [
+        "gs_gwas",
+        "gs_baria",
+        "gs_microbiome",
+        "gs_cbd_pilot",
+        "gs_cgall",
+        "gs_cgall_hta",
+        "gs_secure",
+        "gs_perfect",
+        "gs_success",
+        "gs_success_long",
+        "gs_upgrade",
+        "gs_upgrade_markers",
+        "gs_upgrade_meta"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Stone formation and symptom attribution distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Stone site/composition, metabolic context and genetic susceptibility are not equivalent validated symptom subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Genetic, multi-omics and clinical model evidence including negative results."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Academic trial conduct and funding recorded; original registration/sponsor readbacks incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Clinical strategy trials and prevention RCT/meta-analysis separate; no current commercial pipeline completeness claimed."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Biliary disease may initiate AP but uncomplicated symptoms and severe AP outcomes differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently specific new molecular-to-symptom question justified by current accessible evidence."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Direct formation multi-omics and pain model evidence; do not force a candidate."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "AP_endothelium_increment_external",
+      "code_candidates": [
+        "K85"
+      ],
+      "scope": "Independent cohort of higher-risk AP with admission markers before new organ failure; prespecified etiologic and severity strata.",
+      "phenomenon": "Human immune-endothelial associations and small direct biomarker prediction study exist; clinical admission organ-failure models externally evaluated.",
+      "existing_overlap": "2026 TNF-endothelial clinical cohort n153, endothelial deterioration cohort n100, and multicenter clinical prediction study; sponsor LDH enrichment already proposed.",
+      "question": "Does a previously defined early endothelial injury marker panel improve external prediction of new organ failure beyond a locked clinical admission model and routine laboratory markers?",
+      "design": "Evidence review first; if justified, secondary analysis of consented existing clinical samples and records at pre-outcome landmark. Separate baseline existing failure, etiologic context, sampling timing and treatment confounding; independent calibration and discrimination, no treatment assignment.",
+      "primary_endpoint": "Incremental external prognostic value for prespecified new organ failure outcome.",
+      "falsifier": "Existing direct independent validation, no accessible paired clinical dataset, or no added calibrated predictive information.",
+      "decision": "conditional_exact_external_validation_review",
+      "evidence_ids": [
+        "ap_endothelial_tnf",
+        "ap_endothelial_prediction",
+        "ap_organ_model",
+        "ap_next_design"
+      ],
+      "next_evidence": "Appraise exact biomarker-plus-clinical model literature and independent outcome-linked samples; do not promote before overlap review.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CP_dynamic_QST_structure_overlap",
+      "code_candidates": [
+        "K86"
+      ],
+      "scope": "Existing longitudinal CP cohorts with pre-outcome QST and structural clinical measurements, separately from recurrent AP.",
+      "phenomenon": "QST phenotypes change over time, ductal clearance does not necessarily correspond with pain improvement, and exploratory QST prediction of pregabalin response was negative.",
+      "existing_overlap": "2026 longitudinal QST and cross-sectional clustering, negative small RCT prediction, and ESCAPE follow-up.",
+      "question": "Has a locked longitudinal model combining previous QST change with structural measures been externally validated for subsequent pain interference beyond baseline clinical pain?",
+      "design": "Evidence-only overlap check first; if unresolved and independent consented records available, observational landmark prediction with temporality and outcome separation. No causal treatment-response claims from observational data.",
+      "primary_endpoint": "Exact existing external validation decision; only if justified, incremental prediction of future pain interference.",
+      "falsifier": "Existing direct validation, no independent longitudinal data, or absent incremental prediction.",
+      "decision": "hold_for_overlap_and_paired_longitudinal_data",
+      "evidence_ids": [
+        "cp_qst_long",
+        "cp_qst_clusters",
+        "cp_escape_long",
+        "cp_pregabalin"
+      ],
+      "next_evidence": "Check exact joint QST/structural studies; public GSE165045 is mechanistic tissue data, not an outcomes cohort.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Does ORAI1 calcium entry contribute to acute pancreatic injury?",
+      "reason": "Direct human-acinar and animal evidence predates clinical program.",
+      "evidence_ids": [
+        "ap_orai1"
+      ]
+    },
+    {
+      "question": "Does CRAC inhibition improve all AP patients' solid food tolerance?",
+      "reason": "CARPO directly tested; overall primary endpoint null.",
+      "evidence_ids": [
+        "ap_carpo"
+      ]
+    },
+    {
+      "question": "Do endothelial injury and TNF-alpha markers associate with severe AP outcomes?",
+      "reason": "Two direct 2026 clinical studies; independent added predictive value is separate.",
+      "evidence_ids": [
+        "ap_endothelial_tnf",
+        "ap_endothelial_prediction"
+      ]
+    },
+    {
+      "question": "Do lipid indices stratify hypertriglyceridemic AP severity?",
+      "reason": "Large prospectively collected registry directly examined.",
+      "evidence_ids": [
+        "ap_lipid_registry"
+      ]
+    },
+    {
+      "question": "Are hereditary and idiopathic CP immune cell states different?",
+      "reason": "Direct CITE-seq/TCR and functional evidence.",
+      "evidence_ids": [
+        "cp_immune",
+        "cp_geo"
+      ]
+    },
+    {
+      "question": "Are CP QST phenotypes stable or associated with pain interference?",
+      "reason": "Direct longitudinal study identified dynamic states.",
+      "evidence_ids": [
+        "cp_qst_long"
+      ]
+    },
+    {
+      "question": "Can QST predict pregabalin response?",
+      "reason": "Direct exploratory analysis with negative result; no generic novelty.",
+      "evidence_ids": [
+        "cp_pregabalin"
+      ]
+    },
+    {
+      "question": "What multi-omic features distinguish obesity-associated gallstone disease?",
+      "reason": "Human BARIA tissue/plasma/stool study and other integrated work exist.",
+      "evidence_ids": [
+        "gs_baria",
+        "gs_microbiome"
+      ]
+    },
+    {
+      "question": "Do CBD stone bile microbiome and bile acids differ?",
+      "reason": "Direct pilot; key differences did not survive multiple-testing correction.",
+      "evidence_ids": [
+        "gs_cbd_pilot"
+      ]
+    },
+    {
+      "question": "Can clinical symptoms predict pain relief after cholecystectomy?",
+      "reason": "Externally evaluated short- and long-term models plus PERFECT evidence.",
+      "evidence_ids": [
+        "gs_success",
+        "gs_success_long",
+        "gs_perfect"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "accession": "GSE165045",
+      "source_id": "cp_geo",
+      "publication_source_id": "cp_immune",
+      "status": "public_repository_metadata_reviewed_not_downloaded",
+      "reported_donors": 12,
+      "reported_donor_groups": {
+        "hereditary": 5,
+        "idiopathic": 4,
+        "control": 3
+      },
+      "listed_GSM_records": 34,
+      "assay_records": {
+        "RNA": 12,
+        "CITE": 10,
+        "TCR": 12
+      },
+      "unique_BL_labels": 12,
+      "missing_CITE_BL_labels": [
+        "BL10",
+        "BL12"
+      ],
+      "donor_mapping_gate": "Five hereditary RNA titles repeat Her1. Do not treat title or assay rows as independent donor IDs; study-reported n=5 needs sample-level mapping confirmation.",
+      "outcome_scope": "No longitudinal pain or treatment outcome linkage established.",
+      "independent_validation": false
+    }
+  ],
+  "summary": {
+    "source_records": 38,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 10,
+    "unique_trial_ids": 9,
+    "unverified_registry_id_records": 1,
+    "official_registry_records": 0,
+    "public_dataset_metadata_records": 1,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 10,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
