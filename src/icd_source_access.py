@@ -126,8 +126,14 @@ def xml_receipt(record,raw):
     if b"<!ENTITY" in raw.upper():raise ValueError("XML entities refused")
     root=ET.fromstring(raw)
     if root.tag!="article":raise ValueError("unexpected XML document")
-    ids={x.get("pub-id-type"): (x.text or "").strip() for x in root.findall("./front/article-meta/article-id")}
-    if ids.get("pmid")!=record["pmid"] or ids.get("pmc","").removeprefix("PMC")!=record["pmcid"].removeprefix("PMC"):raise ValueError("XML identity mismatch")
+    ids=C.defaultdict(set)
+    for x in root.findall("./front/article-meta/article-id"):
+        ids[x.get("pub-id-type")].add((x.text or "").strip())
+    pmcs={v.removeprefix("PMC") for k in ("pmc","pmcid") for v in ids[k]}
+    if ids["pmid"]!={record["pmid"]} or pmcs!={record["pmcid"].removeprefix("PMC")}:raise ValueError("XML identity mismatch")
+    if record.get("version") is not None and ids["pmcid-ver"] and ids["pmcid-ver"]!={record["pmcid"]+"."+str(record["version"])}:raise ValueError("XML version mismatch")
+    if len(ids["doi"])>1:raise ValueError("conflicting XML DOI")
+    ids["doi"]=next(iter(ids["doi"]),None)
     if record.get("doi") and normdoi(ids.get("doi"))!=record["doi"]:raise ValueError("XML DOI mismatch")
     licenses=root.findall("./front/article-meta/permissions/license")
     links=[x.get("{http://www.w3.org/1999/xlink}href","") for x in licenses]

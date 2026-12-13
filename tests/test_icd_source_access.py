@@ -48,3 +48,10 @@ class AccessTest(unittest.TestCase):
                 self.assertEqual(r["pending_source_lookup"],1)
                 self.assertIsNone(r["fixed_paper_quota"])
                 fetch.assert_not_called()
+
+    def test_cloud_pmcid_alias_and_conflict(self):
+        a,_=parse_search(self.data(self.row()),self.batch,"h","now")
+        raw=self.xml().replace(b'pub-id-type="pmc">1',b'pub-id-type="pmcid">PMC1')
+        self.assertTrue(xml_receipt(a,raw)["saved"])
+        raw=raw.replace(b'<article-id pub-id-type="pmid">',b'<article-id pub-id-type="pmc">2</article-id><article-id pub-id-type="pmid">')
+        with self.assertRaises(ValueError):xml_receipt(a,raw)
