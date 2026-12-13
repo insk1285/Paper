@@ -1,4 +1,4 @@
-name: ICD consensus matched-peer gap screen
+name: 03 Consensus gap screen
 on:
   pull_request:
     paths: ['src/icd_consensus_gap.py','tests/test_icd_consensus_gap.py','.github/workflows/icd-consensus-gap.yml']

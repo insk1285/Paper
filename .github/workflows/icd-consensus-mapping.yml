@@ -1,4 +1,4 @@
-name: ICD consensus mapping (all disease categories)
+name: 02 Consensus mapping
 on:
   pull_request:
     paths: ['src/icd_consensus_mapping.py','tests/test_icd_consensus_mapping.py','.github/workflows/icd-consensus-mapping.yml']
