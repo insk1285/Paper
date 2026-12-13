@@ -76,6 +76,13 @@
           "temporal_role": "post_start",
           "url": "https://acrabstracts.org/abstract/safety-and-efficacy-of-azd0120-gc012f-a-dual-targeting-cd19-bcma-car-t-cell-therapy-in-refractory-systemic-lupus-erythematosus-phase-1-2-interim-results/",
           "finding": "Preliminary uncontrolled phase 1 findings, not definitive efficacy or a pre-start rationale."
+        },
+        {
+          "type": "sponsor_related_program_ind_announcement",
+          "date": "2023-11-27",
+          "temporal_role": "pre_start",
+          "url": "https://en.gracellbio.com/html/media/123.html",
+          "finding": "FDA IND clearance announced for a related phase 1/2 refractory SLE program; dual CD19/BCMA depletion rationale and prior oncology experience. Not established as the same registered trial."
         }
       ],
       "residual_gap_questions": [
@@ -84,7 +91,10 @@
         "Can findings be replicated with an independent cohort and clinically relevant comparator?"
       ],
       "novelty_validated": false,
-      "causal_attribution_validated": false
+      "causal_attribution_validated": false,
+      "known_overlap": [
+        "2023 sponsor already proposed broader B-cell and plasma-cell depletion; the dual-target concept itself is not a new research gap."
+      ]
     },
     {
       "nct_id": "NCT07194382",
@@ -95,8 +105,8 @@
       "asset": "AP02 inhaled nintedanib solution",
       "target_hypothesis": [],
       "modality": "inhaled formulation of existing drug",
-      "origin_status": "trial_design_context_only_pre_start_source_required",
-      "declared_context": "The registry describes inhaled delivery, placebo-controlled comparison, lung function and fibrosis endpoints, and eligibility after stopping oral nintedanib or pirfenidone. This establishes the trial design, not the sponsor's original rationale.",
+      "origin_status": "pre_start_related_program_clinical_evidence_reviewed",
+      "declared_context": "May 2025 sponsor disclosure and ATS phase 1 abstracts describe pulmonary delivery to increase lung exposure and limit systemic exposure; phase 2 started March 2026. The clinical development hypothesis is formulation and exposure, not a newly discovered disease subtype.",
       "sources": [
         {
           "type": "registered_trial_current_version",
@@ -104,22 +114,46 @@
           "temporal_role": "post_start",
           "url": "https://clinicaltrials.gov/study/NCT07194382",
           "finding": "Phase 2 inhaled nintedanib trial; no pre-start development rationale verified."
+        },
+        {
+          "type": "sponsor_phase1_results",
+          "date": "2025-05-20",
+          "temporal_role": "pre_start",
+          "url": "https://www.globenewswire.com/news-release/2025/05/20/3085270/0/en/Avalyn-Showcases-Clinical-Data-Across-Multiple-Pulmonary-Fibrosis-Programs-at-ATS-2025.html",
+          "finding": "Sponsor reported phase 1 lung exposure and systemic exposure findings for inhaled nintedanib."
+        },
+        {
+          "type": "conference_abstract",
+          "date": "2025-05-16",
+          "temporal_role": "pre_start",
+          "url": "https://academic.oup.com/ajrccm/article/211/Supplement_1/A2915/8333165",
+          "finding": "ATS 2025 conference abstract describes single ascending dose pharmacokinetics, including oral comparator and IPF patients. Date denotes conference start."
+        },
+        {
+          "type": "sponsor_post_start_publication_announcement",
+          "date": "2026-09-21",
+          "temporal_role": "post_start",
+          "url": "https://investors.avalynpharma.com/news-releases/news-release-details/avalyn-publishes-phase-1-data-highlighting-ap02s-lung-targeted",
+          "finding": "Detailed phase 1 results published after phase 2 initiation; not contemporaneous pre-start publication evidence."
         }
       ],
       "residual_gap_questions": [
-        "Does inhaled delivery alter lung exposure and tolerability relative to oral therapy?",
-        "Can molecular fibrosis phenotypes predict benefit?",
-        "Which prior treatment intolerance or response groups remain underrepresented?"
+        "Which molecular fibrosis phenotypes modify long-term response to inhaled therapy after accounting for exposure and disease severity?",
+        "Can longitudinal fibrosis-related protein or cell-state signatures predict progression or discontinuation across independent cohorts?"
       ],
       "novelty_validated": false,
-      "causal_attribution_validated": false
+      "causal_attribution_validated": false,
+      "known_overlap": [
+        "Inhaled versus oral exposure and short-term tolerability already studied in phase 1; do not frame these as novel by themselves.",
+        "Phase 2 already tests lung function and fibrosis measures versus placebo."
+      ]
     },
     {
       "nct_id": "NCT05638295",
       "reviewed_on": "2026-12-13",
       "indication": "KRAS G12C mutant solid tumors; cohort-specific exclusions",
-      "trial_start": null,
-      "sponsor_as_registered": null,
+      "trial_start": "2024-08-01",
+      "sponsor_as_registered": "National Cancer Institute (NCI)",
       "asset": "sotorasib + panitumumab",
       "target_hypothesis": [
         {
@@ -132,8 +166,8 @@
         }
       ],
       "modality": "targeted combination",
-      "origin_status": "trial_design_context_only_pre_start_source_required",
-      "declared_context": "Cohort II requires progression after a KRAS G12C inhibitor; cohort I excludes colorectal and non-small-cell lung cancer. Keep cohorts distinct and do not attribute the rationale to a company without a source.",
+      "origin_status": "pre_start_external_mechanistic_evidence_reviewed",
+      "declared_context": "2020 preclinical CRC work identified EGFR signaling and ERK rebound as contributors to limited KRAS G12C inhibitor response. This is relevant external combination rationale, not direct evidence of the NCI trial decision or transfer to all solid tumors. Trial cohort I excludes CRC and NSCLC; cohort II is prior KRAS G12C inhibitor progression.",
       "sources": [
         {
           "type": "registered_trial_current_version",
@@ -141,14 +175,47 @@
           "temporal_role": "retrieved_current_version",
           "url": "https://clinicaltrials.gov/study/NCT05638295",
           "finding": "Cohort-specific eligibility and combination design; original dated rationale not yet reviewed."
+        },
+        {
+          "type": "external_primary_mechanistic_study",
+          "date": "2020-05-19",
+          "temporal_role": "pre_start",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32430388/",
+          "finding": "CRC preclinical models implicated EGFR feedback; tumor context must not be generalized to the trial's non-CRC cohort."
+        },
+        {
+          "type": "post_start_primary_resistance_study",
+          "date": "2025",
+          "temporal_role": "post_start",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39914665/",
+          "finding": "Acquired RAS/MAPK alterations studied in patients with CRC and NSCLC; scope differs from basket trial.",
+          "date_precision": "year"
+        },
+        {
+          "type": "post_start_primary_resistance_study",
+          "date": "2026-05-21",
+          "temporal_role": "post_start",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42167227/",
+          "finding": "CRC paired biopsies analyzed using exome sequencing and spatial transcriptomics, with genetic and adaptive resistance states. Online publication date; not direct basket trial outcome."
+        },
+        {
+          "type": "current_trial_objectives_and_eligibility",
+          "date": "2026-10-01",
+          "temporal_role": "post_start",
+          "url": "https://clinicaltrials.gov/study/NCT05638295",
+          "finding": "Trial already includes ctDNA, concomitant mutations, KRAS allele fraction, ERK and PI3K activation as exploratory objectives."
         }
       ],
       "residual_gap_questions": [
-        "Which acquired resistance mechanisms differ by tumor tissue?",
-        "What molecular features predict added benefit from EGFR blockade after KRAS G12C inhibitor progression?"
+        "In the non-CRC/non-NSCLC cohort, which tissue-specific baseline and acquired cell states predict combination benefit beyond the trial's existing correlative markers?",
+        "Can an independent cohort and matched experimental model falsify tissue-specific transfer of EGFR feedback and combination sensitivity?"
       ],
       "novelty_validated": false,
-      "causal_attribution_validated": false
+      "causal_attribution_validated": false,
+      "known_overlap": [
+        "ctDNA, concomitant mutations, allele fraction, ERK/PI3K signaling are already specified exploratory endpoints.",
+        "CRC paired exome/spatial adaptive resistance work exists; generic CRC resistance mapping is not a novelty claim."
+      ]
     }
   ]
 }
