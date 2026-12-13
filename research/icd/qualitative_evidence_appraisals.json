@@ -629,6 +629,175 @@
           "population_and_design"
         ]
       }
+    },
+    {
+      "pmid": "41419941",
+      "code": "I95",
+      "assessment_identity_sha256": "f264c1afea6e66470c930356b14708bc9ea14981d3e642f44d126e3f23ceeac5",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Documented source correction: abstract uses accuracy wording, Results reports mean ROC-AUC 0.79 for SVC. Null GWAS must remain visible; no model causal or clinical efficacy validation.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49095732789,
+      "source_access_status": "publisher_main_text_sections_available_supplements_unreviewed",
+      "review_scope": "Selected publisher Methods, Results, Discussion and figure/table descriptions; supplement files not reviewed",
+      "next_evidence_actions": [
+        "Inspect supplementary results and exact model feature-selection design.",
+        "Request authorized individual-level data if justified.",
+        "Check independent age- and phenotype-matched cohort."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Methods: Participant recruitment",
+          "rationale": "Human orthostatic hypotension in people aged 90+, assessed on two visits; standing and sitting thresholds differ. Not all I95 hypotension."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Methods: Participant recruitment; Results: GWAS and transcriptome analysis",
+          "rationale": "Moscow-region recruitment 2019–2023; WGS 2526, methylation 910 and RNA 391. Modality counts must not be summed as independent participants."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Methods: DNA extraction and methylation analysis; RNA extraction and sequencing",
+          "rationale": "Blood WGS, EPIC methylation array and total-RNA profiling; separate measurement layers."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Results: GWAS; Predictive models; Transcriptome analysis, Figures 4–5",
+          "rationale": "No genome-wide significant variants. SVC mean ROC-AUC 0.79, not classification accuracy despite abstract wording. 713 adjusted significant expression findings reported; verify full effect estimates, covariates, held-out data and supplement."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Results: Transcriptome analysis; Discussion: Overall findings",
+          "rationale": "Inflammatory enrichment and hypomethylation are associations in elderly blood; distinguish disease effects, aging and compensatory changes; causal pathway validation absent."
+        },
+        "limitations_and_bias": {
+          "status": "unresolved",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Methods: Participant recruitment; Predictive models; Data availability",
+          "rationale": "Very old regional population and mixed standing/sitting protocols; verify feature-selection nesting, medication adjustment, leukocyte composition and external validation."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Methods: Bioinformatic analysis; Predictive models; Data availability",
+          "rationale": "Methods describe WGS/array/RNA analysis and resampling, but individual data require authorized author request and supplementary/code review."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Results: Genome-wide association study; Predictive models; Transcriptome analysis",
+          "rationale": "Joint genetic, methylation and expression characterization of OH is already published; repeating broad multi-omics analysis alone is not novel."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://link.springer.com/article/10.1186/s13148-025-02019-3",
+          "locator": "Methods: Participant recruitment; Discussion",
+          "rationale": "Transfer to cardiac arrest or general adult hypotension requires comparable age, phenotype, blood sampling and controls. Cannot treat cross-validated AUC as an independently validated clinical prediction tool."
+        }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "bce37a7e118566e8b274f072869f49d0ebf851fe9f45c8765a1d954222561b37",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope",
+          "population_and_design"
+        ]
+      }
+    },
+    {
+      "pmid": "39604464",
+      "code": "J80",
+      "assessment_identity_sha256": "eb894498850a10694929edd6e15051ccac78837aa3393497b227ef006fa5fcd4",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Source inconsistency and partial confirmation matter: abstract versus Results ARDS denominators differ; measured results do not uniformly reproduce all eight MR associations. No completed full-text or supplement appraisal.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49095732789,
+      "source_access_status": "publisher_main_text_sections_available_supplements_unreviewed",
+      "review_scope": "Selected publisher Methods, Results, Discussion and figure/table descriptions; supplement files not reviewed",
+      "next_evidence_actions": [
+        "Reconcile 375 versus 357 cases using release-specific GWAS source.",
+        "Verify Tables 1–3 and all supplementary tests, correction and instrument overlap.",
+        "Distinguish clinical measurement replication from independent genetic causal replication."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Methods: Clinical cohort and sample collection",
+          "rationale": "ARDS, Berlin-defined clinical phenotype; FinnGen genetic endpoint requires release-specific coding check."
+        },
+        "population_and_design": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Abstract; Methods: Clinical cohort; Results: Defining causal link",
+          "rationale": "Abstract 375 ARDS cases, Results 357; total FinnGen participants 406893 reported. Clinical specimens 24 patients, pulmonary edema fluid from 19. Methods and comparison groups require reconciliation with supplement."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Methods: Clinical cohort; GWAS summary data sources",
+          "rationale": "Genetically predicted lipid species and immune traits plus LC-MS/MS of clinical specimens; distinguish directly measured lipids from genetic proxies and serum/plasma terminology."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Results: Table 1 and Figure 2; Supplementary Tables 1–3 references",
+          "rationale": "Eight nominal MR associations; five reported directionally consistent measured lipid findings, two without significant trends and one not calculable. Assess multiplicity across 179 lipids, case count discrepancy, sample sizes and effect estimates before validation."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Methods: Clinical cohort; Results: Figure 2",
+          "rationale": "Small measured-lipid cohort is a complementary assay, not independent replication of genetic causal effects. Confirm comparator definition, grouping and sample overlap."
+        },
+        "limitations_and_bias": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Results: Table 1; Figure 2; Discussion",
+          "rationale": "Nominal threshold and uncertain case count; clinical sampling and disease severity may affect measured lipids. Verify multiple-testing and reverse-MR findings."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Results: Immune-cell mediation; Figure 3; Discussion",
+          "rationale": "Two-step MR estimates small immune-cell mediation components; biological mechanism and intervention effects not directly validated."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Methods: GWAS sources; Instrument selection; Statistical analysis",
+          "rationale": "GWAS catalog lipid and immune accession ranges, LD clumping, F statistic filter and sensitivity methods documented. Exact FinnGen release and full instrument/supplement files still needed."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Results: Defining causal link; Figure 3",
+          "rationale": "Lipidome-to-ARDS MR, clinical metabolite comparisons and immune-cell mediation already studied; generic lipid MR is not a novel question."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://www.nature.com/articles/s41598-024-80985-z",
+          "locator": "Methods: GWAS summary sources; Results: Reverse MR",
+          "rationale": "Transferring this method requires distinct valid outcome phenotype, ancestry, data overlap and power checks; user leads MR analysis."
+        }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "b9d692eb381e6e088b9f2609813daba5b735e5d496ab98056235bf7e829e9519",
+        "scope_status": "reference_scheme_disease_title_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope"
+        ]
+      }
     }
   ]
 }

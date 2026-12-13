@@ -1,7 +1,7 @@
 name: ICD acquired paper digest
 on:
   pull_request:
-    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','research/icd/evidence/GSE311180_20261213/verified_manifest.json','ops/ICD_SOURCE_OBSERVATION_REUSE.md','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
+    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','research/icd/evidence/GSE311180_20261213/verified_manifest.json','ops/ICD_SOURCE_OBSERVATION_REUSE.md','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','src/icd_source_access.py','tests/test_icd_source_access.py','research/icd/source_access_checkpoint.json','ops/ICD_FULL_TEXT_SOURCE_ACCESS.md','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
   workflow_run:
     workflows: ['ICD uploaded paper evidence and full-scope planning']
     types: [completed]
@@ -22,13 +22,14 @@ jobs:
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49090372243' }}
+      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49097209864' }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_digest.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_deep_digest.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_candidate_feasibility_review.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_qualitative_assessment.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_source_access.py'
       - name: Restore verified readout and collection checkpoints
         run: |
           set -euo pipefail
@@ -143,6 +144,31 @@ jobs:
               assert sum(sum(v["invalid_values"].values()) for v in m["column_qc"].values())==16
               assert not m["analysis_ready"] and not m["count_based_differential_expression_performed"]
               print("ICD_ACTUAL_INCREMENTAL_SOURCE_REUSE_VERIFIED",json.dumps({"source_run":s["source_run"],"reusable_source_observations":s["source_observation_count"],"reopened_appraisals":s["stale_appraisal_scope_rows"],"new_candidate_review":f["current_snapshot_priority_reviews"],"processed_file_readback":f["processed_data_file_readbacks"],"matched_samples":m["exact_matched_samples"],"paired_donors":len(m["exact_matched_ais_paired_donors"]),"missing_values":16,"validated_novelty":0}))
+          PY
+      - name: Inventory full-text access requirements without source retries
+        run: |
+          PYTHONPATH=src python src/icd_source_access.py --digest result --checkpoint research/icd/source_access_checkpoint.json --output result/source_access
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("result/source_access")
+          s=json.loads((p/"summary.json").read_text())
+          q=json.loads(Path("result/qualitative/summary.json").read_text())
+          rows=json.loads((p/"source_access_inventory.json").read_text())
+          assert s["source_run"]==q["source_run"]
+          assert len({r["pmid"] for r in rows})==len(rows)==s["review_pmids"]
+          assert sum(s["access_status_counts"].values())==len(rows)
+          assert s["scope_tasks"]==q["scope_route_counts"].get("full_text_evidence_required",0)+q["scope_route_counts"].get("source_access_review_required",0)
+          assert s["new_source_requests"]==s["full_text_appraised"]==s["validated_novelty"]==0
+          assert s["fixed_paper_quota"] is None
+          if s["source_run"]==49095732789 and len(json.loads(Path("research/icd/qualitative_evidence_appraisals.json").read_text())["appraisals"])==9 and json.loads(Path("result/deep/summary.json").read_text())["review_registry_version"]==3:
+              assert q["paper_inventory"]==34735 and q["recorded_appraisal_scope_rows"]==2
+              assert q["recorded_domain_findings"]==19 and q["recorded_domain_finding_status_counts"]=={"supported_for_declared_use":7,"unresolved":12}
+              assert q["source_observation_count"]==26 and q["stale_appraisal_scope_rows"]==7
+              assert s["review_pmids"]==9739 and s["scope_tasks"]==10031
+              assert s["pilot_operator_readback_rows"]==10 and s["pending_source_lookup"]==9729
+              assert s["source_hold"]["type"]=="TimeoutError" and len(s["source_hold"]["batch_pmids"])==80
+              print("ICD_ACTUAL_SOURCE_ACCESS_AND_APPRAISAL_VERIFIED",json.dumps({"source_run":s["source_run"],"review_pmids":s["review_pmids"],"access_counts":s["access_status_counts"],"recorded_appraisals":q["recorded_appraisal_scope_rows"],"domain_findings":q["recorded_domain_findings"],"source_observations":q["source_observation_count"],"source_hold":s["source_hold"]["type"],"validated_novelty":0}))
           PY
       - uses: actions/upload-artifact@v4
         with:
