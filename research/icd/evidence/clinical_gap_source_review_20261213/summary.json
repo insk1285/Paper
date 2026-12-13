@@ -1,0 +1,37 @@
+{
+  "scientific_stop_trials": 1133,
+  "trials_with_numeric_references": 437,
+  "unique_pmid_candidates_linked_to_selected_trials": 1375,
+  "paper_trial_links": 1415,
+  "source_review_routes": {
+    "post_start_registry_result_reference_scope_review": 9,
+    "publication_or_trial_start_date_review": 661,
+    "pre_start_context_scope_review": 391,
+    "post_start_exact_nct_source_review": 344,
+    "post_start_indirect_context_review": 10
+  },
+  "trial_flags_nonexclusive": {
+    "no_numeric_linked_reference": 696,
+    "pre_start_reference_candidate": 50,
+    "post_start_exact_nct_reference_candidate": 215,
+    "both_pre_start_and_post_start_exact_nct": 18,
+    "non_numeric_reference_present": 24
+  },
+  "paper_fulltext_routes": {
+    "pmc_candidate_access_and_license_check": 606,
+    "abstract_only_fulltext_discovery": 725,
+    "fulltext_or_abstract_required": 44
+  },
+  "curated_feasibility_appraisals": 5,
+  "curated_decisions": {
+    "conditional_mechanistic_context_only": 3,
+    "hold_endpoint_and_assay_mismatch": 1,
+    "hold_direct_response_missing": 1
+  },
+  "input_sha256": {
+    "chronology_summary": "5b064edecf1c52835eb82559801b8cb6b62163df294e5622ae241c9794a30cee",
+    "adjudication_summary": "e966481b8a4595ff1e08374dae2ab78b41e6b51fd6c0d01932859984a81d3f52"
+  },
+  "validated_novelty": 0,
+  "research_ready": 0
+}

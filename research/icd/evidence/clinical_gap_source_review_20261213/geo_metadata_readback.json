@@ -1,0 +1,123 @@
+{
+  "checked_on": "2026-12-13",
+  "scope": "aggregate sample metadata; not count matrices or treatment response data",
+  "datasets": [
+    {
+      "accession": "GSE181764",
+      "metadata_files": [
+        {
+          "file": "GSE181764-GPL21697_series_matrix.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE181nnn/GSE181764/matrix/GSE181764-GPL21697_series_matrix.txt.gz",
+          "samples": 1,
+          "characteristics": {
+            "tissue": {
+              "adult heart IVS": 1
+            },
+            "disease status": {
+              "Normal": 1
+            }
+          },
+          "person_id_counts": {}
+        },
+        {
+          "file": "GSE181764-GPL24676_series_matrix.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE181nnn/GSE181764/matrix/GSE181764-GPL24676_series_matrix.txt.gz",
+          "samples": 8,
+          "characteristics": {
+            "tissue": {
+              "adult heart IVS": 8
+            },
+            "disease status": {
+              "Normal": 1,
+              "Obstructive HCM": 1,
+              "Non-Obstructive HCM": 6
+            }
+          },
+          "person_id_counts": {}
+        }
+      ]
+    },
+    {
+      "accession": "GSE282122",
+      "metadata_files": [
+        {
+          "file": "GSE282122_series_matrix.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE282nnn/GSE282122/matrix/GSE282122_series_matrix.txt.gz",
+          "samples": 216,
+          "characteristics": {
+            "tissue": {
+              "gut": 216
+            },
+            "disease": {
+              "UC": 108,
+              "CD": 96,
+              "Healthy": 12
+            },
+            "site": {
+              "Rectum": 58,
+              "Descending_Colon": 60,
+              "Ascending_Colon": 38,
+              "Terminal_Ileum": 36,
+              "Sigmoid": 24
+            },
+            "inflammation": {
+              "Inflamed": 104,
+              "Non_Inflamed": 100,
+              "Healthy": 12
+            },
+            "treatment": {
+              "Post": 100,
+              "Pre": 104,
+              "None": 12
+            },
+            "batch": {
+              "Batch_1": 52,
+              "Batch_2": 61,
+              "Batch_3": 79,
+              "Batch_4": 24
+            }
+          },
+          "person_id_counts": {
+            "patient": 41
+          }
+        }
+      ]
+    },
+    {
+      "accession": "GSE29801",
+      "metadata_files": [
+        {
+          "file": "GSE29801_series_matrix.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29801/matrix/GSE29801_series_matrix.txt.gz",
+          "samples": 293,
+          "characteristics": {
+            "tissue": {
+              "macular RPE-choroid": 91,
+              "extramacular RPE-choroid": 84,
+              "macular Retina": 60,
+              "extramacular Retina": 58
+            },
+            "ocular disease": {
+              "normal": 151,
+              "AMD": 142
+            },
+            "amd classification": {
+              "normal": 151,
+              "dry AMD": 61,
+              "MD1": 20,
+              "GA": 8,
+              "CNV": 16,
+              "MD2": 13,
+              "clinical AMD diagnosis": 12,
+              "GA/CNV": 12
+            },
+            "patient identifier": {
+              "unique_values": 98
+            }
+          },
+          "person_id_counts": {}
+        }
+      ]
+    }
+  ]
+}
