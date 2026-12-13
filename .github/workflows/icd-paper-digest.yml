@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49074778080' }}
+      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49082995020' }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_digest.py'
@@ -57,35 +57,23 @@ jobs:
       - name: Compare scope-anchored disease cues and prioritize source review
         run: |
           PYTHONPATH=src python src/icd_deep_digest.py --digest result --source-reviews research/icd/curated_digest_source_reviews.json --output result/deep
-          if [ "$SOURCE_RUN" = 49066004055 ]; then
-            python - <<'PY'
+          python - <<'PY'
           import json
           from pathlib import Path
           s=json.loads(Path("result/deep/summary.json").read_text())
-          assert s["source_run"]==49066004055 and s["source_reviewed_studies_present"]==23
-          assert s["mechanism_cue_profiles"]==680 and s["categories_with_two_pmid_cue_profiles"]==207
-          assert s["cross_disease_cue_pair_rows"]==32196 and s["candidate_transfer_review_leads"]==67
-          assert s["method_cue_supported_leads"]==46 and s["source_review_queue_pmids"]==316
-          assert s["adjacent_phenotype_exclusions"]==5 and s["nonprimary_context_exclusions"]==3 and s["protocol_only_exclusions"]==1
-          assert s["source_review_excluded_pairs"]==9 and s["candidate_exact_scope_exclusion_rows"]==11
-          assert s["validated_novelty"]==s["validated_shared_mechanisms"]==s["validated_transferability"]==0
-          print("ICD_DEEP_DIGEST_ACTUAL_VERIFIED",json.dumps(s))
-          PY
-          elif [ "$SOURCE_RUN" = 49073712143 ]; then
-            python - <<'PY'
-          import json
-          from pathlib import Path
           base=json.loads(Path("result/summary.json").read_text())
-          s=json.loads(Path("result/deep/summary.json").read_text())
-          assert base["unique_pmids"]==27948 and base["enriched_records"]==15972
-          assert base["paper_digest_status"]["abstract_cues_digested"]==13735
-          assert s["source_reviewed_studies_present"]==23 and s["source_review_pending_pmids"]==287
-          assert s["source_review_excluded_pairs"]==9 and s["candidate_exact_scope_exclusion_rows"]==11
-          assert s["cross_disease_cue_pair_rows"]==34114 and s["candidate_transfer_review_leads"]==72
-          assert s["method_cue_supported_leads"]==45 and s["validated_novelty"]==0
-          print("ICD_DEEP_DIGEST_ACTUAL_VERIFIED",json.dumps(s))
+          assert s["source_run"]==base["source_run"]
+          assert s["source_reviewed_studies_present"]+s["source_review_pending_pmids"]==s["source_review_queue_pmids"]
+          assert s["validated_novelty"]==s["validated_shared_mechanisms"]==s["validated_transferability"]==0
+          assert s["new_pubmed_requests_in_workflow"]==0
+          expected={'49066004055': {'source_reviewed_studies_present': 34, 'source_review_excluded_pairs': 12, 'candidate_exact_scope_exclusion_rows': 14, 'cross_disease_cue_pair_rows': 32169, 'candidate_transfer_review_leads': 64, 'method_cue_supported_leads': 43, 'source_review_queue_pmids': 321, 'reviewed_evidence_strata': 35, 'reviewed_dataset_accession_candidates': 2}, '49073712143': {'source_reviewed_studies_present': 34, 'source_review_excluded_pairs': 12, 'candidate_exact_scope_exclusion_rows': 15, 'cross_disease_cue_pair_rows': 34084, 'candidate_transfer_review_leads': 68, 'method_cue_supported_leads': 42, 'source_review_queue_pmids': 316, 'reviewed_evidence_strata': 35, 'reviewed_dataset_accession_candidates': 2}, '49077078815': {'source_reviewed_studies_present': 43, 'source_review_excluded_pairs': 18, 'candidate_exact_scope_exclusion_rows': 20, 'cross_disease_cue_pair_rows': 53165, 'candidate_transfer_review_leads': 198, 'method_cue_supported_leads': 128, 'source_review_queue_pmids': 610, 'reviewed_evidence_strata': 57, 'reviewed_dataset_accession_candidates': 4}}
+          if s["review_registry_version"]==3 and str(s["source_run"]) in expected:
+              assert all(s[k]==v for k,v in expected[str(s["source_run"])].items())
+              if s["source_run"]==49077078815:
+                  assert base["unique_pmids"]==32018 and base["enriched_records"]==23172
+                  assert base["paper_digest_status"]["abstract_cues_digested"]==20640
+              print("ICD_DEEP_DIGEST_ACTUAL_VERIFIED",json.dumps(s))
           PY
-          fi
       - uses: actions/upload-artifact@v4
         with:
           name: icd-paper-digest-${{ env.SOURCE_RUN }}

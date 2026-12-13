@@ -143,7 +143,22 @@ def build(digest,review_path):
     queue=[queue_entry(p,v) for p,v in priority.items()]
     queue.sort(key=lambda r:(r["source_review_status"]!="pending",r["paper_digest_status"]!="metadata_pending",-len(r["review_reasons"]),int(r["pmid"])))
     joined=[r|{"present_in_saved_digest":r["pmid"] in papers} for r in reviewed["studies"]]
+    strata=C.defaultdict(set)
+    accession_refs=C.defaultdict(list)
+    for item in joined:
+        if not item["present_in_saved_digest"]:continue
+        for label in item.get("evidence_strata",[]):strata[label].add(item["pmid"])
+        for dataset in item.get("dataset_candidates",[]):
+            accession_refs[dataset["id"]].append({"pmid":item["pmid"],"target_codes":item.get("target_codes",[]),
+                "adjacent_not_equivalent_codes":item.get("adjacent_not_equivalent_codes",[]),"dataset":dataset})
+    reviewed_evidence={"source_run":s["source_run"],"review_registry_version":reviewed.get("version"),
+        "strata":[{"stratum":k,"pmids":sortids(v)} for k,v in sorted(strata.items())],
+        "dataset_references":[{"id":k,"references":v,"files_verified":False,"independence_verified":False,
+            "reuse_review_required":len(v)>1 or any(x["dataset"].get("reused_in_publication") for x in v)}
+            for k,v in sorted(accession_refs.items())],"validated_novelty":False}
     report={"source_run":s["source_run"],"new_pubmed_requests_in_workflow":0,
+            "review_registry_version":reviewed.get("version"),"reviewed_evidence_strata":len(strata),
+            "reviewed_dataset_accession_candidates":len(accession_refs),
             "mechanism_cue_profiles":len(profiles),"categories_with_two_pmid_cue_profiles":len({r["code"] for r in profiles}),
             "mechanism_cue_types":len(bymechanism),"cross_disease_cue_pair_rows":len(pairs),"unique_disease_pairs":len({(r["code_a"],r["code_b"]) for r in pairs}),
             "cross_chapter_pair_rows":sum(not r["same_chapter"] for r in pairs),
@@ -158,13 +173,13 @@ def build(digest,review_path):
             "source_review_excluded_pairs":len(adjacent),
             "candidate_exact_scope_exclusion_rows":sum(len(r["target_exact_scope_exclusions"]) for r in briefs),
             "validated_shared_mechanisms":0,"validated_transferability":0,"validated_novelty":0}
-    return report,profiles,pairs,leads,briefs,queue,joined,adjacent
+    return report,profiles,pairs,leads,briefs,queue,joined,adjacent,reviewed_evidence
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--digest",required=True,type=Path);p.add_argument("--source-reviews",required=True,type=Path);p.add_argument("--output",required=True,type=Path)
     a=p.parse_args(); result=build(a.digest,a.source_reviews);a.output.mkdir(parents=True,exist_ok=True)
-    names=("summary.json","mechanism_cue_profiles.json","cross_disease_cue_comparisons.json","candidate_method_transfer_review.json","candidate_deep_digest.json","source_review_queue.json","reviewed_studies.json","adjacent_phenotype_exclusions.json")
+    names=("summary.json","mechanism_cue_profiles.json","cross_disease_cue_comparisons.json","candidate_method_transfer_review.json","candidate_deep_digest.json","source_review_queue.json","reviewed_studies.json","adjacent_phenotype_exclusions.json","reviewed_evidence_strata.json")
     for n,o in zip(names,result):write(a.output/n,o)
     print("ICD_DEEP_DIGEST",json.dumps(result[0]),flush=True)
 if __name__=="__main__":main()

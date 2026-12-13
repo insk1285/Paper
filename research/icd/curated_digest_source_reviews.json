@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "policy": "Curated partial-source reviews, not complete full-text appraisal. Reported findings remain study-specific. No claim of novelty, causal equivalence or independent replication.",
+  "version": 3,
+  "policy": "Curated partial-source reviews, not complete full-text appraisal. Reported findings remain study-specific. No claim of novelty, causal equivalence or independent replication. Evidence strata separate phenotype, model and assay; accession references do not verify files or cohort independence.",
   "review_date": "2026-12-13",
   "studies": [
     {
@@ -630,6 +630,782 @@
         "Animal and cell-line effects are not human therapeutic efficacy; verify cell state definition and time point."
       ],
       "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "35150462",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35150462/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "COVID-19 ARDS with/without PE, influenza ARDS comparator",
+      "target_codes": [
+        "I26"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Matched groups of 15 each, PEA and ELISA",
+      "reported_findings": "Individual markers largely did not differentiate groups; pooled COVID-19 had higher aggregate endothelial, platelet and coagulation scores than influenza.",
+      "reported_features": "thrombosis pathway scores",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [
+        "platelets",
+        "endothelial cells"
+      ],
+      "evidence_strata": [
+        "human_infection_associated_PE",
+        "ARDS_comparator",
+        "targeted_proteomics"
+      ],
+      "reviewer_cautions": [
+        "Pooled infection contrast is not a PE-specific effect."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "36274391",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36274391/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Acute isolated PE vs PE with DVT vs isolated DVT",
+      "target_codes": [
+        "I26"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "693 confirmed VTE patients; 135 platelet-related PEA proteins; LASSO",
+      "reported_findings": "33 and 30 proteins selected for respective PE contrasts; distinct inferred release pathways.",
+      "reported_features": "platelet releasate, shedding/vesicles vs granules",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [
+        "platelets"
+      ],
+      "evidence_strata": [
+        "human_acute_isolated_PE",
+        "human_DVT_associated_PE",
+        "targeted_proteomics"
+      ],
+      "reviewer_cautions": [
+        "Keep PE subtypes separate; release mechanisms inferred; external validation needed."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "37209232",
+      "source": "https://link.springer.com/article/10.1007/s10974-023-09650-8",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Adult degenerative scoliosis rat paravertebral muscle",
+      "target_codes": [
+        "M41"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Rat model; proteomics, networks, immunofluorescence",
+      "reported_findings": "177 differential proteins and NET-related enrichment in muscle.",
+      "reported_features": "NETs, fibrosis, complement",
+      "gene_or_protein_mentions": [
+        "FGB",
+        "APOE",
+        "FGG",
+        "THBS1",
+        "FN1",
+        "PF4",
+        "MPO",
+        "C1QA",
+        "C1QB"
+      ],
+      "cell_type_mentions": [
+        "neutrophils"
+      ],
+      "evidence_strata": [
+        "animal_adult_degenerative_scoliosis",
+        "paravertebral_muscle",
+        "proteomics"
+      ],
+      "reviewer_cautions": [
+        "Not a human AIS cohort."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "37778899",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37778899/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Mumps vaccine cytokine responses",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "B26"
+      ],
+      "nonprimary_context_codes": [
+        "B05"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "GWAS, 11 immune outcomes, n=1406",
+      "reported_findings": "Four cytokine traits had significant loci; SIGLEC-region variants associated with reduced IL-1beta and TNF responses.",
+      "reported_features": "rs872629, rs1106476",
+      "gene_or_protein_mentions": [
+        "SIGLEC5",
+        "SIGLEC14",
+        "IL1B",
+        "TNF",
+        "IFNG",
+        "IL2"
+      ],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "human_mumps_vaccine_response",
+        "gwas"
+      ],
+      "reviewer_cautions": [
+        "Vaccine immune phenotype, not active infection; earlier preprint is same work."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13",
+      "related_publication_pmids": [
+        "37205333"
+      ],
+      "cohort_independence_verified": false
+    },
+    {
+      "pmid": "38273106",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38273106/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "OCD donor microbiota transplanted to mice",
+      "target_codes": [
+        "F42"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "16S, serum/mPFC metabolomics, mouse transfer and interventions",
+      "reported_findings": "Recipient mice developed behavioral and inflammatory changes with succinate accumulation; intervention partly alleviated changes.",
+      "reported_features": "succinate, gut-brain signaling",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [
+        "neurons"
+      ],
+      "evidence_strata": [
+        "human_OCD_donor",
+        "mouse_microbiota_transfer",
+        "metabolomics",
+        "16S"
+      ],
+      "reviewer_cautions": [
+        "Animal perturbation does not establish human treatment benefit."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13",
+      "dataset_candidates": [
+        {
+          "id": "PRJCA022491",
+          "source": "https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA022491",
+          "modality": "16S",
+          "scope": "mouse recipient microbiota",
+          "access": "registry_listing_confirmed",
+          "files_verified": false,
+          "independence_verified": false,
+          "reused_in_publication": false
+        }
+      ]
+    },
+    {
+      "pmid": "41333463",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12665702/",
+      "sections_reviewed": [
+        "abstract",
+        "selected introduction"
+      ],
+      "primary_phenotype": "CTEPH and chronic thrombus fibrosis vs acute thrombus",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Human tissue, scRNA-seq, rat IVC ligation, coculture",
+      "reported_findings": "SPHK1-enriched macrophages and TGF-beta1-related fibrosis; intervention attenuated model fibrosis.",
+      "reported_features": "SPHK1/M2/TGF-beta1",
+      "gene_or_protein_mentions": [
+        "SPHK1",
+        "TGFB1",
+        "ARG1",
+        "CD36",
+        "FASN",
+        "MARCO"
+      ],
+      "cell_type_mentions": [
+        "macrophages",
+        "fibroblasts"
+      ],
+      "evidence_strata": [
+        "human_CTEPH",
+        "acute_thrombus_comparator",
+        "rat_venous_thrombosis",
+        "single_cell"
+      ],
+      "reviewer_cautions": [
+        "Chronic phenotype is not acute PE."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "41419941",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12717769/",
+      "sections_reviewed": [
+        "abstract",
+        "selected discussion"
+      ],
+      "primary_phenotype": "Orthostatic hypotension at age 90+",
+      "target_codes": [
+        "I95"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Genomics n=2526, methylomics n=910, transcriptomics n=391",
+      "reported_findings": "No significant genetic predictors; methylation model mean accuracy 79%; inflammation/aging associations.",
+      "reported_features": "methylation, inflammation, aging",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "human_orthostatic_hypotension",
+        "age_90_plus",
+        "gwas",
+        "epigenomics",
+        "transcriptomics"
+      ],
+      "reviewer_cautions": [
+        "Retain negative GWAS result; modality counts not independent persons; validate classifier."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "33325051",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33325051/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "S. aureus bone infection",
+      "target_codes": [
+        "M86"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "194 registry patients; multiplex pathogen-antigen IgG and 1-year outcomes",
+      "reported_findings": "Lower baseline antibody levels associated with adverse outcomes; several antigen-specific titers associated with reduced risk.",
+      "reported_features": "antigen-specific IgG",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "human_infectious_osteomyelitis",
+        "S_aureus",
+        "targeted_antibody_assay"
+      ],
+      "reviewer_cautions": [
+        "Bacterial antigen targets, not human genes or causal treatment effects."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13",
+      "pathogen_protein_mentions": [
+        "Amd",
+        "Gmd",
+        "CHIPS",
+        "SCIN",
+        "Hla",
+        "IsdA",
+        "IsdB",
+        "IsdH"
+      ]
+    },
+    {
+      "pmid": "34906895",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34906895/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Embryonic Lbx1 loss-of-function mouse neural tube",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [
+        "M41"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "CRISPR truncated Lbx1; E12.5 neural tube RNA-seq",
+      "reported_findings": "410 differential genes and altered neuronal/skeletal development.",
+      "reported_features": "LBX1 development",
+      "gene_or_protein_mentions": [
+        "Lbx1"
+      ],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "mouse_developmental_genetics",
+        "embryonic_neural_tube",
+        "transcriptomics"
+      ],
+      "reviewer_cautions": [
+        "AIS-associated locus motivates study; embryonic lethal model is not diagnosed human scoliosis."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "35005449",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35005449/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "AIS cancellous bone",
+      "target_codes": [
+        "M41"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Human AIS and non-AIS spinal bone scRNA-seq, pseudotime",
+      "reported_findings": "11 clusters; AIS-associated MSC-IGFBP5 and CPC-PCNA states, altered differentiation inferred.",
+      "reported_features": "MSC-LOXL2, MSC-IGFBP5, MSC-GJA1; OB and OC subclusters",
+      "gene_or_protein_mentions": [
+        "LOXL2",
+        "IGFBP5",
+        "GJA1",
+        "PCNA",
+        "DPT",
+        "OLFML2B",
+        "BIRC3",
+        "CRISP3"
+      ],
+      "cell_type_mentions": [
+        "mesenchymal stem cells",
+        "chondrocyte progenitors",
+        "osteoblasts",
+        "osteoclasts",
+        "monocytes"
+      ],
+      "evidence_strata": [
+        "human_AIS",
+        "cancellous_bone",
+        "single_cell"
+      ],
+      "reviewer_cautions": [
+        "Local clusters are not validated patient subtypes; confirm donors and trajectories."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "37045932",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37045932/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Broiler bacterial chondronecrosis with osteomyelitis",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "M86"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Chicken tibial proteomics",
+      "reported_findings": "222/547 proteins differed; stress, unfolded protein response and cytoskeleton pathways.",
+      "reported_features": "poultry bone pathology",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "chicken_bacterial_chondronecrosis",
+        "tibia",
+        "proteomics"
+      ],
+      "reviewer_cautions": [
+        "Veterinary evidence only, not human osteomyelitis."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "37401090",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37401090/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Idiopathic vs congenital scoliosis bilateral paraspinal muscle",
+      "target_codes": [
+        "M41"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Five matched patient pairs; paired convex/concave proteomics",
+      "reported_findings": "105 side-differential proteins in IS, 48 in CS, eight shared.",
+      "reported_features": "glycolysis, purine metabolism, calcium binding",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "human_idiopathic_scoliosis",
+        "human_congenital_scoliosis_comparator",
+        "paired_paraspinal_muscle",
+        "proteomics"
+      ],
+      "reviewer_cautions": [
+        "Preserve paired design and etiologic distinction."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "38775453",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38775453/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Sterile chronic recurrent multifocal osteomyelitis",
+      "target_codes": [
+        "M86"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "LC-MS serum: 5 active, 6 inactive, 4 controls",
+      "reported_findings": "19 increased and 41 decreased proteins in active cases vs controls; neutrophil/MAPK enrichment.",
+      "reported_features": "sterile bone inflammation, keratin, Rho GTPase",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [
+        "neutrophils"
+      ],
+      "evidence_strata": [
+        "human_CRMO_sterile",
+        "serum",
+        "proteomics"
+      ],
+      "reviewer_cautions": [
+        "Not bacterial osteomyelitis; small sample and treatment confounding."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "39044428",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39044428/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Idiopathic inflammatory myopathies with immune disease GWAS comparators",
+      "target_codes": [
+        "M60"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [
+        "M34"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "Cross-disease GWAS feature engineering, clustering, colocalization",
+      "reported_findings": "17 related conditions and seven potential IIM associations including immune-regulatory loci.",
+      "reported_features": "genetic borrowing, colocalization",
+      "gene_or_protein_mentions": [
+        "BLK",
+        "IRF5",
+        "TNPO3",
+        "ITK",
+        "HAVCR2"
+      ],
+      "cell_type_mentions": [
+        "B cells",
+        "T cells"
+      ],
+      "evidence_strata": [
+        "human_IIM",
+        "cross_disease_GWAS",
+        "colocalization"
+      ],
+      "reviewer_cautions": [
+        "Systemic sclerosis is a comparison disease; no project-level novelty claim."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "39914254",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39914254/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Measles antibody response after MMR in infants",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "B05"
+      ],
+      "nonprimary_context_codes": [
+        "B26"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "607 infants in randomized double-blind vaccine trial; GWAS and HLA",
+      "reported_findings": "Neutralization signals at LINGO2 rs77498152 and rs3005891; HLA associations.",
+      "reported_features": "measles vaccine response",
+      "gene_or_protein_mentions": [
+        "LINGO2",
+        "LOC124904186",
+        "HLA-A",
+        "HLA-B"
+      ],
+      "cell_type_mentions": [],
+      "evidence_strata": [
+        "human_measles_vaccine_response",
+        "gwas",
+        "HLA"
+      ],
+      "reviewer_cautions": [
+        "Vaccinated healthy infants, not active measles/mumps."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13",
+      "trial_id": "NCT03780179"
+    },
+    {
+      "pmid": "39965671",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39965671/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "CTEPH plasma cell states and serum immunoglobulins",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "scRNA-seq 5 CTEPH and 6 normal artery specimens; serum 273 CTEPH, 259 IPAH, 251 controls",
+      "reported_findings": "Increased plasma-cell proportion and five mature clusters; increased serum Ig-gamma.",
+      "reported_features": "plasma-cell heterogeneity",
+      "gene_or_protein_mentions": [
+        "IGHG1",
+        "HSPA1A",
+        "AHNAK",
+        "IGLC3",
+        "IGKV4",
+        "HLA-DPA1"
+      ],
+      "cell_type_mentions": [
+        "B cells",
+        "plasma cells"
+      ],
+      "evidence_strata": [
+        "human_CTEPH",
+        "human_IPAH_comparator",
+        "endarterectomy",
+        "single_cell"
+      ],
+      "reviewer_cautions": [
+        "Chronic phenotype, not acute PE; local cell clusters are not patient classes."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "41836551",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+      "sections_reviewed": [
+        "abstract",
+        "data availability"
+      ],
+      "primary_phenotype": "Severe AIS asymmetric muscle fibrosis",
+      "target_codes": [
+        "M41"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "Paired biopsy of 10 AIS patients; reuse of bulk/scRNA-seq; mouse and cultured FAP perturbation",
+      "reported_findings": "Greater concave-side ECM fibrosis; myostatin-SMAD3 signaling promoted model fibrogenesis.",
+      "reported_features": "myostatin-SMAD3, FAPs",
+      "gene_or_protein_mentions": [
+        "MSTN",
+        "SMAD3"
+      ],
+      "cell_type_mentions": [
+        "fibro-adipogenic progenitors"
+      ],
+      "evidence_strata": [
+        "human_AIS",
+        "paired_paraspinal_muscle",
+        "single_cell_reanalysis",
+        "bulk_RNA_reanalysis",
+        "mouse_perturbation"
+      ],
+      "reviewer_cautions": [
+        "Reused datasets do not supply independent replication."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13",
+      "dataset_candidates": [
+        {
+          "id": "GSE254300",
+          "source": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1069665",
+          "modality": "bulk RNA-seq",
+          "scope": "paired idiopathic/congenital muscle; 20 SRA experiments",
+          "access": "registry_listing_confirmed",
+          "files_verified": false,
+          "independence_verified": false,
+          "reused_in_publication": true
+        },
+        {
+          "id": "PRJNA722100",
+          "source": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA722100",
+          "modality": "single-cell RNA-seq",
+          "scope": "bilateral AIS muscle; 4 SRA experiments",
+          "access": "registry_listing_confirmed",
+          "files_verified": false,
+          "independence_verified": false,
+          "reused_in_publication": true
+        }
+      ]
+    },
+    {
+      "pmid": "38402378",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38402378/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Pooled acute VTE: DVT or PE",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "62 suspected VTE: 50 confirmed, 12 other conditions; plasma/RBC metabolomics",
+      "reported_findings": "High reported ROC AUCs for three RBC metabolites; purine pathway FDR 0.68.",
+      "reported_features": "adenosine 3',5'-diphosphate; glutathione; adenine",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [
+        "red blood cells"
+      ],
+      "evidence_strata": [
+        "human_pooled_DVT_or_PE",
+        "RBC_metabolomics",
+        "plasma_metabolomics"
+      ],
+      "reviewer_cautions": [
+        "Pooled VTE is not PE-specific; limited controls and no verified external ROC validation."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "36521734",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+      "sections_reviewed": [
+        "abstract",
+        "selected methods",
+        "selected results",
+        "discussion"
+      ],
+      "primary_phenotype": "Sudden cardiac arrest survivors",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "20 cases and 40 controls; DIA-MS, lipid/cytokine assays; reported replication",
+      "reported_findings": "26 associated proteins and eight reported replicated; ECM/coagulation/platelet pathways.",
+      "reported_features": "fibrinogen, fibronectin, MCP1/4",
+      "gene_or_protein_mentions": [
+        "FGA",
+        "FGB",
+        "FGG",
+        "FN1",
+        "RTCB",
+        "CCL2",
+        "CCL13",
+        "SERPING1"
+      ],
+      "cell_type_mentions": [
+        "platelets"
+      ],
+      "evidence_strata": [
+        "human_SCA_survivor",
+        "post_event_sampling",
+        "proteomics",
+        "lipidomics"
+      ],
+      "reviewer_cautions": [
+        "Median blood draw 11 months post-event, not prospective prediction. Replication counts differ across sections."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13"
+    },
+    {
+      "pmid": "39849638",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759420/",
+      "sections_reviewed": [
+        "abstract",
+        "selected methods",
+        "selected results",
+        "data availability"
+      ],
+      "primary_phenotype": "Presumed pediatric septic arthritis including two AHO cases",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "M08",
+        "M86"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "12 children; joint fluid 16S, cytokine/antibody assays; scRNA-seq three selected specimens",
+      "reported_findings": "Diagnostic confidence improved for 9/12; infection-associated cytokines vs autoantibody-positive lymphocyte patterns.",
+      "reported_features": "IL6, IL17A, TNF, lymphocyte states",
+      "gene_or_protein_mentions": [
+        "IL6",
+        "IL17A",
+        "TNF",
+        "CXCR5",
+        "CCR7"
+      ],
+      "cell_type_mentions": [
+        "neutrophils",
+        "CD4 Tfh",
+        "CD8 T cells",
+        "B cells"
+      ],
+      "evidence_strata": [
+        "human_suspected_septic_arthritis",
+        "AHO_subgroup",
+        "possible_JIA",
+        "joint_fluid",
+        "multiomics"
+      ],
+      "reviewer_cautions": [
+        "Pooled cohort is not confirmed JIA or osteomyelitis-only; scRNA-seq n=3."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "review_date": "2026-12-13",
+      "dataset_candidates": [
+        {
+          "id": "PRJNA1097662",
+          "source": "https://www.ncbi.nlm.nih.gov/bioproject/1097662",
+          "modality": "16S",
+          "scope": "joint fluid microbial reads",
+          "access": "article_reports_deposit",
+          "files_verified": false,
+          "independence_verified": false,
+          "reused_in_publication": false
+        }
+      ],
+      "additional_data_access": "scRNA-seq and cytokine/antibody arrays upon request according to article"
     }
   ]
 }

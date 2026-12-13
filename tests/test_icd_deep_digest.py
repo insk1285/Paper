@@ -22,7 +22,7 @@ class DeepDigestTest(unittest.TestCase):
             w("category_digests.json",[{"code":c,"label":c,"chapter":"I","track":"disease_mechanism_clinical"} for c in ["A00","B00"]])
             w("candidate_digests.json",[{"code":"A00","label":"A","research_type":"single_cell","same_chapter_status":"supported","leave_one_out_supported":True,"donor_method_review_references":[{"donor_code":"B00","reference":{"pmid":str(p)}} for p in [3,4,5,6]],"target_exact_anchored_abstract_references":[],"target_exact_unresolved_references":[],"target_dataset_references":[],"remaining_gates":[]}])
             w("reviews.json",{"studies":[{"pmid":"6","adjacent_not_equivalent_codes":["B00"]}]})
-            s,profiles,pairs,leads,briefs,queue,reviewed,adjacent=build(d,d/"reviews.json")
+            s,profiles,pairs,leads,briefs,queue,reviewed,adjacent,strata=build(d,d/"reviews.json")
             self.assertEqual(s["cross_disease_cue_pair_rows"],1)
             self.assertEqual(s["candidate_transfer_review_leads"],1)
             self.assertEqual(leads[0]["target_context_pmids"],["1","2"])
@@ -37,3 +37,23 @@ class DeepDigestTest(unittest.TestCase):
         self.assertEqual(excluded_scope(r,"B"),"nonprimary_disease_context")
         self.assertEqual(excluded_scope(r,"C"),"protocol_without_reported_outcome")
         self.assertIsNone(excluded_scope(r,"D"))
+
+    def test_source_review_strata_and_dataset_reuse(self):
+        import json,tempfile
+        from pathlib import Path
+        from icd_deep_digest import build
+        with tempfile.TemporaryDirectory() as tmp:
+            d=Path(tmp)
+            def w(n,obj):(d/n).write_text(json.dumps(obj),encoding="utf-8")
+            w("summary.json",{"source_run":1,"unique_pmids":2,"categories_total":1,"candidate_digests":0})
+            w("category_digests.json",[{"code":"M41","label":"Scoliosis","chapter":"XIII","track":"disease_mechanism_clinical"}])
+            w("candidate_digests.json",[])
+            rows=[{"pmid":str(i),"title":"test","status":"abstract_cues_digested","codes":["M41"],"scope_status_by_code":{"M41":"literal_title_anchor_review"},"mechanism_cues":[],"method_cues":[]} for i in (1,2)]
+            (d/"paper_digests.jsonl").write_text("\n".join(json.dumps(x) for x in rows)+"\n",encoding="utf-8")
+            w("reviews.json",{"version":3,"studies":[{"pmid":str(i),"target_codes":["M41"],"evidence_strata":["human_AIS"],"dataset_candidates":[{"id":"GSE1","files_verified":False}]} for i in (1,2)]})
+            s,*_,evidence=build(d,d/"reviews.json")
+            self.assertEqual(s["reviewed_evidence_strata"],1)
+            self.assertEqual(s["reviewed_dataset_accession_candidates"],1)
+            self.assertEqual(evidence["strata"][0]["pmids"],["1","2"])
+            self.assertTrue(evidence["dataset_references"][0]["reuse_review_required"])
+            self.assertFalse(evidence["dataset_references"][0]["independence_verified"])
