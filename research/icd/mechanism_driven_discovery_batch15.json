@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Learn vascular, renal and endocrine disease mechanisms and their development context; screen unresolved questions without forced quota.",
+  "source_appraisal_note": "Abstracts, selected sections, official registry snapshots, consensus and conference material only. Source records may overlap cohorts and do not equal independent studies. No full-text-plus-supplement completion, independent cohort validation or treatment recommendations.",
+  "sources": [
+    {
+      "id": "pah_activin_model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32404506/",
+      "date": "2020-05-13",
+      "level": "abstract",
+      "finding": "Human lesion expression and rodent/cell experiments implicated activin A and GDF8/11; ACTRIIA-Fc lowered SMAD2/3 signaling, proliferation and experimental remodeling.",
+      "limitation": "Animal and cell evidence; publication precedes STELLAR but not assumed to precede all clinical development."
+    },
+    {
+      "id": "pah_pulsar",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2024277",
+      "date": "2021-03-31",
+      "level": "abstract",
+      "finding": "Phase 2 PULSAR: higher-dose arm showed placebo-adjusted PVR difference -239.5 dyn s cm^-5 (95% CI -329.3 to -149.7). Acceleron-funded.",
+      "limitation": "Clinical proof of concept; publication follows STELLAR actual start. Hemodynamics not direct tissue histology."
+    },
+    {
+      "id": "pah_stellar",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36877098/",
+      "date": "2023-03-06",
+      "level": "abstract",
+      "finding": "323 randomized; 24-week walk distance treatment difference 40.8 m (95% CI 27.5–54.1).",
+      "limitation": "Background therapy; exercise response not direct evidence of restored vascular architecture."
+    },
+    {
+      "id": "pah_stellar_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04576988?tab=table",
+      "date": "registry update 2024-09-19",
+      "level": "official_registry_page",
+      "finding": "Actual start 2021-01-25; completed 2022-12-06; enrollment 324. Sponsor Acceleron, Merck subsidiary. Group 1 PAH selected phenotypes.",
+      "limitation": "Registry enrollment differs from publication randomized population by one. Registry snapshot rather than current ownership history."
+    },
+    {
+      "id": "pah_zenith",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40167274/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "172 high-risk participants; composite endpoint events 17.4% versus 54.7%, HR .24 (CI .13–.43); early stopping.",
+      "limitation": "Composite dominated by hospitalization, not proof of mortality-specific effect or tissue reversal. Merck-funded."
+    },
+    {
+      "id": "pah_hyperion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41025556/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "320 recently diagnosed patients; worsening composite HR .24 (CI .14–.41). Stopped early for loss of equipoise; deaths 7 versus 6.",
+      "limitation": "Different population and composite from ZENITH; no cross-trial efficacy ranking."
+    },
+    {
+      "id": "pah_stellar_hemodynamic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37696565/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "Secondary analysis of STELLAR found pressure, resistance, compliance and RV-area improvements, without significant difference in cardiac output.",
+      "limitation": "Same randomized cohort; no independent replication; hemodynamic associations not tissue-state proof."
+    },
+    {
+      "id": "pah_bmpr2_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39995630/",
+      "date": "2025",
+      "level": "review_abstract",
+      "finding": "Review reports exploratory PULSAR analysis without clear effect modification by BMPR2 variant status.",
+      "limitation": "Secondary account and exploratory subgroup, not equivalence or domain-specific validation."
+    },
+    {
+      "id": "pah_bmpr2_domain",
+      "url": "https://publications.ersnet.org/content/erj/68/suppl70/oa1221",
+      "date": "2026",
+      "level": "conference_abstract",
+      "finding": "Single-center ERS abstract associates BMPR2 protein domains with heterogeneous sotatercept response.",
+      "limitation": "Sample size and full methods not available in abstract excerpt; baseline severity differs. Existing direct overlap; no causal interaction."
+    },
+    {
+      "id": "pah_distal_pvr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115008/",
+      "date": "2026-12-01",
+      "level": "abstract",
+      "finding": "Prospective n30 treated cohort, comparator n25. Estimated downstream resistance fell after sotatercept; comparator vasodilator changes primarily upstream.",
+      "limitation": "Nonrandomized comparison; physiological compartment estimation needs histologic confirmation."
+    },
+    {
+      "id": "pah_eligibility",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42284271/",
+      "date": "2026-06-12",
+      "level": "abstract",
+      "finding": "FOCUS-PAH registry analysis n541; applying STELLAR criteria during follow-up identified cumulative eligibility 50%, increased to 56% with ZENITH criteria.",
+      "limitation": "Eligibility simulation not efficacy in excluded phenotypes."
+    },
+    {
+      "id": "pah_early_ntprobnp",
+      "url": "https://publications.ersnet.org/content/erj/68/suppl70/pa3100",
+      "date": "2026",
+      "level": "conference_abstract",
+      "finding": "Early NT-proBNP changes related to subsequent hemodynamic changes in treated PAH.",
+      "limitation": "Small observational conference report; different within-group significance does not demonstrate between-group interaction."
+    },
+    {
+      "id": "pkd_model_2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14502283/",
+      "date": "2003-09-21",
+      "level": "abstract",
+      "finding": "V2 antagonism reduced cAMP and cystic disease in ARPKD and nephronophthisis orthologous animal models.",
+      "limitation": "Not ADPKD or human evidence; distinct compound."
+    },
+    {
+      "id": "pkd_model_2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14991049/",
+      "date": "2004-02-29",
+      "level": "abstract",
+      "finding": "OPC31260 reduced cystogenesis, renal enlargement and cAMP in Pkd2 mouse model.",
+      "limitation": "ADPKD-specific animal evidence, not direct tolvaptan clinical efficacy."
+    },
+    {
+      "id": "pkd_tempo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23121377/",
+      "date": "2012",
+      "level": "abstract",
+      "finding": "TEMPO 3:4 randomized n1445; annual kidney volume growth 2.8% versus 5.5%. Discontinuation 23% versus 14%. Otsuka-funded.",
+      "limitation": "Imaging primary endpoint and clinical composite distinct; selection for preserved function and enlarged kidneys."
+    },
+    {
+      "id": "pkd_reprise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29105594/",
+      "date": "2017-11-04",
+      "level": "abstract",
+      "finding": "REPRISE n1370 randomized after tolerability run-in; eGFR change difference 1.27 mL/min/1.73m2 over a year (CI .86–1.68). ALT elevations >3x ULN 5.6% versus 1.2%.",
+      "limitation": "Run-in selects tolerators; functional endpoint not evidence of restoration of lost renal tissue."
+    },
+    {
+      "id": "pkd_extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28379536/",
+      "date": "2017",
+      "level": "abstract",
+      "finding": "871/1445 entered TEMPO 4:4; primary total kidney volume endpoint not significant in unadjusted analysis while eGFR differences persisted.",
+      "limitation": "Open-label extension, selection and baseline imbalance; no independent replication."
+    },
+    {
+      "id": "pkd_risk_consensus",
+      "url": "https://academic.oup.com/ndt/article/37/5/825/6431643",
+      "date": "2022",
+      "level": "consensus_selected_sections",
+      "finding": "Mayo imaging class, genotype, clinical risk, eGFR trajectory and urine markers already established as risk assessment framework; 1C heterogeneous.",
+      "limitation": "Consensus not independent validation of predictive treatment interaction."
+    },
+    {
+      "id": "pkd_uosm_mediation",
+      "url": "https://doi.org/10.1111/nep.70292",
+      "date": "2026-09-30",
+      "level": "abstract",
+      "finding": "TEMPO post hoc: early urine osmolality mediated later eGFR effects in non-Japanese cohort n948; not significant in Japanese subgroup n138.",
+      "limitation": "Post hoc mediation assumptions, smaller subgroup, same trial; differences in significance not evidence of population interaction."
+    },
+    {
+      "id": "pkd_uosm_trajectory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43056481/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "57 treated patients, 3-year urine osmolality trajectory associated with eGFR slope but not kidney growth.",
+      "limitation": "Retrospective treatment survivor selection; concurrent trajectory not prospective landmark prediction."
+    },
+    {
+      "id": "pkd_urine_tubular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42209684/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "80 treated patients in single-center cross-sectional analysis; urinary beta2-microglobulin associated with structural severity and historical eGFR trajectory. Other markers weaker after adjustment.",
+      "limitation": "Existing direct biomarker overlap; historical slope and renal clearance can confound. Not external prospective incremental validation."
+    },
+    {
+      "id": "pkd_meda",
+      "url": "https://www.nature.com/articles/s41746-026-03267-0",
+      "date": "2026",
+      "level": "selected_results",
+      "finding": "Registry analytics estimated pretreatment eGFR slopes and differentiated Mayo classes; individual-level access restricted to authenticated users.",
+      "limitation": "No direct cohort download or access verified; descriptive analytics not treatment response."
+    },
+    {
+      "id": "pa_genetics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834635/",
+      "date": "2019",
+      "level": "review_selected_section",
+      "finding": "Reviews 2011 KCNJ5 somatic discovery and other adrenal ion transport variants that can promote abnormal aldosterone secretion.",
+      "limitation": "Historical mechanistic context via review; primary discovery source not independently appraised."
+    },
+    {
+      "id": "pa_paso",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28576687/",
+      "date": "2017-05-30",
+      "level": "abstract",
+      "finding": "PASO international cohort: 259/705 complete clinical success versus 656/699 complete biochemical success. Partial clinical success 334/705.",
+      "limitation": "Different outcome denominators, retrospective cohort; discordance does not by itself identify causal irreversible damage."
+    },
+    {
+      "id": "pa_genotype_outcomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40857386/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Prospective molecular imaging study; at two years KCNJ5-associated clinical success 10/14 versus 0/16 CACNA1D; confidence intervals wide.",
+      "limitation": "Selected operated patients, small mutation subgroups, not randomized genotype-specific effect."
+    },
+    {
+      "id": "pa_brazil",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41196931/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "32 APA cases; pathogenic variants identified in 14; differences by KCNJ5 and clinical/biochemical outcome described.",
+      "limitation": "Small single cohort, ancestry and sampling limitations."
+    },
+    {
+      "id": "pa_persistent_score",
+      "url": "https://www.nature.com/articles/s41598-025-03912-w",
+      "date": "2025-05-29",
+      "level": "abstract",
+      "finding": "363-patient persistent hypertension score using age, BMI, dyslipidemia, drug burden and hypertension duration; AUC .81 internal and .72 external.",
+      "limitation": "Existing predictive model; assess calibration and transport before proposing incremental markers."
+    },
+    {
+      "id": "pa_pwv",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26883298/",
+      "date": "2016-02-17",
+      "level": "abstract",
+      "finding": "102 APA patients followed after adrenalectomy; PWV improved by six months, no further significant reduction by twelve months.",
+      "limitation": "Existing longitudinal vascular stiffness study; BP and baseline age/duration confounding."
+    },
+    {
+      "id": "pa_carotid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42951066/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "30-patient prospective follow-up found improved carotid compliance but no significant PWV or stiffness index change; surgical versus medical contrast exploratory.",
+      "limitation": "Small nonrandomized cohort, six months; not evidence of irreversibility."
+    },
+    {
+      "id": "pa_spark",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2508629",
+      "date": "2025-07-13",
+      "level": "abstract",
+      "finding": "Phase 2a baxdrostat report in 15 PA patients found reduced hypertension, excessive aldosterone and hypokalemia.",
+      "limitation": "Small early study; no controlled durable benefit established."
+    },
+    {
+      "id": "pa_spark_conference",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12545722/",
+      "date": "2025-07-13",
+      "level": "conference_abstract",
+      "finding": "SPARK same 15 participants; 7/15 unsuppressed renin at week12; hyperkalemia reported during extended follow-up.",
+      "limitation": "Same cohort as journal report; not independent evidence. No between-dose efficacy ranking."
+    },
+    {
+      "id": "pa_baxpa_registry",
+      "url": "https://clinicaltrials.gov/study/NCT07007793",
+      "date": "registry update 2026-04-20",
+      "level": "official_registry_page",
+      "finding": "AstraZeneca phase 3 BaxPA, actual start 2025-08-07, recruiting on page snapshot; estimated enrollment 250; week8 seated SBP and RAAS normalization primary endpoints, no results posted.",
+      "limitation": "Snapshot brief summary says approximately 180 whereas structured enrollment 250; later snapshot may differ. No PA-specific efficacy conclusion."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "PAH_I27",
+      "code_candidate": "I27",
+      "scope": "Group 1 PAH only; heritable BMPR2-associated and other etiologies kept separate, not all pulmonary hypertension.",
+      "pathogenesis": "Growth-promoting activin/GDF-SMAD2/3 signaling and impaired BMP antiproliferative signaling contribute to vascular remodeling; chronic pressure load affects RV function.",
+      "molecular_axes": [
+        "BMPR2 and functional variant domains",
+        "activin/GDF ligand signaling",
+        "SMAD balance",
+        "vascular cell state",
+        "RV-pulmonary vascular coupling"
+      ],
+      "historical_environment": "2020 cellular and animal results preceded STELLAR actual start in January 2021; PULSAR publication March 2021 came after that start. Public timing does not establish private development decision.",
+      "trials": [
+        {
+          "nct_id": "NCT03496207",
+          "asset": "sotatercept",
+          "target": "ACTRIIA ligand trap",
+          "funding_report": "Acceleron",
+          "source_ids": [
+            "pah_pulsar"
+          ]
+        },
+        {
+          "nct_id": "NCT04576988",
+          "asset": "sotatercept",
+          "sponsor": "Acceleron (Merck subsidiary in registry snapshot)",
+          "registry_start": "2021-01-25",
+          "registry_enrollment": 324,
+          "published_randomized": 323,
+          "source_ids": [
+            "pah_stellar",
+            "pah_stellar_registry",
+            "pah_stellar_hemodynamic"
+          ]
+        },
+        {
+          "nct_id": "NCT04896008",
+          "asset": "sotatercept",
+          "funding_report": "Merck",
+          "source_ids": [
+            "pah_zenith"
+          ]
+        },
+        {
+          "nct_id": "NCT04811092",
+          "asset": "sotatercept",
+          "funding_report": "Merck",
+          "source_ids": [
+            "pah_hyperion"
+          ]
+        },
+        {
+          "nct_id": "NCT06409026",
+          "asset": "sotatercept",
+          "source_ids": [
+            "pah_distal_pvr"
+          ]
+        }
+      ],
+      "counterevidence": "Variant-domain response, downstream PVR and early NT-proBNP response already directly investigated. No generic variant or biomarker novelty.",
+      "source_ids": [
+        "pah_activin_model",
+        "pah_pulsar",
+        "pah_stellar",
+        "pah_stellar_registry",
+        "pah_zenith",
+        "pah_hyperion",
+        "pah_stellar_hemodynamic",
+        "pah_bmpr2_review",
+        "pah_bmpr2_domain",
+        "pah_distal_pvr",
+        "pah_eligibility",
+        "pah_early_ntprobnp"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Distinguish pathway imbalance and established RV injury."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Heritable BMPR2 variants and other etiologies; domain not validated response subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Preclinical remodeling and clinical hemodynamics assessed; human histology unresolved."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2020 preclinical paper precedes STELLAR, PULSAR publication follows start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Distinct PULSAR, STELLAR, ZENITH, HYPERION endpoints and selected backgrounds; vasodilator comparator evidence nonrandomized."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "PAH and endocrine hypertension share remodeling endpoints but not initiating mechanisms or treatments."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible domain-by-distal-resistance relationship remains provisional and hard to test."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct 2026 variant response and resistance studies narrow the question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "ADPKD_Q61",
+      "code_candidate": "Q61",
+      "scope": "Genetically/clinically established ADPKD; other cystic kidney diseases not included.",
+      "pathogenesis": "PKD1/PKD2 polycystin dysfunction alters tubular epithelial signaling and cAMP-related proliferation/fluid secretion; cyst expansion and parenchymal loss not identical.",
+      "molecular_axes": [
+        "PKD1 truncating and nontruncating variants",
+        "PKD2",
+        "V2/cAMP",
+        "Mayo imaging risk",
+        "tubular protein handling and eGFR trajectory"
+      ],
+      "historical_environment": "2003 studies in ARPKD/NPH and 2004 Pkd2 ADPKD animal studies preceded 2012 human TEMPO publication; exact trial starts still require direct registry readback.",
+      "trials": [
+        {
+          "nct_id": "NCT00428948",
+          "asset": "tolvaptan",
+          "target": "vasopressin V2 receptor",
+          "funding_report": "Otsuka",
+          "source_ids": [
+            "pkd_tempo",
+            "pkd_uosm_mediation"
+          ]
+        },
+        {
+          "nct_id": "NCT02160145",
+          "asset": "tolvaptan",
+          "target": "vasopressin V2 receptor",
+          "funding_report": "Otsuka",
+          "source_ids": [
+            "pkd_reprise"
+          ]
+        }
+      ],
+      "counterevidence": "Mayo/genotype risk, urine osmolality trajectory and beta2-microglobulin already studied. A new marker-only claim is not supported.",
+      "source_ids": [
+        "pkd_model_2003",
+        "pkd_model_2004",
+        "pkd_tempo",
+        "pkd_reprise",
+        "pkd_extension",
+        "pkd_risk_consensus",
+        "pkd_uosm_mediation",
+        "pkd_uosm_trajectory",
+        "pkd_urine_tubular",
+        "pkd_meda"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Cyst initiation, expansion and functional loss separated."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "PKD1/2, mutation class and Mayo risk are distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2026 urine studies and established risk frameworks directly relevant."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Preclinical precedent clear; verify trial start dates and compound history."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "TEMPO imaging and REPRISE function outcomes; tolerability and extension limitations retained."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Like other chronic organ injury, proximal target response does not imply complete function recovery."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Incremental prospective combined biomarker value beyond existing model not established from reviewed evidence."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Search exact combined panel and independent longitudinal cohorts."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PA_E26",
+      "code_candidate": "E26",
+      "scope": "Primary aldosteronism; unilateral APA and bilateral disease separate; not generic resistant hypertension or secondary hyperaldosteronism.",
+      "pathogenesis": "Autonomous aldosterone production due to adrenal cell signaling alterations can cause mineralocorticoid-driven blood pressure elevation and organ remodeling; biochemical and clinical response differ.",
+      "molecular_axes": [
+        "KCNJ5",
+        "CACNA1D",
+        "other ion transporter variants",
+        "CYP11B2",
+        "unilateral/bilateral phenotype",
+        "RAAS and vascular stiffness"
+      ],
+      "historical_environment": "2011 somatic KCNJ5 discovery reported in historical review, 2017 PASO outcomes, and July 2025 SPARK phase 2a report precede August 2025 BaxPA actual start. Distinguish aldosterone synthesis inhibition from receptor blockade and surgical removal.",
+      "trials": [
+        {
+          "nct_id": "NCT07007793",
+          "asset": "baxdrostat",
+          "target": "CYP11B2",
+          "sponsor": "AstraZeneca",
+          "registry_start": "2025-08-07",
+          "registry_enrollment_estimated": 250,
+          "registry_snapshot_status": "recruiting; no results posted on 2026-04-20 record",
+          "source_ids": [
+            "pa_spark",
+            "pa_spark_conference",
+            "pa_baxpa_registry"
+          ]
+        }
+      ],
+      "counterevidence": "PASO discordance, genotype-associated surgical outcome, predictive scores and serial arterial stiffness studies already exist; do not propose these generically.",
+      "source_ids": [
+        "pa_genetics",
+        "pa_paso",
+        "pa_genotype_outcomes",
+        "pa_brazil",
+        "pa_persistent_score",
+        "pa_pwv",
+        "pa_carotid",
+        "pa_spark",
+        "pa_spark_conference",
+        "pa_baxpa_registry"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Ion channel and steroidogenic signaling linked to aldosterone; downstream injury distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genotype and lateralization are not interchangeable; no patient assignment."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Existing postoperative risk and vascular phenotyping studies identified."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "SPARK publication precedes BaxPA phase 3 start; public evidence chronology only."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Surgery, MR blockade and ASI strategies differ; no BaxPA result on reviewed snapshot."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Vascular remodeling may be shared, but PAH vascular bed and driver differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct question on persistent BP justified without exact existing cohort comparison."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic stiffness and persistent BP prediction excluded on direct overlap."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "PKD_landmark_tubular_function_increment",
+      "code_candidates": [
+        "Q61"
+      ],
+      "scope": "ADPKD patients beginning tolvaptan, prespecified early stable-treatment landmark.",
+      "phenomenon": "Urine osmolality response and tubular dysfunction may convey partially distinct information about future function.",
+      "existing_overlap": "2026 TEMPO mediation, urine osmolality trajectory and beta2-microglobulin studies already exist; Mayo/genotype/eGFR models established.",
+      "question": "Does a locked early combination of urine osmolality change and urinary beta2-microglobulin improve external prediction of subsequent eGFR trajectory beyond baseline genotype, Mayo class, pretreatment slope and treatment adherence?",
+      "design": "Independent longitudinal cohort, early landmark before outcome period; prespecify urine collection, hydration, renal clearance, assay and covariates; use pretreatment data only for baseline slope; external validation, missingness and adherence handled. No treatment-selection inference.",
+      "primary_endpoint": "Incremental out-of-sample prediction and calibration for subsequent prespecified eGFR slope.",
+      "falsifier": "No reproducible incremental value or effect explained by baseline renal function, dilution or adherence.",
+      "decision": "conditional_exact_combination_overlap_review",
+      "evidence_ids": [
+        "pkd_uosm_mediation",
+        "pkd_uosm_trajectory",
+        "pkd_urine_tubular",
+        "pkd_risk_consensus"
+      ],
+      "next_evidence": "Search exact combined models and independently accessible longitudinal samples. Do not promote before overlap and temporal validation.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PAH_domain_distal_pvr_link",
+      "code_candidates": [
+        "I27"
+      ],
+      "scope": "BMPR2-associated group 1 PAH; exploratory treated cohort, not other PH groups.",
+      "phenomenon": "Functional BMPR2 domains and estimated distal PVR responses may differ.",
+      "existing_overlap": "2026 ERS abstract directly assesses domain-specific response; 2026 prospective distal PVR paper already assesses physiological compartments.",
+      "question": "Is a prespecified domain classification associated with change in estimated downstream resistance beyond baseline severity in an independent paired hemodynamic cohort?",
+      "design": "Feasibility and full-source overlap review first; if available, independent consented cohort, standardized paired physiology, blinded genotype annotation and exposure timing. No clinical allocation or causal treatment interaction claim.",
+      "primary_endpoint": "Adjusted external association with predefined downstream resistance change.",
+      "falsifier": "No reproducible association beyond baseline severity, assay unreliability or insufficient independent cohort.",
+      "decision": "hold_for_direct_overlap_and_cohort_access",
+      "evidence_ids": [
+        "pah_bmpr2_review",
+        "pah_bmpr2_domain",
+        "pah_distal_pvr",
+        "pah_early_ntprobnp"
+      ],
+      "next_evidence": "Obtain full domain-study methods and check whether downstream physiology already analyzed; no validated novelty.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Do BMPR2 domains predict sotatercept response?",
+      "reason": "2026 conference abstract directly addresses.",
+      "evidence_ids": [
+        "pah_bmpr2_domain"
+      ]
+    },
+    {
+      "question": "Does sotatercept alter downstream pulmonary vascular resistance?",
+      "reason": "2026 prospective study directly tests the question.",
+      "evidence_ids": [
+        "pah_distal_pvr"
+      ]
+    },
+    {
+      "question": "Does urine osmolality track tolvaptan response?",
+      "reason": "Mediation and trajectory studies directly investigate.",
+      "evidence_ids": [
+        "pkd_uosm_mediation",
+        "pkd_uosm_trajectory"
+      ]
+    },
+    {
+      "question": "Can urinary beta2-microglobulin indicate ADPKD severity during therapy?",
+      "reason": "Direct 2026 cohort.",
+      "evidence_ids": [
+        "pkd_urine_tubular"
+      ]
+    },
+    {
+      "question": "Does arterial stiffness or clinical risk predict persistent hypertension after PA treatment?",
+      "reason": "Existing serial vascular stiffness and externally validated clinical score studies.",
+      "evidence_ids": [
+        "pa_persistent_score",
+        "pa_pwv",
+        "pa_carotid"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 32,
+    "publication_and_review_records": 30,
+    "official_registry_page_records": 2,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 8,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 5,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
