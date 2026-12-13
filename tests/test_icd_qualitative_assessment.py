@@ -142,3 +142,22 @@ class QualitativeAssessmentTest(unittest.TestCase):
         self.registry["appraisals"]=[self.appraisal(rows[0],status="not_applicable")]
         _,_,rows,*_=self.run_build()
         self.assertFalse(rows[0]["evidence_sufficient_for_declared_use"])
+
+    def test_partial_appraisal_metrics_preserve_unresolved(self):
+        self.papers[0]["method_cues"]=["gwas"]
+        _,_,rows,*_=self.run_build()
+        a=self.appraisal(rows[0],"selected_sections")
+        a["domain_findings"]["independent_validation"]["status"]="unresolved"
+        self.registry["appraisals"]=[a]
+        s,_,rows,*_=self.run_build()
+        self.assertEqual(s["recorded_appraisal_scope_rows"],1)
+        self.assertEqual(s["recorded_appraisal_unique_pmids"],1)
+        self.assertEqual(s["selected_section_appraisal_scope_rows"],1)
+        self.assertEqual(s["recorded_domain_finding_status_counts"]["unresolved"],1)
+        self.assertEqual(s["recorded_appraisal_unresolved_domain_rows"],1)
+        self.assertEqual(rows[0]["route"],"full_text_evidence_required")
+        self.assertEqual(s["full_text_appraisal_record_pmids"],0)
+        self.papers.append(self.paper("2",method_cues=["gwas"]))
+        s,_,rows,*_=self.run_build(source=2)
+        self.assertEqual(s["recorded_appraisal_scope_rows"],0)
+        self.assertEqual(s["stale_appraisal_scope_rows"],1)
