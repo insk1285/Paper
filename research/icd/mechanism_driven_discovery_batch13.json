@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Mechanism-first learning from neuroimmune demyelination; compare initiating antigen, effector biology, development rationale, endpoints, and contradictory evidence. No fixed paper or hypothesis quota.",
+  "source_appraisal_note": "Abstracts and selected article sections plus sponsor and secondary registry summary. No full-text-and-supplement completion, no direct registry JSON, no verified independent cohort access, no validated novelty, no treatment recommendation.",
+  "sources": [
+    {
+      "id": "nmo_pilot",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23623397/",
+      "date": "2013-04-26",
+      "level": "abstract",
+      "finding": "Open-label C5 blockade pilot (NCT00904826), 14 AQP4-positive participants, 12 relapse-free over 12 months; one meningococcal sepsis event.",
+      "limitation": "Uncontrolled before-after study; only early precedent, not confirmation or direct sponsor decision."
+    },
+    {
+      "id": "nmo_prevent",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31050279/",
+      "date": "2019",
+      "level": "abstract",
+      "finding": "PREVENT (NCT01892345): 143 randomized, 3/96 versus 20/47 adjudicated relapses; HR .06 (95% CI .02-.20). Alexion funded.",
+      "limitation": "76% continued immunosuppression; EDSS between-group difference not significant. Prevention and recovery distinct."
+    },
+    {
+      "id": "nmo_sakura",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31774956/",
+      "date": "2019-11-28",
+      "level": "abstract",
+      "finding": "SAkuraSky (NCT02028884), 83 randomized with background immunosuppression; relapse HR .38 (.16-.88). AQP4+ HR .21 (.06-.75), negative subgroup imprecise. Chugai funded.",
+      "limitation": "AQP4-negative subgroup is not confirmed MOGAD; pain/fatigue effects not different."
+    },
+    {
+      "id": "csf_2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29875186/",
+      "date": "2018",
+      "level": "abstract",
+      "finding": "Pretreatment CSF cytokine study: MOG-IgG+ 29, AQP4+ 20, MS 20, controls 14. IL6 and other inflammatory markers elevated versus MS; similarities between antibody-associated groups.",
+      "limitation": "Cross-sectional, age distributions differ, no therapeutic effect; predates METEOROID."
+    },
+    {
+      "id": "mog_criteria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36706773/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "International consensus MOGAD diagnostic criteria use compatible CNS event, MOG-IgG and exclusion of competing diagnoses; monophasic and relapsing courses distinguished.",
+      "limitation": "Diagnostic classification is not a validated response endotype."
+    },
+    {
+      "id": "mog_fceffector",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37097758/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "MOG-specific cell assays quantified complement deposition, CDC, ADCP and ADCC. Effector activity differed among sera and CDC/ADCP were greater nearer relapse; binding quantity alone insufficient.",
+      "limitation": "Existing functional biomarker precedent; temporal association not prospective independent incremental predictive validation."
+    },
+    {
+      "id": "mog_serum_complement",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38576611/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "Attack MOGAD n19 and AQP4+ n35 with remission and controls; iC3b higher in MOGAD, soluble C5b-9 increase only in AQP4+ attack samples.",
+      "limitation": "Small groups; medications and antibody levels influence analytes; blood measures not tissue-specific causal activity."
+    },
+    {
+      "id": "mog_csf_il6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38783607/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "34 MOGAD patients with 50 CSF samples; acute IL6 elevation, anatomical variation and decline in recovery phase.",
+      "limitation": "Post-METEOROID initiation evidence, not pre-start rationale; cross-sectional/repeated samples not independent."
+    },
+    {
+      "id": "mog_ritux",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32629363/",
+      "date": "2020",
+      "level": "abstract",
+      "finding": "121 MOGAD patients, retrospective; relapses sometimes despite suppressed peripheral CD19+ B cells (45/57 measured relapses).",
+      "limitation": "Uncontrolled treatment selection and varying prior therapy; peripheral depletion not proof of tissue or plasma-cell depletion."
+    },
+    {
+      "id": "nmo_mog_ritux_compare",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36240094/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "111 NMOSD, 23 MOGAD retrospective patients; higher observed relapse risk in MOGAD during RTX (HR 2.8, 1.5-5.2).",
+      "limitation": "Not randomized across diseases; disease course and exposure differ."
+    },
+    {
+      "id": "mog_ritux_2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41894908/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "35-patient retrospective MOGAD cohort reported 26 relapse-free and 7/9 relapsers with B-cell repopulation or discontinuation.",
+      "limitation": "Counterweight to universal depletion-failure claim; distinct cohorts, no head-to-head effect."
+    },
+    {
+      "id": "mog_multimogad",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39939136/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "89 adult MOGAD patients, paired timepoints; sNfL and sGFAP tracked recovery; sNfL associated with relapse risk (HR 2.06, 1.41-3.01).",
+      "limitation": "Retrospective; exact functional biomarker increment remains unverified."
+    },
+    {
+      "id": "mog_ar_external",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41870604/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "External validation of MOG-AR in Oxford 284 participants, discrimination by grade AUC .58 (.52-.63) with overestimated risk.",
+      "limitation": "Existing clinical benchmark, not permission to label any alternative predictor novel."
+    },
+    {
+      "id": "mog_meteoroid_sponsor",
+      "url": "https://www.genentech-medinfo.com/pipeline-and-clinical-trials/neurology/satralizumab/meteoroid.html",
+      "date": "2026-12-08",
+      "level": "sponsor_trial_summary",
+      "finding": "NCT05271409 active not recruiting; phase III adjudicated first relapse endpoint, relapsing MOGAD age >=12, AQP4-positive excluded.",
+      "limitation": "Sponsor summary consistent with registry as of stated date; direct registry JSON not acquired."
+    },
+    {
+      "id": "mog_meteoroid_result",
+      "url": "https://www.roche.com/media/releases/med-cor-2026-04-21b",
+      "date": "2026-04-21",
+      "level": "sponsor_press_release",
+      "finding": "Sponsor reports 68% relative reduction in first relapse risk vs placebo, primary p=.0025.",
+      "limitation": "Conference/sponsor result; not full peer-reviewed report or regulatory decision."
+    },
+    {
+      "id": "mog_meteoroid_timeline",
+      "url": "https://trialradar.com/c/roche/en/study/NCT05271409/all-status/",
+      "date": "2026-12-07",
+      "level": "secondary_registry_mirror",
+      "finding": "Reported actual start 2022-08-30; estimated enrollment 139 and completion 2028-05-20.",
+      "limitation": "Mirror, not direct official registry receipt. Recheck actual start and analysis denominator."
+    },
+    {
+      "id": "triple_csf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42908053/",
+      "date": "2026-10-21",
+      "level": "abstract",
+      "finding": "CSF AQP4+19, MOGAD29, MS36 and noninflammatory51; IL6 elevation in both antibody-associated groups, broader complement activation in these groups than MS.",
+      "limitation": "Cross-sectional recent activity; no independent prospective relapse or treatment interaction."
+    },
+    {
+      "id": "triple_histology",
+      "url": "https://link.springer.com/article/10.1007/s00401-026-02985-9",
+      "date": "2026-02-09",
+      "level": "abstract_and_selected_sections",
+      "finding": "NMOSD 19, MOGAD 27 and MS 24 tissue cases/specimens; C4d/C3d/C9neo mapping. In 15 perivenous-predominant MOGAD patients, limited terminal complement deposition in 11 and strong deposition in four, with differing oligodendrocyte preservation.",
+      "limitation": "Type A/B tissue distinction already proposed; selection of autopsy/biopsy, age and lesion phase limit prevalence and prediction. Do not call a validated clinical endotype."
+    },
+    {
+      "id": "ms_oratorio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28002688/",
+      "date": "2016-12-21",
+      "level": "abstract",
+      "finding": "ORATORIO NCT01194570, 732 PPMS randomized; 12-week confirmed disability progression 32.9% vs 39.3%, HR .76 (.59-.98); funded Roche.",
+      "limitation": "PPMS endpoint distinct from relapse; no direct comparisons with NMOSD/MOGAD or HERCULES."
+    },
+    {
+      "id": "ms_chronic_glia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34497421/",
+      "date": "2021-09-08",
+      "level": "abstract",
+      "finding": "MRI-informed snRNA-seq of MS lesion edges identifies inflammatory glial states and C1q-associated microglial activation; tissue and mouse-model validation.",
+      "limitation": "C1q glial mechanism and MRI follow-up proposed already; human clinical treatment interaction not shown."
+    },
+    {
+      "id": "ms_hercules",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40202696/",
+      "date": "2025-04-08",
+      "level": "abstract",
+      "finding": "HERCULES NCT04411641, 1131 randomized nonrelapsing SPMS; six-month confirmed progression 22.6% vs 30.7%, HR .69 (.55-.88); ALT >3x ULN 4.0% vs 1.6%; Sanofi funded.",
+      "limitation": "Separate indication and endpoints; clinical effect not direct evidence of microglial target engagement or current approval."
+    },
+    {
+      "id": "ms_prl_pira",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42623573/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "862-person MS cohort, 801 longitudinal clinical follow-up; PRL presence associated with PIRA HR 1.8 (1.1-2.8), chronic intrathecal inflammatory markers and atrophy also examined.",
+      "limitation": "Observational, no randomized drug-by-PRL interaction; generic PRL prognostic association already studied."
+    },
+    {
+      "id": "ms_prl_dynamics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142456/",
+      "date": "2026-12-05",
+      "level": "abstract",
+      "finding": "75 progressive MS patients, 219 baseline PRLs in 38; serial MRI mostly stable diameter, heterogeneous change; no consistent between-treatment association.",
+      "limitation": "Nonrandomized ocrelizumab/siponimod comparisons; exploratory longitudinal subgroup."
+    },
+    {
+      "id": "nmo_mog_disability",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43050919/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "938 patients across 13 Latin American centers; MOGAD lower observed hazard of EDSS>=6 versus AQP4+ NMOSD, HR .38 (.21-.70).",
+      "limitation": "Retrospective, age, access, treatment and diagnosis influence outcomes; not matched tissue repair proof."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "AQP4_NMOSD",
+      "code_candidate": "G36",
+      "scope": "AQP4-IgG-positive NMOSD; exclude MOGAD and unresolved double-negative cases from molecular conclusions.",
+      "pathogenesis": "AQP4-directed IgG at astrocyte interfaces and terminal complement can drive astrocyte injury, secondary myelin/axonal damage; relapse prevention does not establish recovery.",
+      "molecular_axes": [
+        "AQP4 antigen",
+        "C5 terminal complement",
+        "IL6R-associated inflammation",
+        "GFAP astroglial injury"
+      ],
+      "historical_environment": "2013 early C5 pilot preceded 2019 PREVENT randomized report; 2019 IL6R trial supports separate pathway. Public publication chronology only.",
+      "trials": [
+        {
+          "nct_id": "NCT01892345",
+          "asset": "eculizumab",
+          "target": "C5",
+          "funding_report": "Alexion",
+          "source_ids": [
+            "nmo_prevent"
+          ]
+        },
+        {
+          "nct_id": "NCT02028884",
+          "asset": "satralizumab",
+          "target": "IL6R",
+          "funding_report": "Chugai",
+          "source_ids": [
+            "nmo_sakura"
+          ]
+        }
+      ],
+      "counterevidence": "AQP4-negative trial subgroup cannot be presumed MOGAD; no significant EDSS difference in PREVENT. Histologic complement and injury biomarkers vary with timing.",
+      "source_ids": [
+        "nmo_pilot",
+        "nmo_prevent",
+        "nmo_sakura",
+        "triple_histology",
+        "triple_csf",
+        "nmo_mog_disability"
+      ],
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "MOGAD",
+      "code_candidate": "G37",
+      "scope": "Clinically defined MOGAD (monophasic or relapsing); G37 is provisional parent candidate, not confirmed ICD-10 equivalence.",
+      "pathogenesis": "MOG-directed autoantibodies on myelin with heterogeneous complement and Fc effector mechanisms; immune cell involvement and tissue injury differ from AQP4 astrocytopathy.",
+      "molecular_axes": [
+        "MOG-IgG binding and functional CDC/ADCP/ADCC",
+        "IL6R and CSF inflammation",
+        "C4d/C3d/C9neo tissue states",
+        "NfL/GFAP and recovery",
+        "peripheral CD19 depletion vs persistent functional activity"
+      ],
+      "historical_environment": "2018 pretreatment cytokine similarities and 2019 NMOSD IL6R result precede reported 2022 METEOROID start; 2024 CSF IL6 study follows start. External scientific basis, not evidence of corporate private rationale.",
+      "trials": [
+        {
+          "nct_id": "NCT05271409",
+          "asset": "satralizumab",
+          "target": "IL6R",
+          "sponsor": "Hoffmann-La Roche",
+          "reported_status": "active_not_recruiting",
+          "reported_primary_result": "68% relative risk reduction in sponsor release",
+          "source_ids": [
+            "mog_meteoroid_sponsor",
+            "mog_meteoroid_result",
+            "mog_meteoroid_timeline"
+          ]
+        }
+      ],
+      "counterevidence": "Fc effector assays, histologic MOGAD A/B patterns, NfL prognosis, MOG-AR external validation, and direct complement/cytokine comparisons all already exist. RTX observational cohorts have heterogeneous results.",
+      "source_ids": [
+        "csf_2018",
+        "mog_criteria",
+        "mog_fceffector",
+        "mog_serum_complement",
+        "mog_csf_il6",
+        "mog_ritux",
+        "nmo_mog_ritux_compare",
+        "mog_ritux_2026",
+        "mog_multimogad",
+        "mog_ar_external",
+        "mog_meteoroid_sponsor",
+        "mog_meteoroid_result",
+        "triple_csf",
+        "triple_histology"
+      ],
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "MS",
+      "code_candidate": "G35",
+      "scope": "MS with RRMS, PPMS and nonrelapsing SPMS separately retained; PRL is lesion marker, not disease subtype.",
+      "pathogenesis": "B-cell-associated inflammation and persistent lesion-edge glial activation can coexist with axonal loss and relapse-independent disability. Chronic active lesion biology is not equivalent to antibody-mediated NMOSD/MOGAD injury.",
+      "molecular_axes": [
+        "CD20-positive B cells",
+        "BTK-associated signaling",
+        "C1q and chronic lesion microglia/astrocytes",
+        "PRL and lesion evolution"
+      ],
+      "historical_environment": "2017 ORATORIO and 2021 glial atlas provide public contexts for progression research; HERCULES phase III result in 2025, not proof of corporate decision or exact causal cellular response.",
+      "trials": [
+        {
+          "nct_id": "NCT01194570",
+          "asset": "ocrelizumab",
+          "target": "CD20",
+          "funding_report": "Roche",
+          "source_ids": [
+            "ms_oratorio"
+          ]
+        },
+        {
+          "nct_id": "NCT04411641",
+          "asset": "tolebrutinib",
+          "target": "BTK",
+          "funding_report": "Sanofi",
+          "source_ids": [
+            "ms_hercules"
+          ]
+        }
+      ],
+      "counterevidence": "C1q glial biology and PRL prognostic value already demonstrated. Serial PRL changes studied in treated cohorts; neither clinical BTK effect nor PRL association proves C1q-mediated causal treatment response.",
+      "source_ids": [
+        "ms_oratorio",
+        "ms_chronic_glia",
+        "ms_hercules",
+        "ms_prl_pira",
+        "ms_prl_dynamics",
+        "triple_histology"
+      ],
+      "icd_scope_mapping_validated": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "MOG_functional_incremental_relapse",
+      "code_candidates": [
+        "G37"
+      ],
+      "scope": "Newly diagnosed adult MOGAD, compatible event and validated CBA; compare independently collected cohorts.",
+      "phenomenon": "Clinical relapse score discrimination is limited; antibody functional capacity differs independently of binding amount.",
+      "existing_overlap": "2023 CDC/ADCP assays already associated with proximity to relapse; 2025 NfL study and 2026 external MOG-AR validation already exist.",
+      "question": "Does a prespecified, repeatable antibody effector activity index improve external prediction of future relapse beyond a calibrated clinical score, MOG-IgG status/titer, and sNfL, using samples collected before relapse?",
+      "design": "Prospective landmark analysis with predefined timing; lock assay and prediction model in derivation cohort, use independent center; time-varying immunotherapy, age, presentation, sampling after attacks and missingness explicitly handled. No treatment selection claim.",
+      "primary_endpoint": "Incremental calibration and time-dependent discrimination at predefined horizon, with uncertainty and independent validation.",
+      "falsifier": "No reproducible incremental value, poor calibration, or association explained by timing or treatment.",
+      "decision": "conditional_functional_incremental_validation",
+      "evidence_ids": [
+        "mog_fceffector",
+        "mog_multimogad",
+        "mog_ar_external",
+        "mog_criteria",
+        "mog_ritux_2026"
+      ],
+      "next_evidence": "Search exact functional-assay plus NfL prediction literature, verify independent samples and prospective event counts.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "MOG_complement_injury_state",
+      "code_candidates": [
+        "G37",
+        "G36"
+      ],
+      "scope": "MOGAD and AQP4+ NMOSD, separate diseases and lesion stages.",
+      "phenomenon": "C3 degradation and terminal complement differ; MOGAD pathology type A/B already described.",
+      "existing_overlap": "2024 serum comparison, 2026 tissue and CSF comparisons, 2023 functional assays; antigen density and Fc-mediated injury already discussed.",
+      "question": "In independently sourced paired clinically relevant samples, can quantitative functional terminal-complement versus phagocytic activity discriminate prespecified tissue-injury patterns beyond antibody titer and attack severity, without claiming blood-tissue equivalence?",
+      "design": "First identify consented samples and paired clinical/pathology data; blinded analyses of prespecified functions and injury markers. Separate lesion phase and treatment. Use matched and independently replicated samples; no experimental drug administration to patients.",
+      "primary_endpoint": "Incremental association with predefined injury-pattern measures, assessed separately by diagnosis.",
+      "falsifier": "Association vanishes after stage, sampling and treatment adjustment or is not reproduced.",
+      "decision": "hold_for_direct_overlap_and_tissue_access",
+      "evidence_ids": [
+        "mog_fceffector",
+        "mog_serum_complement",
+        "triple_histology",
+        "triple_csf"
+      ],
+      "next_evidence": "Check whether type A/B pathology has already been linked to matched functional assays; rare tissue selection limits cohort feasibility.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "MS_progression_mechanism_vs_marker",
+      "code_candidates": [
+        "G35"
+      ],
+      "scope": "Nonrelapsing SPMS, baseline MRI and prespecified disability progression; not pooled with PPMS.",
+      "phenomenon": "Clinical progression benefit and chronic lesion biology could be distinct; PRL changes are heterogeneous.",
+      "existing_overlap": "2021 C1q glial mechanism, 2026 PRL/PIRA and longitudinal PRL studies; generic imaging predictor not new.",
+      "question": "Does a pre-specified molecular marker of chronic intrathecal glial activity add to a harmonized PRL model for future progression, and does it modify randomized BTK inhibitor effect only if trial specimens are available?",
+      "design": "Separate prognostic validation from treatment interaction; baseline samples and harmonized MRI, blinded endpoint; independent prospective cohort for prediction; only randomized samples for predictive interaction.",
+      "primary_endpoint": "Incremental outcome prediction and separately specified treatment-by-marker interaction.",
+      "falsifier": "No added value after cortical lesion/atrophy, prior disease burden and treatment; no replicated interaction.",
+      "decision": "hold_for_existing_multimodal_and_trial_biomarker_review",
+      "evidence_ids": [
+        "ms_chronic_glia",
+        "ms_hercules",
+        "ms_prl_pira",
+        "ms_prl_dynamics"
+      ],
+      "next_evidence": "Systematically check PRL plus CSF biomarkers and HERCULES biospecimen access; do not treat marker association as treatment selection.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "AQP4_recovery_separate_from_prevention",
+      "code_candidates": [
+        "G36",
+        "G37"
+      ],
+      "scope": "AQP4+ NMOSD attack recovery, with MOGAD only as a separately modeled comparator.",
+      "phenomenon": "Antibody-associated disease relapse prevention and disability recovery are not interchangeable.",
+      "existing_overlap": "Existing GFAP/NfL and complement correlations, MOGAD recovery association, and multicentre disability trajectories.",
+      "question": "Does the change in a prespecified glial-to-axonal injury marker profile between acute and standardized recovery landmarks explain residual within-attack functional impairment beyond baseline severity and lesion anatomy, separately for AQP4+ NMOSD and MOGAD?",
+      "design": "Longitudinal clinical recovery cohort; no treatment intervention; standardized collection, age/anatomical site, attack treatment and prior disability; disease-stratified models, donor-level external validation.",
+      "primary_endpoint": "Predefined recovery outcome with incremental predictive value over clinical and imaging measures.",
+      "falsifier": "No incremental value or inconsistent effects after timing and anatomical adjustment.",
+      "decision": "conditional_after_recovery_overlap_review",
+      "evidence_ids": [
+        "nmo_prevent",
+        "triple_csf",
+        "mog_multimogad",
+        "nmo_mog_disability"
+      ],
+      "next_evidence": "Search exact AQP4 recovery GFAP/NfL longitudinal models and compare with existing multimodal predictors before design promotion.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Compare complement deposition or CSF cytokines across three diseases",
+      "reason": "Direct 2026 tissue and CSF studies already exist.",
+      "evidence_ids": [
+        "triple_histology",
+        "triple_csf"
+      ]
+    },
+    {
+      "question": "Discover functional MOG-IgG cytotoxicity or relapse association",
+      "reason": "Functional effector assays and temporal association published in 2023.",
+      "evidence_ids": [
+        "mog_fceffector"
+      ]
+    },
+    {
+      "question": "Discover C1q-mediated chronic MS glial activation or PRL prognosis",
+      "reason": "C1q mechanism, PIRA and longitudinal lesion studies exist.",
+      "evidence_ids": [
+        "ms_chronic_glia",
+        "ms_prl_pira",
+        "ms_prl_dynamics"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 24,
+    "disease_dossiers": 3,
+    "trial_records": 5,
+    "new_question_candidates": 4,
+    "conditional": 2,
+    "hold": 2,
+    "generic_questions_excluded": 3,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
