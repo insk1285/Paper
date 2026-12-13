@@ -1,0 +1,7 @@
+# Clinical gap source and feasibility review
+
+This module consumes the complete scientific-stop chronology output and original adjudication queue. It routes every selected NCT and PMID without a fixed sample quota. Publication chronology is a candidate route, not proof of clinical rationale or outcome. Post-start NCT mention or accession strengthens identity context but does not establish that the article is the trial's primary outcome publication. PMC identifiers indicate access/licence checking candidates, not verified open full text. Numeric-reference absence is not absence of research.
+
+Five question-specific appraisals compare earlier rationale, trial result, overlapping science, available public or controlled data, missing endpoints, falsification and next action. A disease atlas cannot establish a randomized treatment-response interaction; a cross-sectional association cannot establish clinical prediction. No automatic novelty or readiness assertions. Three public GEO metadata readbacks and the source-review summary are retained as an aggregate snapshot; no raw participant data or verbatim abstract corpus is committed.
+
+Rerun: PYTHONPATH=src python src/icd_clinical_gap_source_review.py --adjudication adjudication --chronology chronology --output result. The chronology workflow invokes this automatically when the scientific_stop route completes. Existing large PubMed collection is not interrupted; separate retrieval routes must respect the shared source request budget.

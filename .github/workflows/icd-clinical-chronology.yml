@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'src/icd_clinical_chronology.py'
+      - 'src/icd_clinical_gap_source_review.py'
+      - 'tests/test_icd_clinical_gap_source_review.py'
+      - 'research/icd/clinical_gap_feasibility_appraisals.json'
       - 'tests/test_icd_clinical_chronology.py'
       - 'src/icd_clinical_evidence_adjudication.py'
       - 'research/icd/clinical_development_gap_appraisals.json'
@@ -51,6 +54,9 @@ jobs:
           gh run download "$ADJ" --repo "$GITHUB_REPOSITORY" --name "$artifact" --dir adjudication
       - name: Resolve references, obtain publication dates and route source review
         run: python src/icd_clinical_chronology.py --adjudication adjudication --output result --route "$ROUTE"
+      - name: Route acquired scientific-stop literature and gap appraisals
+        if: inputs.route == 'scientific_stop'
+        run: python src/icd_clinical_gap_source_review.py --adjudication adjudication --chronology result --output result/gap_source_review
       - uses: actions/upload-artifact@v4
         if: always()
         with:

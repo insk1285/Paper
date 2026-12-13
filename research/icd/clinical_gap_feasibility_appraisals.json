@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "policy": "Qualitative evidence review. No validated novelty, causal failure, or clinical treatment advice. Decisions reflect source scope and data endpoint fit.",
+  "appraisals": [
+    {
+      "nct_id": "NCT04181762",
+      "trial_start": "2020-07-07",
+      "registry_status": "TERMINATED",
+      "phenotype": "Active lupus nephritis",
+      "asset": "secukinumab",
+      "sponsor": "Novartis Pharmaceuticals",
+      "decision": "conditional_mechanistic_context_only",
+      "reviewed_on": "2026-12-13",
+      "novelty_validated": false,
+      "research_ready": false,
+      "icd_candidate": "M32",
+      "target": "IL17A",
+      "development_context": "Th17 renal inflammation and a 2018 uncontrolled case supported a hypothesis; phase 3 SELUNE did not establish superiority over background therapy.",
+      "observed_outcome": "Complete renal response 24.2% vs 36.3% in published trial analysis; no broad efficacy claim.",
+      "overlap": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35788359/",
+          "finding": "Serial kidney biopsies in 58 patients already distinguish therapy response using compartment-level expression and protein validation.",
+          "role": "overlap"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41484050/",
+          "finding": "Longitudinal PBMC scRNA and independent monocyte bulk validation already identified persistent type I interferon signatures in standard-care nonresponders.",
+          "role": "overlap"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42616839/",
+          "finding": "2026 large renal/blood cell-state atlas already characterizes tissue heterogeneity and myeloid states.",
+          "role": "overlap"
+        }
+      ],
+      "datasets": [
+        {
+          "accession": "SDY997 / phs001457.v1.p1",
+          "url": "https://www.nature.com/articles/s41590-019-0398-x",
+          "scope": "Kidney/urine single-cell data and clinical/serological data from published AMP cohort",
+          "missing": "Secukinumab exposure, randomized response and independent longitudinal endpoint linkage not established",
+          "access": "ImmPort data; raw dbGaP controlled"
+        },
+        {
+          "accession": "syn71763726",
+          "url": "https://www.synapse.org/Synapse%3Asyn71763726",
+          "scope": "Large renal/blood atlas; data release record",
+          "missing": "Data permissions and response-label access; overlap with other AMP data must be evaluated",
+          "access": "Released dataset record; individual file access not verified"
+        }
+      ],
+      "residual_question": "Is a prespecified renal IL-17-responsive cellular program independent of IFN/myeloid state and clinical histology, and does it associate with standard-care outcomes? Distinguish predictive treatment interaction from prognostic associations.",
+      "design": "Patient-level pseudobulk or compartment-level comparison with stage, histology, exposure and severity adjustment. Verify response metadata, hold out independently recruited patients; test sensitivity to overlapping AMP donors. No inference of response to IL-17 blockade without intervention data.",
+      "falsifier": "No independent association after IFN/myeloid and histology adjustment, or no treatment-matched data.",
+      "next_action": "Retrieve access conditions and data dictionary before deciding whether to run.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29523055/",
+          "finding": "2018 pre-start case report, limited to one patient",
+          "role": "pre_start"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12862366/",
+          "finding": "SELUNE randomized trial and extension results",
+          "role": "post_start_result"
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05182476",
+      "trial_start": "2021-12-07",
+      "registry_status": "TERMINATED",
+      "phenotype": "Cognitive impairment in schizophrenia",
+      "asset": "luvadaxistat",
+      "sponsor": "Neurocrine Biosciences",
+      "decision": "hold_endpoint_and_assay_mismatch",
+      "reviewed_on": "2026-12-13",
+      "novelty_validated": false,
+      "research_ready": false,
+      "icd_candidate": "F20",
+      "target": "DAAO / D-serine / NMDAR",
+      "development_context": "Cognitive secondary signals in prior INTERACT prompted a dedicated study; ERUDITE missed cognitive endpoint.",
+      "observed_outcome": "No significant BACS benefit in randomized ERUDITE; secondary signal did not replicate.",
+      "overlap": [
+        {
+          "url": "https://www.nature.com/articles/s41398-026-03853-6",
+          "finding": "2026 pilot already tested chiral D/L-serine and cognition; exploratory executive-function association, no significant TRS vs non-TRS difference in serine measures.",
+          "role": "overlap"
+        }
+      ],
+      "datasets": [
+        {
+          "accession": "MTBLS12709",
+          "url": "https://www.ebi.ac.uk/metabolights/MTBLS12709",
+          "scope": "Published NMR metabolomics study in treatment-resistant and non-resistant schizophrenia; OmicsDI confirms dataset record",
+          "missing": "Verify individual HPLC stereoisomer concentrations, cognition, medications, diet and access; no luvadaxistat response",
+          "access": "Accession and publication confirmed, file schema not verified"
+        }
+      ],
+      "residual_question": "Does baseline stereospecific D-serine improve externally validated prediction of a measured cognitive phenotype beyond medication and clinical covariates? Response prediction requires randomized DAAO-inhibitor data.",
+      "design": "Hold direct treatment-response analysis. If chiral HPLC and cognition fields accessible, replicate association using patient-level models and covariate controls; independent cohort required. Untargeted NMR cannot substitute for stereoisomer-specific quantification.",
+      "falsifier": "No incremental association, no usable D/L separation, or confounded association.",
+      "next_action": "Inspect ISA-Tab and HPLC/cognition access, not just raw NMR files.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42032293/",
+          "finding": "ERUDITE results",
+          "role": "post_start_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38943928/",
+          "finding": "Prior INTERACT report published after trial start; do not call publication pre-start evidence",
+          "role": "post_start_context"
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04173273",
+      "trial_start": "2020-01-06",
+      "registry_status": "TERMINATED",
+      "phenotype": "Moderate to severe active Crohn disease",
+      "asset": "etrasimod",
+      "sponsor": "Pfizer",
+      "decision": "conditional_mechanistic_context_only",
+      "reviewed_on": "2026-12-13",
+      "novelty_validated": false,
+      "research_ready": false,
+      "icd_candidate": "K50",
+      "target": "S1P receptor modulation",
+      "development_context": "Positive ulcerative colitis phase 2 precedent, followed by Crohn disease program; cross-indication transfer hypothesis only.",
+      "observed_outcome": "Substudy 1 discontinued for lack of efficacy as recorded; not a class-wide failure.",
+      "overlap": [
+        {
+          "url": "https://www.nature.com/articles/s41590-024-01994-8",
+          "finding": "Longitudinal anti-TNF atlas already studied CD/UC cellular treatment-response differences.",
+          "role": "overlap"
+        }
+      ],
+      "datasets": [
+        {
+          "accession": "GSE282122",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282122",
+          "scope": "216 gut biopsies, 41 individuals, adalimumab; retrieved GEO metadata confirm CD 96, UC 108, healthy 12 samples, 104 pre and 100 post, five anatomical sites",
+          "missing": "Etrasimod/S1P response is absent in study design; remission endpoint join must be separately verified",
+          "access": "Public GEO matrices and sample metadata; metadata read back"
+        }
+      ],
+      "residual_question": "Are lymphocyte trafficking/S1PR pathway programs compartment-specific across CD and UC, beyond known anti-TNF remission signatures? Can they be replicated in independent location-matched data?",
+      "design": "Donor-level cell-type pseudobulk, tissue-site and inflammation strata, within-patient pre/post contrasts with disease-by-time interaction. Explicitly distinguish anti-TNF response from S1P drug response. No retrospective claim of predictive etrasimod biomarker.",
+      "falsifier": "Difference vanishes with tissue location/inflammation or donor-level replication, or no independent validation cohort.",
+      "next_action": "Verify outcome metadata and count matrices, then screen independent CD/UC cohort.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31711921/",
+          "finding": "UC phase 2 published online 2019-11-09 before Crohn program",
+          "role": "pre_start"
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT04173273",
+          "finding": "Substudy-specific registered stop reason",
+          "role": "registry_outcome"
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05582395",
+      "trial_start": "2022-12-14",
+      "registry_status": "TERMINATED",
+      "phenotype": "Symptomatic nonobstructive hypertrophic cardiomyopathy",
+      "asset": "mavacamten",
+      "sponsor": "Bristol-Myers Squibb",
+      "decision": "conditional_mechanistic_context_only",
+      "reviewed_on": "2026-12-13",
+      "novelty_validated": false,
+      "research_ready": false,
+      "icd_candidate": "I42",
+      "target": "Cardiac myosin inhibition",
+      "development_context": "2020 MAVERICK phase 2 (59 randomized) reduced NT-proBNP and cTnI but was not powered for clinical benefit; motivated larger clinical endpoint testing. Specific earlier efficacy signal was biomarker rather than demonstrated symptom benefit.",
+      "observed_outcome": "ODYSSEY (580 randomized) pVO2 difference 0.47 mL/kg/min (P=.07), KCCQ-CSS difference 2.7 (P=.06); EF reduction more frequent. Exploratory NT-proBNP and hs-cTnI declined by 58% and 51% respectively; biomarker improvement did not establish clinical benefit.",
+      "overlap": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8780670/",
+          "finding": "Existing 22-sample integrated snRNA analysis compared obstructive, nonobstructive and control hearts.",
+          "role": "overlap"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40864018/",
+          "finding": "ODYSSEY biomarker analysis already addressed biochemical/clinical divergence; repeating these associations is not novel.",
+          "role": "overlap"
+        }
+      ],
+      "datasets": [
+        {
+          "accession": "GSE181764",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181764",
+          "scope": "9 myocardial specimens; verified metadata 2 normal, 1 obstructive, 6 nonobstructive, separate platforms",
+          "missing": "Small and imbalanced donor groups; platform confounding; no matched drug response or exercise outcome",
+          "access": "Public GEO; metadata read back"
+        },
+        {
+          "accession": "EGAD50000002046",
+          "url": "https://ega-archive.org/datasets/EGAD50000002046",
+          "scope": "84 heart samples from 55 individuals; disease stage/genotype study",
+          "missing": "Controlled access, subtype/phenotype and independence of cohorts not verified",
+          "access": "Controlled EGA DAC request"
+        }
+      ],
+      "residual_question": "Do cardiomyocyte contractile programs and nonmyocyte fibrosis/remodeling states dissociate across nonobstructive phenotypes independent of sarcomere genotype? Can these contextual patterns be linked to exercise or remodeling endpoints in separate clinical cohort?",
+      "design": "Do not repeat simple obstructive-vs-nonobstructive atlas comparison. Treat GSE181764 as pilot contextual evidence only, not independent discovery and validation. Need genotype-stage-stratified independent patients with exercise endpoints for the translational hypothesis.",
+      "falsifier": "No replicated remodeling signal or no endpoint-matched cohort.",
+      "next_action": "Check independent cohort permissions and phenotypes; no therapeutic inference from cross-sectional tissues.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32466879/",
+          "finding": "MAVERICK 2020 phase 2 biomarker signal prior to ODYSSEY",
+          "role": "pre_start"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40888717/",
+          "finding": "ODYSSEY 2025 primary results",
+          "role": "post_start_result"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40864018/",
+          "finding": "2025 exploratory biomarker outcomes",
+          "role": "post_start_result"
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05019521",
+      "trial_start": "2021-08-23",
+      "registry_status": "TERMINATED",
+      "phenotype": "Geographic atrophy secondary to AMD",
+      "asset": "danicopan",
+      "sponsor": "Alexion Pharmaceuticals, Inc.",
+      "decision": "hold_direct_response_missing",
+      "reviewed_on": "2026-12-13",
+      "novelty_validated": false,
+      "research_ready": false,
+      "icd_candidate": "H35",
+      "icd_scope": "candidate parent; source mapping unresolved, no forced code",
+      "target": "Complement factor D (alternative pathway)",
+      "development_context": "Complement genetics and rate-limiting factor D supported the class hypothesis, but two 2018 lampalizumab phase 3 failures including CFI subgroup were already public before OnwarD. A later preclinical exposure paper is not a pre-start publication.",
+      "observed_outcome": "OnwarD 365 participants; 200 mg BID yielded numerical 3.7% relative lesion-area reduction at 52 weeks (P=.9222), no significant anatomical/functional benefit. Distinct formulations and targets require comparison; no claim all complement therapies fail.",
+      "overlap": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37228694/",
+          "finding": "Aqueous humor data already showed alternative pathway suppression without downstream total C3 processing change in lampalizumab studies.",
+          "role": "overlap"
+        },
+        {
+          "url": "https://www.nei.nih.gov/research-and-training/research-news/story-discovery-nei-funded-research-paves-way-new-dry-amd-drugs",
+          "finding": "C3/C5 pathway therapies were approved for GA in 2023, changing clinical context.",
+          "role": "overlap"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41959212/",
+          "finding": "2026 preprint already describes retinal/RPE/choroidal cell-specific eQTL and complement expression changes; peer review status unresolved.",
+          "role": "overlap"
+        }
+      ],
+      "datasets": [
+        {
+          "accession": "GSE29801",
+          "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29801",
+          "scope": "293 array samples; verified metadata includes 8 GA-only and 12 GA/CNV samples, 98 patient identifiers overall and four tissue compartments",
+          "missing": "Few pure GA samples; multiple tissues per donor; no longitudinal drug-response or complement activity measurements",
+          "access": "Public GEO metadata read back"
+        },
+        {
+          "accession": "PMC13060246",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13060246/",
+          "scope": "Preprint with 122 donors in cell-specific eQTL analysis across AMD phenotypes",
+          "missing": "Raw/processed access and independent cohort not verified; no trial response established",
+          "access": "Publication/preprint record only"
+        }
+      ],
+      "residual_question": "Can a compartment-specific signature of alternative pathway versus downstream complement and injury programs be associated with GA progression independently of baseline severity and genotype? Transcript abundance cannot measure complement cleavage or drug target engagement.",
+      "design": "Exploratory patient-level tissue-compartment analysis only after donor/sample audit; separate GA from mixed GA/CNV. For actual therapy response need longitudinal imaging, local complement protein/activity and treatment exposure; independent replication.",
+      "falsifier": "No replication in independent pure GA cohort, no local activity or progression endpoints.",
+      "next_action": "Resolve exact ICD/ontology scope and identify independent GA progression cohort with protein activity.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145777/",
+          "finding": "2018 prior Chroma/Spectri failure and CFI subgroup nonreplication",
+          "role": "pre_start_negative"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666914526003076",
+          "finding": "2026 OnwarD primary results",
+          "role": "post_start_result"
+        }
+      ]
+    }
+  ]
+}
