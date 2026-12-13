@@ -68,3 +68,32 @@ class ResumeSafety(unittest.TestCase):
             self.assertFalse(reconcile())
             self.assertEqual(get.call_count,1)
             self.assertEqual(get.call_args.args[1],"unit-test-token")
+
+    def test_transient_esearch_retry_then_success(self):
+        from unittest.mock import patch
+        from icd_checkpoint_collect import fetch
+        fail={"status":"source_stop","count":None,"http_status":500,"retry_after":None}
+        ok={"status":"ok","count":1}
+        with patch("icd_checkpoint_collect._fetch_once",side_effect=[fail,fail,ok]) as req,patch("icd_checkpoint_collect.in_window",return_value=True),patch("icd_checkpoint_collect.time.sleep") as delay:
+            result=fetch("test")
+        self.assertEqual(req.call_count,3)
+        self.assertEqual([c.args[0] for c in delay.call_args_list],[10,30])
+        self.assertEqual(result["transient_retries"],2)
+        self.assertEqual(result["status"],"ok")
+
+    def test_transient_esearch_retry_holds_on_rate_limit_or_retry_after(self):
+        from unittest.mock import patch
+        from icd_checkpoint_collect import fetch
+        for result in [{"status":"source_stop","http_status":429,"retry_after":None},{"status":"source_stop","http_status":503,"retry_after":"60"},{"status":"source_stop","error":"invalid PMID sample"}]:
+            with patch("icd_checkpoint_collect._fetch_once",return_value=result) as req,patch("icd_checkpoint_collect.in_window",return_value=True),patch("icd_checkpoint_collect.time.sleep") as delay:
+                self.assertEqual(fetch("test"),result)
+                self.assertEqual(req.call_count,1)
+                delay.assert_not_called()
+
+    def test_transient_esearch_retry_stops_when_window_closes(self):
+        from unittest.mock import patch
+        from icd_checkpoint_collect import fetch
+        fail={"status":"source_stop","count":None,"http_status":500,"retry_after":None}
+        with patch("icd_checkpoint_collect._fetch_once",return_value=fail) as req,patch("icd_checkpoint_collect.in_window",side_effect=[True,False]),patch("icd_checkpoint_collect.time.sleep"):
+            self.assertEqual(fetch("test"),fail)
+            self.assertEqual(req.call_count,1)

@@ -57,7 +57,11 @@ def call_stage(stage,plan,out,scheduled,dry):
     if scheduled:args.append("--scheduled")
     return subprocess.run(args,check=False).returncode
 
-def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_window,clock=time.monotonic):
+def rebuild_paper(plan,out):
+    args=[sys.executable,str(Path(__file__).with_name("icd_paper_corpus.py")),"--plan",str(plan),"--output",str(out),"--rebuild-only"]
+    return subprocess.run(args,check=False).returncode
+
+def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_window,clock=time.monotonic,rebuild=rebuild_paper):
     out.mkdir(parents=True,exist_ok=True)
     history=[];start=clock()
     before=counts(out)
@@ -83,7 +87,15 @@ def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_win
             save("in_flight",round=i,stage=stage)
             rc=runner(stage,plan,out,auto,dry)
             if rc:
-                save("stage_failure",round=i,stage=stage,returncode=rc);return rc
+                extra={}
+                # Expansion writes its validated partial summary before returning
+                # a source stop. Refresh derived paper outputs without fetching
+                # or releasing the source hold. Other failures stay fail-closed.
+                if (not dry and stage==STAGES[1] and
+                    read(out,SUMMARY_FILES[1]).get("stop")=="source_stop" and
+                    (out/"paper_checkpoint.json").is_file()):
+                    extra["offline_rebuild_returncode"]=rebuild(plan,out)
+                save("stage_failure",round=i,stage=stage,returncode=rc,**extra);return rc
             if not dry:
                 # Inspect only the stage just completed (other stages may hold
                 # stale summaries during an explicitly reviewed manual resume).
