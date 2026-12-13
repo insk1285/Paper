@@ -1,0 +1,33 @@
+{
+  "expected": 25029,
+  "attempted": 25029,
+  "returned": 25017,
+  "abstracts_present": 23873,
+  "xml_missing": 12,
+  "xml_without_abstract": 1144,
+  "resumed_prefix_verified": 9450,
+  "new_abstracts": 15105,
+  "candidate_codes_with_abstracts": 259,
+  "candidate_codes_with_any_requested_pmid": 261,
+  "candidate_code_pmid_pairs": 25372,
+  "acquisition_aware_route_counts": {
+    "source_appraisal_ready": 259,
+    "move_on_existing_overlap": 78,
+    "retrieve_and_scope_academic_sources": 710,
+    "new_abstract_candidates_scope_review": 217,
+    "level2_conditional": 24,
+    "move_on_missing_specific_gap": 6,
+    "move_on_missing_evidence": 4
+  },
+  "validated_new_disease_coverage": 0,
+  "source_scope_review_complete": false,
+  "validated_novelty": 0,
+  "source_hashes": {
+    "records": "b0cc5d2bef40e720a1abef80706016167ac14c574f7d110f9b3d79f143cb0ed9",
+    "summary": "f90181e6ee0e837c7fd073b237ae42c6be2938684d53f039b12833cbb8424f2b",
+    "inventory": "4c26bc817a73b7a67a6156ef17a750420f9aec289d3d24ed4645892e0d3fbbae",
+    "prior_records": "0950b47b04e187c5a9d9ae72563d591ee02e3c086f456e4aae64ec385b032721",
+    "route_snapshot": "06c0bafb7e0ca866cc0f40e1eecdb5b5495fe2964a67670b6fc67f651cfd69cc"
+  },
+  "notes": "All selected IDs retained. Candidate codes inherit registry linkage and do not assert paper relevance. Original scientific route remains distinct from acquisition-aware queue."
+}

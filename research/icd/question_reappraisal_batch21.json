@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Targeted reappraisal based on retrieved PubMed abstracts; no exhaustive systematic search or confirmed participant-level access.",
+  "sources": [
+    {
+      "id": "sil_opn_prospective",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40000810/",
+      "pmid": "40000810",
+      "pmcid": "PMC11861896",
+      "review_level": "retrieved_abstract",
+      "finding": "2025 prospective observational study: 231 silicosis, 163 asbestosis and 118 controls. Baseline osteopontin (OPN), CCL18 and CXCL13 associated with silicosis lung function; the biomarkers did not emerge as all-cause mortality risk factors over five years.",
+      "limitation": "Baseline severity and all-cause mortality differ from post-cessation FVC trajectory. Full text and participant-level access not verified.",
+      "verified_on": "2026-12-13",
+      "verification": "PubMed indexed abstract search result, not full text"
+    },
+    {
+      "id": "sil_other_markers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34172787/",
+      "pmid": "34172787",
+      "review_level": "retrieved_abstract",
+      "finding": "2021 prospective observational cohort of 337 silica-exposed people (278 with silicosis) and 30 controls; IL8, LDH and AAT associated with progression.",
+      "limitation": "Other markers, not an OPN-specific model or independent validation; exact longitudinal estimand needs full methods.",
+      "verified_on": "2026-12-13",
+      "verification": "PubMed indexed abstract search result, not full text"
+    },
+    {
+      "id": "sil_niche_2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41520918/",
+      "pmid": "41520918",
+      "review_level": "retrieved_abstract",
+      "finding": "Human lavage single-cell data reveal inflammatory and SPP1-high macrophage states; mouse profiling and inferred immune-stromal communication describe fibrotic niche.",
+      "limitation": "Lavage and mouse models differ from circulating OPN and longitudinal human FVC; no causal human marker validation.",
+      "verified_on": "2026-12-13",
+      "verification": "PubMed indexed abstract search result, not full text"
+    },
+    {
+      "id": "sil_erk_2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42089295/",
+      "pmid": "42089295",
+      "doi": "10.1093/ajrcmb/aanag027",
+      "review_level": "retrieved_abstract",
+      "finding": "Single-cell/spatial and experimental results link SPP1 macrophage states to ERK/JNK and inflammatory/fibrotic signaling; plasma SPP1 associated with disease onset and severity.",
+      "limitation": "No independent post-cessation FVC prediction established by abstract; experimental evidence and clinical associations distinct.",
+      "verified_on": "2026-12-13",
+      "verification": "PubMed indexed abstract search result, not full text"
+    },
+    {
+      "id": "sil_lipid_2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42349708/",
+      "pmid": "42349708",
+      "doi": "10.1016/j.cellsig.2026.112693",
+      "review_level": "retrieved_partial_abstract",
+      "finding": "RNA-seq in experimental models identified Spp1 expression and enrichment of lipid metabolism pathways.",
+      "limitation": "Only initial abstract excerpt inspected; direct PubMed open blocked by reCAPTCHA. Specific perturbation results not adjudicated.",
+      "verified_on": "2026-12-13",
+      "verification": "PubMed indexed abstract search result, not full text"
+    }
+  ],
+  "reappraisals": [
+    {
+      "question_id": "SIL_post_cessation_SPP1_external_increment",
+      "code": "J62",
+      "prior_path": "research/icd/mechanism_driven_discovery_batch22.json",
+      "decision": "hold_for_independent_post_cessation_longitudinal_data",
+      "source_ids": [
+        "sil_opn_prospective",
+        "sil_other_markers",
+        "sil_niche_2026",
+        "sil_erk_2026",
+        "sil_lipid_2026"
+      ],
+      "overlap": "OPN diagnostic/severity association and five-year mortality already examined in 231 silicosis patients; 2026 human and experimental studies directly address macrophage biology and plasma severity. Existing longitudinal inflammatory biomarker work means broad marker discovery is not new.",
+      "remaining_question": "Can a locked baseline circulating OPN measurement improve independently validated prediction of subsequent prespecified FVC trajectory after documented silica exposure cessation, beyond exposure history, baseline imaging, lung function and other clinical variables?",
+      "estimand": "Incremental external prognostic performance; no causal treatment effect. Separate uncomplicated silicosis and PMF; account for death, transplantation, loss to follow-up and measurement timing.",
+      "minimum_data": [
+        "Baseline OPN with assay and specimen metadata before outcome follow-up",
+        "Documented cessation and prior exposure history, baseline CT burden and spirometry",
+        "Serial FVC, competing outcomes, treatment and follow-up completeness",
+        "Independent cohort with comparable measures and locked model"
+      ],
+      "access": "No linked individual-level post-cessation OPN and longitudinal FVC dataset confirmed. Full text and data availability not adjudicated; no access request submitted.",
+      "falsifier": "Prior independent exact-model validation, no suitable linked data, or no reproducible incremental performance after adjustment; imprecision is inconclusive.",
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_question_sha256": "03201324f8b1769f7684c89101c80fe585f42e8ccc4dbcdcbbb4a06f193f2698"
+    }
+  ]
+}

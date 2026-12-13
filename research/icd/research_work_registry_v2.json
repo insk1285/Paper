@@ -15,7 +15,7 @@
       "area": "disease",
       "title": "Incremental paper acquisition",
       "status": "in_progress",
-      "evidence": "Priority run 49121385993 successful: 25029 attempted, 25017 records, 23873 abstracts, 12 XML missing, 1144 metadata-only. Prefix 9450 reverified. 225 still-unreviewed codes have new abstract candidates; 710 acquisition routes without these candidates. Candidate scope not validated."
+      "evidence": "25029 requested,23873 abstracts; 217 unreviewed codes have new candidates. All 24210 abstract-code pairs routed; none auto-approved."
     },
     {
       "id": "A03",
@@ -35,7 +35,7 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "101 scoped exits (62 direct, 39 inherited). Eight new scoped reviews from actual completed acquisition; 3 prior scopes. Parent completion zero."
+      "evidence": "112 scoped exits, 68 direct and 44 inherited. Six fresh abstract reviews; 5 inherited scope records, not scientific completion."
     },
     {
       "id": "A06",
@@ -134,14 +134,14 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "41 question records, 21 effective conditional and 20 effective held. Three source-reappraised data access holds; no forced new questions."
+      "evidence": "43 questions, 22 conditional, 21 held; 4 data holds; no validated novelty."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "26 actual abstracts with exact source XML and section hashes. ADPKD 5 verified public source excerpts narrow prior Uosm+BMG question; no accessible independent paired longitudinal cohort confirmed or novelty approval."
+      "evidence": "18 retrieved abstracts linked to source hashes and sections. Five additional silicosis PubMed records checked (one partial abstract); independent post-cessation OPN/FVC data unconfirmed. Older inherited source claims not automatically verified."
     },
     {
       "id": "D01",
@@ -180,8 +180,9 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch20/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch21/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category.",
-    "acquisition_aware_routing": "research/icd/evidence/level1_learning_batch20/completed_priority_scope/summary.json"
+    "acquisition_aware_routing": "research/icd/evidence/level1_learning_batch21/completed_priority_scope/summary.json",
+    "priority_scope_triage": "research/icd/evidence/level1_learning_batch21/priority_scope_triage/summary.json"
   }
 }

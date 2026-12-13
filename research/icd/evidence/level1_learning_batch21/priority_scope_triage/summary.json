@@ -1,0 +1,31 @@
+{
+  "unique_abstracts": 23873,
+  "code_pmid_pairs": 24210,
+  "codes_with_abstracts": 259,
+  "scope_cue_counts": {
+    "title_anchor_candidate": 2531,
+    "abstract_anchor_candidate": 1123,
+    "no_anchor_manual_scope_review": 13007,
+    "alias_curation_required": 7549
+  },
+  "role_cue_counts_nonexclusive": {
+    "other_unclassified": 9313,
+    "randomized_trial_candidate": 6495,
+    "synthesis_candidate": 3804,
+    "mechanistic_or_marker_candidate": 2283,
+    "clinical_trial_candidate": 3391,
+    "protocol_candidate": 518,
+    "nested_or_followup_candidate": 349
+  },
+  "explicit_alias_codes": 82,
+  "codes_with_any_anchor_cue": 80,
+  "validated_scopes": 0,
+  "discarded_abstracts": 0,
+  "validated_novelty": 0,
+  "notes": "Narrow phrase matches are not relevance or subtype classification. Unmatched records retained. Trial and mechanistic role cues may overlap. No count cap.",
+  "source_hashes": {
+    "scope": "510d00b70f58a5e1ef5e2eb12fee393114d6542aea8ca032e5b1b8f2d85944d0",
+    "abstracts": "b0cc5d2bef40e720a1abef80706016167ac14c574f7d110f9b3d79f143cb0ed9",
+    "metadata": "89210c2f2c33c1a9b40bc4cc5741440264fe096cdd15422bd9969d62c543eb32"
+  }
+}

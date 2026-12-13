@@ -2675,6 +2675,360 @@
       "scientific_adequacy_validated": false,
       "validated_novelty": false,
       "research_ready": false
+    },
+    {
+      "id": "EXIT_AF_I48",
+      "code_candidate": "I48",
+      "scope": "AF at stroke risk; cardioembolic prevention separate from noncardioembolic stroke and acute coronary syndrome. I48 is provisional parent context.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Atrial substrate and coagulation activation differentiated from rhythm and clinical embolism."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Thrombotic, atrial and exposure variables, not validated response endotypes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Historical FXI observations, LAA work and clinical evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Public precedent established; exact phase3 initiation and direct corporate history incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "AF trial stopped, positive noncardioembolic context, other agent investigational; EU/global statuses unresolved."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Same drug, distinct populations/comparators. No mechanistic causality inferred from cross-trial comparison."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct AF marker question established without full trial correlative and competing mechanism review."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Existing prior-OAC and thrombus marker work precludes generic questions."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "AF_I48",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch24.json",
+      "prior_dossier_json_sha256": "14f18fa422f2cc9205c714a483320cbe26125874926b15a3295a200abf0cc1e6",
+      "source_ids": [
+        "af_fxi_deficiency",
+        "af_fxi_cohort",
+        "af_mechanism",
+        "af_pacific",
+        "af_oceanic",
+        "af_oceanic_registry",
+        "af_prior_oac",
+        "af_stroke",
+        "af_librexia_registry",
+        "af_librexia_company",
+        "af_librexia_eu_mirror",
+        "af_acs_esc",
+        "af_laa_fxi",
+        "af_breakthrough_review"
+      ],
+      "exit_reason": "Prior scoped record inherited; no independent source-claim verification in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_PTS_I87",
+      "code_candidate": "I87",
+      "scope": "Post-thrombotic syndrome (I87.0 candidate); incident PTS after acute DVT separate from established moderate/severe PTS with iliac obstruction; other chronic venous disease separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Separate residual obstruction, reflux and inflammatory remodeling."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Etiology, anatomy and inflammatory measures; no validated molecular classification."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Longitudinal, RCT, biomarker review and stent meta-analysis evidence."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Official CMS date and registry history distinguished from actual enrollment; historical trial chronology."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Prevention trial primary null versus established PTS treatment strategy benefit; bleeding definitions differ."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "AF and PTS share thrombotic history but arterial embolism and chronic venous remodeling distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact evidence for prognostic increment of existing biomarker panels for clinical response after established PTS intervention remains unresolved."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Generic biomarkers and restenosis prediction already explored; specific symptom outcome and independent validation gate."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "PTS_established_symptom_increment"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "PTS_I87",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch24.json",
+      "prior_dossier_json_sha256": "14f18fa422f2cc9205c714a483320cbe26125874926b15a3295a200abf0cc1e6",
+      "source_ids": [
+        "pts_inflammation",
+        "pts_attract",
+        "pts_attract_us",
+        "pts_ctract_cms",
+        "pts_ctract_registry",
+        "pts_ctract",
+        "pts_models",
+        "pts_biomarkers",
+        "pts_panel_review",
+        "pts_ml",
+        "pts_stent_meta",
+        "pts_restenosis_review",
+        "pts_ariva_qol"
+      ],
+      "exit_reason": "Prior scoped record inherited; no independent source-claim verification in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_FSGS_N04_CONTEXT",
+      "code_candidate": "N04",
+      "scope": "FSGS lesion pattern in nephrotic syndrome context; N04 is candidate indexing only. Primary, genetic, secondary and undetermined forms separate. DUPLEX and FDA non-nephrotic-syndrome population explicitly related clinical evidence, not automatic N04 assignments.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "FSGS pattern and heterogeneous initiating lesions; podocyte injury separate from subsequent filtration loss."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Genetic and clinical etiologies, TNF tissue state and non-nephrotic label distinct; mapping remains provisional."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct multi-cohort transcriptomic and longitudinal proteinuria evidence; intervention subgroups."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Public phase2/phase3 chronology and FDA date verified; actual first enrollment dates incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "DUPLEX primary null and approved proteinuria indication; APOL1, TRPC6, finerenone evidence at different levels."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "MCD/FSGS molecular overlap directly studied; IgAN and FSGS regulatory endpoints differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact independent molecular incremental prediction of long-term outcomes beyond proteinuria needs review and linked cohorts."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Generic genetic and tissue-state response hypotheses overlap existing work."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "FSGS_N04_CONTEXT",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch25.json",
+      "prior_dossier_json_sha256": "f4ab7f99bde64b227555925193f366327a11c0ce2269362fc3725a54a6327e2f",
+      "source_ids": [
+        "fsgs_classification",
+        "fsgs_duet",
+        "fsgs_duplex",
+        "fsgs_duplex_registry",
+        "fsgs_label",
+        "fsgs_fda",
+        "fsgs_genetic",
+        "fsgs_surrogate",
+        "fsgs_duet_long",
+        "fsgs_tnf",
+        "fsgs_apol1",
+        "fsgs_apol1_review",
+        "fsgs_trpc6",
+        "fsgs_finerenone"
+      ],
+      "exit_reason": "Prior scoped record inherited; no independent source-claim verification in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_IC_BPS_N30",
+      "code_candidate": "N30",
+      "scope": "IC/BPS with and without Hunner lesions, provisional N30.1 context; distinguish macroscopically normal tissue within a Hunner-type bladder from non-Hunner-type patients, other cystitis and OAB excluded.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Inflammation, remodeling and pain mechanisms separated; neuronal mechanisms not directly measured in surgical spatial study."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Hunner disease versus non-Hunner BPS and within-patient paired tissue distinct."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "2026 spatial tissue and biomarker evidence, public metadata and recurrence cohorts."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2023 actual NextGen start and historical outcome reports separated from later mechanism study."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Positive historical active comparison, negative PPS/LiRIS, business termination, experimental phase2/3 without efficacy results."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "OAB distinction and shared chronic inflammatory pain concepts; no equivalence to other bladder diagnoses."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Urinary markers and recurrence cohorts overlap broad axes; pre-outcome incremental prediction after lesion-directed care remains a specific evidence gate."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Exact joint model and independent linked cohort not confirmed; no generic subtype novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "IC_hunner_post_ablation_recurrence_increment"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "IC_BPS_N30",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch25.json",
+      "prior_dossier_json_sha256": "f4ab7f99bde64b227555925193f366327a11c0ce2269362fc3725a54a6327e2f",
+      "source_ids": [
+        "ic_cya",
+        "ic_pps",
+        "ic_liris",
+        "ic_ironwood",
+        "ic_nextgen",
+        "ic_hunner_meta",
+        "ic_spatial",
+        "ic_molecular_review",
+        "ic_external",
+        "ic_urine_review",
+        "ic_il817",
+        "ic_glr",
+        "ic_recurrence",
+        "ic_recurrence_prospective",
+        "ic_capacity",
+        "ic_geo_bulk",
+        "ic_geo_sc"
+      ],
+      "exit_reason": "Prior scoped record inherited; no independent source-claim verification in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_HK_E87",
+      "code_candidate": "E87",
+      "scope": "Hyperkalemia E87.5 candidate, especially chronic/recurrent RAASi-related hyperkalemia in CKD/HFrEF; distinct from acute emergency and other electrolyte abnormalities.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Electrolyte imbalance and underlying renal/cardiac function distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Incident/recurrent, renal function, medication and volume axes; no validated molecular treatment endotype."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Randomized, observational and recurrence prediction evidence."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Published sequence and sponsors established; actual start dates not fully verified."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Potassium and medication enablement improve in selected trials; clinical outcome evidence insufficient."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "CKD and HFrEF medication context differs; FSGS treatment may influence potassium without implying same benefit."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Randomized patient-centered benefit remains unresolved; observational association cannot settle it."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Existing clinical risk and discontinuation analyses; no forced generic biomarker question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "HK_E87",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch25.json",
+      "prior_dossier_json_sha256": "f4ab7f99bde64b227555925193f366327a11c0ce2269362fc3725a54a6327e2f",
+      "source_ids": [
+        "hk_amber",
+        "hk_diamond",
+        "hk_diamond_registry",
+        "hk_diamond_sub",
+        "hk_prioritize",
+        "hk_realize",
+        "hk_realize_registry",
+        "hk_meta",
+        "hk_ras_stop",
+        "hk_mra_stop",
+        "hk_risk",
+        "hk_recurrence"
+      ],
+      "exit_reason": "Prior scoped record inherited; no independent source-claim verification in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
     }
   ]
 }
