@@ -152,6 +152,109 @@
       ],
       "novelty_validated": false,
       "research_ready": false
+    },
+    {
+      "id": "il17_psoriasis_crohn_counterevidence",
+      "codes": [
+        "L40",
+        "K50"
+      ],
+      "route": "negative_cross_indication_transfer",
+      "target": "IL17A; IL17RA and IL23 are distinct interventions",
+      "asset": "secukinumab",
+      "company": "Novartis",
+      "source_trials": [],
+      "context": "IL-17A blockade is effective in plaque psoriasis but a randomized Crohn disease study reported lack of efficacy and more adverse events. The studies differ in tissue, disease stage and population. IL-23 inhibition in Crohn disease is a distinct successful approach; do not equate upstream and downstream blockade.",
+      "observed": "The 2012 randomized Crohn study enrolled 59 patients; the 2014 ERASURE and FIXTURE studies support psoriasis efficacy. These are indication-specific findings, not a direct cross-disease randomized contrast.",
+      "overlap": "The divergent biology and protective intestinal barrier role of IL-17 are established research topics. Generic Th17 pathway comparison is not a new question.",
+      "question": "Can a prespecified cell-compartment-specific epithelial barrier and IL-17 response signature predict longitudinal mucosal injury beyond conventional inflammatory activity in an independent Crohn cohort, with psoriasis as a separate mechanistic comparator?",
+      "new_experiment": "Independent gut mucosal cohorts with longitudinal endpoints and epithelial/immune compartment resolution; distinguish treatment-naive and exposed samples. Test barrier-specific perturbations in controlled organoid experiments. No clinical treatment recommendation.",
+      "falsifier": "No reproducible incremental association after tissue composition, severity and treatment adjustment; no barrier-specific effect under controlled perturbation.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1136/gutjnl-2011-301668",
+          "date": "2012",
+          "role": "negative_randomized_result",
+          "finding": "Secukinumab randomized Crohn proof-of-concept."
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa1314258",
+          "date": "2014",
+          "role": "positive_other_indication",
+          "finding": "ERASURE and FIXTURE psoriasis trials."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false,
+      "review_level": "provisional_source_pointer_and_question_formulation; exact source and contemporary overlap review pending"
+    },
+    {
+      "id": "tnf_ra_heart_failure_counterevidence",
+      "codes": [
+        "M05",
+        "M06",
+        "I50"
+      ],
+      "route": "negative_cross_indication_transfer",
+      "target": "TNF; receptor-selective signaling is distinct from nonselective blockade",
+      "asset": "infliximab / etanercept (different modalities)",
+      "company": "Janssen / Amgen; trial-specific sponsor and current ownership require registry verification",
+      "source_trials": [],
+      "context": "Clinical improvement in rheumatoid arthritis with TNF blockade does not imply benefit in established heart failure. ATTACH and RENEWAL provide negative cardiac outcome evidence; distinguish antibody and soluble receptor fusion modalities, dose, HF phenotype and background treatment.",
+      "observed": "ATTACH randomized 150 patients with moderate-to-severe HF; the higher infliximab dose was associated with increased death or HF hospitalization. RENEWAL reported no benefit of etanercept on death or HF hospitalization.",
+      "overlap": "TNFR1/TNFR2 functional divergence and inflammatory HF phenotyping are established lines of investigation. A generic TNF biomarker or inhibition proposal is insufficient.",
+      "question": "Do cell-type-specific TNF receptor signaling states add prognostic value for HF progression beyond clinical severity and systemic inflammation, with separate RA-associated and non-RA HF strata?",
+      "new_experiment": "Independent longitudinal HF cohorts with defined EF phenotype and medication context; myocardial cell-type expression where lawful and available; receptor-specific perturbation with appropriate controls. No extrapolation to TNF blockade treatment.",
+      "falsifier": "No replicated incremental outcome association, or signal explained by HF severity, medication, or immune-cell proportions.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12796126/",
+          "date": "2003",
+          "role": "negative_randomized_result",
+          "finding": "ATTACH randomized infliximab heart failure study."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15023878/",
+          "date": "2004",
+          "role": "negative_randomized_result",
+          "finding": "RENEWAL etanercept heart failure study."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false,
+      "review_level": "provisional_source_pointer_and_question_formulation; exact source and contemporary overlap review pending"
+    },
+    {
+      "id": "il6r_ra_systemic_sclerosis_endpoint_scope",
+      "codes": [
+        "M05",
+        "M06",
+        "M34"
+      ],
+      "route": "endpoint_specific_cross_indication_development",
+      "target": "IL6R",
+      "asset": "tocilizumab",
+      "company": "Roche / Genentech",
+      "source_trials": [
+        "NCT02453256"
+      ],
+      "context": "RA response to IL-6 receptor blockade is distinct from systemic sclerosis fibrosis. The focuSSced trial did not meet its primary skin-score endpoint; lung function findings are a separate endpoint in a selected early inflammatory systemic sclerosis population.",
+      "observed": "Phase 3 focuSSced assessed modified Rodnan skin score as primary endpoint. Preservation of FVC was reported as secondary evidence; no inference of general reversal of fibrosis or identical response across organs.",
+      "overlap": "Inflammatory fibroblast states, IL-6 signaling and SSc-associated ILD are already studied. An organ-specific longitudinal validation question is needed rather than generic pathway discovery.",
+      "question": "Do baseline inflammatory fibroblast and endothelial cell states explain divergent longitudinal skin and lung trajectories beyond baseline clinical covariates in early inflammatory systemic sclerosis?",
+      "new_experiment": "Longitudinal matched skin and lung-related phenotypes with prespecified organ-specific outcomes and independent cohorts. Randomized comparative data are required for treatment effect modification.",
+      "falsifier": "No reproducible association beyond established clinical variables, or association disappears after adjustment for sampling site, disease stage and treatment.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1016/S2213-2600(20)30318-0",
+          "date": "2020",
+          "role": "primary_and_secondary_endpoint_scope",
+          "finding": "focuSSced randomized phase 3 study."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false,
+      "review_level": "provisional_source_pointer_and_question_formulation; exact source and contemporary overlap review pending"
     }
   ]
 }
