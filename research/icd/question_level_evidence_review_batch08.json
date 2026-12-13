@@ -1,0 +1,749 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "policy": "Selected public sections, abstracts, source metadata and hypothesis-level overlap appraisal. Conference and accepted articles explicit. Not complete full-text review, clinical advice, novelty or readiness. No fixed discovery quota.",
+  "sources": [
+    {
+      "id": "sca_rare",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42159526/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "3264 community SCA cases, 13258 ARIC controls; P/LP variants in 63 arrhythmia/cardiomyopathy genes, 4.0% vs 2.4%, nonischemic subgroup 6.1%.",
+      "limitation": "Candidate-gene rare variant analysis, not common-variant GWAS. Earlier preprint not independent. Event susceptibility not post-ROSC outcome."
+    },
+    {
+      "id": "sca_gwas",
+      "url": "https://academic.oup.com/eurjpc/article/33/Supplement_1/zwag115.020/8529078",
+      "year": 2026,
+      "level": "conference_abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "13462 European ancestry cases, seven studies; eight reported loci; MI/VF-specific KCNJ11/ABCC8 association.",
+      "limitation": "Conference abstract; full QC, controls, replication and direction not verified; not primary proof of target-specific therapy."
+    },
+    {
+      "id": "sca_mr",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13657459/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "MR reports association with genetic proxies for BP and total cholesterol; other exposures inconsistent across methods.",
+      "limitation": "Exposure instrument strength, pleiotropy, overlap and outcome phenotype require verification. No inference of acute therapy."
+    },
+    {
+      "id": "ca_risk_protein",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41620011/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods",
+      "finding": "UKB baseline 2923 plasma proteins and 351 incident cardiac arrest cases; prospective risk model.",
+      "limitation": "Prediagnostic exposure and event risk distinct from post-resuscitation prognosis; independent external validation and overlap not established."
+    },
+    {
+      "id": "ca_ohca_omics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12220221/",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Methods and Results; Limitations",
+      "finding": "54 comatose OHCA patients, plasma and urine at 0/24/72 h; 31 poor discharge CPC, 100 proteins and 26 metabolites differ within 24 h; substantial attrition.",
+      "limitation": "Pilot, time-dependent survival/selection, discharge CPC not long-term outcome; platform analyte counts not participant counts."
+    },
+    {
+      "id": "ca_ihca_protein",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13223847/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Abstract; Methods/Results",
+      "finding": "95 IHCA enrolled, T0/T6/T24 analyzable 24/21/49; Olink and mixed effects pathway analyses; baseline pathway signals not FDR significant.",
+      "limitation": "Overlapping subsets, informative sampling, survival not identical to neurological outcome; not independent replication of OHCA."
+    },
+    {
+      "id": "ca_anxa10",
+      "url": "https://link.springer.com/article/10.1186/s40001-026-05130-0",
+      "year": 2026,
+      "level": "abstract_accepted_version",
+      "locator": "Abstract Methods/Results",
+      "finding": "34 post-CA discovery patients within N=50; 70 post-CA ELISA validation patients (7 good/63 poor); ANXA10 AUC .838, CI .588–1.000.",
+      "limitation": "Accepted version, severe imbalance and uncertainty; no incremental prognostic superiority demonstrated."
+    },
+    {
+      "id": "ca_rna",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41499047/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "48 h whole blood direct RNA sequencing subgroup 50; qPCR in 233 same cohort and 511 TTM cohort; SLC2A1 expression and six-month neurological outcome.",
+      "limitation": "Discovery subset and same cohort not independent; TTM endpoint and confounding need original paper review."
+    },
+    {
+      "id": "ca_sc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37257452/",
+      "year": 2023,
+      "level": "abstract_and_figure_context",
+      "locator": "Abstract; GEO original design",
+      "finding": "NECTIN2+ monocytes and TIM3+ NK associated with outcomes; ex vivo IFNG/IL10 feedback already assessed.",
+      "limitation": "PBMC response not direct brain tissue mechanism; compensatory feedback not necessarily injurious or therapeutic target."
+    },
+    {
+      "id": "ca_nkt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39630883/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract; GEO citation links",
+      "finding": "dNKT cells, sulfatide specificity and murine trafficking/perturbation already investigated.",
+      "limitation": "Shares GEO SuperSeries with 2023 publication; reconcile donor overlap; mouse evidence not clinical efficacy."
+    },
+    {
+      "id": "ca_mtdna",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41467403/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "57 humans and 8 swine; extracellular vesicle mtDNA and TLR9/cGAS signaling studied, porcine cell perturbation.",
+      "limitation": "Human observational component; blockade experiments in animal cells do not establish patient treatment effect."
+    },
+    {
+      "id": "oh_subtypes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35841911/",
+      "year": 2022,
+      "level": "review_abstract",
+      "locator": "Abstract",
+      "finding": "Initial, delayed recovery, classic and delayed OH; neurogenic vs non-neurogenic mechanisms distinct.",
+      "limitation": "Clinical classification, not molecularly validated endotypes; not all I95 hypotension."
+    },
+    {
+      "id": "oh_bp_gene",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22504314/",
+      "year": 2012,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "38970 participants, 2656 OH; 31 BP loci examined, EBF1 Bonferroni significant; generally weak and directionally inconsistent associations.",
+      "limitation": "Targeted prior BP loci; resting BP GWAS is not OH GWAS; ancestry and medication effects."
+    },
+    {
+      "id": "oh_korean",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3794085/",
+      "year": 2013,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "Korean cohorts 3173 and 3255; orthostatic change variants at P<1e-5; binary OH results did not reach study threshold.",
+      "limitation": "Suggestive rather than established genome-wide loci; continuous BP change vs diagnosis distinct."
+    },
+    {
+      "id": "oh_omics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12717769/",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Methods; Results Predictive models and Transcriptome analysis",
+      "finding": "Age 90+; genomic 2526, methylomic 910, transcriptomic 391; no significant genetic predictors; 713 adjusted DE genes; SVC mean ROC-AUC .79 (not accuracy).",
+      "limitation": "Omics subsets not assumed matched; feature selection/test independence, cell composition and generalizability need review. No new independent cohort verified."
+    },
+    {
+      "id": "oh_metabolome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37880314/",
+      "year": 2023,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "3803 SCAPIS participants, 818 metabolites; 11 associated with orthostatic systolic BP response after additional adjustment.",
+      "limitation": "Continuous response, not all clinical OH; observational; treatment and age confounding."
+    },
+    {
+      "id": "oh_lcms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13486812/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Methods; Table 1; Results",
+      "finding": "100 tilt-confirmed OH vs 100 negative standing-test controls; 569 quantified proteins, 15 differential after specified FDR; coagulation/complement/ECM pathways.",
+      "limitation": "Cases/controls recruited from different studies and different age ranges, diagnosis methods; cohort perfectly related to case status in selected design, cannot assume age/cohort adjustment removes all bias."
+    },
+    {
+      "id": "oh_droxidopa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30232253/",
+      "year": 2018,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "20 nOH patients; supine norepinephrine associated with short-term pressor response to droxidopa.",
+      "limitation": "Small study, short-term BP endpoint, not definitive treatment-by-marker interaction or long-term symptoms."
+    },
+    {
+      "id": "psp_gwas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40473309/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "2223 Han Chinese PSP cases and 3838 controls; CBX7 locus fine mapping, CREB1 regulation and MMP9/MMP16, epithelial Cbx7 knockout mouse cysts.",
+      "limitation": "Human risk association plus model evidence; recurrence, ancestry transfer, patient cell-specific effects not demonstrated."
+    },
+    {
+      "id": "psp_mmp",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25300296/",
+      "year": 2014,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "50 surgically treated PSP and 20 lung cancer controls; tissue IHC/RT-PCR/zymography; MMP2/7/9 and TIMP2 differences, cell localization described.",
+      "limitation": "Cancer-adjacent tissue not healthy control; surgery selection and cross-sectional association."
+    },
+    {
+      "id": "psp_paired",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30033106/",
+      "year": 2018,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "24 adolescents; 9 paired lesion/adjacent samples; 1519 differential transcripts; acute/recovery serum MMP9/TIMP1 and surgery associations.",
+      "limitation": "Adjacent tissue may share disease, surgery indication confounding; not independent recurrence prediction."
+    },
+    {
+      "id": "psp_recent",
+      "url": "https://www.nature.com/articles/s41598-026-83210-1",
+      "year": 2026,
+      "level": "abstract_accepted_version",
+      "locator": "Abstract; published 2026-12-06",
+      "finding": "27 PSP, 11 SSP; 33 normal-appearing samples including 17 PSP-derived and 16 cancer-derived; qPCR cytokine, antioxidant/HSP, MMP9/TIMP1 differences.",
+      "limitation": "Accepted version, control tissues not 33 independent healthy donors; no prospective recurrence or independent mechanistic proof."
+    },
+    {
+      "id": "psp_fcln",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36028846/",
+      "year": 2022,
+      "level": "abstract",
+      "locator": "Abstract Results",
+      "finding": "3 of 88 apparent PSP carried pathogenic FLCN variants; all had multiple cysts.",
+      "limitation": "Occult syndromic cases; separate monogenic BHD rather than assume all PSP one mechanism."
+    },
+    {
+      "id": "psp_fcln_cohorts",
+      "url": "https://thorax.bmj.com/content/early/2025/04/10/thorax-2024-221738",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Methods; Results; Table 1",
+      "finding": "556898 genomic records across 3 resources; population and clinical FLCN carriers differ in ascertainment and disease risk.",
+      "limitation": "Not a new PSP GWAS; clinical and biobank penetrance estimates are context-specific."
+    },
+    {
+      "id": "psp_recurrence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30002105/",
+      "year": 2018,
+      "level": "systematic_review_abstract",
+      "locator": "Abstract",
+      "finding": "29 studies, 13548 patients; one-year recurrence estimate 29.0%, high heterogeneity I2 94%.",
+      "limitation": "Historical nonsurgical cohort selection; do not use pooled rate alone for local event/power estimates."
+    },
+    {
+      "id": "psp_korea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37596298/",
+      "year": 2023,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Korean NHIS age <35 cohort; recurrence related to age, sex and treatment; overall 20.3%.",
+      "limitation": "Administrative definitions and treatment selection; observed surgery association not causal; no matched omics."
+    },
+    {
+      "id": "psp_early",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40689755/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "117 nonsurgically treated first episode PSP; CT bleb presence, smoking after discharge associated with early recurrence.",
+      "limitation": "Retrospective; comparator clinical factors already known; no molecular validation."
+    },
+    {
+      "id": "psp_animal_serum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723924/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract; species",
+      "finding": "Rat pneumothorax model, 22 targeted serum markers before and after induction over 48 h.",
+      "limitation": "Animal induced disease, not human spontaneous disease or untargeted metabolomics."
+    }
+  ],
+  "decisions": [
+    {
+      "code": "I46",
+      "research_type": "gwas",
+      "decision": "reformulate",
+      "overlap": "Common variant conference results and population rare-variant study already exist; event phenotypes heterogeneous.",
+      "residual_question": "Confirm etiology-specific susceptibility loci in independent ancestry-aware cohorts with documented rhythm/MI context and at-risk controls; do not use survival GWAS as susceptibility.",
+      "evidence_ids": [
+        "sca_rare",
+        "sca_gwas"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetic association and replication in Cardiac arrest",
+      "candidate_identity_sha256": "bfcfb16f1960f29737a56a346acf23acb3a2c89467cfdac08769ca2aeefc1fd1",
+      "evidence_context_sha256": "845cbc0e242e3195478af417fcbe4525d1b64955d8886cbc9d24403edaaaab2e"
+    },
+    {
+      "code": "I46",
+      "research_type": "mr",
+      "decision": "hold_for_specific_exposure_and_independence",
+      "overlap": "BP/lipid MR already reported; generic exposure question not testable; acute resuscitation effect is distinct.",
+      "residual_question": "Specify etiologic pathway, independent phenotype-specific outcome and instrument, test pleiotropy and colocalization when appropriate; assess study overlap.",
+      "evidence_ids": [
+        "sca_mr",
+        "sca_gwas",
+        "sca_rare"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetically proxied exposure and disease outcome in Cardiac arrest",
+      "candidate_identity_sha256": "4ecaf5346510b9de697625db4e3e1ce929cab8ea9cdaa8c0fb3a9705ed15787c",
+      "evidence_context_sha256": "845cbc0e242e3195478af417fcbe4525d1b64955d8886cbc9d24403edaaaab2e"
+    },
+    {
+      "code": "I46",
+      "research_type": "multiomics",
+      "decision": "reformulate",
+      "overlap": "Serial plasma/urine protein, metabolite and lipid measurements already performed in OHCA.",
+      "residual_question": "Externally validate a fixed early immune-metabolic score for 90-day neurological recovery against clinical baseline and NfL/NSE; account for timing and treatment withdrawal; not generic multiomics.",
+      "evidence_ids": [
+        "ca_ohca_omics",
+        "ca_ihca_protein",
+        "ca_mtdna",
+        "ca_anxa10"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cross-layer molecular associations in Cardiac arrest",
+      "candidate_identity_sha256": "1124c3fa974481ac2654df12ace7e0b5d8ed9b807608087f297495161e1371fd",
+      "evidence_context_sha256": "845cbc0e242e3195478af417fcbe4525d1b64955d8886cbc9d24403edaaaab2e"
+    },
+    {
+      "code": "I46",
+      "research_type": "proteomics",
+      "decision": "reformulate",
+      "overlap": "UKB pre-event risk, OHCA serial, IHCA survival and ANXA10 targeted validation already published.",
+      "residual_question": "Distinguish pre-event risk and after-event organ injury; externally validate prespecified early post-ROSC score beyond clinical/biochemical comparator; informative missingness.",
+      "evidence_ids": [
+        "ca_risk_protein",
+        "ca_ohca_omics",
+        "ca_ihca_protein",
+        "ca_anxa10"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Cardiac arrest",
+      "candidate_identity_sha256": "48299afe672f4050eb6cf5a27759951ab7a32069953fd55dd52818f8b147230c",
+      "evidence_context_sha256": "845cbc0e242e3195478af417fcbe4525d1b64955d8886cbc9d24403edaaaab2e"
+    },
+    {
+      "code": "I46",
+      "research_type": "single_cell",
+      "decision": "reformulate",
+      "overlap": "NECTIN2/TIM3 and dNKT programs, sorted-cell validation and animal work already described.",
+      "residual_question": "Determine whether a locked donor-level compensatory immune state trajectory adds independent 90-day neurological prognosis beyond established severity, lymphopenia and injury markers; no independent claim from shared GEO.",
+      "evidence_ids": [
+        "ca_sc",
+        "ca_nkt",
+        "ca_mtdna"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cell-type-specific disease state in Cardiac arrest",
+      "candidate_identity_sha256": "40c8dabb93a5ad71902f4b7c9c371f7c7c0966546f31ab26fc9c111e1dea6ec1",
+      "evidence_context_sha256": "845cbc0e242e3195478af417fcbe4525d1b64955d8886cbc9d24403edaaaab2e"
+    },
+    {
+      "code": "I46",
+      "research_type": "transcriptomics",
+      "decision": "reformulate",
+      "overlap": "SLC2A1 assessed in independent TTM cohort, and single-cell/sorted blood transcriptomes published.",
+      "residual_question": "Validate incremental information in a prespecified cellular-composition-aware early response signature relative to SLC2A1 and clinical baseline using external outcome cohort.",
+      "evidence_ids": [
+        "ca_rna",
+        "ca_sc",
+        "ca_nkt"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Disease-relevant expression signature in Cardiac arrest",
+      "candidate_identity_sha256": "86266e0ade29b9c905f0c8361b95b0172350b5ed46d622c08d3d675a54d83627",
+      "evidence_context_sha256": "845cbc0e242e3195478af417fcbe4525d1b64955d8886cbc9d24403edaaaab2e"
+    },
+    {
+      "code": "I95",
+      "research_type": "gwas",
+      "decision": "reformulate",
+      "overlap": "Prior Korean OH and continuous orthostatic BP analyses, BP-locus meta-analysis and age90+ omics null result.",
+      "residual_question": "Separate classic OH, delayed response and neurogenic causes; ancestry-aware independent replication of defined orthostatic trait rather than resting BP or nonspecific hypotension.",
+      "evidence_ids": [
+        "oh_subtypes",
+        "oh_bp_gene",
+        "oh_korean",
+        "oh_omics"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetic association and replication in Hypotension",
+      "candidate_identity_sha256": "9a35adbd9d5266e60cbff7cbce0ee8401a853eaf73b98558a563a5e356d7b0fd",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "I95",
+      "research_type": "metabolomics",
+      "decision": "reformulate",
+      "overlap": "SCAPIS 818-metabolite response study already identifies covariate-adjusted signals.",
+      "residual_question": "Validate prespecified sphingolipid and amino-acid patterns across standardized repeated posture challenges, neurogenic/non-neurogenic categories and orthostatic symptoms; account for hydration/medication.",
+      "evidence_ids": [
+        "oh_metabolome",
+        "oh_subtypes",
+        "oh_droxidopa"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Metabolite and pathway differences in Hypotension",
+      "candidate_identity_sha256": "8a73f431c8a1ecda60dac2fee7c270fe6d716ad0f6e315f7f193092c4a759f71",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "I95",
+      "research_type": "mr",
+      "decision": "hold_for_specific_exposure_and_independence",
+      "overlap": "Resting BP instruments cannot be assumed valid for orthostatic response; null/weak genetic evidence for OH itself.",
+      "residual_question": "Find strong independently replicated instrument for defined OH exposure/outcome; specify causal question, avoid conflating neurogenic disease and drug hypotension.",
+      "evidence_ids": [
+        "oh_bp_gene",
+        "oh_korean",
+        "oh_omics"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetically proxied exposure and disease outcome in Hypotension",
+      "candidate_identity_sha256": "259db1c2ab4c7abb335685a422c59c960dc8e354425043a8534008468a30f03a",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "I95",
+      "research_type": "multiomics",
+      "decision": "reformulate",
+      "overlap": "Genomic/methylomic/transcriptomic OH analysis already exists, with partially overlapping data layers not assumed matched.",
+      "residual_question": "Matched participant molecular layers and longitudinal challenge in defined etiologies; locked model benchmark vs clinical/autonomic measures; prove cross-layer relation in same individuals.",
+      "evidence_ids": [
+        "oh_omics",
+        "oh_metabolome",
+        "oh_lcms",
+        "oh_subtypes"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cross-layer molecular associations in Hypotension",
+      "candidate_identity_sha256": "8a52905f05399ca179fb6885886fe508c8725fe8ca6c83267a9a20410408d4c2",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "I95",
+      "research_type": "proteomics",
+      "decision": "reformulate",
+      "overlap": "2026 LC-MS/MS identifies 15 differentially abundant proteins; older Olink work also cited; distinct cohort sources may confound.",
+      "residual_question": "Recruit cases and controls from same protocol, validate fixed panel across causes, matched time/posture, and orthostatic BP recovery; compare norepinephrine and clinical autonomic baseline.",
+      "evidence_ids": [
+        "oh_lcms",
+        "oh_droxidopa",
+        "oh_subtypes"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Hypotension",
+      "candidate_identity_sha256": "753eea69e6d27956d74e6d972dc0304857f7caf1925fe6ef1546c9cb7b11c77a",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "I95",
+      "research_type": "single_cell",
+      "decision": "hold_for_tissue_and_cell_specific_hypothesis",
+      "overlap": "Bulk blood inflammation in very old adults and proteomic vascular signals do not directly demonstrate autonomic neuronal mechanisms.",
+      "residual_question": "Choose biologically justified accessible cell type and specific phenotype; verify direct single-cell overlap and orthostatic/autonomic data; avoid using blood cells as surrogate for sympathetic neuronal loss.",
+      "evidence_ids": [
+        "oh_omics",
+        "oh_lcms",
+        "oh_subtypes"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cell-type-specific disease state in Hypotension",
+      "candidate_identity_sha256": "f2b1c9c678a7638c79e257d5681c7b48cf1d9884bdd6d58ae09d660d489ec62d",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "I95",
+      "research_type": "transcriptomics",
+      "decision": "reformulate",
+      "overlap": "391 participants and 713 adjusted DE genes in age90+ OH study already reported.",
+      "residual_question": "Independent younger/older or etiology-stratified cohort with composition-aware analysis and repeated standardized hemodynamic testing; assess generalization rather than rediscovery.",
+      "evidence_ids": [
+        "oh_omics",
+        "oh_subtypes",
+        "oh_lcms"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Disease-relevant expression signature in Hypotension",
+      "candidate_identity_sha256": "b4a8954276a685ed797c09c82b8346138707fcc7ed9f36c3ce64b5c76a9add3f",
+      "evidence_context_sha256": "b45bd5f4728c66c267e1a7044b52e0e462df6a4dacd0d87bae6242bc2cb16432"
+    },
+    {
+      "code": "J93",
+      "research_type": "gwas",
+      "decision": "reformulate",
+      "overlap": "Large Han PSP GWAS and FLCN monogenic screening already reported.",
+      "residual_question": "Independent ancestry-specific replication of CBX7 and other loci within rigorously phenotyped PSP after separating known syndromic causes; distinguish risk from recurrence.",
+      "evidence_ids": [
+        "psp_gwas",
+        "psp_fcln",
+        "psp_fcln_cohorts"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetic association and replication in Pneumothorax",
+      "candidate_identity_sha256": "8d23d72945d7787ef59a37ebea8bd00919736d92495f132bc1c1063e671c6570",
+      "evidence_context_sha256": "8ec3b0eeb0c43abefaafd043cb7a3b6e5e4803dc4c8d48a8c3d658875174dfd5"
+    },
+    {
+      "code": "J93",
+      "research_type": "metabolomics",
+      "decision": "hold_for_direct_human_overlap_and_endpoint",
+      "overlap": "Animal targeted 22-biomarker time course is not human untargeted metabolomics; direct human novelty search incomplete.",
+      "residual_question": "Define prospective first episode PSP recurrence/metabolite trajectory; verify human studies and targeted metabolite assay; avoid animal-to-human extrapolation or diagnosing an imaging-defined event without added value.",
+      "evidence_ids": [
+        "psp_animal_serum",
+        "psp_early",
+        "psp_recurrence"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Metabolite and pathway differences in Pneumothorax",
+      "candidate_identity_sha256": "4edd93b1fe55295afc0fc9105fe74999ba65989f9f97ce3f1817d0e4c83a2bed",
+      "evidence_context_sha256": "8ec3b0eeb0c43abefaafd043cb7a3b6e5e4803dc4c8d48a8c3d658875174dfd5"
+    },
+    {
+      "code": "J93",
+      "research_type": "multiomics",
+      "decision": "reformulate",
+      "overlap": "CBX7 genetic-functional evidence and paired tissue/serum expression studies already join molecular layers.",
+      "residual_question": "Same-patient genotype, tissue-state and serum trajectory with adjudicated recurrence; comparison to CT/smoking and known syndromic risk; not generic integration.",
+      "evidence_ids": [
+        "psp_gwas",
+        "psp_paired",
+        "psp_recent",
+        "psp_early",
+        "psp_fcln"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cross-layer molecular associations in Pneumothorax",
+      "candidate_identity_sha256": "c57dbdb22aa5736298d257356eee9e1cdc97a9c9914b3f890cac58f3a1c8e09b",
+      "evidence_context_sha256": "8ec3b0eeb0c43abefaafd043cb7a3b6e5e4803dc4c8d48a8c3d658875174dfd5"
+    },
+    {
+      "code": "J93",
+      "research_type": "proteomics",
+      "decision": "reformulate",
+      "overlap": "Serum MMP9/TIMP1, tissue MMP expression and targeted animal markers already investigated.",
+      "residual_question": "Validate a locked ECM remodeling protein/activity panel in human first episode PSP, beyond clinical and imaging predictors, using prespecified recurrence and treatment adjustment.",
+      "evidence_ids": [
+        "psp_mmp",
+        "psp_paired",
+        "psp_recent",
+        "psp_recurrence",
+        "psp_early"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Pneumothorax",
+      "candidate_identity_sha256": "abfaeec3a3395e97bad793efe0599bbd15810c8b52d3ff89fcf4c054cb33c96b",
+      "evidence_context_sha256": "8ec3b0eeb0c43abefaafd043cb7a3b6e5e4803dc4c8d48a8c3d658875174dfd5"
+    },
+    {
+      "code": "J93",
+      "research_type": "single_cell",
+      "decision": "hold_for_direct_overlap_and_sampling_design",
+      "overlap": "MMP9 localization in neutrophils, macrophages and mesothelium already known; CBX7 epithelial models exist.",
+      "residual_question": "Verify direct human PSP single-cell literature and viable matched tissue design; ask if epithelial/mesothelial and immune ECM states distinguish true PSP from SSP without pseudoreplication.",
+      "evidence_ids": [
+        "psp_mmp",
+        "psp_paired",
+        "psp_gwas",
+        "psp_recent"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cell-type-specific disease state in Pneumothorax",
+      "candidate_identity_sha256": "5cbce375e936a6a50d5fa8eaa2bc612437feec79bb3973836ec9b23ef85a382e",
+      "evidence_context_sha256": "8ec3b0eeb0c43abefaafd043cb7a3b6e5e4803dc4c8d48a8c3d658875174dfd5"
+    },
+    {
+      "code": "J93",
+      "research_type": "transcriptomics",
+      "decision": "reformulate",
+      "overlap": "Paired tissue global expression and recent PSP-vs-SSP targeted expression already exist.",
+      "residual_question": "Validate a locked CBX7–ECM signal in independent donor-matched tissue, assess smoking/underlying disease and cell composition, link to subsequent recurrence separately.",
+      "evidence_ids": [
+        "psp_paired",
+        "psp_recent",
+        "psp_gwas",
+        "psp_fcln"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Disease-relevant expression signature in Pneumothorax",
+      "candidate_identity_sha256": "183dca3b8acaea769161b149425a78a1933c47cb485c50a34233cf6749bf602c",
+      "evidence_context_sha256": "8ec3b0eeb0c43abefaafd043cb7a3b6e5e4803dc4c8d48a8c3d658875174dfd5"
+    }
+  ],
+  "designs": [
+    {
+      "id": "ca_immune_recovery",
+      "code": "I46",
+      "scope": "Adult resuscitated OHCA of presumed cardiac etiology; IHCA and ECPR separate strata; no baseline event risk inference.",
+      "question": "Does a fixed early immune state signature improve independent 90-day neurological outcome prediction beyond clinical severity and established injury markers?",
+      "primary_endpoint": "90-day adjudicated neurological function; death handled explicitly in ordinal outcome; prespecified 6–24 h landmark among eligible survivors.",
+      "analysis": "Validate at donor level. Compare to known NECTIN2/TIM3, dNKT and SLC2A1 signatures, NSE/NfL and clinical baseline. Avoid selecting markers and testing in same data. Record withdrawal-of-care, missingness, ROSC time and treatment. Public GEO supports reproduction only; independent outcome-matched cohort required.",
+      "falsifier": "No incremental calibrated predictive value or association vanishes after timing, illness severity, composition and informative missingness adjustment.",
+      "dependency": "Search prospective 90-day cohorts; verify patient IDs, timing, clinical outcome labels and independence. No clinical decisions from exploratory models.",
+      "evidence_ids": [
+        "ca_sc",
+        "ca_nkt",
+        "ca_rna",
+        "ca_ohca_omics",
+        "ca_ihca_protein",
+        "ca_anxa10"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "oh_mechanism_trajectory",
+      "code": "I95",
+      "scope": "Repeated clinically defined OH, neurogenic vs non-neurogenic; classic and delayed recovery separately; exclude transient acute shock.",
+      "question": "Do prespecified circulating vascular/ECM and metabolic features distinguish orthostatic recovery trajectories beyond clinical autonomic classification?",
+      "primary_endpoint": "Continuous standardized beat-to-beat standing systolic BP recovery; symptoms and falls separately prespecified; repeated challenge.",
+      "analysis": "Same-recruitment controls, matched fasting/posture/time, medication and hydration; record HR and baseline BP; clinically adjudicated cause. Nested model comparison and independent center validation. Use patient-level matched omics; no generic resting BP instrument.",
+      "falsifier": "No reproducible additional prediction beyond age, medication, autonomic measures and baseline BP or effects explained by recruitment cohort.",
+      "dependency": "Verify source cohorts, overlap and availability of standardized repeated tests; prospective collection if not accessible.",
+      "evidence_ids": [
+        "oh_subtypes",
+        "oh_omics",
+        "oh_metabolome",
+        "oh_lcms",
+        "oh_droxidopa"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "psp_matrix_recurrence",
+      "code": "J93",
+      "scope": "Objectively confirmed first episode PSP, exclude/stratify BHD and other cystic disorders; SSP separate; tissue only when clinically indicated.",
+      "question": "Do locked ECM remodeling markers add prediction of recurrence beyond CT features, smoking, age and treatment, with separate molecular mechanistic substudy?",
+      "primary_endpoint": "Adjudicated ipsilateral recurrence at 12 months; contralateral recurrence separate; competing intervention and follow-up time prespecified.",
+      "analysis": "Recruit broad first-episode cohort with standardized blood timing. In surgical subset paired tissue and donor-level analysis, genotype and composition controls. Independent center validation; treatment selection modeled as nonrandom; no inference that surgery increases recurrence.",
+      "falsifier": "No reproducible calibrated incremental prediction over imaging and clinical model, or signal restricted to selection-biased surgical samples.",
+      "dependency": "Compare existing recurrence biomarker studies, protocol and data access; choose power based on center-specific event rates. No new study approved.",
+      "evidence_ids": [
+        "psp_gwas",
+        "psp_paired",
+        "psp_recent",
+        "psp_fcln",
+        "psp_recurrence",
+        "psp_korea",
+        "psp_early"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "datasets": [
+    {
+      "accession": "GSE200117",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200117",
+      "scope": "Sorted PBMC bulk RNA-seq, 12 healthy subjects and 28 post-CA patients; 152 sample records are not 152 independent patients.",
+      "role": "published_study_reproduction_only",
+      "independent_validation_verified": false,
+      "endpoint_labels_verified": false
+    },
+    {
+      "accession": "GSE200118",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200118",
+      "scope": "11 OHCA and 3 healthy for 10X, 19 sample records; includes sorted-cell data. GSE200119 SuperSeries cites both 2023 and 2024 papers.",
+      "role": "published_study_reproduction_only",
+      "independent_validation_verified": false,
+      "endpoint_labels_verified": false
+    },
+    {
+      "accession": "GSE72073",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72073",
+      "scope": "5 IPF and 3 PSP-derived normal-appearing lung samples, microarray.",
+      "role": "adjacent_phenotype_control_context_not_psp_vs_healthy_or_recurrence",
+      "independent_validation_verified": false,
+      "endpoint_labels_verified": false
+    }
+  ],
+  "source_run": 49110662377,
+  "digest_actions_run": 49115214479,
+  "geo_file_receipts": {
+    "GSE200117_matrix": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200117/matrix/GSE200117_series_matrix.txt.gz",
+      "bytes": 7812,
+      "sha256": "a7c26699b35c3b69a00a8919df1ce5c4140469908975b2378ac84b5008f790db",
+      "sample_count": 152,
+      "characteristic_keys": [
+        [
+          "tissue"
+        ],
+        [
+          "cell type"
+        ],
+        [
+          "group"
+        ]
+      ],
+      "source_name_counts": {
+        "Blood": 152
+      },
+      "status": "download_verified",
+      "scientific_analysis_completed": false,
+      "group_counts": {
+        "group: PostCA": 106,
+        "group: Healthy": 46
+      }
+    },
+    "GSE200117_expression": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200117/suppl/GSE200117_expression_matrix.txt.gz",
+      "bytes": 3905574,
+      "sha256": "774fa6349e6fd251adb89b26638ac4abde0a84fd623719fa0468456acc5ebfc6",
+      "header_columns": 152,
+      "first_data_columns": 153,
+      "data_rows": 50657,
+      "status": "download_verified",
+      "scientific_analysis_completed": false,
+      "sample_title_join_verified": true,
+      "unique_sample_columns": 152,
+      "consistent_data_rows": 50657,
+      "donor_join_verified": false,
+      "outcome_labels_verified": false
+    },
+    "GSE72073_matrix": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72073/matrix/GSE72073_series_matrix.txt.gz",
+      "bytes": 2398174,
+      "sha256": "ef8b7d3ab27b606d67a53fb43a88cd614a34199fac76536cd6f750fccda36c18",
+      "sample_count": 8,
+      "characteristic_keys": [
+        [
+          "disease"
+        ],
+        [
+          "tissue"
+        ]
+      ],
+      "source_name_counts": {
+        "lung tissues": 8
+      },
+      "status": "download_verified",
+      "scientific_analysis_completed": false,
+      "disease_counts": {
+        "disease: Idiopathic pulmonary fibrosis": 5,
+        "disease: primary spontaneous pneumothorax)": 3
+      }
+    }
+  }
+}
