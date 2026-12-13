@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Breadth-first COPD, occupational silicosis and hypersensitivity pneumonitis learning; distinguish chronic exposure, inflammatory states, clinical outcomes, negative studies and evidence strength.",
+  "source_appraisal_note": "Published abstracts, indexed excerpts, selected HTML sections, ClinicalTrials.gov pages, EU registry listing, secondary mirror and one preprint. Direct detailed EU record and one PubMed page inaccessible on follow-up. No full-text-plus-supplement completion or patient-level dataset access; no treatment advice. Registry snapshot dates and enrollment distinct from clinical publications. Same cohorts and dual registry identifiers not independent studies. Source record count not independent-paper count.",
+  "sources": [
+    {
+      "id": "copd_t2s",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25611785/",
+      "date": "2015-04-01",
+      "level": "abstract",
+      "finding": "Airway epithelial transcriptomic comparison across two COPD cohorts (237 and 171) and asthma cohort (105); T2S associated with eosinophilia, severity and corticosteroid-associated hyperinflation change in GLUCOLD (89).",
+      "limitation": "Asthma history not equivalent to T2S; association and exploratory steroid response not proof of biologic-specific predictive interaction."
+    },
+    {
+      "id": "copd_metrex_metreo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28893134/",
+      "date": "2017",
+      "level": "abstract",
+      "finding": "METREX eosinophilic subgroup n462: exacerbation RR .82 (CI .68-.98), overall mITT n836 RR .98; METREO multiplicity-adjusted primary tests not significant. GSK-funded.",
+      "limitation": "Differences in eligibility and statistical hierarchy; subgroup effect not proof of benefit across COPD or superiority to later agents."
+    },
+    {
+      "id": "copd_benra",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31112385/",
+      "date": "2019-05-20 online",
+      "level": "abstract",
+      "finding": "GALATHEA/TERRANOVA benralizumab studies in frequent exacerbators; neither study met its primary endpoint in patients with baseline eosinophils at least 220 per microliter. AstraZeneca funded both, Kyowa Hakko Kirin co-funded GALATHEA.",
+      "limitation": "Different selection, intervention and trial design from anti-IL5 and anti-IL4R studies; not a head-to-head mechanistic contrast."
+    },
+    {
+      "id": "copd_boreas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37272521/",
+      "date": "2023-05-21 online",
+      "level": "abstract",
+      "finding": "BOREAS n939 randomized, exacerbation rates .78 versus 1.10 per year, RR .70 (CI .58-.86); week12 prebronchodilator FEV1 difference 83 mL. Sanofi and Regeneron funded.",
+      "limitation": "Selected patients on background therapy with high eosinophils and exacerbation history; not evidence of structural emphysema reversal."
+    },
+    {
+      "id": "copd_notus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38767614/",
+      "date": "2024",
+      "level": "indexed_record_and_abstract",
+      "finding": "NOTUS is a second randomized phase 3 trial of dupilumab in selected eosinophilic COPD (NCT04456673), supported by Regeneron and Sanofi.",
+      "limitation": "Full article and supplement not reviewed; numerical synthesis retained in separately appraised pooled source."
+    },
+    {
+      "id": "copd_dupi_pool",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39900091/",
+      "date": "2025-03 issue",
+      "level": "abstract",
+      "finding": "Pooled BOREAS and NOTUS n1874 randomized across 38 countries, enrollment May 2019-May 2023. Prespecified trial context: frequent exacerbations, eosinophils at least 300, chronic productive cough and background inhaled therapy.",
+      "limitation": "Same two trials, not independent of original reports; asthma excluded, eligibility limits transportability."
+    },
+    {
+      "id": "copd_matinee",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40305712/",
+      "date": "2025-04-30 online",
+      "level": "abstract",
+      "finding": "MATINEE n804 randomized, annualized exacerbations .80 versus 1.01, RR .79 (CI .66-.94); median time to first event 419 versus 321 days. QoL and symptom endpoints not significant and subsequent hierarchical testing stopped. GSK-funded.",
+      "limitation": "Different population and outcomes from dupilumab trials; no direct ranking or confirmed molecular comparison."
+    },
+    {
+      "id": "copd_matinee_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04133909",
+      "date": "registry update 2026-08-21",
+      "level": "official_registry_page",
+      "finding": "GSK sponsor; actual start 2019-10-30, completion 2024-08-08, actual enrollment 806, completed; results first posted 2025-08-15.",
+      "limitation": "Registry enrollment 806 versus publication 804 randomized; no explanation inferred."
+    },
+    {
+      "id": "copd_disarm",
+      "url": "https://publications.ersnet.org/content/erj/65/5/2401875",
+      "date": "2025",
+      "level": "abstract_and_selected_results",
+      "finding": "DISARM post hoc n58, 38% airway eosinophilia; airway epithelial RNA-seq showed higher T2/IL13 and mast-cell signatures and changes after ICS. BAL eosinophils >1% study-defined.",
+      "limitation": "Small post hoc analysis; airway versus blood eosinophils and ICS versus biologics distinct. Does not establish biologic-specific treatment prediction."
+    },
+    {
+      "id": "copd_boreas_biomarkers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40651490/",
+      "date": "2025-07-09 online",
+      "level": "indexed_abstract_excerpt",
+      "finding": "BOREAS post hoc analysis explicitly evaluates baseline type 2 biomarkers and their longitudinal relationship with dupilumab response.",
+      "limitation": "Follow-up direct PubMed page inaccessible; available indexed abstract excerpt only. Not an independent cohort."
+    },
+    {
+      "id": "copd_dupi_spirometry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42968390/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Pooled BOREAS/NOTUS post hoc n1874: week12 spirometric improvements; larger changes reported at higher eosinophil or FeNO levels, with emphysema and smoking stratification.",
+      "limitation": "Same randomized cohorts, exploratory subgroup findings; spirometry not evidence of structural reversal."
+    },
+    {
+      "id": "copd_bec_variability",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42265988/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Pooled METREX/METREO/MATINEE analyses examined historical, screening and baseline eosinophil variability; benefit signals in both intermittently and consistently elevated groups, not persistently low group.",
+      "limitation": "Reused trial cohorts, post hoc strata; no new independent validation, do not infer a universal threshold."
+    },
+    {
+      "id": "copd_itc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41004068/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Indirect comparison of dupilumab and mepolizumab trials: exacerbation RR .82 (CI .66-1.01) in primary analysis; FEV1 difference favored dupilumab. Sanofi/Regeneron affiliations.",
+      "limitation": "Indirect placebo-adjusted comparison, not randomized head-to-head; eligibility and background treatment differ."
+    },
+    {
+      "id": "copd_maic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42617837/",
+      "date": "2026-08-20",
+      "level": "abstract_and_selected_methods",
+      "finding": "Matching-adjusted indirect comparison using participant-level data from three mepolizumab trials and aggregate data from two dupilumab trials reported no significant difference in exacerbation reduction. GSK-affiliated analysis.",
+      "limitation": "Indirect comparison and residual unmeasured effect modification; sponsor interests and analytic differences retained. No equivalence claim."
+    },
+    {
+      "id": "sil_progress",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32563682/",
+      "date": "2020",
+      "level": "abstract",
+      "finding": "106 men with artificial-stone silicosis stopped stone work following diagnosis; mean follow-up 4.01 years. PMF 7/106 at diagnosis versus 40/106 at follow-up; lower baseline FVC and longer exposure associated with progression.",
+      "limitation": "Selected regional cohort, observational exposure history and clinical surveillance; not causal proof of residual-particle mechanism or universal progression rate."
+    },
+    {
+      "id": "sil_korea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42745277/",
+      "date": "2026-09-15",
+      "level": "abstract_and_selected_methods",
+      "finding": "Korean retrospective case series and industry review describes five selected rapidly progressive cases with mixed historical stone exposures and PMF. Median annual FVC decline -0.14 L/year.",
+      "limitation": "Five selected severe cases, no population denominator for risk, attribution to engineered stone alone inappropriate; no molecular measurements or access to patient data established."
+    },
+    {
+      "id": "sil_niche",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41520918/",
+      "date": "2026-01-09 online",
+      "level": "abstract",
+      "finding": "Human lavage and mouse single-cell profiling identified CCL2-high monocyte-like macrophages and IL1B-high/SPP1-high states, tissue-remodeling and oxidative-stress programs; mouse stromal communication modeling.",
+      "limitation": "Human tissue-state association and model-derived interactions; no independently validated prognostic score or cell-specific causal human effect."
+    },
+    {
+      "id": "sil_spp1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42089295/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Integrated single-cell/spatial study of silicosis identifies SPP1-positive macrophages, ERK/JNK and inflammatory/fibrogenic pathways; plasma SPP1 correlated with human disease onset/severity.",
+      "limitation": "Experimental inhibition and human cross-sectional association distinct; no evidence of clinical therapeutic benefit or independent longitudinal prediction from abstract."
+    },
+    {
+      "id": "sil_atf3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42160006/",
+      "date": "2026",
+      "level": "indexed_abstract",
+      "finding": "Human and mouse lung scRNA study associates macrophage senescence with SIRT6/ATF3 signaling and SPP1-CD44-related fibroblast activation.",
+      "limitation": "Preclinical mechanisms and human expression associations do not establish clinical causality or validated treatment endotype."
+    },
+    {
+      "id": "sil_c3a",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41698428/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Clinical sample and time-series single-cell/model work links complement C3a/C3aR1 to macrophage recruitment and polarization in silicosis.",
+      "limitation": "Biomarker proposed and preclinical inhibition investigated; no human clinical efficacy or prospective independent prognostic validity shown in abstract."
+    },
+    {
+      "id": "sil_eu",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2021-002701-94",
+      "date": "reviewed 2026-12-13",
+      "level": "official_EU_registry_listing",
+      "finding": "EudraCT 2021-002701-94, FUN-PIR-2020-01; Fundación para la Gestión de la Investigación Biomédica de Cádiz; listed date 2021-08-13; pirfenidone in artificial-stone silicosis with PMF; ongoing Spain listing, no results available.",
+      "limitation": "Listed start date not independently verified as first participant enrollment. Detailed page open failed; status may be stale, no treatment efficacy."
+    },
+    {
+      "id": "sil_pir_mirror",
+      "url": "https://trial.medpath.com/clinical-trial/e28db080b1c3026b/nct05118256-clinical-trial-pirfenidone-silicosis",
+      "date": "reviewed 2026-12-13",
+      "level": "secondary_registry_mirror",
+      "finding": "NCT05118256 and FUN-PIR-2020-01 link to same protocol as EU record; randomized assessor-masked design, PET-CT metabolic activity primary outcome; no results listed.",
+      "limitation": "Mirror last updated January 2022; not direct CT.gov readback, no current outcome or enrollment confirmation. Shared protocol ID means not two independent trials."
+    },
+    {
+      "id": "sil_nipps_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04161014",
+      "date": "registry update 2021-02-10",
+      "level": "official_registry_page",
+      "finding": "NiPPS, Holdsworth House Medical Practice, actual start 2020-10-09, estimated n100, mixed occupational progressive pneumoconiosis; structured design single group/open label, primary FVC slope over 36 months; unknown status, no results posted.",
+      "limitation": "Stale verification and narrative contains randomization wording inconsistent with structured single-group design. Mixed diseases, not a silicosis-only randomized efficacy study."
+    },
+    {
+      "id": "hp_avoid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35236720/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "Mayo retrospective fibrotic HP cohort n377; antigen identified in 225. Antigen avoidance associated with lower death/transplantation hazard, adjusted HR .47 (CI .31-.71).",
+      "limitation": "Observational chart-based exposure and avoidance assessment; selection/confounding and causal attribution limitations."
+    },
+    {
+      "id": "hp_inbuild",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32145830/",
+      "date": "2020",
+      "level": "abstract",
+      "finding": "INBUILD NCT02999178 prespecified diagnostic subgroup: n173 chronic HP of 663 treated; nintedanib-placebo FVC slope difference 73.1 mL/year (CI -8.6 to 154.8); interaction across five diagnoses P=.41. Boehringer Ingelheim funded.",
+      "limitation": "Underpowered disease subgroup; interval crosses zero, no statistically established HP-specific effect or heterogeneity equivalence."
+    },
+    {
+      "id": "hp_pir",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37028940/",
+      "date": "2023-04-07 online",
+      "level": "abstract",
+      "finding": "Fibrotic HP pirfenidone RCT n40 interrupted by pandemic; primary week52 FVC percentage difference -.76 points (CI -6.34 to 4.82); secondary PFS HR .26 (CI .12-.60).",
+      "limitation": "Underpowered primary null; composite secondary signal not definitive efficacy. Same trial as protocol and registry."
+    },
+    {
+      "id": "hp_pir_registry",
+      "url": "https://clinicaltrials.gov/study/NCT02958917",
+      "date": "registry update 2023-01-09",
+      "level": "official_registry_page",
+      "finding": "Evans Fernandez Perez sponsor, Genentech collaborator, National Jewish Health site; actual start 2017-06-05, completion 2021-03-02, actual n40; terminated due to COVID-19 pandemic.",
+      "limitation": "Termination reason not scientific futility. Primary and secondary results from publication; no new current-status inference."
+    },
+    {
+      "id": "hp_pir_protocol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34109243/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Protocol describes single-center randomized pirfenidone trial in progressive fibrotic HP against standard care context including avoidance measures.",
+      "limitation": "Protocol publication after actual 2017 initiation; not evidence of pre-start public rationale, no results."
+    },
+    {
+      "id": "hp_ppfe",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40413898/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Retrospective fibrotic HP study links PPFE-like imaging features and antigen non-avoidance with poorer outcomes; avoidance and FVC trajectory examined.",
+      "limitation": "Confounding and nonrandomized clinical groups; survival subgroup comparison not significant at reported P=.116."
+    },
+    {
+      "id": "hp_ppf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41785213/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "191 analyzed (153 fibrotic HP, 38 nonfibrotic); 76/153 fibrotic cases developed PPF. Baseline FVC, LDH and histological features predicted progression/survival.",
+      "limitation": "Selected longitudinal population, outcome/biopsy ascertainment; not universal rates or external validation."
+    },
+    {
+      "id": "hp_endotype_preprint",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42369487/",
+      "date": "2026-06",
+      "level": "preprint_abstract",
+      "finding": "Multi-compartment transcriptomics/plasma proteomics proposes lymphocytic and nonlymphocytic fHP endotypes; MMP9/neutrophil programs and differential clinical trajectories; observational corticosteroid exposure associations.",
+      "limitation": "Preprint, no peer-reviewed final status established; cohort independence and model validation need full appraisal. Observational exposure association is not randomized predictive interaction."
+    },
+    {
+      "id": "hp_korean_guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12235292/",
+      "date": "2025",
+      "level": "guideline_selected_sections",
+      "finding": "Korean HP guideline emphasizes antigen identification/avoidance and separates fibrotic/nonfibrotic and progressive phenotypes; conditional antifibrotic recommendation in progressive fibrotic HP based on low-confidence evidence.",
+      "limitation": "Guideline synthesis not independent primary trial. For HP-specific INBUILD estimate use primary subgroup paper and its uncertainty."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "COPD_J44",
+      "code_candidate": "J44",
+      "scope": "COPD with frequent exacerbations despite inhaled maintenance therapy, emphasizing trial-defined eosinophilic phenotype; non-eosinophilic, asthma, emphysema and chronic bronchitis distinctions retained.",
+      "pathogenesis": "Persistent airflow obstruction reflects airway and parenchymal changes; type 2 inflammation contributes in a subset, alongside other inflammatory and exposure-related pathways. Exacerbations, spirometry and structural loss are different endpoints.",
+      "molecular_axes": [
+        "IL4Ralpha/IL4/IL13",
+        "IL5 and IL5Ralpha",
+        "blood versus airway eosinophils",
+        "FeNO",
+        "epithelial T2S and mast cell signatures",
+        "longitudinal eosinophil variability"
+      ],
+      "historical_environment": "2015 airway T2S evidence and 2017 METREX/METREO clinical results precede documented MATINEE actual start 2019-10-30; BOREAS/NOTUS pooled enrollment began May 2019. Negative 2019 benralizumab results and subsequent selected-phenotype trials demonstrate need to separate target, eligibility and endpoints; no corporate private reasoning inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT02105948",
+          "asset": "mepolizumab METREX",
+          "funding_report": "GSK",
+          "source_ids": [
+            "copd_metrex_metreo",
+            "copd_bec_variability"
+          ]
+        },
+        {
+          "nct_id": "NCT02105961",
+          "asset": "mepolizumab METREO",
+          "funding_report": "GSK",
+          "source_ids": [
+            "copd_metrex_metreo",
+            "copd_bec_variability"
+          ]
+        },
+        {
+          "nct_id": "NCT02138916",
+          "asset": "benralizumab GALATHEA",
+          "funding_report": "AstraZeneca and Kyowa Hakko Kirin",
+          "source_ids": [
+            "copd_benra"
+          ]
+        },
+        {
+          "nct_id": "NCT02155660",
+          "asset": "benralizumab TERRANOVA",
+          "funding_report": "AstraZeneca",
+          "source_ids": [
+            "copd_benra"
+          ]
+        },
+        {
+          "nct_id": "NCT03930732",
+          "asset": "dupilumab BOREAS",
+          "funding_report": "Sanofi and Regeneron",
+          "published_randomized": 939,
+          "source_ids": [
+            "copd_boreas",
+            "copd_dupi_pool",
+            "copd_boreas_biomarkers",
+            "copd_dupi_spirometry"
+          ]
+        },
+        {
+          "nct_id": "NCT04456673",
+          "asset": "dupilumab NOTUS",
+          "funding_report": "Sanofi and Regeneron",
+          "source_ids": [
+            "copd_notus",
+            "copd_dupi_pool",
+            "copd_dupi_spirometry"
+          ]
+        },
+        {
+          "nct_id": "NCT04133909",
+          "asset": "mepolizumab MATINEE",
+          "sponsor": "GlaxoSmithKline",
+          "registry_start": "2019-10-30",
+          "registry_enrollment": 806,
+          "published_randomized": 804,
+          "source_ids": [
+            "copd_matinee",
+            "copd_matinee_registry",
+            "copd_bec_variability"
+          ]
+        }
+      ],
+      "counterevidence": "Existing epithelial RNA signatures, BOREAS biomarkers, eosinophil variability analyses and two indirect treatment comparisons directly constrain generic biomarker or comparative-efficacy proposals. Trial primary failures and MATINEE QoL null retained.",
+      "source_ids": [
+        "copd_t2s",
+        "copd_metrex_metreo",
+        "copd_benra",
+        "copd_boreas",
+        "copd_notus",
+        "copd_dupi_pool",
+        "copd_matinee",
+        "copd_matinee_registry",
+        "copd_disarm",
+        "copd_boreas_biomarkers",
+        "copd_dupi_spirometry",
+        "copd_bec_variability",
+        "copd_itc",
+        "copd_maic"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Differentiate type 2 inflammation from multifactorial airflow obstruction and structural injury."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Trial eosinophilic enrichment and airway molecular signatures distinct; not validated mutually exclusive subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Historical and contemporary epithelial RNA-seq, biomarkers and longitudinal variability evidence."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Public 2015/2017 antecedents precede verified MATINEE start; other direct registry start dates incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Positive selected-population trials and earlier nulls; indirect comparisons not head-to-head."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare asthma T2 signature and COPD directly published; avoid treating disease labels as interchangeable."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently specific new question identified without full biomarker and trial-correlative overlap review."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic eosinophil/FeNO and drug comparison proposals overlap existing work."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "SIL_J62",
+      "code_candidate": "J62",
+      "scope": "Silicosis due to occupational crystalline silica exposure, especially engineered-stone associated disease; distinguish simple silicosis and PMF, other pneumoconioses and exposure histories.",
+      "pathogenesis": "Retained particulate injury, inflammatory macrophage states and stromal remodeling can accompany ongoing fibrosis after occupational exposure ends; underlying causal trajectory in individual humans remains unresolved.",
+      "molecular_axes": [
+        "CCL2-high monocyte-like macrophages",
+        "IL1B-high and SPP1-high states",
+        "SPP1-CD44 and ERK/JNK",
+        "C3a-C3aR1",
+        "SIRT6/ATF3-associated senescence",
+        "PMF and exposure-duration phenotypes"
+      ],
+      "historical_environment": "2020 longitudinal exposure-cessation cohort establishes clinical progression context; NiPPS actual start October 2020 and EU pirfenidone listing 2021 precede 2026 omics publications. Existing antifibrotic repurposing precedes those mechanistic studies; no retrospective attribution of developer rationale.",
+      "trials": [
+        {
+          "nct_id": "NCT04161014",
+          "asset": "nintedanib NiPPS",
+          "sponsor": "Holdsworth House Medical Practice",
+          "registry_start": "2020-10-09",
+          "estimated_enrollment": 100,
+          "registry_status": "unknown (last verified 2021-02)",
+          "source_ids": [
+            "sil_nipps_registry"
+          ]
+        },
+        {
+          "nct_id": "NCT05118256",
+          "registry_id": "2021-002701-94",
+          "registry_system": "EudraCT and secondary NCT mirror",
+          "protocol_id": "FUN-PIR-2020-01",
+          "asset": "pirfenidone",
+          "sponsor_EU": "Fundación para la Gestión de la Investigación Biomédica de Cádiz",
+          "source_ids": [
+            "sil_eu",
+            "sil_pir_mirror"
+          ]
+        }
+      ],
+      "counterevidence": "Direct 2026 macrophage-state and plasma SPP1/C3a associations already exist. Exposure duration and baseline FVC predictors established; Korean case series illustrates mixed cumulative exposure. No efficacy results from two reviewed trial records, not proof no other therapy exists.",
+      "source_ids": [
+        "sil_progress",
+        "sil_korea",
+        "sil_niche",
+        "sil_spp1",
+        "sil_atf3",
+        "sil_c3a",
+        "sil_eu",
+        "sil_pir_mirror",
+        "sil_nipps_registry"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Separate initial silica injury from persistent inflammation and fibrotic remodeling."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Cell states, PMF and exposure phenotype recorded separately; no clinical endotype assignment."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Human/model single-cell and spatial research, longitudinal progression, Korean series reviewed."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Documented pilot start and EU protocol record; newer mechanisms postdate these programs."
+        },
+        "clinical_outcomes_competition": {
+          "state": "followup_required",
+          "finding": "Two repurposing programs with stale/limited status or no results; current complete clinical landscape not established."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Shared fibrotic and macrophage pathways with ILD cannot establish disease-specific transfer; exposure context differs from HP."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "External prognostic increment after exposure cessation not established from reviewed abstracts."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing direct SPP1 severity and molecular-state research; exact longitudinal overlap search and data access required."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HP_J67",
+      "code_candidate": "J67",
+      "scope": "Hypersensitivity pneumonitis due to organic or other inhaled antigens; distinguish nonfibrotic, fibrotic and progressive fibrotic HP, identified versus unidentified antigen, other ILDs excluded.",
+      "pathogenesis": "Antigen-driven immune injury can progress to persistent fibrotic remodeling; inflammatory cell composition, exposure assessment and imaging-defined fibrosis are related but distinct.",
+      "molecular_axes": [
+        "antigen exposure and avoidance",
+        "lymphocytic vs myeloid-associated states (preprint)",
+        "BAL lymphocytosis",
+        "MMP9 and neutrophil programs",
+        "PPFE-like lesions",
+        "PPF clinical trajectory"
+      ],
+      "historical_environment": "HP-specific pirfenidone trial started 2017-06-05; INBUILD recruitment began February 2017 in progressive fibrosing ILDs. Protocol paper 2021 and mechanistic preprint 2026 are post-start. Genentech collaborator and investigator sponsor recorded separately; Boehringer Ingelheim funding for INBUILD.",
+      "trials": [
+        {
+          "nct_id": "NCT02958917",
+          "asset": "pirfenidone",
+          "sponsor": "Evans Fernandez Perez",
+          "collaborator": "Genentech, Inc.",
+          "registry_start": "2017-06-05",
+          "registry_enrollment": 40,
+          "published_randomized": 40,
+          "registry_status": "terminated; COVID-19 pandemic",
+          "source_ids": [
+            "hp_pir",
+            "hp_pir_registry",
+            "hp_pir_protocol"
+          ]
+        },
+        {
+          "nct_id": "NCT02999178",
+          "asset": "nintedanib INBUILD",
+          "funding_report": "Boehringer Ingelheim",
+          "published_HP_subgroup_n": 173,
+          "published_total_treated": 663,
+          "source_ids": [
+            "hp_inbuild"
+          ]
+        }
+      ],
+      "counterevidence": "Antigen avoidance and progression predictors studied; primary pirfenidone result null, INBUILD HP subgroup imprecise. 2026 preprint already directly proposes two endotypes and corticosteroid associations; no validated clinical response classifier or randomized interaction.",
+      "source_ids": [
+        "hp_avoid",
+        "hp_inbuild",
+        "hp_pir",
+        "hp_pir_registry",
+        "hp_pir_protocol",
+        "hp_ppfe",
+        "hp_ppf",
+        "hp_endotype_preprint",
+        "hp_korean_guideline"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Antigen-related immune injury and fibrotic progression distinguished."
+        },
+        "molecular_subtype": {
+          "state": "followup_required",
+          "finding": "Preprint endotypes require peer review and independent appraisal; clinical fibrosis/exposure axes separate."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Clinical cohorts and emerging multi-omics preprint, with different evidence levels."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Direct pirfenidone registry and INBUILD publication recruitment timing; distinguish protocol publication date."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "HP-specific underpowered primary null and INBUILD imprecise subgroup; termination reason distinguished."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare progressive fibrotic phenotypes without equating HP, silicosis and IPF mechanisms."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No distinct hypothesis established beyond endotype-validation and treatment-confounding question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct preprint and cohort studies overlap; evaluate peer-reviewed update, cohort independence and exact model."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "SIL_post_cessation_SPP1_external_increment",
+      "code_candidates": [
+        "J62"
+      ],
+      "scope": "Independently collected longitudinal occupational silicosis cohorts, with exposure cessation documented and pre-outcome existing blood samples and clinical records; separate PMF and uncomplicated disease.",
+      "phenomenon": "Progression can occur following exposure cessation; macrophage and circulating SPP1 associations already reported.",
+      "existing_overlap": "2020 exposure-cessation progression and 2026 human/model SPP1 studies directly address relevant axes; other biomarker studies exist. Exact longitudinal external model not comprehensively appraised.",
+      "question": "Does an already defined baseline circulating SPP1 marker add independently validated prognostic information for subsequent FVC trajectory beyond prior exposure history, baseline CT burden and lung function?",
+      "design": "First search exact prospective longitudinal models and validate independent cohort availability. If justified, retrospective or prospective observational analysis of consented clinical specimens, fixed pre-outcome window, standardized assay and exposure history, adjust baseline disease severity and relevant confounders. No occupational exposure or clinical intervention assigned.",
+      "primary_endpoint": "Incremental external calibration and prediction of prespecified subsequent FVC trajectory; PMF progression separately assessed.",
+      "falsifier": "Prior direct independent validation, inaccessible outcome-linked specimens, or no reproducible added information beyond clinical predictors.",
+      "decision": "conditional_exact_longitudinal_overlap_review",
+      "evidence_ids": [
+        "sil_progress",
+        "sil_korea",
+        "sil_niche",
+        "sil_spp1"
+      ],
+      "next_evidence": "Locate full SPP1 study and exact longitudinal analyses; verify donor and specimen independence, timepoints, clinical follow-up and sample size.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HP_preprint_endotype_validation_gate",
+      "code_candidates": [
+        "J67"
+      ],
+      "scope": "Existing fibrotic HP cohort studies and preprint-defined blood signatures.",
+      "phenomenon": "Preprint reports different immune-state signatures and associations with clinical outcomes and steroid exposure.",
+      "existing_overlap": "2026 preprint directly proposes endotypes and response-related outcomes; 2022/2025 exposure and 2026 progression cohorts identify clinical predictors.",
+      "question": "Has the published or preprint-defined blood classifier been independently validated beyond exposure history, baseline pulmonary function and imaging, and has any treatment interaction been evaluated in randomized data?",
+      "design": "Evidence and source-appraisal gate first; check peer-reviewed version, cohort reuse, locked classifier and external performance. Treatment prediction requires adequate randomized interaction evidence. No new treatment or exposure assignment.",
+      "primary_endpoint": "Evidence disposition on independent prognostic validation versus treatment-predictive evidence.",
+      "falsifier": "Independent validation already established or classifier not reproducible; absence of adequate data prevents promotion.",
+      "decision": "hold_for_preprint_and_cohort_validation",
+      "evidence_ids": [
+        "hp_endotype_preprint",
+        "hp_ppf",
+        "hp_avoid",
+        "hp_inbuild"
+      ],
+      "next_evidence": "Appraise full preprint, repository availability and source overlap; check peer-reviewed version and prospective studies. Do not interpret observational steroids association as treatment advice.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Do airway epithelial type 2 signatures identify a COPD subset?",
+      "reason": "2015 and 2025 airway transcriptomics studies directly investigate.",
+      "evidence_ids": [
+        "copd_t2s",
+        "copd_disarm"
+      ]
+    },
+    {
+      "question": "Do eosinophil and FeNO measurements relate to dupilumab outcomes?",
+      "reason": "BOREAS biomarker and pooled spirometric analyses already address.",
+      "evidence_ids": [
+        "copd_boreas_biomarkers",
+        "copd_dupi_spirometry"
+      ]
+    },
+    {
+      "question": "Does longitudinal eosinophil variability modify observed mepolizumab outcomes?",
+      "reason": "Direct 2026 pooled analysis.",
+      "evidence_ids": [
+        "copd_bec_variability"
+      ]
+    },
+    {
+      "question": "Compare efficacy of dupilumab and mepolizumab indirectly.",
+      "reason": "Two indirect comparisons already published; not a head-to-head answer.",
+      "evidence_ids": [
+        "copd_itc",
+        "copd_maic"
+      ]
+    },
+    {
+      "question": "Can engineered-stone silicosis progress after exposure stops?",
+      "reason": "Direct longitudinal cohort.",
+      "evidence_ids": [
+        "sil_progress"
+      ]
+    },
+    {
+      "question": "Identify SPP1 macrophage states in silicosis.",
+      "reason": "Direct human/model single-cell and spatial studies.",
+      "evidence_ids": [
+        "sil_niche",
+        "sil_spp1"
+      ]
+    },
+    {
+      "question": "Can C3a be a candidate silicosis biomarker?",
+      "reason": "Direct clinical sample and model study already proposes.",
+      "evidence_ids": [
+        "sil_c3a"
+      ]
+    },
+    {
+      "question": "Does antigen avoidance associate with outcomes in fibrotic HP?",
+      "reason": "Direct observational studies, not causal proof.",
+      "evidence_ids": [
+        "hp_avoid",
+        "hp_ppfe"
+      ]
+    },
+    {
+      "question": "Identify blood-based fHP endotypes and steroid-response associations.",
+      "reason": "Direct 2026 preprint; retain unvalidated status.",
+      "evidence_ids": [
+        "hp_endotype_preprint"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 32,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 11,
+    "unique_trial_ids": 11,
+    "official_registry_records": 4,
+    "secondary_registry_mirror_records": 1,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 9,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
