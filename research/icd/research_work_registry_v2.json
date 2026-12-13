@@ -35,7 +35,7 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "48 scoped exit records (36 fresh Level1,12 inherited); 5 additional previously reviewed scopes await exit rubric, one overlapping D57 scope retained separately. 273 source-ready and 972 additional academic-source routes. Parent completion remains zero."
+      "evidence": "66 parent-code scoped exit records (42 fresh Level1, 24 inherited). Six new scoped reviews; 12 prior dossier scopes reconciled. No parent scientific completion."
     },
     {
       "id": "A06",
@@ -93,14 +93,14 @@
       "area": "clinical",
       "title": "Pre-start scientific rationale and original gap",
       "status": "in_progress",
-      "evidence": "17 direct CT.gov readbacks, 2026 TECTONIC after exploratory CANTOS evidence, PSD95 primate evidence before NA1, BCL11A before CLIMB and R-2HG before AGILE; preserve chronology and source scope."
+      "evidence": "Ten direct registry readbacks, dated 2015 preeclampsia, 2017 CF dual therapy and 2020 WILLOW precedents; early efzofitimod and MIRROR publication chronology not assumed to prove earlier decisions."
     },
     {
       "id": "B08",
       "area": "clinical",
       "title": "Approved, ongoing and negative evidence comparison",
       "status": "in_progress",
-      "evidence": "2026 FDA approval scope independently verified for FSGS sparsentan (proteinuria, non-nephrotic) and recent pediatric stage3 T1D teplizumab (accelerated approval, C-peptide). HBV phase3 functional cure not eradication."
+      "evidence": "EFZO-FIT phase3 steroid-sparing primary null in 2026, ASPEN positive exacerbation endpoint, MIRROR response/immunogenicity and scoped CF trials. Separate registry and published populations."
     },
     {
       "id": "B09",
@@ -134,14 +134,14 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "26 mechanism-first question leads across all current main source records (21 mechanism questions and 5 Level1); 16 conditional,10 held, zero validated novelty. 13 Level1 conditional code routes; parallel worker scopes and questions not silently lost."
+      "evidence": "32 mechanism-first leads reconciled from all current main records; 19 conditional, 13 held. Six new scopes no forced question."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "48 scoped exit records preserve overlap and uncertainty. Latest FSGS phenotype-selection, GA foveal posthoc, PROTECT PP, Graves relapse studies overlap broad questions."
+      "evidence": "Existing 2026 sarcoidosis spatial/BAL and migraine biomarker studies, WILLOW omics and BRIDGE validation, CF residual sputum and MIRROR immunogenicity narrow broad research questions; no novelty approval."
     },
     {
       "id": "D01",
@@ -180,7 +180,7 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch16/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch17/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
   }
 }

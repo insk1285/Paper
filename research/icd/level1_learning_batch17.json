@@ -1,0 +1,938 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Six additional scoped source appraisals. Verified public abstract/results/methods excerpts, not full-text-plus-supplement review. No forced question, scientific completion, or novelty claim.",
+  "sources": [
+    {
+      "id": "pe_ratio",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1414838",
+      "role": "prospective_validation",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2016 suspected preeclampsia; 500 derivation and 550 validation. Ratio <=38 had 99.3% NPV for absence within one week; ratio >38 had 36.7% PPV for diagnosis within four weeks.",
+      "limitation": "Prediction windows and selected suspected disease population; not causal intervention."
+    },
+    {
+      "id": "pe_apheresis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26405111/",
+      "role": "pilot",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2015 online report: 11 women with very preterm preeclampsia received sFlt-1-removing apheresis.",
+      "limitation": "Open pilot, selected population, not randomized maternal or infant outcome evidence."
+    },
+    {
+      "id": "pe_selective",
+      "url": "https://www.nature.com/articles/s41591-026-04333-6",
+      "role": "pilot",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 selective sFlt-1 removal: seven single-dose and nine multiple-dose participants; primary safety/tolerability. Multiple-dose group each procedure reduced sFlt-1 on average 16.7%; no randomized comparator.",
+      "limitation": "ClinicalTrials.gov NCT02923206 enrollment differs from analyzed groups. Maternal/fetal efficacy and safety need controlled confirmation; no clinical recommendation."
+    },
+    {
+      "id": "pe_aptamer",
+      "url": "https://www.nature.com/articles/s41598-026-50826-2",
+      "role": "preclinical",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 aptamer-based adsorbent selectively removed sFlt-1 from serum in an experimental system.",
+      "limitation": "Laboratory feasibility not maternal clinical benefit."
+    },
+    {
+      "id": "cf_ti",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1709846",
+      "role": "earlier_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2017 tezacaftor/ivacaftor Phe508del homozygous study 510 randomized; 24-week ppFEV1 difference 4.0 points.",
+      "limitation": "Different genotype eligibility, not head-to-head triple therapy."
+    },
+    {
+      "id": "cf_eti",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31697873/",
+      "role": "primary_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2019 triple therapy in F508del/minimal-function genotype; 405 randomized, 403 treated; week24 ppFEV1 difference 14.3 points vs placebo.",
+      "limitation": "Genotype-selected population, not complete restoration or all CF variants."
+    },
+    {
+      "id": "cf_sputum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37414422/",
+      "role": "longitudinal_cohort",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "79 CF and 10 controls; ETI improved sputum rheology, microbiome and inflammatory/protein measurements through 12 months, without reaching healthy levels.",
+      "limitation": "Observational, sputum sampling and cell mixture affect measurements; no causal attribution of residual state."
+    },
+    {
+      "id": "cf_simplify",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36343646/",
+      "role": "randomized_noninferiority",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "Two six-week withdrawal studies in people on ETI with well-preserved function; ppFEV1 noninferiority for discontinuing specified mucoactive agents.",
+      "limitation": "Short duration, selected baseline mean ppFEV1 96.9%; not general withdrawal guidance."
+    },
+    {
+      "id": "cf_storm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098161/",
+      "role": "randomized_noninferiority",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 CF STORM registry-based randomized study in UK, age >=6, ETI for >=3 months and ppFEV1 >=40%; evaluates stopping nebulized mucoactive therapy.",
+      "limitation": "Only abstract methods inspected; no outcome extraction or clinical withdrawal recommendation."
+    },
+    {
+      "id": "sarco_early",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36356657/",
+      "role": "early_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "37 treated in dose-escalation efzofitimod study; safety primary, dose-related secondary clinical signals.",
+      "limitation": "Early sample and secondary signals; publication after EFZO-FIT initiation, not proof of pre-start public rationale."
+    },
+    {
+      "id": "sarco_phase3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42933455/",
+      "role": "primary_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 EFZO-FIT 268 randomized, 264 analyzed. Week48 placebo-adjusted steroid change 0.02 mg/day (p=.98) and -0.73 (p=.33) in two dose groups.",
+      "limitation": "Primary endpoint null, steroid taper in placebo and nominal secondary outcomes distinct."
+    },
+    {
+      "id": "sarco_spatial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41738160/",
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "Nine granuloma-containing lung explants; 173 granulomas, spatial macrophage/T/B-cell/fibroblast niches and SPP1/CHIT1/CHI3L1 expression.",
+      "limitation": "End-stage explants, not independent granuloma patient units or longitudinal treatment response."
+    },
+    {
+      "id": "sarco_bal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42273700/",
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "BAL single-cell profiling reports disease-associated macrophage states, limited progression-associated transcripts and T-cell pathway changes.",
+      "limitation": "Disease association and inferred interactions; not prospective drug effect modification."
+    },
+    {
+      "id": "sarco_mouse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099244/",
+      "role": "animal_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 temporal single-cell mouse model compared granuloma formation and fibrosis; reported macrophage/T-cell state changes.",
+      "limitation": "Animal model not human causal treatment response."
+    },
+    {
+      "id": "be_willow",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32897034/",
+      "role": "early_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "WILLOW phase2 DPP1 inhibitor reduced sputum neutrophil elastase activity and prolonged time to first exacerbation.",
+      "limitation": "Phase2 and safety endpoints distinct from phase3 long-term results."
+    },
+    {
+      "id": "be_aspen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40267423/",
+      "role": "primary_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "ASPEN 1721 randomized and treated; 52-week exacerbation rates 1.02 and 1.04 vs1.29 placebo; rate ratios .79/.81.",
+      "limitation": "Registry total 1767 differs from analyzed population; no implied structural reversal."
+    },
+    {
+      "id": "be_omics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39938076/",
+      "role": "nested_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "WILLOW sputum subset 215 participants; Olink cytokines, LC-MS MUC5AC and antimicrobial peptides examined. BRIDGE cohort validates marker-neutrophil elastase correlations.",
+      "limitation": "Nested trial analysis and external correlation, not external validation of predictive treatment interaction."
+    },
+    {
+      "id": "be_japan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41519018/",
+      "role": "nested_subgroup",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 Japanese ASPEN analysis reports lower exacerbation rates and lung function differences.",
+      "limitation": "Same phase3 trial subset, not independent RCT."
+    },
+    {
+      "id": "be_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42788768/",
+      "role": "review",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 review covers DPP1 inhibition, existing treatment sequencing and comparative-effectiveness uncertainty.",
+      "limitation": "Secondary synthesis, not primary evidence of all treatment comparisons."
+    },
+    {
+      "id": "gout_open",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32934137/",
+      "role": "early_single_arm",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "14 men in open-label MIRROR; 11/14 maintained urate response at six months.",
+      "limitation": "Small uncontrolled cohort; publication after randomized MIRROR initiation."
+    },
+    {
+      "id": "gout_rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36099211/",
+      "role": "primary_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "152 randomized; month6 response 71% with MTX vs38.5% placebo co-therapy, lower ADA positivity and infusion reactions.",
+      "limitation": "Selected uncontrolled gout; urate response primary, no universal benefit-risk statement."
+    },
+    {
+      "id": "gout_12m",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37385296/",
+      "role": "followup",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "Same RCT at month12: sustained response 60% vs30.8%, tophus resolution in baseline tophus subsets.",
+      "limitation": "Not independent trial; tophus and serum outcomes differ."
+    },
+    {
+      "id": "gout_qol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39678124/",
+      "role": "nested_exploratory",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "Same MIRROR trial assesses joint counts, QOL and chronic response indices.",
+      "limitation": "Exploratory endpoints, no independent mechanistic validation."
+    },
+    {
+      "id": "gout_safety",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42775939/",
+      "role": "nested_safety",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 MIRROR posthoc assesses MTX tolerance in selected subgroup contexts.",
+      "limitation": "Same trial; no generalization to excluded renal or safety-risk populations."
+    },
+    {
+      "id": "mig_strive",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29171821/",
+      "role": "primary_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2017 placebo-controlled STRIVE supports monthly migraine day reduction under CGRP receptor blockade.",
+      "limitation": "Specific episodic migraine population; not individual predictor."
+    },
+    {
+      "id": "mig_hermes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34743579/",
+      "role": "active_control_rct",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "777 randomized; adverse-event discontinuation 10.6% vs38.9% erenumab vs topiramate; >=50% monthly migraine day reduction 55.4% vs31.2%.",
+      "limitation": "Primary tolerability endpoint and secondary efficacy distinct; not all CGRP drugs."
+    },
+    {
+      "id": "mig_inflamm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42494239/",
+      "role": "prospective_observational",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "2026 REFORM: 623 sera analyzed; 541 evaluable response; baseline hsCRP and TNFalpha not predictive (p=.30/.20).",
+      "limitation": "Single center, observational, not validated treatment interaction."
+    },
+    {
+      "id": "mig_peptides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42307444/",
+      "role": "prospective_observational",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "56 patients across receptor/ligand antibodies; baseline CGRP, VIP and PACAP not associated with response; one drug interfered with assay.",
+      "limitation": "Small nonrandomized groups and assay interference."
+    },
+    {
+      "id": "mig_amylin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42867283/",
+      "role": "prospective_observational",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "REFORM 121 migraine participants and 63 controls; 100 evaluable at 24 weeks. No response association for plasma amylin.",
+      "limitation": "Related REFORM cohort; cannot count each marker paper as independent cohort."
+    },
+    {
+      "id": "mig_cgrp",
+      "url": "https://www.neurology.org/doi/abs/10.1212/WNL.0000000000218882?af=R",
+      "role": "prospective_observational",
+      "review_level": "retrieved_abstract_or_displayed_result",
+      "finding": "December 2026 cohort examines plasma CGRP incremental prediction beyond clinical factors and longitudinal levels.",
+      "limitation": "Displayed methods and descriptive table reviewed; no inferential result extracted. Check overlap with REFORM before any new model."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "PE_O14",
+      "code_candidate": "O14",
+      "scope": "Suspected preeclampsia diagnostic cohort and very preterm established preeclampsia intervention population separated.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Placental angiogenic imbalance, circulating sFlt-1 and maternal endothelial dysfunction; placental and maternal processes not interchangeable."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Gestational timing, angiogenic marker profile and maternal/placental phenotype; assay cutoff is not a molecular endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Prospective ratio validation and 2015/2026 removal pilots; experimental aptamer removal."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2015 online pilot precedes 2016 selective-removal study start. Antecedent evidence does not establish private development decisions."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "2016 selective apheresis study reports safety-focused pilot in 2026; aptamer work experimental. No controlled maternal or fetal benefit established in reviewed intervention sources."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast endothelial dysfunction in other diseases; pregnancy-specific placenta and maternal-fetal endpoints prevent automatic transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Diagnostic prediction and molecular removal already directly studied; no distinct question without controlled outcome and ethical design review."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "No generic sFlt-1 predictor/removal proposal; compare existing protocols, pregnancy strata and outcomes first."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "pe_ratio",
+        "pe_apheresis",
+        "pe_selective",
+        "pe_aptamer"
+      ],
+      "registry_ids": [
+        "NCT02923206"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Record scoped knowledge and remaining evidence gates. Advance breadth-first without imposing a new hypothesis. Reopen for specific evidence or protocol changes."
+    },
+    {
+      "id": "CF_E84",
+      "code_candidate": "E84",
+      "scope": "F508del-associated CF under CFTR modulators; genotype and residual respiratory burden explicit.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "CFTR dysfunction disrupts epithelial ion transport, mucus hydration and airway clearance; infection and inflammation may persist after CFTR correction."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "CFTR variant/function, baseline lung damage and infection, not all CF genotypes eligible for same treatment."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2017 double therapy, 2019 triple randomized benefit, 2023 residual sputum abnormalities and withdrawal trials."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2017 dual therapy paper precedes June2018 triple trial. Separate genotype-specific development and later burden-reduction protocols."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Vertex triple therapy improved lung function; SIMPLIFY short selected noninferiority and 2026 CF STORM methods reviewed. Not clinical advice to discontinue therapy."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare non-CF bronchiectasis neutrophilic injury while retaining distinct CFTR cause and airway microbiology."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Longitudinal residual inflammatory/mucus state already investigated; treatment burden actively studied."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Check CF STORM outcome and prior predictive/longitudinal studies; no generic residual sputum omics question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "cf_ti",
+        "cf_eti",
+        "cf_sputum",
+        "cf_simplify",
+        "cf_storm"
+      ],
+      "registry_ids": [
+        "NCT03525444"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Record scoped knowledge and remaining evidence gates. Advance breadth-first without imposing a new hypothesis. Reopen for specific evidence or protocol changes."
+    },
+    {
+      "id": "SARCO_D86",
+      "code_candidate": "D86",
+      "scope": "Pulmonary sarcoidosis requiring steroid treatment; chronic granulomatous/fibrotic tissue separate from active treated disease.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Granulomatous immune response with macrophage and lymphocyte involvement; fibrotic remodeling and activity can differ. NRP2-targeted immunomodulation evaluated."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Organ, inflammatory/fibrotic state, BAL and tissue compartments; no validated NRP2 response class."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2026 human spatial and BAL single-cell studies, animal stage study. EFZO-FIT phase3 primary null despite early signals."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Early clinical phase began 2019; its report published after Sept2022 phase3 start. Prestart public mechanistic evidence still needs additional appraisal."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "aTyr/Kyorin EFZO-FIT no significant steroid-sparing effect vs placebo; secondary clinical outcomes not confirmatory. Distinguish regimen effect from target biology."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare profibrotic macrophage programs in IPF; spatial expression overlaps but granuloma biology and cohorts differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Specific NRP2 engagement and actual human activity/fibrosis treatment interaction not established by reviewed papers."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Human spatial/BAL and temporal model work already study broad states; hold generic state/target hypothesis until relevant human trial biospecimen and target-specific prior literature checked."
+        }
+      },
+      "disposition": "move_on_missing_specific_gap",
+      "question": null,
+      "source_ids": [
+        "sarco_early",
+        "sarco_phase3",
+        "sarco_spatial",
+        "sarco_bal",
+        "sarco_mouse"
+      ],
+      "registry_ids": [
+        "NCT03824392",
+        "NCT05415137"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Record scoped knowledge and remaining evidence gates. Advance breadth-first without imposing a new hypothesis. Reopen for specific evidence or protocol changes."
+    },
+    {
+      "id": "BE_J47",
+      "code_candidate": "J47",
+      "scope": "Non-CF bronchiectasis with exacerbation history, distinct underlying causes and infection contexts.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Neutrophilic protease activity, mucosal injury and impaired clearance interact; DPP1 modulation changes protease activation."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Etiology, infection, sputum elastase and exacerbation history; none automatically a fixed predictive endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "WILLOW/ASPEN randomized evidence and 2025 nested Olink/LC-MS study with BRIDGE correlation validation; 2026 Japanese subgroup."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2020 WILLOW report precedes Dec2020 ASPEN start; earlier preclinical rationale not fully appraised."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Insmed ASPEN exacerbation benefit; sequencing against established care unresolved. Nested omics is not independent efficacy validation."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare CF persistent inflammation, but not automatically transfer CF therapy or biomarker interpretation."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic protease/cytokine panel and mucus profiling already done; need exact prospective treatment interaction before new question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing WILLOW/BRIDGE mechanistic and subgroup work directly overlaps; avoid repeating Olink or LC-MS just because data available."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "be_willow",
+        "be_aspen",
+        "be_omics",
+        "be_japan",
+        "be_review"
+      ],
+      "registry_ids": [
+        "NCT03218917",
+        "NCT04594369"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Record scoped knowledge and remaining evidence gates. Advance breadth-first without imposing a new hypothesis. Reopen for specific evidence or protocol changes."
+    },
+    {
+      "id": "GOUT_M10",
+      "code_candidate": "M10",
+      "scope": "Uncontrolled gout treated with uricase-based therapy; not uncomplicated hyperuricemia or all gout.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Urate crystal-associated inflammation and tissue deposition; biologic immunogenicity can undermine pharmacologic urate lowering."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Crystal burden, chronicity, renal function, ADA and urate response distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "MIRROR open and randomized studies, 12-month tophus/QOL and safety follow-ups."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2018 open-label trial starts before 2019 randomized trial, publication follows start. Public chronology not proof of internal rationale."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "MIRROR Amgen registry sponsor; MTX co-therapy improved urate response and reduced immunogenicity. Selected population and safety exclusions retained."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare ADA effects with other biologics, but urate deposition and tissue recovery endpoints differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "ADA, response durability and tophus outcomes already directly investigated."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Generic ADA/urate predictor not new; require distinct pre-specified assay or external cohort and exact prior overlap."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "gout_open",
+        "gout_rct",
+        "gout_12m",
+        "gout_qol",
+        "gout_safety"
+      ],
+      "registry_ids": [
+        "NCT03635957",
+        "NCT03994731"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Record scoped knowledge and remaining evidence gates. Advance breadth-first without imposing a new hypothesis. Reopen for specific evidence or protocol changes."
+    },
+    {
+      "id": "MIG_G43",
+      "code_candidate": "G43",
+      "scope": "Adult episodic/chronic migraine in CGRP-directed prevention research; clinical subtypes separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Trigeminal neuropeptide signaling and CGRP receptor/ligand pathways implicated; peripheral concentration need not reflect local activity."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Aura, chronic/episodic course, medication use and response context; no new molecular subtype assigned."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "STRIVE, HER-MES and 2026 REFORM/peptide studies. Several peripheral marker associations null; latest CGRP study examines incremental prediction."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "STRIVE 2017 paper precedes 2019 HER-MES start; exact pre-STRIVE mechanism-development history pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Amgen/Novartis earlier STRIVE; active comparison with topiramate tolerability and efficacy; observational markers not predictive intervention effects."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare other tissue-compartment biomarker limitations but migraine-specific sensory biology retained."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Mechanism-specific local activity remains broad issue; no unique new question from additional peripheral marker measurement."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing 2026 multiple marker studies and incremental CGRP model already overlap. Distinguish cohort reuse and assay interference before further work."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "mig_strive",
+        "mig_hermes",
+        "mig_inflamm",
+        "mig_peptides",
+        "mig_amylin",
+        "mig_cgrp"
+      ],
+      "registry_ids": [
+        "NCT02456740",
+        "NCT03828539"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Record scoped knowledge and remaining evidence gates. Advance breadth-first without imposing a new hypothesis. Reopen for specific evidence or protocol changes."
+    }
+  ],
+  "registry_readbacks": [
+    {
+      "nct_id": "NCT02923206",
+      "sha256": "ae25e130cf0340a88b473f591b4c811a142f05200f296ee4a87ed24e0ee95867",
+      "title": "Proof-of-Concept Trial on Selective Removal of sFlt-1 in Pregnant Women With Preeclampsia Via Apheresis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2016-09",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Miltenyi Biomedicine GmbH",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 21,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Preeclampsia"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Occurrence of AEs and SAEs in healthy volunteers until the 2 weeks follow-up (Phase 0)",
+          "timeFrame": "until 2 weeks post treatment"
+        },
+        {
+          "measure": "Occurrence of AEs and SAEs in pregnant subjects and the fetus or infant until the 6 weeks post-delivery visit is reached (Phase A-B).",
+          "timeFrame": "until 6 weeks post delivery"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02923206",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03525444",
+      "sha256": "1eeefbbe0022a0f1274fcb79fb4ffa00040b67a64d5b0527b4f4596ef4d1e3ab",
+      "title": "A Phase 3 Study of VX-445 Combination Therapy in Subjects With Cystic Fibrosis Heterozygous for the F508del Mutation and a Minimal Function Mutation (F/MF)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-06-15",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Vertex Pharmaceuticals Incorporated",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 405,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Cystic Fibrosis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Absolute Change in Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1)",
+          "timeFrame": "From Baseline at Week 4"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03525444",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03824392",
+      "sha256": "09254da7f38f09662a027500e9fd0f97ba91f8d96fe0892f47af463ac95ee977",
+      "title": "Study of Intravenous ATYR1923 (Efzofitimod) for Pulmonary Sarcoidosis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-01-29",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "aTyr Pharma, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 37,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Pulmonary Sarcoidosis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Baseline up to Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03824392",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05415137",
+      "sha256": "a90f7457be77a6b080362ea3622bec4aa22322cf2127105992630d1058a4c6dd",
+      "title": "Efficacy and Safety of Intravenous Efzofitimod in Patients With Pulmonary Sarcoidosis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-09-15",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "aTyr Pharma, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 268,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Pulmonary Sarcoidosis"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in mean daily oral corticosteroid (OCS) dose at Week 48",
+          "timeFrame": "Baseline to Week 48"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05415137",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03218917",
+      "sha256": "af0c4669152c09e7bff7858aadd6b5f0aee1f969736c43ab2837ddeac02be382",
+      "title": "Assessment of INS1007 in Participants With Non-Cystic Fibrosis Bronchiectasis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2017-10-31",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Insmed Incorporated",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 256,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Non-Cystic Fibrosis Bronchiectasis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Time to the First Pulmonary Exacerbation Over 24-Week Treatment Period",
+          "timeFrame": "Baseline (Day 1) to Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03218917",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04594369",
+      "sha256": "fff494e9e696e4734037bde9200230eaf0f2ed424fde83991ee4cf6b120b4e12",
+      "title": "A Study to Assess the Efficacy, Safety, and Tolerability of Brensocatib in Participants With Non-Cystic Fibrosis Bronchiectasis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2020-12-01",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Insmed Incorporated",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 1767,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Non-Cystic Fibrosis Bronchiectasis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Annualized Rate of Pulmonary Exacerbations (PEs)",
+          "timeFrame": "Up to Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04594369",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03635957",
+      "sha256": "fb2841ee6db906e39d24ea5b282f891e45ce4a76b2521a96228468a958e956aa",
+      "title": "Study of Pegloticase (KRYSTEXXA®) Plus Methotrexate in Patients With Uncontrolled Gout",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-09-26",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Amgen",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Gout"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Serum Uric Acid (sUA < 6 mg/dL) Responders During Month 6",
+          "timeFrame": "Month 6 (Weeks 20, 22, and 24)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03635957",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03994731",
+      "sha256": "d26a365cde2817843297ef30f4f16aa83be9bd44a18322e55f8b536412d3b881",
+      "title": "Study of KRYSTEXXA® (Pegloticase) Plus Methotrexate in Participants With Uncontrolled Gout",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-06-13",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Amgen",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 152,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Gout"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Serum Uric Acid (sUA) Responders (sUA < 6 mg/dL) During Month 6",
+          "timeFrame": "Month 6 (Weeks 20, 21, 22, 23 and 24)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03994731",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02456740",
+      "sha256": "1389bd7982bb82b696c2ee24c8589eac8196a4d1f091f2920172960866680fb2",
+      "title": "Study to Evaluate the Efficacy and Safety of Erenumab (AMG 334) in Migraine Prevention",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2015-07-17",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Amgen",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 955,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Migraine"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in Mean Monthly Migraine Days to the Last 3 Months of the Double-blind Treatment Period",
+          "timeFrame": "4-week baseline phase and the last 3 months (months 4, 5, and 6) of the 24-week double-blind treatment phase"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02456740",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03828539",
+      "sha256": "0950a14263844f212e31688bbc80f884ace137c67660532f4cd0fcf39270c6fa",
+      "title": "Head-to-head Study of Erenumab Against Topiramate in Patients With Episodic and Chronic Migraine",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-02-22",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 777,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Migraine"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Patients With Treatment Discontinuation Due to an Adverse Event (AE) During the Double-blind Treatment Epoch/Period (DBTE)",
+          "timeFrame": "24 Weeks"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03828539",
+      "readback_date": "2026-12-13"
+    }
+  ],
+  "registry_population_notes": [
+    {
+      "nct_id": "NCT02923206",
+      "registry_n": 21,
+      "published_single_dose_n": 7,
+      "published_multiple_dose_n": 9,
+      "note": "No assumption that analyzed groups exhaust total enrollment or are disjoint without full participant flow."
+    },
+    {
+      "nct_id": "NCT03525444",
+      "registry_n": 405,
+      "published_randomized": 405,
+      "published_treated": 403
+    },
+    {
+      "nct_id": "NCT05415137",
+      "registry_n": 268,
+      "published_randomized": 268,
+      "published_outcome_and_safety": 264
+    },
+    {
+      "nct_id": "NCT04594369",
+      "registry_n": 1767,
+      "published_randomized_and_treated": 1721,
+      "note": "Preserve differing registry and publication populations; disposition not inferred."
+    }
+  ]
+}

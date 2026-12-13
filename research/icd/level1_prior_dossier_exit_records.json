@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-12-13",
-  "purpose": "Apply exit rubric to previously reviewed dossiers, including other worker PR #84, without claiming new source appraisal. Preserve original question IDs and source hashes.",
+  "purpose": "Apply exit rubric to prior source-scoped dossiers without new source appraisal; preserve canonical content identity, original conditional, held, and cross-scope question IDs.",
   "records": [
     {
       "id": "EXIT_HS_L73_2",
@@ -817,6 +817,822 @@
         "pa_baxpa_registry"
       ],
       "exit_reason": "PR #84 previously merged scope; source claims inherited, not freshly reverified in Batch16. Retain original conditional/held question IDs.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_AQP4_NMOSD",
+      "code_candidate": "G36",
+      "scope": "AQP4-IgG-positive NMOSD; exclude MOGAD and unresolved double-negative cases from molecular conclusions.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "AQP4-directed IgG at astrocyte interfaces and terminal complement can drive astrocyte injury, secondary myelin/axonal damage; relapse prevention does not establish recovery."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "AQP4 antigen; C5 terminal complement; IL6R-associated inflammation; GFAP astroglial injury"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "AQP4-negative trial subgroup cannot be presumed MOGAD; no significant EDSS difference in PREVENT. Histologic complement and injury biomarkers vary with timing."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2013 early C5 pilot preceded 2019 PREVENT randomized report; 2019 IL6R trial supports separate pathway. Public publication chronology only."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "eculizumab: prior clinical context; recheck primary outcomes; satralizumab: prior clinical context; recheck primary outcomes"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Related prior questions: AQP4_recovery_separate_from_prevention, MOG_complement_injury_state. Cross-disease claims remain unvalidated."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Prior question IDs: MOG_complement_injury_state, AQP4_recovery_separate_from_prevention. See original dossier for exact question and falsifier; no new claim."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "AQP4-negative trial subgroup cannot be presumed MOGAD; no significant EDSS difference in PREVENT. Histologic complement and injury biomarkers vary with timing. Recheck current protocols and source-specific overlap."
+        }
+      },
+      "disposition": "move_on_missing_evidence",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "MOG_complement_injury_state"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [
+        "AQP4_recovery_separate_from_prevention"
+      ],
+      "inherited_dossier_id": "AQP4_NMOSD",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch13.json",
+      "prior_dossier_json_sha256": "448b09f3a91603f28d2cded7a05eb93026a42af2ee3d4597b12e76f18f4ed549",
+      "source_ids": [
+        "nmo_pilot",
+        "nmo_prevent",
+        "nmo_sakura",
+        "triple_histology",
+        "triple_csf",
+        "nmo_mog_disability"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_MOGAD",
+      "code_candidate": "G37",
+      "scope": "Clinically defined MOGAD (monophasic or relapsing); G37 is provisional parent candidate, not confirmed ICD-10 equivalence.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "MOG-directed autoantibodies on myelin with heterogeneous complement and Fc effector mechanisms; immune cell involvement and tissue injury differ from AQP4 astrocytopathy."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "MOG-IgG binding and functional CDC/ADCP/ADCC; IL6R and CSF inflammation; C4d/C3d/C9neo tissue states; NfL/GFAP and recovery; peripheral CD19 depletion vs persistent functional activity"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Fc effector assays, histologic MOGAD A/B patterns, NfL prognosis, MOG-AR external validation, and direct complement/cytokine comparisons all already exist. RTX observational cohorts have heterogeneous results."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2018 pretreatment cytokine similarities and 2019 NMOSD IL6R result precede reported 2022 METEOROID start; 2024 CSF IL6 study follows start. External scientific basis, not evidence of corporate private rationale."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "satralizumab: prior clinical context; recheck primary outcomes"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Related prior questions: AQP4_recovery_separate_from_prevention, MOG_complement_injury_state. Cross-disease claims remain unvalidated."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "Prior question IDs: MOG_functional_incremental_relapse, MOG_complement_injury_state, AQP4_recovery_separate_from_prevention. See original dossier for exact question and falsifier; no new claim."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Fc effector assays, histologic MOGAD A/B patterns, NfL prognosis, MOG-AR external validation, and direct complement/cytokine comparisons all already exist. RTX observational cohorts have heterogeneous results. Recheck current protocols and source-specific overlap."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "MOG_functional_incremental_relapse"
+      ],
+      "inherited_hold_question_ids": [
+        "MOG_complement_injury_state"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [
+        "AQP4_recovery_separate_from_prevention"
+      ],
+      "inherited_dossier_id": "MOGAD",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch13.json",
+      "prior_dossier_json_sha256": "448b09f3a91603f28d2cded7a05eb93026a42af2ee3d4597b12e76f18f4ed549",
+      "source_ids": [
+        "csf_2018",
+        "mog_criteria",
+        "mog_fceffector",
+        "mog_serum_complement",
+        "mog_csf_il6",
+        "mog_ritux",
+        "nmo_mog_ritux_compare",
+        "mog_ritux_2026",
+        "mog_multimogad",
+        "mog_ar_external",
+        "mog_meteoroid_sponsor",
+        "mog_meteoroid_result",
+        "triple_csf",
+        "triple_histology"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_MS",
+      "code_candidate": "G35",
+      "scope": "MS with RRMS, PPMS and nonrelapsing SPMS separately retained; PRL is lesion marker, not disease subtype.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "B-cell-associated inflammation and persistent lesion-edge glial activation can coexist with axonal loss and relapse-independent disability. Chronic active lesion biology is not equivalent to antibody-mediated NMOSD/MOGAD injury."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "CD20-positive B cells; BTK-associated signaling; C1q and chronic lesion microglia/astrocytes; PRL and lesion evolution"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "C1q glial biology and PRL prognostic value already demonstrated. Serial PRL changes studied in treated cohorts; neither clinical BTK effect nor PRL association proves C1q-mediated causal treatment response."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2017 ORATORIO and 2021 glial atlas provide public contexts for progression research; HERCULES phase III result in 2025, not proof of corporate decision or exact causal cellular response."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "ocrelizumab: prior clinical context; recheck primary outcomes; tolebrutinib: prior clinical context; recheck primary outcomes"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Related prior questions: MS_progression_mechanism_vs_marker. Cross-disease claims remain unvalidated."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Prior question IDs: MS_progression_mechanism_vs_marker. See original dossier for exact question and falsifier; no new claim."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "C1q glial biology and PRL prognostic value already demonstrated. Serial PRL changes studied in treated cohorts; neither clinical BTK effect nor PRL association proves C1q-mediated causal treatment response. Recheck current protocols and source-specific overlap."
+        }
+      },
+      "disposition": "move_on_missing_evidence",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "MS_progression_mechanism_vs_marker"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "MS",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch13.json",
+      "prior_dossier_json_sha256": "448b09f3a91603f28d2cded7a05eb93026a42af2ee3d4597b12e76f18f4ed549",
+      "source_ids": [
+        "ms_oratorio",
+        "ms_chronic_glia",
+        "ms_hercules",
+        "ms_prl_pira",
+        "ms_prl_dynamics",
+        "triple_histology"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_TDT_D56",
+      "code_candidate": "D56",
+      "scope": "Transfusion-dependent beta-thalassemia; not alpha-thalassemia or all non-transfusion-dependent disease.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Globin imbalance, ineffective erythropoiesis and iron regulation separated."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "TDT vs NTDT, genotype and baseline organ burden; no response classifier assigned."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct exa-cel iron and erythropoiesis recovery study found."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Exact trial start and prior candidate-specific evidence chronology require direct registry confirmation."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Transfusion independence and exploratory iron endpoints distinct; gene addition is comparator context only."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Shared HbF reactivation corrects different proximal pathologies in SCD/TDT."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic erythropoiesis recovery question already studied; no sufficiently specific new question demonstrated."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct overlap confirmed; advance breadth without forced question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "TDT_D56",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch14.json",
+      "prior_dossier_json_sha256": "f1f3623acc19eaf32eab6aee58203e6b0d71734ae51ff09f1d877bdf23f4e925",
+      "source_ids": [
+        "bcl11a_enhancer",
+        "thal_climb",
+        "thal_climb_registry",
+        "thal_iron",
+        "thal_beti",
+        "thal_landscape"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_PNH_D59",
+      "code_candidate": "D59",
+      "scope": "Acquired PIGA-related PNH, separating classic hemolytic PNH and AA/MDS-associated marrow-failure overlap; D59 parent is not equivalent to PNH.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Separate terminal lysis, upstream opsonization and production failure."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Classical hemolysis, AA/MDS overlap and clone/hemolysis measures distinct."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Historical C3 and contemporary C3d evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Dated residual EVH mechanism precedes later trial initiation; private corporate rationale not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "C3, Factor B monotherapy and Factor D add-on trials have differing eligibility/endpoints."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Complement intervention requires disease-specific antigen/cell context; contrast antibody-associated CNS injury without transferring therapy."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "External longitudinal validation of a locked multivariable predictor in marrow-failure overlap is not demonstrated by reviewed excerpts."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct C3d and phenotyping studies require exact overlap and accessible cohort assessment."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "PNH_residual_anemia_overlap_validation"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "PNH_D59",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch14.json",
+      "prior_dossier_json_sha256": "f1f3623acc19eaf32eab6aee58203e6b0d71734ae51ff09f1d877bdf23f4e925",
+      "source_ids": [
+        "pnh_c3",
+        "pnh_c3_preclinical",
+        "pnh_pegasus",
+        "pnh_pegasus48",
+        "pnh_alpha",
+        "pnh_alpha_registry",
+        "pnh_alpha_extension",
+        "pnh_apply",
+        "pnh_apply_registry",
+        "pnh_apply48",
+        "pnh_appulse",
+        "pnh_c3d",
+        "pnh_consensus",
+        "pnh_phenotype"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_PTB_A15",
+      "code_candidate": "A15",
+      "scope": "Confirmed pulmonary TB; drug-susceptible acute disease and post-treatment lung disease kept separate. Drug-resistant evidence contextual only; A15 provisional parent, not all TB.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Separate infection control, inflammation and residual tissue injury."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Clinical airflow phenotypes and host signatures are distinct; no new validated endotype."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct 2026 transcriptional, imaging and lipid/protein evidence identified."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Early clinical evidence predates Study 31; public chronology only."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Study 31 noninferiority and failed alternative short regimen; host-directed study design separate."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Common endpoint discordance with HBV/HIV, but different biological persistence and injury."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Independent external prediction of specific post-treatment pulmonary phenotype requires overlap check."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing direct transcriptomic and lipid work makes generic markers nonnovel."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "PTLD_external_phenotype_validation"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "PTB_A15",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch16.json",
+      "prior_dossier_json_sha256": "5ce7c260494dc20e0ae6c9bd081733482465b363bf50e6e47af23ee3cd14c432",
+      "source_ids": [
+        "tb_phase2",
+        "tb_study31",
+        "tb_study31_registry",
+        "tb_hdt",
+        "tb_5yr",
+        "tb_ptld_signature",
+        "tb_ptld_lipid",
+        "tb_relapse_proteome",
+        "tb_resistant_host",
+        "tb_ptld_review",
+        "tb_life_korea"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_HIV_B24_CONTEXT",
+      "code_candidate": "B24",
+      "scope": "Early-treated HIV-1 in RIO; B24 is provisional historical parent context only, not an assignment to trial participants. Asymptomatic infection, disease stage and local coding require separate validation.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Persistent proviral material and systemic suppression separated."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Clinical stage and assay states are not mutually exclusive clinical subtypes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Current pooled and RIO secondary prognosis results and negative reservoir-change correlation identified."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2018 public precedent before 2021 enrollment; academic sponsor."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Trial-defined rebound result, secondary study and other small clinical program kept separate."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Existing HBV/HIV cure review means generic comparison is not new."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct and feasible clinical observational question established in this pass."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Generic reservoir/immune prediction proposals overlap direct studies."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "HIV_B24_CONTEXT",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch16.json",
+      "prior_dossier_json_sha256": "5ce7c260494dc20e0ae6c9bd081733482465b363bf50e6e47af23ee3cd14c432",
+      "source_ids": [
+        "hiv_bna_precedent",
+        "hiv_rio_primary",
+        "hiv_rio_secondary",
+        "hiv_rio_sponsor",
+        "hiv_rio_nih",
+        "hiv_pooled",
+        "hiv_triple",
+        "cross_hbv_hiv"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_NSCLC_KRAS_C34",
+      "code_candidate": "C34",
+      "scope": "Previously treated KRAS G12C-mutant advanced NSCLC; not all NSCLC, lung cancer or KRAS genotypes.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "KRAS driver and lineage-dependent pathway context."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Co-mutations and TTF1 state, separate from validated response classifier."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Genetic, histologic, transcriptional and plasma studies already performed."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Pre-start 2019 translational evidence; phase 1 report post-start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Two randomized PFS results in distinct trials; no head-to-head efficacy ranking."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "CRC feedback differences and pooled resistance differences directly studied."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct generic NSCLC biomarker question established."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Integrated existing biomarker and resistance studies constrain overlap."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "NSCLC_KRAS_C34",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch17.json",
+      "prior_dossier_json_sha256": "b2c3eb253d3d9a173e9443be35b6fcdd447fb7c87674b2942795ef6808d826a7",
+      "source_ids": [
+        "kras_canon",
+        "kras_phase1",
+        "kras_egfr",
+        "lung_cb100",
+        "lung_cb200",
+        "lung_cb200_registry",
+        "lung_krystal12",
+        "lung_biomarkers",
+        "lung_biomarkers_asco",
+        "kras_awad",
+        "kras_pooled"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_CRC_KRAS_C18",
+      "code_candidate": "C18",
+      "scope": "KRAS G12C-mutated previously treated metastatic colorectal cancer, C18 candidate parent context only; distinguish colon/rectosigmoid/rectal origin where available.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Feedback activation and heterogeneous resistance beyond single driver."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "G12C and spatial transcriptional states distinct; no automatic patient classification."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct longitudinal biopsy, cfDNA and early response work."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Mechanistic precursor identified; exact phase 3 start and internal rationale not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Randomized combination benefit, non-significant OS analysis, FDA events and single-arm competitor."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct NSCLC comparison, pooled clinical differences; therapy heterogeneity limits causal contrast."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible added value of tissue-state versus existing plasma models needs exact prior review."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct spatial and ctDNA studies already exist; independent joint model unconfirmed."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "CRC_spatial_state_increment_external"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "CRC_KRAS_C18",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch17.json",
+      "prior_dossier_json_sha256": "b2c3eb253d3d9a173e9443be35b6fcdd447fb7c87674b2942795ef6808d826a7",
+      "source_ids": [
+        "kras_phase1",
+        "kras_egfr",
+        "kras_awad",
+        "kras_pooled",
+        "crc_cb300",
+        "crc_cb300_os",
+        "crc_soto_fda",
+        "crc_ada_fda",
+        "crc_spatial",
+        "crc_ctdna",
+        "crc_pdac_candidate"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_PDAC_RAS_C25",
+      "code_candidate": "C25",
+      "scope": "Previously treated metastatic pancreatic ductal adenocarcinoma; separate rare G12C cohort from broad RAS G12 and all-patient populations, exclude other pancreatic histologies.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "RAS signaling plus context-specific tumor cell-state adaptation."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Allele, epithelial state and microenvironment distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct PDAC preclinical lineage tracing and acquired resistance literature."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2024 translational evidence precedes phase 3 actual start; 2026 report follows start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Rare allele monotherapy and broad RAS randomized outcomes distinct; FDA label and safety separate."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Lung/CRC/PDAC comparisons require allele, modality, prior therapy and endpoint matching."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Human broad RAS inhibitor state-specific response evidence not established in this pass."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing model studies and clinical commentary; check current 302 correlative results before new proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "PDAC_native_state_broad_RAS_overlap"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "PDAC_RAS_C25",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch17.json",
+      "prior_dossier_json_sha256": "b2c3eb253d3d9a173e9443be35b6fcdd447fb7c87674b2942795ef6808d826a7",
+      "source_ids": [
+        "kras_phase1",
+        "crc_pdac_candidate",
+        "pdac_soto",
+        "pdac_rmc_preclinical",
+        "pdac_classical",
+        "pdac_dilly",
+        "pdac_rmc_phase12",
+        "pdac_rasolute",
+        "pdac_rasolute_registry",
+        "pdac_rmc_fda",
+        "pdac_rmc_letter",
+        "kras_pooled"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_KNEE_OA_M17",
+      "code_candidate": "M17",
+      "scope": "Symptomatic primary radiographic knee OA, KL2/3 in FORWARD; do not extrapolate to hip OA, inflammatory arthritis or all disease stages.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Separate cartilage injury, whole-joint remodeling and pain pathways."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Continuum and operational classifier labels distinguished; no forced subtype."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Large replicated cross-sectional fluid proteomics, clinical trial reanalysis and direct structural-pain studies."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2005 preclinical antecedent before 2013 enrollment; publication dates and sponsor funding separated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "FORWARD structure vs WOMAC discordance, symptomatic NGF pathway and other experimental trial contexts; current statuses pending."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Structure-function discordance shared at endpoint level with GA, not same tissue mechanism."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Assess whether validated continuous joint-state predictors add information about pain trajectory beyond structural and clinical baseline."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Strong direct biomarker overlap, independent longitudinal treatment cohort not confirmed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "OA_continuous_state_function_overlap"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "KNEE_OA_M17",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch18.json",
+      "prior_dossier_json_sha256": "4d8f790935abc626797d5cc38e6493a47b3b2386cbc8e0c423ef08a69101886e",
+      "source_ids": [
+        "oa_fgf18",
+        "oa_early_sprifermin",
+        "oa_forward",
+        "oa_forward_5y",
+        "oa_forward_risk",
+        "oa_stepup",
+        "oa_serum_endotypes",
+        "oa_korean_sf",
+        "oa_synovial_pain",
+        "oa_tanezumab"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_FIBROID_D25",
+      "code_candidate": "D25",
+      "scope": "Histologically or clinically confirmed uterine leiomyoma; symptomatic heavy menstrual bleeding in LIBERTY; genotype in selected surgical cohorts, not all tumors or infertility.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Distinct somatic drivers, stromal remodeling and hormone dependence."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Study-defined MED12/HMGA2/FH/3X groups, cell-state heterogeneity and lesion location separate."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Genotype-specific agonist response, antagonist MRI model and public scRNA atlas already exist."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical trial conduct and publication chronology separated; official actual LIBERTY start not recovered."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Bleeding and fibroid volume outcomes diverge; agonist, antagonist and surgery contexts not interchangeable."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Similar structural-symptomatic discordance in OA but distinct hormonal mechanism."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible incremental genotype information in antagonist-specific prediction beyond MRI, separate from bleeding endpoints."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct agonist genotype and antagonist MRI studies strongly constrain novelty; exact combined validation requires review."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "FIBROID_antagonist_genotype_increment"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "FIBROID_D25",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch18.json",
+      "prior_dossier_json_sha256": "4d8f790935abc626797d5cc38e6493a47b3b2386cbc8e0c423ef08a69101886e",
+      "source_ids": [
+        "fib_med12",
+        "fib_single_cell",
+        "fib_geo",
+        "fib_tdo2",
+        "fib_jp_phase2",
+        "fib_jp_phase3",
+        "fib_liberty_hra",
+        "fib_liberty",
+        "fib_withdrawal",
+        "fib_genotyped720",
+        "fib_mri_antagonist"
+      ],
+      "exit_reason": "Reuse prior scoped dossier, not fresh source review. Preserve all linked cross-scope questions; parent category completion and novelty remain unvalidated.",
       "review_provenance": "inherited_prior_dossier",
       "scope_mapping_validated": false,
       "parent_disease_learning_complete": false,
