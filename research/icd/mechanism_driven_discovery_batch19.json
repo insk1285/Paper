@@ -1,0 +1,779 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Breadth-first learning of psychiatric, genetic neurodevelopmental and sleep disorders; differentiate genetic etiology, compensatory target activation, trial endpoints and evidence overlap.",
+  "source_appraisal_note": "Published abstracts, indexed excerpts, selected discussion, regulatory announcements/databases, sponsor and foundation reports, official registry snapshots and one explicitly secondary registry mirror. Direct page access blocked for selected PubMed records; indexed excerpts retained at that level. No full text and supplements completion, independent patient data or treatment recommendations. Shared cohort analyses are not independent replication. FXS top-line and development update are secondary reported information; registry status is not efficacy. Regulatory announcement and marketing dates separately retained.",
+  "sources": [
+    {
+      "id": "sz_xanomeline_pilot",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18593778/",
+      "date": "2008-07-01 online",
+      "level": "abstract_excerpt",
+      "finding": "Early randomized clinical investigation of xanomeline in schizophrenia establishes a historical clinical precedent for muscarinic targeting.",
+      "limitation": "Small pilot; detailed estimates not extracted from the accessible excerpt. Not proof of private development decision."
+    },
+    {
+      "id": "sz_emergent1",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2017015",
+      "date": "2021-02-24",
+      "level": "abstract_excerpt",
+      "finding": "Phase 2 placebo-controlled trial of a central muscarinic agonist combined with a peripheral antagonist to address cholinergic adverse effects.",
+      "limitation": "Design and rationale reviewed; no unsupported numerical outcome extraction."
+    },
+    {
+      "id": "sz_emergent_pool",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39488504/",
+      "date": "2024-11-02",
+      "level": "abstract",
+      "finding": "Three five-week randomized EMERGENT trials pooled PANSS difference -9.9 (95% CI -12.4 to -7.3), favoring combination versus placebo.",
+      "limitation": "Pooled reused cohorts, acute inpatient context, publication has erratum. No direct head-to-head comparison or validated molecular subgroup."
+    },
+    {
+      "id": "sz_emergent3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38691387/",
+      "date": "2024",
+      "level": "bibliographic_record",
+      "finding": "Primary randomized clinical publication on xanomeline-trospium; linked to the phase 3 program.",
+      "limitation": "Accessible record primarily bibliographic; use separately reviewed pooled report for quantitative results."
+    },
+    {
+      "id": "sz_fda",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia",
+      "date": "2024-09-26",
+      "level": "regulator_announcement",
+      "finding": "FDA approved xanomeline-trospium for adult schizophrenia, a cholinergic receptor-targeted antipsychotic approach. Safety warnings include urinary retention and hepatic risk.",
+      "limitation": "Approval does not establish efficacy in every clinical subgroup or combination setting."
+    },
+    {
+      "id": "sz_fda_snapshot",
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-cobenfy",
+      "date": "2024-09-26 original approval",
+      "level": "regulator_snapshot",
+      "finding": "Karuna Therapeutics, a Bristol Myers Squibb company. FDA efficacy population 470 across two trials; safety population 504.",
+      "limitation": "Analysis populations differ from all randomized and pooled three-trial populations."
+    },
+    {
+      "id": "sz_arise",
+      "url": "https://news.bms.com/news/details/2025/Bristol-Myers-Squibb-Announces-Topline-Results-from-Phase-3-ARISE-Trial-Evaluating-Cobenfy-xanomeline-and-trospium-chloride-as-an-Adjunctive-Treatment-to-Atypical-Antipsychotics-in-Adults-with-Schizophrenia/default.aspx",
+      "date": "2025-04-22",
+      "level": "sponsor_topline",
+      "finding": "Adjunctive phase 3 ARISE mITT n386; six-week PANSS difference -2.0 (95% CI -4.5 to 0.5; P=.11). Non-risperidone post hoc nominal result P=.03; personal/social performance endpoint P=.52.",
+      "limitation": "Sponsor report; primary failed. Background-treatment subgroup is post hoc, unadjusted, not a confirmed interaction."
+    },
+    {
+      "id": "sz_cognition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39659157/",
+      "date": "2024-12-11 online",
+      "level": "abstract",
+      "finding": "Pooled EMERGENT 2/3 cognitive analysis: overall n357 not significantly improved; predefined impaired subgroup n137 showed effect d=.54. Changes in cognitive scores were minimally correlated with symptom changes.",
+      "limitation": "Reused trial populations; subgroup result not proof of a general cognitive benefit or validated molecular predictive marker."
+    },
+    {
+      "id": "sz_extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41634905/",
+      "date": "2026-02-04 online",
+      "level": "abstract_excerpt",
+      "finding": "EMERGENT-4 extension enrolled 156/366 prior trial completers, 152 treated, 34/156 completed 52 weeks; safety primary.",
+      "limitation": "Open-label survivor selection and attrition; not independent long-term randomized efficacy."
+    },
+    {
+      "id": "sz_m1_pet",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13507943/",
+      "date": "2026",
+      "level": "abstract_and_selected_discussion",
+      "finding": "PET study n16 schizophrenia and n16 matched controls reported lower regional M1 availability; proportion with larger deficits depended on quantification. Authors explicitly propose prospective predictive biomarker studies.",
+      "limitation": "Cross-sectional small study; receptor availability, medication, smoking, atrophy and clinical severity may affect estimates. Predictive response hypothesis is already proposed, not validated."
+    },
+    {
+      "id": "fx_mglur",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15219735/",
+      "date": "2004-07",
+      "level": "review_abstract",
+      "finding": "FMRP loss and exaggerated protein-synthesis-dependent group-I mGluR responses motivate the mGluR hypothesis of FXS.",
+      "limitation": "Historical theory and mouse data are not evidence of human clinical efficacy."
+    },
+    {
+      "id": "fx_ampa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17881561/",
+      "date": "2007",
+      "level": "abstract",
+      "finding": "Cultured hippocampal neuron FMRP deficiency was associated with excessive mGluR5-dependent AMPAR internalization; reversal observed with selective antagonism in the model.",
+      "limitation": "Cell-model evidence; not clinical recovery or proof of mechanism sufficiency in humans."
+    },
+    {
+      "id": "fx_mavoglurant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26764156/",
+      "date": "2016-01-13",
+      "level": "abstract",
+      "finding": "Two randomized phase 2b trials, adult n175 and adolescent n139, neither met 12-week behavioral primary endpoint; FMR1 methylation stratification did not confirm prior response hypothesis.",
+      "limitation": "Does not invalidate every downstream mechanism or all developmental contexts. Trial conditions and endpoints matter."
+    },
+    {
+      "id": "fx_fxlearn",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37651202/",
+      "date": "2023-08 online",
+      "level": "abstract",
+      "finding": "FXLEARN enrolled 110, randomized 99 young children, 91 completed placebo-controlled period; no significant difference in primary language communication or secondary outcomes.",
+      "limitation": "Prior younger-age and learning-plasticity hypothesis directly tested; human results differ from animal-model rationale."
+    },
+    {
+      "id": "fx_pde4d",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33927413/",
+      "date": "2021-04-29",
+      "level": "abstract",
+      "finding": "PDE4D inhibitor BPN14770 phase 2 crossover n30 adult males; safety primary met, secondary crystallized cognition composite difference +5.31, P=.0018.",
+      "limitation": "Small short crossover; secondary signal requires confirmation in larger trial."
+    },
+    {
+      "id": "fx_exp_adult_registry",
+      "url": "https://clinicaltrials.gov/study/NCT05358886",
+      "date": "registry updated 2026-07-10",
+      "level": "official_registry_page",
+      "finding": "Tetra Discovery Partners sponsor, phase 3, actual start 2022-11-01, completion 2025-07-18, actual enrollment 171.",
+      "limitation": "Completed registry status is not efficacy. Primary outcome data not fully independently extracted."
+    },
+    {
+      "id": "fx_exp_adolescent_registry",
+      "url": "https://clinicaltrials.gov/study/NCT05163808?rank=4&term=AREA%5BBasicSearch%5D%28%22fragile+x%22+AND+Boston+AND+Children%27s%29)",
+      "date": "registry updated 2026-02-04",
+      "level": "official_registry_snapshot",
+      "finding": "Tetra Discovery Partners sponsor; completed on reviewed snapshot, no results posted; adolescent program includes open-label pharmacokinetic and randomized portions.",
+      "limitation": "Snapshot not current result-posting verification; do not equate enrollment across portions or infer exact primary analysis."
+    },
+    {
+      "id": "fx_exp_program",
+      "url": "https://www.shionogi.com/us/en/innovation/fragile-x-syndrome-clinical-trials.html.html",
+      "date": "reviewed 2026-12-13",
+      "level": "sponsor_program_page",
+      "finding": "Shionogi identifies Tetra EXPERIENCE-204 adolescent, 301 adult, and 302 extension program and PDE4D mechanism.",
+      "limitation": "Investigational program description; does not establish regulatory approval."
+    },
+    {
+      "id": "fx_exp_topline",
+      "url": "https://www.fraxa.org/shionogi-update-on-zatolmilast-fragile-x-clinical-trial-findings/",
+      "date": "2026-05-19",
+      "level": "foundation_report_of_topline",
+      "finding": "FRAXA reports neither adult nor adolescent late-stage trial met its original primary endpoint; adult caregiver-rated secondary signal reported.",
+      "limitation": "Secondary report of company topline, not full trial publication. Endpoint hierarchy requires direct verification."
+    },
+    {
+      "id": "fx_exp_extension",
+      "url": "https://www.fraxa.org/shionogi-to-end-zatolmilast-open-label-extension-for-adolescents/",
+      "date": "2026-10-01",
+      "level": "foundation_report_of_development_update",
+      "finding": "FRAXA reports Shionogi discontinuing adolescent participation in EXPERIENCE-302 while adult participation remains open; no new safety finding reported.",
+      "limitation": "Secondary report; not current official registry record and not blanket termination of all development."
+    },
+    {
+      "id": "fx_fmrp_pbmc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38540415/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "FXS n154, controls n139; blood-cell FMRP detection varied with CGG size and methylation mosaicism.",
+      "limitation": "Peripheral assay and selected cohort; no direct CNS correspondence or predictive treatment interaction. Study-specific repeat observations are not universal cutoffs."
+    },
+    {
+      "id": "fx_mrna",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42856480/",
+      "date": "2026",
+      "level": "indexed_abstract_excerpt",
+      "finding": "Study of 300 participants across FXS, premutation and control groups links peripheral FMR1 mRNA with FMRP, IQ and adaptive behavior in FXS.",
+      "limitation": "Cross-sectional clinical association; full page blocked on follow-up. No proof of longitudinal treatment prediction."
+    },
+    {
+      "id": "fx_alpha",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41659484/",
+      "date": "2026",
+      "level": "indexed_abstract",
+      "finding": "EEG alpha-burst analysis of 70 FXS and 71 controls reported sex-specific frequency/amplitude changes and IQ association; FMRP not quantified.",
+      "limitation": "Cross-sectional; identical group sizes to earlier microstate publication warrant cohort-overlap check. No molecular-EEG longitudinal validation."
+    },
+    {
+      "id": "fx_microstate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37751055/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "EEG microstate study in 70 FXS and 71 controls identified associations of resting-state parameters and cognition.",
+      "limitation": "Possible overlapping cohort with alpha study; association is not prospective predictive validation."
+    },
+    {
+      "id": "fx_bk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41946887/",
+      "date": "2026",
+      "level": "indexed_abstract_excerpt",
+      "finding": "Single-dose crossover study n10 adult men investigated BK-channel activator SPG601, safety primary, resting EEG and executive-function exploratory signals; auditory-evoked gamma endpoint not significant.",
+      "limitation": "Very small, acute pharmacology, multiple exploratory measures; no sustained developmental recovery shown. Follow-up direct page blocked."
+    },
+    {
+      "id": "nt1_neuron_loss",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11055430/",
+      "date": "2000-09",
+      "level": "abstract_and_selected_summary",
+      "finding": "Postmortem human narcolepsy study reported 85-95% fewer hypocretin neurons, with relative preservation of neighboring MCH neurons.",
+      "limitation": "Foundational neuropathology; selected cases and historical diagnostic categories, not current subtype prevalence or individual treatment response."
+    },
+    {
+      "id": "nt1_immune",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42416062/",
+      "date": "2026",
+      "level": "review_abstract",
+      "finding": "Review connects HLA-related susceptibility, immune dysregulation, orexin-neuron loss and circuit remodeling.",
+      "limitation": "Review does not establish one definitive initiating mechanism for every case."
+    },
+    {
+      "id": "nt1_tak994",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37494485/",
+      "date": "2023-07-26 online",
+      "level": "abstract",
+      "finding": "Randomized TAK-994 trial n73, primary outcome available for 41; improved wakefulness but stopped early for hepatic adverse events, three participants met Hy's law criteria.",
+      "limitation": "Missing outcome data and drug-specific toxicity; efficacy signal does not establish acceptable benefit-risk or all-class safety."
+    },
+    {
+      "id": "nt1_ove_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40367374/",
+      "date": "2025-05-15",
+      "level": "abstract",
+      "finding": "Oveporexton randomized phase 2 n112 (90 active,22 placebo); wakefulness, sleepiness and cataplexy endpoints improved over eight weeks; no hepatotoxic effects reported in this trial.",
+      "limitation": "Short duration and limited sample do not establish universal long-term hepatic safety."
+    },
+    {
+      "id": "nt1_ove_phase3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42714024/",
+      "date": "2026-09-09 online",
+      "level": "abstract",
+      "finding": "Two phase 3 trials enrolled 168 and 105. Week-12 mean wakefulness-test latency changes +14.3 to +19.8 min versus -0.4 to -0.8 min with placebo; cataplexy reductions 79.0-88.8% versus 27.7-39.1%. Adverse events 86-89% active versus 43-54% placebo.",
+      "limitation": "Ranges span arms/trials, not single pooled estimate. Functional signal restoration does not demonstrate regeneration of lost neurons."
+    },
+    {
+      "id": "nt1_fda",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-full-range-narcolepsy-type-1-symptoms",
+      "date": "2026-08-05",
+      "level": "regulator_announcement",
+      "finding": "FDA announced approval of oveporexton for adults with NT1; 273 trial participants cited; marketing conditional on DEA scheduling at announcement.",
+      "limitation": "Announcement date distinct from effective marketing/scheduling date; no current availability claim or treatment advice."
+    },
+    {
+      "id": "nt1_orphan_date",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=1121625",
+      "date": "reviewed 2026-12-13",
+      "level": "regulator_database",
+      "finding": "FDA orphan database lists marketing approval date 2026-11-12; differs from August announcement.",
+      "limitation": "Record distinction retained; independent DEA publication not reviewed, do not resolve cause by assumption."
+    },
+    {
+      "id": "nt1_firstlight_mirror",
+      "url": "https://ctis.eu/trial/2023-508465-32-00",
+      "date": "registry mirror update 2026-08-31",
+      "level": "registry_mirror",
+      "finding": "Secondary CTIS/ClinicalTrials.gov aggregation reports First Light actual start 2024-07-02, enrollment 168, completed.",
+      "limitation": "Not official direct registry readback; ClinicalTrials.gov direct page rendered only shell. Date used as secondary chronology pointer."
+    },
+    {
+      "id": "nt1_cognition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41359331/",
+      "date": "2026-02-01 issue",
+      "level": "abstract",
+      "finding": "Phase 2 secondary analysis of same 112 participants found changes in measures of attention, memory, executive function under oveporexton.",
+      "limitation": "Same trial not independent replication; no assumption of direct cognitive mechanism independent of alertness."
+    },
+    {
+      "id": "nt1_pvt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42573945/",
+      "date": "2026",
+      "level": "indexed_abstract_excerpt",
+      "finding": "Two phase 3 trial analysis developed clinically meaningful within-person PVT attention change thresholds.",
+      "limitation": "Uses existing trial participants; exact thresholds not extracted from available excerpt."
+    },
+    {
+      "id": "nt1_csf",
+      "url": "https://academic.oup.com/sleep/article/49/10/zsag115/8678971",
+      "date": "2026-05-15",
+      "level": "abstract_excerpt",
+      "finding": "LC-MS/MS analytical study of CSF hypocretin fragments included 10 NT1 patients and 21 controls; conventional assay limitations and alternative diagnostic markers studied.",
+      "limitation": "Small diagnostic/analytical cohort; no validated treatment-response prediction or exact assay performance claim."
+    },
+    {
+      "id": "nt1_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43012908/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Five randomized orexin agonist trials (550 randomized, primary synthesis n337); pooled MWT difference +22.7 min, low certainty, I2 74.4%; short-term symptomatic efficacy and adverse-event differences reported.",
+      "limitation": "Heterogeneous molecules and short follow-up; same trial cohorts contribute to meta-analysis, no direct agent ranking."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "SZ_F20",
+      "code_candidate": "F20",
+      "scope": "Adult schizophrenia; acute exacerbation monotherapy trials separated from inadequately controlled outpatient adjunctive setting and cognitive impairment. No inference across all psychotic disorders.",
+      "pathogenesis": "Multifactorial circuit and synaptic dysfunction; dopamine and cholinergic pathways interact. M1/M4-targeted pharmacology is not proof that all schizophrenia is caused by receptor loss.",
+      "molecular_axes": [
+        "M1/M4 signaling",
+        "dopaminergic modulation",
+        "receptor availability",
+        "baseline cognitive impairment",
+        "positive, negative and cognitive symptom dimensions",
+        "background medication"
+      ],
+      "historical_environment": "2008 pilot precedes 2021 combination phase 2 publication; FDA approval 2024. No precise phase 3 start chronology asserted without direct registry fields. ARISE sponsor result 2025 distinguishes treatment context.",
+      "trials": [
+        {
+          "nct_id": "NCT03697252",
+          "asset": "xanomeline-trospium",
+          "source_ids": [
+            "sz_emergent1",
+            "sz_emergent_pool"
+          ]
+        },
+        {
+          "nct_id": "NCT04659161",
+          "asset": "xanomeline-trospium",
+          "source_ids": [
+            "sz_emergent_pool",
+            "sz_cognition",
+            "sz_fda_snapshot"
+          ]
+        },
+        {
+          "nct_id": "NCT04738123",
+          "asset": "xanomeline-trospium",
+          "source_ids": [
+            "sz_emergent_pool",
+            "sz_cognition",
+            "sz_fda_snapshot"
+          ]
+        },
+        {
+          "nct_id": "NCT06309200",
+          "asset": "adjunctive xanomeline-trospium",
+          "source_ids": [
+            "sz_arise"
+          ],
+          "nct_provenance": "ARISE review and program reports, direct registry not recovered"
+        }
+      ],
+      "counterevidence": "Primary ARISE null despite monotherapy evidence; cognitive pooled full sample null; M1 PET study already proposes biomarker-stratified response research. Extension attrition and subgroup limitations preserved.",
+      "source_ids": [
+        "sz_xanomeline_pilot",
+        "sz_emergent1",
+        "sz_emergent_pool",
+        "sz_emergent3",
+        "sz_fda",
+        "sz_fda_snapshot",
+        "sz_arise",
+        "sz_cognition",
+        "sz_extension",
+        "sz_m1_pet"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Cholinergic signaling and dopamine modulation are interacting pathways, not a single established etiology."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "PET receptor deficit and cognitive strata are distinct provisional dimensions; no patient assignments."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct symptom, cognition, imaging and negative adjunctive evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Pilot and phase 2 precedence clear; direct phase 3 start readback remains necessary."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Acute trial, adjunctive null and approval distinguished; no head-to-head ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Cognition outcome overlaps FXS/NT1 at measurement level only; distinct mechanisms."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Specific added predictive value of M1 PET beyond cognitive/clinical measures remains unconfirmed."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "PET authors already propose prediction; exact replication and trial biomarker evidence needed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "FXS_Q99",
+      "code_candidate": "Q99",
+      "scope": "Genetically confirmed fragile X syndrome (full mutation or clinically relevant mosaicism); not all intellectual disability, autism, premutation-associated disease or the entire Q99 parent.",
+      "pathogenesis": "CGG expansion and epigenetic silencing reduce FMRP, affecting translation and synaptic regulation. Downstream mGluR5, PDE4D and BK-channel hypotheses do not automatically restore developmental function.",
+      "molecular_axes": [
+        "FMR1 CGG size and methylation mosaicism",
+        "FMRP and mRNA",
+        "mGluR5 and AMPA receptor trafficking",
+        "PDE4D/cAMP",
+        "EEG alpha and gamma features",
+        "age and sex"
+      ],
+      "historical_environment": "2004 theory and 2007 cell findings precede 2016 mavoglurant negative reports. 2021 PDE4D phase 2 secondary signal precedes adult late-stage actual start 2022-11-01. Shionogi/Tetra 2026 reported primary endpoint failures; exact private decision not inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT01253629",
+          "asset": "mavoglurant",
+          "source_ids": [
+            "fx_mavoglurant"
+          ]
+        },
+        {
+          "nct_id": "NCT01357239",
+          "asset": "mavoglurant",
+          "source_ids": [
+            "fx_mavoglurant"
+          ]
+        },
+        {
+          "nct_id": "NCT02920892",
+          "asset": "AFQ056/mavoglurant FXLEARN",
+          "source_ids": [
+            "fx_fxlearn"
+          ]
+        },
+        {
+          "nct_id": "NCT03569631",
+          "asset": "zatolmilast phase 2",
+          "source_ids": [
+            "fx_pde4d"
+          ]
+        },
+        {
+          "nct_id": "NCT05358886",
+          "asset": "zatolmilast adult EXPERIENCE-301",
+          "sponsor": "Tetra Discovery Partners",
+          "registry_start": "2022-11-01",
+          "registry_enrollment": 171,
+          "source_ids": [
+            "fx_exp_adult_registry",
+            "fx_exp_program",
+            "fx_exp_topline"
+          ]
+        },
+        {
+          "nct_id": "NCT05163808",
+          "asset": "zatolmilast adolescent EXPERIENCE-204",
+          "sponsor": "Tetra Discovery Partners",
+          "source_ids": [
+            "fx_exp_adolescent_registry",
+            "fx_exp_program",
+            "fx_exp_topline"
+          ]
+        },
+        {
+          "nct_id": "NCT05367960",
+          "asset": "zatolmilast extension EXPERIENCE-302",
+          "source_ids": [
+            "fx_exp_program",
+            "fx_exp_extension"
+          ]
+        }
+      ],
+      "counterevidence": "Direct negative adult, adolescent and young-child mGluR5 trials; PDE4D early secondary success not confirmed on reported late-stage primary endpoints. Blood FMR1/FMRP associations and EEG cognitive associations already exist; small acute BK study not long-term benefit.",
+      "source_ids": [
+        "fx_mglur",
+        "fx_ampa",
+        "fx_mavoglurant",
+        "fx_fxlearn",
+        "fx_pde4d",
+        "fx_exp_adult_registry",
+        "fx_exp_adolescent_registry",
+        "fx_exp_program",
+        "fx_exp_topline",
+        "fx_exp_extension",
+        "fx_fmrp_pbmc",
+        "fx_mrna",
+        "fx_alpha",
+        "fx_microstate",
+        "fx_bk"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Established FMR1/FMRP etiology, distinct downstream hypotheses."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Mosaicism, residual expression, sex and developmental stage are distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct molecular severity and EEG studies plus counterevidence from randomized clinical translation."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Published 2021 phase 2 precedes verified adult 2022 phase 3 start; earlier model evidence distinct."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Mavoglurant and FXLEARN primary null; zatolmilast late-stage primary null reported by foundation, direct full results pending."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Cognitive endpoint comparability requires age and scale matching; no transfer of mechanism from SZ/NT1."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible joint molecular-EEG external longitudinal validation needs exact overlap and independent cohort."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Molecular and EEG associations already studied; no generic biomarker novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "NT1_G47",
+      "code_candidate": "G47",
+      "scope": "Narcolepsy type 1 with orexin deficiency and cataplexy context; distinguish type 2 narcolepsy and other hypersomnolence or sleep disorders.",
+      "pathogenesis": "Loss of orexin neurons disrupts state stability and wakefulness. OX2R agonism can compensate for lost signaling; functional response does not establish neuron regeneration or cure of underlying immune pathology.",
+      "molecular_axes": [
+        "hypocretin/orexin deficiency",
+        "OX2R signaling",
+        "HLA-associated susceptibility and neuroimmune hypotheses",
+        "wakefulness and cataplexy",
+        "attention/cognition",
+        "assay-defined CSF markers"
+      ],
+      "historical_environment": "2000 neuropathology and 2023 TAK-994 evidence precede the later phase 3 program. 2025 phase 2 publication follows reported July 2024 First Light start (secondary mirror). 2026 FDA announcement and separate orphan marketing date recorded independently.",
+      "trials": [
+        {
+          "nct_id": "NCT04096560",
+          "asset": "TAK-994",
+          "source_ids": [
+            "nt1_tak994"
+          ]
+        },
+        {
+          "nct_id": "NCT04820842",
+          "asset": "TAK-994 extension",
+          "source_ids": [
+            "nt1_tak994"
+          ]
+        },
+        {
+          "nct_id": "NCT05687903",
+          "asset": "oveporexton phase 2",
+          "funding_report": "Takeda Development Center Americas",
+          "published_randomized": 112,
+          "source_ids": [
+            "nt1_ove_phase2",
+            "nt1_cognition"
+          ]
+        },
+        {
+          "nct_id": "NCT06470828",
+          "asset": "oveporexton First Light",
+          "funding_report": "Takeda Development Center Americas",
+          "published_enrollment": 168,
+          "reported_start_secondary_mirror": "2024-07-02",
+          "source_ids": [
+            "nt1_ove_phase3",
+            "nt1_firstlight_mirror",
+            "nt1_pvt",
+            "nt1_fda"
+          ]
+        },
+        {
+          "nct_id": "NCT06505031",
+          "asset": "oveporexton Radiant Light",
+          "funding_report": "Takeda Development Center Americas",
+          "published_enrollment": 105,
+          "source_ids": [
+            "nt1_ove_phase3",
+            "nt1_pvt",
+            "nt1_fda"
+          ]
+        }
+      ],
+      "counterevidence": "TAK-994 hepatotoxicity despite efficacy; oveporexton cognition and meaningful attention thresholds already analyzed. CSF marker analytical studies not predictive response validation; class heterogeneity and short follow-up remain.",
+      "source_ids": [
+        "nt1_neuron_loss",
+        "nt1_immune",
+        "nt1_tak994",
+        "nt1_ove_phase2",
+        "nt1_ove_phase3",
+        "nt1_fda",
+        "nt1_orphan_date",
+        "nt1_firstlight_mirror",
+        "nt1_cognition",
+        "nt1_pvt",
+        "nt1_csf",
+        "nt1_meta"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Orexin loss and signaling compensation distinguished from neuron regeneration."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "NT1 diagnosis and CSF assay measures, not validated response subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Postmortem, clinical efficacy, secondary cognition and analytical CSF studies."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical precedent identified; direct current registry start readback needed."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Compound-specific safety failure and subsequent efficacy/approval; marketing dates distinct."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Neurocognitive measures can reflect wakefulness differently from FXS or schizophrenia."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct new cognition or CSF prediction question established this pass."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Cognitive and clinically meaningful attention outcomes directly studied."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "FXS_joint_molecular_EEG_external_longitudinal",
+      "code_candidates": [
+        "Q99"
+      ],
+      "scope": "Independent longitudinal clinically characterized FXS cohort with previously collected peripheral molecular and EEG measures and validated adaptive outcomes.",
+      "phenomenon": "Peripheral FMR1/FMRP and EEG parameters separately correlate with severity; alpha-burst study lacked FMRP measurement.",
+      "existing_overlap": "2024 molecular assay cohort, 2026 FMR1 mRNA association, EEG microstate and alpha studies, and small BK-channel trial; joint model literature not exhaustively reviewed.",
+      "question": "Does a locked, reproducible EEG feature set improve external prediction of later adaptive function beyond baseline clinical level, age, sex and peripheral FMR1/FMRP measures?",
+      "design": "First check exact prior joint longitudinal studies and cohort overlap. If unresolved, analyze independent consented existing data with prespecified pre-outcome landmark and assay normalization, retain sex/mosaicism context and patient-level splits. No experimental treatment assignment or CNS inference from blood alone.",
+      "primary_endpoint": "Incremental external calibration and prognostic performance for prespecified adaptive-function outcome.",
+      "falsifier": "Existing direct external validation, no independent paired dataset, or no reproducible increment after clinical/molecular adjustment.",
+      "decision": "conditional_exact_joint_model_review",
+      "evidence_ids": [
+        "fx_fmrp_pbmc",
+        "fx_mrna",
+        "fx_alpha",
+        "fx_microstate",
+        "fx_bk",
+        "fx_fxlearn"
+      ],
+      "next_evidence": "Appraise full molecular and EEG methods, check identical-sized cohort overlap, independent longitudinal availability, and whether joint FMRP-EEG prognostic models already published.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "SZ_m1_PET_cognition_increment",
+      "code_candidates": [
+        "F20"
+      ],
+      "scope": "Existing clinically characterized adult schizophrenia data with baseline receptor PET and cognitive follow-up, if available; distinguish acute and stable contexts.",
+      "phenomenon": "M1 receptor availability differs in a small cross-sectional study; cognitive response is heterogeneous in clinical trials.",
+      "existing_overlap": "M1 PET authors explicitly propose prospective biomarker-stratified response studies; prespecified cognitive subgroup already analyzed.",
+      "question": "Has incremental clinical prognostic or randomized predictive value of baseline M1 PET been independently validated beyond cognitive impairment and medication context?",
+      "design": "Evidence review first. If unresolved and consented archived data accessible, prespecified observational association; randomized comparator and adequate interaction power mandatory before treatment-predictive claim.",
+      "primary_endpoint": "Exact prior validation decision; only if justified, external incremental prediction or separately tested randomized interaction.",
+      "falsifier": "Direct prior validation, inaccessible independent paired data, or lack of added value.",
+      "decision": "hold_for_direct_overlap_and_data_access",
+      "evidence_ids": [
+        "sz_m1_pet",
+        "sz_cognition",
+        "sz_arise"
+      ],
+      "next_evidence": "Find M1 PET longitudinal or trial correlative studies; account for antipsychotic and substance exposure, receptor measurement and disease stage.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Does xanomeline-trospium improve cognition in cognitively impaired schizophrenia?",
+      "reason": "Prespecified subgroup directly investigated, overall sample null.",
+      "evidence_ids": [
+        "sz_cognition"
+      ]
+    },
+    {
+      "question": "Are M1 receptors reduced in schizophrenia and could they be response biomarkers?",
+      "reason": "PET study directly examines availability and proposes predictive research; proposal not original.",
+      "evidence_ids": [
+        "sz_m1_pet"
+      ]
+    },
+    {
+      "question": "Does mGluR5 antagonism improve language in younger fragile X patients?",
+      "reason": "FXLEARN directly tests and finds no significant benefit.",
+      "evidence_ids": [
+        "fx_fxlearn",
+        "fx_mavoglurant"
+      ]
+    },
+    {
+      "question": "Is residual FMR1 expression linked to fragile X clinical severity?",
+      "reason": "Direct molecular and phenotype studies exist.",
+      "evidence_ids": [
+        "fx_fmrp_pbmc",
+        "fx_mrna"
+      ]
+    },
+    {
+      "question": "Are EEG features linked to cognitive impairment in fragile X?",
+      "reason": "Direct alpha and microstate studies; potential cohort overlap.",
+      "evidence_ids": [
+        "fx_alpha",
+        "fx_microstate"
+      ]
+    },
+    {
+      "question": "Does orexin receptor agonism improve attention and cognitive function in NT1?",
+      "reason": "Direct secondary analyses, including meaningful attention thresholds.",
+      "evidence_ids": [
+        "nt1_cognition",
+        "nt1_pvt"
+      ]
+    },
+    {
+      "question": "Can CSF hypocretin fragments be used as diagnostic markers?",
+      "reason": "2026 analytical study directly addresses; clinical response prediction not established.",
+      "evidence_ids": [
+        "nt1_csf"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 37,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 16,
+    "unique_trial_ids": 16,
+    "official_registry_records": 2,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 7,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
