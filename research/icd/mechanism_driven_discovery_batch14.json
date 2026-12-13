@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Breadth-first hematology learning and evidence-bounded research gap screening; not a quota.",
+  "source_appraisal_note": "Published abstract and official registry page/excerpt review only; no full-text-plus-supplement completion. Registry identity and publication denominators distinguished. No individual participant data, validated novelty, or treatment recommendation.",
+  "sources": [
+    {
+      "id": "bcl11a_enhancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24115442/",
+      "date": "2013",
+      "level": "abstract",
+      "finding": "Human HbF-associated variants identify an erythroid-restricted BCL11A enhancer; lineage-specific regulatory dependence supported by genome engineering.",
+      "limitation": "Mechanistic precedent preceding the SCD-121 start, not proof of private corporate decision."
+    },
+    {
+      "id": "scd_hbf_distribution",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24222332/",
+      "date": "2014",
+      "level": "review_abstract",
+      "finding": "HbF concentration and percentage of F-cells do not uniquely determine intracellular HbF distribution or polymer protection.",
+      "limitation": "Concept and modeled protective fraction already published; do not reframe this as novel."
+    },
+    {
+      "id": "scd_hbf_three_cohorts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42282210/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Across three cohorts, mean HbF per F-cell associated more strongly than bulk HbF with multiple severity measures; hydroxyurea-associated changes related to acute event rates.",
+      "limitation": "Mean HbF/F-cell is a surrogate for single-cell distribution; observational associations and hydroxyurea context do not establish post-gene-editing prediction."
+    },
+    {
+      "id": "scd_climb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+      "date": "2024-04-24",
+      "level": "abstract",
+      "finding": "Single-group phase III exa-cel study: 44 infused, 30 evaluable with sufficient follow-up, 29 of 30 had at least 12 consecutive months without severe vaso-occlusive crises; all 30 had no hospitalizations for severe crises for that interval.",
+      "limitation": "No randomized comparison; evaluable denominator differs from infused and registry enrollment; does not establish reversal of organ damage."
+    },
+    {
+      "id": "scd_climb_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03745287",
+      "date": "2026-09-16",
+      "level": "official_registry_page",
+      "finding": "Vertex sponsor, actual start 2018-11-27, completed 2025-07-07, actual enrollment 63.",
+      "limitation": "Registry enrollment 63 versus publication 44 infused and 30 evaluable; distinct populations and cutoff."
+    },
+    {
+      "id": "thal_climb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38657265/",
+      "date": "2024-04-24",
+      "level": "abstract",
+      "finding": "Exa-cel in transfusion-dependent beta-thalassemia: 91% transfusion independence among evaluable participants; mean HbF 11.9 g/dL during independence and broad red-cell distribution (at least 94%). Vertex and CRISPR Therapeutics support.",
+      "limitation": "Single-arm study; transfusion independence not equivalent to reversal of every existing complication."
+    },
+    {
+      "id": "thal_climb_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03655678",
+      "date": "registry snapshot reviewed 2026-12-13",
+      "level": "official_registry_page_excerpt",
+      "finding": "Sponsor Vertex Pharmaceuticals; collaborator CRISPR Therapeutics; CTX001 TDT study.",
+      "limitation": "Exact start, enrollment and current status not established from accessible excerpt; do not infer."
+    },
+    {
+      "id": "thal_iron",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42252696/",
+      "date": "2026-06-07",
+      "level": "abstract",
+      "finding": "CLIMB THAL-111/131: April 2025 cutoff, 55/56 transfusion independent for at least 12 months; 38 discontinued iron removal. Erythroferrone, hepcidin and erythropoiesis biomarkers improved; iron indices including liver iron and cardiac T2* followed.",
+      "limitation": "Secondary/exploratory outcomes, overlapping CLIMB participants; existing direct study of the proposed recovery mechanism. Not independent replication or proof of universal irreversible organ recovery."
+    },
+    {
+      "id": "thal_beti",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41525466/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Long-term beti-cel gene-addition follow-up: transfusion independence in 15/22 phase1/2 and 37/41 phase3; erythropoiesis and iron homeostasis improved.",
+      "limitation": "Nonrandomized cohorts and manufacturing refinements; no head-to-head exa-cel comparison."
+    },
+    {
+      "id": "thal_landscape",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42584024/",
+      "date": "2026-08-12",
+      "level": "review_abstract",
+      "finding": "Review of distinct therapies for ineffective erythropoiesis, iron dysregulation, RBC metabolism and globin defects; notes failures despite preclinical evidence and need for comparative real-world outcomes.",
+      "limitation": "Review not primary efficacy or exact trial-status evidence."
+    },
+    {
+      "id": "scd_landscape",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42400217/",
+      "date": "2026",
+      "level": "systematic_review_abstract",
+      "finding": "Nine gene therapy programs, 148 infused participants across reports; variable delivery and follow-up, with unresolved long-term organ outcomes, safety and access.",
+      "limitation": "Do not pool different endpoints or overlapping reports; review does not establish a new organ-specific biomarker question."
+    },
+    {
+      "id": "pnh_c3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19179465/",
+      "date": "2009",
+      "level": "abstract",
+      "finding": "C3 deposition detected on PNH-phenotype erythrocytes during eculizumab treatment (41 patients); associated with reticulocytes and hematologic response. Three labeled-RBC studies supported reduced red-cell survival with splenic/hepatic uptake.",
+      "limitation": "Early mechanistic human precedent; association and three survival studies not a randomized proximal inhibition trial."
+    },
+    {
+      "id": "pnh_c3_preclinical",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24497537/",
+      "date": "2014",
+      "level": "abstract",
+      "finding": "C3-targeting peptide compounds prevented both lysis and C3 deposition in an in-vitro PNH RBC system; pharmacokinetic work in nonhuman primates.",
+      "limitation": "Supports proximal blockade rationale, not clinical outcome or direct proprietary compound equivalence."
+    },
+    {
+      "id": "pnh_pegasus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33730455/",
+      "date": "2021-03-18",
+      "level": "abstract",
+      "finding": "PEGASUS randomized 80 previously eculizumab-treated anemic patients after run-in; week16 adjusted hemoglobin difference 3.84 g/dL favoring pegcetacoplan; LDH noninferiority not demonstrated.",
+      "limitation": "Open-label, selected population and run-in. Do not generalize to all PNH or equate Hb with thrombosis prevention."
+    },
+    {
+      "id": "pnh_pegasus48",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36055332/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "Same 80 randomized participants, open-label switch/extension; improved Hb maintained, 13 discontinued during entire study; Apellis-funded.",
+      "limitation": "Same core cohort, no continued randomized comparison through week48."
+    },
+    {
+      "id": "pnh_alpha",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38030318/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "ALPHA randomized add-on Factor D inhibitor versus placebo plus C5 inhibitor. Prespecified interim efficacy n63; week12 adjusted Hb difference 2.44 g/dL (95% CI 1.69-3.20).",
+      "limitation": "Interim analysis of selected EVH patients, not overall registry enrollment or comparison with proximal monotherapies."
+    },
+    {
+      "id": "pnh_alpha_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04469465",
+      "date": "2025-05-04",
+      "level": "official_registry_page",
+      "finding": "Alexion sponsor; actual start 2020-12-16, completion 2024-01-16, enrollment 86. EVH criteria Hb <=9.5 g/dL and ARC >=120e9/L. Severe marrow failure requiring specific therapy excluded; C3d deposition prespecified secondary outcome.",
+      "limitation": "Interim 63 versus full enrollment 86; trial is not a general marrow-failure cohort."
+    },
+    {
+      "id": "pnh_alpha_extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39700502/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Full ALPHA cohort 86 randomized; 82 entered second treatment period and 80 entered long-term extension.",
+      "limitation": "Overlapping cohort and open-label extension; not independent replication."
+    },
+    {
+      "id": "pnh_apply",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38477987/",
+      "date": "2024-03-14",
+      "level": "abstract",
+      "finding": "Primary report of iptacopan monotherapy in APPLY-PNH and APPOINT-PNH.",
+      "limitation": "Use separate randomized switch and treatment-naive single-arm populations; no cross-trial ranking."
+    },
+    {
+      "id": "pnh_apply_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04558918",
+      "date": "2024-10-09",
+      "level": "official_registry_page_excerpt",
+      "finding": "Novartis sponsor; completed phase III randomized active-comparator study in residual anemia during stable anti-C5 treatment.",
+      "limitation": "Exact registry start and enrollment not established from excerpt; trial publication dates and enrollment retained separately."
+    },
+    {
+      "id": "pnh_apply48",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40447351/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "APPLY randomized 62 versus 35; APPOINT enrolled 40 treatment-naive patients. Both excluded laboratory marrow failure; all extension participants received iptacopan. Week48 results included post-transfusion data.",
+      "limitation": "Same core trials, different 24- and 48-week endpoint rules; selected patients do not establish effects in marrow-failure overlap."
+    },
+    {
+      "id": "pnh_appulse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42255947/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Single-arm switch cohort with Hb >=10 g/dL during anti-C5; Hb increased 2.0 g/dL and mean C3d-positive PNH RBC fraction fell from 11.0% to 0.2% at day168.",
+      "limitation": "No randomized comparator; direct C3d-response evidence already exists."
+    },
+    {
+      "id": "pnh_c3d",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43061462/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Exploratory C3d flow cytometry study: EVH discrimination AUC .69 (95% CI .42-.91); distinct exploratory AA/MDS overlap thresholds.",
+      "limitation": "Single-center, wide interval and limited overlap cases; proposed cutoffs are not validated universal classifiers."
+    },
+    {
+      "id": "pnh_consensus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42675626/",
+      "date": "2026",
+      "level": "consensus_abstract",
+      "finding": "Consensus supports clone flow cytometry, hemolysis markers, marrow assessment and reevaluation for cytopenias.",
+      "limitation": "Consensus, not a trial or proof of predictive marker validity."
+    },
+    {
+      "id": "pnh_phenotype",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42381976/",
+      "date": "2026",
+      "level": "review_abstract",
+      "finding": "Mechanism-oriented framework separates incomplete IVH suppression, EVH, marrow failure and overlap; notes asymmetric thrombosis evidence for proximal versus terminal inhibition.",
+      "limitation": "Existing conceptual differentiation; a generic EVH versus marrow-failure study is not sufficient novelty."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "SCD_D57",
+      "code_candidate": "D57",
+      "scope": "Severe sickle cell disease in the CLIMB SCD-121 context; do not generalize to every genotype or sickle trait.",
+      "pathogenesis": "HBB-related HbS polymerization drives erythrocyte sickling, hemolysis and vaso-occlusion; cumulative vascular and organ injury has different timescale.",
+      "molecular_axes": [
+        "HbS polymerization",
+        "BCL11A erythroid enhancer and HbF reactivation",
+        "F-cell fraction versus HbF per cell",
+        "baseline hemolysis and established organ injury"
+      ],
+      "historical_environment": "2013 enhancer paper precedes documented 2018 SCD-121 start; 2014 HbF distribution review supplies separate mechanistic precedent.",
+      "trials": [
+        {
+          "nct_id": "NCT03745287",
+          "asset": "exa-cel",
+          "target": "erythroid-specific BCL11A enhancer",
+          "sponsor": "Vertex Pharmaceuticals Incorporated",
+          "registry_start": "2018-11-27",
+          "registry_enrollment": 63,
+          "published_infused": 44,
+          "published_evaluable": 30,
+          "source_ids": [
+            "scd_climb",
+            "scd_climb_registry"
+          ]
+        }
+      ],
+      "counterevidence": "HbF/F-cell distribution and severity relation directly studied across three cohorts; post-editing specific organ prediction not established by these reviewed excerpts.",
+      "source_ids": [
+        "bcl11a_enhancer",
+        "scd_hbf_distribution",
+        "scd_hbf_three_cohorts",
+        "scd_climb",
+        "scd_climb_registry",
+        "scd_landscape"
+      ],
+      "icd_scope_mapping_validated": false,
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "HbS polymerization and HbF-related protection distinguished from downstream vascular injury."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genotype and red-cell HbF measures are distinct; no invented classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct HbF distribution and multicohort severity work identified."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2013 regulatory mechanism precedes 2018 documented trial initiation; private decision not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Single-group severe crisis endpoint and alternative gene approaches; organ recovery not established."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Same HbF intervention has different proximal mechanism in TDT."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Post-editing organ-specific incremental prediction not established by reviewed sources; exact overlap search needed."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Strong existing HbF/F-cell overlap; do not claim novel marker."
+        }
+      },
+      "disposition": "level2_conditional",
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "TDT_D56",
+      "code_candidate": "D56",
+      "scope": "Transfusion-dependent beta-thalassemia; not alpha-thalassemia or all non-transfusion-dependent disease.",
+      "pathogenesis": "Deficient beta-globin production creates chain imbalance, ineffective erythropoiesis and iron dysregulation; HbF compensates without repairing the underlying HBB variant.",
+      "molecular_axes": [
+        "HBB variant severity and beta-globin production",
+        "HbF reactivation",
+        "erythroferrone/hepcidin axis",
+        "pre-existing iron and organ burden"
+      ],
+      "historical_environment": "2013 erythroid enhancer precedent and shared beta-hemoglobinopathy rationale; accessible registry identifies Vertex and CRISPR collaboration, exact TDT start pending.",
+      "trials": [
+        {
+          "nct_id": "NCT03655678",
+          "asset": "exa-cel",
+          "target": "BCL11A enhancer",
+          "sponsor": "Vertex Pharmaceuticals Incorporated",
+          "collaborator": "CRISPR Therapeutics",
+          "source_ids": [
+            "thal_climb",
+            "thal_climb_registry",
+            "thal_iron"
+          ]
+        },
+        {
+          "nct_id": "NCT02633943",
+          "asset": "beti-cel",
+          "target": "beta-globin gene addition follow-up",
+          "source_ids": [
+            "thal_beti"
+          ]
+        }
+      ],
+      "counterevidence": "2026 CLIMB secondary/exploratory analysis already studies effective erythropoiesis and iron recovery; beti-cel follow-up also addresses this. No direct comparison or new generic question.",
+      "source_ids": [
+        "bcl11a_enhancer",
+        "thal_climb",
+        "thal_climb_registry",
+        "thal_iron",
+        "thal_beti",
+        "thal_landscape"
+      ],
+      "icd_scope_mapping_validated": false,
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Globin imbalance, ineffective erythropoiesis and iron regulation separated."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "TDT vs NTDT, genotype and baseline organ burden; no response classifier assigned."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct exa-cel iron and erythropoiesis recovery study found."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Exact trial start and prior candidate-specific evidence chronology require direct registry confirmation."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Transfusion independence and exploratory iron endpoints distinct; gene addition is comparator context only."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Shared HbF reactivation corrects different proximal pathologies in SCD/TDT."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic erythropoiesis recovery question already studied; no sufficiently specific new question demonstrated."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Direct overlap confirmed; advance breadth without forced question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PNH_D59",
+      "code_candidate": "D59",
+      "scope": "Acquired PIGA-related PNH, separating classic hemolytic PNH and AA/MDS-associated marrow-failure overlap; D59 parent is not equivalent to PNH.",
+      "pathogenesis": "GPI anchor deficiency impairs CD55/CD59 protection, causing complement-mediated RBC injury; C5 blockade suppresses terminal lysis but C3 opsonization can remain. Bone marrow production and residual intravascular hemolysis also influence anemia.",
+      "molecular_axes": [
+        "PIGA/GPI deficiency",
+        "CD55/CD59",
+        "C3 opsonization",
+        "C5 terminal pathway",
+        "Factor B and Factor D alternative pathway",
+        "marrow production and clone composition"
+      ],
+      "historical_environment": "2009 human C3-opsonization evidence and 2014 C3 peptide work precede later proximal-inhibitor trials. ALPHA actual start 2020-12-16, distinct intervention from monotherapy.",
+      "trials": [
+        {
+          "nct_id": "NCT03500549",
+          "asset": "pegcetacoplan",
+          "target": "C3",
+          "funding_report": "Apellis Pharmaceuticals",
+          "source_ids": [
+            "pnh_pegasus",
+            "pnh_pegasus48"
+          ]
+        },
+        {
+          "nct_id": "NCT04469465",
+          "asset": "danicopan",
+          "target": "Factor D add-on to C5 inhibitor",
+          "sponsor": "Alexion Pharmaceuticals, Inc.",
+          "registry_start": "2020-12-16",
+          "registry_enrollment": 86,
+          "interim_efficacy_n": 63,
+          "source_ids": [
+            "pnh_alpha",
+            "pnh_alpha_registry",
+            "pnh_alpha_extension"
+          ]
+        },
+        {
+          "nct_id": "NCT04558918",
+          "asset": "iptacopan",
+          "target": "Factor B",
+          "sponsor": "Novartis Pharmaceuticals",
+          "source_ids": [
+            "pnh_apply",
+            "pnh_apply_registry",
+            "pnh_apply48"
+          ]
+        },
+        {
+          "nct_id": "NCT04820530",
+          "asset": "iptacopan",
+          "target": "Factor B in inhibitor-naive PNH",
+          "funding_report": "Novartis",
+          "source_ids": [
+            "pnh_apply",
+            "pnh_apply48"
+          ]
+        }
+      ],
+      "counterevidence": "2026 phenotype review and consensus already separate IVH, EVH and BMF; direct C3d flow biomarker study and APPULSE pharmacodynamic result constrain novelty.",
+      "source_ids": [
+        "pnh_c3",
+        "pnh_c3_preclinical",
+        "pnh_pegasus",
+        "pnh_pegasus48",
+        "pnh_alpha",
+        "pnh_alpha_registry",
+        "pnh_alpha_extension",
+        "pnh_apply",
+        "pnh_apply_registry",
+        "pnh_apply48",
+        "pnh_appulse",
+        "pnh_c3d",
+        "pnh_consensus",
+        "pnh_phenotype"
+      ],
+      "icd_scope_mapping_validated": false,
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Separate terminal lysis, upstream opsonization and production failure."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Classical hemolysis, AA/MDS overlap and clone/hemolysis measures distinct."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Historical C3 and contemporary C3d evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Dated residual EVH mechanism precedes later trial initiation; private corporate rationale not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "C3, Factor B monotherapy and Factor D add-on trials have differing eligibility/endpoints."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Complement intervention requires disease-specific antigen/cell context; contrast antibody-associated CNS injury without transferring therapy."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "External longitudinal validation of a locked multivariable predictor in marrow-failure overlap is not demonstrated by reviewed excerpts."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct C3d and phenotyping studies require exact overlap and accessible cohort assessment."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "SCD_post_editing_organ_increment",
+      "code_candidates": [
+        "D57"
+      ],
+      "scope": "Post-editing severe SCD survivors in an independent longitudinal cohort; organ endpoints analyzed separately.",
+      "phenomenon": "Severe crisis reduction and established renal/cardiopulmonary injury are not identical outcomes.",
+      "existing_overlap": "HbF/F-cell concept is longstanding; 2026 three-cohort severity analysis and gene therapy review already address distribution and organ follow-up.",
+      "question": "After stable engraftment, does a calibrated cell-level HbF distribution and deformability measure improve prediction of prespecified renal trajectory beyond baseline organ injury, hemolysis, genotype, and bulk HbF?",
+      "design": "Prospective observational landmark after stable engraftment, locked assay and outcome definition, account for conditioning exposure and pre-existing renal injury; independent donor-level validation. No experimental treatment recommendation.",
+      "primary_endpoint": "Incremental out-of-sample prediction of predefined kidney-function trajectory beyond clinical model.",
+      "falsifier": "No incremental calibration/discrimination, poor assay reproducibility, or effect explained by baseline injury and treatment timing.",
+      "decision": "conditional_exact_post_editing_overlap_review",
+      "evidence_ids": [
+        "scd_hbf_distribution",
+        "scd_hbf_three_cohorts",
+        "scd_climb",
+        "scd_landscape"
+      ],
+      "next_evidence": "Search exact post-gene-therapy cell-level HbF, rheology and kidney outcome literature; verify longitudinal samples, outcomes and adequate event counts.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PNH_residual_anemia_overlap_validation",
+      "code_candidates": [
+        "D59"
+      ],
+      "scope": "PNH with documented terminal suppression or proximal inhibitor exposure; separately model AA/MDS-associated marrow failure.",
+      "phenomenon": "Anemia is heterogeneous, particularly where marrow failure overlaps complement-mediated hemolysis.",
+      "existing_overlap": "Existing 2026 phenotype framework, C3d exploratory study including AA/MDS, APPULSE C3d changes and ALPHA secondary marker endpoints.",
+      "question": "Is a prospectively locked C3d/clone/production panel incrementally informative for residual anemia trajectories in externally collected marrow-failure-overlap PNH, after documenting complement suppression and recent transfusions?",
+      "design": "External prospective observational cohort, compare with existing standard hemolysis and marrow indicators; prespecified thresholds and timing; treatment changes and transfusion accounted for; no clinical allocation or causal treatment claim.",
+      "primary_endpoint": "External incremental prediction of residual Hb trajectory with calibrated uncertainty.",
+      "falsifier": "No incremental value over existing monitoring, lack of reproducibility, or insufficient overlap-specific population.",
+      "decision": "hold_for_direct_overlap_and_external_cohort",
+      "evidence_ids": [
+        "pnh_c3d",
+        "pnh_consensus",
+        "pnh_phenotype",
+        "pnh_appulse",
+        "pnh_alpha_registry",
+        "pnh_apply48"
+      ],
+      "next_evidence": "Locate and appraise exact longitudinal multivariable validation; do not progress if already addressed or infeasible.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Does HbF/F-cell distribution explain sickle severity?",
+      "reason": "Historical theory and 2026 multicohort study directly address it.",
+      "evidence_ids": [
+        "scd_hbf_distribution",
+        "scd_hbf_three_cohorts"
+      ]
+    },
+    {
+      "question": "Does exa-cel restore erythropoiesis and iron homeostasis in TDT?",
+      "reason": "2026 CLIMB THAL-111/131 analysis directly studies this outcome.",
+      "evidence_ids": [
+        "thal_iron"
+      ]
+    },
+    {
+      "question": "Can residual PNH anemia be separated into EVH and marrow failure or assessed by C3d?",
+      "reason": "Existing phenotype framework, consensus and direct C3d study; only a narrower independent validation remains potentially relevant.",
+      "evidence_ids": [
+        "pnh_phenotype",
+        "pnh_consensus",
+        "pnh_c3d"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 25,
+    "publication_records": 21,
+    "official_registry_page_records": 4,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 7,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 3,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
