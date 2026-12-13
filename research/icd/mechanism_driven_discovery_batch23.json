@@ -1,0 +1,770 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Compare B-cell-related autoimmune disease mechanisms and endpoint-specific clinical results, reject already answered or directly overlapping questions and retain specific evidence gaps without fixed question quota.",
+  "source_appraisal_note": "Abstracts, selected HTML methods/results, indexed bibliographic records, data portals, official repository metadata, registry snapshot and secondary mirror, sponsor reports and conference excerpt. Some direct follow-up opens blocked. No complete full-text/supplement appraisal, new independent data analysis or clinical treatment advice. Source records may reuse trial cohorts and are not independent studies. M06 provisional mapping; no patient assignment. Source discrepancies preserved.",
+  "sources": [
+    {
+      "id": "pem_early",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17687130/",
+      "date": "2007-08-09",
+      "level": "abstract_and_selected_sections",
+      "finding": "Prospective open study of 21 refractory or steroid-dependent/contraindicated patients: 18 achieved complete remission at three months; nine later relapsed.",
+      "limitation": "Selected small uncontrolled cohort; infection risk and concomitant treatments limit inference. Precedes Ritux 3 enrollment."
+    },
+    {
+      "id": "pem_ritux3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28342637/",
+      "date": "2017-03-22 online",
+      "level": "abstract",
+      "finding": "Ritux 3: 90 randomized May 2010–December 2012; month-24 complete remission off therapy 41/46 vs 15/44, difference 55 percentage points. French Ministry of Health, French Society of Dermatology and Roche funded.",
+      "limitation": "Open-label regimen comparison, steroid exposure differed. Endpoint not equivalent to PEMPHIX sustained remission or ADDRESS minimal-steroid remission."
+    },
+    {
+      "id": "pem_pemphix",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34097368/",
+      "date": "2021",
+      "level": "abstract_and_selected_results",
+      "finding": "PEMPHIX NCT02383589: 135 randomized, 125 mITT; sustained remission at week 52 in 25/62 versus 6/63; more serious adverse events under rituximab. Roche-funded.",
+      "limitation": "Rescue and mITT rules; different disease, regimen and endpoint context from other trials. No cross-trial ranking."
+    },
+    {
+      "id": "pem_address",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723554/",
+      "date": "2026",
+      "level": "abstract_and_selected_results",
+      "finding": "ADDRESS NCT04598451, EudraCT 2020-002915-23: PV primary CRmin at week30 44/124 vs 20/66, OR 1.19 (CI .60–2.41), P=.60; key secondary endpoints not met.",
+      "limitation": "FcRn inhibition with prednisone, not a comparison against rituximab. Background steroid response hypothesis is explanatory post hoc, not proven causal."
+    },
+    {
+      "id": "pem_address_topline",
+      "url": "https://argenx.com/news/2023/argenx-reports-topline-results-address-study-efgartigimod-sc-pemphigus",
+      "date": "2023-12-20",
+      "level": "sponsor_announcement",
+      "finding": "argenx reported negative primary and secondary outcomes despite pharmacodynamic IgG/anti-DSG reductions and deprioritized this indication.",
+      "limitation": "Same ADDRESS participants as 2026 publication; sponsor interpretation distinct from primary clinical result."
+    },
+    {
+      "id": "pem_risk",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7081151/",
+      "date": "2020-03-18",
+      "level": "abstract_and_selected_summary",
+      "finding": "Post hoc Ritux 3 analysis of 47 first-line recipients identified severe baseline PDAI and persistent anti-DSG at month 3 as short-term relapse markers.",
+      "limitation": "Same Ritux 3 trial, exploratory thresholds; not new independent prediction."
+    },
+    {
+      "id": "pem_long",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38265821/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "83/90 Ritux 3 patients evaluated after median 87.3 months; reported seven-year steroid-free DFS 72.1% vs 35.3%; long-term anti-DSG relapse thresholds assessed.",
+      "limitation": "Follow-up of same randomized cohort; treatment changes and attrition. Not independent replication."
+    },
+    {
+      "id": "pem_preempt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39908046/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "87-person multicenter cohort used previously proposed risk markers; 72/87 in steroid-free complete remission at month12; risk-based additional treatment evaluated.",
+      "limitation": "Nonrandomized, historical comparison limitations, errata noted; not definitive proof of marker-guided treatment utility."
+    },
+    {
+      "id": "pem_serial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40826847/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Prospective 44-person cohort: 24 relapses by two years; serial anti-DSG and B-cell measures associated with timing; incomplete early depletion and/or rising anti-DSG3 evaluated as predictors.",
+      "limitation": "Small heterogeneous PV/PF, treatment-naive/relapse population; prediction timing and independent calibration require confirmation."
+    },
+    {
+      "id": "pem_transition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41553945/",
+      "date": "2026-01-19 online",
+      "level": "abstract_and_selected_results",
+      "finding": "Retrospective n109: 61 relapsed, 16 of those changed phenotype; all initially mucocutaneous PV; residual DSG3 positivity examined.",
+      "limitation": "Selection and retrospective confounding; authors' undertreatment hypothesis not demonstrated causal mechanism."
+    },
+    {
+      "id": "pem_late",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43072509/",
+      "date": "2026-11-23 online",
+      "level": "bibliographic_record",
+      "finding": "Recent late-relapse longitudinal desmoglein-monitoring cohort identified by title and bibliographic record.",
+      "limitation": "Outcome details inaccessible; no effect estimate or new novelty claim; full appraisal required."
+    },
+    {
+      "id": "pem_review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11624153/",
+      "date": "2024-10-26",
+      "level": "review_abstract",
+      "finding": "Review describes persistent autoreactive B-cell populations, CD20-negative cells and anti-DSG/PDAI-related relapse risk.",
+      "limitation": "Review not independent primary evidence; mechanisms not proven universal."
+    },
+    {
+      "id": "ra_reflex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16947627/",
+      "date": "2006-09",
+      "level": "abstract_and_selected_results",
+      "finding": "REFLEX: 520 assigned, ACR20 at week24 51% vs 18% under rituximab plus methotrexate vs control in anti-TNF inadequate responders.",
+      "limitation": "Selected treatment-experienced RA; no direct registry identifier or current regulatory label verified here."
+    },
+    {
+      "id": "ra_r4ra",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33485455/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "164 randomized: histology B-cell-poor primary CDAI50 comparison 17/38 vs 23/41, P=.31. RNA-seq-defined poor subgroup 12/33 vs 20/32, P=.035. NIHR funded.",
+      "limitation": "Histological primary comparison negative; RNA-based result requires validation, not proof of utility or generalization to biologic-naive RA."
+    },
+    {
+      "id": "ra_strap",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38251532/",
+      "date": "2023 issue; 2024 PubMed record",
+      "level": "abstract",
+      "finding": "STRAP and STRAP-EU: 226 randomized, 223 ITT; B-cell-poor ACR20 46/77 pooled alternatives vs 26/44 rituximab, OR 1.02, P=.97. UK MRC and Versus Arthritis funded.",
+      "limitation": "Biologic-naive context distinct from R4RA; dichotomous classifier did not predict primary comparative response."
+    },
+    {
+      "id": "ra_strap_model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40603860/",
+      "date": "2025-07-02",
+      "level": "abstract_and_selected_methods",
+      "finding": "STRAP baseline RNA-seq n208; independent R4RA n133 post-QC used to test two response models: AUC .713 tocilizumab, .786 rituximab. Etanercept model not externally tested in R4RA. Clinical and molecular variables used; conversion to nCounter retested on STRAP specimens.",
+      "limitation": "R4RA is independent of STRAP training cohort but reused in prior papers. External data batch corrected against STRAP; endpoint harmonization, calibration and prospective treatment-policy utility separate. nCounter test not independent."
+    },
+    {
+      "id": "ra_strap_bioproject",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB72051",
+      "date": "registered 2025-06-06",
+      "level": "repository_metadata",
+      "finding": "210 baseline patient samples and SRA experiments; 1.22 TB reported. Paper names ArrayExpress E-MTAB-13733 and links model scripts.",
+      "limitation": "Repository count 210 differs from analyzed 208; patient/outcome mapping must be verified before use. Not independent of STRAP model training."
+    },
+    {
+      "id": "ra_r4ra_portal",
+      "url": "https://r4ra.hpc.qmul.ac.uk/",
+      "date": "reviewed 2026-12-13",
+      "level": "data_portal",
+      "finding": "Interactive portal documents baseline and 16-week synovial biopsies and clinical measures at baseline, 16 and 24 weeks.",
+      "limitation": "Exploration portal does not guarantee unrestricted individual-level download, independent third cohort, or verified outcome linkage."
+    },
+    {
+      "id": "ra_spatial",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1883263/full",
+      "date": "2026-10-16",
+      "level": "selected_article_sections",
+      "finding": "AbbVie-sponsored spatial multiomics study describes RA synovial niches and fibroblast patterns; reports Visium GSE347797 and Xenium GSE347958.",
+      "limitation": "Commercial FFPE tissue blocks and tissue-state study; no verified longitudinal treatment outcome. Accessions publication-reported; no repository readback."
+    },
+    {
+      "id": "sj_tears",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24727841/",
+      "date": "2014",
+      "level": "abstract",
+      "finding": "TEARS n120, week24 improvement in two of four symptom VAS measures: between-group difference 1.0 percentage point (CI -16.7 to 18.7), primary null.",
+      "limitation": "Recent-onset/active cohort and symptom endpoint; early secondary signals not confirmatory."
+    },
+    {
+      "id": "sj_tractiss",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28296257/",
+      "date": "2017",
+      "level": "abstract",
+      "finding": "TRACTISS n133 randomized; imputed primary oral dryness/fatigue response 39.8% rituximab vs 36.8% placebo, adjusted OR 1.13 (CI .50–2.55); unstimulated saliva secondary result differed.",
+      "limitation": "Primary null; symptom outcome and baseline damage distinct from systemic activity."
+    },
+    {
+      "id": "sj_tractiss_protocol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24438039/",
+      "date": "2014",
+      "level": "abstract",
+      "finding": "Protocol ISRCTN65360827 explicitly specified symptom endpoint and tissue/serologic biomarker work.",
+      "limitation": "Protocol not results or exact official first enrollment readback."
+    },
+    {
+      "id": "sj_tractiss_us",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29275334/",
+      "date": "2017 online",
+      "level": "abstract",
+      "finding": "Ultrasound substudy n52; baseline-adjusted gland score difference -1.2 at weeks16 and48.",
+      "limitation": "Same TRACTISS cohort, selected substudy; imaging does not establish symptomatic benefit."
+    },
+    {
+      "id": "sj_tractiss_tissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38073013/",
+      "date": "2024-05 issue",
+      "level": "bibliographic_record_and_data_portal",
+      "finding": "Primary trial secondary study of serum/tissue biomarkers linked to CRESS and STAR outcomes identified; corresponding data portal available.",
+      "limitation": "Full abstract blocked on follow-up; no unsupported quantitative results; reused TRACTISS patients."
+    },
+    {
+      "id": "sj_tractiss_bioproject",
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB90457",
+      "date": "registered 2025-07-04",
+      "level": "repository_metadata",
+      "finding": "50 salivary-gland RNA-seq experiments/BioSamples, pre/post and randomized treatment context; 0.24 TB listed.",
+      "limitation": "50 experiments are not necessarily 50 unique patients; same TRACTISS cohort, donor/visit/clinical mapping unverified."
+    },
+    {
+      "id": "sj_tractiss_portal",
+      "url": "https://tractiss.hpc.qmul.ac.uk/",
+      "date": "reviewed 2026-12-13",
+      "level": "data_portal",
+      "finding": "Interactive curated gland transcriptome explorer linked to 2024 CRESS/STAR study.",
+      "limitation": "Plot download requires credentials; no unrestricted participant-level endpoint table confirmed."
+    },
+    {
+      "id": "sj_iana_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34861168/",
+      "date": "2021-11-30 online; 2022 issue",
+      "level": "abstract",
+      "finding": "190 randomized phase 2b NCT02962895; dose-response model primary objective met (four of five models significant); 300 mg pairwise contrast -1.92 ESSDAI points, CI crosses zero, P=.092. Novartis-funded; erratum listed.",
+      "limitation": "Model-based primary objective and pairwise comparison distinct; not proof of clinically meaningful symptom effect."
+    },
+    {
+      "id": "sj_iana_52",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39557617/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "52-week report from same 190-person phase 2b; 90 entered second treatment period; changed assignments during follow-up.",
+      "limitation": "Same core cohort and selective extension, not independent validation."
+    },
+    {
+      "id": "sj_neptunus",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2601088",
+      "date": "2026-10-21",
+      "level": "abstract",
+      "finding": "NEPTUNUS-1 n275, NEPTUNUS-2 n504: monthly ianalumab between-group week48 ESSDAI changes -1.3 (P=.0496), -1.0 (P=.04); key response and patient-reported symptom endpoints not significantly different. Novartis funded.",
+      "limitation": "Modest mean changes; do not equate statistically significant primary endpoint with symptom benefit, clinical meaningfulness or regulatory approval."
+    },
+    {
+      "id": "sj_neptunus2_registry",
+      "url": "https://www.clinicaltrials.gov/study/NCT05349214?cond=Sjogren%27s&rank=3&term=Neptunus",
+      "date": "registry update 2026-06-17",
+      "level": "official_registry_page",
+      "finding": "Novartis sponsor, actual start 2022-08-04, primary completion 2025-05-13, active not recruiting, actual enrollment 506.",
+      "limitation": "Registry 506 versus publication randomized 504; snapshot, no inference about discrepancy cause."
+    },
+    {
+      "id": "sj_neptunus1_mirror",
+      "url": "https://ichgcp.net/clinical-trials-registry/NCT05350072",
+      "date": "mirror update 2026-07-07",
+      "level": "secondary_registry_mirror",
+      "finding": "Mirror reports actual start 2022-07-28 and completion 2026-06-02, Novartis sponsor.",
+      "limitation": "Not direct official record; direct confirmation pending. Study completion not approval."
+    },
+    {
+      "id": "sj_extension",
+      "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-two-year-data-acr-show-further-improvements-sjogrens-disease-activity",
+      "date": "2026-11-10",
+      "level": "sponsor_conference_report",
+      "finding": "Novartis reports further ESSDAI improvement through week108 among continuers and salivary flow findings in selected baseline subgroup.",
+      "limitation": "Extension population and sponsor report; not independent randomized two-year comparison or new safety certainty."
+    },
+    {
+      "id": "sj_mechanistic",
+      "url": "https://acrabstracts.org/abstract/evidence-of-the-dual-mechanism-of-action-of-ianalumab-in-the-circulation-and-salivary-gland-tissue-of-patients-with-sjogrens-disease-results-from-a-phase-2-mechanistic-study/",
+      "date": "2026-11-09",
+      "level": "conference_abstract_excerpt",
+      "finding": "NCT05124925 open-label phase 2 mechanistic study explicitly measures blood single-cell RNA-seq, mass cytometry and salivary-gland histology/imaging under ianalumab.",
+      "limitation": "Follow-up open inaccessible; design only, no numerical outcome claim. Selected nonrandomized cohort and tissue enrichment."
+    },
+    {
+      "id": "sj_endotypes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41448992/",
+      "date": "2025-12-24 online; 2026-05 issue",
+      "level": "abstract",
+      "finding": "Retrospective transcriptomic stratification across three trials (listed n18,56,117), four endotype clusters and STAR responses; different ESSDAI despite comparable ESSPRI. Pooled cluster 1 response 61.5% vs 32.6%, P=.016.",
+      "limitation": "Abstract internally reports 170 patients but cluster counts total 191, matching listed trial counts. Do not resolve denominator by assumption; full-text/author clarification needed. Post hoc heterogeneous interventions; not validated ianalumab predictor."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "PEMPHIGUS_L10",
+      "code_candidate": "L10",
+      "scope": "Pemphigus vulgaris (mucosal/mucocutaneous) and foliaceus separated; not all bullous dermatoses or all L10.",
+      "pathogenesis": "Pathogenic desmoglein autoantibodies impair keratinocyte adhesion. B-cell depletion, reduction in circulating IgG, lesion healing and durable off-therapy remission are distinct.",
+      "molecular_axes": [
+        "DSG1",
+        "DSG3",
+        "CD20-positive B cells",
+        "autoreactive persistence",
+        "FcRn-mediated IgG recycling",
+        "clinical phenotype and PDAI"
+      ],
+      "historical_environment": "2007 uncontrolled severe-disease clinical report preceded Ritux 3 enrollment May 2010. Ritux 3 results 2017 and PEMPHIX 2021 document comparative clinical outcomes. ADDRESS failed in 2023 sponsor announcement and 2026 primary publication; deprioritization distinct from trial completion. No private development rationale inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT00784589",
+          "asset": "rituximab plus short-term prednisone",
+          "funding_report": "French Ministry of Health, French Society of Dermatology, Roche",
+          "published_randomized": 90,
+          "source_ids": [
+            "pem_ritux3",
+            "pem_risk",
+            "pem_long"
+          ]
+        },
+        {
+          "nct_id": "NCT02383589",
+          "asset": "rituximab vs mycophenolate mofetil",
+          "funding_report": "F. Hoffmann-La Roche",
+          "published_randomized": 135,
+          "published_mitt": 125,
+          "source_ids": [
+            "pem_pemphix"
+          ]
+        },
+        {
+          "nct_id": "NCT04598451",
+          "registry_id": "2020-002915-23",
+          "registry_system": "EudraCT publication-reported",
+          "asset": "efgartigimod with prednisone",
+          "developer_report": "argenx",
+          "source_ids": [
+            "pem_address",
+            "pem_address_topline"
+          ]
+        }
+      ],
+      "counterevidence": "Prospective serial anti-DSG/B-cell study, risk-adapted cohort, long-term trial follow-up and phenotype-transition cohort all constrain generic relapse biomarker questions. ADDRESS target engagement did not establish clinical superiority.",
+      "source_ids": [
+        "pem_early",
+        "pem_ritux3",
+        "pem_pemphix",
+        "pem_address",
+        "pem_address_topline",
+        "pem_risk",
+        "pem_long",
+        "pem_preempt",
+        "pem_serial",
+        "pem_transition",
+        "pem_late",
+        "pem_review"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Autoantibody-related adhesion loss and relapse mechanisms distinguished."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "PV/PF and DSG profiles separate; no new response subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct prognostic studies and longitudinal follow-up reviewed; 2026 late-relapse report bibliographic only."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2007 precedent before 2010 enrollment; funding and company roles separate."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Positive rituximab comparisons and FcRn primary null; endpoints and safety distinct."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Shared B-cell targeting with RA/SjD does not imply equivalent pathogenic tissue or treatment response."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No distinct new question justified before late-relapse and existing functional biomarker literature appraisal."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic anti-DSG, B-cell and phenotype transition proposals overlap prior research."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "RA_M06_CONTEXT",
+      "code_candidate": "M06",
+      "scope": "Rheumatoid arthritis, biologic-naive STRAP and anti-TNF inadequate responder R4RA separated. M06 is a provisional indexing context only; M05/M06 serostatus coding not inferred or counted as two categories.",
+      "pathogenesis": "Synovial immune/stromal inflammation and tissue injury involve B-cell, TNF and IL6 signaling. Tissue signatures may correlate with response without proving a treatment-selection policy.",
+      "molecular_axes": [
+        "RF/ACPA serology context",
+        "synovial B-cell rich/poor",
+        "lymphoid/myeloid/stromal programs",
+        "TNF",
+        "IL6R",
+        "CD20",
+        "multigene treatment-response signatures"
+      ],
+      "historical_environment": "2006 REFLEX established rituximab clinical precedent in anti-TNF inadequate responders; R4RA enrollment 2013–2019 and STRAP enrollment 2015–2019 address tissue stratification, distinct prior treatment settings. 2025 molecular analysis reused these completed trial datasets; not pre-start evidence.",
+      "trials": [
+        {
+          "registry_id": null,
+          "registry_system": "not recovered",
+          "asset": "rituximab REFLEX",
+          "published_randomized": 520,
+          "source_ids": [
+            "ra_reflex"
+          ]
+        },
+        {
+          "registry_id": "ISRCTN97443826",
+          "registry_system": "ISRCTN",
+          "secondary_registry_id": "2012-002535-28",
+          "asset": "R4RA rituximab vs tocilizumab",
+          "published_randomized": 164,
+          "source_ids": [
+            "ra_r4ra",
+            "ra_r4ra_portal",
+            "ra_strap_model"
+          ]
+        },
+        {
+          "registry_id": "2014-003529-16",
+          "registry_system": "EudraCT",
+          "asset": "STRAP comparative biologics",
+          "source_ids": [
+            "ra_strap",
+            "ra_strap_model",
+            "ra_strap_bioproject"
+          ]
+        },
+        {
+          "registry_id": "2017-004079-30",
+          "registry_system": "EudraCT",
+          "asset": "STRAP-EU comparative biologics",
+          "source_ids": [
+            "ra_strap",
+            "ra_strap_model"
+          ]
+        }
+      ],
+      "counterevidence": "STRAP primary dichotomous classification failed; R4RA histology null but RNA-based subgroup differed. STRAP multigene models already independently tested in R4RA for two agents. No generic rediscovery or unsupported prospective utility claim.",
+      "source_ids": [
+        "ra_reflex",
+        "ra_r4ra",
+        "ra_strap",
+        "ra_strap_model",
+        "ra_strap_bioproject",
+        "ra_r4ra_portal",
+        "ra_spatial"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Distinct inflammatory and stromal tissue programs."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Dichotomous histology versus multigene signatures and serology separated."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct randomized and external model evidence with explicit data access routes."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "REFLEX publication precedes trial conduct; exact official registry start not appraised."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Positive prior clinical efficacy, primary-null stratification and response modeling separated."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Unlike pemphigus, response cannot be inferred from a single pathogenic antibody."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Prospective model-guided utility remains distinct from prediction; exact ongoing studies need review before new design."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic transcriptomic response prediction already externally tested."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "SJOGREN_M35",
+      "code_candidate": "M35",
+      "scope": "Primary Sjogren disease; provisional M35.0 context. Systemic active NEPTUNUS and symptom-focused prior studies separated; do not merge non-Sjogren dry eye or all M35.",
+      "pathogenesis": "Immune-mediated exocrine gland injury and systemic manifestations involve B-cell activation/survival and tissue immune states. Disease activity, residual gland function, dryness and fatigue may not change together.",
+      "molecular_axes": [
+        "BAFF-R",
+        "B-cell depletion",
+        "CD20",
+        "anti-Ro/SSA context",
+        "gland immune state",
+        "whole-blood transcriptomic endotypes",
+        "ESSDAI versus ESSPRI"
+      ],
+      "historical_environment": "Negative TEARS and TRACTISS results preceded Novartis phase2b 2021 online report, preceding directly documented NEPTUNUS-2 start August 2022. 2026 phase3 publication primary mean activity positive, key symptom endpoints null; later sponsor extension not independent confirmation.",
+      "trials": [
+        {
+          "nct_id": "NCT00740948",
+          "asset": "rituximab TEARS",
+          "published_randomized": 120,
+          "source_ids": [
+            "sj_tears"
+          ]
+        },
+        {
+          "registry_id": "ISRCTN65360827",
+          "registry_system": "ISRCTN",
+          "asset": "rituximab TRACTISS",
+          "published_randomized": 133,
+          "source_ids": [
+            "sj_tractiss",
+            "sj_tractiss_protocol",
+            "sj_tractiss_us",
+            "sj_tractiss_tissue",
+            "sj_tractiss_bioproject"
+          ]
+        },
+        {
+          "nct_id": "NCT02962895",
+          "asset": "ianalumab phase2b",
+          "funding_report": "Novartis",
+          "published_randomized": 190,
+          "source_ids": [
+            "sj_iana_phase2",
+            "sj_iana_52"
+          ]
+        },
+        {
+          "nct_id": "NCT05350072",
+          "asset": "ianalumab NEPTUNUS-1",
+          "funding_report": "Novartis",
+          "published_randomized": 275,
+          "reported_start_mirror": "2022-07-28",
+          "source_ids": [
+            "sj_neptunus",
+            "sj_neptunus1_mirror",
+            "sj_extension"
+          ]
+        },
+        {
+          "nct_id": "NCT05349214",
+          "asset": "ianalumab NEPTUNUS-2",
+          "sponsor": "Novartis Pharmaceuticals",
+          "registry_start": "2022-08-04",
+          "registry_enrollment": 506,
+          "published_randomized": 504,
+          "source_ids": [
+            "sj_neptunus",
+            "sj_neptunus2_registry",
+            "sj_extension"
+          ]
+        },
+        {
+          "nct_id": "NCT05124925",
+          "asset": "ianalumab mechanistic phase2",
+          "source_ids": [
+            "sj_mechanistic"
+          ]
+        }
+      ],
+      "counterevidence": "Direct blood endotype analysis across three prior trials, gland biomarker and ultrasound studies, and an ianalumab-specific mechanistic study all overlap broad proposed questions. Endotype paper abstract denominator inconsistent. Phase3 symptom null is a clinical problem, not automatic novelty.",
+      "source_ids": [
+        "sj_tears",
+        "sj_tractiss",
+        "sj_tractiss_protocol",
+        "sj_tractiss_us",
+        "sj_tractiss_tissue",
+        "sj_tractiss_bioproject",
+        "sj_tractiss_portal",
+        "sj_iana_phase2",
+        "sj_iana_52",
+        "sj_neptunus",
+        "sj_neptunus2_registry",
+        "sj_neptunus1_mirror",
+        "sj_extension",
+        "sj_mechanistic",
+        "sj_endotypes"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "B-cell activation and tissue injury related but distinct from symptom burden."
+        },
+        "molecular_subtype": {
+          "state": "followup_required",
+          "finding": "Four published blood endotypes, denominator mismatch and treatment validation limitations."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Blood and gland trial data, imaging and specific mechanistic study identified."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2021 phase2b publication precedes verified NEPTUNUS-2 start; private rationale not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Prior CD20 symptom null, BAFF-R mean activity result and key secondary null; no regulatory approval claim."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Same B-cell pathway but different tissue and clinical outcomes from RA/pemphigus."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact ianalumab-specific pretreatment phenotype associations with activity–symptom discordance need direct overlap and linked data."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing endotypes and ongoing mechanistic work; no generic biomarker novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "SJ_iana_activity_symptom_discordance",
+      "code_candidates": [
+        "M35"
+      ],
+      "scope": "Existing ianalumab randomized clinical cohorts with linked baseline molecular, gland-function and symptom data; no new treatment or sampling proposed.",
+      "phenomenon": "NEPTUNUS mean ESSDAI improved but key patient-reported outcomes did not; prior blood endotypes have different ESSDAI despite similar ESSPRI.",
+      "existing_overlap": "2026 three-trial blood endotypes, TRACTISS gland biomarkers and 2026 ianalumab mechanistic study. Exact combined NEPTUNUS correlative analyses not fully appraised.",
+      "question": "Has a prespecified pretreatment molecular and gland-function model been independently evaluated for the subsequent systemic-activity versus symptom trajectory in ianalumab trials, beyond clinical baseline?",
+      "design": "Evidence gate first: verify correlative studies and denominators, consented linked patient data and independent samples. If unresolved, prespecified separate outcome models with baseline damage/function and symptom adjustment; randomized interaction evidence required for predictive treatment claim. No intervention assignment.",
+      "primary_endpoint": "Exact prior-validation decision; only if feasible, externally calibrated added prognostic information for distinct activity and symptom outcomes.",
+      "falsifier": "Direct prior evaluation, no independent linked dataset, inadequate event/sample counts, or no reproducible added information.",
+      "decision": "conditional_exact_overlap_and_data_review",
+      "evidence_ids": [
+        "sj_neptunus",
+        "sj_endotypes",
+        "sj_tractiss_tissue",
+        "sj_mechanistic",
+        "sj_extension"
+      ],
+      "next_evidence": "Resolve endotype denominator; obtain primary mechanistic abstract/full report, phase3 correlative data availability and independent cohort before promotion.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Does rituximab improve pemphigus remission?",
+      "reason": "Two comparative randomized clinical reports.",
+      "evidence_ids": [
+        "pem_ritux3",
+        "pem_pemphix"
+      ]
+    },
+    {
+      "question": "Does reducing IgG via FcRn inhibition improve pemphigus remission?",
+      "reason": "Direct primary-null ADDRESS trial.",
+      "evidence_ids": [
+        "pem_address",
+        "pem_address_topline"
+      ]
+    },
+    {
+      "question": "Can anti-DSG and peripheral B-cell measures predict relapse?",
+      "reason": "Direct post hoc, prospective and longitudinal analyses; not a new generic question.",
+      "evidence_ids": [
+        "pem_risk",
+        "pem_serial",
+        "pem_long",
+        "pem_preempt"
+      ]
+    },
+    {
+      "question": "Do pemphigus clinical phenotypes change at relapse?",
+      "reason": "Direct 2026 cohort.",
+      "evidence_ids": [
+        "pem_transition"
+      ]
+    },
+    {
+      "question": "Does synovial B-cell-poor versus rich status select RA biologic response?",
+      "reason": "Direct primary-null STRAP and R4RA histology results.",
+      "evidence_ids": [
+        "ra_strap",
+        "ra_r4ra"
+      ]
+    },
+    {
+      "question": "Can synovial RNA-seq predict rituximab or tocilizumab RA response?",
+      "reason": "2025 model externally evaluated in R4RA, prospective clinical utility distinct.",
+      "evidence_ids": [
+        "ra_strap_model"
+      ]
+    },
+    {
+      "question": "Does rituximab improve Sjogren dryness/fatigue?",
+      "reason": "TEARS and TRACTISS directly examined, primary null.",
+      "evidence_ids": [
+        "sj_tears",
+        "sj_tractiss"
+      ]
+    },
+    {
+      "question": "Can blood transcriptomic endotypes stratify Sjogren treatment responses?",
+      "reason": "Direct 2026 analysis, with unresolved abstract denominator.",
+      "evidence_ids": [
+        "sj_endotypes"
+      ]
+    },
+    {
+      "question": "Can ianalumab affect blood and gland immune states?",
+      "reason": "Direct mechanistic study underway/reported at ACR; no numeric effect asserted from accessible design.",
+      "evidence_ids": [
+        "sj_mechanistic"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "accession": "PRJEB72051",
+      "related_accession": "E-MTAB-13733",
+      "source_id": "ra_strap_bioproject",
+      "publication_source_id": "ra_strap_model",
+      "status": "repository_metadata_verified_not_downloaded",
+      "reported_patients": 210,
+      "experiments": 210,
+      "published_analysis_n": 208,
+      "raw_size_tb": 1.22,
+      "scope": "same STRAP training cohort; outcome linkage and exclusions unverified",
+      "independent_validation": false
+    },
+    {
+      "accession": "PRJEB90457",
+      "source_id": "sj_tractiss_bioproject",
+      "publication_source_id": "sj_tractiss_tissue",
+      "status": "repository_metadata_verified_not_downloaded",
+      "experiments": 50,
+      "raw_size_tb": 0.24,
+      "scope": "repeated gland samples; donor count and visit linkage not established; same TRACTISS cohort",
+      "independent_validation": false
+    }
+  ],
+  "summary": {
+    "source_records": 34,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 13,
+    "unique_trial_ids": 12,
+    "unverified_registry_id_records": 1,
+    "official_registry_records": 1,
+    "public_dataset_metadata_records": 2,
+    "new_question_candidates": 1,
+    "conditional": 1,
+    "hold": 0,
+    "generic_questions_excluded": 9,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
