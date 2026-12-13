@@ -214,6 +214,13 @@ def main():
     if followup_summary(active_followup,active_repair,estate)!=e.get('repair_followup_discovery',followup_summary(None,None,{})):
         raise ValueError('repair followup summary mismatch')
     append_followup(index,active_followup,estate)
+    from icd_coverage_collection import restore as restore_coverage,previous_hashes as coverage_hashes,summarize as coverage_summary,append_index as append_coverage
+    active_coverage=restore_coverage(estate,active_subtype,expanded,manifest,coverage_hashes(fprior,active_followup),farchive)
+    coverage_status=coverage_summary(active_coverage,estate,{(r["code"],r["query"]):r for r in done.values()})
+    if coverage_status!=e.get("coverage_discovery",coverage_summary(None,{},{})):
+        raise ValueError("coverage summary mismatch")
+    append_coverage(index,active_coverage,estate)
+    write(a.output/"coverage_discovery_summary.json",coverage_status)
     phenotype=phenotype_evidence(active_atlas,estate)
     write(a.output/"subphenotype_discovery_evidence.json",phenotype)
     ps=read_json(out/"paper_summary.json")
@@ -331,7 +338,7 @@ def main():
     with (a.output/"held_full_scope_baseline_queries.jsonl").open("w",encoding="utf-8") as f:
         for r in drafts:f.write(json.dumps(r,ensure_ascii=False)+"\n")
     rs=list(records.values())
-    source_diag=collection_diagnostic(c,estate,state,[expanded]+[p.get("rows",[]) for p in (active_literal,active_repair,active_atlas,active_subtype,active_followup) if p])
+    source_diag=collection_diagnostic(c,estate,state,[expanded]+[p.get("rows",[]) for p in (active_literal,active_repair,active_atlas,active_subtype,active_followup,active_coverage) if p])
     write(a.output/"collection_source_diagnostic.json",source_diag)
     print("ICD_COLLECTION_SOURCE_DIAGNOSTIC",json.dumps(source_diag),flush=True)
     report={"source_run":a.source_run,"new_pubmed_requests":0,"source_diagnostic":diagnose(state),"collection_source_diagnostic":source_diag,

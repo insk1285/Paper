@@ -374,6 +374,12 @@ def main():
     if followup_summary(followup,repair,expansion)!=expansion_summary.get('repair_followup_discovery',followup_summary(None,None,{})):
         raise ValueError('repair followup summary mismatch')
     append_followup(index,followup,expansion)
+    from icd_coverage_collection import restore as restore_coverage,previous_hashes as coverage_hashes,summarize as coverage_summary,append_index as append_coverage
+    coverage=restore_coverage(expansion,subtype,rows,fm,coverage_hashes(followup_hashes(tasks,rows,literal,repair,atlas,subtype),followup),followup_archive(fm) if repair else set())
+    coriginal={(r["code"],r["query"]):r for r in done.values()}
+    if coverage_summary(coverage,expansion,coriginal)!=expansion_summary.get("coverage_discovery",coverage_summary(None,{},{})):
+        raise ValueError("coverage summary mismatch")
+    append_coverage(index,coverage,expansion)
     stable_h=hash_text(h+":"+eh)
     write(out/"paper_index.json",list(index.values()))
     title_rows=[]
