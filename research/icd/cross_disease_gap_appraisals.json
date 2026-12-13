@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "appraisals": [
+    {
+      "id": "il4ra_asthma_copd",
+      "codes": [
+        "J45",
+        "J44"
+      ],
+      "route": "demonstrated_cross_indication_development",
+      "target": "IL4R (IL-4R alpha)",
+      "asset": "dupilumab",
+      "company": "Sanofi / Regeneron",
+      "source_trials": [
+        "NCT02414854",
+        "NCT03930732",
+        "NCT04456673"
+      ],
+      "context": "2018 QUEST demonstrated asthma benefit with greater benefit at elevated eosinophils. BOREAS began in April 2019 and NOTUS independently replicated the effect in selected COPD with type 2 inflammation despite inhaled therapy. Earlier asthma evidence is a scientific precedent, not proof of internal corporate decisions.",
+      "observed": "NOTUS 935 randomized, exacerbation rate ratio 0.66 (95% CI 0.54-0.82). COPD studies excluded asthma history; disease scope cannot be collapsed.",
+      "overlap": "2025 BOREAS post hoc study already evaluated eosinophils, FeNO, IgE, eotaxin-3 and PARC as treatment-associated biomarkers. Generic eosinophil or FeNO prediction is not a new question.",
+      "question": "Within defined asthma and COPD endotypes, can epithelial/immune state differences add reproducible prognostic information about persistent exacerbations beyond blood eosinophils, FeNO, exposure and lung function? A predictive treatment interaction requires a randomized comparison in each phenotype.",
+      "new_experiment": "Prespecified tissue/cell-state signatures and longitudinal events in independent airway cohorts; prospectively collect matched treatment and comparator samples if available.",
+      "falsifier": "No added value beyond established measures, or signal disappears with smoking, anatomical site and exacerbation-history adjustment.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29782217/",
+          "date": "2018-05-21",
+          "role": "pre_COPD_trial_precedent",
+          "finding": "QUEST asthma randomized results."
+        },
+        {
+          "url": "https://www.nejm.org/doi/10.1056/NEJMoa2303951",
+          "date": "2023",
+          "role": "COPD_result",
+          "finding": "BOREAS randomized findings."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38767614/",
+          "date": "2024-05-20",
+          "role": "COPD_replication",
+          "finding": "NOTUS trial."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40651490/",
+          "date": "2025",
+          "role": "overlap",
+          "finding": "Existing biomarker analysis."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39900091/",
+          "date": "2025",
+          "role": "scope",
+          "finding": "Pooled eligibility and exclusion of asthma."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "id": "glp1r_t2d_ckd",
+      "codes": [
+        "E11",
+        "N18"
+      ],
+      "route": "clinical_outcome_to_mechanistic_research",
+      "target": "GLP1R",
+      "asset": "semaglutide",
+      "company": "Novo Nordisk",
+      "source_trials": [
+        "NCT01720446",
+        "NCT03819153",
+        "NCT04865770"
+      ],
+      "context": "SUSTAIN-6 exploratory kidney outcome signals preceded the dedicated FLOW study. FLOW rationale was published in 2023 after trial initiation; it is retrospective documented context, not a pre-start publication.",
+      "observed": "FLOW 3,533 randomized; major kidney disease composite incl cardiovascular death HR 0.76 (95% CI 0.66-0.88).",
+      "overlap": "REMODEL 2026 already conducted randomized paired kidney biopsy snRNA-seq and spatial transcriptomics, MRI and histology; generic discovery of renal cellular effects with these methods is not novel.",
+      "question": "Does a prespecified glomerular endothelial and fibro-inflammatory state signature replicate across independent kidney disease populations, and is its association with longitudinal outcomes independent of metabolic and hemodynamic changes? Separate mechanism association, mediation and randomized interaction.",
+      "new_experiment": "Independent longitudinal tissue/urinary or blood-linked cohorts and matched organ outcomes; if unavailable design prospective sampling with comparator and pre-specified mediation assumptions.",
+      "falsifier": "No external replication or incremental association after covariate adjustment; insufficient evidence of transport to non-diabetic CKD.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27633186/",
+          "date": "2016-09-15",
+          "role": "pre_FLOW_trial_precedent",
+          "finding": "SUSTAIN-6 cardiovascular trial and exploratory nephropathy."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10469096/",
+          "date": "2023",
+          "role": "post_start_design_rationale",
+          "finding": "FLOW rationale and existing exploratory evidence."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38785209/",
+          "date": "2024",
+          "role": "FLOW_result",
+          "finding": "Dedicated randomized kidney outcomes."
+        },
+        {
+          "url": "https://www.nature.com/articles/s41591-026-04674-2",
+          "date": "2026-10-01",
+          "role": "overlap",
+          "finding": "REMODEL 106 randomized; histology n=33, snRNA n=22, spatial n=13; directly addresses kidney mechanisms."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "id": "c4a_schizophrenia_academic",
+      "codes": [
+        "F20"
+      ],
+      "route": "academic_mechanistic_opportunity_clinical_scope_unresolved",
+      "target": "C4A (distinguish C4B and complement pathway components)",
+      "asset": null,
+      "company": null,
+      "source_trials": [],
+      "context": "Human C4 structural variation and C4A expression associated with schizophrenia risk; patient-derived neural/microglia models subsequently linked complement deposition to synapse uptake, not fully explained by C4 variants.",
+      "observed": "Two independent first-episode cohorts showed elevated CSF C4A in people developing schizophrenia; 2026 CSF/plasma profiling already assessed C4A/C4B compartment-specific interactions.",
+      "overlap": "C4A genotype, cytokine regulation, microglia-mediated pruning, and CSF/plasma complement networks are already studied. Academic-only route does not establish absence of a drug or trial; independently search clinical registry and corporate pipelines.",
+      "question": "Can a prespecified interaction of genotype, inflammatory exposure and cell-state-specific synapse vulnerability predict longitudinal functional or cognitive outcomes beyond clinical predictors, with an independent cohort and perturbational support?",
+      "new_experiment": "Longitudinal phenotype and compartment-specific protein measurements; matched patient-derived neural/microglial experiments, genotype-aware perturbations and negative controls. Avoid broad complement inhibitor equivalence.",
+      "falsifier": "No replication after genotype and clinical covariate adjustment or no evidence that proposed cell-state interaction is specific to relevant phenotype.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26814963/",
+          "date": "2016",
+          "role": "genetic_functional",
+          "finding": "C4 structural alleles and expression with animal functional evidence."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30718903/",
+          "date": "2019-02-04",
+          "role": "human_cell_model",
+          "finding": "Patient-derived models and incomplete explanation by C4 variants."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36329007/",
+          "date": "2022-11-03",
+          "role": "human_biomarker",
+          "finding": "CSF C4A and cytokine-linked evidence."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42000733/",
+          "date": "2026",
+          "role": "overlap",
+          "finding": "CSF/plasma complement protein networks already examined."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    }
+  ]
+}

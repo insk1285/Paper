@@ -1,0 +1,87 @@
+name: ICD incremental learning and cross-disease gap review
+on:
+  pull_request:
+    paths:
+      - 'src/icd_cross_disease_gap_review.py'
+      - 'tests/test_icd_cross_disease_gap_review.py'
+      - 'research/icd/cross_disease_gap_appraisals.json'
+      - '.github/workflows/icd-cross-disease-gap-review.yml'
+  workflow_dispatch:
+    inputs:
+      previous_digest_run:
+        description: Earlier verified main digest run
+        type: string
+        required: true
+      current_digest_run:
+        description: Current verified main digest run
+        type: string
+        required: true
+      atlas_run:
+        description: Matching integrated atlas run
+        type: string
+        required: true
+      landscape_run:
+        description: Matching clinical landscape run
+        type: string
+        required: true
+      adjudication_run:
+        description: Matching clinical evidence adjudication run
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-cross-disease-gap-review-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_cross_disease_gap_review.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_integrated_gap_atlas.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  review:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PREVIOUS: ${{ inputs.previous_digest_run }}
+      CURRENT: ${{ inputs.current_digest_run }}
+      ATLAS: ${{ inputs.atlas_run }}
+      LANDSCAPE: ${{ inputs.landscape_run }}
+      ADJ: ${{ inputs.adjudication_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified main artifacts
+        run: |
+          set -euo pipefail
+          verify() {
+            [[ "$1" =~ ^[0-9]+$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1" | jq -e --arg name "$2" '.name==$name and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_dispatch" or .event=="workflow_run")'
+          }
+          restore() {
+            local name
+            name=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1/artifacts" | jq -er --arg pattern "$2" '[.artifacts[] | select(.expired==false and (.name|test($pattern)))]|if length==1 then .[0].name else error("expected one artifact") end')
+            gh run download "$1" --repo "$GITHUB_REPOSITORY" --name "$name" --dir "$3"
+          }
+          verify "$PREVIOUS" "ICD acquired paper digest"
+          verify "$CURRENT" "ICD acquired paper digest"
+          verify "$ATLAS" "ICD integrated disease and clinical research-gap atlas"
+          verify "$LANDSCAPE" "ICD clinical mechanism and competitive landscape"
+          verify "$ADJ" "ICD clinical source evidence and gap adjudication"
+          restore "$PREVIOUS" '^icd-paper-digest-[0-9]+$' previous
+          restore "$CURRENT" '^icd-paper-digest-[0-9]+$' current
+          restore "$ATLAS" "^icd-integrated-gap-atlas-$CURRENT-$LANDSCAPE$" atlas
+          restore "$LANDSCAPE" '^icd-clinical-mechanism-landscape-[0-9]+$' landscape
+          restore "$ADJ" "^icd-clinical-evidence-adjudication-[0-9]+-$LANDSCAPE$" adj
+      - run: python src/icd_cross_disease_gap_review.py --previous previous --current current --atlas atlas --landscape landscape --adj adj --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-cross-disease-gap-review-${{ inputs.current_digest_run }}-${{ inputs.landscape_run }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
