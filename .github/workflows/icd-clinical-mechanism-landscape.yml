@@ -1,0 +1,55 @@
+name: ICD clinical mechanism and competitive landscape
+on:
+  pull_request:
+    paths:
+      - 'src/icd_clinical_mechanism_landscape.py'
+      - 'tests/test_icd_clinical_mechanism_landscape.py'
+      - '.github/workflows/icd-clinical-mechanism-landscape.yml'
+  workflow_dispatch:
+    inputs:
+      synthesis_run:
+        description: Successful main clinical-literature synthesis run ID
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-clinical-mechanism-landscape-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  landscape:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SYNTHESIS: ${{ inputs.synthesis_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pyarrow==23.0.1
+      - name: Restore validated synthesis
+        run: |
+          set -euo pipefail
+          [[ "$SYNTHESIS" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SYNTHESIS" | jq -e '.name=="ICD clinical literature research-gap synthesis" and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_run" or .event=="workflow_dispatch")'
+          artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SYNTHESIS/artifacts" | jq -er '[.artifacts[]|select(.expired==false and (.name|test("^icd-clinical-literature-gap-[0-9]+-[0-9]+$")))]|if length==1 then .[0].name else error("expected one synthesis artifact") end')
+          gh run download "$SYNTHESIS" --repo "$GITHUB_REPOSITORY" --name "$artifact" --dir synthesis
+          test "$(jq -r '.clinical_complete_census' synthesis/summary.json)" = true
+      - name: Build landscape from pinned source datasets
+        run: python src/icd_clinical_mechanism_landscape.py --synthesis synthesis --datasets datasets --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-clinical-mechanism-landscape-${{ inputs.synthesis_run }}
+          path: result/
+          retention-days: 90
+          if-no-files-found: error
