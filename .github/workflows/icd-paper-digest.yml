@@ -1,7 +1,7 @@
 name: ICD acquired paper digest
 on:
   pull_request:
-    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','.github/workflows/icd-paper-digest.yml']
+    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
   workflow_run:
     workflows: ['ICD uploaded paper evidence and full-scope planning']
     types: [completed]
@@ -28,6 +28,7 @@ jobs:
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_digest.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_deep_digest.py'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_candidate_feasibility_review.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_qualitative_assessment.py'
       - name: Restore verified readout and collection checkpoints
         run: |
           set -euo pipefail
@@ -92,6 +93,34 @@ jobs:
               assert s["priority_reviews_pending"]==0 and s["direct_patient_assay_registry_leads"]==2
               assert s["review_source_reference_rows"]==26 and s["unique_source_records"]==21 and s["prior_study_reference_rows"]==25
               print("ICD_ACTUAL_FEASIBILITY_REVIEW_VERIFIED",json.dumps(s))
+          PY
+      - name: Assess evidence needs by purpose, phenotype and scope
+        run: |
+          PYTHONPATH=src python src/icd_qualitative_assessment.py --digest result --deep result/deep --feasibility result/feasibility --appraisals research/icd/qualitative_evidence_appraisals.json --output result/qualitative
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("result/qualitative")
+          s=json.loads((p/"summary.json").read_text())
+          b=json.loads(Path("result/summary.json").read_text())
+          readl=lambda n:[json.loads(l) for l in (p/n).open(encoding="utf-8")]
+          a=readl("paper_assessments.jsonl")
+          rows=readl("scope_assessments.jsonl")
+          q=readl("qualitative_review_queue.jsonl")
+          assert s["source_run"]==b["source_run"]
+          assert len({x["pmid"] for x in a})==len(a)==s["paper_inventory"]==b["unique_pmids"]
+          assert len({(x["pmid"],x["code"]) for x in rows})==len(rows)==s["scope_assessment_rows"]
+          assert len({(x["pmid"],x["code"]) for x in q})==len(q)==s["open_review_tasks"]
+          assert sum(s["primary_action_counts"].values())==len(a)
+          assert len(json.loads((p/"category_knowledge_assessments.json").read_text()))==b["categories_total"]
+          assert len(json.loads((p/"candidate_evidence_assessments.json").read_text()))==b["candidate_digests"]
+          assert s["fixed_paper_quota"] is None and s["new_pubmed_requests"]==0
+          assert s["validated_novelty"]==s["validated_shared_mechanisms"]==s["research_ready"]==0
+          if s["source_run"]==49077078815 and s["policy_version"]==1 and not json.loads(Path("research/icd/qualitative_evidence_appraisals.json").read_text())["appraisals"] and json.loads(Path("result/deep/summary.json").read_text())["review_registry_version"]==3 and json.loads(Path("result/feasibility/summary.json").read_text())["review_source_run"]==49077078815:
+              assert s["paper_inventory"]==32018 and s["scope_assessment_rows"]==34145
+              assert s["full_text_required_unique_pmids"]==5291 and s["open_review_tasks"]==27327
+              assert s["selected_source_review_pmids"]==43 and s["full_text_appraisal_record_pmids"]==0
+              print("ICD_ACTUAL_QUALITATIVE_ASSESSMENT_VERIFIED",json.dumps(s))
           PY
       - uses: actions/upload-artifact@v4
         with:
