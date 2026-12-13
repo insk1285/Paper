@@ -1,0 +1,1680 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Scoped breadth-first qualitative reviews using verified source abstracts/displayed sections and official registry records. No exhaustive full text, parent category completion, or validated novelty. Level 2 leads are conditional, not approvals.",
+  "sources": [
+    {
+      "id": "ps_memory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24610014/",
+      "date": "2014",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Resolved plaques retained cytokine-capable resident epidermal T cells after multiple therapy modalities.",
+      "limitation": "Cell presence and ex vivo stimulation do not prove relapse causality."
+    },
+    {
+      "id": "ps_voyage",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28057361/",
+      "date": "2017",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "VOYAGE 2 found guselkumab superior to placebo on week16 skin endpoints; active comparator adalimumab included.",
+      "limitation": "Specific trial design, not a ranking of all biologics."
+    },
+    {
+      "id": "ps_withdraw",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31207232/",
+      "date": "2019",
+      "role": "nested_withdrawal",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "375 PASI90 responders re-randomized; week72 PASI90 86.0% maintenance vs 11.5% withdrawal; cytokine rebound lagged recurrence.",
+      "limitation": "Selected responders, same VOYAGE2 participants; serum cytokines weak predictors of recurrence."
+    },
+    {
+      "id": "ps_single_cell",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39067676/",
+      "date": "2024",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Single-cell study identified IL17A/F-producing T cells, unstable Tregs and quiescent resident memory candidates in healed plaques.",
+      "limitation": "Candidate states, not prospective relapse validation."
+    },
+    {
+      "id": "ps_relapse_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42769959/",
+      "date": "2026",
+      "role": "review",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Antigen-blood-tissue relapse framework and prior pre-relapse tissue/serum studies already summarized.",
+      "limitation": "Conceptual model not validated classifier."
+    },
+    {
+      "id": "ad_phase1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25482871/",
+      "date": "2014",
+      "role": "early_mechanism_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Early IL4R blockade changed lesional expression, including type2 chemokines and hyperplasia.",
+      "limitation": "Short-term expression change not durable remission; publication after 2013 biopsy trial start."
+    },
+    {
+      "id": "ad_biopsy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30194992/",
+      "date": "2018-09-05",
+      "role": "randomized_mechanistic_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "54 randomized; skin inflammation and differentiation/barrier programs changed during 16 weeks of dupilumab.",
+      "limitation": "Bulk skin expression and short-term therapy; no drug-free remission."
+    },
+    {
+      "id": "ad_memory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33483337/",
+      "date": "2021",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Multiomic skin profiling identified LAMP3/CCL22 DCs, TH2A and Tc2 persistence after clinical resolution on dupilumab.",
+      "limitation": "Persistence is not direct causal or prospective relapse proof."
+    },
+    {
+      "id": "ad_withdraw",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31876900/",
+      "date": "2019",
+      "role": "randomized_withdrawal",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "422 selected responders; maintenance EASI75 at week36 71.6% continued weekly/biweekly vs 30.4% placebo.",
+      "limitation": "Selected SOLO responders; comparison specific to studied regimens."
+    },
+    {
+      "id": "ad_extrm",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.09.02.26362057v1.full",
+      "date": "2026-09-02",
+      "role": "preprint",
+      "review_level": "displayed_results_sections",
+      "finding": "Longitudinal CITE/TCR-seq in 35 dupilumab responders, separate flow cohort 9 and recurrence cohort 8; circulating ex-TRM dynamics reported.",
+      "limitation": "Unreviewed preprint, selected responders and small relapse cohort; not established predictive test."
+    },
+    {
+      "id": "vit_il15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30021889/",
+      "date": "2018",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Lesional TRM express CD122; IL15 pathway blockade produced durable repigmentation in mouse model.",
+      "limitation": "Mouse perturbation and human phenotype observations, not human efficacy of IL15 inhibition."
+    },
+    {
+      "id": "vit_memory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30423329/",
+      "date": "2019",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Resident and recirculating memory T cells cooperate in mouse disease maintenance.",
+      "limitation": "Model-specific functional evidence, not human cell-transfer proof."
+    },
+    {
+      "id": "vit_truev",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36260792/",
+      "date": "2022-10-20",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "674 enrolled across TRuE-V1/2; week24 F-VASI75 29.8 vs 7.4% and 30.9 vs 11.4% in active vs vehicle.",
+      "limitation": "Nonsegmental vitiligo, age >=12, <=10% BSA; no generalization to segmental/extensive disease."
+    },
+    {
+      "id": "vit_withdraw",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41453117/",
+      "date": "2026-04-17",
+      "role": "extension_withdrawal",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "TRuE-V long-term extension includes randomized treatment withdrawal and continuation.",
+      "limitation": "Selected prior responders; reviewed title and bibliographic record, numeric outcomes not extracted."
+    },
+    {
+      "id": "vit_cxcl10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42869214/",
+      "date": "2026",
+      "role": "mechanistic_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "60 phase2 participants; ruxolitinib reduced serum IFNG-related proteins including CXCL10; response correlations examined.",
+      "limitation": "PD association not baseline predictor or validated treatment-specific interaction."
+    },
+    {
+      "id": "aa_jak",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25129481/",
+      "date": "2014-08-17",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "CD8+NKG2D+ cells necessary/sufficient in mouse model; human and mouse IFNG/cytotoxic signatures; early three-patient JAK response.",
+      "limitation": "Mouse causality and uncontrolled three-patient clinical observation not definitive clinical proof."
+    },
+    {
+      "id": "aa_withdraw",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39141364/",
+      "date": "2024-10-01",
+      "role": "randomized_withdrawal",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "654 treated in core phase3; 154 week52 responders re-randomized; at week152 80% lost benefit after withdrawal versus 7% continuation.",
+      "limitation": "Selected responders, imputation and core/withdrawal populations distinct from total registry."
+    },
+    {
+      "id": "aa_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113898/",
+      "date": "2026-12",
+      "role": "systematic_review",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "15 reports of 5 JAK inhibitors, different discontinuation and reduction approaches; relapse common after complete withdrawal.",
+      "limitation": "Heterogeneous definitions, designs and followup; not independent source for included BRAVE-AA1 data."
+    },
+    {
+      "id": "skin_memory_review",
+      "url": "https://doi.org/10.1111/ijd.70594",
+      "date": "2026-07-20",
+      "role": "cross_disease_review",
+      "review_level": "abstract",
+      "finding": "Review compares resident memory cells in psoriasis, AD, vitiligo and other dermatoses.",
+      "limitation": "Shared cell category does not establish identical initiating antigen or drug response."
+    },
+    {
+      "id": "as_pathway",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28877011/",
+      "date": "2017-09-07",
+      "role": "pre_start_precedent",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "PATHWAY phase2 anti-TSLP trial lowered exacerbation rates across doses; effects observed across baseline eosinophil strata.",
+      "limitation": "Exacerbation endpoint distinct from steroid withdrawal; no private sponsor decision claim."
+    },
+    {
+      "id": "as_navigator",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33979488/",
+      "date": "2021",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "NAVIGATOR annual exacerbation rate ratio .44 (95% CI .37-.53); subgroup BEC <300 ratio .59 (.46-.75).",
+      "limitation": "Subgroup effect not proof of eosinophil-independent mechanism or predictive interaction."
+    },
+    {
+      "id": "as_source",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35364018/",
+      "date": "2022",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "150 randomized; week48 OCS reduction ordinal OR 1.28 (95% CI .69-2.35), p=.43.",
+      "limitation": "Primary null; do not generalize to all TSLP effects."
+    },
+    {
+      "id": "as_sunrise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42150582/",
+      "date": "2026-05-18",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "122 treated of 207 planned; week28 OCS reduction OR 2.93 (1.43-6.03), p=.0034; early stop for recruitment challenges.",
+      "limitation": "Different followup and population; incomplete accrual and missingness; not head-to-head with SOURCE."
+    },
+    {
+      "id": "as_wayfinder",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41317738/",
+      "date": "2025-11-26",
+      "role": "single_arm_followup",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Phase3b evaluated steroid reduction in maintenance OCS-dependent severe asthma.",
+      "limitation": "Single-arm open-label; not randomized replication."
+    },
+    {
+      "id": "as_obstruction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39588080/",
+      "date": "2024",
+      "role": "pooled_posthoc",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Pooled PATHWAY/NAVIGATOR n1334, 782 persistent airflow obstruction; analyses of FEV1 and exacerbations.",
+      "limitation": "Reuses trials; obstruction and clinical eosinophil counts are not molecular classifications."
+    },
+    {
+      "id": "sle_muse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28130918/",
+      "date": "2017-02",
+      "role": "early_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Randomized phase2b IFN receptor antagonist trial in moderate-severe SLE.",
+      "limitation": "Publication after both TULIP starts; source not proof of pre-start public rationale."
+    },
+    {
+      "id": "sle_tulip1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38229377/",
+      "date": "2019",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "TULIP1 SRI4 primary not met; 300mg BICLA secondary 37 vs 27%.",
+      "limitation": "Use original/corrected trial record; secondary signals not confirmatory primary effect."
+    },
+    {
+      "id": "sle_tulip2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31851795/",
+      "date": "2019-12-18",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "362 received treatment; BICLA 47.8 vs 31.5%, difference 16.3 pp (6.3-26.3); both IFNGS strata reported.",
+      "limitation": "Different primary endpoint from TULIP1; subgroup differences not proven interaction."
+    },
+    {
+      "id": "sle_posthoc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41951251/",
+      "date": "2026",
+      "role": "pooled_posthoc",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "726 TULIP patients in immunosuppressant exposure analysis; DORIS/LLDAS outcomes examined.",
+      "limitation": "Nominal p values, same trials; not independent confirmation."
+    },
+    {
+      "id": "endo_atlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36624343/",
+      "date": "2023",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Atlas of >370000 cells across lesion/endometrium/ovarian/peritoneal specimens, tissue-specific stroma, epithelial and complement programs; ARID1A associations.",
+      "limitation": "Specimen counts not independent donor counts; cross-sectional, no response proof."
+    },
+    {
+      "id": "endo_nnmt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38412094/",
+      "date": "2024",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "34 individuals across cycle phases; ovarian lesion epithelial NNMT/FOXO1/BIM and HLA-II mechanisms investigated.",
+      "limitation": "Ovarian lesion scope; functional mechanisms not clinical pain prediction."
+    },
+    {
+      "id": "endo_spatial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42010552/",
+      "date": "2026",
+      "role": "published_data_reanalysis",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Published 81676 cells and 60 spatial segments; CCL19-rich peritoneal and fibromuscular ovarian programs proposed.",
+      "limitation": "Reused sources, inferred interactions; site-defined programs not validated patient treatment classes."
+    },
+    {
+      "id": "endo_spirit",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+      "date": "2022-06-18",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Two randomized relugolix combination SPIRIT trials assess dysmenorrhea and non-menstrual pelvic pain.",
+      "limitation": "Pain outcomes not direct lesion response; separate erratum noted, detailed primary estimates not extracted."
+    },
+    {
+      "id": "endo_extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38243752/",
+      "date": "2024",
+      "role": "extension",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "1261 randomized across core, 802 extension entrants, 501 completed 104 weeks; pain improvements described.",
+      "limitation": "Open-label extension, attrition and no long-term control; reused patients."
+    },
+    {
+      "id": "endo_pain_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42267663/",
+      "date": "2026-06-10",
+      "role": "review",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Review describes lesion-pain discordance and neuroimmune, hormonal and neural sensitization mechanisms.",
+      "limitation": "General pain/lesion gap already known; review not direct longitudinal validation."
+    },
+    {
+      "id": "hf_step",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37622681/",
+      "date": "2023-08-25",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "529 HFpEF with obesity; KCCQ difference 7.8 points and weight difference -10.7 pp at 52 weeks; CRP and walking also assessed.",
+      "limitation": "Not proof of direct myocardial GLP1R causality or event-specific benefit."
+    },
+    {
+      "id": "hf_ef",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37993201/",
+      "date": "2023",
+      "role": "prespecified_subgroup",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "LVEF strata of same 529 participants; KCCQ interaction p=.56, weight interaction p=.08.",
+      "limitation": "Nested cohort; no molecular endotype validation."
+    },
+    {
+      "id": "hf_hemo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43000472/",
+      "date": "2026",
+      "role": "independent_randomized_mechanistic_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "81 randomized; exercise PAWP difference -10.6 mmHg (95% CI -13.3 to -8.0); hemodynamic remission 53.7 vs 7.4%.",
+      "limitation": "Independent hemodynamic trial, not mechanistic proof of weight-independent direct cardiac action; small n."
+    },
+    {
+      "id": "ob_withdraw",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38078870/",
+      "date": "2023",
+      "role": "randomized_withdrawal",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "783 lead-in, 670 randomized; week36-88 weight change -5.5% continuation vs +14.0% placebo, adjusted difference -19.4 pp.",
+      "limitation": "Lead-in completers, no diabetes; body weight not muscle function."
+    },
+    {
+      "id": "ob_dxa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39996356/",
+      "date": "2025",
+      "role": "nested_substudy",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "160 of SURMOUNT1 2539 with paired DXA; fat and lean mass both fell; approx 75/25 composition of weight lost.",
+      "limitation": "DXA lean mass not skeletal muscle function; erratum PMID40832789, not separate cohort."
+    },
+    {
+      "id": "uc_atlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31348891/",
+      "date": "2019-07-25",
+      "role": "primary_mechanism",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "366650 cells, 18 UC and 12 healthy; IL13RA2/IL11 inflammatory fibroblasts associated with anti-TNF resistance.",
+      "limitation": "Cross-sectional association, not proof of S1P response interaction; post UC52 start."
+    },
+    {
+      "id": "uc_oasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31711921/",
+      "date": "2019-11-09",
+      "role": "early_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Phase2 etrasimod 2mg improved modified Mayo and endoscopic endpoints.",
+      "limitation": "Publication after UC52 start and before UC12 start; external evidence only."
+    },
+    {
+      "id": "uc_elevate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36871574/",
+      "date": "2023",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "UC52 433 randomized, UC12 354; modified analysis UC52 week52 remission 32 vs 7%; UC12 week12 25 vs 15%.",
+      "limitation": "Different treat-through and induction designs, analysis denominators differ from total."
+    },
+    {
+      "id": "uc_gladiator",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42248437/",
+      "date": "2026",
+      "role": "primary_trial",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Mild-moderate UC phase2 GLADIATOR week52 remission 26.0 vs 18.3%, adjusted diff 7.4 pp (CI -5.2 to 19.9), p=.25.",
+      "limitation": "Primary null; population different from ELEVATE, do not infer broad failure."
+    },
+    {
+      "id": "uc_omics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42864953/",
+      "date": "2026",
+      "role": "nested_mechanistic_analysis",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "ELEVATE blood 782 and biopsy 611 participants; peripheral lymphocyte reductions did not distinguish remitters; mucosal repair signals most prominent in remitters.",
+      "limitation": "Same trial; tissue changes and remission associations may be consequence rather than predictive modifier."
+    },
+    {
+      "id": "uc_histology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39089519/",
+      "date": "2024",
+      "role": "nested_posthoc",
+      "review_level": "abstract_or_displayed_source_sections",
+      "finding": "Early histologic and endoscopic improvement associated with later remission in ELEVATE.",
+      "limitation": "Posthoc prognostic relationship within same trial, not predictive causal modifier."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "PS_L40",
+      "code_candidate": "L40",
+      "scope": "Moderate-severe plaque psoriasis, not all psoriasis forms.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "IL23/IL17 signaling, resident skin lymphocytes and keratinocyte response sustain plaques."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Lesional, resolved and uninvolved skin states; local TRM/Th17/Tc17 axes are not fixed patient endotypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2014 resident memory, 2024 single-cell residual populations, 2026 antigen-blood-tissue model already address recurrence."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2014 source predates VOYAGE2 November start; related disease rationale, not verified internal development trigger."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Janssen guselkumab vs placebo and adalimumab trial; selected-responder withdrawal shows relapse and lagging serum cytokine signal."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare AD/vitiligo/AA tissue memory; antigen, effector pathways and endpoints differ. 2026 review already compares diseases."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No distinct new general residual-memory question; specific pre-relapse validation remains open."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing biopsy/relapse studies and frameworks require review before any specific new assay proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ps_memory",
+        "ps_voyage",
+        "ps_withdraw",
+        "ps_single_cell",
+        "ps_relapse_review",
+        "skin_memory_review"
+      ],
+      "registry_ids": [
+        "NCT02207244"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "AD_L20",
+      "code_candidate": "L20",
+      "scope": "Moderate-severe AD under IL4Ralpha blockade, not contact dermatitis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Type2 inflammatory signaling and epithelial barrier dysfunction; disease-associated skin immune cells can persist during clinical response."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Lesional vs nonlesional, barrier state and type2 activity; not a universal classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Randomized biopsies show barrier/differentiation improvement; 2021 multiomics shows residual DC/TH2A/Tc2; 2026 preprint addresses circulating ex-TRM and recurrence."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2014 early phase1 report followed 2013 biopsy trial start; prior standard topical/systemic care and exact dated development sequence not fully reviewed."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Regeneron biopsy trial and SOLO-CONTINUE withdrawal results; no direct comparisons with all IL13/JAK therapies."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Common memory biology with plaque psoriasis; distinct cytokines and barrier context."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic immune memory and relapse signatures already addressed including very recent preprint."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Verify peer review and independent outcome cohorts if narrow question later emerges."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ad_phase1",
+        "ad_biopsy",
+        "ad_memory",
+        "ad_withdraw",
+        "ad_extrm",
+        "skin_memory_review"
+      ],
+      "registry_ids": [
+        "NCT01979016"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "VIT_L80",
+      "code_candidate": "L80",
+      "scope": "Nonsegmental vitiligo, trial eligibility age >=12 and <=10% BSA.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Melanocyte-directed CD8 immunity, IFNG/JAK signaling and IL15-supported memory; pigment recovery requires surviving/regenerating melanocytes."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Segmental vs nonsegmental clinical scope, activity, site and immune/pigment reserve axes; no invented endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2018 IL15 perturbation and 2019 recirculating/resident memory cooperation in mice; 2026 CXCL10 trial analysis."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2018 mechanistic evidence precedes 2019 TRuE-V start; external precursor, not private decision proof."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Incyte two trials positive facial repigmentation; 2026 withdrawal extension exists. Do not equate color restoration with durable immune remission."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare AA cytotoxic IFNG/IL15 programs and psoriasis local memory, distinct target cells and clinical endpoint."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic CXCL10 response and memory/withdrawal already studied."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review full 2026 withdrawal and competing IL15 trials before new hypothesis."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "vit_il15",
+        "vit_memory",
+        "vit_truev",
+        "vit_withdraw",
+        "vit_cxcl10",
+        "skin_memory_review"
+      ],
+      "registry_ids": [
+        "NCT04052425",
+        "NCT04057573"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "AA_L63",
+      "code_candidate": "L63",
+      "scope": "Severe autoimmune alopecia areata, not androgenetic or scarring hair loss.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Cytotoxic CD8/NKG2D follicular injury, IFNG and gamma-chain cytokines signal via JAK pathways."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Extent/SALT, episode duration, totalis/universalis and inflammatory state; clinical strata not established molecular class."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2014 human/mouse transcriptomics and functional mouse work; 2024 randomized withdrawal; 2026 synthesis of five inhibitors."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2014 evidence precedes 2018 BRAVE-AA1. Initial uncontrolled responses are historical, not proof of baricitinib effect."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Lilly BRAVE-AA1 selected responders show recurrence off therapy; 2026 synthesis includes different JAK drugs and taper designs, not direct efficacy ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare melanocyte-directed vitiligo, not interchangeable target cell injury or recovery."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic treatment withdrawal and recapture already tested; no distinct new question chosen."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing de-escalation and molecular predictor studies require specific source review rather than repeating relapse descriptions."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "aa_jak",
+        "aa_withdraw",
+        "aa_review",
+        "skin_memory_review"
+      ],
+      "registry_ids": [
+        "NCT03570749"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "AS_J45",
+      "code_candidate": "J45",
+      "scope": "Severe uncontrolled asthma; chronic OCS dependence separate from general exacerbation population.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Epithelial TSLP contributes to downstream allergic and inflammatory responses; obstruction and steroid dependence involve additional biology."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Blood eosinophils, type2 signals, allergen context and persistent obstruction; low eosinophils do not define a single molecular cause."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "PATHWAY/NAVIGATOR and pooled obstruction analyses; SOURCE and SUNRISE use different steroid-reduction protocols."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2017 PATHWAY precedes NAVIGATOR and SOURCE; external published development precedent."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AstraZeneca/Amgen tezepelumab: NAVIGATOR exacerbations positive, SOURCE OCS null, 2026 SUNRISE OCS positive but stopped early for recruitment. WAYFINDER single arm. Different endpoint/time designs."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare AD/EoE epithelial alarmin and type2 signaling; tissue-specific outcomes distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Heterogeneous steroid reduction effects could reflect phenotype and protocol; specific biological effect modification not established by trial-level contrast."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Do not infer TSLP failure or claim new eosinophil response hypothesis; need harmonized individual-level analysis and existing interaction review."
+        }
+      },
+      "disposition": "move_on_missing_specific_gap",
+      "question": null,
+      "source_ids": [
+        "as_pathway",
+        "as_navigator",
+        "as_source",
+        "as_sunrise",
+        "as_wayfinder",
+        "as_obstruction"
+      ],
+      "registry_ids": [
+        "NCT03347279",
+        "NCT03406078",
+        "NCT05398263"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "SLE_M32",
+      "code_candidate": "M32",
+      "scope": "Active moderate-severe SLE in TULIP, not automatic transfer to organ-specific lupus nephritis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Autoimmune nucleic acid sensing, IFN-I signaling and B-cell/immune complex axes; multiorgan damage and treatment effects differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "IFNGS high/low, organ involvement and prior immunosuppression; these overlap rather than define exclusive subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "MUSE and TULIP, 2026 pooled analyses of treatment history and remission."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "MUSE publication after TULIP starts; existing IFN rationale not date-proven pre-start by that paper."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AstraZeneca TULIP1 SRI4 primary null, TULIP2 BICLA primary positive; high and low IFNGS responses, not proven predictive interaction. Organ endpoints and safety distinct."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare earlier DM IFN evidence and organ-specific endpoints; do not infer same IFN dependency."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No new molecular question from simply contrasting different clinical response indices."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing subgroup analyses; review organ-specific clinical and molecular evidence before new target-selection question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "sle_muse",
+        "sle_tulip1",
+        "sle_tulip2",
+        "sle_posthoc"
+      ],
+      "registry_ids": [
+        "NCT02446912",
+        "NCT02446899"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "ENDO_N80",
+      "code_candidate": "N80",
+      "scope": "Clinically characterized endometriosis with separate ovarian and peritoneal lesions, nonmenstrual pain endpoint.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Hormone-responsive ectopic tissue, stromal/immune remodeling and neuroimmune sensitization; lesion state and central pain may diverge."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Anatomical lesion site, cycle phase, ARID1A-associated epithelial findings and pain phenotype; site not automatically molecular endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Human atlas and ovarian NNMT experiments, 2026 published-data reanalysis and neuroimmune review establish broad overlap."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior hormonal suppression/GnRH treatment context; exact pre-2017 relugolix evidence chronology unresolved."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Myovant SPIRIT1/2 assess pain under GnRH antagonist combination; extension selected and uncontrolled. Pain response does not establish lesion elimination."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast fibrotic/immune niches in HS and PSC; pelvic anatomy, hormones and nociception differ."
+        },
+        "research_gap": {
+          "state": "scoped_review",
+          "finding": "Question can be narrowed to independent incremental prediction of persistent nonmenstrual pain after standardized hormonal response by lesion-specific state versus baseline sensitization."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "General lesion-pain discordance and neuroimmune model already reviewed. Check direct matched lesion and longitudinal pain studies, hormone suppression and surgery selection before novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": "Among patients with clinically obtained pretreatment lesion tissue and standardized followup, does a locked lesion-specific neuroimmune/stromal state improve prediction of persistent nonmenstrual pelvic pain after documented hormonal response beyond baseline sensitization, lesion site, surgery and clinical measures? Independent validation; reject if no incremental value or effects explained by selection.",
+      "source_ids": [
+        "endo_atlas",
+        "endo_nnmt",
+        "endo_spatial",
+        "endo_spirit",
+        "endo_extension",
+        "endo_pain_review"
+      ],
+      "registry_ids": [
+        "NCT03204331",
+        "NCT03204318"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "HF_I50",
+      "code_candidate": "I50",
+      "scope": "Obesity-associated HFpEF only, not all heart failure.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Obesity-related inflammation, altered filling pressures and cardiometabolic load contribute to selected HFpEF phenotype."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Ejection fraction, obesity, diabetes and hemodynamics are clinical/physiologic axes, not one validated molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "STEP-HFpEF and 2026 independently randomized invasive hemodynamic study already address symptoms, weight and cardiac congestion."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior GLP1 obesity therapy and obesity HF phenotype, exact dated evidence preceding March2021 trial not adjudicated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Novo STEP-HFpEF positive dual outcomes; Mayo 81-patient mechanistic trial PAWP improvement; no direct myocardial causal or broad mortality inference."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Connect obesity body composition and hemodynamics, distinguish treatment populations and outcomes."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic weight-independent hemodynamic benefit requires careful mediation design, already actively investigated."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Recent hemodynamic trial and existing subgroup analyses overlap broad question; full mediation/independent outcomes check needed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "hf_step",
+        "hf_ef",
+        "hf_hemo"
+      ],
+      "registry_ids": [
+        "NCT04788511",
+        "NCT05371496"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "OB_E66",
+      "code_candidate": "E66",
+      "scope": "Obesity/overweight trial populations without diabetes where specified; not all etiologies of obesity.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Energy regulation and incretin signaling affect appetite, weight and metabolic function; body mass change not equivalent to functional improvement."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Adiposity distribution, metabolic complications and lean mass/reserve axes; no forced discrete endotypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "SURMOUNT4 withdrawal and SURMOUNT1 DXA substudy already measure weight maintenance and fat/lean changes."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "GIP/GLP1 target development context; dated pre-2019 precursor trials not reviewed in this scoped pass."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Lilly withdrawal 670 randomized after lead-in, weight regain off treatment; DXA 160 selected paired scans, no strength endpoint proof."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "HFpEF obesity trials demonstrate distinct functional and hemodynamic endpoints; no cross-trial efficacy ranking."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic lean mass or regain questions already addressed. Functional outcomes and specific trajectory question need separate review."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review corrected DXA source and independent muscle-function trials before proposing a new study."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ob_withdraw",
+        "ob_dxa",
+        "hf_hemo"
+      ],
+      "registry_ids": [
+        "NCT04660643",
+        "NCT04184622"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    },
+    {
+      "id": "UC_K51",
+      "code_candidate": "K51",
+      "scope": "Ulcerative colitis, stratified mild-moderate and moderate-severe; not Crohn disease.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Mucosal barrier, immune trafficking and epithelial/stromal inflammatory loops contribute; S1P receptor modulation changes lymphocyte trafficking."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Clinical activity and prior therapy, mucosal stromal and immune programs; IL13RA2 inflammatory fibroblasts not established universal drug-specific endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2019 atlas links fibroblast state to anti-TNF resistance; 2026 ELEVATE blood and tissue analysis shows differing changes by remission."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2019 OASIS online publication after UC52 start and before UC12 start; exact earlier corporate development rationale unresolved."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Arena ELEVATE positive treat-through/induction studies; Pfizer GLADIATOR mild-moderate primary null. ELEVATE omics and histologic prognosis nested, not independent."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare epithelial repair in EoE/CeD; site and cellular drivers differ; anti-TNF resistance association does not establish S1P resistance."
+        },
+        "research_gap": {
+          "state": "scoped_review",
+          "finding": "A prespecified baseline tissue state effect modifier could be separated from blood PD and post-treatment mucosal response."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "2026 ELEVATE mechanistic analysis must be checked for baseline-by-treatment interactions; prior anti-TNF associations and early histology already researched."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": "In randomized ELEVATE-like trials, does a locked baseline IL13RA2/IL11 fibroblast state modify S1P-modulator treatment effect on subsequent histologic/endoscopic remission beyond baseline severity, rather than merely predict poor prognosis? Independent prespecified interaction validation; reject if interaction absent or explained by baseline disease and cohort.",
+      "source_ids": [
+        "uc_atlas",
+        "uc_oasis",
+        "uc_elevate",
+        "uc_gladiator",
+        "uc_omics",
+        "uc_histology"
+      ],
+      "registry_ids": [
+        "NCT03945188",
+        "NCT03996369",
+        "NCT04607837"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence and overlap recorded. Advance breadth-first; reopen for specific evidence and protocol changes."
+    }
+  ],
+  "registry_readbacks": [
+    {
+      "nct_id": "NCT02207244",
+      "sha256": "c12d233efafed7cf98c979349a4643190810884d1054a61454d3b442ee40d47b",
+      "title": "A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis With Randomized Withdrawal and Retreatment",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2014-11-03",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Janssen Research & Development, LLC",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 992,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Psoriasis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Who Achieved an Investigator's Global Assessment (IGA) Score of Cleared (0) or Minimal (1) in the Guselkumab Group Compared to the Placebo Group at Week 16",
+          "timeFrame": "Week 16"
+        },
+        {
+          "measure": "Percentage of Participants Who Achieved Psoriasis Area and Severity Index (PASI) 90 Response in the Guselkumab Group Compared to the Placebo Group at Week 16",
+          "timeFrame": "Week 16"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02207244",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT01979016",
+      "sha256": "59de75e23be17557dc8bdc6334bd8ecea677c38192e7b55b4dfa4d547fbe5e4c",
+      "title": "Study to Determine the Safety and Effectiveness of Dupilumab for Treatment of Atopic Dermatitis (AD)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2013-12-31",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Regeneron Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 54,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Atopic Dermatitis (AD)"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in the Eczema Area Severity Index Score (EASI) to Week 16",
+          "timeFrame": "Baseline to Week 16"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT01979016",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04052425",
+      "sha256": "a23b812d1f79c115515190ac272c28a11b8161e539d42b26ebea084598a134b1",
+      "title": "Topical Ruxolitinib Evaluation in Vitiligo Study 1 (TRuE-V1)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-09-20",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Incyte Corporation",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 330,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Non-segmental Vitiligo"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving a ≥ 75% Improvement From Baseline in the Face Vitiligo Area Scoring Index (F-VASI75) Score at Week 24",
+          "timeFrame": "Baseline; Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04052425",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04057573",
+      "sha256": "a0ff6909b1c97f32706019fb27057667fa0e164eaabc303c3fb99cd0fcc8f9ba",
+      "title": "Topical Ruxolitinib Evaluation in Vitiligo Study 2 (TRuE-V2)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-10-03",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Incyte Corporation",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 344,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Non-segmental Vitiligo"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving a ≥ 75% Improvement From Baseline in the Face Vitiligo Area Scoring Index (F-VASI75) Score at Week 24",
+          "timeFrame": "Baseline; Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04057573",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03570749",
+      "sha256": "f8b1e98479b5e10c7e79186306bdb0af6f1d3ecc2a76d0cc5878f7acc80da80a",
+      "title": "A Study of Baricitinib (LY3009104) in Participants With Severe or Very Severe Alopecia Areata",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-09-24",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 784,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Alopecia Areata"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving Severity of Alopecia Tool (SALT) ≤ 20 - Phase 3",
+          "timeFrame": "Week 36"
+        },
+        {
+          "measure": "Percent Change From Baseline in SALT Score - Phase 3 Open-Label Addendum",
+          "timeFrame": "Baseline, Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03570749",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03347279",
+      "sha256": "ba3381952868d6661e2e63dddc1174932c385ec3365251c7636e4c6576b1f6de",
+      "title": "Study to Evaluate Tezepelumab in Adults & Adolescents With Severe Uncontrolled Asthma",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2017-11-23",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 1061,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Annual Asthma Exacerbation Rate in Adult and Adolescent Patients With Uncontrolled Asthma",
+          "timeFrame": "From randomisation to Study Week 52."
+        },
+        {
+          "measure": "Annual Asthma Exacerbation Rate in Adult and Adolescent Patients With Uncontrolled Asthma in Subjects With Baseline Eosinophils < 300 Cells/uL",
+          "timeFrame": "From randomisation to Study Week 52."
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03347279",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03406078",
+      "sha256": "d43fc4b6a2303132bd5c0b6c7388a30a7cc352dfca4b5c348345c7b360c88972",
+      "title": "Study to Evaluate the Efficacy and Safety of Tezepelumab in Reducing Oral Corticosteroid Use in Adults With Oral Corticosteroid Dependent Asthma",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-03-05",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 150,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Categorized Percent Reduction From Baseline in the Daily OCS Dose While Not Losing Asthma Control",
+          "timeFrame": "Baseline to Week 48"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03406078",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05398263",
+      "sha256": "60c8c5804870696d1815ca649de4673ab51dd2dfd84052183e70310cff838970",
+      "title": "Tezepelumab Efficacy and Safety in Reducing Oral Corticosteroid Use in Adults With Oral Corticosteroid Dependent Asthma",
+      "status": "TERMINATED",
+      "start": {
+        "date": "2022-08-09",
+        "type": "ACTUAL"
+      },
+      "why_stopped": "The study was discontinued due to slow recruitment, resulting from evolving clinical practices that reduced the use of maintenance oral corticosteroids for severe asthma treatment. The termination decision was not related to safety concerns.",
+      "lead_sponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 125,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Asthma"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Proportion of Subjects by Categorised Percent Reduction From Baseline in the Daily Maintenance OCS Dose at Week 28 Whilst Maintaining Asthma Control.",
+          "timeFrame": "Baseline to Week 28"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05398263",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02446912",
+      "sha256": "a25b55b713d52a8030aa9dd13420411b3f9a92d513312fc529811bd733315ef3",
+      "title": "Efficacy and Safety of Two Doses of Anifrolumab Compared to Placebo in Adult Subjects With Active Systemic Lupus Erythematosus",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2015-06-09",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 460,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Active Systemic Lupus Erythematosus"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Who Achieved a Systemic Lupus Erythematosus (SLE) Responder Index ≥4 (SRI[4]) at Week 52 (Original Analysis With Restricted Medication Rules)",
+          "timeFrame": "Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02446912",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02446899",
+      "sha256": "5229a3122c4ee1ebad0807c8c1cdbc39540a7a10d00d51a98de2827af13b3c8a",
+      "title": "Efficacy and Safety of Anifrolumab Compared to Placebo in Adult Subjects With Active Systemic Lupus Erythematosus",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2015-07-09",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 373,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Active Systemic Lupus Erythematosus"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants Who Achieved the British Isles Lupus Assessment Group Based Composite Lupus Assessment (BICLA) Response at Week 52",
+          "timeFrame": "Baseline; Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02446899",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03204331",
+      "sha256": "380c2877fdef10577861d6ffe49417b8d584edaff03cf5624bfb60f31a95560b",
+      "title": "SPIRIT 2: Efficacy and Safety Study of Relugolix in Women With Endometriosis-Associated Pain",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2017-11-01",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Myovant Sciences GmbH",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 623,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Endometriosis Related Pain"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage Of Participants Who Meet The Dysmenorrhea Responder Criteria At Week 24 Or End Of Treatment (EOT)",
+          "timeFrame": "Week 24 or EOT"
+        },
+        {
+          "measure": "Percentage Of Participants Who Meet The Non-Menstrual Pelvic Pain (NMPP) Responder Criteria At Week 24 Or EOT",
+          "timeFrame": "Week 24 or EOT"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03204331",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03204318",
+      "sha256": "84f1d6b6bf86e0b503e956c3b2e047e57872abfc3a7ab2b6fb1dc2d62dbe0293",
+      "title": "SPIRIT 1: Efficacy and Safety Study of Relugolix in Women With Endometriosis-Associated Pain",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2017-12-07",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Myovant Sciences GmbH",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 638,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Endometriosis Related Pain"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage Of Participants Who Meet The Dysmenorrhea Responder Criteria At Week 24 Or End Of Treatment (EOT)",
+          "timeFrame": "Week 24 or EOT"
+        },
+        {
+          "measure": "Percentage Of Participants Who Meet The Non-Menstrual Pelvic Pain (NMPP) Responder Criteria At Week 24 Or EOT",
+          "timeFrame": "Week 24 or EOT"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03204318",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04788511",
+      "sha256": "b3825c8849d2afce6bdf30abdbb801509a84892b5140eda442a9a54755cbbd55",
+      "title": "Research Study to Investigate How Well Semaglutide Works in People Living With Heart Failure and Obesity",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2021-03-16",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 529,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Obesity"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Change in Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ-CSS)",
+          "timeFrame": "From baseline (week 0) to end of treatment (week 52)"
+        },
+        {
+          "measure": "Change in Body Weight",
+          "timeFrame": "From baseline (week 0) to end of treatment (week 52)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04788511",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05371496",
+      "sha256": "6c4de158c4e19b92850fba6c4e5f0c7b6e2ff9c62d0f6d811833e68e7111ea4a",
+      "title": "Cardiac and Metabolic Effects of Semaglutide in Heart Failure With Preserved Ejection Fraction",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-09-06",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Mayo Clinic",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 81,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Cardiomyopathy",
+        "Heart Failure With Preserved Ejection Fraction (HFpEF)",
+        "Obesity"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Pulmonary Capillary Wedge Pressure (PCWP)",
+          "timeFrame": "Baseline, 12 months"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05371496",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04660643",
+      "sha256": "0bd3df969db6677eff58dba69a8e3a212d886e1232baff3bcfb244c1148b7db8",
+      "title": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight for the Maintenance of Weight Loss",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2021-03-29",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 783,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Obesity",
+        "Overweight"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Randomization in Body Weight at Week 88",
+          "timeFrame": "Randomization (Week 36), Week 88"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04660643",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04184622",
+      "sha256": "64488b5ab5235a255606950d7d3dbc3d830eb55b216712aad75b00afae37998e",
+      "title": "A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-12-04",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 2539,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Overweight",
+        "Obesity"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change From Baseline in Body Weight (Primary Treatment Period)",
+          "timeFrame": "Baseline, Week 72"
+        },
+        {
+          "measure": "Percentage of Participants Who Achieve ≥5% Body Weight Reduction (Primary Treatment Period)",
+          "timeFrame": "Week 72"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04184622",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03945188",
+      "sha256": "77b551d3dae748da2057ca7902ea847911d8f257f421939e85140dd7b935eee8",
+      "title": "Etrasimod Versus Placebo for the Treatment of Moderately to Severely Active Ulcerative Colitis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-06-13",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Arena Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 433,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving Clinical Remission at Week 12",
+          "timeFrame": "At Week 12"
+        },
+        {
+          "measure": "Percentage of Participants Achieving Clinical Remission at Week 52",
+          "timeFrame": "At Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03945188",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03996369",
+      "sha256": "1ebb155befefee71aa052ac88751f6655b6aa368206d013c6f343d59569f031c",
+      "title": "Etrasimod Versus Placebo as Induction Therapy in Moderately to Severely Active Ulcerative Colitis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2020-09-15",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Arena Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 354,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving Clinical Remission",
+          "timeFrame": "Week 12"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03996369",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04607837",
+      "sha256": "f7c83e52bd4a62d57f43a78fec7ea1f9d498d4bfa5641e5d0411f6b69a176c12",
+      "title": "Etrasimod Versus Placebo for the Treatment of Moderately Active Ulcerative Colitis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2021-04-12",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Pfizer",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 234,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Ulcerative Colitis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Achieving Clinical Remission (CR) at Week 52 Using Modified Mayo Score (MMS)",
+          "timeFrame": "Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04607837",
+      "readback_date": "2026-12-13"
+    }
+  ],
+  "publication_registry_population_notes": [
+    {
+      "nct_id": "NCT03570749",
+      "registry_total": 784,
+      "core_publication_n": 654,
+      "withdrawal_randomized": 154,
+      "note": "Different stages/populations, not independent cohorts."
+    },
+    {
+      "nct_id": "NCT05398263",
+      "registry_total": 125,
+      "published_treated": 122,
+      "planned": 207,
+      "note": "Early stop for recruitment, positive published primary endpoint; registry vs analysis population."
+    },
+    {
+      "nct_id": "NCT02446899",
+      "registry_total": 373,
+      "published_treated": 362,
+      "note": "Registry vs treated analysis population, exact disposition requires source review."
+    },
+    {
+      "nct_id": "NCT04660643",
+      "registry_total": 783,
+      "withdrawal_randomized": 670,
+      "note": "Lead-in and randomization populations differ."
+    },
+    {
+      "nct_id": "NCT04184622",
+      "registry_total": 2539,
+      "note": "Nested DXA substudy; no independent trial.",
+      "dxa_substudy_paired": 160
+    },
+    {
+      "nct_id": "NCT03945188",
+      "registry_total": 433,
+      "published_efficacy_denominator": 409,
+      "note": "Randomized vs published efficacy subset."
+    },
+    {
+      "nct_id": "NCT03996369",
+      "registry_total": 354,
+      "published_efficacy_denominator": 334,
+      "note": "Randomized vs published efficacy subset."
+    }
+  ],
+  "source_record_notes": [
+    "AD SOLO-CONTINUE NCT02395133 is publication-linked but not among the 19 direct registry readbacks in this batch.",
+    "TRuE-V withdrawal bibliographic record inspected; no numeric extraction.",
+    "Use dated publication and official registry start separately; no inferred sponsor decisions."
+  ]
+}
