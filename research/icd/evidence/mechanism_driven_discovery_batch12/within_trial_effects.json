@@ -1,0 +1,68 @@
+[
+  {
+    "nct_id": "NCT05321069",
+    "endpoint": "52-week FVC change, 18mg",
+    "active": -114.7,
+    "placebo": -183.5,
+    "published_difference": 68.8,
+    "ci": [
+      30.3,
+      107.4
+    ],
+    "unit": "mL",
+    "source_id": "ipf_fibroneer",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "nct_id": "NCT05321082",
+    "endpoint": "52-week FVC change, 18mg",
+    "active": -98.6,
+    "placebo": -165.8,
+    "published_difference": 67.2,
+    "ci": [
+      31.9,
+      102.5
+    ],
+    "unit": "mL",
+    "source_id": "ild_fibroneer",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "nct_id": "NCT02597933",
+    "endpoint": "annual FVC decline",
+    "active": -52.4,
+    "placebo": -93.3,
+    "published_difference": 41.0,
+    "ci": [
+      2.9,
+      79.0
+    ],
+    "p": 0.04,
+    "sensitivity_p_range": [
+      0.06,
+      0.1
+    ],
+    "unit": "mL/year",
+    "source_id": "ssc_senscis",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "nct_id": "NCT03890120",
+    "endpoint": "96-week histologic progression",
+    "active_n": 41,
+    "active_total": 133,
+    "placebo_n": 21,
+    "placebo_total": 64,
+    "raw_active_percent": 30.827067669172934,
+    "raw_placebo_percent": 32.8125,
+    "published_difference": -1.4,
+    "ci": [
+      -15.2,
+      12.3
+    ],
+    "p": 0.42,
+    "unit": "percentage points",
+    "source_id": "psc_primis",
+    "cross_trial_ranking_valid": false
+  }
+]

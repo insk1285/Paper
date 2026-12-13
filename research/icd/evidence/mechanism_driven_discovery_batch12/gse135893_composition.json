@@ -1,0 +1,271 @@
+{
+  "cells": 114396,
+  "sample_name_keys": 30,
+  "orig_ident_keys": 43,
+  "orig_ident_keys_with_multiple_sample_names": 0,
+  "sample_keys_with_multiple_orig_ident": 12,
+  "groups": {
+    "Control": {
+      "sample_keys": 10,
+      "cells": 31644,
+      "target_cell_labels": {
+        "KRT5-/KRT17+": {
+          "sample_keys_with_parent_cells": 10,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.6604292790313704,
+          "parent_cells": 8430,
+          "target_cells": 13
+        },
+        "Transitional AT2": {
+          "sample_keys_with_parent_cells": 10,
+          "sample_keys_with_target_cells": 10,
+          "median_within_parent_percent": 3.1516360527474805,
+          "min_within_parent_percent": 0.4807692307692308,
+          "max_within_parent_percent": 9.832635983263598,
+          "parent_cells": 8430,
+          "target_cells": 443
+        },
+        "HAS1 High Fibroblasts": {
+          "sample_keys_with_parent_cells": 10,
+          "sample_keys_with_target_cells": 0,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.0,
+          "parent_cells": 565,
+          "target_cells": 0
+        },
+        "Myofibroblasts": {
+          "sample_keys_with_parent_cells": 10,
+          "sample_keys_with_target_cells": 9,
+          "median_within_parent_percent": 26.77391729875214,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 48.69565217391305,
+          "parent_cells": 565,
+          "target_cells": 196
+        }
+      }
+    },
+    "ILD": {
+      "sample_keys": 1,
+      "cells": 4006,
+      "target_cell_labels": {
+        "KRT5-/KRT17+": {
+          "sample_keys_with_parent_cells": 1,
+          "sample_keys_with_target_cells": 1,
+          "median_within_parent_percent": 3.2059186189889024,
+          "min_within_parent_percent": 3.2059186189889024,
+          "max_within_parent_percent": 3.2059186189889024,
+          "parent_cells": 811,
+          "target_cells": 26
+        },
+        "Transitional AT2": {
+          "sample_keys_with_parent_cells": 1,
+          "sample_keys_with_target_cells": 1,
+          "median_within_parent_percent": 2.7127003699136867,
+          "min_within_parent_percent": 2.7127003699136867,
+          "max_within_parent_percent": 2.7127003699136867,
+          "parent_cells": 811,
+          "target_cells": 22
+        },
+        "HAS1 High Fibroblasts": {
+          "sample_keys_with_parent_cells": 1,
+          "sample_keys_with_target_cells": 0,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.0,
+          "parent_cells": 93,
+          "target_cells": 0
+        },
+        "Myofibroblasts": {
+          "sample_keys_with_parent_cells": 1,
+          "sample_keys_with_target_cells": 1,
+          "median_within_parent_percent": 48.38709677419355,
+          "min_within_parent_percent": 48.38709677419355,
+          "max_within_parent_percent": 48.38709677419355,
+          "parent_cells": 93,
+          "target_cells": 45
+        }
+      }
+    },
+    "IPF": {
+      "sample_keys": 12,
+      "cells": 57682,
+      "target_cell_labels": {
+        "KRT5-/KRT17+": {
+          "sample_keys_with_parent_cells": 12,
+          "sample_keys_with_target_cells": 10,
+          "median_within_parent_percent": 1.0936957380818375,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 10.920034393809114,
+          "parent_cells": 24891,
+          "target_cells": 374
+        },
+        "Transitional AT2": {
+          "sample_keys_with_parent_cells": 12,
+          "sample_keys_with_target_cells": 11,
+          "median_within_parent_percent": 0.6631448408344545,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 8.457374830852503,
+          "parent_cells": 24891,
+          "target_cells": 581
+        },
+        "HAS1 High Fibroblasts": {
+          "sample_keys_with_parent_cells": 12,
+          "sample_keys_with_target_cells": 1,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 16.213768115942027,
+          "parent_cells": 3015,
+          "target_cells": 179
+        },
+        "Myofibroblasts": {
+          "sample_keys_with_parent_cells": 12,
+          "sample_keys_with_target_cells": 12,
+          "median_within_parent_percent": 41.74159174159174,
+          "min_within_parent_percent": 4.800724637681159,
+          "max_within_parent_percent": 70.0,
+          "parent_cells": 3015,
+          "target_cells": 813
+        }
+      }
+    },
+    "NSIP": {
+      "sample_keys": 3,
+      "cells": 8638,
+      "target_cell_labels": {
+        "KRT5-/KRT17+": {
+          "sample_keys_with_parent_cells": 3,
+          "sample_keys_with_target_cells": 1,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.1592356687898089,
+          "parent_cells": 853,
+          "target_cells": 1
+        },
+        "Transitional AT2": {
+          "sample_keys_with_parent_cells": 3,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 2.388535031847134,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 3.045685279187817,
+          "parent_cells": 853,
+          "target_cells": 21
+        },
+        "HAS1 High Fibroblasts": {
+          "sample_keys_with_parent_cells": 3,
+          "sample_keys_with_target_cells": 0,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.0,
+          "parent_cells": 800,
+          "target_cells": 0
+        },
+        "Myofibroblasts": {
+          "sample_keys_with_parent_cells": 3,
+          "sample_keys_with_target_cells": 3,
+          "median_within_parent_percent": 25.0,
+          "min_within_parent_percent": 9.25925925925926,
+          "max_within_parent_percent": 31.232876712328768,
+          "parent_cells": 800,
+          "target_cells": 237
+        }
+      }
+    },
+    "Sarcoidosis": {
+      "sample_keys": 2,
+      "cells": 4891,
+      "target_cell_labels": {
+        "KRT5-/KRT17+": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 1.0310886216337989,
+          "min_within_parent_percent": 0.42283298097251587,
+          "max_within_parent_percent": 1.639344262295082,
+          "parent_cells": 900,
+          "target_cells": 9
+        },
+        "Transitional AT2": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 1.042476395126033,
+          "min_within_parent_percent": 0.21141649048625794,
+          "max_within_parent_percent": 1.873536299765808,
+          "parent_cells": 900,
+          "target_cells": 9
+        },
+        "HAS1 High Fibroblasts": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 0,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.0,
+          "parent_cells": 175,
+          "target_cells": 0
+        },
+        "Myofibroblasts": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 47.26851851851852,
+          "min_within_parent_percent": 17.037037037037038,
+          "max_within_parent_percent": 77.5,
+          "parent_cells": 175,
+          "target_cells": 54
+        }
+      }
+    },
+    "cHP": {
+      "sample_keys": 2,
+      "cells": 7535,
+      "target_cell_labels": {
+        "KRT5-/KRT17+": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 3.5737491877842755,
+          "min_within_parent_percent": 2.4691358024691357,
+          "max_within_parent_percent": 4.678362573099415,
+          "parent_cells": 1440,
+          "target_cells": 62
+        },
+        "Transitional AT2": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 3.8367523747640706,
+          "min_within_parent_percent": 0.823045267489712,
+          "max_within_parent_percent": 6.8504594820384295,
+          "parent_cells": 1440,
+          "target_cells": 84
+        },
+        "HAS1 High Fibroblasts": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 0,
+          "median_within_parent_percent": 0.0,
+          "min_within_parent_percent": 0.0,
+          "max_within_parent_percent": 0.0,
+          "parent_cells": 584,
+          "target_cells": 0
+        },
+        "Myofibroblasts": {
+          "sample_keys_with_parent_cells": 2,
+          "sample_keys_with_target_cells": 2,
+          "median_within_parent_percent": 58.22238719788831,
+          "min_within_parent_percent": 49.629629629629626,
+          "max_within_parent_percent": 66.815144766147,
+          "parent_cells": 584,
+          "target_cells": 367
+        }
+      }
+    }
+  },
+  "source_labels_only": true,
+  "donor_independence_verified": false,
+  "disease_specificity_validated": false,
+  "treatment_response_validated": false,
+  "expression_analysis_performed": false,
+  "independent_validation": false,
+  "interpretation": "Sample-level proportions of submitter-annotated recovered cells within parent compartment. No new annotation, cell-level p values, differential expression, abundance correction or causal inference. Explant/dissociation and small non-IPF groups limit comparison; NSIP is not automatically SSc.",
+  "source_sha256": "5c67b3717375859aafc4463024847cf30d7af7bb9d5f4ad9a5364ee6d7726bf5",
+  "source_bytes": 3354014,
+  "overlap_appraisal": "Published 2025 reanalysis (PMC11755616) reports 180 HAS1-high cells concentrated in one IPF patient. Current submitter metadata count 179; same-source reproducibility check, not a new discovery. Source version/analysis subset may explain one-cell count difference."
+}
