@@ -86,8 +86,14 @@ jobs:
           path: inventory/
           retention-days: 90
           if-no-files-found: error
-      - name: Collect all scope-priority abstracts
-        run: PYTHONPATH=src python src/icd_other_linked_learning_inventory.py acquire --inventory inventory --output abstracts
+      - name: Restore verified partial acquisition
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/49120639040" | jq -e '.name=="ICD other-linked priority abstract acquisition" and .head_branch=="main" and .conclusion=="failure" and .head_repository.full_name==.repository.full_name'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/49120639040/artifacts" | jq -e '[.artifacts[]|select(.expired==false and .name=="icd-other-linked-priority-abstracts-49120639040")]|length==1'
+          gh run download 49120639040 --repo "$GITHUB_REPOSITORY" --name icd-other-linked-priority-abstracts-49120639040 --dir prior
+      - name: Collect remaining scope-priority abstracts
+        run: PYTHONPATH=src python src/icd_other_linked_learning_inventory.py acquire --inventory inventory --output abstracts --prior prior --receipt "$PIN/resume_49120639040.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

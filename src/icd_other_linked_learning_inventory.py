@@ -6,7 +6,7 @@ defined by missing academic evidence plus a singleton clinical scope, not
 by a numerical quota. Existing digest abstracts and integrity flags route
 separately. No efficacy, origin, novelty or scientific adequacy inference.
 """
-import argparse, collections as C, hashlib, json, re
+import argparse, collections as C, hashlib, json, re, shutil, time, http.client
 from pathlib import Path
 from icd_clinical_direct_source_review import timing,parse_abstracts
 from icd_clinical_chronology import requests
@@ -124,29 +124,73 @@ def build(chrono,landscape,digest,routefile,out):
     print(json.dumps(summary,sort_keys=True),flush=True)
     return summary
 
-def acquire(inventory,out):
-    """Rate-limited collection; every selected PMID attempted. No silent retry
-    of successful batches; if a run fails, the checkpoint and partial source
-    records remain in the artifact for subsequent explicit recovery."""
+def canonical_ids_sha(ids):
+    return hashlib.sha256(json.dumps(ids,separators=(",",":")).encode()).hexdigest()
+
+def validate_resume(ids,prior,receipt):
+    ck=load(prior/"checkpoint.json")
+    if ck["expected"]!=len(ids) or ck["complete"] or not 0<ck["attempted"]<len(ids):
+        raise ValueError("invalid resume checkpoint")
+    if canonical_ids_sha(ids)!=receipt["priority_ids_canonical_sha256"]:
+        raise ValueError("resume priority identity mismatch")
+    for k in ("expected","attempted","returned","abstracts_present"):
+        if ck[k]!=receipt[k]:raise ValueError("resume count mismatch: "+k)
+    for fn,key in (("checkpoint.json","prior_checkpoint_sha256"),("abstract_records.jsonl","prior_records_sha256")):
+        if hash_file(prior/fn)!=receipt[key]:raise ValueError("resume artifact hash mismatch: "+fn)
+    attempted=ck["attempted"];seen=set();with_abstract=0
+    for r in rows(prior/"abstract_records.jsonl"):
+        i=r["pmid"]
+        if i in seen or not re.fullmatch(r"[0-9a-f]{64}",r["source_xml_sha256"]):
+            raise ValueError("invalid prior record")
+        seen.add(i);with_abstract+=bool(r["abstract_sections"])
+    if len(seen)!=ck["returned"] or with_abstract!=ck["abstracts_present"] or not seen<=set(ids[:attempted]):
+        raise ValueError("resume record identity/count mismatch")
+    if len(seen)!=attempted:raise ValueError("prior attempted XML gaps require separate recovery")
+    return attempted,seen,with_abstract
+
+def fetch_abstract_batch(batch):
+    # IncompleteRead is an HTTPException rather than OSError and escaped
+    # the existing transport retry handler. Retry only incomplete bodies,
+    # with bounded backoff; all other provider errors retain their behavior.
+    for attempt in range(3):
+        try:return parse_abstracts(requests("efetch",batch),batch)
+        except http.client.IncompleteRead:
+            if attempt==2:raise
+            time.sleep(5*(2**attempt))
+
+def acquire(inventory,out,prior=None,receipt=None):
+    """Resume only a verified prefix, never request already obtained IDs.
+    Preserve partial data on error; no claim of scientific review."""
     out.mkdir(parents=True,exist_ok=True)
     ids=load(inventory/"priority_abstract_ids.json");s=load(inventory/"summary.json")
     if len(ids)!=len(set(ids)) or len(ids)!=s["priority_abstract_pmids"]:raise ValueError("priority identity mismatch")
-    if (out/"abstract_records.jsonl").exists():raise ValueError("refuse overwrite; preserve partial readback")
+    target=out/"abstract_records.jsonl"
+    if target.exists():raise ValueError("refuse overwrite; preserve partial readback")
     returned=set();with_abstract=0;attempted=0
-    write(out/"checkpoint.json",{"expected":len(ids),"attempted":0,"returned":0,"abstracts_present":0,"complete":False})
-    with (out/"abstract_records.jsonl").open("w",encoding="utf-8") as f:
-        for offset in range(0,len(ids),150):
-            batch=ids[offset:offset+150]
-            got=parse_abstracts(requests("efetch",batch),batch)
+    if (prior is None)!=(receipt is None):raise ValueError("resume requires prior and receipt")
+    if prior is not None:
+        attempted,returned,with_abstract=validate_resume(ids,prior,load(receipt))
+        shutil.copyfile(prior/"abstract_records.jsonl",target)
+    initial=attempted
+    provenance={"expected":len(ids),"resumed_prefix":initial,"priority_ids_canonical_sha256":canonical_ids_sha(ids),
+                "source_inventory_summary_sha256":hash_file(inventory/"summary.json"),
+                "resume_receipt_sha256":hash_file(receipt) if receipt else None}
+    def checkpoint(complete=False):
+        write(out/"checkpoint.json",{**provenance,"attempted":attempted,"returned":len(returned),"abstracts_present":with_abstract,"complete":complete})
+    checkpoint()
+    with target.open("a",encoding="utf-8",newline="\n") as f:
+        for offset in range(initial,len(ids),75):
+            batch=ids[offset:offset+75]
+            got=fetch_abstract_batch(batch)
             if returned&set(got):raise ValueError("duplicate returned PMID")
             for i,r in got.items():
                 returned.add(i);with_abstract+=bool(r["abstract_sections"])
                 emit(f,r)
             f.flush();attempted+=len(batch)
-            write(out/"checkpoint.json",{"expected":len(ids),"attempted":attempted,"returned":len(returned),"abstracts_present":with_abstract,"complete":False})
+            checkpoint()
             print("PRIORITY_ABSTRACT_BATCH",attempted,len(returned),with_abstract,len(ids),flush=True)
     write(out/"missing_pmids.json",sorted(set(ids)-returned,key=int))
-    summary={"expected":len(ids),"attempted":attempted,"returned":len(returned),"abstracts_present":with_abstract,"xml_missing":len(ids)-len(returned),"xml_without_abstract":len(returned)-with_abstract,"complete":True,"source_inventory_summary_sha256":hash_file(inventory/"summary.json"),"source_priority_ids_sha256":hash_file(inventory/"priority_abstract_ids.json"),"scientific_scope_reviewed":0,"full_text_reviewed":0,"validated_novelty":0}
+    summary={**provenance,"attempted":attempted,"returned":len(returned),"abstracts_present":with_abstract,"xml_missing":len(ids)-len(returned),"xml_without_abstract":len(returned)-with_abstract,"complete":True,"source_priority_ids_sha256":hash_file(inventory/"priority_abstract_ids.json"),"scientific_scope_reviewed":0,"full_text_reviewed":0,"validated_novelty":0}
     write(out/"checkpoint.json",summary);write(out/"summary.json",summary)
     print(json.dumps(summary,sort_keys=True),flush=True)
 
@@ -156,6 +200,7 @@ if __name__=="__main__":
     for n in ("chronology","landscape","digest","learning-routes","output"):b.add_argument("--"+n,type=Path,required=True)
     b=sub.add_parser("acquire")
     for n in ("inventory","output"):b.add_argument("--"+n,type=Path,required=True)
+    b.add_argument("--prior",type=Path);b.add_argument("--receipt",type=Path)
     a=p.parse_args()
     if a.mode=="inventory":build(a.chronology,a.landscape,a.digest,a.learning_routes,a.output)
-    else:acquire(a.inventory,a.output)
+    else:acquire(a.inventory,a.output,a.prior,a.receipt)
