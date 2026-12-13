@@ -100,8 +100,14 @@ jobs:
           assert all(r["analysis_count"] is None for r in rows if r["warnings"].get("quotedphrasesnotfound"))
           assert all(r["raw_status"]=="query_warning" for r in rows)
           assert report["new_pubmed_requests"]==0 and report["validated_novelty"]==0
-          assert report["molecular_subtype_evidence"]["reviewed_reference_schemes"]==23
-          assert report["molecular_subtype_research"]["reference_labels"]==77
+          # Historical baseline is a lower bound; validate exact current registry totals.
+          from icd_molecular_subtype import references
+          schemes=references()
+          labels=sum(len(r["labels"]) for r in schemes)
+          assert len(schemes)>=23 and labels>=77
+          assert report["molecular_subtype_evidence"]["reviewed_reference_schemes"]==len(schemes)
+          assert report["molecular_subtype_evidence"]["reference_labels"]==labels
+          assert report["molecular_subtype_research"]["reference_labels"]==labels
           assert report["disease_scope_review"]["typing_paper_dossiers"]>=153
           assert report["repair_followup_activation"]["eligible_codes"]==5
           assert report["repair_followup_activation"]["returned"]==0

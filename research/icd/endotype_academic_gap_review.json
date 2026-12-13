@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "rules": [
+    {
+      "code": "A26",
+      "aliases": [
+        "erysipeloid",
+        "erysipelothrix rhusiopathiae infection"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "30304305",
+        "40727474",
+        "41293903"
+      ],
+      "note": "Distinguish bacterial erysipeloid from carcinoma or leishmaniasis with similar descriptors."
+    },
+    {
+      "code": "A32",
+      "aliases": [
+        "listeriosis",
+        "listeria monocytogenes infection",
+        "listeria infection"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [
+        "15460335"
+      ],
+      "note": "Separate human disease from veterinary and model-only evidence."
+    },
+    {
+      "code": "A38",
+      "aliases": [
+        "scarlet fever",
+        "scarlatina"
+      ],
+      "route": "prevention_vs_treatment",
+      "hold_pmids": [],
+      "note": "Separate scarlet fever from general GAS pharyngitis and prevention."
+    },
+    {
+      "code": "A42",
+      "aliases": [
+        "actinomycosis",
+        "pulmonary actinomycosis",
+        "cervicofacial actinomycosis"
+      ],
+      "route": "rare_infection_scope",
+      "hold_pmids": [],
+      "note": "Site, diagnostic confirmation and treatment population matter."
+    },
+    {
+      "code": "A43",
+      "aliases": [
+        "nocardiosis",
+        "disseminated nocardiosis",
+        "pulmonary nocardiosis"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [
+        "35154103"
+      ],
+      "note": "Separate human disease and fish/veterinary disease."
+    },
+    {
+      "code": "A57",
+      "aliases": [
+        "chancroid",
+        "haemophilus ducreyi infection"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [],
+      "note": "Genital ulcer disease, organism infection and experimental host response are separate."
+    },
+    {
+      "code": "A58",
+      "aliases": [
+        "granuloma inguinale",
+        "donovanosis"
+      ],
+      "route": "rare_infection_scope",
+      "hold_pmids": [],
+      "note": "Separate other genital ulcer causes."
+    },
+    {
+      "code": "B15",
+      "aliases": [
+        "acute hepatitis a",
+        "hepatitis a infection",
+        "hepatitis a"
+      ],
+      "route": "prevention_vs_treatment",
+      "hold_pmids": [],
+      "note": "Vaccination or prevention is not acute infection treatment."
+    },
+    {
+      "code": "B16",
+      "aliases": [
+        "acute hepatitis b",
+        "acute hepatitis b infection"
+      ],
+      "route": "acute_chronic_scope",
+      "hold_pmids": [],
+      "note": "Do not equate chronic HBV, acute infection and vaccination."
+    },
+    {
+      "code": "B41",
+      "aliases": [
+        "paracoccidioidomycosis"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [],
+      "note": "Distinguish fungal experimental findings from human outcomes."
+    },
+    {
+      "code": "B72",
+      "aliases": [
+        "dracunculiasis",
+        "guinea worm disease"
+      ],
+      "route": "prevention_vs_treatment",
+      "hold_pmids": [],
+      "note": "Eradication and animal reservoir studies are separate from therapy."
+    },
+    {
+      "code": "B75",
+      "aliases": [
+        "trichinellosis",
+        "trichinosis"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [],
+      "note": "Separate animal and human infection evidence."
+    },
+    {
+      "code": "B87",
+      "aliases": [
+        "myiasis",
+        "cutaneous myiasis",
+        "wound myiasis"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [
+        "37363930",
+        "39086482",
+        "40811899"
+      ],
+      "note": "Do not transfer fly development or livestock evidence directly to human myiasis."
+    },
+    {
+      "code": "D22",
+      "aliases": [
+        "congenital melanocytic nevus",
+        "congenital melanocytic nevi",
+        "large and giant congenital melanocytic nevi",
+        "melanocytic nevus",
+        "melanocytic nevi"
+      ],
+      "route": "narrow_molecular_indication",
+      "hold_pmids": [],
+      "note": "Congenital giant nevi are narrower than all melanocytic nevi."
+    },
+    {
+      "code": "E00",
+      "aliases": [
+        "congenital iodine deficiency syndrome",
+        "congenital iodine-deficiency syndrome"
+      ],
+      "route": "etiology_specific",
+      "hold_pmids": [],
+      "note": "Do not equate all hypothyroidism or thyroid cancer."
+    },
+    {
+      "code": "E29",
+      "aliases": [
+        "testicular dysfunction",
+        "testicular hypofunction",
+        "male hypogonadism"
+      ],
+      "route": "etiology_specific",
+      "hold_pmids": [],
+      "note": "Endocrine primary disease versus secondary or toxic injury."
+    },
+    {
+      "code": "E42",
+      "aliases": [
+        "marasmic kwashiorkor"
+      ],
+      "route": "nutrition_intervention_scope",
+      "hold_pmids": [],
+      "note": "Combined malnutrition phenotype, not all malnutrition."
+    },
+    {
+      "code": "E60",
+      "aliases": [
+        "dietary zinc deficiency",
+        "zinc deficiency"
+      ],
+      "route": "nutrition_intervention_scope",
+      "hold_pmids": [],
+      "note": "Dietary deficiency versus supplementation and nonspecific biochemical status."
+    },
+    {
+      "code": "E86",
+      "aliases": [
+        "volume depletion",
+        "hypovolemia",
+        "hypovolaemia"
+      ],
+      "route": "syndrome_context",
+      "hold_pmids": [],
+      "note": "Underlying disease and dehydration interventions need separation."
+    },
+    {
+      "code": "F90",
+      "aliases": [
+        "attention deficit hyperactivity disorder",
+        "attention-deficit/hyperactivity disorder",
+        "ADHD",
+        "hyperkinetic disorder"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "31236685"
+      ],
+      "note": "WHO F90 hyperkinetic disorders are behavioral/developmental; extrapyramidal hyperkinetic movement disorders are not equivalent. ADHD is a candidate crosswalk, not identical diagnostic criteria."
+    },
+    {
+      "code": "H34",
+      "aliases": [
+        "retinal vein occlusion",
+        "central retinal vein occlusion",
+        "branch retinal vein occlusion",
+        "retinal artery occlusion",
+        "retinal vascular occlusion"
+      ],
+      "route": "narrow_molecular_indication",
+      "hold_pmids": [],
+      "note": "Vascular occlusion subtypes require separate evaluation."
+    },
+    {
+      "code": "I25",
+      "aliases": [
+        "chronic ischemic heart disease",
+        "chronic ischaemic heart disease",
+        "chronic coronary syndrome",
+        "stable coronary artery disease",
+        "stable angina",
+        "coronary artery disease"
+      ],
+      "route": "narrow_molecular_indication",
+      "hold_pmids": [],
+      "note": "Separate acute coronary syndromes and narrower coronary phenotypes."
+    },
+    {
+      "code": "I69",
+      "aliases": [
+        "sequelae of cerebrovascular disease",
+        "stroke sequelae",
+        "post-stroke sequelae",
+        "chronic stroke"
+      ],
+      "route": "rehabilitation_scope",
+      "hold_pmids": [],
+      "note": "Separate acute stroke treatment and late sequelae."
+    },
+    {
+      "code": "I83",
+      "aliases": [
+        "varicose veins",
+        "varicose veins of lower extremities",
+        "lower limb varicose veins"
+      ],
+      "route": "device_scope",
+      "hold_pmids": [],
+      "note": "Procedural and device trials may not be included in drug census."
+    },
+    {
+      "code": "J13",
+      "aliases": [
+        "pneumococcal pneumonia",
+        "streptococcus pneumoniae pneumonia"
+      ],
+      "route": "prevention_vs_treatment",
+      "hold_pmids": [],
+      "note": "Separate organism-defined pneumonia from broad CAP and vaccines."
+    },
+    {
+      "code": "J14",
+      "aliases": [
+        "haemophilus influenzae pneumonia",
+        "pneumonia due to haemophilus influenzae"
+      ],
+      "route": "prevention_vs_treatment",
+      "hold_pmids": [],
+      "note": "Separate Hib prevention, colonization and pneumonia."
+    },
+    {
+      "code": "L00",
+      "aliases": [
+        "staphylococcal scalded skin syndrome",
+        "scalded skin syndrome"
+      ],
+      "route": "rare_infection_scope",
+      "hold_pmids": [],
+      "note": "Separate clinical toxin-mediated syndrome from generic staphylococcal infection."
+    },
+    {
+      "code": "L26",
+      "aliases": [
+        "exfoliative dermatitis",
+        "erythroderma"
+      ],
+      "route": "syndrome_context",
+      "hold_pmids": [],
+      "note": "Secondary erythroderma requires causal diagnosis."
+    },
+    {
+      "code": "L42",
+      "aliases": [
+        "pityriasis rosea"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "38951791"
+      ],
+      "note": "Drug-induced PR-like eruption is not necessarily idiopathic PR."
+    },
+    {
+      "code": "L52",
+      "aliases": [
+        "erythema nodosum"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "33769734",
+        "35141236",
+        "35733868",
+        "38623372",
+        "38715615",
+        "38865430",
+        "39633525"
+      ],
+      "note": "Separate leprosy-associated ENL from conventional erythema nodosum; retain IBD-associated EN only as scoped context."
+    },
+    {
+      "code": "M00",
+      "aliases": [
+        "pyogenic arthritis",
+        "septic arthritis",
+        "bacterial arthritis"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "34435004",
+        "34745107"
+      ],
+      "note": "PAPA autoinflammatory syndrome is not infectious pyogenic arthritis."
+    },
+    {
+      "code": "M42",
+      "aliases": [
+        "spinal osteochondrosis",
+        "scheuermann disease",
+        "scheuermann's disease"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "24896743"
+      ],
+      "note": "Axial spondyloarthritis is not spinal osteochondrosis."
+    },
+    {
+      "code": "M50",
+      "aliases": [
+        "cervical disc disorder",
+        "cervical disc disease",
+        "cervical disc herniation",
+        "cervical disc degeneration"
+      ],
+      "route": "device_scope",
+      "hold_pmids": [],
+      "note": "Separate cervical and lumbar disease; device/surgery out of drug scope."
+    },
+    {
+      "code": "O40",
+      "aliases": [
+        "polyhydramnios",
+        "idiopathic polyhydramnios"
+      ],
+      "route": "etiology_specific",
+      "hold_pmids": [],
+      "note": "Separate maternal, fetal and idiopathic causes."
+    },
+    {
+      "code": "P23",
+      "aliases": [
+        "congenital pneumonia",
+        "neonatal congenital pneumonia"
+      ],
+      "route": "etiology_specific",
+      "hold_pmids": [],
+      "note": "Separate congenital and postnatally acquired neonatal infections."
+    },
+    {
+      "code": "Q03",
+      "aliases": [
+        "congenital hydrocephalus",
+        "genetic congenital hydrocephalus"
+      ],
+      "route": "device_scope",
+      "hold_pmids": [],
+      "note": "Separate congenital etiologies from acquired hydrocephalus and surgery; molecular treatment not inferred."
+    }
+  ],
+  "appraisals": [
+    {
+      "code": "D22",
+      "scope": "Large/giant congenital melanocytic nevi",
+      "finding": "Documented NRAS mosaic etiology and registered molecularly selected MEK-inhibitor trial; not a missing development field.",
+      "trial": "NCT07891286",
+      "sponsor": "National Cancer Institute (NCI)",
+      "asset": "mirdametinib",
+      "prior_developer": "SpringWorks Therapeutics (FDA approval in NF1, not in CMN)",
+      "expected_start": "2027-01-04",
+      "status": "NOT_YET_RECRUITING",
+      "question": "Can lesion-level mosaic genotype and cellular state explain heterogeneous response beyond pERK and diameter, including discordant local lesions? First appraise trial biopsies and prior studies; independent patient-level evidence needed.",
+      "overlap": "Registered trial already evaluates serial-biopsy pERK, size, satellite nevi, safety and quality of life. Not a claim of no prior research.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/23392294/",
+        "https://www.fda.gov/drugs/cancer-approvals/fda-approves-mirdametinib-adult-and-pediatric-patients-neurofibromatosis-type-1-who-have-symptomatic",
+        "https://clinicaltrials.gov/study/NCT07891286"
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "code": "Q03",
+      "scope": "Genetic congenital hydrocephalus",
+      "finding": "2020 exome and 2022 neuroprogenitor studies challenge the assumption that all cases are primary CSF fluid disorders. 2026 multiomic study of about 2700 trio exomes already connects cortical development and ventricular system.",
+      "question": "Within genotype-defined groups, can longitudinal neurodevelopmental outcomes after CSF diversion be predicted by prespecified molecular and structural markers beyond ventricular size and genotype? A new prospective study is an option.",
+      "overlap": "Neuroprogenitor mechanism and developmental ventricular-cortical relationship already established as research hypotheses; not novel in themselves. No efficacy of molecular treatment inferred.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/33077954/",
+        "https://pubmed.ncbi.nlm.nih.gov/35379995/",
+        "https://pubmed.ncbi.nlm.nih.gov/42418557/"
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "code": "M35",
+      "scope": "Primary Sjogren disease",
+      "finding": "2021 whole-blood four-cluster endotypes, 2026 retrospective analyses of three randomized trials, and 2026 SSA-stratified single-cell work address distinct heterogeneity axes.",
+      "question": "Does a prospectively fixed joint blood-cell/serology model add independently reproducible prediction of organ-specific trajectory or treatment interaction beyond SSA and disease activity? Compare the two published axes without assuming equivalence.",
+      "overlap": "Existing four-cluster classification and therapy response analyses plus 333-participant single-cell study. Generic blood omics stratification is not novel.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/34112769/",
+        "https://pubmed.ncbi.nlm.nih.gov/41448992/",
+        "https://pubmed.ncbi.nlm.nih.gov/42703760/"
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    }
+  ],
+  "added_scheme_ids": [
+    "pdac_tumor_expression_2015",
+    "pdac_stroma_expression_2015",
+    "mibc_consensus_2020",
+    "hgsovca_tcga_expression_2011",
+    "hcc_tcga_integrative_2017",
+    "aml_genomic_selected_strata_2016",
+    "ssc_skin_intrinsic_2008",
+    "sjd_blood_four_2021",
+    "sjd_ssa_cell_state_2026",
+    "cmn_nras_mosaic_2013",
+    "ch_neuroprogenitor_genetic_2022"
+  ]
+}

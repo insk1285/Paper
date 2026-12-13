@@ -1,0 +1,74 @@
+name: ICD molecular endotype and academic gap scope review
+on:
+  pull_request:
+    paths:
+      - 'src/icd_endotype_academic_gap_review.py'
+      - 'tests/test_icd_endotype_academic_gap_review.py'
+      - 'research/icd/endotype_academic_gap_review.json'
+      - 'research/icd/molecular_subtype_reference.json'
+      - '.github/workflows/icd-endotype-academic-gap-review.yml'
+  workflow_dispatch:
+    inputs:
+      digest_run:
+        description: Successful main digest run ID
+        required: true
+        type: string
+      transfer_run:
+        description: Successful main incremental cross-disease review run ID
+        required: true
+        type: string
+      landscape_run:
+        description: Successful main clinical mechanism landscape run ID
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-endotype-academic-gap-review-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_endotype_academic_gap_review.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_*subtype*.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  audit:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DIGEST: ${{ inputs.digest_run }}
+      TRANSFER: ${{ inputs.transfer_run }}
+      LANDSCAPE: ${{ inputs.landscape_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source runs and restore artifacts
+        run: |
+          set -euo pipefail
+          verify() {
+            [[ "$1" =~ ^[0-9]+$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1" | jq -e --arg name "$2" '.name==$name and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_dispatch" or .event=="workflow_run")'
+          }
+          restore() {
+            local name
+            name=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1/artifacts" | jq -er --arg pattern "$2" '[.artifacts[]|select(.expired==false and (.name|test($pattern)))]|if length==1 then .[0].name else error("expected one artifact") end')
+            gh run download "$1" --repo "$GITHUB_REPOSITORY" --name "$name" --dir "$3"
+          }
+          verify "$DIGEST" "ICD acquired paper digest"
+          verify "$TRANSFER" "ICD incremental learning and cross-disease gap review"
+          verify "$LANDSCAPE" "ICD clinical mechanism and competitive landscape"
+          restore "$DIGEST" '^icd-paper-digest-[0-9]+$' digest
+          restore "$TRANSFER" "^icd-cross-disease-gap-review-$DIGEST-$LANDSCAPE$" transfer
+          restore "$LANDSCAPE" '^icd-clinical-mechanism-landscape-[0-9]+$' landscape
+      - run: python src/icd_endotype_academic_gap_review.py --digest digest --transfer transfer --landscape landscape --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-endotype-academic-gap-review-${{ inputs.digest_run }}-${{ inputs.landscape_run }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
