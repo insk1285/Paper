@@ -1,0 +1,33 @@
+{
+  "added_codes": [
+    "E87",
+    "I48",
+    "I87",
+    "N04",
+    "N30"
+  ],
+  "overlapping_parent_scopes_retained_separately": [
+    {
+      "code": "D57",
+      "id": "SCD_D57",
+      "source": "mechanism_driven_discovery_batch14.json"
+    },
+    {
+      "code": "B18",
+      "id": "CHB_B18",
+      "source": "mechanism_driven_discovery_batch16.json"
+    },
+    {
+      "code": "H35",
+      "id": "GA_AMD_H35",
+      "source": "mechanism_driven_discovery_batch18.json"
+    },
+    {
+      "code": "D66",
+      "id": "HA_D66",
+      "source": "mechanism_driven_discovery_batch24.json"
+    }
+  ],
+  "new_scope_count": 5,
+  "not_fresh_appraisal": true
+}

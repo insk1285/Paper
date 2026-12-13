@@ -1,0 +1,452 @@
+{
+  "total_candidates": 43,
+  "conditional_original": 26,
+  "held_original": 17,
+  "conditional_effective": 22,
+  "held_effective": 21,
+  "data_access_holds": 4,
+  "validated_novelty": 0,
+  "notes": "Historical decisions preserved; effective decisions include targeted reappraisals. No general certification of inherited scientific claims.",
+  "questions": [
+    {
+      "id": "HS_structural_inflammatory_discordance",
+      "codes": [
+        "L73"
+      ],
+      "decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/mechanism_driven_discovery_batch10.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_source_and_protocol_review"
+    },
+    {
+      "id": "IGAN_pathway_specific_interaction",
+      "codes": [
+        "N02"
+      ],
+      "decision": "hold_for_individual_trial_biomarkers_and_overlap",
+      "source": "research/icd/mechanism_driven_discovery_batch10.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_individual_trial_biomarkers_and_overlap"
+    },
+    {
+      "id": "IGAN_residual_chronicity",
+      "codes": [
+        "N02"
+      ],
+      "decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/mechanism_driven_discovery_batch10.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_source_and_protocol_review"
+    },
+    {
+      "id": "PBC_symptom_injury_discordance",
+      "codes": [
+        "K74"
+      ],
+      "decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/mechanism_driven_discovery_batch10.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_source_and_protocol_review"
+    },
+    {
+      "id": "HS_PBC_local_stromal_transfer",
+      "codes": [
+        "L73",
+        "K74"
+      ],
+      "decision": "hold_for_disease_matched_human_tissue",
+      "source": "research/icd/mechanism_driven_discovery_batch10.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_disease_matched_human_tissue"
+    },
+    {
+      "id": "EOE_cytokine_withdrawal_differentiation_recovery",
+      "codes": [
+        "K20"
+      ],
+      "decision": "conditional_functional_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch11.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_functional_overlap_review"
+    },
+    {
+      "id": "CSU_btk_recovery_serum_activity",
+      "codes": [
+        "L50"
+      ],
+      "decision": "hold_for_existing_withdrawal_biospecimen_overlap",
+      "source": "research/icd/mechanism_driven_discovery_batch11.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_existing_withdrawal_biospecimen_overlap"
+    },
+    {
+      "id": "CED_downstream_injury_after_antigen_block",
+      "codes": [
+        "K90"
+      ],
+      "decision": "conditional_functional_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch11.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_functional_overlap_review"
+    },
+    {
+      "id": "EOE_CED_epithelial_recovery_contrast",
+      "codes": [
+        "K20",
+        "K90"
+      ],
+      "decision": "hold_for_specific_cross_tissue_perturbation_and_data",
+      "source": "research/icd/mechanism_driven_discovery_batch11.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_specific_cross_tissue_perturbation_and_data"
+    },
+    {
+      "id": "IPF_native_matrix_pde4_response",
+      "codes": [
+        "J84"
+      ],
+      "decision": "conditional_functional_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch12.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_functional_overlap_review"
+    },
+    {
+      "id": "SSC_organ_specific_fibroblast_response",
+      "codes": [
+        "M34"
+      ],
+      "decision": "hold_for_matched_tissue_and_prior_interaction_review",
+      "source": "research/icd/mechanism_driven_discovery_batch12.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_matched_tissue_and_prior_interaction_review"
+    },
+    {
+      "id": "PSC_epithelial_immune_context_cholestasis",
+      "codes": [
+        "K83"
+      ],
+      "decision": "conditional_functional_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch12.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_functional_overlap_review"
+    },
+    {
+      "id": "FIBROSIS_state_conservation_vs_induction",
+      "codes": [
+        "J84",
+        "M34",
+        "K83"
+      ],
+      "decision": "hold_for_existing_cross_tissue_overlap_and_data",
+      "source": "research/icd/mechanism_driven_discovery_batch12.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_existing_cross_tissue_overlap_and_data"
+    },
+    {
+      "id": "MOG_functional_incremental_relapse",
+      "codes": [
+        "G37"
+      ],
+      "decision": "conditional_functional_incremental_validation",
+      "source": "research/icd/mechanism_driven_discovery_batch13.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_functional_incremental_validation"
+    },
+    {
+      "id": "MOG_complement_injury_state",
+      "codes": [
+        "G37",
+        "G36"
+      ],
+      "decision": "hold_for_direct_overlap_and_tissue_access",
+      "source": "research/icd/mechanism_driven_discovery_batch13.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_direct_overlap_and_tissue_access"
+    },
+    {
+      "id": "MS_progression_mechanism_vs_marker",
+      "codes": [
+        "G35"
+      ],
+      "decision": "hold_for_existing_multimodal_and_trial_biomarker_review",
+      "source": "research/icd/mechanism_driven_discovery_batch13.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_existing_multimodal_and_trial_biomarker_review"
+    },
+    {
+      "id": "AQP4_recovery_separate_from_prevention",
+      "codes": [
+        "G36",
+        "G37"
+      ],
+      "decision": "conditional_after_recovery_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch13.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_after_recovery_overlap_review"
+    },
+    {
+      "id": "SCD_post_editing_organ_increment",
+      "codes": [
+        "D57"
+      ],
+      "decision": "conditional_exact_post_editing_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch14.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_post_editing_overlap_review"
+    },
+    {
+      "id": "PNH_residual_anemia_overlap_validation",
+      "codes": [
+        "D59"
+      ],
+      "decision": "hold_for_direct_overlap_and_external_cohort",
+      "source": "research/icd/mechanism_driven_discovery_batch14.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_direct_overlap_and_external_cohort"
+    },
+    {
+      "id": "PKD_landmark_tubular_function_increment",
+      "codes": [
+        "Q61"
+      ],
+      "decision": "conditional_exact_combination_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch15.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_independent_landmark_data",
+      "reappraisal_source": "research/icd/question_reappraisal_batch20.json"
+    },
+    {
+      "id": "PAH_domain_distal_pvr_link",
+      "codes": [
+        "I27"
+      ],
+      "decision": "hold_for_direct_overlap_and_cohort_access",
+      "source": "research/icd/mechanism_driven_discovery_batch15.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_direct_overlap_and_cohort_access"
+    },
+    {
+      "id": "PTLD_external_phenotype_validation",
+      "codes": [
+        "A15"
+      ],
+      "decision": "conditional_exact_external_validation_review",
+      "source": "research/icd/mechanism_driven_discovery_batch16.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_external_validation_review"
+    },
+    {
+      "id": "CHB_source_marker_durability_review",
+      "codes": [
+        "B18"
+      ],
+      "decision": "hold_for_direct_overlap_and_cohort_access",
+      "source": "research/icd/mechanism_driven_discovery_batch16.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_direct_overlap_and_cohort_access"
+    },
+    {
+      "id": "CRC_spatial_state_increment_external",
+      "codes": [
+        "C18"
+      ],
+      "decision": "conditional_exact_joint_model_review",
+      "source": "research/icd/mechanism_driven_discovery_batch17.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_joint_model_review"
+    },
+    {
+      "id": "PDAC_native_state_broad_RAS_overlap",
+      "codes": [
+        "C25"
+      ],
+      "decision": "hold_for_current_correlative_results_and_access",
+      "source": "research/icd/mechanism_driven_discovery_batch17.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_current_correlative_results_and_access"
+    },
+    {
+      "id": "FIBROID_antagonist_genotype_increment",
+      "codes": [
+        "D25"
+      ],
+      "decision": "conditional_exact_joint_model_review",
+      "source": "research/icd/mechanism_driven_discovery_batch18.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_joint_model_review"
+    },
+    {
+      "id": "OA_continuous_state_function_overlap",
+      "codes": [
+        "M17"
+      ],
+      "decision": "hold_for_existing_overlap_and_longitudinal_data",
+      "source": "research/icd/mechanism_driven_discovery_batch18.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_existing_overlap_and_longitudinal_data"
+    },
+    {
+      "id": "FXS_joint_molecular_EEG_external_longitudinal",
+      "codes": [
+        "Q99"
+      ],
+      "decision": "conditional_exact_joint_model_review",
+      "source": "research/icd/mechanism_driven_discovery_batch19.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_joint_model_review"
+    },
+    {
+      "id": "SZ_m1_PET_cognition_increment",
+      "codes": [
+        "F20"
+      ],
+      "decision": "hold_for_direct_overlap_and_data_access",
+      "source": "research/icd/mechanism_driven_discovery_batch19.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_direct_overlap_and_data_access"
+    },
+    {
+      "id": "WD_early_copper_external_landmark",
+      "codes": [
+        "E83"
+      ],
+      "decision": "conditional_external_validation_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch20.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_external_validation_overlap_review"
+    },
+    {
+      "id": "HHT_genotype_akt_response_overlap",
+      "codes": [
+        "I78"
+      ],
+      "decision": "hold_for_trial_correlative_evidence",
+      "source": "research/icd/mechanism_driven_discovery_batch20.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_trial_correlative_evidence"
+    },
+    {
+      "id": "AP_endothelium_increment_external",
+      "codes": [
+        "K85"
+      ],
+      "decision": "conditional_exact_external_validation_review",
+      "source": "research/icd/mechanism_driven_discovery_batch21.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_external_validation_review"
+    },
+    {
+      "id": "CP_dynamic_QST_structure_overlap",
+      "codes": [
+        "K86"
+      ],
+      "decision": "hold_for_overlap_and_paired_longitudinal_data",
+      "source": "research/icd/mechanism_driven_discovery_batch21.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_overlap_and_paired_longitudinal_data"
+    },
+    {
+      "id": "SIL_post_cessation_SPP1_external_increment",
+      "codes": [
+        "J62"
+      ],
+      "decision": "conditional_exact_longitudinal_overlap_review",
+      "source": "research/icd/mechanism_driven_discovery_batch22.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_independent_post_cessation_longitudinal_data",
+      "reappraisal_source": "research/icd/question_reappraisal_batch21.json"
+    },
+    {
+      "id": "HP_preprint_endotype_validation_gate",
+      "codes": [
+        "J67"
+      ],
+      "decision": "hold_for_preprint_and_cohort_validation",
+      "source": "research/icd/mechanism_driven_discovery_batch22.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_preprint_and_cohort_validation"
+    },
+    {
+      "id": "SJ_iana_activity_symptom_discordance",
+      "codes": [
+        "M35"
+      ],
+      "decision": "conditional_exact_overlap_and_data_review",
+      "source": "research/icd/mechanism_driven_discovery_batch23.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_overlap_and_data_review"
+    },
+    {
+      "id": "PTS_established_symptom_increment",
+      "codes": [
+        "I87"
+      ],
+      "decision": "conditional_exact_overlap_and_data_review",
+      "source": "research/icd/mechanism_driven_discovery_batch24.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_overlap_and_data_review"
+    },
+    {
+      "id": "IC_hunner_post_ablation_recurrence_increment",
+      "codes": [
+        "N30"
+      ],
+      "decision": "conditional_exact_overlap_and_linked_data_review",
+      "source": "research/icd/mechanism_driven_discovery_batch25.json",
+      "validated_novelty": false,
+      "effective_decision": "conditional_exact_overlap_and_linked_data_review"
+    },
+    {
+      "id": "HD_G10",
+      "codes": [
+        "G10"
+      ],
+      "decision": "level2_conditional",
+      "source": "research/icd/level1_learning_batch13.json",
+      "validated_novelty": false,
+      "effective_decision": "level2_conditional"
+    },
+    {
+      "id": "DMD_G71",
+      "codes": [
+        "G71"
+      ],
+      "decision": "level2_conditional",
+      "source": "research/icd/level1_learning_batch13.json",
+      "validated_novelty": false,
+      "effective_decision": "level2_conditional"
+    },
+    {
+      "id": "ENDO_N80",
+      "codes": [
+        "N80"
+      ],
+      "decision": "level2_conditional",
+      "source": "research/icd/level1_learning_batch14.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_paired_longitudinal_data",
+      "reappraisal_source": "research/icd/question_reappraisal_batch19.json"
+    },
+    {
+      "id": "UC_K51",
+      "codes": [
+        "K51"
+      ],
+      "decision": "level2_conditional",
+      "source": "research/icd/level1_learning_batch14.json",
+      "validated_novelty": false,
+      "effective_decision": "hold_for_linked_randomized_data",
+      "reappraisal_source": "research/icd/question_reappraisal_batch19.json"
+    },
+    {
+      "id": "DENGUE_A97",
+      "codes": [
+        "A97"
+      ],
+      "decision": "level2_conditional",
+      "source": "research/icd/level1_learning_batch15.json",
+      "validated_novelty": false,
+      "effective_decision": "level2_conditional"
+    }
+  ]
+}

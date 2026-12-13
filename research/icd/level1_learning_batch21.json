@@ -1,0 +1,1205 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Six scoped qualitative reviews based on 18 retrieved priority abstracts. No new forced question, fresh registry readback, exhaustive novelty review or parent completion.",
+  "sources": [
+    {
+      "id": "tb_intensive",
+      "pmid": "26760084",
+      "archive": "priority_complete",
+      "finding": "817 Vietnamese adults (349 HIV-positive), intensified antimicrobial regimen did not improve 9-month survival; HR .94 (95% CI .73-1.22).",
+      "limitation": "Specific tested regimen, not evidence against every CNS-directed antimicrobial strategy.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26760084/",
+      "title": "Intensified Antituberculosis Therapy in Adults with Tuberculous Meningitis.",
+      "publication_date": "2016 Jan 14",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "783abb5d88d0454525ec1cfa8010d9e5ad1f57c4769a36b19aa73300d78f50e3",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "0fa1e3db8aeed3ed41e332df8e5919c746bd5789256e6ec9c985cdefde4b3fe4"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "bd3382b81bb6e844f4eedcc992d853291009d136d164790314497b39575e6619"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "47d41ab032f004766efb36dce413972e14a2c6caafd13559e70868cd83a0b662"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "729c9ca9cc9e2a26752f07b2f847a5dced18fff915bacdc959661258bd2bb59c"
+        }
+      ]
+    },
+    {
+      "id": "tb_asp",
+      "pmid": "29482717",
+      "archive": "priority_complete",
+      "finding": "120 HIV-negative adults, aspirin phase2 primary efficacy composite infarction/death not significant (p=.40). CSF lipid mediators showed thromboxane suppression and protectin changes.",
+      "limitation": "Small safety/efficacy trial, subgroup findings and target engagement do not establish clinical benefit.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29482717/",
+      "title": "A randomised double blind placebo controlled phase 2 trial of adjunctive aspirin for tuberculous meningitis in HIV-uninfected adults.",
+      "publication_date": "2018 Feb 27",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "18dacf5686cff99141d40760617f7e0695498a78d98d9385d371c376eb1f62a4",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02237365"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "decb6ba816bd86f79361b6e8776e224c18df92d9fe92ff8526851c1b08f5b634"
+        }
+      ]
+    },
+    {
+      "id": "tb_lta4h",
+      "pmid": "41540106",
+      "archive": "priority_complete",
+      "finding": "2026 genotype-stratified trial: 613 CC/CT randomized, 89 TT open-label dexamethasone; randomized composite death/new neurological event HR .99 (96% CI .748-1.31); placebo noninferiority not established. No prespecified subgroup heterogeneity detected.",
+      "limitation": "TT not randomized; near-identical point estimates do not establish equivalence or disprove TT-specific treatment effect.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41540106/",
+      "title": "Genotype-stratified adjunctive dexamethasone for tuberculous meningitis in HIV-negative adults: a randomized controlled phase 3 trial.",
+      "publication_date": "2026 Mar",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "c4d9ec397c2a22ecc4daca3055ddac484ae145373d0ec768bd9d51dfee2fccbf",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03100786"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "e05bc59d801236a71e5b73f6dd026db9775ceac9783681cee7cd04090618d52e"
+        }
+      ]
+    },
+    {
+      "id": "hlh_hsct",
+      "pmid": "32780845",
+      "archive": "priority_complete",
+      "finding": "187 children underwent HSCT in HLH-2004, five-year OS66%; complete-response group81% versus partial-response59%; verified familial HLH and nonverified groups differ.",
+      "limitation": "Selected transplant cohort; response association is not randomized intervention effect; genotype verification and age differ.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32780845/",
+      "title": "Stem cell transplantation for children with hemophagocytic lymphohistiocytosis: results from the HLH-2004 study.",
+      "publication_date": "2020 Aug 11",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "a9d73c53789b27411036af5dc0866ae06aec2f075f7629c29ff1966b81a9a3e9",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT00426101"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "d15682ca30e804e3292b6ef3a66ff233add99769acb9c619d15215a96d4198d2"
+        }
+      ]
+    },
+    {
+      "id": "hlh_rux",
+      "pmid": "42241708",
+      "archive": "priority_complete",
+      "finding": "2026 prospective pediatric combination study: eight completed, five newly diagnosed achieved complete response at eight weeks; two relapsed/refractory primary HLH patients died.",
+      "limitation": "Small uncontrolled regimen, safety/PK focus; cannot isolate JAK inhibitor effect or generalize to all HLH.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42241708/",
+      "title": "HLHRUXO: a prospective trial of a ruxolitinib-containing regimen for children with hemophagocytic lymphohistiocytosis.",
+      "publication_date": "2026 Aug 11",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "9f019513630415278ad48abc41a253521dcddc69d87a4660e61a8b41c017e226",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04551131"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "e2f88b48dd36688f4c888e172a38ffc60ac5f71d9437b81b7e8ec4e9fe593d13"
+        }
+      ]
+    },
+    {
+      "id": "hlh_cns",
+      "pmid": "42628036",
+      "archive": "priority_complete",
+      "finding": "365 children from HLH-2004; baseline neurological symptoms33%, abnormal CSF57%; both associated with reduced survival; 32% of long-term post-HSCT survivors had neurological symptoms at last follow-up.",
+      "limitation": "Same prospective study as earlier transplant analysis, overlapping cohorts; survivor-based morbidity not population incidence.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42628036/",
+      "title": "Central nervous system involvement in children with hemophagocytic lymphohistiocytosis: an HLH-2004 study report.",
+      "publication_date": "2026 Nov 10",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "cc8d2a426f033bb403d5efa99d11a56ad9bc9c218049736ac47201f26cb59b68",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT00426101"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "0daada03d38503440b2447e37375c72f225be4a05cb2edafc9246f7d4eb2d206"
+        }
+      ]
+    },
+    {
+      "id": "endo_cgp",
+      "pmid": "40896848",
+      "archive": "priority_complete",
+      "finding": "1139 advanced/recurrent cases, genomic classifier POLEmut/MSI-H/TP53mut/NSMP; TP53mut associated with worse OS vs NSMP adjusted HR2.15 (1.77-2.61).",
+      "limitation": "Clinicogenomic observational cohort; mutation proxy differs from full molecular classification; prognostic not predictive.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40896848/",
+      "title": "Validation of comprehensive genomic profiling for prognostic and potential therapeutic molecular classification of endometrial cancer.",
+      "publication_date": "2025 Oct",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "da5897918b330ff21d75e45f7f5bf658e3f7501f5f6b46bef5cd6c7fefa241e0",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04486352"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "7cc7216f292a79007b16de9d78a22093eab2fcb3b172c8d30885074679f7d30f"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "08c2ddb0ffaf93e79e883aeed2b8b620fe298d2dbdb15d22ee14201e874edb47"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "e9580651a617c390d253f3b33dee51494fb7567914f7bd29e3e38ee4a7d73c18"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "40dee499e69616f2ed1b915f1951f33846a0024c6107964c6533338dcab5bade"
+        }
+      ]
+    },
+    {
+      "id": "endo_portec",
+      "pmid": "40921169",
+      "archive": "priority_complete",
+      "finding": "660 randomized high-risk cases; 10-year OS74.4% vs67.3%, adjusted HR .73 (.54-.97); molecular analysis 411/660, p53-abnormal subgroup exploratory HR .52 (.30-.91).",
+      "limitation": "Post hoc subset, formal interaction not established in abstract; different treatment setting from metastatic disease.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40921169/",
+      "title": "Adjuvant chemoradiotherapy versus radiotherapy alone in women with high-risk endometrial cancer (PORTEC-3): 10-year clinical outcomes and post-hoc analysis by molecular classification from a randomised phase 3 trial.",
+      "publication_date": "2025 Oct",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "e131e524396c56215fc4f2e7d40f55fd20c381776714d9ca6fdfb4ebad7b08ae",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT00411138"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "e8a0946de59529e30623c86009ba700a0753a55f06ec61570166232657e7e070"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "f97b7c4902abcd3a46bc31212ca059282be12beadd8566db9d39362a29690309"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": "RESULTS",
+          "text_sha256": "2f3be127e44982be677e397181b1370f6c5f1b109137a91cdae88fae875967fa"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "d134b23587d0e18eca378f0681dae9f1ab68e332f99922afaeea7f83e506e28f"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": "BACKGROUND",
+          "text_sha256": "c9ba38e33a8a328193cf30d79a1871bfb8d1c06695dafea55363d840fdee93e9"
+        }
+      ]
+    },
+    {
+      "id": "endo_utola",
+      "pmid": "41418627",
+      "archive": "priority_complete",
+      "finding": "145 UTOLA participants; molecular characterization associated with survival, p53-abnormal adjusted death HR2.43 (1.50-3.93); exploratory subdivision of NSMP/MMRd.",
+      "limitation": "Ancillary prognostic analysis, not proof of differential olaparib benefit; small subgroups.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41418627/",
+      "title": "Association between molecular classification and overall survival in patients with metastatic endometrial carcinoma: ancillary results of the UTOLA phase II GINECO trial.",
+      "publication_date": "2026 Feb",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "34b4dd16cab7cb620437391d16554a9802f8b4a9a6374d17d2598fac3df39db0",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03745950"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "636c9fb275fbf76e787be27cd6c09fa3dc0a4392c5a56db95a28eccbdb6b013b"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "ef00b4611e7019037b2e2425dc59857919fb8286400cb49c663602bab4775182"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "00d8e911afe256b80b179ba978c77b77892e37b4525465b7f8fdfd69da61033f"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "ed19ed1f6a57b65f305439ed54cca7b123ce4f95ecfb2c7a1ea18312c891ead1"
+        }
+      ]
+    },
+    {
+      "id": "ba_rna",
+      "pmid": "31228442",
+      "archive": "priority_complete",
+      "finding": "Discovery121 and validation50 liver RNA-seq; 14-transcript signature plus 3-month bilirubin predicted 24-month transplant-free survival AUC .948/.813. Mouse NAC reduced injury/fibrosis.",
+      "limitation": "Three-month landmark must be distinguished from baseline prediction; mouse effects not human efficacy.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31228442/",
+      "title": "Gene Expression Signatures Associated With Survival Times of Pediatric Patients With Biliary Atresia Identify Potential Therapeutic Agents.",
+      "publication_date": "2019 Oct",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "e138d665bc98a209f840b7189f1186c04c4892a5a16d1a3642f7ef25352885a8",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND & AIMS",
+          "category": null,
+          "text_sha256": "b00738ecf36567f92b3583eb6ef0676e823fd4f34dd607d4f691ae0e77ee87ab"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "e3401a6d853d6739312e0b4b02aefa2ebb5907d53ccd3d048ce96fd6d8c8669f"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "88b1905f76d1f04fb9245f1c9e1d174a34272b3102b58eed4dce78ab8bd026f8"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "786f3934ad9cb6727cfb8384bb8acaccc53e2480aa9b2dd5cd43f84230912644"
+        }
+      ]
+    },
+    {
+      "id": "ba_cohort",
+      "pmid": "31335841",
+      "archive": "priority_complete",
+      "finding": "1428 French patients born 1986-2015; 1340 had Kasai, native-liver survival after surgery41% at five years and22% at thirty years; age at Kasai associated with outcome.",
+      "limitation": "Historical observational care eras; age association not randomized; transplant and death distinct outcomes.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31335841/",
+      "title": "Management of Biliary Atresia in France 1986 to 2015: Long-term Results.",
+      "publication_date": "2019 Oct",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "60c179f3180c7533184516f323073185bd9fb30919fb516999abcd5df44d18e5",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "OBJECTIVES",
+          "category": null,
+          "text_sha256": "da49203877bb1ee15e66c2835ec72d8d56b056221a284431b59824d0c2ba770b"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "504c5528c3cb782f577a49bb860a81fef8acd31e287415541ee73bd180a54716"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "4779ed90e97e2bed12592e0f3cb82cf32d7e4bc55140fb741066421aa0ac3385"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "e7a7d245f99d52e4738317a5768f20b4f995bb314cb7e0f79cba0666d7fc588a"
+        }
+      ]
+    },
+    {
+      "id": "ba_nac",
+      "pmid": "40489761",
+      "archive": "priority_complete",
+      "finding": "Phase2 first-stage 12 infants received IV NAC post-Kasai; none achieved primary bile-acid threshold within24 weeks, no stage2 enrollment; secondary outcomes not different from matched historical controls.",
+      "limitation": "Small nonrandomized historical comparator; tested short regimen and threshold, not definitive rejection of glutathione biology.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40489761/",
+      "title": "A phase 2 trial of short-term intravenous N-acetylcysteine in biliary atresia after Kasai portoenterostomy.",
+      "publication_date": "2025 Jul 1",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "86362821ef3ffd1c6d4d3c39bfdb43614215de6ba161283c2bfd143d3259a9c4",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03499249"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "f966c39fb7fb1e09ccfba8630f3a4c5e91490b4bccf04adc77b93d38a429ae66"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "2cb8af9c7b9b5a234f02aa2e7db09f0d050981054635c71582deabd716dc96f3"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "6b9d23cb86dae8355f44652796fbd869906e89308da228fc56db655173ec76b7"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "24c3d78aa240884531f9f763967a3862f0d24823a8057a94006494b0168df641"
+        }
+      ]
+    },
+    {
+      "id": "ty_vax",
+      "pmid": "38281499",
+      "archive": "priority_complete",
+      "finding": "28130 Malawian children vaccinated; median4.3 years follow-up; culture-confirmed typhoid efficacy78.3% (66.3-86.1).",
+      "limitation": "Prevention in children, not clinical treatment or protection against paratyphoid; age subgroup precision varies.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38281499/",
+      "title": "Efficacy of typhoid conjugate vaccine: final analysis of a 4-year, phase 3, randomised controlled trial in Malawian children.",
+      "publication_date": "2024 Feb 3",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "8730e7f41fc312d5a41bba7d2f83317126bce96235fc9db539725ecddf29d64f",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03299426"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "2f96b362c947fe599a4cba0fd01f2bf970cf7306d72f9d7ca22334945d13d8b6"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "add2782d3cd4627e18e5f85f3c0f477c3c56f9a1a4bf32227dda58f79dbcfd2c"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "7a1539a9574d3b72ade0434eace095242937e6b9ed2d2c5ceff6b703a6822497"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "a4e0e220dcc6294ce961779343ef2e822ac415b24039a1c12dd447ae66feb402"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "5cec7b6ac4b5d486938d11007327ddbe65b7f07bbb19be7cab01c67537fb2e72"
+        }
+      ]
+    },
+    {
+      "id": "ty_igg",
+      "pmid": "35961356",
+      "archive": "priority_complete",
+      "finding": "631 randomized nested immunogenicity subset in same Malawi trial; Vi IgG increased then declined, remained above baseline at 730-1035 days.",
+      "limitation": "Nested samples not independent efficacy replication; antibody concentration not validated individual protection threshold.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35961356/",
+      "title": "Safety and immunogenicity of a typhoid conjugate vaccine among children aged 9 months to 12 years in Malawi: a nested substudy of a double-blind, randomised controlled trial.",
+      "publication_date": "2022 Sep",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "21dbb3ade8437385c8af3c33bc263bd54f283cdf1bada2e563efe39b145a106f",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03299426"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "fa481f0d5c5060ab67b5d50c52eaecd3bf199797f6d857a3647de16c7de5d590"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "62a8fa622ee3c7ff4d79c59bb3925ef3f3ac4c2dc44b44a3488f4e056acb5779"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "0e0dd72fd60077a87faa486126650fe48ce07e4e1faabec5772f82cc2be64db3"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "bd319e88a9802c7a1180086b14514785b1f85c81661a150b4176ef3710996195"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "5cec7b6ac4b5d486938d11007327ddbe65b7f07bbb19be7cab01c67537fb2e72"
+        }
+      ]
+    },
+    {
+      "id": "ty_rna",
+      "pmid": "37402153",
+      "archive": "priority_complete",
+      "finding": "Human vaccine trial blood RNA-seq and repertoire analyses identified humoral signatures and BCR clonotype associations with protection.",
+      "limitation": "Separate controlled infection research cohort, not external field efficacy validation or causal proof of clonotype protection.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37402153/",
+      "title": "Molecular correlates of vaccine-induced protection against typhoid fever.",
+      "publication_date": "2023 Aug 15",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "95a9b2da7f117ea2e108fd10565867c815da09044072bc6e0f17cbf287e3218a",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02324751"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "8cfeee11ea87b014536caeb234d15cbb91c4ccaf4dbdde24b566ce59a0245b10"
+        }
+      ]
+    },
+    {
+      "id": "hes_mepo",
+      "pmid": "32956756",
+      "archive": "priority_complete",
+      "finding": "108 FIP1L1-PDGFRA-negative HES patients randomized; flare/withdrawal28% vs56%, p=.002 over32 weeks.",
+      "limitation": "Selected prior-flare and eosinophil criteria; withdrawal counted as flare; no inference to fusion-positive disease.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32956756/",
+      "title": "Efficacy and safety of mepolizumab in hypereosinophilic syndrome: A phase III, randomized, placebo-controlled trial.",
+      "publication_date": "2020 Dec",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "eea6b3a2657161fc053f24efcef9011afd1e1b9811936f7c6bef7d429bfc7149",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02836496"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "94b23505139b86567c3e5fcf88f24a528a8a7cd630ee030775c657ee895f76e6"
+        },
+        {
+          "index": 1,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "8d42edb263c782be881486d8e42a1c37682d0cfbcb6abaaebb04fd7c09d5fb52"
+        },
+        {
+          "index": 2,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "668d6deccdb44dd3f81cde4233f6e48530c5dfc824c3143e7b4eaa138ccdf47e"
+        },
+        {
+          "index": 3,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "9195a32df0bc582e27a588cf2ad1088b53fa52d6dd248503ec9fc33f52fae98e"
+        },
+        {
+          "index": 4,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "670ecc320d919467d473a139780b63bf0a4134aafd6dadaf132d93cf54859913"
+        }
+      ]
+    },
+    {
+      "id": "hes_sub",
+      "pmid": "35568330",
+      "archive": "priority_complete",
+      "finding": "Same trial post hoc: baseline eosinophil interaction p=.76 for flare proportion and .90 for flare rate; most had undetectable IL5.",
+      "limitation": "Restricted range and exploratory subgroup analyses; absence of detected interaction not proof no effect modifiers.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35568330/",
+      "title": "Mepolizumab Reduces Hypereosinophilic Syndrome Flares Irrespective of Blood Eosinophil Count and Interleukin-5.",
+      "publication_date": "2022 Sep",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "2ddcd228d964e921571801467ea0589bd5af2d9ec17ed1e2b40a4b3fc6764cb2",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02836496"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "9f983c1da0592ec5c2736f536ba5c33fde70e5df6ff88e91c6cfe20ae0b73e77"
+        },
+        {
+          "index": 1,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "7d1cb7627dd57836017555f2a7749a3d665f0ced28cb2ab09cda0c10a277025d"
+        },
+        {
+          "index": 2,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "a7e5ddf71f85f0d5b622a35a95236057a77361a5b9006ee28a0ae16a50743dd5"
+        },
+        {
+          "index": 3,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "b6e4b506bba7bf4bceb1388400f640ad20b91810260b87091ce622da046fa430"
+        },
+        {
+          "index": 4,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "4f522dad53e861aa94920b13d04e84d2760bd169a81a26646f3ee1431f05e7d4"
+        }
+      ]
+    },
+    {
+      "id": "hes_nat",
+      "pmid": "41917160",
+      "archive": "priority_complete",
+      "finding": "2026 NATRON 133 randomized fusion-negative HES patients; first flare HR .35 (.18-.69), p=.0024.",
+      "limitation": "24-week add-on trial and different endpoint vs mepolizumab; no head-to-head comparative superiority.",
+      "role": "source_scoped_appraisal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41917160/",
+      "title": "Benralizumab versus placebo for hypereosinophilic syndrome: a randomized, placebo-controlled phase 3 trial.",
+      "publication_date": "2026 Jun",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "295f178283c0bf0d53f02a8b0488016638d55e56594d87cecff9b8e5d0d34018",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04191304"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "c37eeab4deb8f2de24bdf6af20ee49f7f2128c605f442a0c6d89e565c9571eb3"
+        }
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "TBM_A17",
+      "code_candidate": "A17",
+      "scope": "Adult tuberculous meningitis; HIV and LTA4H genotype strata separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Intracerebral infection, host inflammatory injury and vascular complications; killing pathogen and limiting tissue injury are distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "HIV status, LTA4H genotype, drug resistance and diagnostic certainty; genotype alone not established predictive classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2016 antimicrobial trial, 2018 CSF lipid mediator study and 2026 genotype-stratified phase3."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier inflammatory and genotype hypotheses motivate trial as reported; source-specific prestart chain not yet independently reviewed."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Intensified regimen survival null, aspirin composite not significant, 2026 CC/CT noninferiority not established; TT not randomized. Academic trial context, no sponsor private rationale."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast pulmonary TB and autoimmune inflammation; CNS compartment and infection control distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Broad genotype-guided steroid and inflammatory lipid hypotheses already investigated; exact novel question unresolved."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review prior CSF models and genotype interaction evidence; no treatment recommendation or duplicate study."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "tb_intensive",
+        "tb_asp",
+        "tb_lta4h"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02237365",
+        "NCT03100786"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved abstract evidence in defined phenotype; no exhaustive current literature or parent disease completion. Reopen when specific question or new evidence is available."
+    },
+    {
+      "id": "HLH_D76",
+      "code_candidate": "D76",
+      "scope": "Pediatric familial/genetic and secondary HLH, transplant and initial/refractory therapy cohorts separated.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Immune dysregulation and cytokine hyperactivation; genetic cytotoxicity defects distinct from acquired triggers; CNS injury may persist."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genetic verification, triggers, remission, relapse and CSF/neurological involvement."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "HLH-2004 transplant and later CNS follow-up plus 2026 small JAK-containing trial."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier preclinical JAK evidence reported in HLHRUXO abstract; exact dates and development evidence pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "HLH-2004 long-term survival and morbidity; eight-child JAK-containing combination preliminary; overlapping cohorts not independent replications."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare autoimmune cytokine suppression; differing triggers and organ injury."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "CNS morbidity after control and biomarker response already studied; narrower question not selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Need independent CNS-outcome cohorts and precise prospective endpoint literature."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "hlh_hsct",
+        "hlh_rux",
+        "hlh_cns"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT00426101",
+        "NCT04551131"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved abstract evidence in defined phenotype; no exhaustive current literature or parent disease completion. Reopen when specific question or new evidence is available."
+    },
+    {
+      "id": "EC_C54",
+      "code_candidate": "C54",
+      "scope": "Endometrial carcinoma; high-risk adjuvant and advanced/recurrent/metastatic cohorts distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Genomic instability and molecular subtype differences define prognostic contexts; treatment efficacy must be assessed separately."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "POLEmut, MMRd/MSI-H, p53-abnormal/TP53mut, NSMP; classifiers not perfectly interchangeable."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2025 genomic database and PORTEC-3 long-term posthoc, 2026 UTOLA ancillary molecular analysis."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "PORTEC molecular analysis post hoc; prior subtype discovery chronology not adjudicated here."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Adjuvant chemoradiotherapy overall positive, subgroup exploratory; advanced cohorts prognostic, not treatment interaction."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare ovarian and cervical molecular classifiers; organ-specific clinical setting retained."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic molecular subclassification and treatment selection directly studied; no broad new question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Independent treatment-by-subtype analyses and exact contemporary protocols needed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "endo_cgp",
+        "endo_portec",
+        "endo_utola"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT04486352",
+        "NCT00411138",
+        "NCT03745950"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved abstract evidence in defined phenotype; no exhaustive current literature or parent disease completion. Reopen when specific question or new evidence is available."
+    },
+    {
+      "id": "BA_Q44",
+      "code_candidate": "Q44",
+      "scope": "Infant biliary atresia and post-Kasai context; not all congenital bile-duct malformations.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Progressive cholangiopathy and fibrotic remodeling; glutathione metabolism association in liver tissue and preclinical antioxidant effect."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Age at surgery, bilirubin, tissue fibrosis and native-liver survival; transcriptomic score not fixed endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2019 RNA-seq discovery/validation and animal work, French longitudinal cohort, 2025 early human trial."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "RNA-seq paper and clinical trial start chronology not adjudicated; no assumption published paper caused trial initiation."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "NAC stage1 zero primary responders; no stage2. Preclinical signal not replicated under tested clinical regimen."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare PSC and other fibrotic disorders; infant developmental context and surgery distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic transcriptome prediction and antioxidant hypothesis already studied; specific further question not established."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Require independent prospective timing-aware validation and contemporary trials before registering new model."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ba_rna",
+        "ba_cohort",
+        "ba_nac"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03499249"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved abstract evidence in defined phenotype; no exhaustive current literature or parent disease completion. Reopen when specific question or new evidence is available."
+    },
+    {
+      "id": "TYPHOID_A01",
+      "code_candidate": "A01",
+      "scope": "S. Typhi prevention; pediatric field vaccine trial and separate adult challenge-model immunology; no paratyphoid extrapolation.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Vi capsular antigen response, humoral immunity and BCR repertoire; clinical protection differs from assay signal."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Age, prior immunity, vaccine formulation and exposure context; not validated molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Malawi field efficacy and nested immunogenicity; separate vaccine blood RNA-seq study."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Vaccine antigen rationale described in source; prior platform development chronology and ownership not independently adjudicated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Field efficacy durable four years; nested antibody dynamics, no independent efficacy replication; molecular correlates from separate research cohort."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare other conjugate vaccine immune correlates, pathogen specificity retained."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic RNA-seq/BCR protection markers already investigated."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Independent field-linked validation of defined molecular score required; no novel broad proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ty_vax",
+        "ty_igg",
+        "ty_rna"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03299426",
+        "NCT02324751"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved abstract evidence in defined phenotype; no exhaustive current literature or parent disease completion. Reopen when specific question or new evidence is available."
+    },
+    {
+      "id": "HES_D72",
+      "code_candidate": "D72",
+      "scope": "FIP1L1-PDGFRA-negative HES with recurrent flares; not all leukocyte disorders or fusion-positive disease.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "IL5-mediated eosinophil biology, organ injury and clinical flares; ligand vs receptor-directed strategies differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Fusion status, baseline eosinophils, IL5, organ manifestations and prior flares."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2020 mepolizumab RCT, 2022 subgroup analysis, 2026 NATRON."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier eosinophil-directed clinical context noted; exact prestart evidence and company development rationale pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Both selected placebo-controlled trials positive; different follow-up/endpoints; baseline eosinophil interaction not detected in post hoc analysis."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare EGPA IL5 biology and organ damage; no cross-disease drug ranking."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic baseline eosinophil/IL5 response prediction already directly tested."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Specific tissue/organ phenotype interaction needs independent data and prior overlap review."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "hes_mepo",
+        "hes_sub",
+        "hes_nat"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02836496",
+        "NCT04191304"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved abstract evidence in defined phenotype; no exhaustive current literature or parent disease completion. Reopen when specific question or new evidence is available."
+    }
+  ],
+  "registry_readbacks": [],
+  "archived_trial_contexts": [
+    {
+      "nct_id": "NCT00411138",
+      "source_run": 49088083553,
+      "conditions": [
+        "Endometrial Cancer"
+      ],
+      "candidate_codes": [
+        "C54"
+      ],
+      "status": "UNKNOWN",
+      "trial_context_sha256": "a5a32d95763f45df02298532f55edbd729ef19d3ae405a4a264a8a8b1d67ce36",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT00426101",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophagocytic Lymphohistiocytosis"
+      ],
+      "candidate_codes": [
+        "D76"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "b22607b117f6f9bc0c7e93c0374e80fcfa9da3f15a8a30c36232d9dbe6205790",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02237365",
+      "source_run": 49088083553,
+      "conditions": [
+        "Tuberculous Meningitis"
+      ],
+      "candidate_codes": [
+        "A17"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "2de0a4a823fac33f53b843c37e46cc799a69d614a420ea538bf4cb35f4b5a708",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02324751",
+      "source_run": 49088083553,
+      "conditions": [
+        "Typhoid Fever",
+        "Enteric Fever"
+      ],
+      "candidate_codes": [
+        "A01"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "781125c5b586d7dd5f87324bae05036ef6882c8993b33d5fbc795c4bafe92328",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02836496",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hypereosinophilic Syndrome"
+      ],
+      "candidate_codes": [
+        "D72"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "dfb454ff3a8bb4b2307c25ebf08de61abb3e3f72a4391bed239d62f65f2dbec6",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03100786",
+      "source_run": 49088083553,
+      "conditions": [
+        "Tuberculosis",
+        "Tuberculous Meningitis",
+        "Drug-Induced Liver Injury"
+      ],
+      "candidate_codes": [
+        "A17"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "edf58c93eb9ade8172a62bde6d46bb0c78fa97b12efe314ee08d2d40dd84624d",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03299426",
+      "source_run": 49088083553,
+      "conditions": [
+        "Typhoid"
+      ],
+      "candidate_codes": [
+        "A01"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "8bc15b224ddf64763c2a448869186e3ef8cf9eb2577fe7bdcc2e49825ea4d591",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03499249",
+      "source_run": 49088083553,
+      "conditions": [
+        "Biliary Atresia"
+      ],
+      "candidate_codes": [
+        "Q44"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "24591c49f10c351cffaea8f8bf6e64f4b67f5087196d6d39f8f21a62baaf299c",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03745950",
+      "source_run": 49088083553,
+      "conditions": [
+        "Endometrial Carcinoma"
+      ],
+      "candidate_codes": [
+        "C54"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "53a1324a52b083d1535fb1d82caab969d2ef190e0df8f66df050a471e3a034d1",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04191304",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hypereosinophilic Syndrome"
+      ],
+      "candidate_codes": [
+        "D72"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "4b4be9d63bd1d8d94e516658bd11c9d33135a34c9fdca40744e70fb038a2810e",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04486352",
+      "source_run": 49088083553,
+      "conditions": [
+        "Endometrial Cancer"
+      ],
+      "candidate_codes": [
+        "C54"
+      ],
+      "status": "RECRUITING",
+      "trial_context_sha256": "0031f8a9f746d42609eee6be92e8f2a5952d4ec544c1142b80a5e1297cec6b96",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04551131",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophagocytic Lymphohistiocytosis"
+      ],
+      "candidate_codes": [
+        "D76"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "34d32aaf549a86f037ed585632bbf16d5c8da1ad7f250949e550b37d1a05bc0c",
+      "fresh_registry_readback": false
+    }
+  ],
+  "archived_trial_missing_ids": [],
+  "scope_mapping_cautions": []
+}

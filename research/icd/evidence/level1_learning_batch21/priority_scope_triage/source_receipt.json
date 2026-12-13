@@ -1,0 +1,10 @@
+{
+  "route_snapshot": "research/icd/evidence/level1_learning_batch20/completed_priority_scope/category_abstract_candidates.json",
+  "acquisition_run": 49121385993,
+  "metadata_run": 49113569550,
+  "queue_raw_sha256": "0dff3d4c8037e24ee24aa6a74809a9e5015d82dad4d7e50c1721f45e22a2bc52",
+  "queue_gzip_sha256": "35170fa6691355c804357a7cdd6d5bafe12d08ee84b3d00a745ae7db5f7b9824",
+  "queue_rows": 24210,
+  "reproduce": "PYTHONPATH=src python src/icd_priority_scope_triage.py --scope <batch20 completed_priority_scope> --acq <completed acquisition> --metadata <metadata jsonl> --out <output>",
+  "scientific_scope_validated": false
+}
