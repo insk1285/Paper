@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Apply exit rubric to previously reviewed dossiers without new source appraisal. Inherited source claims not independently reverified in Batch14. Preserve conditional/held questions separately.",
+  "records": [
+    {
+      "id": "EXIT_HS_L73_2",
+      "code_candidate": "L73",
+      "scope": "Hidradenitis suppurativa (L73.2), not all follicular disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Follicular epithelial dysfunction and inflammatory recruitment are associated with lesion initiation; in advanced disease epithelialized tunnels, fibroblast niches and local lymphoid organization sustain inflammation and remodeling. Stage observations are not proven within-patient sequence."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "early inflammatory nodule versus established epithelialized tunnel (lesion-stage axis); IL17/IL36-responsive epithelial-neutrophil-fibroblast circuit; TNF-linked stromal/TLS circuit and B-cell activation; inflammatory activity versus scar/structural tunnel burden"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Secukinumab withdrawal extension failed its specified loss-of-response endpoint; imaging and clinical predictors of sustained remission already studied. Do not infer persistent tunnel implies active inflammation; Doppler and structural dimensions differ."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Prior TNF and IL17 biologic development and surgery for established structure; 2024 human TLS functional study is documented external pre-start precedent. 2026 HB0043 article describes integrated mechanistic rationale retrospectively, not dated pre-start publication."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "HB0043: nonrandomized proof of concept, safety primary"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Do donor-level spatial epithelial-stromal neighborhood associations have a reproducible common matrix-remodeling module after accounting for tissue, inflammation and cell identity, while preserving disease-specific initiating signals? Next evidence: GSE280852 only six pseudonormal liver reference samples; acquire PBC-specific and HS disease cohorts independently, no assumption IL17 blockade transfers."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "Within initially matched tunnel burden and treatment class, does a prespecified fibroblast/epithelial matrix remodeling state add independent prediction of structural persistence after early inflammatory control, beyond ultrasound and clinical predictors? Next evidence: Review individual longitudinal response evidence and competing protocols; choose locked markers before evaluating new cohort."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "HB0043 already measures ultrasound regression and multiomics, early stage spatial work and 2026 imaging/remission predictors exist. Generic IL17/IL36 discovery, tunnel imaging and recurrence prediction are not new.; PBC Th1/JAK-STAT, macrophage ferroptosis and B-cell programs studied; DDC cholestasis cDC2-gammadeltaT17 circuit is model-specific. Human reference dataset is pseudonormal. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "HS_structural_inflammatory_discordance"
+      ],
+      "inherited_hold_question_ids": [
+        "HS_PBC_local_stromal_transfer"
+      ],
+      "inherited_dossier_id": "HS_L73_2",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch10.json",
+      "source_ids": [
+        "hs_tls",
+        "hs_hb0043",
+        "hs_early",
+        "hs_niches",
+        "hs_tunnel",
+        "hs_korean",
+        "hs_extension",
+        "hs_remission",
+        "hs_us",
+        "hs_nma"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "07a9e293ddf0e50349c6e27bb0568910f7cbdd35ce7396d4f31ad61ff7c82821"
+    },
+    {
+      "id": "EXIT_IGAN_N02_CONTEXT",
+      "code_candidate": "N02",
+      "scope": "Biopsy-confirmed primary IgA nephropathy; N02 is provisional parent context, coding may depend on manifestation; not all recurrent hematuria or IgAVN.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Gd-IgA1 production, autoantibody and immune complexes, mesangial deposition, complement activation and renal inflammation are separable processes. Later injury and fibrosis contribute to renal decline; neither serum nor urinary abundance alone identifies causal tissue activity."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "upstream APRIL/BAFF and pathogenic IgA immune complex generation; downstream alternative/lectin complement activation and glomerular inflammation; tubulointerstitial injury and fibrosis/chronicity"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "2026 therapy-oriented biomarker framework already proposes pathway-matched monitoring; urinary complement/chronicity markers were studied longitudinally. Neither pathway marker nor cross-trial average response establishes comparative benefit or predictive interaction."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2016 APRIL human and functional study, 2017 glomerular proteomics preceded phase3 trials. Phase2 iptacopan publication 2023 followed APPLAUSE start; cannot label pre-start published rationale. Individual treatment selection is a different question from average treatment effect."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "iptacopan: randomized 24-month final primary eGFR slope; sibeprenlimab: randomized final 24-month key secondary eGFR slope"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "No separate comparative claim; revisit only if specific shared mechanism is justified."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "Does a prespecified baseline upstream-to-downstream activity pattern modify randomized treatment benefit within each trial, after accounting for chronicity, rather than simply predict baseline risk? Next evidence: Seek trial biospecimen protocols and already published subgroup interaction analyses. Do not substitute observational prediction or treatment allocation for interaction.; Among patients meeting a prespecified early proteinuria-response landmark, does a locked tubular injury/remodeling trajectory add independent prognosis for subsequent renal functional decline beyond histologic chronicity, eGFR and proteinuria? Next evidence: Confirm actual longitudinal response cohorts and exact prior prediction models; independent cohort or new experiment required."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Pathway-matched biomarker monitoring is already proposed, urinary CFB/C4c and Gd-IgA1 are already studied; direct comparative predictive evidence not established by reviewed sources.; Existing urinary complement C4c/chronicity longitudinal study and 2026 macrophage/fibrosis work already cover general fibrosis biomarkers. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "IGAN_residual_chronicity"
+      ],
+      "inherited_hold_question_ids": [
+        "IGAN_pathway_specific_interaction"
+      ],
+      "inherited_dossier_id": "IGAN_N02_CONTEXT",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch10.json",
+      "source_ids": [
+        "iga_glom",
+        "iga_april",
+        "iga_factorb2",
+        "iga_factorb3",
+        "iga_april3",
+        "iga_east_asia",
+        "iga_urine",
+        "iga_longitudinal",
+        "iga_fibrosis",
+        "iga_framework",
+        "iga_baff"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "07a9e293ddf0e50349c6e27bb0568910f7cbdd35ce7396d4f31ad61ff7c82821"
+    },
+    {
+      "id": "EXIT_PBC_K74_3",
+      "code_candidate": "K74",
+      "scope": "Primary biliary cholangitis (K74.3), not generic cirrhosis, PSC or drug-induced cholestasis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Autoimmune small bile duct injury, cholestasis, metabolic bile acid regulation and tissue inflammation/fibrosis are related but not interchangeable. Pruritus is a distinct symptom axis."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "PPARdelta versus PPARalpha/delta mediated metabolic programs; bile acid and IL31-associated pruritus; liver resident Th1/JAK-STAT and macrophage lipid peroxidation; biochemical response versus structural progression and patient-reported symptoms"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "2026 paired metabolomics and prior IL31/bile acid analysis already address metabolic and symptomatic response. Liver stiffness and ELF did not meaningfully change over 12 months in RESPONSE. SHISA5 source is retracted and excluded."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2017 seladelpar phase2 preceded RESPONSE 2021 start. Prior ENHANCE early stop and later publications provide context but are not pre-start published proof; 2024 trial reports CymaBay funding, current registry reports Gilead. Elafibranor active follow-up status does not negate published results."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "seladelpar: randomized biochemical response and separate pruritus outcome; elafibranor: randomized biochemical response, nonsignificant itch contrast; seladelpar: same underlying trial and secondary biospecimen analyses; not independent replication"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Do donor-level spatial epithelial-stromal neighborhood associations have a reproducible common matrix-remodeling module after accounting for tissue, inflammation and cell identity, while preserving disease-specific initiating signals? Next evidence: GSE280852 only six pseudonormal liver reference samples; acquire PBC-specific and HS disease cohorts independently, no assumption IL17 blockade transfers."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "In biochemical responders with persistent pruritus, can a locked multi-axis signature distinguish sustained symptoms from liver progression risk beyond bile acids, IL31, ALP, bilirubin and clinical risk scores? Next evidence: Reconcile ENHANCE sample overlap and existing joint phenotype analyses; confirm independent data and protocol differentiation."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "RESPONSE, ELATIVE, GLISTEN already assess itch; ENHANCE IL31 and 1474-metabolite profiling already link metabolic and symptom mechanisms; generic PPAR metabolomics/IL31 is not novel.; PBC Th1/JAK-STAT, macrophage ferroptosis and B-cell programs studied; DDC cholestasis cDC2-gammadeltaT17 circuit is model-specific. Human reference dataset is pseudonormal. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "PBC_symptom_injury_discordance"
+      ],
+      "inherited_hold_question_ids": [
+        "HS_PBC_local_stromal_transfer"
+      ],
+      "inherited_dossier_id": "PBC_K74_3",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch10.json",
+      "source_ids": [
+        "pbc_sel_phase2",
+        "pbc_enhance",
+        "pbc_response",
+        "pbc_elative",
+        "pbc_il31",
+        "pbc_metabolome",
+        "pbc_glisten",
+        "pbc_glisten_meta",
+        "pbc_th1",
+        "pbc_ferroptosis",
+        "pbc_genetic",
+        "pbc_guideline"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "07a9e293ddf0e50349c6e27bb0568910f7cbdd35ce7396d4f31ad61ff7c82821"
+    },
+    {
+      "id": "EXIT_EOE_K20",
+      "code_candidate": "K20",
+      "scope": "Eosinophilic esophagitis only; ICD-10 parent K20 is a provisional context, not all esophagitis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Type2 immune signals and epithelial susceptibility sustain esophageal inflammation; eosinophil abundance, epithelial differentiation/barrier, mast cell activation and fibrostenotic mechanical dysfunction are distinct. IL5R depletion acts downstream whereas IL4Ralpha/IL13 modulation affects broader transcriptional programs."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "IL5-dependent eosinophil abundance; IL4/IL13-associated epithelial differentiation and barrier; mast cell and matrix remodeling; EDP endotypes vs bulk transcriptomic clusters; treatment-state-dependent"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Persistent epithelial injury already demonstrated, including deep remission. Recent BNIP3L and FOXM1 experimental work overlaps mechanism; REMODEL already tests structural change and EDP endotypes change with treatment."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2010 mepolizumab anti-IL5 study preceded 2020 MESSINA start. Existing early eosinophil reduction signal is external precedent, not internal rationale. MESSINA co-primary discordance and 2026 REMODEL structural endpoint refine development context."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "benralizumab: histologic positive, DSQ nonsignificant; dupilumab: EndoFLIP distensibility improved; dupilumab: secondary molecular/endoscopic analyses, not independent cohorts"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Can a shared recovery-stage biological process be demonstrated by matched trigger removal and perturbation in each tissue, or are apparent shared signatures attributable to tissue-specific differentiation and cell mixture? Next evidence: Find distinct paired tissue datasets and pathway overlap literature; EGA access not acquired."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "After verified removal of IL13 stimulation, does recovery of differentiation depend on restoration of NIX-mediated mitochondrial clearance, or merely track cytokine disappearance? Is recovery delay distinct in EoE-derived epithelial models? Next evidence: Check full NIX/FOXM1 time-course and withdrawal studies before claiming novelty; distinguish epithelial cultures from tissue mechanics."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Deep remission expression, FOXM1 perturbation, NIX-associated differentiation, and IL4R/IL13 transcript normalization already studied. REMODEL already measures distensibility; no generic barrier/biomarker discovery.; EoE NIX/FOXM1 and CeD IFNG/IL7/stromal programs already studied. Shared gene list or common immune signal alone is not a shared causal mechanism. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "EOE_cytokine_withdrawal_differentiation_recovery"
+      ],
+      "inherited_hold_question_ids": [
+        "EOE_CED_epithelial_recovery_contrast"
+      ],
+      "inherited_dossier_id": "EOE_K20",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch11.json",
+      "source_ids": [
+        "eoe_mepo",
+        "eoe_messina",
+        "eoe_epithelial",
+        "eoe_deep_remission",
+        "eoe_dup_rna",
+        "eoe_remodel",
+        "eoe_treet_post",
+        "eoe_endotypes",
+        "eoe_cenda",
+        "eoe_nix",
+        "eoe_foxm1"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "e4cb0c133daa20b035338b84b60f1b87ef1ad208023baff8e9b395b7bb704592"
+    },
+    {
+      "id": "EXIT_CSU_L50",
+      "code_candidate": "L50",
+      "scope": "Antihistamine-refractory chronic spontaneous urticaria; not inducible urticaria or all L50.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Autoallergic IgE and autoimmune IgG activation can overlap; effector mast cells/basophils converge on intracellular BTK signaling, whereas complement and type2 inflammatory signaling are partly independent axes. Treatment suppression and remission are distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "IgE autoallergic vs IgG anti-FcERI/IgE IIb; overlapping type2 and inflammatory/coagulation contexts; functional serum activity versus cellular BTK target occupancy"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "2026 clinical panel already predicts probable IIb; 2023 serum assay already measures BTK-sensitive activation and REMIXED tests relapse after withdrawal. Do not propose these alone as novel."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2020 medicinal chemistry and 2021 phase1 blood/skin PD precede Nov/Dec 2021 REMIX; 2023 patient-serum work is later evidence. Prior antihistamine and anti-IgE care leaves refractory patients; mechanism convergence motivated development, not inferred private decision."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "remibrutinib: positive on-treatment UAS7; remibrutinib: positive on-treatment UAS7; remibrutinib: conference withdrawal analysis, not registry result"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "No separate comparative claim; revisit only if specific shared mechanism is justified."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Does the persistence of serum activating capacity measured in untreated standardized donor cells, together with recovery of patient effector-cell BTK occupancy/signaling, distinguish relapse kinetics from prolonged drug carryover? Next evidence: Check REMIXED biomarker analyses, sample rights and PK/PD assays; conference result not yet registry posted."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "REMIXED measures relapse and prior serum experiments already demonstrate drug suppression. 2026 probable IIb biomarker panels exist. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "move_on_missing_evidence",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "CSU_btk_recovery_serum_activity"
+      ],
+      "inherited_dossier_id": "CSU_L50",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch11.json",
+      "source_ids": [
+        "csu_btk_discovery",
+        "csu_btk_phase1",
+        "csu_remix",
+        "csu_remix52",
+        "csu_remixed",
+        "csu_serum",
+        "csu_panel",
+        "csu_review"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "e4cb0c133daa20b035338b84b60f1b87ef1ad208023baff8e9b395b7bb704592"
+    },
+    {
+      "id": "EXIT_CED_K90",
+      "code_candidate": "K90",
+      "scope": "Biopsy-confirmed celiac disease, K90.0 candidate; distinguish controlled gluten challenge, nonresponsive disease on gluten-free diet, refractory CeD and non-CeD symptoms.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "TG2 deamidates gliadin, enabling HLA-DQ2/8 presentation to gluten-specific T cells. IFNG, epithelial IL15 and mesenchymal IL7/CD8 cytotoxic networks contribute to injury, with impaired differentiation and stromal remodeling. Distinguish initiating antigen recognition from established tissue injury."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "HLA-DQ2/DQ8 and gene-dose context; TG2-dependent antigen modification; IL15/IL7 and downstream resident cytotoxic network; active antigen-driven injury vs unresolved epithelial repair and symptoms"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "IL7 necessity/sufficiency, IFNG transcriptome and HLA dosage, and challenge multiomics already investigated. CEC4 null does not imply TG2 target invalid; distinguish established disease setting from prevention of experimental injury."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "1998 TG2 mechanism, 2019 IL15 trial, 2021 TG2 challenge proof-of-concept and 2024/2026 molecular studies. EU CEC4 final results posted 2025 reveal composite primary null in nonresponsive population; CEC013 ongoing symptom-focused study started in 2024 before CEC4 final publication. Do not infer CEC013 launched because of CEC4 final data."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "AMG714: primary histology null; ZED1227: ongoing, no result; cited sources are related trials not this trial's results"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Can a shared recovery-stage biological process be demonstrated by matched trigger removal and perturbation in each tissue, or are apparent shared signatures attributable to tissue-specific differentiation and cell mixture? Next evidence: Find distinct paired tissue datasets and pathway overlap literature; EGA access not acquired."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "Does epithelial injury persist after experimentally confirmed interruption of ongoing TG2-dependent antigen presentation in established injury, through resident downstream immune state, and does recovery require distinct downstream intervention? Next evidence: Review CEC4 biospecimens and CEC013 protocol, organoid source methods and exact temporal perturbation overlap; no clinical combination recommendation."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "IL7 necessity/sufficiency and IFNG response already tested, including IFNG plus ZED organoids. Generic combination, HLA stratification and multiomics are not new.; EoE NIX/FOXM1 and CeD IFNG/IL7/stromal programs already studied. Shared gene list or common immune signal alone is not a shared causal mechanism. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "CED_downstream_injury_after_antigen_block"
+      ],
+      "inherited_hold_question_ids": [
+        "EOE_CED_epithelial_recovery_contrast"
+      ],
+      "inherited_dossier_id": "CED_K90",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch11.json",
+      "source_ids": [
+        "ced_tg2",
+        "ced_zed_poc",
+        "ced_amg714",
+        "ced_cec4",
+        "ced_tg2_rna",
+        "ced_multiomic",
+        "ced_il7",
+        "ced_atlas"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "e4cb0c133daa20b035338b84b60f1b87ef1ad208023baff8e9b395b7bb704592"
+    },
+    {
+      "id": "EXIT_IPF_J84",
+      "code_candidate": "J84",
+      "scope": "Idiopathic pulmonary fibrosis and progressive pulmonary fibrosis compared in separate trial-defined groups; J84 parent is provisional and not all ILD.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Repeated epithelial injury and maladaptive differentiation coexist with fibroblast activation and ECM remodeling; stiffness can feed back on fibroblast activation. Disease-specific initiation and common progression phenotype are distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "PDE4B/cAMP-associated immunomodulation and fibroblast activity; TGF-beta/IL1beta/TNF epithelial niche; CTHRC1-high native fibroblasts and NFATC4 mechanosensing; cell-state heterogeneity and culture effects"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Existing dynamic stiffness PCLS nintedanib experiment, NFATC4 and PAK studies, and culture-induced state loss constrain novelty. GSE135893 HAS1-high concentration was reported in earlier analysis."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2014 nintedanib IPF trials preceded later SSc/PPF applications. Preclinical and phase II BI1015550 publications in May 2022 preceded FIBRONEER phase III starts in Oct/Nov 2022; external scientific sequence, not private decision proof."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "nerandomilast: FVC decline slowed, later composite not significantly improved; nerandomilast: FVC decline slowed in progressive pulmonary fibrosis"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Is a prespecified mechanosensitive matrix-response state preserved across tissues under controlled matrix cues, or does its apparent conservation disappear after harmonizing cell identity, sampling site, stage and culture effects? Next evidence: Search direct cross-organ matrix perturbation studies; confirm independent donor identity and stage. HAS1-high finding is same-source reproduction, not target prioritization."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "Does baseline native fibroblast state preservation and matrix stiffness modify the ex vivo PDE4B-inhibitor effect on ECM synthesis independently of viability and drug exposure, compared with the same donor's expanded fibroblasts? Next evidence: Search exact PDE4B native PCLS and matrix interaction studies before novelty decision; source tissue access and power required."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "PDE4B inhibition already tested in cultured IPF fibroblasts; dynamic stiffness PCLS and nintedanib response, CTHRC1 niches, NFATC4 and PAK mechanisms already investigated.; Existing IPF-SSc preprint and BA-PSC review already describe convergent and divergent programs, plus PSC-PBC atlas. Shared gene-list novelty is insufficient. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "IPF_native_matrix_pde4_response"
+      ],
+      "inherited_hold_question_ids": [
+        "FIBROSIS_state_conservation_vs_induction"
+      ],
+      "inherited_dossier_id": "IPF_J84",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch12.json",
+      "source_ids": [
+        "ipf_inpulsis",
+        "ipf_pde4_preclinical",
+        "ipf_pde4_phase2",
+        "ipf_fibroneer",
+        "ild_fibroneer",
+        "ipf_fibroneer_followup",
+        "ipf_spatial_nfat",
+        "ipf_culture",
+        "ipf_pak",
+        "ipf_pcls",
+        "ipf_matrix_imaging",
+        "ipf_geo",
+        "ipf_has1_replication"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "492a4326f8b10424fada3d107ed78b4e56352713afb1dee5ad8e54cabb243999"
+    },
+    {
+      "id": "EXIT_SSC_M34",
+      "code_candidate": "M34",
+      "scope": "Systemic sclerosis-associated ILD; distinguish diffuse/limited cutaneous disease and UIP/NSIP patterns, not all systemic sclerosis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Autoimmunity, vasculopathy and tissue-specific fibrosis contribute to organ disease. Skin and lung remodeling can differ; histopathologic pattern is not a proven treatment response endotype."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "IL6R-associated inflammation; multikinase antifibrotic pathways; epithelial injury and organ-specific matrix turnover; histologic UIP vs NSIP fibroblast programs"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Existing SENSCIS biomarkers already compare FVC/mRSS, faSScinate dermal fibroblast functional data, and 2026 preprint comparing IPF and SSc-UIP/NSIP. Do not repeat generic biomarkers or tissue comparisons."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2014 INPULSIS IPF results predate SENSCIS Nov2015. Published 2018 faSScinate fibroblast study is subsequent to 2015 focuSSced initiation; it cannot prove pre-start public rationale. Existing clinical and organ biology supports distinct endpoint analysis."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "nintedanib: lung FVC primary positive, mRSS null; missingness sensitivity; tocilizumab: skin primary not met; secondary lung preservation signal"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Is a prespecified mechanosensitive matrix-response state preserved across tissues under controlled matrix cues, or does its apparent conservation disappear after harmonizing cell identity, sampling site, stage and culture effects? Next evidence: Search direct cross-organ matrix perturbation studies; confirm independent donor identity and stage. HAS1-high finding is same-source reproduction, not target prioritization."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Can a prespecified organ-specific fibroblast response module distinguish tissue response to IL6-related versus matrix-related perturbation under matched experimental conditions, without relying on blood as a proxy for tissue? Next evidence: Review prior tissue perturbation protocols and verify specimen access and matched donor identity; generic blood biomarkers excluded."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "faSScinate skin fibroblast functional study and SENSCIS circulating skin/lung biomarker analyses already exist; SSc-UIP/NSIP comparison preprint exists.; Existing IPF-SSc preprint and BA-PSC review already describe convergent and divergent programs, plus PSC-PBC atlas. Shared gene-list novelty is insufficient. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "move_on_missing_evidence",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "SSC_organ_specific_fibroblast_response",
+        "FIBROSIS_state_conservation_vs_induction"
+      ],
+      "inherited_dossier_id": "SSC_M34",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch12.json",
+      "source_ids": [
+        "ipf_inpulsis",
+        "ssc_senscis",
+        "ssc_focus",
+        "ssc_focus_ild",
+        "ssc_fibroblast_il6",
+        "ssc_biomarkers",
+        "ssc_biomarker_meta",
+        "ssc_ipf_compare",
+        "ssc_geo"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "492a4326f8b10424fada3d107ed78b4e56352713afb1dee5ad8e54cabb243999"
+    },
+    {
+      "id": "EXIT_PSC_K83",
+      "code_candidate": "K83",
+      "scope": "Primary sclerosing cholangitis, large-duct and noncirrhotic context where specified; K83 provisional parent. Distinguish PBC, biliary atresia and secondary cholangitis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Biliary epithelial injury, cholestasis, recruited immune cells, resident myeloid dysfunction and periductal ECM remodeling are separable processes. Bile-acid biochemical response does not establish tissue fibrosis response."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "FXR-mediated bile acid signaling; norUDCA bile-acid physiology; cholangiocyte-T-cell CD226-NECTIN2 interface; stage-dependent resident macrophage dysfunction and ductular reaction"
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "2024 human PSC-PBC atlas already includes macrophage function, 2024 cultured PSC/non-PSC organoids overlap, 2026 functional CD226-NECTIN2 and gut-liver association are existing. Need early-stage matched models, not generic cell discovery."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2019 phase II cilofexor biochemical study appeared shortly before PRIMIS registered start. 2017 norUDCA trial preceded Phase III. Publication date and enrollment clocks differ; no private rationale inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "cilofexor: terminated after futility; histologic endpoint null; norUDCA/norucholic acid: CT.gov UNKNOWN/no posted results; no phase III result conclusion in this appraisal"
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Is a prespecified mechanosensitive matrix-response state preserved across tissues under controlled matrix cues, or does its apparent conservation disappear after harmonizing cell identity, sampling site, stage and culture effects? Next evidence: Search direct cross-organ matrix perturbation studies; confirm independent donor identity and stage. HAS1-high finding is same-source reproduction, not target prioritization."
+        },
+        "research_gap": {
+          "state": "inherited_scoped_review",
+          "finding": "After controlling bile-acid exposure and epithelial stress, does reconstituting donor-matched immune/stromal context restore a PSC-associated profibrotic response absent in stable organoids, with differential dependence on immune contact versus soluble cues? Next evidence: Verify human co-culture and organoid studies with the same contrast; find noncirrhotic tissues or ethically feasible new models; no claim that FXR failure establishes this mechanism."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "CD226-NECTIN2 functional pathway already tested in mouse/model; PSC-PBC atlas and macrophage dysfunction already studied; generic organoid expression and ligand-receptor screens not new.; Existing IPF-SSc preprint and BA-PSC review already describe convergent and divergent programs, plus PSC-PBC atlas. Shared gene-list novelty is insufficient. Current source and protocol recheck required before novelty approval."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "PSC_epithelial_immune_context_cholestasis"
+      ],
+      "inherited_hold_question_ids": [
+        "FIBROSIS_state_conservation_vs_induction"
+      ],
+      "inherited_dossier_id": "PSC_K83",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch12.json",
+      "source_ids": [
+        "psc_cilofexor_phase2",
+        "psc_primis",
+        "psc_norudca_phase2",
+        "psc_nuc5_registry",
+        "psc_atlas",
+        "psc_organoid",
+        "psc_cd226",
+        "psc_ba_review",
+        "psc_ibd_overlap",
+        "psc_cap"
+      ],
+      "exit_reason": "Prior scoped review reused, not independently re-read in this batch; route candidate questions separately and move on. Reopen on source/protocol change.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_dossier_json_sha256": "492a4326f8b10424fada3d107ed78b4e56352713afb1dee5ad8e54cabb243999"
+    }
+  ]
+}

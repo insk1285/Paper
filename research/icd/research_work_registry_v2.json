@@ -34,14 +34,14 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "Breadth-first eight-dimension routing for all 1298 disease categories; 8 new scoped qualitative reviews, 9 prior mechanism dossiers retained. No automatic scientific completion. Neuroimmune Batch 13 adds three focused dossiers (AQP4+ NMOSD, MOGAD, MS); no automatic completion."
+      "evidence": "27 distinct parent-code scoped exit records (18 fresh Level1 reviews, 9 inherited prior dossiers). 290 academic source-ready routes and 981 acquisition routes remain in the pinned snapshots; no parent scientific completion."
     },
     {
       "id": "A06",
       "area": "disease",
       "title": "Molecular subtype and endotype",
       "status": "in_progress",
-      "evidence": "Source-specific genetic, disease stage and assay axes in 8 scoped phenotypes; 34 reference schemes retained. No automatic patient assignments. Neuroimmune appraisal separates serological diagnosis, MOGAD clinical course and tissue patterns, and MS course versus lesion markers."
+      "evidence": "New scoped reviews distinguish tissue state, clinical strata and molecular axes in 10 additional phenotypes; 34 reference schemes retained, no automatic subtype assignments."
     },
     {
       "id": "A07",
@@ -92,14 +92,14 @@
       "area": "clinical",
       "title": "Pre-start scientific rationale and original gap",
       "status": "in_progress",
-      "evidence": "12 new official trial readbacks, date-specific development precedent; HD1/2 completion and discontinuation separate from published clinical outcomes. Neuroimmune chronology: 2018 CSF study and 2019 NMOSD IL6R trial precede reported METEOROID start; direct registry readback pending."
+      "evidence": "19 new registry readbacks, documented publication-versus-start timing. SOURCE versus SUNRISE and TULIP endpoint differences appraised without inferring private sponsor rationale."
     },
     {
       "id": "B08",
       "area": "clinical",
       "title": "Approved, ongoing and negative evidence comparison",
       "status": "in_progress",
-      "evidence": "Six registry readbacks and four endpoint-specific effects; PRIMIS scientific futility, FIBRONEER FVC vs follow-up composite and SENSCIS skin/FVC discordance. Five neuroimmune trial records distinguish relapse and disability outcomes; METEOROID result sponsor-reported."
+      "evidence": "2026 SUNRISE recruitment termination despite positive published primary outcome; GLADIATOR primary null despite prior ELEVATE success; no automatic failure label."
     },
     {
       "id": "B09",
@@ -120,7 +120,7 @@
       "area": "discovery",
       "title": "Cross-disease molecular transfer evidence",
       "status": "in_progress",
-      "evidence": "Cross-organ matrix response question held; IPF/SSc comparative preprint and BA/PSC review show existing overlap and stage-specific uncertainty. Direct tissue and CSF comparisons restrict neuroimmune novelty; generic complement comparisons excluded."
+      "evidence": "Cross-disease immune memory already addressed by 2026 review; distinct tissue contexts maintained. Anti-TNF stromal association not assumed to transfer to S1P modulation."
     },
     {
       "id": "C02",
@@ -133,14 +133,14 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "13 earlier mechanism-first questions plus 2 new conditional level2 leads. Six other scoped disease reviews advance with explicit overlap or unresolved-specific-gap disposition; no forced question quota. Neuroimmune Batch 13 adds four provisional questions (two conditional, two held) and excludes three generic overlaps. Preserve separate Level 1 lead count."
+      "evidence": "17 mechanism-first question leads cumulatively (13 prior plus 4 Level1 conditional leads); 11 conditional and 6 held, no validated novelty. Ten current scoped reviews yield 2 new leads; 9 inherited exit records add none."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "Current eight scoped reviews preserve overlap and novelty followup; no final novelty approval."
+      "evidence": "Scoped overlap/counterevidence and novelty followup recorded for all 27 exit records; 42 of 101 legacy questions previously reviewed; no validated novelty."
     },
     {
       "id": "D01",
@@ -154,7 +154,7 @@
       "area": "validation",
       "title": "Research design and publication plan",
       "status": "in_progress",
-      "evidence": "23 preliminary question/design outlines (10 legacy and 13 mechanism-first). No approved protocol. Four additional neuroimmune outlines; no approved protocol."
+      "evidence": "23 preliminary question/design outlines (10 legacy and 13 mechanism-first). No approved protocol."
     },
     {
       "id": "D03",
@@ -179,7 +179,7 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch13/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch14/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
   }
 }
