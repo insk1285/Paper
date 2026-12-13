@@ -1,0 +1,1228 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Scoped first-pass qualitative learning, not exhaustive parent-code completion. Evidence review is at the cited abstract or selected result/protocol sections; no full-text plus supplements or validated novelty. No imposed quota of questions; move on after explicitly recording unresolved criteria.",
+  "sources": [
+    {
+      "id": "hd_as1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31059641/",
+      "date": "2019-05-06",
+      "role": "early_trial",
+      "finding": "Early randomized dose-escalation study showed CSF mutant HTT lowering.",
+      "limitation": "Publication followed HD1 trial initiation; no proof of phase 3 benefit."
+    },
+    {
+      "id": "hd_hd1",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMc2300400",
+      "date": "2023-12-06",
+      "role": "primary_trial",
+      "finding": "GENERATION HD1 revised randomized population 791; dosing was stopped and clinical benefit not established.",
+      "limitation": "Registry enrollment includes other study participants; primary publication not equivalent to complete registry."
+    },
+    {
+      "id": "hd_hd2",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/18796397261499360",
+      "date": "2026-11",
+      "role": "clinical_update_review",
+      "finding": "HD2, 301 participants, 16-month planned treatment completed; July 9, 2026 discontinuation announced after biomarker reductions without meaningful clinical benefit.",
+      "limitation": "Review of top-line announcement, not full randomized report; registry completion and development discontinuation distinct."
+    },
+    {
+      "id": "hd_repeat",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39824182/",
+      "date": "2025-01-16",
+      "role": "primary_mechanism",
+      "finding": "Single-cell joint HTT repeat-length and RNA study in striatal projection neurons suggests pathological identity changes after expansion above about 150 CAGs.",
+      "limitation": "Postmortem associations and inferred sequence; threshold is study-specific, not universal clinical cutoff."
+    },
+    {
+      "id": "hd_cortex",
+      "url": "https://doi.org/10.1016/j.cell.2026.10.001",
+      "date": "2026-10-28",
+      "role": "primary_mechanism",
+      "finding": "Analogous pathological sequence in cortical projection neurons, with cell-type differences in somatic expansion.",
+      "limitation": "Related investigators and mechanism; not assume independent donor cohorts without checking."
+    },
+    {
+      "id": "hd_loi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735686/",
+      "date": "2026-09-14",
+      "role": "primary_mechanism",
+      "finding": "Loss-of-interruption modifier associated with more large brain somatic expansions despite reduced small expansions in blood.",
+      "limitation": "Brain and blood measurements have different contexts; cannot use peripheral expansion as universal surrogate."
+    },
+    {
+      "id": "hd_yas",
+      "url": "https://www.nature.com/articles/s41591-024-03424-6",
+      "date": "2025-01-17",
+      "role": "longitudinal_mechanism",
+      "finding": "57 gene-expanded and 46 control participants with 4.5-year follow-up; blood expansion, CSF biomarkers, MRI and atypical repeat structures already studied. Reported FDR .072/.148 for longitudinal caudate/putamen associations.",
+      "limitation": "Association and multiple testing uncertainty; not direct tissue-specific treatment effect."
+    },
+    {
+      "id": "als_phase1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23541756/",
+      "date": "2013-03-29",
+      "role": "pre_start_precedent",
+      "finding": "First-in-human randomized safety study of an earlier SOD1 antisense compound, preceding VALOR development.",
+      "limitation": "Earlier compound not tofersen efficacy."
+    },
+    {
+      "id": "als_valor",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa2204705",
+      "date": "2022-09",
+      "role": "primary_trial",
+      "finding": "108 randomized; faster-progressing primary subgroup n60, ALSFRS-R difference 1.2 (95% CI -3.2 to 5.5), P=.97 at week28; CSF SOD1 and plasma NfL lowered.",
+      "limitation": "Primary null; subsequent hierarchical tests not confirmatory, biomarker effect not proven functional benefit."
+    },
+    {
+      "id": "als_ole",
+      "url": "https://doi.org/10.1001/jamaneurol.2025.4946",
+      "date": "2025-12-22",
+      "role": "extension",
+      "finding": "42 SOD1 variants, 95/108 entered extension, 46 completed; earlier-start participants showed numerically less decline at week148.",
+      "limitation": "Open-label extension with attrition, same core patients, not an independent RCT."
+    },
+    {
+      "id": "dmd_phase1",
+      "url": "https://doi.org/10.1001/jamaneurol.2020.1484",
+      "date": "2020-06-15",
+      "role": "pre_start_precedent",
+      "finding": "Four ambulant children, open-label micro-dystrophin transfer; safety primary, expression and exploratory NSAA signals.",
+      "limitation": "No randomized functional confirmation, small selected sample."
+    },
+    {
+      "id": "dmd_embark",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39385046/",
+      "date": "2024-10-09",
+      "role": "primary_trial",
+      "finding": "125 randomized; week52 NSAA difference 0.65 (95% CI -.45 to 1.74), P=.2441, while week12 micro-dystrophin expression 34.29% vs 0%.",
+      "limitation": "Primary null; secondary endpoints not confirmatory."
+    },
+    {
+      "id": "dmd_3y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42944976/",
+      "date": "2026-12",
+      "role": "extension_external_control",
+      "finding": "Three-year EMBARK analysis suggests functional benefit relative to matched external controls, NSAA difference 4.39, nominal P=.0002.",
+      "limitation": "External cohort and same treated trial, not continued randomized comparison; assess selection and matching."
+    },
+    {
+      "id": "dmd_fda",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal",
+      "date": "2025-11-14",
+      "role": "regulatory_safety",
+      "finding": "FDA added serious liver injury/failure boxed warning and restricted indication to ambulatory age >=4 with confirmed DMD mutation.",
+      "limitation": "Safety evidence must remain separate from motor endpoint; no research-driven treatment advice."
+    },
+    {
+      "id": "pompe_propel",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34800400/",
+      "date": "2021-12",
+      "role": "primary_trial",
+      "finding": "125 randomized, 123 dosed; cipaglucosidase plus stabilizer did not establish superiority for 52-week 6MWD: difference 13.6 m, CI -2.8 to 29.9.",
+      "limitation": "Subgroup and respiratory signals exploratory; compare exact populations."
+    },
+    {
+      "id": "pompe_comet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34800399/",
+      "date": "2021-12",
+      "role": "primary_trial",
+      "finding": "100 randomized treatment-naive LOPD; enhanced M6P targeting, week49 FVC difference 2.43 pp, CI -.13 to 4.99. Noninferiority met, superiority P=.063.",
+      "limitation": "Testing hierarchy stopped; walking endpoint not confirmatory."
+    },
+    {
+      "id": "pompe_comet145",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40817977/",
+      "date": "2025",
+      "role": "extension",
+      "finding": "COMET 95 extension entrants, 88 completed >=145 weeks; FVC and walking results described.",
+      "limitation": "Both arms received avalglucosidase in extension, same participants."
+    },
+    {
+      "id": "pompe_guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11295151/",
+      "date": "2024",
+      "role": "consensus",
+      "finding": "EPOC start/switch/stop recommendations already include residual function and MRI fat replacement.",
+      "limitation": "Consensus and limited switching evidence; no individual benefit prediction."
+    },
+    {
+      "id": "pompe_mri",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13239697/",
+      "date": "2026",
+      "role": "primary_longitudinal",
+      "finding": "Two-year qMRI follow-up of 10 LOPD and 15 controls, two patient dropouts; subclinical progression and functional correlations studied.",
+      "limitation": "Small single cohort; fat replacement study already exists."
+    },
+    {
+      "id": "fabry_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23176611/",
+      "date": "2012",
+      "role": "early_trial",
+      "finding": "Nine male participants across two uncontrolled studies; in vitro responsive variants associated with enzyme increase and substrate decrease.",
+      "limitation": "Published after FACETS start, not pre-start published rationale; small observational."
+    },
+    {
+      "id": "fabry_facets",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1510198",
+      "date": "2016-08-11",
+      "role": "primary_trial",
+      "finding": "67 randomized using initial assay, 50 amenable by revised assay before unblinding; overall primary 41% vs 28%, P=.30.",
+      "limitation": "Assay-defined strata and later findings separate from primary population."
+    },
+    {
+      "id": "fabry_assay",
+      "url": "https://www.nature.com/articles/gim2016122",
+      "date": "2016",
+      "role": "assay_validation",
+      "finding": "GLP HEK assay defines variant-specific amenability using fold and absolute activity thresholds.",
+      "limitation": "Cell assay amenability is not identical to individual clinical response."
+    },
+    {
+      "id": "fabry_attract",
+      "url": "https://jmg.bmj.com/content/54/4/288",
+      "date": "2016-11-10",
+      "role": "active_comparator_trial",
+      "finding": "18-month migalastat vs ERT, renal endpoints met study comparability criteria; clinical composite P=.36.",
+      "limitation": "Specific comparability rule is not equivalence for every organ outcome."
+    },
+    {
+      "id": "fabry_guideline",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13760254/",
+      "date": "2026",
+      "role": "guideline",
+      "finding": "Selected amenable GLA variants and renal monitoring; acknowledges in vitro and clinical responsiveness can differ.",
+      "limitation": "Conditional, very low certainty; clinical and mechanistic endpoints distinct."
+    },
+    {
+      "id": "pku_prism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29628378/",
+      "date": "2018",
+      "role": "historical_competitor",
+      "finding": "Pegvaliase enzyme substitution randomized discontinuation in prior responders; primary Phe endpoint met.",
+      "limitation": "Selected response population, not randomized treatment initiation or long-term cognition."
+    },
+    {
+      "id": "pku_aphenity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39368841/",
+      "date": "2024-10-05",
+      "role": "primary_trial",
+      "finding": "157 enrolled; 98 in prespecified response-enriched primary set; 6-week Phe -63% vs +1%. Primary BH4 deficiency excluded.",
+      "limitation": "Short-term biochemical outcome; response enrichment limits generalization."
+    },
+    {
+      "id": "pku_ampliphy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41616812/",
+      "date": "2026",
+      "role": "active_comparator_trial",
+      "finding": "82 enrolled, 62 randomized crossover; primary n58, Phe difference -180.4 umol/L vs sapropterin, CI -229.5 to -131.4.",
+      "limitation": "Prior responders, open-label crossover and short exposure; not cognitive outcome."
+    },
+    {
+      "id": "pd_aim",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31930374/",
+      "date": "2020",
+      "role": "early_trial",
+      "finding": "17 primary-analysis participants, GBA1 variant and nonvariant PD; CSF ambroxol penetration, GCase protein increase, CSF activity decrease.",
+      "limitation": "Uncontrolled; later than 2015 PDD trial start but precedes 2022 AMBITIOUS."
+    },
+    {
+      "id": "pd_pdd",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40587145/",
+      "date": "2025-06-30",
+      "role": "primary_trial",
+      "finding": "55 PDD participants; target engagement demonstrated, primary cognitive outcomes not different.",
+      "limitation": "Small single-center, no confirmed cognition benefit; PD without dementia not equivalent."
+    },
+    {
+      "id": "pd_ambitious",
+      "url": "https://clinicaltrials.gov/study/NCT05287503",
+      "date": "2025-08-14",
+      "role": "registry",
+      "finding": "Genetically selected GBA-PD, 65 actual enrollment, cognition and CSF biomarker outcomes; completed.",
+      "limitation": "Registry status not proof of positive or negative clinical result."
+    },
+    {
+      "id": "pd_aspro",
+      "url": "https://doi.org/10.1007/s00415-026-13683-7",
+      "date": "2026",
+      "role": "protocol",
+      "finding": "ASPro-PD plans 330 with known GBA1 status and subgroup treatment response plus CSF biomarkers.",
+      "limitation": "Protocol only; genetic-stratified response already under study."
+    },
+    {
+      "id": "fh_angptl3",
+      "url": "https://doi.org/10.1056/NEJMoa1612790",
+      "date": "2017-05-24",
+      "role": "pre_start_precedent",
+      "finding": "Human ANGPTL3 loss-of-function association with lower coronary risk; antibody intervention in mice and early human lipid PD.",
+      "limitation": "Lifelong genetic association differs from later pharmacologic intervention."
+    },
+    {
+      "id": "fh_elipse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32813947/",
+      "date": "2020-08-19",
+      "role": "primary_trial",
+      "finding": "HoFH 24-week LDL-C between-group difference -49 pp; reductions in null-null and non-null LDLR strata.",
+      "limitation": "Lipid endpoint, not powered long-term clinical events; no cross-drug ranking."
+    },
+    {
+      "id": "fh_ole",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38938723/",
+      "date": "2024",
+      "role": "extension",
+      "finding": "64 participants entered ELIPSE open-label period, similar sustained LDL reduction in LDLR groups.",
+      "limitation": "Overlapping core population; no independent clinical event result."
+    },
+    {
+      "id": "fh_genotype",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41671678/",
+      "date": "2026",
+      "role": "subgroup_extension",
+      "finding": "116 participants in OLE; sustained LDL reduction by genotype and LDLR activity, including severe functional deficiency.",
+      "limitation": "Extension and subgroup, not independent RCT or clinical-outcome interaction."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "HD_G10",
+      "code_candidate": "G10",
+      "scope": "Genetically confirmed Huntington disease, separate prodromal/early and manifest HD.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Inherited HTT CAG expansion is the causal locus; somatic repeat instability and cell-selective injury modify latency and progression."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Inherited length, repeat interruptions, cell-type-specific somatic expansion and HD stage are separate axes, not mutually exclusive clinical subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2025 striatal and 2026 cortical joint repeat/RNA studies describe a high somatic repeat threshold; LOI study shows brain-blood discordance. HD-YAS already studies blood SER, MRI and NfL/PENK."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Early antisense study published May 2019 after HD1 started Jan2019; precursor clinical evidence, not dated public proof of HD1 initiation. HD2 followed exploratory HD1 results."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Roche HD1 and HD2: clinical benefit not established; July 2026 HD2 discontinuation after reported biomarker reduction. HD2 top-line review rather than full RCT report."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Contrast SOD1-ALS biomarker/function discordance; do not equate HTT somatic instability with protein toxicity or transfer therapy."
+        },
+        "research_gap": {
+          "state": "scoped_review",
+          "finding": "Blood repeat dynamics can disagree with neural expansion in specific LOI strata; exact treatment-context validation not yet established."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "HD-YAS already examined genotype, longitudinal blood repeat and MRI; LOI research already describes discordance. Check modifier-specific trial monitoring and full HD2 results before pursuing."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": "In prespecified HTT repeat-interruption strata, does change in blood repeat distribution provide calibrated prediction of MRI/CSF disease progression beyond age and inherited length, and where does it fail? Independent longitudinal validation; reject if no incremental signal or LOI effects are not replicated.",
+      "source_ids": [
+        "hd_as1",
+        "hd_hd1",
+        "hd_hd2",
+        "hd_repeat",
+        "hd_cortex",
+        "hd_loi",
+        "hd_yas"
+      ],
+      "registry_ids": [
+        "NCT03761849",
+        "NCT05686551"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "ALS_G12_SOD1",
+      "code_candidate": "G12",
+      "scope": "Genetically confirmed SOD1 ALS, not all motor-neuron disease.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Variant SOD1 toxic gain of function and motor neuron degeneration; ASO lowers SOD1 synthesis."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "SOD1 genotype/variant and progression rate; separate other ALS etiologies such as C9orf72/TARDBP/FUS, not all share SOD1 biology."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "VALOR fast-progression primary subgroup and longer extension differ in timing and study design."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2013 SOD1 ASO phase1 preceded 2016 VALOR registered study; earlier molecule not same compound."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Biogen VALOR 28-week functional primary null, NfL/SOD1 lowered; 2026 long-term report numerically favors earlier treatment with attrition; ongoing clinical confirmation and other targets require separate review."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare delayed functional outcome to HD without treating NfL as an interchangeable validated surrogate."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Timing and baseline residual motor neuron reserve may modify association of injury marker with function; no distinct new question selected yet."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Early vs delayed-start follow-up already studied; review presymptomatic protocols and genotype-specific natural history before generating a nonduplicative hypothesis."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "als_phase1",
+        "als_valor",
+        "als_ole"
+      ],
+      "registry_ids": [
+        "NCT02623699",
+        "NCT03070119"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "DMD_G71",
+      "code_candidate": "G71",
+      "scope": "Duchenne muscular dystrophy, not every primary muscle disorder; ambulatory stage distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "DMD loss of functional dystrophin causes muscle membrane damage and progressive degeneration/fibrofatty replacement; AAV supplies shortened dystrophin."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Mutation/exon context, ambulatory stage and tissue reserve; gene expression not synonymous with functional recovery."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2020 proof-of-concept and 2024 EMBARK report demonstrate expression; 2026 external comparator analysis suggests long-term benefit but lacks continued randomized contrast."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2020 four-child safety/PD report preceded October 2021 EMBARK."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Sarepta EMBARK primary NSAA null at week52; 2025 FDA restricted indication and added boxed warning; 2026 external comparison requires separate causal caution."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare Pompe muscle reserve and function; distinct molecular defects and drug distribution."
+        },
+        "research_gap": {
+          "state": "scoped_review",
+          "finding": "Distinguish tissue rescue from functional response at matched expression and baseline muscle reserve."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Prior MRI, spatial protein distribution and phenotype-response studies not exhaustively searched. Do not presume expression/function mismatch mechanism or propose treatment selection."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": "Does donor/muscle-level distribution of micro-dystrophin across viable fibers, rather than bulk expression alone, explain functional variation after accounting for baseline fat/fibrosis, age and treatment? Use existing ethically obtained biospecimens and independent validation; reject if spatial measure adds no information.",
+      "source_ids": [
+        "dmd_phase1",
+        "dmd_embark",
+        "dmd_3y",
+        "dmd_fda"
+      ],
+      "registry_ids": [
+        "NCT05096221"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "POMPE_E74",
+      "code_candidate": "E74",
+      "scope": "Late-onset Pompe disease, not infantile-onset Pompe or other glycogen storage disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Loss of acid alpha glucosidase leads to lysosomal glycogen storage, autophagy dysfunction and muscle/respiratory injury."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Infantile vs late onset, residual GAA, therapy exposure and functional reserve; not a validated fixed molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Enhanced M6P uptake in COMET and enzyme stabilization in PROPEL are different approaches; qMRI fat replacement longitudinal study already exists."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior alglucosidase ERT and limited durability motivate enhanced uptake/stabilization; dated pre-start mechanistic publications need further review."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Amicus PROPEL walking superiority not established; Sanofi COMET respiratory noninferiority but not superiority. COMET extension and EPOC criteria reflect existing functional reserve evidence."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare Fabry lysosomal enzyme delivery and DMD muscle reserve, not transfer therapies."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Separate substrate clearance, tissue recovery, muscle and respiratory outcomes; no specific new question established by these sources."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Generic qMRI/fat-fraction and switching response already investigated; review independent longitudinal tissue/enzymatic marker studies first."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "pompe_propel",
+        "pompe_comet",
+        "pompe_comet145",
+        "pompe_guideline",
+        "pompe_mri"
+      ],
+      "registry_ids": [
+        "NCT03729362",
+        "NCT02782741"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "FABRY_E75",
+      "code_candidate": "E75",
+      "scope": "Fabry disease (GLA), not all sphingolipidoses.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "X-linked alpha-galactosidase A deficiency causes lysosomal glycosphingolipid accumulation, renal/cardiac and other organ injury."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Classic/late-onset phenotype, sex and X-inactivation context, variant amenability and residual enzyme; amenability is an assay property."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Phase2 and GLP HEK assay connect variant-specific activity with substrate changes; guideline cautions that in vitro and clinical response can differ."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Chaperone and enzyme replacement are separate strategies; 2012 phase2 paper postdates 2009 FACETS start, not pre-start public proof."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Amicus FACETS overall primary null; revised assay-defined amenable population and ATTRACT renal comparability provide separate evidence; no blanket organ outcome equivalence."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare Pompe residual lysosomal activity and tissue injury, no common substrate or treatment assumption."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Residual irreversible organ damage despite substrate changes is a broad open issue, not specific newly identified gap."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Variant-specific clinical responsiveness and monitoring already central to existing care; review organ-specific longitudinal biomarkers before deeper question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "fabry_phase2",
+        "fabry_facets",
+        "fabry_assay",
+        "fabry_attract",
+        "fabry_guideline"
+      ],
+      "registry_ids": [
+        "NCT00925301"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "PKU_E70",
+      "code_candidate": "E70",
+      "scope": "PAH-deficient phenylketonuria, excluding primary BH4 deficiencies and other amino acid disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "PAH activity and BH4 cofactor determine conversion of Phe; high Phe injures brain development and function."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Residual PAH activity and cofactor responsiveness; distinct from enzyme-substitution pathway and historical exposure."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "PRISM selected responders; APHENITY and AMPLIPHY evaluate blood Phe, response enrichment and different intervention mechanisms."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2018 enzyme-substitution trial precedes 2021 APHENITY; distinct cofactor augmentation vs substitution. Full antecedent BH4 development timeline pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "PTC APHENITY positive short-term Phe in responder primary population; 2026 AMPLIPHY active crossover positive Phe; cognition and long-term function separate."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare biochemical/clinical endpoint distinction to Fabry, not mechanistic transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Cumulative Phe exposure and cognition cannot be inferred from short-term biochemical effects; no distinct new question selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Long-term neurocognitive outcome and Phe trajectories literature requires dedicated review; do not propose generic monitoring as novel."
+        }
+      },
+      "disposition": "move_on_missing_specific_gap",
+      "question": null,
+      "source_ids": [
+        "pku_prism",
+        "pku_aphenity",
+        "pku_ampliphy"
+      ],
+      "registry_ids": [
+        "NCT05099640"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "PD_G20",
+      "code_candidate": "G20",
+      "scope": "Parkinson disease with GBA1-related lysosomal context, PDD and non-demented PD separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "GBA1 variants and GCase/lysosomal alpha-synuclein pathways modify risk; not all PD arises from GBA1 or one mechanism."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "GBA1, LRRK2 and other genetic contexts and cognitive stage; clinical diagnosis and genotype are different axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2020 uncontrolled AiM study, 2025 PDD RCT and 2026 ASPro-PD protocol already investigate GCase, cognition and genotype."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2020 AiM paper postdates PDD study start but precedes 2022 AMBITIOUS, not evidence of 2015 initiation."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "PDD n55 clinical primary outcomes not different despite engagement; AMBITIOUS 65 actual completed and ASPro-PD planned genetically stratified study; results of AMBITIOUS not adjudicated."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare GCase biology to lysosomal storage disorders without assuming identical pathogenesis."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Genotype-conditioned engagement and cognitive response is an existing development question; defer instead of recycling."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Genetically stratified response and CSF marker protocol already published. Check AMBITIOUS outcomes before re-evaluating."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "pd_aim",
+        "pd_pdd",
+        "pd_ambitious",
+        "pd_aspro"
+      ],
+      "registry_ids": [
+        "NCT02914366",
+        "NCT05287503"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    },
+    {
+      "id": "HOFH_E78",
+      "code_candidate": "E78",
+      "scope": "Homozygous familial hypercholesterolemia (HoFH), not all dyslipidemia.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Severe LDLR pathway deficiency increases cumulative LDL exposure and atherosclerotic risk; ANGPTL3 inhibition can lower LDL independent of LDLR."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Null-null vs residual LDLR activity, biallelic identical/compound variants, distinct LDLRAP1 etiology; do not conflate with heterozygous FH."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2017 human genetics and pharmacologic evidence, 2020 ELIPSE and 2026 genotype subanalysis; LDL response in severe functional deficiency already characterized."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2017 ANGPTL3 human genetics/antibody studies precede 2018 ELIPSE."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Regeneron ELIPSE 24-week LDL-C difference -49 pp, later extension and genotype analysis. Clinical events and lifetime exposure distinct; no head-to-head ranking."
+        },
+        "cross_disease": {
+          "state": "followup_required",
+          "finding": "Compare variant-function-specific treatment with Fabry; receptor-independent bypass is distinct from mutant enzyme chaperoning."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Residual clinical event risk and cumulative exposure require long-term outcomes, not new LDLR genotype-response claim."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Genotype response already studied; outcome and event-based follow-up not fully reviewed. Defer broad residual risk idea."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "fh_angptl3",
+        "fh_elipse",
+        "fh_ole",
+        "fh_genotype"
+      ],
+      "registry_ids": [
+        "NCT03399786"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Source-specific knowledge and limitations recorded. Advance breadth-first; reopen at next relevant source or protocol update."
+    }
+  ],
+  "registry_readbacks": [
+    {
+      "nct_id": "NCT03761849",
+      "sha256": "558d4f692b8694f582ae5fcc667a593e7515f3f8cf8a68b2223bc6663c722f20",
+      "title": "A Study to Evaluate the Efficacy and Safety of Intrathecally Administered RO7234292 (RG6042) in Participants With Manifest Huntington's Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2019-01-23",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Hoffmann-La Roche",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 899,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the Composite Unified Huntington's Disease Rating Scale (cUHDRS) Score-Z Score",
+          "timeFrame": "Weeks 21 for ODC and 69 for NDC"
+        },
+        {
+          "measure": "Change From Baseline in the Total Functional Capacity (TFC) Score",
+          "timeFrame": "Weeks 21 for ODC and 69 for NDC"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03761849",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05686551",
+      "sha256": "f17ed7125abe2d5031bf77b604eadc3b825abf1ae14e3c47c72635272d159bdf",
+      "title": "GENERATION HD2. A Study to Evaluate the Safety, Biomarkers, and Efficacy of Tominersen Compared With Placebo in Participants With Prodromal and Early Manifest Huntington's Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2023-02-03",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Hoffmann-La Roche",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 301,
+        "type": "ACTUAL"
+      },
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "DB Period: Incidence and Severity of Adverse Events (AEs), With Severity Determined According to the AE Severity Grading Scale",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "measure": "DB Period: Change From Baseline in Clinical Laboratory Results - Cerebrospinal Fluid (CSF) White Blood Cell (WBC)",
+          "timeFrame": "Baseline visit (Day 1), and Months 4, 8, 9, 12, 16"
+        },
+        {
+          "measure": "DB Period: Change From Baseline in Clinical Laboratory Results - CSF Protein",
+          "timeFrame": "Baseline visit (Day 1), and Months 4, 8, 9, 12, 16"
+        },
+        {
+          "measure": "DB Period: Change From Baseline in Structural Magnetic Resonance Imaging (MRI) Assessing Any New Abnormalities Including Radiographic Features Consistent With Hydrocephalus and Other Relevant MRI Safety Findings",
+          "timeFrame": "Baseline, Months 4, 8, 12, 16 and up to approximately 36 months"
+        },
+        {
+          "measure": "DB Period: Percentage Change From Baseline in Geometric Means of CSF Mutant Huntingtin (mHTT) Protein Levels at Month 9",
+          "timeFrame": "Baseline, Month 9"
+        },
+        {
+          "measure": "DB Period: Change From Baseline in Composite Unified Huntington's Disease Rating Scale (cUHDRS) Scores (non-U.S. Sites) at 16 Months",
+          "timeFrame": "Baseline to 16 months"
+        },
+        {
+          "measure": "DB Period: Change From Baseline in Total Functional Capacity (TFC) Scores (U.S. Sites) at 16 Months",
+          "timeFrame": "Baseline to 16 months"
+        },
+        {
+          "measure": "OLE Period: Incidence and Severity of AEs, With Severity Determined According to the AE Severity Grading Scale",
+          "timeFrame": "Up to approximately 29 months"
+        },
+        {
+          "measure": "OLE Period: Change Over Time in Clinical Laboratory Results - CSF WBC",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "measure": "OLE Period: Change Over Time in Clinical Laboratory Results - CSF Protein",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "measure": "OLE Period: Change From Baseline in Structural MRI Assessing Any New Abnormalities, Including Radiographic Features Consistent With Hydrocephalus and Other Relevant MRI Safety Findings",
+          "timeFrame": "Up to approximately 29 months"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05686551",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02623699",
+      "sha256": "46df7c698ee2d011a43324715c2ec723f781602a279742b8036437bc40bb63bc",
+      "title": "An Efficacy, Safety, Tolerability, Pharmacokinetics and Pharmacodynamics Study of BIIB067 (Tofersen) in Adults With Inherited Amyotrophic Lateral Sclerosis (ALS)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2016-01-20",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Biogen",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 176,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Parts A and B: Number of Participants Experiencing Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "Part A: First dose up to Day 63; Part B: First dose up to Day 289"
+        },
+        {
+          "measure": "Parts A and B: Number of Participants With Clinically Significant Laboratory Abnormalities",
+          "timeFrame": "Part A: Up to Day 57; Part B: Up to Day 169"
+        },
+        {
+          "measure": "Parts A and B: Number of Participants With Clinically Significant Vital Sign Abnormalities",
+          "timeFrame": "Part A: Up to Day 57; Part B: Up to Day 169"
+        },
+        {
+          "measure": "Parts A and B: Number of Participants With Clinically Significant Physical Examination Abnormalities",
+          "timeFrame": "Part A: Up to Day 57; Part B: Up to Day 169"
+        },
+        {
+          "measure": "Parts A and B: Number of Participants With Clinically Significant Neurological Examination Abnormalities",
+          "timeFrame": "Part A: Up to Day 57; Part B: Up to Day 169"
+        },
+        {
+          "measure": "Parts A and B: Number of Participants With Clinically Significant 12-lead Electrocardiograms (ECGs) Abnormalities",
+          "timeFrame": "Part A: Up to Day 57; Part B: Up to Day 169"
+        },
+        {
+          "measure": "Parts A and B: PK Parameter of BIIB067 in Plasma: Maximum Observed Concentration (Cmax)",
+          "timeFrame": "Part A: Pre-dose, 1, 2, 4, 6 hrs post-dose on Day 1; Part B: Pre-dose, 1, 2, 4, 6 hrs post-dose on Day 1 and 1, 2, 4, 6 hrs post-dose on Day 85"
+        },
+        {
+          "measure": "Parts A and B: PK Parameter of BIIB067 in Plasma: Time to Reach Maximum Observed Concentration (Tmax)",
+          "timeFrame": "Part A: Pre-dose, 1, 2, 4, 6 hrs post-dose on Day 1; Part B: Pre-dose, 1, 2, 4, 6 hrs post-dose on Day 1 and 1, 2, 4, 6 hrs post-dose on Day 85"
+        },
+        {
+          "measure": "Parts A and B: PK Parameter of BIIB067 in Plasma: Area Under the Concentration-Time Curve From Time Zero to 24 Hours (AUC0-24h)",
+          "timeFrame": "Parts A and B: Pre-dose, 1, 2, 4, 6 hrs post-dose on Day 1"
+        },
+        {
+          "measure": "Parts A and B: PK Parameter of BIIB067 in Plasma: Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinf)",
+          "timeFrame": "Part A: Pre-dose Day 1, Days 29 and 57; Part B: Pre-dose Days 1, 15, 29, 57 and 85; Day 106 and 169"
+        },
+        {
+          "measure": "Parts A and B: PK Parameter of BIIB067 in Plasma: Area Under the Concentration-time Curve From Time Zero to the Time of the Last Measurable Concentration (AUClast)",
+          "timeFrame": "Part A: Pre-dose Day 1, Days 29 and 57; Part B: Pre-dose Days 1, 15, 29, 57 and 85; Day 106 and 169"
+        },
+        {
+          "measure": "Parts A and B: PK Parameter of BIIB067 in Plasma: Apparent Terminal Elimination Half-life (t1/2)",
+          "timeFrame": "Part A: Pre-dose Day 1, Days 29 and 57; Part B: Pre-dose Days 1, 15, 29, 57 and 85; Day 106 and 169"
+        },
+        {
+          "measure": "Parts A and B: PK Parameters of BIIB067 in CSF Levels: Terminal Elimination Half-life (t1/2)",
+          "timeFrame": "Part A: Pre-dose Day 1, Days 29 and 57; Part B: Pre-dose Days 1, 15, 29, 57 and 85; Day 106 and 169"
+        },
+        {
+          "measure": "Part C: Change From Baseline in Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) Total Score at Week 28",
+          "timeFrame": "Baseline, Week 28 (Day 197)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02623699",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03070119",
+      "sha256": "363261f599d6fd81df4de13ae4bec1c2afc578d90db078f418e4b65dbdd34123",
+      "title": "Long-Term Evaluation of BIIB067 (Tofersen)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2017-03-08",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Biogen",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 139,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Treatment Emergent Serious AEs (TESAEs)",
+          "timeFrame": "From first dose of the study drug in the current study up to end of follow-up period (up to Week 364)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03070119",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05096221",
+      "sha256": "4ba7243d3f5f6aa206e2eb636a2cb484b3db16658245f22100073c2b56b9105f",
+      "title": "A Gene Transfer Therapy Study to Evaluate the Safety and Efficacy of Delandistrogene Moxeparvovec (SRP-9001) in Participants With Duchenne Muscular Dystrophy (DMD)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2021-10-27",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Sarepta Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 126,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Part 1: Change From Baseline in North Star Ambulatory Assessment (NSAA) Total Score at Week 52",
+          "timeFrame": "Baseline, Week 52 (Part 1)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05096221",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03729362",
+      "sha256": "3035c3857899e903548c680d12b075b807db7caa99ab0ca49f24e135459b6c1f",
+      "title": "A Study Comparing ATB200/AT2221 With Alglucosidase Alfa/Placebo in Adult Subjects With Late-onset Pompe Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-12-04",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Amicus Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 125,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline to Week 52 in 6 Minute Walk Distance (6MWD)",
+          "timeFrame": "Baseline, Week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03729362",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02782741",
+      "sha256": "4c1f1869661db5e143d90652220f0193006d9953edee4e7098619220d1a6c1be",
+      "title": "Study to Compare the Efficacy and Safety of Enzyme Replacement Therapies Avalglucosidase Alfa and Alglucosidase Alfa Administered Every Other Week in Patients With Late-onset Pompe Disease Who Have Not Been Previously Treated for Pompe Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2016-11-02",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Genzyme, a Sanofi Company",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 101,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "PAP: Change From Baseline in Percent Predicted FVC in Upright Position at Week 49",
+          "timeFrame": "Baseline, Week 49"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02782741",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT00925301",
+      "sha256": "7d7e3dbd2e8fc863b6d6c0bad94c0cc0fc4808f64315d003aa0dcc691550d112",
+      "title": "Study of the Effects of Oral AT1001 (Migalastat Hydrochloride) in Patients With Fabry Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2009-10-23",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Amicus Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 67,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage Of Participants With At Least A 50% Reduction From Baseline To Month 6 In The Average Number Of Kidney Interstitial Capillary (IC) Globotriaosylceramide (GL-3) Inclusions",
+          "timeFrame": "Baseline, Month 6"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT00925301",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05099640",
+      "sha256": "9888d11eba5f967519532ac8e136d63cc31ac4cb9b4a5e28899698027570d7ca",
+      "title": "A Study of PTC923 in Participants With Phenylketonuria",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2021-09-30",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "PTC Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 157,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Part 2 Double-blind Phase: Mean Change From Baseline in Blood Phenylketonuria (Phe) Level to Weeks 5 and 6 (Averaged Over a 2-week Period) in Participants With Phe Reduction From Baseline ≥30% During Part 1",
+          "timeFrame": "Baseline, Weeks 5 and 6 (average of the 2-week period)"
+        },
+        {
+          "measure": "Part 2 Double-blind Phase: Percent Change From Baseline in Blood Phe Level to Weeks 5 and 6 (Averaged Over a 2-week Period) in Participants With Phe Reduction From Baseline ≥30% During Part 1",
+          "timeFrame": "Baseline, Weeks 5 and 6 (average of the 2-week period)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05099640",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02914366",
+      "sha256": "1a9e265194433acd97312aab8d1fea7806f6325037a39f3bb4316c858a91ff72",
+      "title": "Ambroxol as a Treatment for Parkinson's Disease Dementia",
+      "status": "UNKNOWN",
+      "start": {
+        "date": "2015-11",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 55,
+        "type": "ACTUAL"
+      },
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Changes in the Alzheimer's Disease Assessment Scale-cognitive subscale (ADAS-cog)",
+          "timeFrame": "baseline, week 26, and week 52"
+        },
+        {
+          "measure": "Changes in the ADCS-Clinician's Global Impression of Change (CGIC)",
+          "timeFrame": "baseline, week 26, and week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02914366",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05287503",
+      "sha256": "d6ff81b78b4ea52508592d92a8a06c2338123b2da495ed121e94fc442d9e74d6",
+      "title": "Ambroxol as a Disease-modifying Treatment in GBA-PD",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-03-09",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 65,
+        "type": "ACTUAL"
+      },
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in Montreal Cognitive Assessment score",
+          "timeFrame": "baseline and week 52"
+        },
+        {
+          "measure": "Change from baseline in conversion rate from normal cognitive function (PD-N) to mild cognitive impairment (PD-MCI) and from PD-N or PD-MCI to Parkinson-Dementia (PD-D)",
+          "timeFrame": "baseline and week 52"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05287503",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03399786",
+      "sha256": "ab1865685592caa2f09b79845dab85bdcd25512b32ed71e96d96e255d7259b80",
+      "title": "Efficacy and Safety of Evinacumab in Patients With Homozygous Familial Hypercholesterolemia",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-01-18",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Regeneron Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 65,
+        "type": "ACTUAL"
+      },
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percent Change in Calculated Low-Density Lipoprotein Cholesterol (LDL-C) From Baseline to Week 24 (Intent-to-Treat [ITT] Estimand)",
+          "timeFrame": "Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03399786",
+      "readback_date": "2026-12-13"
+    }
+  ],
+  "publication_registry_discrepancies": [
+    {
+      "nct_id": "NCT03761849",
+      "registry_enrolled": 899,
+      "reported_randomized_population": 791,
+      "note": "Revised randomization analysis, not total study registration."
+    },
+    {
+      "nct_id": "NCT05686551",
+      "registry_status": "COMPLETED",
+      "development_status": "Discontinuation announced July 9, 2026; top-line clinical outcome review, not full published randomized analysis."
+    },
+    {
+      "nct_id": "NCT02623699",
+      "registry_enrolled": 176,
+      "reported_randomized_phase3": 108,
+      "primary_fast_progression_subgroup": 60,
+      "note": "Multi-part registry not identical to VALOR randomized comparison."
+    },
+    {
+      "nct_id": "NCT05096221",
+      "registry_enrolled": 126,
+      "reported_randomized": 125,
+      "note": "Check disposition, no assumption of mismatch cause."
+    },
+    {
+      "nct_id": "NCT02782741",
+      "registry_enrolled": 101,
+      "reported_randomized": 100,
+      "note": "Check disposition."
+    },
+    {
+      "nct_id": "NCT02914366",
+      "registry_status": "UNKNOWN",
+      "published_result": "PMID40587145",
+      "note": "Registry status does not determine result existence."
+    }
+  ]
+}
