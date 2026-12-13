@@ -44,7 +44,7 @@ class ConsensusMappingTests(unittest.TestCase):
         def fetch(q): calls.append(q); return {"status": "ok", "count": 1}
         small = {"rows": [{"code": "A", "queries": {"atm": "q1", "clean_tiab": "q2"}}]}
         with tempfile.TemporaryDirectory() as d:
-            f = Path(d) / "r.jsonl"; collect(small, f, fetch); collect(small, f, fetch)
+            f = Path(d) / "new" / "r.jsonl"; collect(small, f, fetch); collect(small, f, fetch)
             self.assertEqual(len(calls), 2); self.assertEqual(set(results_from([f])["A"]), {"atm", "clean_tiab"})
 
 if __name__ == "__main__":

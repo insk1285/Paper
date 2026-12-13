@@ -124,6 +124,7 @@ def collect(planned, out_path, fetch):
         for line in out_path.read_text().splitlines():
             d = json.loads(line)
             if d.get("status") == "ok": done.add((d["code"], d["method"]))
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("a", encoding="utf-8") as f:
         for p in planned["rows"]:
             for m, q in p["queries"].items():

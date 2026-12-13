@@ -12,11 +12,17 @@ jobs:
   test:
     if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
+    outputs:
+      done: ${{ steps.state.outputs.done }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_consensus_mapping.py'
+      - id: state
+        run: |
+          if [ -f research/icd/foundations/consensus/consensus_mapping.json ]; then echo "done=true" >> "$GITHUB_OUTPUT"; else echo "done=false" >> "$GITHUB_OUTPUT"; fi
   collect:
     needs: test
+    if: needs.test.outputs.done != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -35,7 +41,8 @@ jobs:
           if-no-files-found: error
           retention-days: 30
   consolidate:
-    needs: collect
+    needs: [test, collect]
+    if: needs.test.outputs.done != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
