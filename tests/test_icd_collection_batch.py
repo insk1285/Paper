@@ -66,3 +66,25 @@ class BatchChain(unittest.TestCase):
         self.assertEqual(self.run_batch(clock=lambda:next(ticks)),0)
         self.assertEqual(len(self.calls),3)
         self.assertEqual(read(self.out,"batch_chain_summary.json")["stop"],"batch_time_limit")
+
+    def test_partial_expansion_source_stop_rebuilds_offline_without_releasing_hold(self):
+        write(self.out/"paper_checkpoint.json",{"stop":"batch_limit","records":{}})
+        calls=[]
+        def fail(stage,plan,out,scheduled,dry):
+            calls.append(stage)
+            if stage==STAGES[1]:
+                write(out/"expansion/expansion_summary.json",{"new_queries_returned":1,"stop":"source_stop"})
+                return 2
+            return 0
+        def offline(plan,out):
+            calls.append("offline_rebuild")
+            return 0
+        self.assertEqual(self.run_batch(runner=fail,rebuild=offline),2)
+        self.assertEqual(calls,[STAGES[0],STAGES[1],"offline_rebuild"])
+        s=read(self.out,"batch_chain_summary.json")
+        self.assertEqual(s["stop"],"stage_failure")
+        self.assertEqual(s["offline_rebuild_returncode"],0)
+        self.assertEqual(read(self.out,"expansion/expansion_summary.json")["stop"],"source_stop")
+        calls.clear()
+        self.assertEqual(self.run_batch(scheduled=True,runner=fail,rebuild=offline),2)
+        self.assertEqual(calls,[])

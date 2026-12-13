@@ -249,7 +249,11 @@ def coverage_profiles(manifest,index,records):
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--plan",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True);p.add_argument("--live",action="store_true");p.add_argument("--scheduled",action="store_true")
+    p.add_argument("--rebuild-only",action="store_true",help="Reconstruct derived outputs from validated saved checkpoints; no source calls or state release")
     a=p.parse_args();out=a.output
+    if a.rebuild_only:
+        a.live=True
+        if not (out/"paper_checkpoint.json").is_file():raise ValueError("rebuild requires saved paper checkpoint")
     packets=json.loads(ARCHIVE.read_text());index=archive_index(packets)
     archived=len(index)
     if archived!=54:raise ValueError("archived sample identity changed")
@@ -326,7 +330,12 @@ def main():
     # without waiting for every count query or sending concurrent requests.
     safe_count=summary["stop"] in {"complete","batch_limit"}
     safe_expansion=expansion_summary["stop"] in {"initial_882_incomplete","batch_limit","complete_or_review_hold","outside_ncbi_window"}
-    if a.live and safe_count and safe_expansion and in_window():
+    if a.rebuild_only:
+        # load_state has already checked plan, identities and monotonic membership.
+        # Keep the authoritative paper checkpoint byte-for-byte unchanged so
+        # existing holds and newly indexed PMID priority survive the next resume.
+        pass
+    elif a.live and safe_count and safe_expansion and in_window():
         try:allowed=source_reconcile()
         except (OSError,ValueError,KeyError):allowed=False
         if allowed:
@@ -382,11 +391,13 @@ def main():
        "abstract_mechanism_cue_records":sum(bool(r["abstract_mechanism_cues"]) for r in records),
        "candidate_priority":priority,**backfill,"efetch_attempts":attempts,
        "incremental_learning_queue":learning["summary"],"last_learning_batch":learning["last_batch"],
-       "offline_annotation_workers_configured":annotation_workers() if a.live else 1,
+       "offline_rebuild_only":a.rebuild_only,
+       "collection_source_stop":expansion_summary["stop"] if a.rebuild_only else None,
+       "offline_annotation_workers_configured":annotation_workers() if a.live and not a.rebuild_only else 1,
        "efetch_max_ids_per_round":MAX_IDS,"efetch_max_seconds_per_round":MAX_ENRICH_SECONDS,
        "paper_batch_stop_reason":state.get("paper_batch_stop_reason"),
        "stop":state["stop"],"count_phase_remaining":summary["remaining"],
        "validated_gene_links":0,"validated_mechanisms":0,"validated_novelty":0}
     write(out/"paper_summary.json",s);print("PAPER_CORPUS_SUMMARY",json.dumps(s))
-    return 2 if a.live and state["stop"] in {"source_stop","in_flight"} else 0
+    return 2 if a.live and not a.rebuild_only and state["stop"] in {"source_stop","in_flight"} else 0
 if __name__=="__main__":raise SystemExit(main())

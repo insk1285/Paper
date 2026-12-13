@@ -101,6 +101,34 @@ jobs:
           path: preflight-result/
           if-no-files-found: error
           retention-days: 90
+      - name: Validate recovery against the actual first failed checkpoint (PR only)
+        if: github.event_name == 'pull_request'
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/48981473774" | jq -e '.conclusion=="failure" and .head_sha=="cae1cdac5ce62a103b765fddce8b2800fc593d04"'
+          gh run download 48981473774 --name icd-destination-checkpoint --dir recovery-checkpoint
+          sha256sum recovery-checkpoint/paper_checkpoint.json recovery-checkpoint/expansion/checkpoint.json recovery-checkpoint/checkpoint.jsonl > recovery-sources.sha256
+          PYTHONPATH=src python src/icd_paper_corpus.py --plan plan --output recovery-checkpoint --rebuild-only
+          sha256sum -c recovery-sources.sha256
+          PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint recovery-checkpoint --source-run 48981473774 --output recovery-review
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("recovery-checkpoint")
+          read=lambda n:json.loads((p/n).read_text(encoding="utf-8"))
+          s=read("paper_summary.json")
+          e=read("expansion/checkpoint.json")
+          state=read("paper_checkpoint.json")
+          records={r["pmid"]:r for r in read("paper_derived_evidence.json")}
+          report=json.loads(Path("recovery-review/summary.json").read_text())
+          assert s["offline_rebuild_only"] and s["efetch_attempts"]==0
+          assert s["unique_pmid_index"]==21135 and s["paper_records_enriched"]==7180
+          assert s["structured_abstract_records"]==5479 and s["subtype_abstract_records"]==5291
+          assert records==state["records"] and len(state["known_ids"])==20928
+          assert e["stop"]=="source_stop" and e["source_error"]["http_status"]==500
+          assert report["unique_pmids"]==21135 and report["enriched_records"]==7180 and report["new_pubmed_requests"]==0
+          print("ICD_ACTUAL_RECOVERY_VERIFIED",json.dumps({"pmids":s["unique_pmid_index"],"enriched":len(records),"source_hold_preserved":True,"new_pubmed_requests":0}))
+          PY
       - name: Execute up to six sequential checkpoint batches
         run: |
           set -euo pipefail

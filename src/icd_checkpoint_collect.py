@@ -67,7 +67,7 @@ def sample_ids(payload,count):
         raise ValueError("invalid PMID sample")
     return ids
 
-def fetch(q):
+def _fetch_once(q):
     params=dict(db="pubmed",term=q,retmode="json",retmax=10,sort="relevance",tool="ICDResearchEvidence")
     if os.environ.get("NCBI_EMAIL"):params["email"]=os.environ["NCBI_EMAIL"]
     url="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?"+urllib.parse.urlencode(params)
@@ -92,6 +92,23 @@ def fetch(q):
         return dict(status="source_stop",count=None,http_status=e.code,retry_after=e.headers.get("Retry-After"))
     except (OSError,ValueError,KeyError,TypeError) as e:
         return dict(status="source_stop",count=None,error=str(e))
+
+# A bounded retry applies only to read-only ESearch requests. Rate limits,
+# Retry-After, malformed responses and identity failures remain hard holds.
+TRANSIENT_HTTP={500,502,503,504}
+TRANSIENT_DELAYS=(10,30)
+
+def fetch(q):
+    answer=_fetch_once(q)
+    for i,delay in enumerate(TRANSIENT_DELAYS,1):
+        if (answer.get("status")!="source_stop" or answer.get("http_status") not in TRANSIENT_HTTP
+            or answer.get("retry_after") is not None or not in_window()):
+            break
+        time.sleep(delay)
+        if not in_window():break
+        answer=_fetch_once(q)
+        answer["transient_retries"]=i
+    return answer
 
 def cutover_diagnostic(receipt,workflow,history):
     if workflow.get("id")!=receipt["workflow_id"]:
