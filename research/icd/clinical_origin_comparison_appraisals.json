@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "appraisals": [
+    {
+      "nct_id": "NCT00279305",
+      "trial_start": "2005-08",
+      "registry_status": "COMPLETED",
+      "sponsor": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "scope": "Recent-onset type 1 diabetes, not preclinical autoimmunity",
+      "code_candidate": "E10",
+      "asset": "rituximab",
+      "development_gap": "2004 randomized RA study established clinical evidence for B-cell-directed intervention in another autoimmune disease. T1D was viewed as principally T-cell mediated; testing B-cell contribution was the scientific opportunity, not documented private sponsor motivation.",
+      "outcome": "2009 trial randomized 87 patients; stimulated C-peptide at one year was higher with rituximab. Follow-up found an approximately 8.2-month displacement of C-peptide decline, but AUC, insulin requirement and HbA1c were similar by 30 months. B cells recovered by 18 months.",
+      "overlap": "Existing 2018 study already identified a peripheral T-cell signature associated with poorer rituximab response; generic immune transcriptomics is not novel. In June 2026 FDA granted accelerated approval of CD3-directed teplizumab to delay loss of insulin production in recently diagnosed stage 3 T1D ages 8-17; C-peptide surrogate and confirmatory study requirement must be respected.",
+      "question": "Do jointly modeled B-cell reconstitution states, antigen-specific T-cell activation and baseline beta-cell reserve improve independent prediction of durable C-peptide preservation beyond the published T-cell signature and clinical covariates?",
+      "design": "Longitudinal cell-state and antigen-specific assays with stimulated C-peptide at comparable time points; independent cohort, explicit treatment/stage context. Predictive treatment interaction requires comparative data; no interchangeability of B-cell and T-cell therapies.",
+      "falsifier": "No additional validated prediction relative to known T-cell signatures and baseline C-peptide, or lack of longitudinal phenotype matching.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15201414/",
+          "pmid": "15201414",
+          "role": "pre_start_cross_disease_precedent",
+          "finding": "RA randomized B-cell depletion trial."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19940299/",
+          "pmid": "19940299",
+          "role": "primary_result",
+          "finding": "T1D randomized trial and one-year endpoint."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24026563/",
+          "pmid": "24026563",
+          "role": "long_term_followup",
+          "finding": "30-month follow-up and B-cell recovery."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/mid/NIHMS1019136/",
+          "role": "existing_molecular_overlap",
+          "finding": "Peripheral T-cell signature after rituximab already examined."
+        },
+        {
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3",
+          "role": "current_regulatory_context",
+          "finding": "June 12, 2026 accelerated approval for selected pediatric stage 3 disease."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "nct_id": "NCT00419562",
+      "trial_start": "2007-02",
+      "registry_status": "COMPLETED",
+      "sponsor": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "scope": "Islet-autoantibody-positive relatives at risk of T1D with normal glucose tolerance",
+      "code_candidate": "E10",
+      "asset": "oral insulin",
+      "development_gap": "2005 DPT-1 was negative overall; hypothesis-generating benefit among those with higher insulin autoantibody concentrations motivated further prevention research. Distinguish antigen-specific immune tolerance from insulin replacement.",
+      "outcome": "2017 TrialNet 560 randomized; main stratum 389, HR 0.87, P=.21. Secondary stratum of 55 with lower first-phase insulin release had HR .45, P=.006; not independent confirmation of a general prevention benefit.",
+      "overlap": "2025 POInT studied genetically at-risk children in primary prevention, a distinct disease stage. Published 2017 strata already incorporate antibody profile and secretory reserve. FDA 2026 teplizumab context applies different disease stages and treatment mechanism.",
+      "question": "Can a prespecified antigen-specific immune response and beta-cell reserve trajectory distinguish stage-specific progression from a treatment effect, with independent replication and a prospective interaction test?",
+      "design": "Compare molecular and clinical trajectories at matched preclinical stages, prespecify progression endpoint, age and genetic risk; use randomized data for treatment-by-marker interactions and avoid post hoc subgroup recycling.",
+      "falsifier": "Independent validation shows no added prognostic value or randomized treatment interaction; secondary-stratum signal fails replication.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15855569/",
+          "pmid": "15855569",
+          "role": "pre_start_prior_negative_and_subgroup",
+          "finding": "DPT-1 primary negative and hypothesis-generating subgroup."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29164254/",
+          "pmid": "29164254",
+          "role": "primary_result",
+          "finding": "TrialNet prevention randomized study."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41237794/",
+          "pmid": "41237794",
+          "role": "existing_stage_specific_trial",
+          "finding": "POInT high-dose oral insulin primary prevention in genetically at-risk children."
+        },
+        {
+          "url": "https://www.trialnet.org/our-research/completed-studies/oral-insulin",
+          "role": "scope",
+          "finding": "Stage 1 main and secondary strata."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "nct_id": "NCT00999609",
+      "trial_start": "2012-10",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Spark Therapeutics, Inc.",
+      "scope": "Biallelic RPE65-associated inherited retinal dystrophy, viable retinal cells",
+      "code_candidate": "H35",
+      "asset": "voretigene neparvovec",
+      "development_gap": "2008 three-patient and 2009 twelve-patient phase 1 studies supported RPE65 replacement in a genetically defined population. Earlier results were uncontrolled; rescue of visual-cycle activity is different from preventing all structural degeneration.",
+      "outcome": "2017 randomized phase 3: 31 randomized; mean between-group MLMT change difference 1.6 light levels at one year, P=.0013. FDA approved Dec 19, 2017. Ongoing follow-up status does not negate prior benefit.",
+      "overlap": "2026 consensus already discusses chorioretinal atrophy etiologies and structural-functional discordance. A pediatric retrospective study found baseline atrophy and postoperative inflammation associations; Korean four-year case described functional gains despite atrophy. Nov 2026 meta-analysis documents heterogeneous atrophy estimates.",
+      "question": "Does a jointly modeled genotype-dependent RPE stress/immune response and spatial structural trajectory distinguish persistent functional rescue from progressive atrophy after accounting for pre-existing degeneration and procedure-related injury?",
+      "design": "Prospective patient-level imaging and functional follow-up with harmonized CRA definition; mechanistic RPE models with genotype, vector and procedure controls. Separate eye-level and patient-level inference; do not assume post-treatment atrophy is caused by vector.",
+      "falsifier": "Association disappears after baseline structural severity and procedural adjustment or fails independent replication.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18441370/",
+          "pmid": "18441370",
+          "role": "pre_start_phase1",
+          "finding": "Early three-patient report."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19854499/",
+          "pmid": "19854499",
+          "role": "pre_start_phase1",
+          "finding": "Twelve-patient phase 1 study."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28712537/",
+          "pmid": "28712537",
+          "role": "primary_result",
+          "finding": "Pivotal randomized trial."
+        },
+        {
+          "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna",
+          "role": "regulatory",
+          "finding": "Biallelic RPE65 indication; 2017 approval."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41853567/",
+          "pmid": "41853567",
+          "role": "existing_overlap",
+          "finding": "Expert consensus on CRA."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41679721/",
+          "pmid": "41679721",
+          "role": "existing_overlap",
+          "finding": "Retrospective pediatric risk-factor context."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42192584/",
+          "pmid": "42192584",
+          "role": "existing_overlap",
+          "finding": "Four-year Korean case."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110401/",
+          "pmid": "43110401",
+          "role": "latest_overlap",
+          "finding": "November 29, 2026 systematic review."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false,
+      "mapping_status": "manual_candidate_not_existing_validated_crosswalk"
+    },
+    {
+      "nct_id": "NCT01892345",
+      "trial_start": "2014-04-11",
+      "registry_status": "TERMINATED",
+      "sponsor": "Alexion Pharmaceuticals, Inc.",
+      "scope": "AQP4-IgG-positive relapsing NMOSD, not all demyelinating conditions",
+      "code_candidate": "G36",
+      "asset": "eculizumab",
+      "development_gap": "2013 open-label pilot in 14 AQP4-IgG-positive patients supported C5 blockade as a mechanism-directed approach; no randomized comparator at that stage.",
+      "outcome": "PREVENT randomized 143; adjudicated relapses 3/96 versus 20/47, HR .06 (95% CI .02-.20), P<.001. Trial publication explains stopping after 23 of planned 24 relapse events because timing of final event was uncertain; registry label TERMINATED is not efficacy failure. Disability progression did not significantly differ.",
+      "overlap": "November 2026 PREVENT/CHAMPION analysis already measured GFAP and NfL, with GFAP decline under C5 blockade; baseline biomarkers did not predict first relapse in sampled placebo participants. 2026 nine-year interattack cohort reported stable GFAP/NfL, arguing against assuming ongoing injury.",
+      "question": "Among relapse-free AQP4-positive patients, does a prespecified imaging/functional recovery trajectory explain residual disability beyond documented attack burden and established biomarkers, and can mechanism-specific measures distinguish fixed injury from recovery?",
+      "design": "Longitudinal relapse-adjudicated cohort with prior attack burden, baseline disability, OCT/MRI and measured function; separate active attacks from interattack periods, account for age and therapy, independent validation. New molecular assay only if justified by residual uncertainty.",
+      "falsifier": "No independent predictive information after known relapse burden or inability to distinguish fixed deficit from progressive injury.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23623397/",
+          "pmid": "23623397",
+          "role": "pre_start_open_label",
+          "finding": "Fourteen-patient pilot study."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31050279/",
+          "pmid": "31050279",
+          "role": "primary_result_and_stop_reason",
+          "finding": "Randomized result and actual reason for ending."
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT01892345",
+          "role": "registry",
+          "finding": "Terminated registry status; not negative result."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42848984/",
+          "pmid": "42848984",
+          "role": "latest_overlap",
+          "finding": "PREVENT/CHAMPION injury biomarker analysis."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42431831/",
+          "pmid": "42431831",
+          "role": "contradictory_context",
+          "finding": "Longitudinal interattack biomarkers stable."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false,
+      "outcome_status": "positive_primary_result_despite_terminated_registry",
+      "stop_reason_source": "published_trial_not_registry_why_stopped"
+    },
+    {
+      "nct_id": "NCT02930018",
+      "trial_start": "2017-03-01",
+      "registry_status": "COMPLETED",
+      "sponsor": "NoNO Inc.",
+      "scope": "Acute large-vessel ischemic stroke selected for thrombectomy",
+      "code_candidate": "I63",
+      "asset": "nerinetide",
+      "development_gap": "2012 ENACT in aneurysm repair showed fewer new MRI lesions but not smaller lesion volume; 2015 ESCAPE established benefit of thrombectomy. The new environment enabled testing neuroprotection alongside reperfusion, not equivalence of iatrogenic infarcts and spontaneous stroke.",
+      "outcome": "ESCAPE-NA1 randomized 1105; 90-day mRS 0-2: 61.4% versus 59.2%, adjusted RR 1.04, P=.35. Alteplase interaction led to follow-up ESCAPE-NEXT excluding prior thrombolysis; 850 randomized, primary outcome 45% versus 46%, OR .97, P=.82.",
+      "overlap": "2026 ESCAPE-NEXT one-year analysis negative overall; early-window post hoc signal and substantial missing year-one data are not confirmatory. A simple no-alteplase subgroup hypothesis already failed the follow-up primary endpoint.",
+      "question": "Can independently validated pre-treatment measures of salvageable tissue and reperfusion-associated injury identify a coherent biological recovery phenotype beyond imaging, time and severity? Do not presume benefit of nerinetide.",
+      "design": "Prospective observational imaging and biospecimen trajectory with independently validated outcome model; randomized design only after robust mechanistic and safety rationale; time, reperfusion, collateral status and cointerventions as confounders.",
+      "falsifier": "No replicated incremental prediction or proposed treatment-effect modification not supported by randomized evidence.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23051991/",
+          "pmid": "23051991",
+          "role": "pre_start_precedent",
+          "finding": "ENACT iatrogenic infarct study."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25671798/",
+          "pmid": "25671798",
+          "role": "pre_start_care_environment",
+          "finding": "ESCAPE thrombectomy trial."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32087818/",
+          "pmid": "32087818",
+          "role": "primary_result",
+          "finding": "ESCAPE-NA1 negative overall."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39955119/",
+          "pmid": "39955119",
+          "role": "confirmatory_negative",
+          "finding": "ESCAPE-NEXT negative primary endpoint."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42333641/",
+          "pmid": "42333641",
+          "role": "latest_overlap",
+          "finding": "One-year analysis with post hoc early-window signal and missing outcomes."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false,
+      "mapping_status": "manual_candidate_not_existing_validated_crosswalk"
+    }
+  ],
+  "additional_source_reviews": [
+    {
+      "registry": "cross_disease_gap_appraisals.json",
+      "record_index": 1,
+      "pmid": "29907893",
+      "source_xml_sha256": "c86c930c1a75e2530941ed7069fcffc0cba2df4edfe7e48a4d488ca6fa0aeb4f",
+      "role": "pooled_pharmacokinetics",
+      "finding": "Five SUSTAIN trials, 1612 patients; body weight relevant exposure covariate. Not independent kidney tissue mechanistic evidence.",
+      "decision": "retain_question_with_narrowed_overlap_not_novelty_approval"
+    },
+    {
+      "registry": "cross_disease_gap_appraisals.json",
+      "record_index": 1,
+      "pmid": "31167654",
+      "source_xml_sha256": "d4a481230a62b35dec22fb4c0facbf2b904ef4dfe657d08ce162386ba337297e",
+      "role": "post_hoc_subgroup",
+      "finding": "SUSTAIN-6 CV outcome by age, sex and CV risk profile; not renal-cell-state endpoint.",
+      "decision": "retain_question_with_narrowed_overlap_not_novelty_approval"
+    },
+    {
+      "registry": "cross_disease_gap_appraisals.json",
+      "record_index": 1,
+      "pmid": "35484580",
+      "source_xml_sha256": "4c07ac70f1c075b8e7b41afb847e38ccc1293f229ff1ee5a80a2f9f3deea11bc",
+      "role": "pooled_post_hoc",
+      "finding": "SUSTAIN-6/PIONEER-6 CV outcomes by metformin; no significant interaction, not direct kidney-cell mechanism.",
+      "decision": "retain_question_with_narrowed_overlap_not_novelty_approval"
+    },
+    {
+      "registry": "clinical_development_evidence_reassessment.json",
+      "record_index": 0,
+      "pmid": "40755069",
+      "source_xml_sha256": "49a0a7b670fb877f93f5b570aef1100a7174aa00436dbf1f14cd15bad1810eee",
+      "role": "post_hoc_patient_reported_outcomes",
+      "finding": "MycarinG symptom-specific endpoints; no independent trial or functional-autoantibody biomarker.",
+      "decision": "retain_question_with_narrowed_overlap_not_novelty_approval"
+    },
+    {
+      "registry": "clinical_development_evidence_reassessment.json",
+      "record_index": 0,
+      "pmid": "41205003",
+      "source_xml_sha256": "d617c91ee1db1b095cd11e264c88f8bf9ebd93fe73d2bab552dc20bd812a543c",
+      "role": "exploratory_endpoint",
+      "finding": "MGII optional assessment 144/200; symptom response is already studied; not independent relapse prediction.",
+      "decision": "retain_question_with_narrowed_overlap_not_novelty_approval"
+    },
+    {
+      "registry": "clinical_development_evidence_reassessment.json",
+      "record_index": 0,
+      "pmid": "42388397",
+      "source_xml_sha256": "2f0c8fb5e33308e2e7b39ef1813b7ea2d3b14d97b86348e1ac13525b4a6941b2",
+      "role": "pooled_extension",
+      "finding": "129 patients received >=2 symptom-driven cycles; later-cycle selection; durability and retreatment already studied; not independent functional-antibody prediction.",
+      "decision": "retain_question_with_narrowed_overlap_not_novelty_approval"
+    }
+  ]
+}
