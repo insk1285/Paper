@@ -5,17 +5,16 @@
     {
       "pmid": "34121924",
       "code": "M41",
-      "assessment_identity_sha256": "e2afdb16287112159bc654f493b231ff9ee44acf90232d0b40231eeb0d42458d",
+      "assessment_identity_sha256": "4002a2d9bdc483fa953025de7e8940145e1c6b7f0e68da560974cc8cb36aa95c",
       "review_level": "selected_sections",
-      "reviewer_rationale": "Existing plasma metabolomics study establishes overlap with an AIS-versus-control screening question, not progression or mechanism. Only retrieved abstract and Methods sections 2.1-2.3 reviewed; remaining statistics, tables and supplements not fully appraised.",
+      "reviewer_rationale": "Reappraised selected public sections for current M41 context. Existing AIS plasma case-control LC-MS/MS overlap established; prospective progression and independent replication not established. No full-text or supplement appraisal.",
       "review_date": "2026-12-13",
-      "review_source_run": 49077078815,
+      "review_source_run": 49110662377,
       "source_access_status": "main_text_sections_available",
-      "review_scope": "Abstract; selected Methods",
+      "review_scope": "Abstract; Methods 2.1-2.3; Results 3.3-3.4; Data Availability",
       "next_evidence_actions": [
-        "Obtain complete Methods/Results and metabolite tables; verify adjustment and annotation confidence.",
-        "Determine if individual-level matrix is available from authors.",
-        "Reformulate as independently validated progression or confounder-adjusted hypothesis rather than simple AIS-control comparison."
+        "Check full feature annotation and multiplicity; request individual-level data if needed.",
+        "Assess longitudinal progression with clinical comparator, not simple AIS-control comparison."
       ],
       "domain_findings": {
         "phenotype_scope": {
@@ -45,8 +44,8 @@
         "effects_and_uncertainty": {
           "status": "unresolved",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
-          "locator": "Abstract Results; clinical index comparison",
-          "rationale": "Weight, BMI and BMD differed between groups. Effect estimates, adjusted models, multiplicity and individual-level variation still need checking."
+          "locator": "Results 3.3-3.4; Figure 2",
+          "rationale": "Reported 27 increased and 45 decreased metabolites using nominal P<0.05 and absolute log2 fold change >=0.5869. Group differences in BMI/BMD; adjusted effect estimates and multiplicity control not established from selected sections."
         },
         "direction_and_context": {
           "status": "unresolved",
@@ -69,8 +68,8 @@
         "method_reproducibility": {
           "status": "unresolved",
           "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
-          "locator": "Methods 2.3",
-          "rationale": "Assay description partially available; full feature processing, annotation confidence, QC and quantitative matrix not verified."
+          "locator": "Methods 2.2-2.3; Data Availability",
+          "rationale": "Sample extraction and LC-MS/MS described; individual data available on request, no matrix or full processing/supplement readback."
         },
         "transfer_applicability": {
           "status": "unresolved",
@@ -873,6 +872,81 @@
           "assay_and_specimen",
           "phenotype_scope",
           "population_and_design"
+        ]
+      }
+    },
+    {
+      "pmid": "37332756",
+      "code": "I26",
+      "assessment_identity_sha256": "70e3b5eae27c08f0466e299dd469829e8e870c6cb04388a8e6373a3e4a77c41d",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Read abstract and selected public full-text Limitations section. Direct diagnostic study overlaps generic metabolic comparison; no prospective CTEPH outcome or independent assay validation established.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49110662377,
+      "source_access_status": "selected_main_text_sections_available",
+      "review_scope": "Abstract Methods/Results; Limitations",
+      "next_evidence_actions": [
+        "Check full model validation, targeted assay and source data.",
+        "Assess independent prospective post-PE outcomes; do not reuse diagnostic AUC as prognosis."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Abstract Methods",
+          "rationale": "Acute pulmonary embolism, with NSTEMI and healthy comparator groups; not chronic thromboembolic pulmonary hypertension."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Abstract Methods; Limitations",
+          "rationale": "Hospital-based 68 participants: 19 APE, 35 NSTEMI, 14 healthy controls. Diagnostic case-control modeling, not prospective progression."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Abstract Methods; Limitations",
+          "rationale": "Serum untargeted UPLC-MS; targeted quantitative assay confirmation not performed in reviewed sections."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Abstract Results",
+          "rationale": "APE metabolic diagnostic panel already proposed. Generic APE metabolite comparison not a novel research question."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Abstract Results; Limitations",
+          "rationale": "Reported AUC >0.9; estimates and confidence intervals for external validation not established. Full tables and training/test separation require review."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Limitations",
+          "rationale": "Authors identify need for larger multicenter validation and targeted metabolic confirmation."
+        },
+        "limitations_and_bias": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Limitations",
+          "rationale": "Small sample, hospital-based selection bias, untargeted assay limitations, and need for experimental mechanism validation explicitly discussed."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+          "locator": "Abstract Methods; Limitations",
+          "rationale": "LASSO/logistic regression described; feature identities, raw matrix, preprocessing, QC and targeted standards not fully reviewed."
+        }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "3fc507f64b5c7ac5071a2ff3fe23bfb4549c121cc5001c72b3def1b7b2fcfc04",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "phenotype_scope",
+          "population_and_design",
+          "assay_and_specimen"
         ]
       }
     }
