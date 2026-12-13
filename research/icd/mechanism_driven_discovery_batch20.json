@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Breadth-first rare metabolic, complement-regulatory and inherited vascular disease learning; distinguish gene mechanism, disease phenotype, clinical efficacy, development transfer and regulatory status.",
+  "source_appraisal_note": "Abstracts, selected sections, clinical reference, bibliographic records, sponsor announcements/SEC conference-result summaries, original FDA snapshots and official NCI listing. ClinicalTrials.gov direct pages were inaccessible or rendered shells; NCT identities from reviewed publication/listing, no current registry readback claimed. No full-text-plus-supplement completion, independent participant data or treatment recommendations. WD NDA submission does not imply approval. Source records do not equal independent studies.",
+  "sources": [
+    {
+      "id": "wd_gene_review",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1512/",
+      "date": "2023",
+      "level": "clinical_reference",
+      "finding": "ATP7B disease etiology and variable hepatic/neurologic presentation; older evidence did not support reliable universal genotype-phenotype associations.",
+      "limitation": "Reference review predates newer variant-specific reports; no universal phenotype or response assignment."
+    },
+    {
+      "id": "wd_chelate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36183738/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "CHELATE randomized maintenance trial NCT03539952, 27 penicillamine and 26 trientine tetrahydrochloride participants. Copper-speciation endpoint met noninferiority; all clinically stable at weeks 24 and 48; neurological assessment showed no notable change. Orphalan-funded.",
+      "limitation": "Stable previously treated adults, active comparator; not proof of neurological recovery in newly treated patients."
+    },
+    {
+      "id": "wd_stop",
+      "url": "https://wilsondisease.org/alexions-wilson-disease-drug-program-terminated/",
+      "date": "2023-04-28",
+      "level": "patient_organization_statement",
+      "finding": "Wilson Disease Association reported Alexion termination of ALXN1840 development after additional mechanism-confirmation studies missed endpoints.",
+      "limitation": "Organization report of company decision, not a full clinical report. Distinct from FoCus primary endpoint."
+    },
+    {
+      "id": "wd_license",
+      "url": "https://ir.monopartx.com/news-events/press-releases/detail/105/monopar-announces-agreement-with-alexion-astrazeneca-rare-disease-for-late-stage-wilson-disease-drug-candidate",
+      "date": "2024-10-24",
+      "level": "sponsor_announcement",
+      "finding": "Monopar reported exclusive worldwide licensing from Alexion and responsibility for future development and commercialization.",
+      "limitation": "Company announcement; no inference about undisclosed motivations or contract details."
+    },
+    {
+      "id": "wd_focus_neuro",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926021832/ex_981579.htm",
+      "date": "2026-06",
+      "level": "sponsor_SEC_filing_conference_results",
+      "finding": "Sponsor-reported EAN 2026 analysis of neurologically symptomatic baseline subgroup from 207-participant FoCus randomized trial; reported neurological improvement and global clinical measures.",
+      "limitation": "Conference/subgroup report in sponsor filing, not full peer-reviewed primary trial report. Within-arm significance is not a treatment interaction. Same trial reused."
+    },
+    {
+      "id": "wd_nda",
+      "url": "https://ir.monopartx.com/news-events/press-releases/detail/142/monopar-therapeutics-completes-nda-submission-for-alxn1840-for-the-treatment-of-wilson-disease",
+      "date": "2026-12-10",
+      "level": "sponsor_announcement",
+      "finding": "Monopar completed rolling NDA submission; reports FoCus primary endpoint of greater copper mobilization and accumulated safety exposure. FDA acceptance for filing pending per announcement.",
+      "limitation": "Submission is neither filing acceptance nor approval. Copper mobilization is not by itself neurological recovery; full primary trial paper not reviewed."
+    },
+    {
+      "id": "wd_cuexc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41952595/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Prospective diagnostic study of 158 untreated patients across asymptomatic, hepatic and neurological presentations. Exchangeable copper associated with phenotype and severity; hemolysis/acute liver failure cases excluded from ROC analysis.",
+      "limitation": "Diagnostic and cross-sectional severity discrimination, not prospective treatment response prediction; threshold transport unvalidated."
+    },
+    {
+      "id": "wd_monitor",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42083149/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "REC showed strong diagnostic discrimination; exchangeable copper changed during treatment but limited discrimination of stable versus unstable patients during follow-up.",
+      "limitation": "Routine monitoring validity remains uncertain; distinguishes initial copper control from clinical stability."
+    },
+    {
+      "id": "wd_genetics_diag",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42758868/",
+      "date": "2026-09-18 online",
+      "level": "bibliographic_record",
+      "finding": "Recent report on genetic testing and exchangeable copper for diagnosis identified.",
+      "limitation": "Bibliographic information only; no unverified accuracy estimates extracted."
+    },
+    {
+      "id": "wd_variant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41691313/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Single-center 44 versus 44 cohort associated ATP7B c.3316G>A with later onset, hepatic predominance and milder neurological phenotype.",
+      "limitation": "Selected Chinese cohort and linked variants; association not generalizable clinical treatment predictor."
+    },
+    {
+      "id": "wd_neuro_worsen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43005414/",
+      "date": "2026",
+      "level": "abstract_and_selected_results",
+      "finding": "Retrospective 25-person neurological WD treatment cohort; 9 early worsening cases. One-month urinary copper differed by subsequent observed group; CuEXC trajectories differed; NfL between-group results nonsignificant.",
+      "limitation": "Small retrospective regimen-specific cohort, some outcomes may occur before/around measurement; landmark timing and external calibration needed. Same article as PMC13745705."
+    },
+    {
+      "id": "hae_hk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24552232/",
+      "date": "2014",
+      "level": "abstract",
+      "finding": "162 HAE-C1INH remission patients, 31 during attacks, and 81 controls; cleaved HK and kallikrein activity higher during attacks and cleaved HK associated with higher symptom burden. Variant distribution did not differ by attack frequency in genotyped subset.",
+      "limitation": "Disease-state and severity association, not independent prospective prediction; treatment and sampling phase matter."
+    },
+    {
+      "id": "hae_help",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30480729/",
+      "date": "2018-11-27",
+      "level": "abstract",
+      "finding": "HELP randomized 125 type I/II patients; lanadelumab reduced attack rate over 26 weeks versus placebo. NCT02586805.",
+      "limitation": "Trial-defined attack outcome; not cure of SERPING1 deficiency, direct comparator to other agents or validated individual predictor."
+    },
+    {
+      "id": "hae_gara2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35219377/",
+      "date": "2022-02-24 online",
+      "level": "abstract",
+      "finding": "CSL-funded phase 2, NCT03712228, randomized 32 after screening in 2018–19; reduced attacks with FXIIa inhibition.",
+      "limitation": "Small early study; publication follows VANGUARD screening start in 2021, so trial conduct and public evidence dates distinct."
+    },
+    {
+      "id": "hae_vanguard",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36868261/",
+      "date": "2023-02-28 online",
+      "level": "abstract",
+      "finding": "VANGUARD NCT04656418: 65 randomized, 64 treated/analyzed; mean monthly attacks 0.27 versus 2.01, relative difference -87%. CSL funded. Type I/II, age at least 12.",
+      "limitation": "Selected small rare-disease population; not comparison with kallikrein inhibition or normal-C1INH HAE."
+    },
+    {
+      "id": "hae_gara_fda",
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-andembry",
+      "date": "2025-06-17",
+      "level": "regulator_snapshot",
+      "finding": "Original FDA approval of garadacimab for prevention of HAE attacks in patients age 12 and older; CSL Behring.",
+      "limitation": "Historical original approval, not independent trial or treatment recommendation."
+    },
+    {
+      "id": "hae_oasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38819395/",
+      "date": "2024-05-31",
+      "level": "abstract",
+      "finding": "OASIS-HAE NCT05139810, n90. Prekallikrein-directed ASO donidalorsen reduced attack rate versus placebo by 81% and 55% in two schedules. Ionis funded.",
+      "limitation": "Distinct trial population and analysis; do not rank relative efficacy versus VANGUARD."
+    },
+    {
+      "id": "hae_doni_fda",
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-dawnzera",
+      "date": "2025-08-21",
+      "level": "regulator_snapshot",
+      "finding": "Original US approval of donidalorsen for attack prevention at age 12 and older; Ionis. Evidence from 90-person OASIS trial.",
+      "limitation": "Same trial, regulatory decision separate from research outcomes."
+    },
+    {
+      "id": "hae_hka_assay",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39391687/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "HKa-specific ELISA study confirmed higher HKa during quiescence than controls and further elevation during attacks.",
+      "limitation": "Analytical validation and disease-state discrimination, not proof of prospective personalized breakthrough prediction."
+    },
+    {
+      "id": "hae_normal_c1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40876763/",
+      "date": "2025",
+      "level": "abstract_excerpt",
+      "finding": "Open-label phase 2/3 extension exploration of garadacimab in normal-C1INH HAE with F12 or PLG variants.",
+      "limitation": "Different molecular phenotype and nonrandomized study; no exact response estimate extracted, no extrapolation from VANGUARD."
+    },
+    {
+      "id": "hae_family",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609613/",
+      "date": "2026",
+      "level": "selected_results",
+      "finding": "Family-based study compared symptomatic heterozygotes with missense (27) and pooled non-missense loss-of-function (19) SERPING1 variants. Higher annual attack frequency in latter; severity scales and several other outcomes not significantly different.",
+      "limitation": "Related participants, small strata, retrospective treatment and family context. Not prospective attack prediction."
+    },
+    {
+      "id": "hae_gi",
+      "url": "https://doi.org/10.1186/s13023-026-04754-z",
+      "date": "2026-12-07",
+      "level": "accepted_article_abstract",
+      "finding": "29 HAE-C1INH patients with GI edema; loss-of-function variants associated with higher severity. GI-predominant phenotype association not significant among 13 unrelated patients but significant in full family-adjusted cohort.",
+      "limitation": "Small selected GI cohort; independence and precise phenotype matter. Accepted article subject to final editing."
+    },
+    {
+      "id": "hae_switch",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676735/",
+      "date": "2026",
+      "level": "review_selected_table",
+      "finding": "Review summarizes long-term prevention mechanisms and separate randomized trials for replacement, active kallikrein inhibition, FXIIa inhibition and prekallikrein reduction.",
+      "limitation": "Heterogeneous trials and treatment schedules; no head-to-head inference."
+    },
+    {
+      "id": "hht_pi3k",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27897192/",
+      "date": "2016-11-29",
+      "level": "abstract",
+      "finding": "ALK1-deficient and BMP9/10 blockade mouse models linked endothelial PI3K/AKT activation to abnormal vessels; experimental PI3K inhibition reduced abnormalities.",
+      "limitation": "Model-specific preclinical evidence, not patient response or private company rationale."
+    },
+    {
+      "id": "hht_alk1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29449337/",
+      "date": "2018",
+      "level": "abstract",
+      "finding": "Study linked BMP9/ALK1 signaling to PTEN-mediated constraint of PI3K; human HHT2 cutaneous lesions supported endothelial proliferation association.",
+      "limitation": "Human lesion association and animal mechanistic evidence; no validated clinical efficacy across all genotypes."
+    },
+    {
+      "id": "hht_thalidomide",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20364125/",
+      "date": "2010-04-04",
+      "level": "bibliographic_record",
+      "finding": "Historical vessel-maturation and epistaxis study in HHT identified.",
+      "limitation": "Bibliographic record in this pass; not enough to infer detailed treatment effect or causal link to PATH-HHT initiation."
+    },
+    {
+      "id": "hht_path",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39292928/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "PATH-HHT NCT03910244, 144 randomized (95 versus 49), NIH funded; week24 epistaxis severity difference -0.94 (CI -1.57 to -0.31); more neutropenia, constipation and rash.",
+      "limitation": "Symptom endpoint, not AVM reversal or all-organ benefit. Early enrollment closure after interim efficacy threshold."
+    },
+    {
+      "id": "hht_inhibit",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32675221/",
+      "date": "2020 online; 2021 issue",
+      "level": "abstract",
+      "finding": "Retrospective 12-center 238-person bevacizumab cohort reported Hb +3.2 g/dL and ESS -3.4 points; outcomes similar across underlying mutation groups.",
+      "limitation": "Before-after observational cohort with selection/confounding; not randomized genotype interaction."
+    },
+    {
+      "id": "hht_bev_rct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37592715/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "24 randomized in underpowered bevacizumab trial; primary transfusion reduction response 7/11 vs 4/12, P=.22; six-month Hb improved.",
+      "limitation": "Primary endpoint not significant; secondary and exposure associations exploratory. Not equivalent to large retrospective effect."
+    },
+    {
+      "id": "hht_engasertib",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41297007/",
+      "date": "2025-11-27",
+      "level": "abstract",
+      "finding": "NCT05406362, n75, Vaderis-funded AKT inhibitor proof-of-concept. Primary safety outcomes, rash and hyperglycemia; descriptive epistaxis frequency/duration reductions.",
+      "limitation": "Bleeding outcomes secondary; small trial not confirmatory. No inferred efficacy ranking or validated genotype-based treatment effect."
+    },
+    {
+      "id": "hht_engasertib_correspondence",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2518633",
+      "date": "2026-02-18",
+      "level": "correspondence_excerpt",
+      "finding": "Letter challenges treating ALK1-mediated biology as universal HHT and highlights ENG, ACVRL1 and other etiologies.",
+      "limitation": "Correspondence rather than independent experimental evidence; direct conceptual overlap."
+    },
+    {
+      "id": "hht_phase3_nci",
+      "url": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2026-08524",
+      "date": "reviewed 2026-12-13",
+      "level": "official_NCI_trial_listing",
+      "finding": "NCT07743671 HHT-301 phase III engasertib, Vaderis lead organization, active site listing.",
+      "limitation": "NCI trial listing, not direct full ClinicalTrials.gov registry readback or global status/result verification."
+    },
+    {
+      "id": "hht_chorus",
+      "url": "https://ashpublications.org/blood/article/doi/10.1182/blood.2026033112/567203",
+      "date": "2026",
+      "level": "selected_results_table",
+      "finding": "CHORUS n600 registry study reports genotype-stratified bleeding, GI involvement, anemia and organ manifestations; ENG n161, ACVRL1 n171, SMAD4 n21 among molecularly documented groups.",
+      "limitation": "Descriptive baseline registry; incomplete molecular testing, variable manifestations, no randomized treatment interaction."
+    },
+    {
+      "id": "hht_genotype",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40648782/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "85-person cross-sectional genotype study; ENG versus ACVRL1 differences in onset, epistaxis burden, pulmonary AVM and anemia.",
+      "limitation": "Selected cohort and age/organ phenotype differences; not proof of drug prediction."
+    },
+    {
+      "id": "hht_endoscopy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41064580/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "32 patients in 22 families, endoscopic vascular grading associated with ESS and Hb; small bevacizumab-treated subset.",
+      "limitation": "Retrospective family-linked cohort; not validated external predictive classification."
+    },
+    {
+      "id": "hht_doxy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42621902/",
+      "date": "2026",
+      "level": "abstract_and_selected_results",
+      "finding": "Retrospective 41-person doxycycline cohort explicitly evaluates genotype-stratified epistaxis response; responder/nonresponder grouping and genotype imbalance.",
+      "limitation": "Small retrospective study with missing laboratory data and related outcome-defined groups; do not infer causal genotype interaction."
+    },
+    {
+      "id": "hht_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726924/",
+      "date": "2026",
+      "level": "systematic_review_abstract",
+      "finding": "Review of randomized evidence through August 2025 for selected agents found inconsistent epistaxis/hematologic effects and limited sample sizes.",
+      "limitation": "Search and intervention scope limited; not exhaustive coverage of all HHT agents and late trials."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "WD_E83",
+      "code_candidate": "E83",
+      "scope": "ATP7B-related Wilson disease; hepatic and neurological presentation, treatment-naive versus stable maintenance distinguished; not all copper or mineral disorders.",
+      "pathogenesis": "Impaired ATP7B-mediated copper handling causes toxic accumulation, but biochemical copper measures, organ damage and neurological function represent distinct outcome dimensions.",
+      "molecular_axes": [
+        "ATP7B variants and phenotype",
+        "exchangeable copper and relative exchangeable copper",
+        "urinary copper and speciation assay",
+        "UWDRS neurological status",
+        "NfL exploratory injury signal"
+      ],
+      "historical_environment": "Older chelation maintenance and recent copper-control trials are distinct clinical environments. Alexion discontinued ALXN1840 in April 2023 after additional mechanism-confirmation studies missed endpoints; Monopar licensed it October 2024; 2026 sponsor subgroup results and December 10 NDA submission recorded separately. FoCus trial initiation and full peer-reviewed primary report not retrieved.",
+      "trials": [
+        {
+          "nct_id": "NCT03539952",
+          "asset": "trientine tetrahydrochloride",
+          "funding_report": "Orphalan",
+          "published_randomized": 53,
+          "source_ids": [
+            "wd_chelate"
+          ]
+        },
+        {
+          "nct_id": "NCT03403205",
+          "asset": "ALXN1840 / tiomolibdate choline",
+          "historical_developer": "Alexion",
+          "current_licensee_reported": "Monopar",
+          "published_trial_population_sponsor_report": 207,
+          "source_ids": [
+            "wd_stop",
+            "wd_license",
+            "wd_focus_neuro",
+            "wd_nda"
+          ]
+        },
+        {
+          "nct_id": "NCT05231876",
+          "asset": "exchangeable copper diagnostic observational study",
+          "published_n": 158,
+          "source_ids": [
+            "wd_cuexc"
+          ]
+        }
+      ],
+      "counterevidence": "Existing prospective diagnostic, longitudinal monitoring, 2026 ATP7B subphenotype and neurological worsening biomarker studies. NfL group differences were nonsignificant in small retrospective cohort; no generic biomarker novelty.",
+      "source_ids": [
+        "wd_gene_review",
+        "wd_chelate",
+        "wd_stop",
+        "wd_license",
+        "wd_focus_neuro",
+        "wd_nda",
+        "wd_cuexc",
+        "wd_monitor",
+        "wd_genetics_diag",
+        "wd_variant",
+        "wd_neuro_worsen"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Copper accumulation and organ injury separated."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Variant-specific observations contrasted with older lack of universal genotype-phenotype relationships."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Copper diagnostic, monitoring and neurological trajectory evidence identified."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Documented public asset history; exact trial start and precursor development evidence need direct readback."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Maintenance noninferiority, FoCus primary endpoint sponsor report, mechanism-study failure and NDA distinct."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Genetic etiology does not guarantee individual clinical recovery; compare cautiously to Fabry or Pompe without therapeutic transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Existing early worsening model requires independent prospective landmark validation."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct biomarker study means generic question overlaps; exact external validation search required."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HAE_D84",
+      "code_candidate": "D84",
+      "scope": "C1-INH-deficient HAE type I/II, provisional D84.1 context; normal-C1INH F12/PLG disease separate. Not all immunodeficiency or acquired angioedema.",
+      "pathogenesis": "C1-INH deficiency dysregulates contact-system proteases, leading to bradykinin-mediated edema; distinct from histamine-mediated disease. Inhibiting different pathway nodes can prevent attacks without correcting inherited deficiency.",
+      "molecular_axes": [
+        "SERPING1 missense and loss-of-function variants",
+        "C1-INH activity and antigen",
+        "FXIIa",
+        "plasma kallikrein and prekallikrein",
+        "cleaved kininogen/HKa",
+        "anatomical attack phenotype"
+      ],
+      "historical_environment": "2014 disease-state biomarker study and 2018 HELP report precede 2021 VANGUARD screening; phase 2 garadacimab conducted 2018–19 but published 2022. Original 2025 FDA approvals of FXIIa inhibitor and prekallikrein ASO recorded; no private rationale inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT02586805",
+          "asset": "lanadelumab",
+          "target": "active plasma kallikrein",
+          "published_randomized": 125,
+          "source_ids": [
+            "hae_help"
+          ]
+        },
+        {
+          "nct_id": "NCT03712228",
+          "asset": "garadacimab",
+          "target": "FXIIa",
+          "funding_report": "CSL Behring",
+          "published_randomized": 32,
+          "source_ids": [
+            "hae_gara2"
+          ]
+        },
+        {
+          "nct_id": "NCT04656418",
+          "asset": "garadacimab",
+          "target": "FXIIa",
+          "funding_report": "CSL Behring",
+          "published_randomized": 65,
+          "published_treated": 64,
+          "source_ids": [
+            "hae_vanguard",
+            "hae_gara_fda"
+          ]
+        },
+        {
+          "nct_id": "NCT05139810",
+          "asset": "donidalorsen",
+          "target": "prekallikrein expression",
+          "funding_report": "Ionis Pharmaceuticals",
+          "published_treated": 90,
+          "source_ids": [
+            "hae_oasis",
+            "hae_doni_fda"
+          ]
+        }
+      ],
+      "counterevidence": "Cleaved HK severity and attack association directly studied in 2014 and HKa-specific assay in 2024; recent family and GI variant cohorts examine phenotype. Variant associations depend on family independence and endpoint.",
+      "source_ids": [
+        "hae_hk",
+        "hae_help",
+        "hae_gara2",
+        "hae_vanguard",
+        "hae_gara_fda",
+        "hae_oasis",
+        "hae_doni_fda",
+        "hae_hka_assay",
+        "hae_normal_c1",
+        "hae_family",
+        "hae_gi",
+        "hae_switch"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Contact-system dysregulation and bradykinin-mediated phenotype distinguished."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Type I/II and normal-C1INH subtypes separated; variant effects not automatic treatment assignments."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Historical and modern HKa assays, family and GI genotype data."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Public precursor and phase 2 conduct versus publication timing differentiated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Multiple distinct pathway nodes; original approvals and separate trial populations."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast PNH complement-related disease with HAE contact-system mechanism; no assumption of shared treatment."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Prospective incremental prediction of breakthrough attacks not established in reviewed excerpts."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct disease severity and genotype work already exists; no generic new biomarker claim."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HHT_I78",
+      "code_candidate": "I78",
+      "scope": "Hereditary hemorrhagic telangiectasia; ENG, ACVRL1 and other genotypes distinct; epistaxis, GI bleeding and visceral AVM separately assessed. Provisional I78.0 context.",
+      "pathogenesis": "Disrupted endothelial BMP9/10-related signaling contributes to abnormal vascular development. PI3K/AKT and VEGF activity implicated, especially in ALK1-related models; bleeding control does not demonstrate normalization of all vascular lesions.",
+      "molecular_axes": [
+        "ENG",
+        "ACVRL1/ALK1",
+        "SMAD4",
+        "BMP9/10",
+        "PTEN/PI3K/AKT",
+        "VEGF",
+        "lesion morphology and organ-specific bleeding"
+      ],
+      "historical_environment": "2010 vessel-maturation research and 2016/2018 ALK1 model evidence precede later PATH-HHT and engasertib publications. 2025 safety-primary phase 2 engasertib report precedes 2026 NCI-listed phase III program; exact actual trial start not recovered. NIH funding and commercial development separate.",
+      "trials": [
+        {
+          "nct_id": "NCT03910244",
+          "asset": "pomalidomide",
+          "funding_report": "National Heart, Lung, and Blood Institute",
+          "published_randomized": 144,
+          "source_ids": [
+            "hht_path"
+          ]
+        },
+        {
+          "nct_id": "NCT05406362",
+          "asset": "engasertib",
+          "target": "AKT",
+          "funding_report": "Vaderis Therapeutics",
+          "published_randomized": 75,
+          "source_ids": [
+            "hht_engasertib"
+          ]
+        },
+        {
+          "nct_id": "NCT07743671",
+          "asset": "engasertib",
+          "target": "AKT",
+          "lead_organization_NCI": "Vaderis Therapeutics AG",
+          "phase_NCI": 3,
+          "source_ids": [
+            "hht_phase3_nci"
+          ]
+        }
+      ],
+      "counterevidence": "CHORUS and independent genotype cohorts already characterize bleeding/AVM differences. Bevacizumab observational improvement contrasts with underpowered primary-null RCT; 2026 genotype-stratified doxycycline study and nasal grading study preclude generic response-marker novelty.",
+      "source_ids": [
+        "hht_pi3k",
+        "hht_alk1",
+        "hht_thalidomide",
+        "hht_path",
+        "hht_inhibit",
+        "hht_bev_rct",
+        "hht_engasertib",
+        "hht_engasertib_correspondence",
+        "hht_phase3_nci",
+        "hht_chorus",
+        "hht_genotype",
+        "hht_endoscopy",
+        "hht_doxy",
+        "hht_review"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Endothelial signaling, tissue vascular lesions and bleeding outcomes distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Gene and organ manifestation separated, no universal ALK1 mechanism assumed."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Preclinical and human lesion evidence plus 600-person registry genotype study."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical model and clinical precedent established, exact direct trial dates still pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "PATH-HHT positive, bevacizumab underpowered primary-null, engasertib safety-primary and phase III listing."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Shared BMP-related vascular signaling with PAH does not imply same pathology or therapeutic direction."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact clinical genotype-by-AKT-treatment interaction and lesion-level added value require direct evidence."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct genotype response, lesion grading and published ALK1 scope concern limit novelty."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "WD_early_copper_external_landmark",
+      "code_candidates": [
+        "E83"
+      ],
+      "scope": "Independent neurological WD clinical cohort with pre-outcome early copper measurements; distinguish treatment regimens and baseline phenotype.",
+      "phenomenon": "Small retrospective study finds early urinary copper and CuEXC trajectories associated with worsening, but no significant between-group NfL result; diagnostic discrimination and monitoring stability differ.",
+      "existing_overlap": "2026 early worsening and exchangeable copper diagnostic/monitoring studies directly address markers.",
+      "question": "Does a prespecified early copper-change model improve external prediction of subsequently occurring neurological worsening beyond baseline neurological severity and clinical covariates, after excluding events before the landmark?",
+      "design": "Evidence review first; if justified, independent consented observational clinical data with fixed measurement and outcome windows, treatment context, baseline phenotype, missingness and external calibration. Compare existing urinary copper model before adding CuEXC or NfL; no treatment modification.",
+      "primary_endpoint": "Incremental external calibration and prediction of post-landmark neurological worsening.",
+      "falsifier": "Existing direct external validation, no adequate independent cohort, no incremental signal, or timing explains association.",
+      "decision": "conditional_external_validation_overlap_review",
+      "evidence_ids": [
+        "wd_neuro_worsen",
+        "wd_monitor",
+        "wd_cuexc"
+      ],
+      "next_evidence": "Review full study timing and events, exact prior external validation, and independent clinical dataset availability. No validated novelty.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HHT_genotype_akt_response_overlap",
+      "code_candidates": [
+        "I78"
+      ],
+      "scope": "HHT genotype-stratified clinical data; engasertib trial and organ-specific endpoints; no experimental intervention.",
+      "phenomenon": "ALK1 model evidence and descriptive genotype-phenotype differences do not establish treatment response interaction.",
+      "existing_overlap": "2026 CHORUS, genotype-stratified doxycycline, 2025 nasal grading and engasertib correspondence; phase III underway on NCI listing.",
+      "question": "Has a prespecified genotype-by-AKT-inhibitor effect on clinically relevant bleeding outcomes already been evaluated in randomized trial data, accounting for baseline organ phenotype?",
+      "design": "Evidence-only search and protocol review; a predictive interaction would require adequately powered randomized participant-level data and prespecified strata. Do not substitute observational between-genotype comparisons or initiate clinical treatment.",
+      "primary_endpoint": "Direct overlap and availability decision; if justified later, prespecified randomized interaction on trial-defined outcome.",
+      "falsifier": "Existing direct analysis, inadequate genotype-stratum counts, inaccessible data or nonreplicated interaction.",
+      "decision": "hold_for_trial_correlative_evidence",
+      "evidence_ids": [
+        "hht_pi3k",
+        "hht_alk1",
+        "hht_chorus",
+        "hht_engasertib",
+        "hht_engasertib_correspondence",
+        "hht_phase3_nci"
+      ],
+      "next_evidence": "Find phase 3 protocol and genotype correlative reports; verify availability and sample-size adequacy. Do not promote before result or access.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Can exchangeable copper distinguish WD severity?",
+      "reason": "Prospective diagnostic severity study directly addresses.",
+      "evidence_ids": [
+        "wd_cuexc"
+      ]
+    },
+    {
+      "question": "Does copper monitoring distinguish stable from unstable WD?",
+      "reason": "Direct monitoring study reports limitations.",
+      "evidence_ids": [
+        "wd_monitor"
+      ]
+    },
+    {
+      "question": "Can early copper or NfL predict neurological worsening?",
+      "reason": "Direct 2026 small retrospective study with NfL negative result.",
+      "evidence_ids": [
+        "wd_neuro_worsen"
+      ]
+    },
+    {
+      "question": "Does ATP7B c.3316G>A relate to phenotype?",
+      "reason": "Direct variant-specific cohort.",
+      "evidence_ids": [
+        "wd_variant"
+      ]
+    },
+    {
+      "question": "Does cleaved kininogen reflect HAE severity or attacks?",
+      "reason": "2014 disease-state study and 2024 assay research.",
+      "evidence_ids": [
+        "hae_hk",
+        "hae_hka_assay"
+      ]
+    },
+    {
+      "question": "Does SERPING1 variant class affect attack severity or GI presentation?",
+      "reason": "2026 family and GI cohort directly investigate with caveats.",
+      "evidence_ids": [
+        "hae_family",
+        "hae_gi"
+      ]
+    },
+    {
+      "question": "Do HHT genotypes differ in bleeding and vascular manifestations?",
+      "reason": "CHORUS and earlier genotype cohort directly address.",
+      "evidence_ids": [
+        "hht_chorus",
+        "hht_genotype"
+      ]
+    },
+    {
+      "question": "Does nasal vascular morphology correlate with HHT bleeding?",
+      "reason": "Direct endoscopic grading study.",
+      "evidence_ids": [
+        "hht_endoscopy"
+      ]
+    },
+    {
+      "question": "Do HHT genotypes modify doxycycline-associated epistaxis outcomes?",
+      "reason": "Direct retrospective genotype-stratified study.",
+      "evidence_ids": [
+        "hht_doxy"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 37,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 10,
+    "unique_trial_ids": 10,
+    "official_registry_records": 0,
+    "official_NCI_trial_listing_records": 1,
+    "regulator_snapshot_records": 2,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 9,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
