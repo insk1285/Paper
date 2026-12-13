@@ -1,0 +1,633 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Compare solid tumor molecular lineage, drug development, adaptive states and existing evidence; breadth-first qualitative learning, no forced question quota.",
+  "source_appraisal_note": "Abstracts, selected main text, historical registry snapshots, regulator announcements, conference abstracts and correspondence. No full-text-plus-supplement appraisal, independent patient data, confirmed novelty or treatment recommendation. Same underlying trial/cohort and preprint-to-publication overlap not independent replication. Funding, sponsorship, approval and registry status are separate.",
+  "sources": [
+    {
+      "id": "kras_canon",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31666701/",
+      "date": "2019-10-30",
+      "level": "abstract",
+      "finding": "Amgen investigators reported selective KRAS G12C inhibition, preclinical antitumor activity, immune microenvironment effects in mouse models and initial clinical activity.",
+      "limitation": "Early translational evidence predates CodeBreaK 200 initiation, not proof of private decision or human immune benefit."
+    },
+    {
+      "id": "kras_phase1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32955176/",
+      "date": "2020-09-20",
+      "level": "abstract_and_selected_results",
+      "finding": "CodeBreaK 100 phase 1 included 129 patients, 59 NSCLC, 42 CRC, 28 other tumors; safety primary, antitumor responses exploratory.",
+      "limitation": "Published after CodeBreaK 200 start; heterogeneous heavily pretreated cohorts, no randomized comparison between tumor lineages."
+    },
+    {
+      "id": "kras_egfr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32430388/",
+      "date": "2020-05-19",
+      "level": "abstract_and_selected_results",
+      "finding": "CRC models showed greater ERK rebound and upstream RTK dependence than NSCLC models; EGFR inhibition addressed this in preclinical CRC models.",
+      "limitation": "Model-dependent, not a randomized clinical comparison of combination versus identical KRAS monotherapy; same alteration does not establish tissue equivalence."
+    },
+    {
+      "id": "lung_cb100",
+      "url": "https://www.nejm.org/doi/full/10.1056/nejmoa2103695",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Phase 2 sotorasib in previously treated KRAS G12C NSCLC; median PFS 6.8 months, OS 12.5 months, response duration 11.1 months.",
+      "limitation": "Single-arm population; no direct comparisons with CRC or PDAC cohorts."
+    },
+    {
+      "id": "lung_cb200",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36764316/",
+      "date": "2023-02-07",
+      "level": "abstract",
+      "finding": "Randomized phase 3 CodeBreaK 200: PFS 5.6 versus 4.5 months, HR .66 (CI .51-.86); Amgen-funded.",
+      "limitation": "Open-label design with independent assessment; PFS is not equivalent to survival or eradication of tumor. Regulatory assessment of this trial not fully appraised."
+    },
+    {
+      "id": "lung_cb200_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04303780?a=32&tab=history",
+      "date": "2024-03-28",
+      "level": "official_registry_history",
+      "finding": "Amgen study, actual start 2020-06-04, primary completion 2022-08-02; results first posted 2023-05-10; active not recruiting on historical record.",
+      "limitation": "Historical version, not current 2026 registry status. 2020 phase 1 publication follows actual phase 3 start."
+    },
+    {
+      "id": "lung_krystal12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40783289/",
+      "date": "2025-08-09",
+      "level": "abstract",
+      "finding": "453 randomized: adagrasib versus docetaxel PFS 5.5 versus 3.8 months, HR .58 (CI .45-.76); Mirati, a BMS company, funded.",
+      "limitation": "Different randomization, comparator performance and follow-up from CodeBreaK 200; not head-to-head comparison."
+    },
+    {
+      "id": "lung_biomarkers",
+      "url": "https://www.nature.com/articles/s41591-025-03732-5",
+      "date": "2025-05-28",
+      "level": "abstract",
+      "finding": "Integrated CodeBreaK 100/200 analysis examined co-mutations, transcriptional subtypes, low TTF1, KEAP1/NRF2 and early ctDNA clearance in relation to efficacy/prognosis.",
+      "limitation": "Reuses trial populations; exploratory molecular analyses do not automatically validate clinical treatment selection or establish new independent cohorts."
+    },
+    {
+      "id": "lung_biomarkers_asco",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO.2023.41.16_suppl.9008",
+      "date": "2023",
+      "level": "conference_abstract",
+      "finding": "CodeBreaK 200 exploratory biomarker analysis of 317 evaluable cases; STK11/KEAP1/TP53 studied, high baseline plasma tumor burden related to early progression in both arms.",
+      "limitation": "Preliminary report overlaps later integrated publication; no confirmed predictive biomarkers in this analysis."
+    },
+    {
+      "id": "kras_awad",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34161704/",
+      "date": "2021-06-23",
+      "level": "abstract_and_selected_results",
+      "finding": "38 adagrasib-treated patients with acquired resistance: 27 NSCLC, 10 CRC, one appendiceal; putative resistance in 17. Histologic transformation observed in two paired lung cases.",
+      "limitation": "Selected acquired-resistance cases; absence of ctDNA detection can reflect shedding, not absence of disease. Not prevalence in all treated patients."
+    },
+    {
+      "id": "kras_pooled",
+      "url": "https://doi.org/10.1016/j.annonc.2025.01.020",
+      "date": "2025-06",
+      "level": "abstract_and_selected_results",
+      "finding": "Pooled postprogression cfDNA from 143 patients across eight tumor types (68 NSCLC, 58 CRC, 17 others); 66 with acquired RAS/MAPK alteration, 33 with multiple alterations. More frequent in CRC than NSCLC.",
+      "limitation": "Pooled existing cohorts including Awad and PDAC studies; heterogeneous therapies, selected progression cases. Do not count as independent replication or causal lineage effect."
+    },
+    {
+      "id": "crc_cb300",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37870968/",
+      "date": "2023-10-22",
+      "level": "abstract",
+      "finding": "Randomized phase 3 CodeBreaK 300 compared sotorasib/panitumumab with investigator's choice in refractory KRAS G12C CRC; PFS benefit.",
+      "limitation": "No direct KRAS-inhibitor-only arm; cannot quantify isolated EGFR contribution in this RCT."
+    },
+    {
+      "id": "crc_cb300_os",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40215429/",
+      "date": "2025-04-11",
+      "level": "abstract",
+      "finding": "160 randomized; OS HR .70 (CI .41-1.18; P=.20) for higher-dose combination vs investigator choice, updated ORR 30.2% vs 1.9%.",
+      "limitation": "Same trial as primary report; OS analysis not adequately powered and not statistically significant."
+    },
+    {
+      "id": "crc_soto_fda",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-sotorasib-panitumumab-kras-g12c-mutated-colorectal-cancer",
+      "date": "2025-01-16",
+      "level": "regulator_announcement",
+      "finding": "FDA approved Amgen sotorasib plus panitumumab for specified previously treated KRAS G12C mCRC. FDA analysis PFS 5.6 vs 2.0 months, HR .48.",
+      "limitation": "Indication-specific US approval; no claim of superiority to other KRAS inhibitors or different indications."
+    },
+    {
+      "id": "crc_ada_fda",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-adagrasib-cetuximab-kras-g12c-mutated-colorectal-cancer",
+      "date": "2024-06-21",
+      "level": "regulator_announcement",
+      "finding": "FDA granted accelerated approval to Mirati adagrasib plus cetuximab using single-arm KRYSTAL-1 evidence in specified prior-treated CRC.",
+      "limitation": "Historical approval event and basis, not current confirmation status; no comparison with CodeBreaK 300."
+    },
+    {
+      "id": "crc_spatial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42167227/",
+      "date": "2026-05-21",
+      "level": "abstract_and_selected_results",
+      "finding": "Patient-matched pre/on/progression biopsies in 12 CRC patients; 11 baseline and on-treatment, eight progression; exome/spatial analysis found coexisting subclonal genetic events, YAP/fetal-like/mesenchymal states and early inflammatory programs.",
+      "limitation": "Small cohort, variable sampled sites and timepoints, overlapping trial patients; organoid results not clinical predictive validation. Preprint and meeting abstract not counted separately."
+    },
+    {
+      "id": "crc_ctdna",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.3511",
+      "date": "2026",
+      "level": "conference_abstract",
+      "finding": "CodeBreaK 300 secondary analysis examined early ctDNA changes in 128 patients (44/44/40); clearance associated with PFS/OS across arms.",
+      "limitation": "Same trial, evaluable subset, conference evidence; prognostic association rather than confirmed predictive treatment interaction."
+    },
+    {
+      "id": "crc_pdac_candidate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40025995/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "National and Mayo ctDNA cohorts assessed candidate primary resistance alterations in CRC and PDAC; prevalence differed by cohort and disease.",
+      "limitation": "Candidate genomic alterations inferred from prior literature; selection based on detected ctDNA; not clinical proof of resistance or response."
+    },
+    {
+      "id": "pdac_soto",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2208470",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "CodeBreaK 100 PDAC subgroup, 38 previously treated KRAS G12C patients; 8 responses (21%, CI 10-37), median PFS 4.0 months.",
+      "limitation": "Single-arm rare allele cohort, not representative of all PDAC; no cross-trial ranking."
+    },
+    {
+      "id": "pdac_rmc_preclinical",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38593348/",
+      "date": "2024-06-03",
+      "level": "abstract",
+      "finding": "RMC-6236 broad active-state RAS inhibition translational study described preclinical activity and early responses in two patients in phase 1 trial.",
+      "limitation": "Public precursor to phase 3, not randomized confirmation. Corrected version noted in publisher; no dose or preclinical effect extraction used."
+    },
+    {
+      "id": "pdac_classical",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38975873/",
+      "date": "2024-11-01",
+      "level": "abstract_and_selected_results",
+      "finding": "Mouse models and patient-derived xenografts identified relative survival/enrichment of classical epithelial cells during acute KRAS inhibition, with lineage-tracing evidence of relapse contribution.",
+      "limitation": "Preclinical models and selective inhibitors; clinical patient-level prevalence and prognostic value under broad RAS inhibition remain unvalidated."
+    },
+    {
+      "id": "pdac_dilly",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38975874/",
+      "date": "2024-11-01",
+      "level": "abstract",
+      "finding": "Clinical PDAC G12C samples and preclinical G12D models identified heterogeneous genomic and non-genomic resistance, including state-dependent differences.",
+      "limitation": "Distinct drug and model contexts; acute state sensitivity is not universal acquired resistance. Some clinical cases contribute to pooled cross-tumor analysis."
+    },
+    {
+      "id": "pdac_rmc_phase12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42090791/",
+      "date": "2026-05-07",
+      "level": "abstract",
+      "finding": "Published phase 1/2 study of daraxonrasib in advanced RAS-mutated PDAC, safety primary and selected development population.",
+      "limitation": "Publication after phase 3 start; do not infer pre-start published rationale or independent comparative effectiveness."
+    },
+    {
+      "id": "pdac_rasolute",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42223072/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "RASolute 302 randomized 500; overall population OS 13.2 versus 6.7 months, HR .40; PFS 7.2 vs 3.6 months, HR .49. Revolution Medicines funded.",
+      "limitation": "Distinct primary RAS G12 and secondary all-patient populations. Randomized trial not proof of each rare genotype-specific effect or tissue-state mechanism."
+    },
+    {
+      "id": "pdac_rasolute_registry",
+      "url": "https://clinicaltrials.gov/study/NCT06625320?rank=1&viewType=Card",
+      "date": "2026-06-02",
+      "level": "official_registry_page",
+      "finding": "Revolution Medicines sponsor; actual start 2024-10-16, enrollment 500, active not recruiting; estimated completion 2027-12.",
+      "limitation": "Snapshot status and lack of registry results separate from published outcomes and approval."
+    },
+    {
+      "id": "pdac_rmc_fda",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma",
+      "date": "2026-08-26",
+      "level": "regulator_announcement",
+      "finding": "FDA approved Revolution Medicines daraxonrasib for adults with metastatic pancreatic adenocarcinoma after at least one prior systemic therapy or not candidates for multiagent systemic therapy.",
+      "limitation": "US indication as stated; pivotal trial prior-treated population distinct from broader label. Includes safety warnings; no recommendation."
+    },
+    {
+      "id": "pdac_rmc_letter",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2607459",
+      "date": "2026-07-22",
+      "level": "correspondence_excerpt",
+      "finding": "Letter explicitly raises competing RAS-mutant subclones and limits of radiographic response when interpreting broad RAS inhibition.",
+      "limitation": "Correspondence, not primary clinical evidence; direct conceptual overlap for subclone question."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "NSCLC_KRAS_C34",
+      "code_candidate": "C34",
+      "scope": "Previously treated KRAS G12C-mutant advanced NSCLC; not all NSCLC, lung cancer or KRAS genotypes.",
+      "pathogenesis": "Oncogenic KRAS signaling promotes growth; co-alterations, lineage state and microenvironment may modify drug response. Genetic and histologic changes can accompany acquired resistance.",
+      "molecular_axes": [
+        "KRAS G12C",
+        "STK11 and KEAP1/NRF2",
+        "TTF1 transcriptional state",
+        "TP53 and other co-alterations",
+        "ctDNA shedding",
+        "histologic transformation"
+      ],
+      "historical_environment": "2019 Amgen translational work predates CodeBreaK 200 actual start in June 2020. Phase 1 publication September 2020 follows it. Clinical and preclinical public chronology is not evidence of private decision.",
+      "trials": [
+        {
+          "nct_id": "NCT03600883",
+          "asset": "sotorasib",
+          "funding_report": "Amgen and NIH",
+          "source_ids": [
+            "kras_phase1",
+            "lung_cb100"
+          ]
+        },
+        {
+          "nct_id": "NCT04303780",
+          "asset": "sotorasib",
+          "sponsor": "Amgen",
+          "registry_start": "2020-06-04",
+          "source_ids": [
+            "lung_cb200",
+            "lung_cb200_registry",
+            "lung_biomarkers",
+            "lung_biomarkers_asco"
+          ]
+        },
+        {
+          "nct_id": "NCT04685135",
+          "asset": "adagrasib",
+          "funding_report": "Mirati Therapeutics, a BMS company",
+          "published_randomized": 453,
+          "source_ids": [
+            "lung_krystal12"
+          ]
+        }
+      ],
+      "counterevidence": "2025 integrated biomarker study and 2021 acquired-resistance study directly address co-mutation, ctDNA, transcriptional and histologic states. Generic biomarkers not new.",
+      "source_ids": [
+        "kras_canon",
+        "kras_phase1",
+        "kras_egfr",
+        "lung_cb100",
+        "lung_cb200",
+        "lung_cb200_registry",
+        "lung_krystal12",
+        "lung_biomarkers",
+        "lung_biomarkers_asco",
+        "kras_awad",
+        "kras_pooled"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "KRAS driver and lineage-dependent pathway context."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Co-mutations and TTF1 state, separate from validated response classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Genetic, histologic, transcriptional and plasma studies already performed."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Pre-start 2019 translational evidence; phase 1 report post-start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Two randomized PFS results in distinct trials; no head-to-head efficacy ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "CRC feedback differences and pooled resistance differences directly studied."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct generic NSCLC biomarker question established."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Integrated existing biomarker and resistance studies constrain overlap."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CRC_KRAS_C18",
+      "code_candidate": "C18",
+      "scope": "KRAS G12C-mutated previously treated metastatic colorectal cancer, C18 candidate parent context only; distinguish colon/rectosigmoid/rectal origin where available.",
+      "pathogenesis": "Lineage-specific upstream signaling can reactivate MAPK during KRAS inhibition. Subclonal genetic changes coexist with heterogeneous transcriptional adaptation.",
+      "molecular_axes": [
+        "KRAS G12C",
+        "EGFR/RTK feedback",
+        "YAP and fetal-like states",
+        "mesenchymal and inflammatory tumor programs",
+        "ctDNA tumor fraction"
+      ],
+      "historical_environment": "2020 EGFR feedback study and early multicancer activity precede 2023 published randomized combination evidence. Exact CodeBreaK 300 actual start not recovered from accessible registry page; public scientific sequence only.",
+      "trials": [
+        {
+          "nct_id": "NCT05198934",
+          "asset": "sotorasib plus panitumumab",
+          "funding_report": "Amgen",
+          "published_randomized": 160,
+          "source_ids": [
+            "crc_cb300",
+            "crc_cb300_os",
+            "crc_soto_fda",
+            "crc_ctdna"
+          ]
+        },
+        {
+          "nct_id": "NCT03785249",
+          "asset": "adagrasib plus cetuximab",
+          "funding_report": "Mirati Therapeutics",
+          "source_ids": [
+            "crc_ada_fda",
+            "kras_awad"
+          ]
+        }
+      ],
+      "counterevidence": "2026 matched biopsies and ctDNA secondary analysis already address adaptive states and early molecular response. Genetic resistance landscape also studied; general spatial atlas is not new.",
+      "source_ids": [
+        "kras_phase1",
+        "kras_egfr",
+        "kras_awad",
+        "kras_pooled",
+        "crc_cb300",
+        "crc_cb300_os",
+        "crc_soto_fda",
+        "crc_ada_fda",
+        "crc_spatial",
+        "crc_ctdna",
+        "crc_pdac_candidate"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Feedback activation and heterogeneous resistance beyond single driver."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "G12C and spatial transcriptional states distinct; no automatic patient classification."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct longitudinal biopsy, cfDNA and early response work."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Mechanistic precursor identified; exact phase 3 start and internal rationale not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Randomized combination benefit, non-significant OS analysis, FDA events and single-arm competitor."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Direct NSCLC comparison, pooled clinical differences; therapy heterogeneity limits causal contrast."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible added value of tissue-state versus existing plasma models needs exact prior review."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct spatial and ctDNA studies already exist; independent joint model unconfirmed."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PDAC_RAS_C25",
+      "code_candidate": "C25",
+      "scope": "Previously treated metastatic pancreatic ductal adenocarcinoma; separate rare G12C cohort from broad RAS G12 and all-patient populations, exclude other pancreatic histologies.",
+      "pathogenesis": "RAS-related oncogenic signaling and heterogeneous epithelial states influence tumor biology. Early response and residual cell states differ by drug and model; acquired genetic and non-genetic changes can coexist.",
+      "molecular_axes": [
+        "KRAS G12C, G12D, G12V and other variants",
+        "active RAS signaling",
+        "classical versus basal epithelial states",
+        "state plasticity",
+        "stromal context",
+        "subclonal heterogeneity"
+      ],
+      "historical_environment": "2022 rare G12C clinical activity and 2024 broad RAS translational publication precede RASolute 302 actual start October 2024. 2026 phase 1/2 full clinical report follows start. US approval August 2026 is separate from study status.",
+      "trials": [
+        {
+          "nct_id": "NCT03600883",
+          "asset": "sotorasib",
+          "funding_report": "Amgen and others",
+          "published_pdac_n": 38,
+          "source_ids": [
+            "pdac_soto"
+          ]
+        },
+        {
+          "nct_id": "NCT05379985",
+          "asset": "daraxonrasib",
+          "source_ids": [
+            "pdac_rmc_preclinical",
+            "pdac_rmc_phase12"
+          ]
+        },
+        {
+          "nct_id": "NCT06625320",
+          "asset": "daraxonrasib",
+          "sponsor": "Revolution Medicines, Inc.",
+          "registry_start": "2024-10-16",
+          "registry_enrollment": 500,
+          "published_randomized": 500,
+          "source_ids": [
+            "pdac_rasolute",
+            "pdac_rasolute_registry",
+            "pdac_rmc_fda"
+          ]
+        }
+      ],
+      "counterevidence": "Classical-state enrichment and acquired PDAC resistance already explored; letter raises subclone-specific interpretation. Do not extrapolate selective KRAS inhibitor models directly to daraxonrasib patient responses.",
+      "source_ids": [
+        "kras_phase1",
+        "crc_pdac_candidate",
+        "pdac_soto",
+        "pdac_rmc_preclinical",
+        "pdac_classical",
+        "pdac_dilly",
+        "pdac_rmc_phase12",
+        "pdac_rasolute",
+        "pdac_rasolute_registry",
+        "pdac_rmc_fda",
+        "pdac_rmc_letter",
+        "kras_pooled"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "RAS signaling plus context-specific tumor cell-state adaptation."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Allele, epithelial state and microenvironment distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct PDAC preclinical lineage tracing and acquired resistance literature."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2024 translational evidence precedes phase 3 actual start; 2026 report follows start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Rare allele monotherapy and broad RAS randomized outcomes distinct; FDA label and safety separate."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Lung/CRC/PDAC comparisons require allele, modality, prior therapy and endpoint matching."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Human broad RAS inhibitor state-specific response evidence not established in this pass."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing model studies and clinical commentary; check current 302 correlative results before new proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "CRC_spatial_state_increment_external",
+      "code_candidates": [
+        "C18"
+      ],
+      "scope": "Archived independent KRAS G12C CRC combination-treated cohort, matched baseline/early biopsy and plasma if available; separate tumor site.",
+      "phenomenon": "Early plasma response and heterogeneous tissue adaptation are observed but may convey overlapping information.",
+      "existing_overlap": "2026 paired spatial study and CodeBreaK 300 ctDNA analysis directly address each axis; pooled postprogression cfDNA studies describe genetic differences.",
+      "question": "Does a previously published, locked early tissue-state score add externally validated prognostic information for subsequent progression beyond early ctDNA change, baseline burden and clinical covariates?",
+      "design": "First review exact joint models and the original cohort overlap. If justified, retrospective consented sample/record analysis at a prespecified landmark; patient-level external validation; adjust biopsy site, missing tissue, assay and clinical factors; no treatment allocation.",
+      "primary_endpoint": "Incremental external calibration and prediction of subsequent prespecified progression outcome.",
+      "falsifier": "Direct prior joint validation, no independent paired cohort, or no reproducible increment beyond plasma/clinical model.",
+      "decision": "conditional_exact_joint_model_review",
+      "evidence_ids": [
+        "crc_spatial",
+        "crc_ctdna",
+        "kras_pooled"
+      ],
+      "next_evidence": "Check full spatial methods and CodeBreaK 300 correlative publication; verify patient-level data access, independent cohorts and sample size.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PDAC_native_state_broad_RAS_overlap",
+      "code_candidates": [
+        "C25"
+      ],
+      "scope": "Previously treated metastatic PDAC broad RAS inhibitor clinical evidence, separate genotype groups and treatment context.",
+      "phenomenon": "Selective KRAS inhibitor preclinical classical-state enrichment does not establish human response under broad active-state RAS inhibition.",
+      "existing_overlap": "2024 classical-state and acquired resistance papers, 2026 RASolute results and subclone-specific correspondence.",
+      "question": "Has the association of pretreatment classical/basal state with broad RAS inhibitor outcomes, beyond genotype and baseline clinical factors, already been clinically validated?",
+      "design": "Evidence review first, including correlative analysis from 302. Only if unresolved and independent archived patient material accessible, prespecified observational prognostic analysis; randomized comparator required for treatment interaction. No new patient intervention.",
+      "primary_endpoint": "Direct overlap decision; if justified, externally replicated association with predefined clinical outcome.",
+      "falsifier": "Existing direct validation, absence of independent material, or no incremental association.",
+      "decision": "hold_for_current_correlative_results_and_access",
+      "evidence_ids": [
+        "pdac_classical",
+        "pdac_dilly",
+        "pdac_rasolute",
+        "pdac_rmc_letter"
+      ],
+      "next_evidence": "Find trial correlative reports, independent archived cohorts and exact assay definition; avoid generic state-marker rediscovery.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Why is KRAS G12C inhibitor response different between NSCLC and CRC?",
+      "reason": "Direct lineage-specific EGFR/RTK feedback study exists.",
+      "evidence_ids": [
+        "kras_egfr"
+      ]
+    },
+    {
+      "question": "Do KEAP1, TTF1 and ctDNA predict NSCLC response?",
+      "reason": "Integrated CodeBreaK biomarker study addresses these axes.",
+      "evidence_ids": [
+        "lung_biomarkers"
+      ]
+    },
+    {
+      "question": "What genomic resistance alterations differ between CRC and NSCLC?",
+      "reason": "143-patient pooled cross-tumor analysis already addresses.",
+      "evidence_ids": [
+        "kras_pooled",
+        "kras_awad"
+      ]
+    },
+    {
+      "question": "What spatial transcriptional states arise under combined CRC KRAS/EGFR inhibition?",
+      "reason": "2026 paired biopsy study directly addresses.",
+      "evidence_ids": [
+        "crc_spatial"
+      ]
+    },
+    {
+      "question": "Does early ctDNA clearance predict CRC clinical outcomes?",
+      "reason": "2026 CodeBreaK 300 secondary analysis already studies.",
+      "evidence_ids": [
+        "crc_ctdna"
+      ]
+    },
+    {
+      "question": "Is the classical PDAC state linked to acute KRAS inhibition resistance?",
+      "reason": "2024 models and lineage-tracing research directly addresses.",
+      "evidence_ids": [
+        "pdac_classical",
+        "pdac_dilly"
+      ]
+    },
+    {
+      "question": "Do candidate resistance alterations differ in CRC and PDAC?",
+      "reason": "Direct national and Mayo cohort analysis already exists.",
+      "evidence_ids": [
+        "crc_pdac_candidate"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 27,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 8,
+    "unique_trial_ids": 7,
+    "official_registry_records": 2,
+    "regulator_records": 3,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 7,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
