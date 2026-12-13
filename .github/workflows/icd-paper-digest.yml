@@ -121,6 +121,13 @@ jobs:
               assert s["full_text_required_unique_pmids"]==5291 and s["open_review_tasks"]==27327
               assert s["selected_source_review_pmids"]==43 and s["full_text_appraisal_record_pmids"]==0
               print("ICD_ACTUAL_QUALITATIVE_ASSESSMENT_VERIFIED",json.dumps(s))
+          if s["source_run"]==49077078815 and s["policy_version"]==1 and len(json.loads(Path("research/icd/qualitative_evidence_appraisals.json").read_text())["appraisals"])==7 and json.loads(Path("result/deep/summary.json").read_text())["review_registry_version"]==3 and json.loads(Path("result/feasibility/summary.json").read_text())["review_source_run"]==49077078815:
+              assert s["recorded_appraisal_scope_rows"]==s["recorded_appraisal_unique_pmids"]==s["selected_section_appraisal_scope_rows"]==7
+              assert s["recorded_domain_findings"]==72 and s["recorded_appraisal_unresolved_domain_rows"]==44
+              assert s["recorded_domain_finding_status_counts"]=={"supported_for_declared_use":28,"unresolved":44}
+              assert s["full_text_appraisal_record_pmids"]==s["declared_use_appraised_scope_rows"]==s["stale_appraisal_scope_rows"]==0
+              assert s["full_text_required_unique_pmids"]==5291
+              print("ICD_ACTUAL_SOURCE_APPRAISAL_VERIFIED",json.dumps(s))
           PY
       - uses: actions/upload-artifact@v4
         with:

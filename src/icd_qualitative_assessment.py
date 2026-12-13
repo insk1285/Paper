@@ -253,7 +253,18 @@ def build(digest,deep,appraisal_registry,feasibility=None):
             "remaining_gates":r.get("remaining_gates",[]),"review_status":"question_level_evidence_synthesis_required",
             "research_ready":False,"validated_novelty":False})
     counts=C.Counter(x["route"] for x in pair_rows)
-    report={"policy_version":VERSION,"source_run":base["source_run"],"paper_inventory":len(all_rows),"scope_assessment_rows":len(pair_rows),
+    active=[x for x in pair_rows if x["appraisal_level"] is not None]
+    findings=C.Counter(v["status"] for x in active for v in x["domain_findings"].values())
+    # Distinguish actual, source-located partial evidence from mere triage.
+    # Keep the recorded partial findings available without marking all review complete.
+    report_counts={"recorded_appraisal_scope_rows":len(active),
+        "recorded_appraisal_unique_pmids":len({x["pmid"] for x in active}),
+        "selected_section_appraisal_scope_rows":sum(x["appraisal_level"]=="selected_sections" for x in active),
+        "recorded_domain_findings":sum(findings.values()),
+        "recorded_domain_finding_status_counts":dict(findings),
+        "recorded_appraisal_unresolved_domain_rows":sum(len(x["unresolved_evidence_domains"]) for x in active)}
+
+    report={**report_counts,"policy_version":VERSION,"source_run":base["source_run"],"paper_inventory":len(all_rows),"scope_assessment_rows":len(pair_rows),
         "category_knowledge_maps":len(knowledge),"research_candidate_maps":len(cp),"scope_route_counts":dict(counts),
         "unique_pmids_by_route":dict(C.Counter(route for r in all_rows for route in r["routes"])),
         "primary_action_counts":dict(C.Counter(r["primary_action"] for r in all_rows)),

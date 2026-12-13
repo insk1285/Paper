@@ -1,5 +1,564 @@
 {
   "version": 1,
-  "policy": "Purpose-specific recorded assessments. Empty until a source appraisal is actually performed; every domain finding needs source URL, locator, rationale and status. Source-evidence or context changes invalidate the previous decision. No fixed quota.",
-  "appraisals": []
+  "policy": "Purpose-specific source appraisals; every domain finding has source URL, locator, rationale and status. Supported means the limited study-level evidence item is documented, not the candidate hypothesis is validated. Selected sections never certify full-text appraisal. Changed context requires recheck. No fixed quota.",
+  "appraisals": [
+    {
+      "pmid": "34121924",
+      "code": "M41",
+      "assessment_identity_sha256": "e2afdb16287112159bc654f493b231ff9ee44acf90232d0b40231eeb0d42458d",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Existing plasma metabolomics study establishes overlap with an AIS-versus-control screening question, not progression or mechanism. Only retrieved abstract and Methods sections 2.1-2.3 reviewed; remaining statistics, tables and supplements not fully appraised.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "main_text_sections_available",
+      "review_scope": "Abstract; selected Methods",
+      "next_evidence_actions": [
+        "Obtain complete Methods/Results and metabolite tables; verify adjustment and annotation confidence.",
+        "Determine if individual-level matrix is available from authors.",
+        "Reformulate as independently validated progression or confounder-adjusted hypothesis rather than simple AIS-control comparison."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Materials and Methods 2.1",
+          "rationale": "Human AIS, age 12-18; explicitly excludes congenital, postural and neuromuscular scoliosis."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Abstract; Methods 2.1",
+          "rationale": "16 AIS cases and 12 controls; clinical indices and plasma sampling. Cross-sectional comparison; cannot infer progression."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Methods 2.2-2.3",
+          "rationale": "Heparin plasma, stored at -80 C; LC-MS/MS non-targeted metabolite profiling."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Abstract Results",
+          "rationale": "Published AIS/control plasma metabolite comparison with 72 differential metabolites; generic metabolomics novelty is excluded."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Abstract Results; clinical index comparison",
+          "rationale": "Weight, BMI and BMD differed between groups. Effect estimates, adjusted models, multiplicity and individual-level variation still need checking."
+        },
+        "direction_and_context": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Abstract Results",
+          "rationale": "Arginine and TCA-related pathway enrichment does not establish a causal direction; correlation with clinical indices is not temporal progression."
+        },
+        "statistical_power": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Methods 2.1; Abstract",
+          "rationale": "Small 16 versus 12 group sizes; no adequate progression power estimate verified."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Abstract; retrieved Methods",
+          "rationale": "Independent cohort validation not established from retrieved sections."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Methods 2.3",
+          "rationale": "Assay description partially available; full feature processing, annotation confidence, QC and quantitative matrix not verified."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "locator": "Methods 2.1-2.3",
+          "rationale": "Transfer to pneumothorax or osteomyelitis would require matching specimen, disease-specific controls and confounder handling."
+        }
+      }
+    },
+    {
+      "pmid": "35005449",
+      "code": "M41",
+      "assessment_identity_sha256": "5dbb39c994552d2a832445f86a615689a30d203ea835e511c9b39faba8b665c2",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Direct human AIS cellular-state study. Review selected Methods, Results, Conclusions, figure captions and data availability. Cell clusters are study-local and pseudotime is inferred; no complete supplement or donor-level matrix review.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "main_text_sections_available_data_author_request",
+      "review_scope": "Selected Methods/Results; figure captions; data availability",
+      "next_evidence_actions": [
+        "Request donor-level matrix and sample metadata.",
+        "Use donor-aware estimates and appropriate non-AIS comparators.",
+        "Keep vertebral bone and paravertebral muscle as separate strata."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Methods 2.1",
+          "rationale": "AIS vertebral cancellous bone, not paravertebral muscle or all scoliosis."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Methods 2.1; Table S1 reference",
+          "rationale": "Three AIS girls age 12-15 and three female non-AIS spinal trauma surgical controls age 10-14. Biological unit is donor, not cell."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Methods 2.1; Fig. S1 caption",
+          "rationale": "Surgically obtained vertebral cancellous bone single-cell transcriptomics; reported cell viability 65-80%."
+        },
+        "subtype_definition": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Results 3.2.1; Fig. 3-4 captions",
+          "rationale": "Local MSC states distinguished by marker profiles, including IGFBP5; 181/220 AIS MSC cells assigned to IGFBP5 state. Not a validated patient subtype."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Results 3.1-3.2",
+          "rationale": "Bone-lineage cellular atlas, marker-based states and communication/trajectory analysis are already published."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Conclusion; Results 3.2.1",
+          "rationale": "Pseudotime and predicted ligand-receptor communication generate hypotheses, not perturbational or lineage-tracing proof."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Results 3.2.1; Fig. 3 caption",
+          "rationale": "Counts and enrichment are reported; donor-level effect/uncertainty and multiple comparisons need reappraisal."
+        },
+        "limitations_and_bias": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Methods 2.1; Fig. S1",
+          "rationale": "Only six donors, trauma controls, tissue dissociation and potential donor/cell composition confounding; not a population-level subtype validation."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Methods 2.1; Data Availability Statement",
+          "rationale": "No independent tissue-matched cohort established; data available by author request according to the paper."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Fig. S1 caption; Data Availability Statement",
+          "rationale": "Full supplement and matrices not acquired; author-request data. Need verify preprocessing, donor grouping and annotations."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717101/",
+          "locator": "Methods 2.1",
+          "rationale": "Bone cellular states cannot be assumed to transfer to pleural disease or muscle."
+        }
+      }
+    },
+    {
+      "pmid": "36521734",
+      "code": "I46",
+      "assessment_identity_sha256": "1eea878d1b7df0d2bdf0982358b4d2d7168c8b1e4dad269e1b40c21f026ca836",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Selected source sections establish post-event SCA biomarker association and reported replication, not prospective risk prediction. Supplement methods not yet reviewed; discrepant cohort denominators must be reconciled.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "main_text_sections_available_supplement_unreviewed",
+      "review_scope": "Selected Methods/Results; Tables 1-3 excerpts; Discussion/Limitations",
+      "next_evidence_actions": [
+        "Reconcile assay-specific replication denominators against supplement.",
+        "Separate post-event state from pre-event prospective prediction.",
+        "Require independent longitudinal samples before prognostic or causal claim."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Abstract Methods; Methods Study population",
+          "rationale": "Survivors of sudden cardiac arrest; blood collected median 11 months after arrest. Not a pre-event prediction cohort."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Methods Study population; Figure 1 caption",
+          "rationale": "Main 20 SCA versus 40 matched controls; secondary same 20 SCA versus 20 CAD controls. Replication sample counts vary between sections."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Methods Assays",
+          "rationale": "Blood proteomics by DIA-MS; selected cytokine immunoassays; lipid panel."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Table 1; Results Proteomics; Abstract",
+          "rationale": "Fibrinogen beta/gamma and fibronectin decreased in discovery and reported replication; replication denominators differ across abstract, Methods, Results. Supplement reconciliation required."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Results Bioinformatic analysis; Discussion",
+          "rationale": "ECM/coagulation enrichment and lipid differences are observational; cannot infer causal SCA mechanism or CAD mediation."
+        },
+        "limitations_and_bias": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Discussion Limitations",
+          "rationale": "Authors describe survivor selection, convenience controls, small sample, potential false discovery and residual confounding."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Results Proteomics and Lipidomics; Tables 1-3",
+          "rationale": "SCA-control proteomic signature and CAD comparison already published; simply repeating signature discovery does not establish novelty."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Methods Statistical analysis; Supplement references",
+          "rationale": "mapDIA, t-tests, log2 ratios, Benjamini-Hochberg described. Supplement and raw matrices not appraised."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974970/",
+          "locator": "Methods Study population; Discussion Limitations",
+          "rationale": "Disease-specific baseline, CAD and sampling time must be matched before comparing PE or hypotension; no confirmed transfer."
+        }
+      }
+    },
+    {
+      "pmid": "38634175",
+      "code": "L50",
+      "assessment_identity_sha256": "be526a11be05889250ed50fe05f33c28e1553aad890cdfeb50fbeada1799a3ef",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Abstract, publisher data-availability section and dataset listing retrieved. This is targeted sorted-progenitor single-cell profiling, not complete PBMC or skin sampling. Methods/Results and supplements remain to be assessed; no full-text completion claim.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "abstract_and_publisher_data_availability_only",
+      "review_scope": "Abstract; publisher data availability; dataset record",
+      "next_evidence_actions": [
+        "Retrieve lawful complete paper and relevant supplementary figures.",
+        "Verify GSE261424 file inventory, donor identities and treatment labels.",
+        "Evaluate donor-level reproduction of a prespecified state module, not repeat response prediction."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Background and Methods",
+          "rationale": "Chronic spontaneous urticaria and omalizumab response; not all urticaria phenotypes."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Methods",
+          "rationale": "Flow cytometry 55 patients and 22 controls; scRNA-seq subset 8 cases and 4 controls. These denominators are distinct."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Methods",
+          "rationale": "Lineage-negative CD34-high CD117-high blood cells sorted for scRNA-seq; not unbiased whole blood."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Results",
+          "rationale": "Progenitor composition and clinical anti-IgE response already investigated; must not label that analysis as novel."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Results",
+          "rationale": "Higher progenitor counts and response association reported; exact effect sizes, covariates, donor-level model and uncertainty require Methods/Results."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Methods and Results",
+          "rationale": "Flow and single-cell subsets do not automatically constitute independent replication cohorts."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/all.16127",
+          "locator": "Data Availability Statement",
+          "rationale": "Raw/processed sequencing accession GSE261424 confirmed by publisher. Files, donor labels, gating and code not verified."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "locator": "Abstract Methods",
+          "rationale": "Sorted progenitor profiles cannot be generalized to unsorted PBMC or disease tissues in the proposed donor-to-target comparison."
+        }
+      }
+    },
+    {
+      "pmid": "39044428",
+      "code": "M60",
+      "assessment_identity_sha256": "a437668fb65122b5f5406072112bfa4bc5f10b9206d8d39df50679db5da4419a",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Published cross-disease feature-engineering and colocalization precedent is directly relevant to ICD method transfer. Retrieved summary/abstract only; detailed methods, priors, sample overlap, supplementary evidence and independent replication remain open.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "summary_only_full_methods_unreviewed",
+      "review_scope": "Article summary and PubMed abstract",
+      "next_evidence_actions": [
+        "Read complete Methods and supplement.",
+        "Reconcile cohort overlap with MYOGEN 2025 analyses.",
+        "Extract validation and sensitivity protocol; compare alternative disease-pair methods."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary; PubMed abstract",
+          "rationale": "IIM and subgroups are the target; other immune-mediated diseases, including systemic sclerosis, are reference conditions."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Genetic information borrowing across immune diseases, clustering, and colocalization for rare myositis already published; our generic strategy is not intrinsically novel."
+        },
+        "population_and_design": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "GWAS feature-engineering study with reported 17 related immune diseases; input cohort membership and ancestry not verified here."
+        },
+        "assay_and_specimen": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "GWAS summary associations; genetic platform harmonization and phenotype coding require Methods review."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Seven potential associations are reported; locus effects and posterior probabilities need verification."
+        },
+        "subtype_definition": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Study refers to IIM subgroups; diagnostic definitions and subgroup sample sizes not verified."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Colocalization/nearby immune genes are not functional causality."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Genetically related traits are not independent cohorts; input overlap and replication remain unknown."
+        },
+        "limitations_and_bias": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Need check feature selection leakage, shared control cohorts, ancestry/LD, prior sensitivity and selection bias."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Detailed feature engineering, clustering parameters, priors, code and data access not examined."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11350499/",
+          "locator": "Summary",
+          "rationale": "Promising methodological precedent; test against naive matching, same-chapter and held-out benchmarks before transfer."
+        }
+      }
+    },
+    {
+      "pmid": "39679859",
+      "code": "M60",
+      "assessment_identity_sha256": "559b91760e5d4c1efdbd594d0e35d3bf9f15a58d283389c647d1c1758d56e6d0",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Retrieved Methods, selected Results and Discussion; establishes large published IIM GWAS and clinical-subtype evidence. Supplement, raw genotypes and cohort independence not checked; sample count discrepancy in source sections requires reconciliation.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "main_text_sections_available_supplements_unreviewed",
+      "review_scope": "Selected Methods/Results; Discussion and figure captions",
+      "next_evidence_actions": [
+        "Reconcile sample totals and cohort reuse.",
+        "Obtain permitted consortium summary statistics and subtype labels.",
+        "Prioritize ancestry-specific or underpowered subtype replication, not generic GWAS."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Materials and Methods Study Populations",
+          "rationale": "IIM total group with PM, DM, JDM and anti-Jo1 subgroup analysis; not generic myositis or all muscle disease."
+        },
+        "population_and_design": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Abstract; Materials and Methods Study Populations; Discussion",
+          "rationale": "Abstract reports 3,206 cases and 11,697 controls of European ancestry; Discussion mentions a different total. Two prior MYOGEN datasets combined; exact QC-specific denominators need reconciliation."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Genotyping, Quality Control, and Imputation",
+          "rationale": "GWAS and Immunochip arrays, genotype QC and TOPMed imputation; not direct protein measurements."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Results; Figure 2 and subtype result text",
+          "rationale": "Reported subtype-specific odds ratios and genome-wide signals. Confirm full summary statistics, confidence intervals, imputation and multiple tests in supplements."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Discussion; HLA and C4 analysis",
+          "rationale": "HLA/C4 conditional association, eQTL and fine mapping prioritize hypotheses, not direct biological perturbation proof."
+        },
+        "limitations_and_bias": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Discussion",
+          "rationale": "European ancestry, low marker density in some regions, imputed lead variants, and small subtype strata including IBM limit generalization."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Study Populations; Figure 1; Discussion",
+          "rationale": "Published GWAS, clinical subtype analyses, HLA/C4, fine mapping, colocalization and network analysis overlap the generic proposed GWAS."
+        },
+        "review_methods_and_overlap": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Study Populations; Figure 1",
+          "rationale": "Earlier GWAS and Immunochip cohorts explicitly reused. Need exact duplicate/relatedness handling across studies and prior publication linkage."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Discussion",
+          "rationale": "Replication independent of reused MYOGEN samples and non-European ancestry is not established."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Methods; Figure 1",
+          "rationale": "QC, imputation and meta-analysis described; supplements, input datasets and code access need verification."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "locator": "Discussion",
+          "rationale": "Dense genotyping, phenotype harmonization and independent ancestry-matched samples needed before using as donor for another disease."
+        }
+      }
+    },
+    {
+      "pmid": "41836551",
+      "code": "M41",
+      "assessment_identity_sha256": "3ad98d8b5dadc0e1a68939b1a8bc88861671080177f4d2c047d564d2af62bf0e",
+      "review_level": "selected_sections",
+      "reviewer_rationale": "Selected Methods/Results in abstract and Figure 1 caption establish paired severe AIS human muscle findings and experimental model support. Reanalysis accessions must not count as new cohorts; complete methods and supplements are unreviewed.",
+      "review_date": "2026-12-13",
+      "review_source_run": 49077078815,
+      "source_access_status": "main_text_sections_available_supplement_unreviewed",
+      "review_scope": "Abstract Methods/Results and selected Figure 1 caption",
+      "next_evidence_actions": [
+        "Verify processed matrices, sample side and donor pairing in both accessions.",
+        "Check original versus reused samples and model evidence separately.",
+        "Require independent human tissue validation and a non-overlapping progression question."
+      ],
+      "domain_findings": {
+        "phenotype_scope": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods",
+          "rationale": "Severe AIS, Cobb angle above 45 degrees, age 14-17 years, surgical paravertebral muscle."
+        },
+        "population_and_design": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods; Figure 1",
+          "rationale": "Paired concave/convex biopsies from 10 patients; reanalysis of five paired bulk RNA samples plus earlier scRNA data; animal and in vitro experiments separate."
+        },
+        "assay_and_specimen": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods; Figure 1",
+          "rationale": "Paired paravertebral muscle histology/qPCR, bulk transcriptomic reanalysis and FAP single-cell analysis."
+        },
+        "prior_study_overlap": {
+          "status": "supported_for_declared_use",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods; Results",
+          "rationale": "Already examined side-specific myostatin-SMAD3-associated FAP fibrosis; a simple reanalysis of same accessions is not new."
+        },
+        "dataset_access_and_labels": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods; underlying transcriptomics article",
+          "rationale": "GSE254300 and PRJNA722100 explicitly cited; files and donor-level side/severity labels not audited."
+        },
+        "cohort_independence": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods",
+          "rationale": "Reuses earlier transcriptomic datasets. Independence of newly sampled human donors versus historical datasets not verified."
+        },
+        "effects_and_uncertainty": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Figure 1 E-F caption",
+          "rationale": "Paired fibrosis/qPCR comparisons reported n=10; full numerical estimates, confidence intervals and donor-level sequencing inference need checking."
+        },
+        "mechanism_evidence": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Results; Figure 1",
+          "rationale": "Human side-specific association plus mouse/cell-model perturbation supports mechanistic hypothesis; human treatment efficacy and temporal progression remain unproven."
+        },
+        "independent_validation": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods and Results",
+          "rationale": "Animal and in vitro observations do not independently validate human clinical effect."
+        },
+        "limitations_and_bias": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods; Figure 1",
+          "rationale": "Severe surgical cases and within-patient side comparison may not generalize to onset or mild AIS; full limitations unreviewed."
+        },
+        "method_reproducibility": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods",
+          "rationale": "GEO/SRA reanalysis mentioned; complete code, cell QC, donors and supplement not checked."
+        },
+        "transfer_applicability": {
+          "status": "unresolved",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "locator": "Abstract Methods and Results",
+          "rationale": "Muscle FAP biology is tissue-specific; do not infer equivalent bone or pleural cell mechanisms."
+        }
+      }
+    }
+  ]
 }
