@@ -1,0 +1,880 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Breadth-first renal, bladder pain and electrolyte clinical learning; distinguish surrogate outcomes, disease scope, primary trial endpoints, regulatory indication and independent evidence.",
+  "source_appraisal_note": "Web-reviewed primary abstracts, selected HTML sections, registry results/history, FDA database and HTML label, reviews and GEO metadata. One follow-up abstract page blocked; indexed abstract retained. Exact trial identifiers absent for some studies. FSGS N04 provisional; non-nephrotic approval not N04 patient assignment. No full-text-plus-supplement completion, data download or independent participant analysis, treatment recommendation or validated novelty. Reused trial/cohort sources not independent studies.",
+  "sources": [
+    {
+      "id": "fsgs_classification",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41429299/",
+      "date": "2025 online; 2026 publication",
+      "level": "review_abstract",
+      "finding": "FSGS is a histopathological lesion pattern with primary immune-mediated, genetic, secondary and undetermined etiologies. Reviews multiscale molecular research.",
+      "limitation": "Regulatory statement in review predates April 2026 approval; not current label or primary mechanistic evidence."
+    },
+    {
+      "id": "fsgs_duet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30361325/",
+      "date": "2018",
+      "level": "abstract",
+      "finding": "DUET phase 2 randomized 109, 96 evaluable: pooled UPCR reduction 45% versus 19%, P=.006. Partial remission 28% versus 9%.",
+      "limitation": "Eight-week endpoint, pooled dose groups and selected analysis; not long-term kidney function proof."
+    },
+    {
+      "id": "fsgs_duplex",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2308550",
+      "date": "2023-11-03",
+      "level": "abstract_and_selected_sections",
+      "finding": "DUPLEX n371; week36 partial remission 42% versus 26%, P=.009. Final primary eGFR slope endpoint did not demonstrate significant difference.",
+      "limitation": "Active comparator; excluded known secondary etiologies; proteinuria response not equivalent to demonstrated long-term eGFR benefit."
+    },
+    {
+      "id": "fsgs_duplex_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03493685?tab=results",
+      "date": "registry update 2026-04-17",
+      "level": "official_registry_results",
+      "finding": "Travere sponsor; completed; actual n371, first posting 2018-04-10, results first posted 2024-04-30.",
+      "limitation": "First posting is not actual first enrollment. DUET report published after registration; no private development rationale inferred."
+    },
+    {
+      "id": "fsgs_label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d7354af1-f304-f4d9-e053-2995a90ab219&type=display",
+      "date": "reviewed 2026-12-13; April 2026 FSGS indication",
+      "level": "regulator_label_html",
+      "finding": "Week108 overall UPCR reductions 46% vs 30%; eGFR adjusted change difference -1.0 mL/min/1.73m2 (CI -4.9 to 2.8).",
+      "limitation": "Same DUPLEX population, not independent replication; FSGS label is proteinuria reduction, not slowing eGFR decline."
+    },
+    {
+      "id": "fsgs_fda",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=410113",
+      "date": "2026-04-13",
+      "level": "regulator_database",
+      "finding": "US marketing approval for reduction of proteinuria in FSGS without nephrotic syndrome, age at least eight; Travere sponsor.",
+      "limitation": "Restricted indication; no approval claim for nephrotic syndrome or kidney-function preservation."
+    },
+    {
+      "id": "fsgs_genetic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41433094/",
+      "date": "2025 online; 2026 publication",
+      "level": "abstract",
+      "finding": "DUPLEX genetic-associated FSGS secondary analysis reports antiproteinuric benefit; includes podocyte-related, APOL1 and collagen variants.",
+      "limitation": "Reused trial; variant-specific response not established, genetic testing not routinely obtained at trial entry; no causal subgroup conclusion."
+    },
+    {
+      "id": "fsgs_surrogate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32791086/",
+      "date": "2020 online; 2021 publication",
+      "level": "abstract",
+      "finding": "Secondary analysis of 138 of 192 steroid-resistant FSGS trial participants links 26-week proteinuria reductions to later kidney outcomes and eGFR slope.",
+      "limitation": "Association supports surrogate evaluation but does not establish treatment-level surrogacy for every mechanism."
+    },
+    {
+      "id": "fsgs_duet_long",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37850006/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "DUET extension analysis n108 treated, 46 reached complete remission at least once; association with slower eGFR decline.",
+      "limitation": "Open-label follow-up, post-baseline responder selection, concomitant immunosuppression and temporal bias; not independent randomized evidence."
+    },
+    {
+      "id": "fsgs_tnf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36442540/",
+      "date": "2022 online; 2023 publication",
+      "level": "abstract",
+      "finding": "Kidney transcriptomic clustering in MCD/FSGS across geographic cohorts identified three molecular subgroups; high-risk cluster adjusted progression HR 3.8; TNF pathway variability studied.",
+      "limitation": "Mixed MCD and FSGS; cohort expression patterns not validated sparsentan-specific treatment interaction."
+    },
+    {
+      "id": "fsgs_apol1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36920755/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "Vertex-funded inaxaplin phase 2a n16 with two APOL1 variants and FSGS; adherent analysis n13 mean UPCR change -47.6% at 13 weeks (CI -60.0 to -31.3).",
+      "limitation": "Single-arm, short duration and adherence-selected analysis; no long-term outcome or randomized comparative efficacy established."
+    },
+    {
+      "id": "fsgs_apol1_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42709370/",
+      "date": "2026",
+      "level": "review_abstract",
+      "finding": "APOL1 kidney disease review describes AMPLITUDE NCT05312879 phase2/3 development and preliminary inaxaplin evidence.",
+      "limitation": "Narrative review; future interim timing not independently verified and no results asserted."
+    },
+    {
+      "id": "fsgs_trpc6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41616795/",
+      "date": "2026",
+      "level": "indexed_abstract",
+      "finding": "Boehringer Ingelheim-funded BI 764198 TRPC6 inhibitor phase2; evaluable proteinuria responders 16/46 pooled active versus 1/14 placebo; wide intervals.",
+      "limitation": "Small study, pooled doses and nonmonotonic dose-group signals. Direct follow-up page blocked; exact trial ID not verified in this pass."
+    },
+    {
+      "id": "fsgs_finerenone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43034991/",
+      "date": "2026 November",
+      "level": "abstract",
+      "finding": "FIND-CKD FSGS subgroup n215 (108 primary,107 secondary): eGFR slope difference 1.3 mL/min/1.73m2/year (CI .5–2.2), kidney composite HR .58 (CI .30–1.15); exploratory proteomics included fibrosis and inflammation.",
+      "limitation": "Subgroup analysis, composite imprecise; molecular changes exploratory, not direct head-to-head comparison or proof of a new response biomarker."
+    },
+    {
+      "id": "ic_cya",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16280777/",
+      "date": "2005-12",
+      "level": "abstract",
+      "finding": "Randomized comparative cyclosporine versus PPS study reported global response 75% versus 19%, with more adverse events on cyclosporine.",
+      "limitation": "Historical selected study and active comparator; no claim of efficacy in every modern IC/BPS phenotype."
+    },
+    {
+      "id": "ic_pps",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25245489/",
+      "date": "2014 online; 2015 publication",
+      "level": "abstract",
+      "finding": "PPS placebo-controlled study n368, stopped early; ICSI responders 40.7% placebo and 39.8%/42.6% PPS arms; primary null.",
+      "limitation": "Broad symptom-based selection without cystoscopic eligibility; distinct from lesion-defined cohorts; no current indication or safety-label conclusion."
+    },
+    {
+      "id": "ic_liris",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34288094/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Two phase2 trials in women with (59 treated) or without (131 treated) Hunner lesions failed primary pain endpoint and other symptom comparisons.",
+      "limitation": "Lesion-defined groups, short interventions; no inference that all local analgesic strategies fail."
+    },
+    {
+      "id": "ic_ironwood",
+      "url": "https://clinicaltrials.gov/study/NCT05740007?a=2&tab=history",
+      "date": "registry update 2025-02-28",
+      "level": "official_registry_history",
+      "finding": "IW-3300 phase2, Ironwood sponsor, terminated with business decision listed.",
+      "limitation": "Historical snapshot, no outcome or efficacy inference from termination reason."
+    },
+    {
+      "id": "ic_nextgen",
+      "url": "https://clinicaltrials.gov/study/NCT07459790",
+      "date": "registry update 2026-03-10",
+      "level": "official_registry_page",
+      "finding": "JSC NextGen phase2/3 randomized Neovasculgen versus placebo in Hunner-type IC; actual start 2023-12-29, estimated n180, completion 2027-10-30; evaluates scarring and bladder volume after lesion treatment.",
+      "limitation": "Registry snapshot, no posted efficacy result verified; experimental indication only, actual future enrollment/completion not assured."
+    },
+    {
+      "id": "ic_hunner_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32223699/",
+      "date": "2020",
+      "level": "systematic_review_abstract",
+      "finding": "Hunner-lesion phenotype associated with differing urinary inflammatory mediators and clinical responses to lesion-directed treatment and cyclosporine.",
+      "limitation": "Mixed heterogeneous studies, not a validated molecular classifier."
+    },
+    {
+      "id": "ic_spatial",
+      "url": "https://www.nature.com/articles/s12276-026-01768-2",
+      "date": "2026-07-03",
+      "level": "selected_methods_results_discussion",
+      "finding": "Samsung Medical Center study includes eight severe Hunner-type patients and two controls; 15 tissues for scRNA-seq, paired lesion/background sampling in five patients. Th17, immune/stromal/vascular and EDN1-associated states reported; public external datasets reused.",
+      "limitation": "Small surgical cohort, severe selection, neuronal cells not detected, inferred ligand-receptor interactions not direct functional validation. Non-Hunner areas within Hunner-type bladders are not non-Hunner-type patients. New study data available by request, not downloaded."
+    },
+    {
+      "id": "ic_molecular_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42084644/",
+      "date": "2026-05-05 online; November issue",
+      "level": "systematic_review_abstract",
+      "finding": "20 included studies, search through November 2024; immune, urothelial, sensory and inflammasome mechanisms and limited reproducibility summarized.",
+      "limitation": "Search cutoff predates several recent studies; no established universal molecular subtype or diagnostic marker."
+    },
+    {
+      "id": "ic_external",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41733854/",
+      "date": "2026-02-24 online; August issue",
+      "level": "abstract",
+      "finding": "Separate LUTD cohort n273 excluding Hunner disease; existing urine marker cluster evaluated; nomogram developed using internal 80/20 split with clinical parameters.",
+      "limitation": "New nomogram internal testing is distinct from external evaluation of prior cluster; incremental benefit over clinical-only model not established."
+    },
+    {
+      "id": "ic_urine_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42831916/",
+      "date": "2026",
+      "level": "narrative_review_abstract",
+      "finding": "35 articles; reports combined biomarker/clinical model AUC .89 and clinical-only AUC .89 in external validation context. Biomarker changes in monitoring studies generally accompanied clinical improvement rather than preceded it.",
+      "limitation": "Secondary synthesis; verify exact primary comparisons and time windows before quantitative use. Diagnostic and prognostic endpoints distinct."
+    },
+    {
+      "id": "ic_il817",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42700556/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Pilot urinary IL-8/IL-17 formula for Hunner versus non-Hunner distinction; nested-CV AUC .948; authors require independent external validation.",
+      "limitation": "Internal validation, not an independently confirmed classifier or recurrence predictor."
+    },
+    {
+      "id": "ic_glr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735265/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Gamma-glutamyltransferase/lymphocyte ratio associated with Hunner-type phenotype, but added discrimination over clinical model not improved (AUC .948 vs .949, P=.879).",
+      "limitation": "Retrospective diagnostic cohort; association alone does not demonstrate clinical incremental benefit."
+    },
+    {
+      "id": "ic_recurrence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30945347/",
+      "date": "2019",
+      "level": "abstract",
+      "finding": "91 retrospectively studied after lesion resection/cautery, 53 recurrence patients; 12-month recurrence about 40%; PUF bother score was predictor, late recurrence predictors absent.",
+      "limitation": "Symptom-triggered cystoscopy, recurrence ascertainment and selected cohort; not validated universal rates."
+    },
+    {
+      "id": "ic_recurrence_prospective",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35619236/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "Korean prospective 210-patient cohort documents lesion recurrence at prior/new/mixed sites and variable recurrence-free time after ablation.",
+      "limitation": "Recurrence patterns among observed treated patients; possible overlap with other Korean center reports. No linked prospective molecular model asserted."
+    },
+    {
+      "id": "ic_capacity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29232035/",
+      "date": "2017 online; 2018 issue",
+      "level": "abstract",
+      "finding": "72 patients after primary lesion ablation, 54 recurrences; smaller maximum cystometric capacity associated with earlier recurrence.",
+      "limitation": "Selected cohort; clinical comparator variable for future evidence appraisal; not an independent molecular predictor."
+    },
+    {
+      "id": "ic_geo_bulk",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE238208",
+      "date": "public 2023-07-29; updated 2026-02-20",
+      "level": "repository_metadata",
+      "finding": "63 bulk RNA-seq samples: 25 paired Hunner/background biopsies from 25 HIC patients and 13 BCG-cystitis comparators; PRJNA998371; processed 10.9 MB file and SRA raw references.",
+      "limitation": "63 samples are not 63 independent patients; BCG-cystitis not healthy control. Reused by 2026 spatial paper, not independent of its validation set. No linked recurrence endpoint established."
+    },
+    {
+      "id": "ic_geo_sc",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175526",
+      "date": "public 2024-05-23",
+      "level": "repository_metadata",
+      "finding": "Seven scRNA-seq specimens: 3 NHIC, 2 HIC and 2 unaffected tissues; processed MTX/TSV archive 746.8 MB; raw reads not provided in GEO record.",
+      "limitation": "Small cross-sectional dataset reused by 2026 paper. No longitudinal outcomes or direct raw-read access verified."
+    },
+    {
+      "id": "hk_amber",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31533906/",
+      "date": "2019-09-15 online",
+      "level": "abstract",
+      "finding": "AMBER NCT03071263 n295 resistant hypertension and CKD; 12-week spironolactone continuation 86% patiromer vs 66% placebo, difference 19.5 points.",
+      "limitation": "Medication enablement endpoint; different population from HFrEF; no mortality evidence."
+    },
+    {
+      "id": "hk_diamond",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35900838/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "DIAMOND n878 randomized after run-in, potassium change between-group -0.10 mmol/L; hyperkalemia >5.5 HR .63, MRA reduction HR .62.",
+      "limitation": "Enriched run-in, selected tolerators; primary potassium endpoint, not powered for cardiovascular outcomes."
+    },
+    {
+      "id": "hk_diamond_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03888066?tab=results",
+      "date": "reviewed 2026-12-13",
+      "level": "official_registry_results",
+      "finding": "Vifor Pharma sponsor; results record identifies DIAMOND and linked secondary publications.",
+      "limitation": "Actual start not extracted; registry and publications same study."
+    },
+    {
+      "id": "hk_diamond_sub",
+      "url": "https://www.jacc.org/doi/full/10.1016/j.jchf.2024.08.003",
+      "date": "2024",
+      "level": "selected_sections",
+      "finding": "Current versus prior hyperkalemia subgroup analysis reports greater MRA target maintenance effect in current group; acknowledges no power for cardiovascular outcomes.",
+      "limitation": "Prespecified exploratory analysis and same trial; severe renal impairment and hypotension excluded at screening."
+    },
+    {
+      "id": "hk_prioritize",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36564955/",
+      "date": "2022 online; 2023 issue",
+      "level": "abstract",
+      "finding": "PRIORITIZE-HF n182 randomized, pandemic-related early termination; RAASi treatment-intensity primary comparison P=.43.",
+      "limitation": "Underpowered early stop, not clinical futility determination or evidence of long-term efficacy."
+    },
+    {
+      "id": "hk_realize",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.014",
+      "date": "2024 online; 2025 issue",
+      "level": "abstract",
+      "finding": "REALIZE-K n203, optimal response 71% vs 36% (OR 4.45); KCCQ-CSS difference nonsignificant; exploratory CV death/worsening HF 11/102 vs 3/101, nominal P=.034.",
+      "limitation": "Randomized withdrawal after responder run-in, underpowered clinical outcome and exploratory imbalance; not definitive causal harm or event benefit."
+    },
+    {
+      "id": "hk_realize_registry",
+      "url": "https://clinicaltrials.gov/study/NCT04676646?a=6&tab=history",
+      "date": "registry update 2025-07-09",
+      "level": "official_registry_history",
+      "finding": "AstraZeneca sponsor; completed status in reviewed historical record.",
+      "limitation": "No current actual initiation date extracted; same trial as publication."
+    },
+    {
+      "id": "hk_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41811379/",
+      "date": "2026",
+      "level": "systematic_review_abstract",
+      "finding": "19 RCTs n3627; both binders reduced potassium at treatment end, with differing adverse-event profiles.",
+      "limitation": "Pooled heterogeneous populations and endpoints; not direct head-to-head or proof of mortality benefit."
+    },
+    {
+      "id": "hk_ras_stop",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40369054/",
+      "date": "2025-05-14 online",
+      "level": "abstract",
+      "finding": "Japanese target trial emulation n2305 incident hyperkalemia on RASi; discontinuation associated with higher mortality hazard and less severe hyperkalemia; kidney composite HR 1.01 (CI .81–1.26).",
+      "limitation": "Observational emulation and residual confounding; does not establish randomized binder-mediated survival effect."
+    },
+    {
+      "id": "hk_mra_stop",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34196082/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Target trial emulation n7366 with hyperkalemia after MRA initiation: stopping associated with less recurrence (HR .75) and higher death/CV composite (HR 1.10).",
+      "limitation": "Observational, mixed populations and indications; no direct intervention efficacy inference."
+    },
+    {
+      "id": "hk_risk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40259794/",
+      "date": "2026-11-23 issue",
+      "level": "abstract",
+      "finding": "FIDELITY incident hyperkalemia score uses seven baseline clinical variables, derivation in pooled placebo arm and validation in finerenone arm.",
+      "limitation": "Cross-arm validation within same pooled program, not external independent healthcare cohort. T2D CKD incident risk distinct from HF recurrence."
+    },
+    {
+      "id": "hk_recurrence",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42368844/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "TriNetX HF cohort n15512; 12-month recurrence 49.5%, 37.3% in no-CKD subgroup; previous hyperkalemia strongest risk factor.",
+      "limitation": "EHR observation and detection frequency, modeling simulation not independent external validation. No clinical data access established."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "FSGS_N04_CONTEXT",
+      "code_candidate": "N04",
+      "scope": "FSGS lesion pattern in nephrotic syndrome context; N04 is candidate indexing only. Primary, genetic, secondary and undetermined forms separate. DUPLEX and FDA non-nephrotic-syndrome population explicitly related clinical evidence, not automatic N04 assignments.",
+      "pathogenesis": "Podocyte injury and glomerular scarring can arise from diverse etiologies. Proteinuria, filtration slope and kidney failure are related but noninterchangeable outcomes.",
+      "molecular_axes": [
+        "podocyte and filtration barrier",
+        "endothelin A/angiotensin II type1",
+        "APOL1 two-risk-variant context",
+        "TRPC6",
+        "TNF-associated transcriptomic subgroup",
+        "genetic and clinical nephrotic phenotype"
+      ],
+      "historical_environment": "DUET phase2 results published 2018; DUPLEX registry first posted April 2018, so do not claim publication preceded trial initiation. 2023 primary eGFR null and 2026 FDA proteinuria-specific approval documented separately. Exact enrollment start and private decision not inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT01613118",
+          "asset": "sparsentan DUET",
+          "published_randomized": 109,
+          "source_ids": [
+            "fsgs_duet",
+            "fsgs_duet_long"
+          ]
+        },
+        {
+          "nct_id": "NCT03493685",
+          "asset": "sparsentan DUPLEX",
+          "sponsor": "Travere Therapeutics, Inc.",
+          "registry_first_posted": "2018-04-10",
+          "registry_enrollment": 371,
+          "source_ids": [
+            "fsgs_duplex",
+            "fsgs_duplex_registry",
+            "fsgs_label",
+            "fsgs_genetic",
+            "fsgs_fda"
+          ]
+        },
+        {
+          "nct_id": "NCT04340362",
+          "asset": "inaxaplin",
+          "funding_report": "Vertex Pharmaceuticals",
+          "published_enrollment": 16,
+          "source_ids": [
+            "fsgs_apol1"
+          ]
+        },
+        {
+          "nct_id": "NCT05312879",
+          "asset": "inaxaplin AMPLITUDE",
+          "source_ids": [
+            "fsgs_apol1_review"
+          ],
+          "status": "secondary review; direct current registry not confirmed"
+        },
+        {
+          "registry_id": null,
+          "asset": "BI 764198 TRPC6 inhibitor phase2",
+          "funding_report": "Boehringer Ingelheim",
+          "source_ids": [
+            "fsgs_trpc6"
+          ]
+        },
+        {
+          "registry_id": null,
+          "asset": "finerenone FIND-CKD FSGS subgroup",
+          "published_subgroup_n": 215,
+          "source_ids": [
+            "fsgs_finerenone"
+          ]
+        }
+      ],
+      "counterevidence": "Existing proteinuria-outcome, genetic subgroup, transcriptomic clustering and finerenone exploratory proteomics directly overlap broad mechanism/response proposals. No generic marker novelty or inferred long-term approval.",
+      "source_ids": [
+        "fsgs_classification",
+        "fsgs_duet",
+        "fsgs_duplex",
+        "fsgs_duplex_registry",
+        "fsgs_label",
+        "fsgs_fda",
+        "fsgs_genetic",
+        "fsgs_surrogate",
+        "fsgs_duet_long",
+        "fsgs_tnf",
+        "fsgs_apol1",
+        "fsgs_apol1_review",
+        "fsgs_trpc6",
+        "fsgs_finerenone"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "FSGS pattern and heterogeneous initiating lesions; podocyte injury separate from subsequent filtration loss."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genetic and clinical etiologies, TNF tissue state and non-nephrotic label distinct; mapping remains provisional."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct multi-cohort transcriptomic and longitudinal proteinuria evidence; intervention subgroups."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Public phase2/phase3 chronology and FDA date verified; actual first enrollment dates incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "DUPLEX primary null and approved proteinuria indication; APOL1, TRPC6, finerenone evidence at different levels."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "MCD/FSGS molecular overlap directly studied; IgAN and FSGS regulatory endpoints differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact independent molecular incremental prediction of long-term outcomes beyond proteinuria needs review and linked cohorts."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic genetic and tissue-state response hypotheses overlap existing work."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "IC_BPS_N30",
+      "code_candidate": "N30",
+      "scope": "IC/BPS with and without Hunner lesions, provisional N30.1 context; distinguish macroscopically normal tissue within a Hunner-type bladder from non-Hunner-type patients, other cystitis and OAB excluded.",
+      "pathogenesis": "Inflammatory urothelial injury, immune and stromal signaling, fibrosis, bladder dysfunction and sensory pain may coexist; lesion-defined inflammatory disease and heterogeneous non-Hunner clinical phenotype distinguished.",
+      "molecular_axes": [
+        "Th1/Th17",
+        "IL8/IL17",
+        "urothelial barrier",
+        "EDN1-associated smooth-muscle/endothelial states",
+        "neurogenic and nociplastic pain",
+        "lesion location, bladder capacity and recurrence"
+      ],
+      "historical_environment": "2005 comparative immunomodulatory clinical report and 2015 PPS primary null precede 2021 LiRIS results and 2023 actual start of NextGen phase2/3 lesion-scarring program. 2026 spatial study postdates that start. Ironwood termination recorded as business decision; no private rationale inferred.",
+      "trials": [
+        {
+          "registry_id": null,
+          "asset": "cyclosporine versus pentosan polysulfate",
+          "source_ids": [
+            "ic_cya"
+          ]
+        },
+        {
+          "registry_id": null,
+          "asset": "pentosan polysulfate placebo-controlled study",
+          "published_randomized": 368,
+          "source_ids": [
+            "ic_pps"
+          ]
+        },
+        {
+          "nct_id": "NCT02395042",
+          "asset": "LiRIS with Hunner lesions",
+          "published_treated": 59,
+          "source_ids": [
+            "ic_liris"
+          ]
+        },
+        {
+          "nct_id": "NCT02411110",
+          "asset": "LiRIS without Hunner lesions",
+          "published_treated": 131,
+          "source_ids": [
+            "ic_liris"
+          ]
+        },
+        {
+          "nct_id": "NCT05740007",
+          "asset": "IW-3300",
+          "sponsor": "Ironwood Pharmaceuticals, Inc.",
+          "registry_status": "terminated; business decision, 2025 snapshot",
+          "source_ids": [
+            "ic_ironwood"
+          ]
+        },
+        {
+          "nct_id": "NCT07459790",
+          "asset": "Neovasculgen",
+          "sponsor": "JSC NextGen",
+          "registry_start": "2023-12-29",
+          "registry_estimated_enrollment": 180,
+          "source_ids": [
+            "ic_nextgen"
+          ]
+        }
+      ],
+      "counterevidence": "Human spatial and public RNA data already identify immune/stromal states; diagnostic models, urine IL8/IL17 pilot and clinical recurrence cohorts exist. Biomarker association may not improve a clinical model; diagnosis versus recurrence prediction distinct.",
+      "source_ids": [
+        "ic_cya",
+        "ic_pps",
+        "ic_liris",
+        "ic_ironwood",
+        "ic_nextgen",
+        "ic_hunner_meta",
+        "ic_spatial",
+        "ic_molecular_review",
+        "ic_external",
+        "ic_urine_review",
+        "ic_il817",
+        "ic_glr",
+        "ic_recurrence",
+        "ic_recurrence_prospective",
+        "ic_capacity",
+        "ic_geo_bulk",
+        "ic_geo_sc"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Inflammation, remodeling and pain mechanisms separated; neuronal mechanisms not directly measured in surgical spatial study."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Hunner disease versus non-Hunner BPS and within-patient paired tissue distinct."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2026 spatial tissue and biomarker evidence, public metadata and recurrence cohorts."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2023 actual NextGen start and historical outcome reports separated from later mechanism study."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Positive historical active comparison, negative PPS/LiRIS, business termination, experimental phase2/3 without efficacy results."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "OAB distinction and shared chronic inflammatory pain concepts; no equivalence to other bladder diagnoses."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Urinary markers and recurrence cohorts overlap broad axes; pre-outcome incremental prediction after lesion-directed care remains a specific evidence gate."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Exact joint model and independent linked cohort not confirmed; no generic subtype novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HK_E87",
+      "code_candidate": "E87",
+      "scope": "Hyperkalemia E87.5 candidate, especially chronic/recurrent RAASi-related hyperkalemia in CKD/HFrEF; distinct from acute emergency and other electrolyte abnormalities.",
+      "pathogenesis": "Potassium balance reflects renal excretion, aldosterone/RAAS signaling, transcellular shifts and treatment exposures. Intestinal binding can lower potassium without correcting all underlying disease risks.",
+      "molecular_axes": [
+        "renal potassium handling",
+        "RAAS/MRA exposure",
+        "eGFR and albuminuria",
+        "intestinal potassium binding",
+        "volume status",
+        "incident versus recurrent hyperkalemia"
+      ],
+      "historical_environment": "AMBER 2019 reported treatment enablement; DIAMOND 2022 and PRIORITIZE-HF early termination results preceded REALIZE-K clinical report. Vifor and AstraZeneca sponsors verified; registry snapshots not exact initiation dates.",
+      "trials": [
+        {
+          "nct_id": "NCT03071263",
+          "asset": "patiromer AMBER",
+          "published_randomized": 295,
+          "source_ids": [
+            "hk_amber"
+          ]
+        },
+        {
+          "nct_id": "NCT03888066",
+          "asset": "patiromer DIAMOND",
+          "sponsor": "Vifor Pharma, Inc.",
+          "published_randomized": 878,
+          "source_ids": [
+            "hk_diamond",
+            "hk_diamond_registry",
+            "hk_diamond_sub"
+          ]
+        },
+        {
+          "registry_id": null,
+          "asset": "SZC PRIORITIZE-HF",
+          "published_randomized": 182,
+          "source_ids": [
+            "hk_prioritize"
+          ]
+        },
+        {
+          "nct_id": "NCT04676646",
+          "asset": "SZC REALIZE-K",
+          "sponsor": "AstraZeneca",
+          "published_randomized": 203,
+          "source_ids": [
+            "hk_realize",
+            "hk_realize_registry"
+          ]
+        }
+      ],
+      "counterevidence": "Existing clinical risk models and recurrence studies; randomized treatment enablement and observational RAASi discontinuation outcomes do not prove binder-mediated survival benefit. REALIZE-K exploratory HF event imbalance retained, not definitive harm.",
+      "source_ids": [
+        "hk_amber",
+        "hk_diamond",
+        "hk_diamond_registry",
+        "hk_diamond_sub",
+        "hk_prioritize",
+        "hk_realize",
+        "hk_realize_registry",
+        "hk_meta",
+        "hk_ras_stop",
+        "hk_mra_stop",
+        "hk_risk",
+        "hk_recurrence"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Electrolyte imbalance and underlying renal/cardiac function distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Incident/recurrent, renal function, medication and volume axes; no validated molecular treatment endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Randomized, observational and recurrence prediction evidence."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Published sequence and sponsors established; actual start dates not fully verified."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Potassium and medication enablement improve in selected trials; clinical outcome evidence insufficient."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "CKD and HFrEF medication context differs; FSGS treatment may influence potassium without implying same benefit."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Randomized patient-centered benefit remains unresolved; observational association cannot settle it."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Existing clinical risk and discontinuation analyses; no forced generic biomarker question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "IC_hunner_post_ablation_recurrence_increment",
+      "code_candidates": [
+        "N30"
+      ],
+      "scope": "Cystoscopy-confirmed Hunner-type IC cohorts receiving clinically indicated lesion-directed treatment; baseline pre-treatment clinical and already collected urine measures with subsequent recurrence follow-up.",
+      "phenomenon": "Urine IL8/IL17 discriminates lesion phenotype in pilot data, while clinical recurrence and bladder capacity predictors exist. Diagnosis discrimination does not establish subsequent recurrence prognosis.",
+      "existing_overlap": "2026 urinary diagnostic and monitoring literature and Korean clinical recurrence cohorts; existing specific prospective post-ablation molecular models not comprehensively appraised.",
+      "question": "Does a prespecified existing urinary inflammatory marker score add independently calibrated prediction of time to clinically confirmed Hunner-lesion recurrence beyond baseline bladder capacity, lesion burden, prior recurrence and symptom measures?",
+      "design": "Evidence gate first: check exact recurrence model and full primary methods, verify independent consented clinical specimens and outcome linkage. If justified, observational pre-outcome landmark analysis accounting for symptom-triggered cystoscopy, interval censoring, competing follow-up events, prior procedures and patient-level clustering. No assigned intervention or new sampling proposed.",
+      "primary_endpoint": "Exact prior validation and data-access decision; if feasible, independent incremental prediction/calibration of subsequent recurrence.",
+      "falsifier": "Direct existing validation, absent linked independent specimens/outcomes, or no reproducible increment beyond clinical model.",
+      "decision": "conditional_exact_overlap_and_linked_data_review",
+      "evidence_ids": [
+        "ic_il817",
+        "ic_glr",
+        "ic_urine_review",
+        "ic_recurrence",
+        "ic_recurrence_prospective",
+        "ic_capacity",
+        "ic_spatial"
+      ],
+      "next_evidence": "Review exact post-ablation molecular predictor literature and whether clinical cohorts have consented linked pretreatment urine specimens. GEO tissue datasets do not establish recurrence outcomes.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Does sparsentan reduce proteinuria in FSGS?",
+      "reason": "DUET and DUPLEX directly evaluate; restricted US indication approved.",
+      "evidence_ids": [
+        "fsgs_duet",
+        "fsgs_duplex",
+        "fsgs_fda"
+      ]
+    },
+    {
+      "question": "Does proteinuria reduction predict renal outcomes?",
+      "reason": "Direct longitudinal and DUET analyses; treatment-level surrogate still distinct.",
+      "evidence_ids": [
+        "fsgs_surrogate",
+        "fsgs_duet_long"
+      ]
+    },
+    {
+      "question": "Do genetic FSGS forms respond to sparsentan?",
+      "reason": "DUPLEX genetic secondary analysis already available.",
+      "evidence_ids": [
+        "fsgs_genetic"
+      ]
+    },
+    {
+      "question": "Can molecular clusters characterize FSGS/MCD progression?",
+      "reason": "Direct multi-cohort TNF-associated transcriptomic clustering.",
+      "evidence_ids": [
+        "fsgs_tnf"
+      ]
+    },
+    {
+      "question": "Does Hunner-type IC have distinct immune and stromal states?",
+      "reason": "2026 spatial and published public tissue studies directly investigate.",
+      "evidence_ids": [
+        "ic_spatial",
+        "ic_geo_bulk",
+        "ic_geo_sc"
+      ]
+    },
+    {
+      "question": "Can urine biomarkers distinguish IC/BPS and Hunner phenotype?",
+      "reason": "Existing external cluster evaluation, pilot formula and clinical comparison; generic diagnostic proposal overlaps.",
+      "evidence_ids": [
+        "ic_external",
+        "ic_il817",
+        "ic_glr",
+        "ic_urine_review"
+      ]
+    },
+    {
+      "question": "What is the recurrence pattern after Hunner lesion ablation?",
+      "reason": "Retrospective and prospective clinical studies.",
+      "evidence_ids": [
+        "ic_recurrence",
+        "ic_recurrence_prospective",
+        "ic_capacity"
+      ]
+    },
+    {
+      "question": "Do potassium binders enable MRA continuation?",
+      "reason": "AMBER, DIAMOND and REALIZE-K directly examined; long-term outcome distinct.",
+      "evidence_ids": [
+        "hk_amber",
+        "hk_diamond",
+        "hk_realize"
+      ]
+    },
+    {
+      "question": "Does RAASi discontinuation after hyperkalemia relate to clinical outcomes?",
+      "reason": "Direct target trial emulations; causal limitations retained.",
+      "evidence_ids": [
+        "hk_ras_stop",
+        "hk_mra_stop"
+      ]
+    },
+    {
+      "question": "Can routine clinical variables stratify hyperkalemia risk or recurrence?",
+      "reason": "FIDELITY score and TriNetX cohort directly address.",
+      "evidence_ids": [
+        "hk_risk",
+        "hk_recurrence"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "accession": "GSE238208",
+      "source_id": "ic_geo_bulk",
+      "publication_source_id": "ic_spatial",
+      "status": "repository_metadata_verified_not_downloaded",
+      "samples": 63,
+      "reported_donors": 38,
+      "paired_HIC_donors": 25,
+      "BCG_cystitis_donors": 13,
+      "processed_size_mb": 10.9,
+      "scope": "paired lesion/background and inflammatory comparator tissue; not healthy controls or linked recurrence",
+      "independent_validation": false
+    },
+    {
+      "accession": "GSE175526",
+      "source_id": "ic_geo_sc",
+      "publication_source_id": "ic_spatial",
+      "status": "repository_metadata_verified_not_downloaded",
+      "samples": 7,
+      "groups": {
+        "NHIC": 3,
+        "HIC": 2,
+        "unaffected": 2
+      },
+      "processed_size_mb": 746.8,
+      "raw_reads": "not provided in GEO record",
+      "scope": "cross-sectional tissue; reused by spatial study; no linked recurrence",
+      "independent_validation": false
+    }
+  ],
+  "summary": {
+    "source_records": 43,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 16,
+    "unique_trial_ids": 11,
+    "unverified_registry_id_records": 5,
+    "official_registry_records": 5,
+    "regulator_records": 2,
+    "public_dataset_metadata_records": 2,
+    "new_question_candidates": 1,
+    "conditional": 1,
+    "hold": 0,
+    "generic_questions_excluded": 10,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
