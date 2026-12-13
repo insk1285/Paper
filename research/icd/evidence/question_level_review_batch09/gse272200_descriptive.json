@@ -1,0 +1,223 @@
+{
+  "samples": 85,
+  "donors_by_group": {
+    "CON": 11,
+    "OCD": 11
+  },
+  "complete_four_region_donors": {
+    "CON": 8,
+    "OCD": 11
+  },
+  "pair_labels": 11,
+  "pair_labels_not_one_donor_per_group": 1,
+  "donors_multiple_pair_labels": 1,
+  "gene_results": {
+    "GAD1": {
+      "published_direction": "down",
+      "regions": {
+        "MDMC": {
+          "donors": {
+            "CON": 11,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 5.1780663942154455,
+            "OCD": 5.359014132284573
+          },
+          "difference_ocd_minus_control": 0.18094773806912734,
+          "direction_agrees_with_published_qpcr": false
+        },
+        "MDPC": {
+          "donors": {
+            "CON": 10,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 5.883621865467829,
+            "OCD": 5.962087058524502
+          },
+          "difference_ocd_minus_control": 0.07846519305667332,
+          "direction_agrees_with_published_qpcr": false
+        },
+        "VA": {
+          "donors": {
+            "CON": 9,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 5.279111352594043,
+            "OCD": 5.329023473933173
+          },
+          "difference_ocd_minus_control": 0.04991212133912981,
+          "direction_agrees_with_published_qpcr": false
+        },
+        "VLP": {
+          "donors": {
+            "CON": 11,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 4.810395851815302,
+            "OCD": 5.076902804380406
+          },
+          "difference_ocd_minus_control": 0.2665069525651047,
+          "direction_agrees_with_published_qpcr": false
+        }
+      },
+      "complete_four_region_donor_average": {
+        "donors": {
+          "CON": 8,
+          "OCD": 11
+        },
+        "mean_log2_tpm_plus1": {
+          "CON": 5.409744370976144,
+          "OCD": 5.431756867280663
+        },
+        "difference_ocd_minus_control": 0.022012496304519402,
+        "direction_agrees_with_published_qpcr": false
+      }
+    },
+    "SLC32A1": {
+      "published_direction": "down",
+      "regions": {
+        "MDMC": {
+          "donors": {
+            "CON": 11,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 2.9947355231984223,
+            "OCD": 3.054712074249663
+          },
+          "difference_ocd_minus_control": 0.05997655105124089,
+          "direction_agrees_with_published_qpcr": false
+        },
+        "MDPC": {
+          "donors": {
+            "CON": 10,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 3.886755329198099,
+            "OCD": 3.815791611565478
+          },
+          "difference_ocd_minus_control": -0.07096371763262077,
+          "direction_agrees_with_published_qpcr": true
+        },
+        "VA": {
+          "donors": {
+            "CON": 9,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 3.0526186543592813,
+            "OCD": 3.0089773350110707
+          },
+          "difference_ocd_minus_control": -0.04364131934821058,
+          "direction_agrees_with_published_qpcr": true
+        },
+        "VLP": {
+          "donors": {
+            "CON": 11,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 3.125691295833101,
+            "OCD": 3.0285312746580724
+          },
+          "difference_ocd_minus_control": -0.09716002117502853,
+          "direction_agrees_with_published_qpcr": true
+        }
+      },
+      "complete_four_region_donor_average": {
+        "donors": {
+          "CON": 8,
+          "OCD": 11
+        },
+        "mean_log2_tpm_plus1": {
+          "CON": 3.3468079702470286,
+          "OCD": 3.2270030738710713
+        },
+        "difference_ocd_minus_control": -0.11980489637595726,
+        "direction_agrees_with_published_qpcr": true
+      }
+    },
+    "KCNN3": {
+      "published_direction": "up",
+      "regions": {
+        "MDMC": {
+          "donors": {
+            "CON": 11,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 4.401479171641849,
+            "OCD": 4.093802560055148
+          },
+          "difference_ocd_minus_control": -0.3076766115867011,
+          "direction_agrees_with_published_qpcr": false
+        },
+        "MDPC": {
+          "donors": {
+            "CON": 10,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 3.846426255460223,
+            "OCD": 4.039189820387525
+          },
+          "difference_ocd_minus_control": 0.1927635649273025,
+          "direction_agrees_with_published_qpcr": true
+        },
+        "VA": {
+          "donors": {
+            "CON": 9,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 4.2335173658604095,
+            "OCD": 3.9817261760882308
+          },
+          "difference_ocd_minus_control": -0.25179118977217874,
+          "direction_agrees_with_published_qpcr": false
+        },
+        "VLP": {
+          "donors": {
+            "CON": 11,
+            "OCD": 11
+          },
+          "mean_log2_tpm_plus1": {
+            "CON": 3.8435978249471097,
+            "OCD": 3.9356836211516235
+          },
+          "difference_ocd_minus_control": 0.09208579620451385,
+          "direction_agrees_with_published_qpcr": true
+        }
+      },
+      "complete_four_region_donor_average": {
+        "donors": {
+          "CON": 8,
+          "OCD": 11
+        },
+        "mean_log2_tpm_plus1": {
+          "CON": 4.0199695659241526,
+          "OCD": 4.012600544420632
+        },
+        "difference_ocd_minus_control": -0.007369021503520479,
+        "direction_agrees_with_published_qpcr": false
+      }
+    }
+  },
+  "analysis": "Exploratory descriptive same-source bulk TPM, log2(TPM+1), group means within region and complete four-region donor averages. No pair matching, hypothesis test or covariate adjustment. Published qPCR measurement differs; not independent replication.",
+  "published_analysis_cohort_verified": false,
+  "independent_validation": false,
+  "validated_novelty": false,
+  "source_metadata_sha256": "ceaf53f8b504c5da5cade351c7aa3debcdb2bb54aa49fe26c606652f250064cf",
+  "source_archive_sha256": "8cecd10601191fc893baf1070f2e20fcd119fafd7694313d3c960ac21b31f7df",
+  "source_archive_bytes": 117534720,
+  "ensembl_ids": {
+    "KCNN3": "ENSG00000143603",
+    "GAD1": "ENSG00000128683",
+    "SLC32A1": "ENSG00000101438"
+  }
+}

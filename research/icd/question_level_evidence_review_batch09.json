@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "policy": "Source-specific selected sections/abstracts/registry review; not complete full text or validated novelty. No imposed discovery quota. Scope labels are provisional.",
+  "sources": [
+    {
+      "id": "ocd_gwas",
+      "url": "https://www.nature.com/articles/s41588-025-02189-z",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Abstract; Results, GWAS meta-analysis and gene-based findings; Methods, Study participants",
+      "finding": "European-ancestry meta-analysis of 53660 cases and 2044417 controls, 30 loci. CTNND1 supported by multiple gene-mapping methods; WDR6 and DALRD3 supported by TWAS-COLOC and SMR-HEIDI. Cell-type enrichment implicated excitatory and striatal neurons.",
+      "limitation": "Gene and cell-type enrichment is not direct perturbational evidence. 32233 cases based on self-report; ascertainment varied; no independent ancestry transfer established by this study."
+    },
+    {
+      "id": "ocd_metabolome",
+      "url": "https://link.springer.com/article/10.1186/s12888-026-07937-x",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Abstract Method/Results; Data availability",
+      "finding": "Female adolescents, 20 OCD, 22 trichotillomania, 20 healthy controls. Plasma LC-QTOF, exploratory unadjusted feature screen.",
+      "limitation": "No formal multiple testing correction, diet uncontrolled, SSRI exposure, small cross-sectional sample; data on request."
+    },
+    {
+      "id": "ocd_response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42756188/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods",
+      "finding": "32 initially drug-naive or medication-free OCD participants; baseline serum EV-enriched bacterial microbiome and 12-week SSRI response using Y-BOCS.",
+      "limitation": "Naturalistic, not randomized; does not establish treatment-specific interaction or causal microbiome effects."
+    },
+    {
+      "id": "ocd_ed_brain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42295976/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract; PMC13673927 summary",
+      "finding": "86 control, 57 eating disorder, 27 OCD donors, DLPFC and caudate. ED signals replicate in an independent cohort; OCD single-cohort DEGs absent, meta-analysis of three datasets yields 57 caudate genes; correlated regional molecular effects.",
+      "limitation": "Postmortem and bulk tissue, not same-patient clinical outcomes; cohort overlap and nutritional/medication confounding need source review. Shared molecular signature is existing evidence."
+    },
+    {
+      "id": "ocd_thalamus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41655854/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "Pilot thalamic four-nucleus postmortem study, 11 OCD and 10 unaffected subjects in abstract; targeted qPCR reported GAD1/SLC32A1 lower and KCNN3 higher.",
+      "limitation": "Small pilot, nuclei are brain regions not individual cells. GEO summary disagrees with paper group counts and includes additional sample records; require donor/QC reconciliation."
+    },
+    {
+      "id": "ocd_mri",
+      "url": "https://www.nature.com/articles/s41467-026-74153-2",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Results, transcriptomic enrichment; Discussion",
+      "finding": "Structural MRI phenotypes linked to spatial expression patterns, intraoperative DLPFC RNA and earlier postmortem data; risk-gene enrichment in unmedicated group nominal, not FDR significant.",
+      "limitation": "Region-level association not matched individual-level multiomics or causal mediation; reused brain datasets."
+    },
+    {
+      "id": "ocd_geo",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272200",
+      "year": 2026,
+      "level": "repository_metadata",
+      "locator": "Series overview; official matrix metadata",
+      "finding": "Thalamic postmortem bulk RNA-seq of four nuclei; source summary and actual sample inventory require reconciliation.",
+      "limitation": "Not single-nucleus RNA-seq, no treatment trajectory or independent clinical validation."
+    },
+    {
+      "id": "ed_gwas",
+      "url": "https://www.nature.com/articles/s44220-026-00698-2",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Abstract; Role of BMI genetics; Methods BMI factor",
+      "finding": "Binge-eating behavior 39279 cases and 1227436 controls; AN 24223 cases and 1243971 controls, European ancestry; BMI-shared/non-BMI factors and bidirectional MR already investigated.",
+      "limitation": "Behavioral binge eating not equivalent to BED diagnosis. Genomic decomposition does not automatically remove individual-level nutritional confounding."
+    },
+    {
+      "id": "ed_csf_mr",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11989412/",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Abstract; Results 2.1",
+      "finding": "338 CSF metabolite screens; six IVW nominal signals, smallest reported P=.0029.",
+      "limitation": "Simple family-wide Bonferroni .05/338=.0001479; none of six reported nominal results meets this threshold. Not a full reanalysis; instrument overlap, correlation of tests and prespecified multiplicity strategy unresolved."
+    },
+    {
+      "id": "ed_multi_mr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39299582/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Methods",
+      "finding": "Joint MR and mediation of gut microbiota, metabolites, immune cells, lipids and inflammatory proteins in AN using FinnGen and molecular GWAS.",
+      "limitation": "Broad discovery screen already exists; no assumption of valid instruments or mediation; not all F50."
+    },
+    {
+      "id": "ed_peptide",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43037360/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "MR of 12 gut-brain peptides; PYY reported OR 1.07, P=.035; reverse MR leptin and chromogranin A.",
+      "limitation": "Nominal association, not confirmatory evidence after simple .05/12 threshold; cannot infer therapeutic effect or recommend altered eating."
+    },
+    {
+      "id": "ed_proteome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38104923/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Fasting plasma mass spectrometry, 78 females with AN (57 restrictive, 21 binge/purge), 70 controls; >500 proteins; immune and lipid-related differences.",
+      "limitation": "Cross-sectional; nutritional state, medication, illness stage and cell composition may explain signals; possible autoimmunity hypothesis not proven."
+    },
+    {
+      "id": "ed_olink",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38989135/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "92 inflammation proteins, 64 AN/atypical AN and 44 controls; overlapping BMI associations and limited subtype discrimination.",
+      "limitation": "Nutritional state and clinical subgroup overlap; no longitudinal recovery or relapse claim."
+    },
+    {
+      "id": "ed_refeeding",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39892164/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Methods/Findings",
+      "finding": "132 NMR metabolites, amino acids and lipoprotein fractions; 72 acute AN, 46 after short-term weight restoration, 74 controls; partial metabolic normalization.",
+      "limitation": "Attrition, limited follow-up; nutritional treatment changes physiology; not a protein or relapse validation."
+    },
+    {
+      "id": "ed_immune_preprint",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369144v1.full",
+      "year": 2026,
+      "level": "preprint_abstract",
+      "locator": "Abstract Methods",
+      "finding": "39 serum immune markers; 108 acutely underweight AN, 82 reassessed after three months, 84 long-term recovered, 108 controls.",
+      "limitation": "Unreviewed preprint; sample overlap across time and no treatment causality or final peer-reviewed result established."
+    },
+    {
+      "id": "iim_gwas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Objective/Methods",
+      "finding": "3206 IIM cases and 11697 controls, TOPMed imputation of two prior GWAS, subtype analyses.",
+      "limitation": "Prior cohorts reused; no independent replication merely by comparing publication dates. IIM is not all M60, dermatomyositis often M33."
+    },
+    {
+      "id": "iim_cross_trait",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42499187/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Results",
+      "finding": "Cross-trait IIM/B-cell lymphoma analysis reported six previously unreported DM/PM loci and candidate regulatory variants.",
+      "limitation": "Cross-trait discovery not independent disease-specific replication; verify overlap, HLA LD and actual clinical subtype."
+    },
+    {
+      "id": "iim_mr",
+      "url": "https://doi.org/10.1093/rheumatology/keag121.336",
+      "year": 2026,
+      "level": "conference_abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "QTL-based MR and colocalization of 1064 proteins and 8415 genes; TLR1, NFKB1, DCAKD and PTPN22 prioritized in IIM or PM; no significant DM/juvenile DM/anti-Jo-1 signals.",
+      "limitation": "Conference abstract only; full instrument strength, overlap and subtype specificity unresolved."
+    },
+    {
+      "id": "iim_multiomics",
+      "url": "https://doi.org/10.1016/j.ard.2025.08.011",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods",
+      "finding": "Muscle transcriptome, proteome and metabolome, 203 IIM including validation cohort 44, 18 controls, MOFA integration.",
+      "limitation": "Verify exact subtype/outcome, individual paired layer coverage and validation independence; all muscle inflammation not interchangeable."
+    },
+    {
+      "id": "iim_sc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42007840/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Anti-Mi2/MDA5/NXP2 DM and anti-HMGCR IMNM, 3-5 per subtype and 5 controls, muscle/PBMC scRNA; IFN-I stronger in DM and differing regenerative and macrophage/fibroblast programs.",
+      "limitation": "Small groups; inferred cell interactions and trajectories not proof of causal or treatment-specific response; do not merge DM and IMNM."
+    },
+    {
+      "id": "dm_ifnb_prior",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21177291/",
+      "year": 2011,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results; online 2010-12-21",
+      "finding": "IFN-beta protein and IFN-responsive transcription associated in DM blood, compared with other myopathies and controls.",
+      "limitation": "Association is historical scientific precedent, not proof of sponsor internal decision."
+    },
+    {
+      "id": "dm_daz",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39798982/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Methods/Findings",
+      "finding": "Pfizer Phase 2 NCT03181893, 75 randomized and treated. Skin-predominant primary week-12 CDASI-A; pooled 600 mg placebo-adjusted difference -16.3 (90% CI -20.4 to -12.1). Muscle-predominant primary safety.",
+      "limitation": "Do not generalize skin efficacy to strength or all IIM. Phase 2 and safety context; one death reported during follow-up, no causal attribution inferred."
+    },
+    {
+      "id": "dm_extension",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42542380/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Combined core and open-label extension data suggest sustained skin and total activity improvement through 92 weeks.",
+      "limitation": "Selected extension entrants, no independent randomized replication; overlapping core patients."
+    },
+    {
+      "id": "om_mouse_met",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6972943/",
+      "year": 2020,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "Murine S. aureus femoral osteomyelitis model, 279 metabolites, sphingolipid and TCA-related differences.",
+      "limitation": "Mouse plasma, not human diagnosis or outcome; pathogen and induced model specific."
+    },
+    {
+      "id": "om_mouse_lipid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39389064/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "Imaging MS mapped nearly 250 lipids in infected murine femur; spatial lipid and inflammatory changes.",
+      "limitation": "Same model not direct human tissue or longitudinal outcome validation."
+    },
+    {
+      "id": "om_child_prot",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39380190/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Four culture-positive pediatric osteomyelitis debridement and four osteotomy controls; bone/periosteal TMT proteomics, 4737 proteins; candidate inflammatory and osteogenic proteins.",
+      "limitation": "Very small surgical groups; healing/callus, tissue, age and operation context; cannot infer diagnostic performance or microbial specificity."
+    },
+    {
+      "id": "om_crmo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38775453/",
+      "year": 2025,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "11 CRMO patients (5 active,6 inactive), 4 non-inflammatory controls; serum LC-MS with inflammation and cytoskeleton-related signals.",
+      "limitation": "Sterile autoinflammatory disease; not bacterial infection or proof of treatment effect."
+    },
+    {
+      "id": "om_dfo_prot",
+      "url": "https://diabetesjournals.org/diabetes/article/71/Supplement_1/123-OR/145256/123-OR-Shotgun-LC-MS-Proteomics-Uncovers-Potential",
+      "year": 2022,
+      "level": "conference_abstract",
+      "locator": "Abstract",
+      "finding": "Histopathology-defined DFO 18 versus non-DFO 12 FFPE samples; 2135 proteins, 668 retained, nominal differential protein screen.",
+      "limitation": "Conference only; clinical selection, missingness and multiplicity; no independent diagnostic accuracy."
+    },
+    {
+      "id": "om_dfo_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38566503/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "19 studies, 2854 total subjects; pooled ESR AUC .83, CRP .77, PCT .71; reference tests vary.",
+      "limitation": "Comparators already established; pooled diagnostic AUC is not outcome prediction or independent validation of new marker."
+    },
+    {
+      "id": "om_dfo_negative",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128382/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Results",
+      "finding": "35 DFO vs 33 non-DFO; PTH AUC .65, no significant added discrimination over WBC; adjustment links PTH to CRP not DFO.",
+      "limitation": "Single-center pilot; illustrates severity confounding, not definitive absence of molecular biomarkers."
+    },
+    {
+      "id": "om_mito",
+      "url": "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2026.1923149/full",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Methods, Data collection; Abstract",
+      "finding": "Five mitochondria-associated genes evaluated using pediatric S. aureus blood GEO datasets and mouse/human bone expression checks; external AUC .879 reported.",
+      "limitation": "Verify bone-site labels and participant overlap. Bone protein checks are not independent diagnostic model validation; healthy comparator cannot establish infection-site specificity."
+    },
+    {
+      "id": "om_geo_6269",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE6269",
+      "year": 2007,
+      "level": "repository_metadata",
+      "locator": "Series Summary and Overall design",
+      "finding": "143 records of pediatric acute infections across organisms and healthy controls, multiple platforms.",
+      "limitation": "Series is not an osteomyelitis-specific cohort; require explicit sample-site adjudication and same-pathogen non-bone infection comparison."
+    },
+    {
+      "id": "om_aho_scope",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634616/",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Methods, Data preprocessing",
+      "finding": "GSE30119 bone/joint-only subset 12 and healthy controls 22 selected; MPO, PRTN3 and CTNND1 biomarkers investigated.",
+      "limitation": "Bone/joint infection label may include arthritis; healthy comparator and reused GEO do not prove bone-site specificity."
+    }
+  ],
+  "decisions": [
+    {
+      "code": "F42",
+      "research_type": "metabolomics",
+      "decision": "reformulate",
+      "overlap": "Existing LC-QTOF OCD/TTM study with small female-only groups, uncorrected tests and diet/SSRI confounding; prospective microbiome response study also exists.",
+      "residual_question": "Validate a locked targeted metabolic panel across rigorously diagnosed OCD, non-OCD psychiatric controls and healthy controls, with standardized diet/fasting and symptom trajectory. No causal SSRI-response claim without comparator.",
+      "evidence_ids": [
+        "ocd_metabolome",
+        "ocd_response",
+        "ocd_gwas"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Metabolite and pathway differences in Obsessive-compulsive disorder",
+      "candidate_identity_sha256": "144e4b15bdf7208f08dceda7a7ddd054d7c484a66afdff1076b881b4f939d2c4",
+      "evidence_context_sha256": "215a4608e52369a9e1d96f7b9575f58a41ed89276517a18a39ba84920014d0ea"
+    },
+    {
+      "code": "F42",
+      "research_type": "multiomics",
+      "decision": "reformulate",
+      "overlap": "Large GWAS includes TWAS/PWAS and cell-type enrichment; imaging-expression integration and ED/OCD brain comparison published.",
+      "residual_question": "Separate shared genetic liability from disease-specific expression in region-matched brain and prospectively matched peripheral measures; individual-level matched layers only where actually available; test whether result persists after medication/nutritional/cell composition adjustment.",
+      "evidence_ids": [
+        "ocd_gwas",
+        "ocd_ed_brain",
+        "ocd_mri",
+        "ed_gwas"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cross-layer molecular associations in Obsessive-compulsive disorder",
+      "candidate_identity_sha256": "560461530cae913529f74ba2858038d561b742ddff83006f02867993cd5eb6b4",
+      "evidence_context_sha256": "215a4608e52369a9e1d96f7b9575f58a41ed89276517a18a39ba84920014d0ea"
+    },
+    {
+      "code": "F42",
+      "research_type": "single_cell",
+      "decision": "hold_for_direct_single_cell_scope_and_donor_design",
+      "overlap": "Bulk postmortem expression, qPCR and reference-cell enrichment do not constitute direct patient single-cell analysis. Prior direct donor-level studies not fully ruled out.",
+      "residual_question": "Verify actual direct brain snRNA-seq overlap, cell state and tissue availability; only then prespecify donor-level excitatory/striatal state question; do not use GSE272200 bulk as single cell.",
+      "evidence_ids": [
+        "ocd_gwas",
+        "ocd_ed_brain",
+        "ocd_thalamus",
+        "ocd_geo"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cell-type-specific disease state in Obsessive-compulsive disorder",
+      "candidate_identity_sha256": "0d61dd0f8581ec807d3bc89c1478fc41dd1cad6a5ea4aa1f4b451a49ec2a1afb",
+      "evidence_context_sha256": "215a4608e52369a9e1d96f7b9575f58a41ed89276517a18a39ba84920014d0ea"
+    },
+    {
+      "code": "F50",
+      "research_type": "mr",
+      "decision": "hold_for_specific_exposure_and_multiplicity",
+      "overlap": "BMI-factor analysis, peptide, CSF metabolite and broad multiomics MR already exist; published nominal findings require multiplicity and independent instruments.",
+      "residual_question": "Specify one biologically justified exposure and distinct AN or binge-eating phenotype; verify sample overlap, ancestry, instrument strength, direction and colocalization where relevant. Do not infer clinical effects from nominal signals.",
+      "evidence_ids": [
+        "ed_gwas",
+        "ed_csf_mr",
+        "ed_multi_mr",
+        "ed_peptide"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetically proxied exposure and disease outcome in Eating disorders",
+      "candidate_identity_sha256": "7d58bc8fc1ff2fd4d8f2d062a344ff5397219869a70a9f7f14f0069244e517c1",
+      "evidence_context_sha256": "9db9d35914c0b697448444b035e72d499b228874f1e3cb4e38e3d87b16d39e93"
+    },
+    {
+      "code": "F50",
+      "research_type": "proteomics",
+      "decision": "reformulate",
+      "overlap": "Plasma protein profiling of restricting/binge-purge AN and atypical AN already exists, as do longitudinal nutritional-state immune markers in a recent preprint.",
+      "residual_question": "Independent longitudinal validation of a locked protein panel for persistent illness versus recovery beyond nutritional status and clinical measures; separate diagnostic categories and assay compartments; respect confounding by refeeding.",
+      "evidence_ids": [
+        "ed_proteome",
+        "ed_olink",
+        "ed_refeeding",
+        "ed_immune_preprint"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Eating disorders",
+      "candidate_identity_sha256": "797b65fcbd16fcb65d98378b1b263a0deb4886f689dda7c5d78792aaf67e0848",
+      "evidence_context_sha256": "9db9d35914c0b697448444b035e72d499b228874f1e3cb4e38e3d87b16d39e93"
+    },
+    {
+      "code": "F50",
+      "research_type": "transcriptomics",
+      "decision": "reformulate",
+      "overlap": "2026 brain expression study already compares ED and OCD, with ED replication; bulk brain postmortem not blood or clinical relapse.",
+      "residual_question": "Prespecified disease-specific regional program versus shared OCD signature and postmortem covariates; independent tissue/cell reference validation. Peripheral signature and recovery outcome require separately designed cohorts.",
+      "evidence_ids": [
+        "ocd_ed_brain",
+        "ocd_mri",
+        "ed_gwas",
+        "ed_refeeding"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Disease-relevant expression signature in Eating disorders",
+      "candidate_identity_sha256": "09f72eaf678731082434f6356e6ab43646b38a3729c6d4bb868078ca53cb2132",
+      "evidence_context_sha256": "9db9d35914c0b697448444b035e72d499b228874f1e3cb4e38e3d87b16d39e93"
+    },
+    {
+      "code": "M60",
+      "research_type": "gwas",
+      "decision": "reformulate",
+      "overlap": "2025 IIM GWAS meta-analysis and 2026 IIM/lymphoma cross-trait discovery already exist. DM and IMNM not equivalent to all myositis (M60).",
+      "residual_question": "Reconcile exact IIM ICD/autoantibody phenotype before comparing variants; replicate subtype-specific signals in non-overlapping ancestry-aware cohorts, HLA conditional modeling and independent functional evidence.",
+      "evidence_ids": [
+        "iim_gwas",
+        "iim_cross_trait",
+        "iim_sc"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetic association and replication in Myositis",
+      "candidate_identity_sha256": "4d0283516225f48e527cd98e8ea8096ee7899877c9ac1f6b1dd9f642ca5928a8",
+      "evidence_context_sha256": "80af413f8f7dbe0a7644467f156ed742b43494f8d1e72e6a163938982438fba0"
+    },
+    {
+      "code": "M60",
+      "research_type": "mr",
+      "decision": "hold_for_subtype_and_target_direction",
+      "overlap": "2026 conference already screens cis-QTL MR and colocalization; subtype results not uniform. Dazukibart provides distinct IFN-beta evidence in DM, not all M60.",
+      "residual_question": "Select phenotype-specific target and tissue-relevant strong cis instrument, independently verify colocalization/direction and contrast treatment endpoints. Avoid relabeling existing TLR1/NFKB1/DCAKD/PTPN22 work.",
+      "evidence_ids": [
+        "iim_mr",
+        "iim_gwas",
+        "iim_sc",
+        "dm_daz"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetically proxied exposure and disease outcome in Myositis",
+      "candidate_identity_sha256": "3dd8c23683998609911625c10cac185faa85aff5b52e98df238b03775e9c960c",
+      "evidence_context_sha256": "80af413f8f7dbe0a7644467f156ed742b43494f8d1e72e6a163938982438fba0"
+    },
+    {
+      "code": "M86",
+      "research_type": "metabolomics",
+      "decision": "hold_for_direct_human_overlap_and_endpoint",
+      "overlap": "Mouse plasma and spatial lipid studies are not human metabolomics. Human osteomyelitis diagnostic and mitochondrial/immune work exists; human metabolite overlap not exhaustively resolved.",
+      "residual_question": "Define culture/histology-supported infection subtype and specimen, search human LC-MS and existing studies; compare same-pathogen non-bone infection, noninfected bone injury and sterile osteitis. Test targeted metabolites against severity; do not assert absent human studies.",
+      "evidence_ids": [
+        "om_mouse_met",
+        "om_mouse_lipid",
+        "om_dfo_negative",
+        "om_mito",
+        "om_geo_6269"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Metabolite and pathway differences in Osteomyelitis",
+      "candidate_identity_sha256": "ae5a04d554eda6041638844f2d4eddf466d612235dc8d337c846cf23d1ad28f8",
+      "evidence_context_sha256": "7778016eb3c20c1b0148e8d1e652bc14c1d8cc329fe7e0f88cbb2469ae562a10"
+    },
+    {
+      "code": "M86",
+      "research_type": "proteomics",
+      "decision": "reformulate",
+      "overlap": "Pediatric culture-positive bone/periosteum TMT, DFO FFPE conference data and sterile CRMO serum LC-MS already published.",
+      "residual_question": "Validate a fixed infection-site-specific tissue/blood panel across clearly defined infectious cases and appropriate clinical comparators; pre-antibiotic sampling when available without delaying care; adjudicated endpoint, site and donor-level independence.",
+      "evidence_ids": [
+        "om_child_prot",
+        "om_crmo",
+        "om_dfo_prot",
+        "om_dfo_meta",
+        "om_dfo_negative",
+        "om_mito",
+        "om_aho_scope"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Osteomyelitis",
+      "candidate_identity_sha256": "4bcdfb38bcb9cead37aae153f337fbe7c89819167d79c45ee79bad64b7145c4d",
+      "evidence_context_sha256": "7778016eb3c20c1b0148e8d1e652bc14c1d8cc329fe7e0f88cbb2469ae562a10"
+    }
+  ],
+  "designs": [
+    {
+      "id": "ocd_ed_shared_specific",
+      "code": "F42",
+      "related_codes": [
+        "F50"
+      ],
+      "scope": "Region-matched human postmortem OCD and specified eating disorder diagnoses; no assumption that peripheral blood or genetic enrichment equals brain cell state.",
+      "question": "Can a fixed shared-vs-specific molecular score distinguish OCD and ED after harmonizing tissue, medication, nutritional and postmortem covariates?",
+      "primary_endpoint": "Independent cohort replication of prespecified regional expression contrasts, with direction and uncertainty; clinical prediction separate.",
+      "analysis": "Map shared and phenotype-specific effects without combining reused donors as independent; donor-level and region-specific analysis, cell composition sensitivity, multiple testing. No classifier without external patient-level validation.",
+      "falsifier": "No directional replication, or effects explained by cohort, nutrition, medication, postmortem or cell-composition differences.",
+      "dependency": "Review source donor overlaps and actual phenotype/sample access; GSE272200 is a small bulk thalamic cohort and not independent ED comparison.",
+      "evidence_ids": [
+        "ocd_ed_brain",
+        "ocd_gwas",
+        "ocd_mri",
+        "ocd_thalamus",
+        "ed_gwas"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "ed_recovery_proteins",
+      "code": "F50",
+      "scope": "Clinically diagnosed AN restricting/binge-purge strata; atypical AN separate; voluntary clinically supervised recovery cohort.",
+      "question": "Does a locked protein profile distinguish persistent symptoms or subsequent relapse from physiological nutritional recovery, beyond clinical measures?",
+      "primary_endpoint": "Prespecified clinician-adjudicated symptom remission or relapse at follow-up, separate from weight and nutritional measures.",
+      "analysis": "Matched longitudinal specimens and standard clinical care; no manipulation of weight or diet for research. Account for nutritional change, medications, illness duration and attrition; compare fixed model against clinical benchmark, validate at independent site.",
+      "falsifier": "No added calibrated prediction or signal explained by nutritional recovery and clinical baseline.",
+      "dependency": "Verify overlap with 2026 longitudinal immune preprint and subsequent peer-reviewed work; cohort endpoint and power before analysis.",
+      "evidence_ids": [
+        "ed_proteome",
+        "ed_olink",
+        "ed_refeeding",
+        "ed_immune_preprint"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "iim_ifn_regeneration",
+      "code": "M60",
+      "related_codes": [
+        "M33"
+      ],
+      "scope": "Antibody-defined dermatomyositis versus anti-HMGCR IMNM, with exact clinical ICD code checked; not generic M60.",
+      "question": "Does a prespecified IFN-response/regeneration state explain dissociation of skin activity and muscle functional recovery beyond antibody subtype and treatment?",
+      "primary_endpoint": "Longitudinal muscle strength or validated total improvement measure, with CDASI-A as distinct skin outcome.",
+      "analysis": "Donor-level longitudinal assay; compare standardized IFN markers, regenerative signature, baseline activity and therapy; independent cohort. Treatment-by-biomarker interaction requires randomized data, not cross-trial comparisons.",
+      "falsifier": "No independent incremental association or direction fails replication; skin improvement not generalizable to muscle.",
+      "dependency": "Assess published IIM multiomics and scRNA overlap; verify trial outcome scope, source data, clinically justified biopsies and separate M33/M60 coding.",
+      "evidence_ids": [
+        "iim_sc",
+        "iim_multiomics",
+        "dm_ifnb_prior",
+        "dm_daz",
+        "dm_extension"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "om_site_specific",
+      "code": "M86",
+      "scope": "Objectively confirmed bacterial osteomyelitis by clinical adjudication, culture/histology when obtained; same pathogen nonbone infection, noninfected surgical/inflammatory controls; sterile CRMO separate.",
+      "question": "Does a locked tissue/blood inflammation and metabolic remodeling score distinguish bone infection from generic pathogen response and bone remodeling?",
+      "primary_endpoint": "Site-specific infection adjudication in clinically comparable patients; recurrence separately prospectively tested.",
+      "analysis": "Donor-level fixed panel, site/pathogen/treatment severity and sampling timing, independent hospital; benchmark against CRP/ESR, clinical and imaging models. Analyze bone/joint labels separately. No delay to standard clinical care.",
+      "falsifier": "Marker tracks generic infection or bone injury rather than site, or has no incremental validation performance.",
+      "dependency": "Verify prior human metabolomics and DFO protein overlap, same-pathogen nonbone samples and outcome labels; if absent collect ethically approved prospective data.",
+      "evidence_ids": [
+        "om_child_prot",
+        "om_dfo_prot",
+        "om_dfo_meta",
+        "om_dfo_negative",
+        "om_mito",
+        "om_aho_scope",
+        "om_geo_6269"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "clinical_development_appraisal": {
+    "nct_id": "NCT03181893",
+    "scope": "Adult moderate-to-severe dermatomyositis; M33 context, not automatically M60",
+    "company": "Pfizer",
+    "asset": "dazukibart",
+    "target": "IFN-beta neutralization",
+    "pre_start_precedent": "2010 online/2011 print study (PMID 21177291) linked circulating IFN-beta and IFN-response transcription in DM; 2018 actual trial start. Historical external scientific rationale, not internal corporate causality.",
+    "published_result": "75 participants randomized and treated; skin primary week-12 CDASI-A placebo-adjusted difference -16.3 (90% CI -20.4 to -12.1) at 600 mg pooled skin analysis. Muscle-predominant primary safety. 2026 extension is overlapping cohort, not new independent RCT.",
+    "residual_gap": "Subtype-specific predictors of muscle recovery distinct from skin improvement and general IFN response; investigate existing molecular and clinical overlap first.",
+    "evidence_ids": [
+      "dm_ifnb_prior",
+      "dm_daz",
+      "dm_extension",
+      "iim_sc",
+      "iim_multiomics"
+    ],
+    "validated_novelty": false,
+    "research_ready": false,
+    "registry_readback": "evidence/question_level_review_batch09/dazukibart_registry_readback.json"
+  },
+  "source_run": 49110662377,
+  "digest_actions_run": 49115214479,
+  "dataset_audit": {
+    "accession": "GSE272200",
+    "metadata": "evidence/question_level_review_batch09/gse272200_metadata_receipt.json",
+    "descriptive_result": "evidence/question_level_review_batch09/gse272200_descriptive.json",
+    "independent_validation_verified": false
+  },
+  "statistical_source_checks": [
+    {
+      "source_id": "ed_csf_mr",
+      "reported_tests": 338,
+      "nominal_min_p": 0.0029,
+      "simple_bonferroni_threshold": 0.00014792899408284024,
+      "passes": false,
+      "caution": "Sensitivity check using reported abstract/Results p values, not raw summary-data reanalysis or assessment of author-defined family."
+    },
+    {
+      "source_id": "ed_peptide",
+      "reported_tests": 12,
+      "nominal_p": 0.035,
+      "simple_bonferroni_threshold": 0.004166666666666667,
+      "passes": false,
+      "caution": "Illustrative conservative multiplicity check; not reanalysis or clinical causal proof."
+    }
+  ]
+}

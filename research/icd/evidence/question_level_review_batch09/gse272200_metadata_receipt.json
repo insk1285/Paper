@@ -1,0 +1,46 @@
+{
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE272nnn/GSE272200/matrix/GSE272200_series_matrix.txt.gz",
+  "status": "download_verified",
+  "bytes": 6191,
+  "sha256": "ceaf53f8b504c5da5cade351c7aa3debcdb2bb54aa49fe26c606652f250064cf",
+  "sample_records": 85,
+  "unique_sample_records": 85,
+  "matrix_table_rows_including_header": 1,
+  "characteristic_counts": [
+    {
+      "tissue: Thalamus": 85
+    },
+    {
+      "nucleus: MDMC": 22,
+      "nucleus: MDPC": 21,
+      "nucleus: VA": 20,
+      "nucleus: VLP": 22
+    },
+    {
+      "hemisphere: right": 85
+    },
+    {
+      "diagnosis group: CON": 41,
+      "diagnosis group: OCD": 44
+    }
+  ],
+  "donor_join_verified": false,
+  "independent_validation_verified": false,
+  "donor_count_by_group": {
+    "CON": 11,
+    "OCD": 11
+  },
+  "overlapping_donor_group_count": 0,
+  "reported_pair_labels": 11,
+  "pair_group_cardinality_counts": {
+    "(1, 1)": 10,
+    "(1, 2)": 1
+  },
+  "donors_with_multiple_pair_labels": 1,
+  "distinct_donor_region_keys": 85,
+  "extra_records_same_donor_region": 0,
+  "donor_metadata_join_verified": true,
+  "matched_pair_structure_verified": false,
+  "final_published_analysis_cohort_verified": false,
+  "source_count_conflict": "GEO overview says 10 OCD/11 controls, PubMed abstract says 11 OCD/10 controls. Matrix metadata contains 85 records with donor and pair label discrepancies. Exclusion/technical replicate handling and published qPCR/RNA cohort not reconciled."
+}
