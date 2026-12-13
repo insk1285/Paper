@@ -1,0 +1,1789 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Breadth-first scoped appraisal based on retrieved source abstracts or displayed results and direct registry records. No full-text-plus-supplement, causal sponsor-decision, parent completion, or validated novelty claim. Infectious-disease work is clinical evidence and observational patient research only.",
+  "sources": [
+    {
+      "id": "asp_secure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26684607/",
+      "year": 2016,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "SECURE: 527 randomized, 516 treated. Day42 mortality 19% isavuconazole vs 20% voriconazole; adjusted difference -1.0 pp (95% CI -7.8 to 5.7), meeting noninferiority margin 10 pp.",
+      "limitation": "Suspected invasive mould disease, not only proven A. fumigatus or resistant infections."
+    },
+    {
+      "id": "asp_resistance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30307492/",
+      "year": 2019,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "196 invasive aspergillosis cases, 37 resistant; day42 mortality 49% vs 28% in resistant vs susceptible isolates.",
+      "limitation": "Culture-positive retrospective selection and treatment delay; not randomized causal estimate."
+    },
+    {
+      "id": "asp_cyp",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31236587/",
+      "year": 2019,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "129 culture-positive hematology patients, 26 voriconazole resistant, most with cyp51A mutations; mortality varied by ICU status.",
+      "limitation": "Potential cohort overlap with earlier multicenter study; ICU severity and selection matter."
+    },
+    {
+      "id": "asp_olorofim",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40541222/",
+      "year": 2025,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Olorofim phase2b mixed invasive fungal disease: 203 main-phase treated, 202 evaluable; clinical response 59.9% at day42.",
+      "limitation": "Single arm, multiple pathogen species and salvage population. Clinical and global response are distinct; not proof of superiority for IA."
+    },
+    {
+      "id": "asp_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42931193/",
+      "year": 2026,
+      "role": "systematic_review",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Reviewed 21 reports; phase2b trial strict global response 28.7% at day42; uncontrolled evidence.",
+      "limitation": "Review overlaps phase2b and secondary reports; do not count independent trial."
+    },
+    {
+      "id": "crypto_ambition",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35320642/",
+      "year": 2022,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "ISRCTN72509687, 844 randomized, 814 ITT; 10-week mortality 24.8% vs 28.7%, upper one-sided CI 1.2 pp within noninferiority margin; fewer severe adverse events.",
+      "limitation": "HIV-associated meningitis, not all cryptococcosis. Noninferiority not equivalence or superiority."
+    },
+    {
+      "id": "crypto_steroid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26863355/",
+      "year": 2016,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "ISRCTN59144167: adjunctive dexamethasone did not reduce mortality, increased disability/adverse events and slower CSF fungal clearance.",
+      "limitation": "Do not generalize to all immune intervention or non-HIV meningitis."
+    },
+    {
+      "id": "crypto_csf2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25853653/",
+      "year": 2015,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "CSF cytokine patterns associated with early survival, clearance and subsequent immune reconstitution inflammatory syndrome.",
+      "limitation": "Associations not proof of treatment benefit; different immune states may overlap."
+    },
+    {
+      "id": "crypto_csf2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39928682/",
+      "year": 2025,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "401 HIV-associated CM participants; CSF leukocyte and Th1/Th17-associated responses linked to 18-week survival.",
+      "limitation": "Analysis subsets differ; association and patient overlap need full source verification."
+    },
+    {
+      "id": "crypto_cytotoxic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39207255/",
+      "year": 2025,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "337 first-episode patients; proinflammatory and cytotoxic mediators associated with reduced early mortality.",
+      "limitation": "Multiple associations; shared study centers and possible cohort overlap; not causal."
+    },
+    {
+      "id": "crypto_protocol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26081985/",
+      "year": 2015,
+      "role": "protocol",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Earlier AMBITION phase2/3 protocol, ISRCTN10248064, evaluated intermittent liposomal amphotericin induction and fungal clearance.",
+      "limitation": "Earlier protocol not identical to final phase3 regimen; different registry identifier."
+    },
+    {
+      "id": "candida_restore",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36442484/",
+      "year": 2023,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Global ReSTORE randomized weekly rezafungin versus daily caspofungin, with day14 global cure and day30 mortality noninferiority endpoints.",
+      "limitation": "20 pp margins; cannot infer superiority or resistant-species efficacy."
+    },
+    {
+      "id": "candida_china",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41018703/",
+      "year": 2025,
+      "role": "nested_extension",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Global plus China extension 246 randomized, mortality 25.2% vs 24.8%, day14 global cure 56.5% vs 57.3%; both noninferiority endpoints met.",
+      "limitation": "Includes core population, not independent full trial; combination enrollment exceeds original NCT record."
+    },
+    {
+      "id": "candida_fks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24879785/",
+      "year": 2014,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "72 C. glabrata candidemia cases; FKS-mutant subgroup had more echinocandin failures than non-mutants.",
+      "limitation": "Small retrospective cohort with prior exposure and clinical confounding; no rezafungin-specific treatment interaction."
+    },
+    {
+      "id": "den_vaccine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38245116/",
+      "year": 2024,
+      "role": "primary_followup",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "TAK-003 4.5-year efficacy 61.2% for virologically confirmed disease, 84.1% for hospitalized disease; in baseline seronegatives efficacy shown for DENV1/2, not DENV3, DENV4 insufficient events.",
+      "limitation": "Exploratory serotype subgroup; not universal vaccine efficacy; prevention not treatment."
+    },
+    {
+      "id": "den_challenge",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41297006/",
+      "year": 2025,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Small DENV3 controlled human infection study, high-dose mosnodenvir group had lower viral RNA burden versus placebo.",
+      "limitation": "Prophylactic controlled infection model not severe naturally acquired disease or treatment outcome."
+    },
+    {
+      "id": "den_ns1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27416066/",
+      "year": 2016,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Study linked soluble NS1 to endothelial glycocalyx damage and permeability in cell/model systems.",
+      "limitation": "Model-specific results; not proof of NS1 as dominant mediator in patients."
+    },
+    {
+      "id": "den_tnf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41218088/",
+      "year": 2025,
+      "role": "primary_counterevidence",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Recombinant and infection-derived NS1 protein did not activate TLR4 in tested systems; TNF had stronger effects on endothelial monolayer integrity.",
+      "limitation": "Different protein/model contexts and readouts; not proof NS1 is irrelevant in vivo."
+    },
+    {
+      "id": "den_host",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100500/",
+      "year": 2026,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Recent study distinguishes NS1-related glycocalyx and intercellular junction disruption, reports beta-catenin involvement.",
+      "limitation": "Mechanistic models, not clinical validation."
+    },
+    {
+      "id": "den_cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38536887/",
+      "year": 2024,
+      "role": "prospective_observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Vietnam cohort 135 dengue shock, 37 septic shock and 25 controls; serial inflammatory/endothelial markers correlated with severity and leak.",
+      "limitation": "Shock-stage cohort; association not incident leakage prediction or causality."
+    },
+    {
+      "id": "den_biomarkers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39756695/",
+      "year": 2025,
+      "role": "case_control",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "228 patient samples with 114 leakage; VCAM1 and IL33R among associated biomarkers; prior infection adjustment changed associations.",
+      "limitation": "Selected samples and observational; generic biomarker prediction already studied."
+    },
+    {
+      "id": "den_viral",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37130105/",
+      "year": 2023,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Serial viral kinetics, prior infection and ultrasound leakage evaluated in Indonesia; day4 viral load differed by leakage.",
+      "limitation": "Earlier direct longitudinal work overlaps; timing, serotype and prior infection matter."
+    },
+    {
+      "id": "ath_cantos",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28845751/",
+      "year": 2017,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "CANTOS 10061 prior-MI high hsCRP participants. 150 mg arm HR 0.85 (CI .74-.98) met multiplicity-adjusted threshold; higher fatal infection; all-cause mortality null.",
+      "limitation": "Selected coronary disease cohort, not all I70; distinguish IL1beta intervention from generic inflammation."
+    },
+    {
+      "id": "ath_clear",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39555823/",
+      "year": 2024,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "CLEAR 7062 post-MI participants, colchicine lowered CRP but primary composite HR .99 (CI .85-1.16), P=.93.",
+      "limitation": "Different intervention/population; null does not refute all inflammation mechanisms."
+    },
+    {
+      "id": "ath_tet2_mouse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28104796/",
+      "year": 2017,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Tet2-deficient hematopoietic clone expansion increased plaque burden and IL1beta signaling in mice.",
+      "limitation": "Publication after CANTOS initiation; model causality not human interaction."
+    },
+    {
+      "id": "ath_tet2_cantos",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35385050/",
+      "year": 2022,
+      "role": "nested_exploratory",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "CANTOS CHIP subgroup; TET2-associated HR .38 (CI .15-.96) for canakinumab, interaction P=.14.",
+      "limitation": "Not statistically established predictive interaction; same core trial."
+    },
+    {
+      "id": "ath_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41568554/",
+      "year": 2026,
+      "role": "systematic_review",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Five recent-MI colchicine RCTs: pooled MACE RR .83 (CI .66-1.04), inconclusive.",
+      "limitation": "Includes CLEAR; no independent event evidence beyond included trials."
+    },
+    {
+      "id": "ath_tectonic",
+      "url": "https://clinicaltrials.gov/study/NCT06691217",
+      "year": 2026,
+      "role": "registry_protocol",
+      "review_level": "direct_registry_readback",
+      "finding": "TECTONIC stratifies coronary disease patients by TET2 mutation context and tests IL1beta inhibition on CT-based vascular inflammation.",
+      "limitation": "Estimated n120, recruiting; imaging endpoint not proven MACE benefit."
+    },
+    {
+      "id": "stroke_primate",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22388811/",
+      "year": 2012,
+      "role": "pre_start_precedent",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "PSD95 inhibitor protected tissue and neurological function in nonhuman primate ischemia models.",
+      "limitation": "Model result, not human efficacy."
+    },
+    {
+      "id": "stroke_na1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32087818/",
+      "year": 2020,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "1105 randomized; 90-day mRS0-2 61.4% vs 59.2%, adjusted RR1.04 (CI .96-1.14), P=.35; alteplase effect modification observed.",
+      "limitation": "Overall null; subgroup not confirmatory."
+    },
+    {
+      "id": "stroke_next",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39955119/",
+      "year": 2025,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "850 randomized without preceding plasminogen activator; mRS0-2 45% vs 46%, OR .97 (CI .72-1.30), P=.82.",
+      "limitation": "Failure to confirm simple no-thrombolysis rescue hypothesis; time and tissue eligibility differ."
+    },
+    {
+      "id": "stroke_growth",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41583582/",
+      "year": 2026,
+      "role": "nested_analysis",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "NA1 imaging subset, 179 no-alteplase cases; infarct growth lower in active group.",
+      "limitation": "Same NA1 cohort, selected imaging subset; surrogate and functional outcomes distinct."
+    },
+    {
+      "id": "stroke_other",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41571082/",
+      "year": 2026,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "New PSD95 inhibitor explored in experimental stroke models.",
+      "limitation": "Preclinical only; no demonstrated human clinical benefit."
+    },
+    {
+      "id": "mds_lusp_mech",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33687432/",
+      "year": 2021,
+      "role": "review",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Luspatercept ligand-trap modulation of TGFbeta-related signaling promotes late erythroid maturation.",
+      "limitation": "Postdates COMMANDS start; review not private development rationale."
+    },
+    {
+      "id": "mds_commands",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39038479/",
+      "year": 2024,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "363 ESA-naive transfusion-dependent LR-MDS; composite 12-week transfusion independence and Hb rise 60% vs 35%, adjusted difference 25.4 pp.",
+      "limitation": "Open-label; eligibility distinct from IMerge; no direct comparison to imetelstat."
+    },
+    {
+      "id": "mds_imerge",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38048786/",
+      "year": 2024,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "ESA-relapsed/refractory/ineligible LR-MDS; 8-week transfusion independence 40% vs 15%; severe cytopenias more frequent.",
+      "limitation": "Different population and endpoint; clinical improvement not proof of cure."
+    },
+    {
+      "id": "mds_clone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41526614/",
+      "year": 2026,
+      "role": "nested_exploratory",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "IMerge exploratory analysis links sustained reductions of multiple mutation VAFs with duration of transfusion independence; SF3B1/TET2 among studied genes.",
+      "limitation": "Same trial, postbaseline maximum VAF and responder selection; temporal and causal interpretation limited."
+    },
+    {
+      "id": "mds_ros",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36195681/",
+      "year": 2022,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Luspatercept promoted erythroid maturation and reduced ROS in models without notable change in mutation burden.",
+      "limitation": "Model evidence not equivalent to comparative patient-level disease modification."
+    },
+    {
+      "id": "mds_update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42400116/",
+      "year": 2026,
+      "role": "review",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Risk-stratified MDS management and distinct lower/higher-risk treatment goals; post-HMA failure unresolved.",
+      "limitation": "Review, not complete evidence of all current trials."
+    },
+    {
+      "id": "scd_enhancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24115442/",
+      "year": 2013,
+      "role": "pre_start_precedent",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Human regulatory variants and functional enhancer evidence establish erythroid-restricted BCL11A control of HbF.",
+      "limitation": "Genetic and cell-model precedent not clinical efficacy."
+    },
+    {
+      "id": "scd_exacel",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+      "year": 2024,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Exa-cel single-arm phase3: 44 treated, 30 evaluable, 29 without severe vaso-occlusive events for >=12 consecutive months.",
+      "limitation": "No randomized comparator, selected age/severity and conditioning; 30 not all treated."
+    },
+    {
+      "id": "scd_children",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2603387",
+      "year": 2026,
+      "role": "ongoing_trial_publication",
+      "review_level": "displayed_abstract_methods",
+      "finding": "Ongoing single-arm phase3 studies extend exa-cel to ages 5-11 with SCD and beta-thalassemia; disease-specific primary endpoints.",
+      "limitation": "Numeric results not reviewed in retrieved excerpt; no assumption of benefit magnitude or organ recovery."
+    },
+    {
+      "id": "scd_rosette",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41191525/",
+      "year": 2026,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "BCL11A enhancer-dependent chromatin insulation mechanism studied.",
+      "limitation": "Existing molecular mechanism, not independent clinical organ outcome."
+    },
+    {
+      "id": "aml_2hg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23393090/",
+      "year": 2013,
+      "role": "pre_start_precedent",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Mutant IDH1 and R-2HG impair hematopoietic differentiation; experimental transformation reversible.",
+      "limitation": "Model evidence, not clinical proof."
+    },
+    {
+      "id": "aml_agile",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35443108/",
+      "year": 2022,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "146 ITT newly diagnosed IDH1-mutant AML ineligible for intensive therapy; EFS HR .33 (CI .16-.69), P=.002, with ivosidenib plus azacitidine.",
+      "limitation": "Exact combination/population, not other AML genotypes or direct triplet comparison."
+    },
+    {
+      "id": "aml_long",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40706052/",
+      "year": 2025,
+      "role": "posthoc_followup",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "AGILE long-term report n148, median OS29.3 vs7.9 months; MRD 10/33 converted negative; 0.1% threshold survival difference nonsignificant, 1% exploratory.",
+      "limitation": "Same trial, denominator differs from primary/registry; threshold exploration not validation."
+    },
+    {
+      "id": "aml_resistance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32380538/",
+      "year": 2020,
+      "role": "nested_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "174 R/R AML phase1 patients, RTK pathway mutations and 2HG-restoring mutations associated with resistance.",
+      "limitation": "Monotherapy and R/R context, not AGILE treatment-specific predictive marker."
+    },
+    {
+      "id": "aml_clone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41191518/",
+      "year": 2026,
+      "role": "primary_mechanism",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Eight combination-treated patients, serial single-cell genotype/RNA; early clonal selection and stemness/metabolic programs preceded relapse.",
+      "limitation": "Very small cohort, six relapses; no validated prognostic score. Existing clone-aware analysis overlaps."
+    },
+    {
+      "id": "aml_mrd",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42971929/",
+      "year": 2026,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Single-center curative-intent IDH-mutant AML ddPCR study proposes 0.2% VAF threshold, associated with relapse.",
+      "limitation": "Not independent validated threshold or same treatment context."
+    },
+    {
+      "id": "aml_mrd2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40674738/",
+      "year": 2025,
+      "role": "observational",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "163 intensive-chemotherapy IDH-mutant patients; residual IDH2 associated with relapse, residual IDH1 not significant.",
+      "limitation": "Different treatment context, IDH1/2 not interchangeable."
+    },
+    {
+      "id": "attr_helios",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39213194/",
+      "year": 2024,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "HELIOS-B randomized trial supports lower risk of death and cardiovascular events with vutrisiran.",
+      "limitation": "Specific ATTR-CM population and endpoint; no direct stabilizer comparison or proof of deposit clearance."
+    },
+    {
+      "id": "attr_pd",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42201475/",
+      "year": 2026,
+      "role": "nested_pd",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "Serum TTR knockdown consistent across subgroups in HELIOS-A/B; HELIOS-B trough median 82.5%.",
+      "limitation": "Same studies, serum PD not direct amyloid burden."
+    },
+    {
+      "id": "attr_marker",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40769675/",
+      "year": 2025,
+      "role": "nested_exploratory",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "HELIOS-B NT-proBNP and troponin changes associated with adverse outcomes.",
+      "limitation": "Same RCT; exploratory biomarkers and prognosis not predictive interaction."
+    },
+    {
+      "id": "attr_ole",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42974684/",
+      "year": 2026,
+      "role": "extension",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "654 core participants, 466 entered open-label extension; earlier-start group better outcomes through 48 months.",
+      "limitation": "Same original trial, selection and crossover; not independent RCT."
+    },
+    {
+      "id": "attr_coramitug",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41212997/",
+      "year": 2026,
+      "role": "primary_trial",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "104 randomized and dosed; antibody targeting misfolded TTR; higher dose NT-proBNP -48% versus placebo, 6MWT not significantly different.",
+      "limitation": "Phase2 on background therapy; biomarker change not direct proof of clearance or functional benefit."
+    },
+    {
+      "id": "attr_consensus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42771187/",
+      "year": 2026,
+      "role": "consensus",
+      "review_level": "retrieved_abstract_or_displayed_results",
+      "finding": "German consensus reviews stabilizers and silencing; direct comparisons absent, randomized combination efficacy insufficient.",
+      "limitation": "Jurisdiction-specific consensus, not new primary data or direct equivalence."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "ASP_B44",
+      "code_candidate": "B44",
+      "scope": "Invasive Aspergillus disease, especially A. fumigatus in immunocompromised hosts; not allergic or chronic aspergillosis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Host immune impairment and invasive mould infection; antifungal resistance and delayed appropriate treatment influence outcomes. Azoles target fungal sterol synthesis; olorofim has distinct pyrimidine-biosynthesis target."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Proven/probable vs suspected infection, host immunosuppression, species and clinical susceptibility; not a validated unified host molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "SECURE randomized noninferiority and resistance cohort studies; salvage olorofim trial mixed pathogens and uncontrolled; 2026 review distinguishes clinical/global response."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "SECURE provides earlier clinical context; 2019 cohort publication follows 2018 salvage trial start. Earlier development records and standard-care changes need dated verification."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Astellas SECURE noninferiority; F2G olorofim single-arm study; no randomized comparative efficacy for resistant IA in reviewed sources."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare Candida susceptibility and host factors, but pathogen biology, infection site and outcomes differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Separate microbiological persistence, exposure and host immune recovery; no distinct new validated question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing resistance/outcome studies and current antifungal clinical protocols overlap; require subtype-specific human evidence before a new proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "asp_secure",
+        "asp_resistance",
+        "asp_cyp",
+        "asp_olorofim",
+        "asp_review"
+      ],
+      "registry_ids": [
+        "NCT00412893",
+        "NCT03583164"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "CRYPTO_B45",
+      "code_candidate": "B45",
+      "scope": "HIV-associated first-episode cryptococcal meningitis; non-HIV and other infection sites separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Fungal burden in CNS and impaired protective immunity interact; clearance, inflammatory injury and post-ART immune reconstitution differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "HIV/CD4 state, CNS burden, baseline CSF inflammation and IRIS risk; no universal endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2015 cytokine/IRIS associations, 2025 leukocyte/immune mediator studies; immune response can accompany protection rather than simply harm."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2015 AMBITION protocol and 2016 negative steroid study precede phase3 publication; registry ISRCTN identifiers differ by study. Direct registry readback not acquired for this dossier."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AMBITION randomized noninferiority on mortality with fewer severe adverse events; adjunctive dexamethasone did not improve survival and increased adverse effects; no generic immune-suppression inference."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast dengue inflammatory injury with infection clearance; CNS immunity, pathogens and timing are different."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Broad immune/clearance and IRIS question already addressed; precise predictive value for a defined outcome requires independent cohort."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing CSF cytokine studies directly overlap; reconcile cohorts, prior ART timing and actual outcomes before proposing more omics."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "crypto_ambition",
+        "crypto_steroid",
+        "crypto_csf2015",
+        "crypto_csf2025",
+        "crypto_cytotoxic",
+        "crypto_protocol"
+      ],
+      "registry_ids": [],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "CAND_B37",
+      "code_candidate": "B37",
+      "scope": "Adult candidemia and invasive candidiasis; exclude mucosal candidiasis and separate species/organ sites.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Invasive Candida infection and host susceptibility; echinocandin inhibition of fungal cell wall glucan synthesis, distinct resistance-associated FKS genotype."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Species, infection site, susceptibility and host severity; not interchangeable with all B37."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "FKS clinical outcome association precedes ReSTORE; global plus China report shares original participants."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2014 FKS outcome work and established echinocandin care predate 2018 ReSTORE; direct sponsor rationale unverified."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Cidara ReSTORE noninferiority on mortality and global cure; China extension adds patients but includes same core study; no superiority or resistant-subgroup conclusion."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare IA resistance and clinical recovery; species-specific antifungal mechanism and endpoints distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Existing resistance and clinical failure links; no specific new question without patient/organ context."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Full susceptibility-stratified trial and diagnostic studies need review; do not treat a new dosing schedule as novel biology."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "candida_restore",
+        "candida_china",
+        "candida_fks"
+      ],
+      "registry_ids": [
+        "NCT03667690"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "DENGUE_A97",
+      "code_candidate": "A97",
+      "scope": "Naturally acquired symptomatic dengue with objective plasma leakage; vaccine and controlled infection studies separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Viral and host inflammation influence endothelial dysfunction; glycocalyx and junction injury are distinguishable mechanisms. Recent NS1/TNF studies disagree on the relative direct contributions."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Serotype, prior infection/serostatus, illness phase and leak vs nonleak; no new assigned endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2016 NS1 model, 2025 counterevidence on TLR4/direct barrier effect, 2026 host-factor study, 2023-25 human viral and host biomarker cohorts."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "TAK-003 and experimental prophylaxis trial contexts differ from treatment of established vascular leak; exact pre-start clinical rationale remains pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Takeda vaccine follow-up demonstrates serostatus/serotype dependence; NIAID/J&J-funded challenge study assessed prophylactic viral RNA outcome, not severe disease treatment."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast endothelial injury in ARDS/septic shock with dengue; common markers are not disease-specific proof."
+        },
+        "research_gap": {
+          "state": "scoped_review",
+          "finding": "Human longitudinal evidence may distinguish the temporal association of viral antigen/host inflammation with subsequent objective leak; prior work already studies each component."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing viral kinetics and endothelial biomarker studies overlap. Verify exact joint time-aligned models and independent cohort access before novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": "Using existing consented longitudinal human specimens and clinical records, does a prespecified combination of measured viral antigen and host inflammatory/endothelial markers add reproducible prediction of incident ultrasound-confirmed leakage beyond illness day, prior infection, serotype and baseline clinical severity? Compare against prior models; reject if no independent incremental value. Observational only, no pathogen experiments or therapeutic intervention.",
+      "source_ids": [
+        "den_vaccine",
+        "den_challenge",
+        "den_ns1",
+        "den_tnf",
+        "den_host",
+        "den_cohort",
+        "den_biomarkers",
+        "den_viral"
+      ],
+      "registry_ids": [
+        "NCT02747927",
+        "NCT05048875"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "ATH_I70",
+      "code_candidate": "I70",
+      "scope": "Coronary atherosclerotic disease/post-MI inflammatory risk as specific phenotype context; not all peripheral atherosclerosis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Lipid retention and inflammatory plaque biology, with hematopoietic clones contributing to inflammatory heterogeneity."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "High hsCRP, recent versus prior MI, TET2 clone versus other genotypes; clinical eligibility not fixed molecular subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "CANTOS supports context-specific IL1beta effect; CLEAR CRP lowering without event benefit. TET2 CANTOS interaction inconclusive, mouse evidence separate."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2017 mouse study follows 2011 CANTOS start; 2022 subgroup analysis precedes 2026 TECTONIC. No private rationale inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Novartis CANTOS selected high-risk population; PHRI CLEAR recent MI primary null; MGH TECTONIC recruiting n120 with vascular imaging endpoint."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Link TET2 clonal hematopoiesis to MDS biology while separating nonmalignant clone and malignant diagnosis; no transfer of anti-cancer therapy."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "TET2-stratified IL1beta question already under prospective trial; no new generic inflammation-marker question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "TECTONIC NCT06691217 direct overlap; wait for evidence update rather than duplicate."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ath_cantos",
+        "ath_clear",
+        "ath_tet2_mouse",
+        "ath_tet2_cantos",
+        "ath_meta",
+        "ath_tectonic"
+      ],
+      "registry_ids": [
+        "NCT01327846",
+        "NCT03048825",
+        "NCT06691217"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "STROKE_I63",
+      "code_candidate": "I63",
+      "scope": "Acute ischemic large-vessel occlusion treated with thrombectomy; other infarction etiologies distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Ischemia and reperfusion tissue injury, excitotoxic PSD95-associated signaling; tissue salvage does not guarantee disability improvement."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Occlusion location, infarct core, recanalization and therapy context are clinical/physiologic axes, not proven molecular endotypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2012 primate precedent, NA1 subgroup signal and NEXT primary null; imaging subset not independent."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2012 model before 2017 NA1, 2020 NA1 before December 2020 NEXT; distinct clinical setting and publication dates."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "NoNO NA1 and NEXT both primary null; 2026 alternate PSD95 inhibitor remains preclinical in reviewed report."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare cardiac arrest neural injury without assuming global hypoxia matches focal stroke."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No-thrombolysis rescue explanation alone insufficient; tissue and timing specificity requires further evidence."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing NA1 imaging analysis and new model programs address broad neuroprotection; no specific nonduplicative question selected."
+        }
+      },
+      "disposition": "move_on_missing_specific_gap",
+      "question": null,
+      "source_ids": [
+        "stroke_primate",
+        "stroke_na1",
+        "stroke_next",
+        "stroke_growth",
+        "stroke_other"
+      ],
+      "registry_ids": [
+        "NCT02930018",
+        "NCT04462536"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "MDS_D46",
+      "code_candidate": "D46",
+      "scope": "Transfusion-dependent lower-risk MDS; higher risk/post-HMA failure separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Clonal hematopoietic disease with ineffective erythropoiesis; late erythroid maturation versus telomerase/clonal progenitor targeting."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Risk group, del5q, SF3B1/ring sideroblasts, EPO and prior ESA exposure; overlapping clinical and genomic categories."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "COMMANDS and IMerge distinct settings; model ROS/maturation without mutation burden change under luspatercept; 2026 imetelstat clonal VAF follow-up."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier ESA/supportive treatment context; trial-specific dated antecedent studies not fully reviewed; 2021 mechanism review postdates COMMANDS."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Celgene COMMANDS positive vs epoetin, Geron IMerge positive vs placebo; different transfusion endpoint durations and prior therapy; cytopenia safety."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Connect clonal burden to AML MRD and TET2 cardiovascular association; VAF alone not interchangeable disease endpoint."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic VAF and transfusion independence relation already investigated; progression and survival separate."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "IMerge 2026 exploratory maximum VAF analysis directly overlaps. Distinct prospectively defined landmark and independent validation would need additional source checks, not new question yet."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "mds_lusp_mech",
+        "mds_commands",
+        "mds_imerge",
+        "mds_clone",
+        "mds_ros",
+        "mds_update"
+      ],
+      "registry_ids": [
+        "NCT03682536",
+        "NCT02598661"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "SCD_D57",
+      "code_candidate": "D57",
+      "scope": "Severe sickle cell disease with recurrent vaso-occlusive events; no blanket extrapolation to other genotypes/stages.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "HBB-associated sickling, hemolysis and vaso-occlusion; fetal hemoglobin reactivation through erythroid enhancer regulation reduces sickling biology."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genotype, baseline HbF and organ damage/reserve, age and event history; no forced molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2013 enhancer function, 2024 exa-cel clinical outcome and 2026 enhancer chromatin mechanism; pediatric extension studies underway."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2013 erythroid enhancer functional study precedes 2018 CLIMB SCD-121 start; external scientific precedent only."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Vertex exa-cel single-arm 44 treated/30 evaluable, 29 event-free >=12 months; conditioning and selection limit comparison. Pediatric studies identified, quantitative outcomes not assessed."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "BCL11A shared with beta-thalassemia but different outcomes; compare functional rescue to other genetic disorders without therapy transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Organ injury after event reduction remains broad question; no specific new lead because prior dossier already addresses exa-cel."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Need longitudinal organ-outcome studies and exact previous dossier comparison before new hypothesis; do not duplicate earlier exa-cel appraisal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "scd_enhancer",
+        "scd_exacel",
+        "scd_children",
+        "scd_rosette"
+      ],
+      "registry_ids": [
+        "NCT03745287"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "AML_C92",
+      "code_candidate": "C92",
+      "scope": "Newly diagnosed IDH1-mutant AML ineligible for intensive induction; R/R and IDH2 or intensive settings separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Mutant IDH1 produces R-2HG and blocks differentiation; alternate clones and signaling mutations can contribute to relapse."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "IDH1 vs IDH2, co-mutations, treatment context and immature clone states; not all C92 AML."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "AGILE efficacy and exploratory MRD; 2026 serial single-cell study already examines early clone selection and relapse; IDH thresholds and treatment-context differences published."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2013 reversible 2HG model preceded 2017 AGILE start; later monotherapy resistance and combination publications are post-start."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Servier AGILE EFS positive and long-term OS; no direct cross-regimen ranking; different MRD thresholds and denominator concerns."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare MDS clonal burden and CHIP; malignant clone-specific markers require phenotype context."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Clone-aware MRD question and early selection already directly studied; additional independent validation needed but not new discovery by itself."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "2026 eight-person serial single-cell genotype/RNA study and 2026 MRD threshold paper overlap; review exact external cohort and clinical protocol before new proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "aml_2hg",
+        "aml_agile",
+        "aml_long",
+        "aml_resistance",
+        "aml_clone",
+        "aml_mrd",
+        "aml_mrd2"
+      ],
+      "registry_ids": [
+        "NCT03173248"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    },
+    {
+      "id": "ATTR_E85",
+      "code_candidate": "E85",
+      "scope": "Transthyretin amyloid cardiomyopathy, hereditary vs wild-type; exclude AL and other amyloid diseases.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "TTR misfolding and deposition; stabilizing, reducing new TTR production and targeting existing deposits are distinct therapeutic processes."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "ATTRv/ATTRwt and mixed neuropathy/cardiomyopathy, burden/stage and background stabilizer context."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "HELIOS-B efficacy, consistent serum knockdown, biomarker association, 2026 open-label follow-up; coramitug phase2 discordant biomarkers and 6MWT."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier TTR development and prior ICD appraisal exist; dated pre-start sources not re-adjudicated here."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Alnylam HELIOS-B benefit; Novo Nordisk coramitug phase2 NT-proBNP signal without significant walk effect; Alexion ALXN2220 registered separate outcome trial; no direct comparative or combination proof."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast supply reduction vs tissue recovery to other protein-deposition and enzyme diseases, not evidence for cross-disease therapy."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No new separate gap registered: earlier ATTR clearance/functional response appraisal and current follow-up overlap."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Prior ATTR dossier and active depletion programs need updated source/endpoint comparison, not duplicate broad clearance proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "attr_helios",
+        "attr_pd",
+        "attr_marker",
+        "attr_ole",
+        "attr_coramitug",
+        "attr_consensus"
+      ],
+      "registry_ids": [
+        "NCT04153149",
+        "NCT05442047",
+        "NCT06183931"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Scoped evidence, overlap and unresolved evidence gates recorded. Move on and reopen when specific relevant evidence changes."
+    }
+  ],
+  "other_registry_publication_links": [
+    {
+      "id": "ISRCTN72509687",
+      "source_id": "crypto_ambition",
+      "registry_direct_readback": false
+    },
+    {
+      "id": "ISRCTN59144167",
+      "source_id": "crypto_steroid",
+      "registry_direct_readback": false
+    },
+    {
+      "id": "ISRCTN10248064",
+      "source_id": "crypto_protocol",
+      "registry_direct_readback": false
+    }
+  ],
+  "registry_readbacks": [
+    {
+      "nct_id": "NCT00412893",
+      "sha256": "2d76cea1b6714a2a250d5289e8f4e02a5d9c1e003ac48286c488c703da7d281a",
+      "title": "Isavuconazole (BAL8557) for Primary Treatment of Invasive Aspergillosis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2007-03-07",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Astellas Pharma Inc",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 527,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Aspergillosis",
+        "Invasive Fungal Infection"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "All-cause Mortality Through Day 42",
+          "timeFrame": "Through Day 42"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT00412893",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03583164",
+      "sha256": "9589914bbab1a4dcd49d147dcf32036c771df388d104856ead50e5af40d9e396",
+      "title": "Evaluate F901318 (Olorofim) Treatment of Invasive Fungal Infections in Participants Lacking Treatment Options",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-06-06",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "F2G Biotech GmbH",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 203,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Invasive Fungal Infections"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Data Review Committee (DRC) Adjudicated Overall Response at Day 42",
+          "timeFrame": "Day 42 in the Main Phase of study treatment"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03583164",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03667690",
+      "sha256": "959909dd2d17f62088b8ab3f019d7b4a8cce3d613ae691c478929e64b6cf8fd1",
+      "title": "Study of Rezafungin Compared to Caspofungin in Subjects With Candidemia and/or Invasive Candidiasis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-10-07",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Cidara Therapeutics Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 199,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Candidemia",
+        "Mycoses",
+        "Fungal Infection",
+        "Invasive Candidiases"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "All-Cause Mortality (US FDA Only)",
+          "timeFrame": "Day 30 (-2 days)"
+        },
+        {
+          "measure": "Global Response as Assessed by Data Review Committee (EU European Medicines Agency [EMA] Only)",
+          "timeFrame": "Day 14 (±1 day)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03667690",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02747927",
+      "sha256": "9c207bab56b34971d74e3d742f6ce938059908d55af951870fb23a3059de87cc",
+      "title": "Efficacy, Safety and Immunogenicity of Takeda's Tetravalent Dengue Vaccine (TDV) in Healthy Children",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2016-04-26",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Takeda",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 20099,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Healthy Volunteers"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Vaccine Efficacy (VE) of Two Doses of Tetravalent Dengue Vaccine Candidate (TDV) in Preventing Virologically-Confirmed Dengue Fever Induced by Any Dengue Serotype",
+          "timeFrame": "30 days post-second vaccination (Day 120 [Month 4]) until the end of Part 1 (Month 15) when at least 120 cases of dengue fever were confirmed and minimum duration of participant follow-up was 12 months post-second vaccination"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02747927",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05048875",
+      "sha256": "0cf24954508d30a15c181353a6b82379e1626576cfcad94cdaabf7fa71aefc0f",
+      "title": "An Evaluation of Repeated Oral Doses of JNJ-64281802 Against DENV-3 Challenge",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-02-03",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "class": "NIH"
+      },
+      "enrollment": {
+        "count": 56,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Dengue"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Assess the Antiviral Activity of the Study Drug (JNJ 64281802) Versus Placebo in Terms of Reduction of Dengue Infection.",
+          "timeFrame": "Day1-29"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05048875",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT01327846",
+      "sha256": "3ab273bf011f027c77a316dabc5ac640a06a8cfd8c920fef373708a6dfe84ddc",
+      "title": "Cardiovascular Risk Reduction Study (Reduction in Recurrent Major CV Disease Events)",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2011-04-11",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 10066,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Atherosclerosis"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Analysis of Core Phase First CEC Confirmed Major Adverse Cardiovascular Events (MACE) and Its Components",
+          "timeFrame": "From randomization, to end of treatment plus 30 days, up to approximately 6 years"
+        },
+        {
+          "measure": "Substudy 1 (Core Phase): Change From Baseline in Carotid Plaque Burden in the Bifurcation Region of the Index Carotid Artery",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Substudy 2 (Core Phase): Change From Baseline of the Insulin Secretion Rate (ISR) Relative to Glucose 0-30 Min Defined as Φ30 = AUCISR 0-30 / AUCGluc 0-30 Averaged Across the Year 3, 4, 5 Visits",
+          "timeFrame": "From randomization up to approximately 6 years"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT01327846",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03048825",
+      "sha256": "366c07a241f0491c337154e8261a2a11f7b2a5ed07ed45890b1d01d9a8048848",
+      "title": "Colchicine and Spironolactone in Patients with MI / SYNERGY Stent Registry",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-02-01",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Population Health Research Institute",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 7264,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "ST Elevation Myocardial Infarction",
+        "Non ST Elevation Myocardial Infarction"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Major Adverse Cardiac Events (MACE)",
+          "timeFrame": "up to 1 year"
+        },
+        {
+          "measure": "Composite of cardiovascular death, recurrent myocardial infarction, stroke, or unplanned ischemia driven revascularization",
+          "timeFrame": "through study completion, an estimated average of 3 years"
+        },
+        {
+          "measure": "Total composite events of cardiovascular death or new or worsening heart failure (co-primary 1)",
+          "timeFrame": "through study completion, an estimated average of 3 years"
+        },
+        {
+          "measure": "Composite of cardiovascular death, new or worsening heart failure, recurrent myocardial infarction, or stroke (co-primary 2)",
+          "timeFrame": "through study completion, an estimated average of 3 years"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03048825",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02930018",
+      "sha256": "73f52de6f381d3db5ce83422526272f4e1fa4288b954146fc834fca0bf370925",
+      "title": "Safety and Efficacy of Nerinetide (NA-1) in Subjects Undergoing Endovascular Thrombectomy for Stroke",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2017-03-01",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "NoNO Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 1105,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Stroke, Acute"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Subjects With mRS Score of 0 to 2",
+          "timeFrame": "90 Days"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02930018",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04462536",
+      "sha256": "b718f6032aa5b9c74c7b922a24d833ed61720602916d42df45971ea22afa9ef2",
+      "title": "Efficacy and Safety of Nerinetide in Participants With Acute Ischemic Stroke Undergoing Endovascular Thrombectomy Excluding Thrombolysis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2020-12-06",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "NoNO Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 850,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Stroke, Acute"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Number of Participants With Independent Functioning on the Modified Rankin Scale (mRS), as Defined by a Score of 0-2",
+          "timeFrame": "90 days"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04462536",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03682536",
+      "sha256": "9f4124114e6dbb7d23da464fe01072fde5fafb0e1e371d9161f67c1b225206ef",
+      "title": "A Study to Compare the Efficacy and Safety of Luspatercept (ACE-536) Versus Epoetin Alfa for the Treatment of Anemia Due to IPSS-R Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes (MDS) Participants Who Require Red Blood Cell Transfusions and Are ESA Naïve",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2019-01-02",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Celgene",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 363,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Myelodysplastic Syndromes"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants With Red Blood Cell Transfusion Independence (RBC-TI) for 12 Weeks (84 Days) With a Mean Hemoglobin Increase ≥ 1.5 g/dL",
+          "timeFrame": "Week 1 through Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03682536",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT02598661",
+      "sha256": "3bd5a9a0da98db4b9e5c59b4c5d0e553496836ae0a2783c68af3ee41982da17a",
+      "title": "Study to Evaluate Imetelstat (GRN163L) in Participants With International Prognostic Scoring System (IPSS) Low or Intermediate-1 Risk Myelodysplastic Syndrome (MDS)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2016-01-12",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Geron Corporation",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 289,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Myelodysplastic Syndromes"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Phase 2: Percentage of Participants Without Any Red Blood Cell (RBC) Transfusion During Any Consecutive 8-Weeks Period (All Participants)",
+          "timeFrame": "Up to 5 years in Phase 2"
+        },
+        {
+          "measure": "Phase 2: Percentage of Participants Without Any RBC Transfusion During Any Consecutive 8-Weeks Period in Target Population",
+          "timeFrame": "Up to 5 years in Phase 2"
+        },
+        {
+          "measure": "Phase 3: Percentage of Participants Without Any RBC Transfusion During Any Consecutive 8-Weeks Period",
+          "timeFrame": "Up to 3.7 years in Phase 3"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT02598661",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03745287",
+      "sha256": "7878370316453088cd4f472ae1f1236e58fb92a5772898e04d915383e7ad28fc",
+      "title": "A Safety and Efficacy Study Evaluating CTX001 in Subjects With Severe Sickle Cell Disease",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2018-11-27",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Vertex Pharmaceuticals Incorporated",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 63,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Sickle Cell Disease",
+        "Hematological Diseases",
+        "Hemoglobinopathies"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Percentage of Participants Who Have Not Experienced Any Severe Vaso-occlusive Crisis (VOC) for at Least 12 Consecutive Months (VF12) After Exa-cel Infusion",
+          "timeFrame": "From 60 days after last RBC transfusion up to 2 years after exa-cel infusion"
+        },
+        {
+          "measure": "Percentage of Participants Who Achieve Neutrophil Engraftment",
+          "timeFrame": "Up to 24 months post exa-cel infusion."
+        },
+        {
+          "measure": "Time to Neutrophil Engraftment for Participants Who Achieve Neutrophil Engraftment",
+          "timeFrame": "Up to 24 months post exa-cel infusion."
+        },
+        {
+          "measure": "Time to Platelet Engraftment for Participants Who Achieve Platelet Engraftment",
+          "timeFrame": "From Exa-cel infusion up to 2 years after exa-cel infusion"
+        },
+        {
+          "measure": "Safety and Tolerability as Assessed by Number of Participants With Treatment-Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From receiving exa-cel infusion up to 2 years"
+        },
+        {
+          "measure": "Transplant-related Mortality (TRM) Within 100 Days After Exa-cel Infusion",
+          "timeFrame": "Within 100 days after exa-cel infusion"
+        },
+        {
+          "measure": "Transplant-related Mortality Within 12 Months Post Exa-cel Infusion",
+          "timeFrame": "Within 12 months post exa-cel infusion"
+        },
+        {
+          "measure": "All-cause Mortality",
+          "timeFrame": "From exa-cel infusion up to 2 years"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03745287",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT03173248",
+      "sha256": "2dd1a77be5c038fa49a2d38923edd50f556062a225e8ba6ec84fa976b75732ac",
+      "title": "Study of AG-120 (Ivosidenib) vs. Placebo in Combination With Azacitidine in Participants With Previously Untreated Acute Myeloid Leukemia With an IDH1 Mutation",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2017-06-26",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Institut de Recherches Internationales Servier",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 146,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Newly Diagnosed Acute Myeloid Leukemia (AML)",
+        "Untreated AML",
+        "AML Arising From Myelodysplastic Syndrome (MDS)",
+        "Leukemia, Myeloid, Acute"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Event-Free Survival (EFS)",
+          "timeFrame": "Up to Week 24"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT03173248",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT04153149",
+      "sha256": "9a69c9ef8adcd6d25670754f365e7a2d2d4132973569805dc2d12cb503a1d753",
+      "title": "HELIOS-B: A Study to Evaluate Vutrisiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2019-11-26",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Alnylam Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 655,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Transthyretin Amyloidosis (ATTR) With Cardiomyopathy"
+      ],
+      "has_results": true,
+      "primary_outcomes": [
+        {
+          "measure": "Composite Endpoint of All-Cause Mortality and Recurrent Cardiovascular (CV) Events (CV Hospitalizations and Urgent Heart Failure [HF] Visits) in the Overall Population",
+          "timeFrame": "Up to Month 36"
+        },
+        {
+          "measure": "Composite Endpoint of All-Cause Mortality and Recurrent CV Events (CV Hospitalizations and Urgent HF Visits) in the Vutrisiran Monotherapy Subgroup",
+          "timeFrame": "Up to Month 36"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT04153149",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT06183931",
+      "sha256": "5183f905b1bd772b19319c059e050c50ee0fc0488538e92c0b3e956d384a2945",
+      "title": "Study of ALXN2220 Versus Placebo in Adults With ATTR-CM",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "start": {
+        "date": "2024-01-11",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Alexion Pharmaceuticals, Inc.",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 1182,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Transthyretin Amyloid Cardiomyopathy"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Total Occurrence of ACM and CV clinical events during the Blinded Treatment Period",
+          "timeFrame": "Baseline up to the end of study (up to Month 48)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT06183931",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT06691217",
+      "sha256": "cd71d32c64e36b2053009c42f2dafc0ed72fcedb32976e97684d9ab2da6ebb56",
+      "title": "Effects of IL-1 Beta Inhibition on Vascular Inflammation in TET2 Clonal Hematopoiesis",
+      "status": "RECRUITING",
+      "start": {
+        "date": "2026-03-24",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Massachusetts General Hospital",
+        "class": "OTHER"
+      },
+      "enrollment": {
+        "count": 120,
+        "type": "ESTIMATED"
+      },
+      "conditions": [
+        "Vascular Inflammation",
+        "ASCVD",
+        "ASCVD Management"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Between-group difference (canakinumab versus placebo) in the change in perivascular fat attenuation index (Hounsfield units) measured by coronary computed tomography angiography",
+          "timeFrame": "48 weeks"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT06691217",
+      "readback_date": "2026-12-13"
+    },
+    {
+      "nct_id": "NCT05442047",
+      "sha256": "5075a2a59a036c62c3e8c5e64530ad62e03b5d6d26912c352296f671cb703d01",
+      "title": "A Research Study to Look at How a New Medicine Called NNC6019-0001 Works and How Safe it is for People Who Have Heart Disease Due to Transthyretin (TTR) Amyloidosis",
+      "status": "COMPLETED",
+      "start": {
+        "date": "2022-08-02",
+        "type": "ACTUAL"
+      },
+      "why_stopped": null,
+      "lead_sponsor": {
+        "name": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      },
+      "enrollment": {
+        "count": 105,
+        "type": "ACTUAL"
+      },
+      "conditions": [
+        "Transthyretin Amyloid Cardiomyopathy (ATTR CM)"
+      ],
+      "has_results": false,
+      "primary_outcomes": [
+        {
+          "measure": "Change in 6-minute walk test (6-MWT)",
+          "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+        },
+        {
+          "measure": "Change in N-terminal-pro brain natriuretic peptide (NT-proBNP)",
+          "timeFrame": "From baseline (week 0) to visit 15 (week 52)"
+        }
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05442047",
+      "readback_date": "2026-12-13"
+    }
+  ],
+  "rejected_registry_candidates": [
+    {
+      "nct_id": "NCT03088839",
+      "title": "Circulating Biomarker for Amyotrophic Lateral Sclerosis (ALS)",
+      "reason": "Wrong disease/registry identity; excluded. AMBITION is linked by publication to ISRCTN72509687, not this NCT.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03088839",
+      "sha256": "bdfe2e061343a2e65119cc974d6e4f7f808397ade1b833dba39eec80667c434b"
+    }
+  ],
+  "registry_population_notes": [
+    {
+      "nct_id": "NCT00412893",
+      "registry_n": 527,
+      "publication_treated_n": 516,
+      "note": "Randomized vs treated."
+    },
+    {
+      "nct_id": "NCT03667690",
+      "registry_n": 199,
+      "combined_extension_publication_randomized_n": 246,
+      "note": "China extension plus original core; not independent repetition."
+    },
+    {
+      "nct_id": "NCT01327846",
+      "registry_n": 10066,
+      "publication_randomized_n": 10061,
+      "note": "Registry/publication discrepancy retained; no inferred disposition."
+    },
+    {
+      "nct_id": "NCT03048825",
+      "registry_n": 7264,
+      "publication_randomized_n": 7062,
+      "note": "Registry title includes stent registry; do not assume cause of population difference."
+    },
+    {
+      "nct_id": "NCT02598661",
+      "registry_n": 289,
+      "phase3_publication_dosed_n": 177,
+      "note": "Multi-phase trial vs treated phase3 population."
+    },
+    {
+      "nct_id": "NCT03745287",
+      "registry_n": 63,
+      "2024_publication_treated_n": 44,
+      "primary_evaluable_n": 30,
+      "note": "Different cutoff/population; not a 63-patient efficacy report."
+    },
+    {
+      "nct_id": "NCT03173248",
+      "registry_n": 146,
+      "primary_itt_n": 146,
+      "long_term_report_randomized_n": 148,
+      "note": "Unresolved publication denominator difference; no silent reconciliation."
+    },
+    {
+      "nct_id": "NCT04153149",
+      "registry_n": 655,
+      "core_report_n": 654,
+      "extension_entered_n": 466,
+      "note": "Separate registry/core/extension populations."
+    },
+    {
+      "nct_id": "NCT05442047",
+      "registry_n": 105,
+      "published_randomized_dosed_n": 104,
+      "note": "Separate registry and analyzed population."
+    }
+  ]
+}
