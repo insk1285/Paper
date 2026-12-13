@@ -1,0 +1,61 @@
+name: ICD acquired paper digest
+on:
+  pull_request:
+    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','.github/workflows/icd-paper-digest.yml']
+  workflow_run:
+    workflows: ['ICD uploaded paper evidence and full-scope planning']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      readout_run:
+        description: 'Successful main ICD readout run ID'
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  digest:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49070300746' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_digest.py'
+      - name: Restore verified readout and collection checkpoints
+        run: |
+          set -euo pipefail
+          [[ "$READOUT_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$READOUT_RUN" | jq -e '.name=="ICD uploaded paper evidence and full-scope planning" and .status=="completed" and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_run" or .event=="workflow_dispatch")'
+          artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$READOUT_RUN/artifacts" | jq -er '[.artifacts[] | select(.expired==false and (.name|test("^icd-evidence-readout-[0-9]+$")))] | if length==1 then .[0].name else error("expected one readout artifact") end')
+          gh run download "$READOUT_RUN" --name "$artifact" --dir readout
+          source=$(jq -er '.source_run | tostring' readout/summary.json)
+          [[ "$source" =~ ^[0-9]+$ && "$artifact" == "icd-evidence-readout-$source" ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$source" | jq -e '.name=="ICD destination checkpoint collection" and .status=="completed" and (.conclusion=="success" or .conclusion=="failure") and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="schedule" or .event=="workflow_dispatch")'
+          gh run download "$source" --name icd-destination-checkpoint --dir checkpoint
+          echo "SOURCE_RUN=$source" >> "$GITHUB_ENV"
+      - name: Digest saved paper evidence without PubMed calls
+        run: |
+          PYTHONPATH=src python src/icd_paper_digest.py --checkpoint checkpoint --readout readout --output result
+          if [ "$SOURCE_RUN" = 49066004055 ]; then
+            python - <<'PY'
+          import json
+          from pathlib import Path
+          s=json.loads(Path("result/summary.json").read_text())
+          assert s["unique_pmids"]==26840 and s["enriched_records"]==15392
+          assert s["paper_digest_status"]=={"abstract_cues_digested":13178,"metadata_no_abstract":2214,"metadata_pending":11448}
+          assert s["categories_total"]==2090 and s["candidate_digests"]==58
+          assert s["new_pubmed_requests"]==s["validated_novelty"]==s["full_text_reviewed"]==0
+          print("ICD_ACTUAL_DIGEST_VERIFIED",json.dumps(s))
+          PY
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-paper-digest-${{ env.SOURCE_RUN }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
