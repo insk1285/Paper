@@ -15,7 +15,7 @@
       "area": "disease",
       "title": "Incremental paper acquisition",
       "status": "in_progress",
-      "evidence": "Priority collection 9450/25029 verified records, 8768 abstracts; resume run 49121385993 for 15579 remaining. No automatic source-scope approval."
+      "evidence": "Priority run 49121385993 successful: 25029 attempted, 25017 records, 23873 abstracts, 12 XML missing, 1144 metadata-only. Prefix 9450 reverified. 225 still-unreviewed codes have new abstract candidates; 710 acquisition routes without these candidates. Candidate scope not validated."
     },
     {
       "id": "A03",
@@ -35,14 +35,14 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "90 scoped parent-code exits (54 fresh, 36 inherited). Six new archive-based appraisals, 6 inherited scopes; no parent completion."
+      "evidence": "101 scoped exits (62 direct, 39 inherited). Eight new scoped reviews from actual completed acquisition; 3 prior scopes. Parent completion zero."
     },
     {
       "id": "A06",
       "area": "disease",
       "title": "Molecular subtype and endotype",
       "status": "in_progress",
-      "evidence": "New scoped reviews distinguish tissue state, clinical strata and molecular axes in 10 additional phenotypes; 34 reference schemes retained, no automatic subtype assignments."
+      "evidence": "Eight scoped phenotype reviews distinguish inhibitor/assay context, NF1 tumor versus cognitive phenotype, WM clonal state, EGPA vasculitic/eosinophilic manifestations, MPS II somatic/neuronopathic, PH1 kidney stage and gMG antibody/onset-age."
     },
     {
       "id": "A07",
@@ -100,7 +100,7 @@
       "area": "clinical",
       "title": "Approved, ongoing and negative evidence comparison",
       "status": "in_progress",
-      "evidence": "LEAP002 dual primary thresholds missed despite nominal p<.05; LEAP012 intermediate PFS and OS separate. VITAL null primary and nested HRP analysis, PHOENIX age interaction and LY17 arm-level safety stop distinguish evidence roles."
+      "evidence": "MPS II intrathecal CSF GAG reduction with cognitive primary null; PROPEL primary FAS null versus PP signal; KOMET tumor versus pain/QoL; MANDARA noninferiority versus superiority; gMG factor-D null."
     },
     {
       "id": "B09",
@@ -134,21 +134,21 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "40 question records, 21 effective conditional and 19 effective held; two prior conditional questions held for linked data after direct overlap review; no forced leads."
+      "evidence": "41 question records, 21 effective conditional and 20 effective held. Three source-reappraised data access holds; no forced new questions."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "28 actual retrieved abstracts with source hashes and section locators; nine external source records across two reappraisals (K51 and N80), current data access holds. No novelty approval."
+      "evidence": "26 actual abstracts with exact source XML and section hashes. ADPKD 5 verified public source excerpts narrow prior Uosm+BMG question; no accessible independent paired longitudinal cohort confirmed or novelty approval."
     },
     {
       "id": "D01",
       "area": "validation",
       "title": "Public data or new experiment feasibility",
       "status": "in_progress",
-      "evidence": "K51 ELEVATE participant data subject to sponsor request/review; N80 paired molecular/CSI/pain cohort unconfirmed. Precise required fields and falsifiers retained; no participant-level data acquired."
+      "evidence": "K51/N80 prior linked data holds preserved. Q61 landmark Uosm+BMG+future eGFR independent linked data not confirmed; prespecified predictors, outcome window and validation requirements recorded."
     },
     {
       "id": "D02",
@@ -180,7 +180,8 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch19/summary.json",
-    "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch20/summary.json",
+    "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category.",
+    "acquisition_aware_routing": "research/icd/evidence/level1_learning_batch20/completed_priority_scope/summary.json"
   }
 }

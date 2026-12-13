@@ -2471,6 +2471,210 @@
       "scientific_adequacy_validated": false,
       "validated_novelty": false,
       "research_ready": false
+    },
+    {
+      "id": "EXIT_PEMPHIGUS_L10",
+      "code_candidate": "L10",
+      "scope": "Pemphigus vulgaris (mucosal/mucocutaneous) and foliaceus separated; not all bullous dermatoses or all L10.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Autoantibody-related adhesion loss and relapse mechanisms distinguished."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "PV/PF and DSG profiles separate; no new response subtype."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct prognostic studies and longitudinal follow-up reviewed; 2026 late-relapse report bibliographic only."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2007 precedent before 2010 enrollment; funding and company roles separate."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Positive rituximab comparisons and FcRn primary null; endpoints and safety distinct."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Shared B-cell targeting with RA/SjD does not imply equivalent pathogenic tissue or treatment response."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No distinct new question justified before late-relapse and existing functional biomarker literature appraisal."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Generic anti-DSG, B-cell and phenotype transition proposals overlap prior research."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "PEMPHIGUS_L10",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch23.json",
+      "prior_dossier_json_sha256": "c0a5d8457ba472b4ce9a283bd0864891f3dc36762f16fe8ac5254e3f13cc9f8b",
+      "source_ids": [
+        "pem_early",
+        "pem_ritux3",
+        "pem_pemphix",
+        "pem_address",
+        "pem_address_topline",
+        "pem_risk",
+        "pem_long",
+        "pem_preempt",
+        "pem_serial",
+        "pem_transition",
+        "pem_late",
+        "pem_review"
+      ],
+      "exit_reason": "Prior scoped record inherited; no fresh appraisal or independent verification of source claims in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_RA_M06_CONTEXT",
+      "code_candidate": "M06",
+      "scope": "Rheumatoid arthritis, biologic-naive STRAP and anti-TNF inadequate responder R4RA separated. M06 is a provisional indexing context only; M05/M06 serostatus coding not inferred or counted as two categories.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Distinct inflammatory and stromal tissue programs."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Dichotomous histology versus multigene signatures and serology separated."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct randomized and external model evidence with explicit data access routes."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "REFLEX publication precedes trial conduct; exact official registry start not appraised."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Positive prior clinical efficacy, primary-null stratification and response modeling separated."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Unlike pemphigus, response cannot be inferred from a single pathogenic antibody."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Prospective model-guided utility remains distinct from prediction; exact ongoing studies need review before new design."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Generic transcriptomic response prediction already externally tested."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "RA_M06_CONTEXT",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch23.json",
+      "prior_dossier_json_sha256": "c0a5d8457ba472b4ce9a283bd0864891f3dc36762f16fe8ac5254e3f13cc9f8b",
+      "source_ids": [
+        "ra_reflex",
+        "ra_r4ra",
+        "ra_strap",
+        "ra_strap_model",
+        "ra_strap_bioproject",
+        "ra_r4ra_portal",
+        "ra_spatial"
+      ],
+      "exit_reason": "Prior scoped record inherited; no fresh appraisal or independent verification of source claims in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_SJOGREN_M35",
+      "code_candidate": "M35",
+      "scope": "Primary Sjogren disease; provisional M35.0 context. Systemic active NEPTUNUS and symptom-focused prior studies separated; do not merge non-Sjogren dry eye or all M35.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "B-cell activation and tissue injury related but distinct from symptom burden."
+        },
+        "molecular_subtype": {
+          "state": "followup_required",
+          "finding": "Four published blood endotypes, denominator mismatch and treatment validation limitations."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Blood and gland trial data, imaging and specific mechanistic study identified."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2021 phase2b publication precedes verified NEPTUNUS-2 start; private rationale not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Prior CD20 symptom null, BAFF-R mean activity result and key secondary null; no regulatory approval claim."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Same B-cell pathway but different tissue and clinical outcomes from RA/pemphigus."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact ianalumab-specific pretreatment phenotype associations with activity–symptom discordance need direct overlap and linked data."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing endotypes and ongoing mechanistic work; no generic biomarker novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "SJ_iana_activity_symptom_discordance"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "SJOGREN_M35",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch23.json",
+      "prior_dossier_json_sha256": "c0a5d8457ba472b4ce9a283bd0864891f3dc36762f16fe8ac5254e3f13cc9f8b",
+      "source_ids": [
+        "sj_tears",
+        "sj_tractiss",
+        "sj_tractiss_protocol",
+        "sj_tractiss_us",
+        "sj_tractiss_tissue",
+        "sj_tractiss_bioproject",
+        "sj_tractiss_portal",
+        "sj_iana_phase2",
+        "sj_iana_52",
+        "sj_neptunus",
+        "sj_neptunus2_registry",
+        "sj_neptunus1_mirror",
+        "sj_extension",
+        "sj_mechanistic",
+        "sj_endotypes"
+      ],
+      "exit_reason": "Prior scoped record inherited; no fresh appraisal or independent verification of source claims in this batch.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "completed_acquisition_run": 49121385993,
+  "completed_acquisition_artifact": "icd-other-linked-priority-abstracts-49121385993",
+  "inventory_artifact": "icd-other-linked-learning-inventory-49121385993",
+  "verified_previous_prefix_run": 49120639040,
+  "prior_artifact": "icd-other-linked-priority-abstracts-49120639040",
+  "metadata_run": 49113569550,
+  "route_snapshot": "research/icd/evidence/level1_learning_batch20/disease_learning_routes.jsonl",
+  "reproduce": "PYTHONPATH=src python src/icd_completed_priority_scope.py --acq <completed> --inventory <inventory> --prior <partial> --routefile <snapshot> --out <output>",
+  "source_scope_validated": false
+}

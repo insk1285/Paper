@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Targeted literature reappraisal of previously proposed ADPKD longitudinal question. No verified novelty or data acquisition.",
+  "sources": [
+    {
+      "id": "pkd_uosm_trajectory_verified",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43056481/",
+      "pmid": "43056481",
+      "doi": "10.1159/nef/adtag020",
+      "date": "2026-11-19",
+      "review_level": "abstract",
+      "finding": "57 treated patients with >=3 years follow-up; greater Uosm decrease trajectory associated with slower eGFR decline (-1.89 vs -2.70 per year), not significantly associated with kidney growth.",
+      "limitation": "Three-year trajectory and eGFR period overlap; not a locked early landmark prediction or independent treatment-effect estimate."
+    },
+    {
+      "id": "pkd_bmg_verified",
+      "url": "https://www.nature.com/articles/s41598-026-54212-w",
+      "pmid": "42209684",
+      "doi": "10.1038/s41598-026-54212-w",
+      "date": "2026-05-28",
+      "review_level": "publisher_abstract",
+      "finding": "Single-center cross-sectional 80 tolvaptan-treated adults; urinary beta2-microglobulin especially creatinine-indexed associated with faster eGFR decline and structural severity. Other three markers weaker after adjustment.",
+      "limitation": "Cross-sectional design; not prospectively measured landmark prediction. Publisher page exposed abstract, not complete methods or participant-level data."
+    },
+    {
+      "id": "pkd_tempo_mediation_verified",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/nep.70292",
+      "pmid": "42813962",
+      "doi": "10.1111/nep.70292",
+      "date": "2026-09-30",
+      "review_level": "abstract",
+      "finding": "Post hoc TEMPO mediation using week3 Uosm and month36 eGFR/TKV, non-Japanese n948 and Japanese n138. eGFR indirect effect 2.4 (CI1.2-3.6) vs -0.3 (-2.3 to1.7), respectively.",
+      "limitation": "Same randomized trial, mediator not randomized, causal assumptions and subgroup comparisons need full appraisal. Differences in significance do not establish ethnic interaction."
+    },
+    {
+      "id": "pkd_uric_ratio",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970194/",
+      "pmid": "42970194",
+      "review_level": "retrieved_results_excerpt",
+      "finding": "One-month urine-to-serum urate ratio change associated with later eGFR slope; association attenuated after early Uosm adjustment; sex interaction p=.883.",
+      "limitation": "Result excerpt only; no exact beta2-microglobulin combination, no independent validation or patient-level data accessed."
+    },
+    {
+      "id": "pkd_osm_naive",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41678280/",
+      "pmid": "41678280",
+      "review_level": "retrieved_abstract_excerpt",
+      "finding": "311 initially tolvaptan-naive CysticHK patients with serial serum and urinary osmolality; serum osmolality associated with 40% eGFR decline; urinary osmolality AUC .35 as reported.",
+      "limitation": "Treatment-naive entry differs from treated landmark; inverse marker direction and subsequent treatment must be evaluated before interpreting discrimination."
+    }
+  ],
+  "reappraisals": [
+    {
+      "question_id": "PKD_landmark_tubular_function_increment",
+      "code": "Q61",
+      "prior_path": "research/icd/mechanism_driven_discovery_batch15.json",
+      "decision": "hold_for_independent_landmark_data",
+      "source_ids": [
+        "pkd_uosm_trajectory_verified",
+        "pkd_bmg_verified",
+        "pkd_tempo_mediation_verified",
+        "pkd_uric_ratio",
+        "pkd_osm_naive"
+      ],
+      "overlap": "Early Uosm mediation, longer-term Uosm trajectory, treated cross-sectional tubular biomarkers and early urate ratio/Uosm joint adjustment already studied. Exact locked Uosm+BMG external landmark model not established by inspected sources; do not claim absence.",
+      "remaining_question": "Does a prespecified early Uosm change plus urinary BMG score provide reproducible out-of-sample incremental prediction of subsequent eGFR slope beyond pretreatment slope, Mayo class, renal function, genotype, dose/adherence and hydration?",
+      "estimand": "Prediction from an early fixed landmark; exclude measurements after landmark from predictor construction. Compare nested locked models in independent cohorts; assess calibration and error with uncertainty, not within-cohort significance alone.",
+      "minimum_data": [
+        "Pretreatment renal trajectory and baseline Mayo class/genotype",
+        "Fixed early paired Uosm and BMG/creatinine with collection time, assay and hydration/dose/adherence context",
+        "Subsequent eGFR values with fixed outcome window, censoring and missingness",
+        "Independent cohort with same measurements and compatible clinical context"
+      ],
+      "access": "No accessible linked individual-level Uosm+BMG+subsequent eGFR dataset confirmed. No access request made. Publication abstract review does not establish data availability.",
+      "falsifier": "Direct prior independent validation, no usable independent linked data, or no reproducible incremental prediction after baseline and measurement context adjustment. Insufficient precision is inconclusive.",
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_question_sha256": "b552674bb98e161a336234a79203c2c701c89ee1853358043fa249c927840871"
+    }
+  ]
+}
