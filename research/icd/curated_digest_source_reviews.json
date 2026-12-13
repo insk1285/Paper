@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "policy": "Curated partial-source reviews, not complete full-text appraisal. Reported findings remain study-specific. No claim of novelty, causal equivalence or independent replication.",
+  "review_date": "2026-12-13",
+  "studies": [
+    {
+      "pmid": "37257452",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37257452/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Post-cardiac arrest systemic immune response and 30-day neurological outcome",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "study_design": "Human post-arrest single-cell immune profiling and ex vivo functional experiments.",
+      "reported_findings": "Immune cell states differentiated within 6 h by neurological outcome. Nectin-2-positive monocytes and TIM-3-positive NK cells were associated with poor outcome; ex vivo experiments supported compensatory Nectin-2 feedback on IFN-gamma production.",
+      "reviewer_cautions": [
+        "Clinical association and ex vivo function do not establish treatment efficacy.",
+        "Confirm donor-level outcome and repeated sampling metadata before modeling."
+      ],
+      "dataset": {
+        "id": "GSE200118",
+        "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200118",
+        "public_listing_verified": true,
+        "processed_file_listing": "GSE200118_RAW.tar (H5; 2.6 GB listed)",
+        "files_downloaded": false,
+        "independence_verified": false
+      }
+    },
+    {
+      "pmid": "39630883",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39630883/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Out-of-hospital cardiac arrest neurological injury",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "study_design": "Human cohorts, single-cell RNA sequencing, antigen-specific dNKT characterization and mouse cardiac arrest experiments.",
+      "reported_findings": "Early sulfatide-specific diverse NKT cells were associated with better human neurological outcomes. Cd1d-deficient mice had worse injury; sulfatide treatment improved neurological function in mice.",
+      "reviewer_cautions": [
+        "Separate observational human evidence from causal mouse experiments.",
+        "Check donor overlap with related I-CAN publications and do not assume independent replication."
+      ]
+    },
+    {
+      "pmid": "36803741",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10595445/",
+      "sections_reviewed": [
+        "abstract",
+        "methods and selected results"
+      ],
+      "primary_phenotype": "Chronic thromboembolic pulmonary hypertension (CTEPH), pulmonary endarterectomy fibrothrombotic tissue",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "study_design": "scRNA-seq of surgical tissue from five patients; 12,354 sequenced cells; in vitro vascular cell assays.",
+      "reported_findings": "Inflammatory macrophage and T-cell populations, heterogeneous smooth muscle cells and myofibroblast states were described. Pseudotime suggested a contractile-to-fibrotic transition. PAR1 inhibition reduced cultured smooth muscle and myofibroblast proliferation and migration.",
+      "reviewer_cautions": [
+        "CTEPH is a distinct chronic sequela; do not treat as an acute PE cohort.",
+        "Five donors, not 12,354 independent observations.",
+        "Pseudotime is a trajectory hypothesis rather than lineage tracing."
+      ]
+    },
+    {
+      "pmid": "37332756",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+      "sections_reviewed": [
+        "abstract",
+        "methods",
+        "selected results and discussion"
+      ],
+      "primary_phenotype": "Acute pulmonary embolism before treatment",
+      "target_codes": [
+        "I26"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "study_design": "Serum untargeted UPLC-MS in 19 acute PE, 35 NSTEMI and 14 healthy participants; LASSO and logistic regression.",
+      "reported_findings": "Glycerophosphate shuttle, riboflavin and glycerolipid metabolism were implicated; authors reported an AUC above 0.9 for their metabolite panel.",
+      "reviewer_cautions": [
+        "Small single-center cohort. Check feature selection leakage and external validation before interpreting AUC.",
+        "Do not infer causal metabolic mechanisms from enrichment.",
+        "Confirm raw data accessibility and independent cohort availability."
+      ]
+    },
+    {
+      "pmid": "35848930",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35848930/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Pulmonary embolism genetic and expression associations",
+      "target_codes": [
+        "I26"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "study_design": "European-ancestry GWAS summary evidence, LDSC with protein data described for 3,283 individuals, skeletal muscle and blood TWAS, expression-profile overlap.",
+      "reported_findings": "Five plasma proteins were associated with PE; comparisons across genetic and expression evidence highlighted BMP-family genes.",
+      "reviewer_cautions": [
+        "Association and cross-method overlap do not prove causality.",
+        "Verify tissue relevance, sample overlap, fine-mapping and colocalization before proposing causal targets."
+      ]
+    }
+  ]
+}
