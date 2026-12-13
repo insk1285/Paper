@@ -1,0 +1,38 @@
+{
+  "added_codes": [
+    "A15",
+    "B24",
+    "C18",
+    "C25",
+    "C34",
+    "D25",
+    "D56",
+    "D59",
+    "G35",
+    "G36",
+    "G37",
+    "M17"
+  ],
+  "overlapping_parent_scopes_retained_separately": [
+    {
+      "code": "D57",
+      "dossier_id": "SCD_D57",
+      "source": "mechanism_driven_discovery_batch14.json",
+      "decision": "retain separate phenotype/question record; no duplicate parent coverage"
+    },
+    {
+      "code": "B18",
+      "dossier_id": "CHB_B18",
+      "source": "mechanism_driven_discovery_batch16.json",
+      "decision": "retain separate phenotype/question record; no duplicate parent coverage"
+    },
+    {
+      "code": "H35",
+      "dossier_id": "GA_AMD_H35",
+      "source": "mechanism_driven_discovery_batch18.json",
+      "decision": "retain separate phenotype/question record; no duplicate parent coverage"
+    }
+  ],
+  "new_scope_count": 12,
+  "not_fresh_appraisal": true
+}
