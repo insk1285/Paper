@@ -1,0 +1,4155 @@
+{
+  "codes": 230,
+  "excluded": {
+    "mesh_label_unavailable": 2,
+    "ontology_lexical_conflict": 1
+  },
+  "plan_sha256": "5288c58e784ece837716b5726b34804ea94aea3d2b2abe9f13471f6bde83ed59",
+  "rows": [
+    {
+      "chapter": "I",
+      "code": "A00",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cholera",
+      "mesh_ids": [
+        "D002771"
+      ],
+      "mesh_labels": [
+        "Cholera"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cholera\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cholera\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cholera\"[tiab]) OR \"Cholera\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A03",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Shigellosis",
+      "mesh_ids": [
+        "D004405"
+      ],
+      "mesh_labels": [
+        "Dysentery, Bacillary"
+      ],
+      "queries": {
+        "label_tiab": "(\"Shigellosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dysentery, Bacillary\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Shigellosis\"[tiab]) OR \"Dysentery, Bacillary\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A06",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Amoebiasis",
+      "mesh_ids": [
+        "D000562"
+      ],
+      "mesh_labels": [
+        "Amebiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Amoebiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Amebiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Amoebiasis\"[tiab]) OR \"Amebiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A19",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Miliary tuberculosis",
+      "mesh_ids": [
+        "D014391"
+      ],
+      "mesh_labels": [
+        "Tuberculosis, Miliary"
+      ],
+      "queries": {
+        "label_tiab": "(\"Miliary tuberculosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Tuberculosis, Miliary\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Miliary tuberculosis\"[tiab]) OR \"Tuberculosis, Miliary\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A20",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Plague",
+      "mesh_ids": [
+        "D010930"
+      ],
+      "mesh_labels": [
+        "Plague"
+      ],
+      "queries": {
+        "label_tiab": "(\"Plague\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Plague\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Plague\"[tiab]) OR \"Plague\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A22",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Anthrax",
+      "mesh_ids": [
+        "D000881"
+      ],
+      "mesh_labels": [
+        "Anthrax"
+      ],
+      "queries": {
+        "label_tiab": "(\"Anthrax\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Anthrax\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Anthrax\"[tiab]) OR \"Anthrax\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A23",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Brucellosis",
+      "mesh_ids": [
+        "D002006"
+      ],
+      "mesh_labels": [
+        "Brucellosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Brucellosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Brucellosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Brucellosis\"[tiab]) OR \"Brucellosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A25",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Rat-bite fevers",
+      "mesh_ids": [
+        "D011906"
+      ],
+      "mesh_labels": [
+        "Rat-Bite Fever"
+      ],
+      "queries": {
+        "label_tiab": "(\"Rat-bite fevers\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Rat-Bite Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Rat-bite fevers\"[tiab]) OR \"Rat-Bite Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A26",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Erysipeloid",
+      "mesh_ids": [
+        "D004887"
+      ],
+      "mesh_labels": [
+        "Erysipeloid"
+      ],
+      "queries": {
+        "label_tiab": "(\"Erysipeloid\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Erysipeloid\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Erysipeloid\"[tiab]) OR \"Erysipeloid\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A27",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Leptospirosis",
+      "mesh_ids": [
+        "D007922"
+      ],
+      "mesh_labels": [
+        "Leptospirosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Leptospirosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Leptospirosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Leptospirosis\"[tiab]) OR \"Leptospirosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A32",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Listeriosis",
+      "mesh_ids": [
+        "D008088"
+      ],
+      "mesh_labels": [
+        "Listeriosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Listeriosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Listeriosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Listeriosis\"[tiab]) OR \"Listeriosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A36",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Diphtheria",
+      "mesh_ids": [
+        "D004165"
+      ],
+      "mesh_labels": [
+        "Diphtheria"
+      ],
+      "queries": {
+        "label_tiab": "(\"Diphtheria\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Diphtheria\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Diphtheria\"[tiab]) OR \"Diphtheria\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A37",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Whooping cough",
+      "mesh_ids": [
+        "D014917"
+      ],
+      "mesh_labels": [
+        "Whooping Cough"
+      ],
+      "queries": {
+        "label_tiab": "(\"Whooping cough\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Whooping Cough\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Whooping cough\"[tiab]) OR \"Whooping Cough\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A38",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Scarlet fever",
+      "mesh_ids": [
+        "D012541"
+      ],
+      "mesh_labels": [
+        "Scarlet Fever"
+      ],
+      "queries": {
+        "label_tiab": "(\"Scarlet fever\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Scarlet Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Scarlet fever\"[tiab]) OR \"Scarlet Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A39",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Meningococcal infection",
+      "mesh_ids": [
+        "D008589"
+      ],
+      "mesh_labels": [
+        "Meningococcal Infections"
+      ],
+      "queries": {
+        "label_tiab": "(\"Meningococcal infection\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Meningococcal Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Meningococcal infection\"[tiab]) OR \"Meningococcal Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A42",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Actinomycosis",
+      "mesh_ids": [
+        "D000196"
+      ],
+      "mesh_labels": [
+        "Actinomycosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Actinomycosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Actinomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Actinomycosis\"[tiab]) OR \"Actinomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A43",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Nocardiosis",
+      "mesh_ids": [
+        "D009617"
+      ],
+      "mesh_labels": [
+        "Nocardia Infections"
+      ],
+      "queries": {
+        "label_tiab": "(\"Nocardiosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Nocardia Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Nocardiosis\"[tiab]) OR \"Nocardia Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A44",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Bartonellosis",
+      "mesh_ids": [
+        "D001474"
+      ],
+      "mesh_labels": [
+        "Bartonella Infections"
+      ],
+      "queries": {
+        "label_tiab": "(\"Bartonellosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Bartonella Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Bartonellosis\"[tiab]) OR \"Bartonella Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A46",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Erysipelas",
+      "mesh_ids": [
+        "D004886"
+      ],
+      "mesh_labels": [
+        "Erysipelas"
+      ],
+      "queries": {
+        "label_tiab": "(\"Erysipelas\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Erysipelas\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Erysipelas\"[tiab]) OR \"Erysipelas\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A50",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Congenital syphilis",
+      "mesh_ids": [
+        "D013590"
+      ],
+      "mesh_labels": [
+        "Syphilis, Congenital"
+      ],
+      "queries": {
+        "label_tiab": "(\"Congenital syphilis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Syphilis, Congenital\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Congenital syphilis\"[tiab]) OR \"Syphilis, Congenital\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A57",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Chancroid",
+      "mesh_ids": [
+        "D002602"
+      ],
+      "mesh_labels": [
+        "Chancroid"
+      ],
+      "queries": {
+        "label_tiab": "(\"Chancroid\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Chancroid\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Chancroid\"[tiab]) OR \"Chancroid\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A58",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Granuloma inguinale",
+      "mesh_ids": [
+        "D006100"
+      ],
+      "mesh_labels": [
+        "Granuloma Inguinale"
+      ],
+      "queries": {
+        "label_tiab": "(\"Granuloma inguinale\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Granuloma Inguinale\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Granuloma inguinale\"[tiab]) OR \"Granuloma Inguinale\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A59",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Trichomoniasis",
+      "mesh_ids": [
+        "D014245"
+      ],
+      "mesh_labels": [
+        "Trichomonas Infections"
+      ],
+      "queries": {
+        "label_tiab": "(\"Trichomoniasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Trichomonas Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Trichomoniasis\"[tiab]) OR \"Trichomonas Infections\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A66",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Yaws",
+      "mesh_ids": [
+        "D015001"
+      ],
+      "mesh_labels": [
+        "Yaws"
+      ],
+      "queries": {
+        "label_tiab": "(\"Yaws\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Yaws\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Yaws\"[tiab]) OR \"Yaws\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A68",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Relapsing fevers",
+      "mesh_ids": [
+        "D012061"
+      ],
+      "mesh_labels": [
+        "Relapsing Fever"
+      ],
+      "queries": {
+        "label_tiab": "(\"Relapsing fevers\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Relapsing Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Relapsing fevers\"[tiab]) OR \"Relapsing Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A71",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Trachoma",
+      "mesh_ids": [
+        "D014141"
+      ],
+      "mesh_labels": [
+        "Trachoma"
+      ],
+      "queries": {
+        "label_tiab": "(\"Trachoma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Trachoma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Trachoma\"[tiab]) OR \"Trachoma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A78",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Q fever",
+      "mesh_ids": [
+        "D011778"
+      ],
+      "mesh_labels": [
+        "Q Fever"
+      ],
+      "queries": {
+        "label_tiab": "(\"Q fever\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Q Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Q fever\"[tiab]) OR \"Q Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A80",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Acute poliomyelitis",
+      "mesh_ids": [
+        "D011051"
+      ],
+      "mesh_labels": [
+        "Poliomyelitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Acute poliomyelitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Poliomyelitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Acute poliomyelitis\"[tiab]) OR \"Poliomyelitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A82",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Rabies",
+      "mesh_ids": [
+        "D011818"
+      ],
+      "mesh_labels": [
+        "Rabies"
+      ],
+      "queries": {
+        "label_tiab": "(\"Rabies\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Rabies\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Rabies\"[tiab]) OR \"Rabies\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A87",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Viral meningitis",
+      "mesh_ids": [
+        "D008587"
+      ],
+      "mesh_labels": [
+        "Meningitis, Viral"
+      ],
+      "queries": {
+        "label_tiab": "(\"Viral meningitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Meningitis, Viral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Viral meningitis\"[tiab]) OR \"Meningitis, Viral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A95",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Yellow fever",
+      "mesh_ids": [
+        "D015004"
+      ],
+      "mesh_labels": [
+        "Yellow Fever"
+      ],
+      "queries": {
+        "label_tiab": "(\"Yellow fever\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Yellow Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Yellow fever\"[tiab]) OR \"Yellow Fever\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "A97",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Dengue",
+      "mesh_ids": [
+        "D003715"
+      ],
+      "mesh_labels": [
+        "Dengue"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dengue\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dengue\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dengue\"[tiab]) OR \"Dengue\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B03",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Smallpox",
+      "mesh_ids": [
+        "D012899"
+      ],
+      "mesh_labels": [
+        "Smallpox"
+      ],
+      "queries": {
+        "label_tiab": "(\"Smallpox\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Smallpox\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Smallpox\"[tiab]) OR \"Smallpox\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B04",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Monkeypox",
+      "mesh_ids": [
+        "D045908"
+      ],
+      "mesh_labels": [
+        "Mpox, Monkeypox"
+      ],
+      "queries": {
+        "label_tiab": "(\"Monkeypox\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Mpox, Monkeypox\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Monkeypox\"[tiab]) OR \"Mpox, Monkeypox\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B05",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Measles",
+      "mesh_ids": [
+        "D008457"
+      ],
+      "mesh_labels": [
+        "Measles"
+      ],
+      "queries": {
+        "label_tiab": "(\"Measles\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Measles\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Measles\"[tiab]) OR \"Measles\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B26",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Mumps",
+      "mesh_ids": [
+        "D009107"
+      ],
+      "mesh_labels": [
+        "Mumps"
+      ],
+      "queries": {
+        "label_tiab": "(\"Mumps\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Mumps\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Mumps\"[tiab]) OR \"Mumps\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B27",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Infectious mononucleosis",
+      "mesh_ids": [
+        "D007244"
+      ],
+      "mesh_labels": [
+        "Infectious Mononucleosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Infectious mononucleosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Infectious Mononucleosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Infectious mononucleosis\"[tiab]) OR \"Infectious Mononucleosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B30",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Viral conjunctivitis",
+      "mesh_ids": [
+        "D003236"
+      ],
+      "mesh_labels": [
+        "Conjunctivitis, Viral"
+      ],
+      "queries": {
+        "label_tiab": "(\"Viral conjunctivitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Conjunctivitis, Viral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Viral conjunctivitis\"[tiab]) OR \"Conjunctivitis, Viral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B35",
+      "crosswalk_status": "mondo_only",
+      "label": "Dermatophytosis",
+      "mesh_ids": [
+        "D014005"
+      ],
+      "mesh_labels": [
+        "Tinea"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dermatophytosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Tinea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dermatophytosis\"[tiab]) OR \"Tinea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B37",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Candidiasis",
+      "mesh_ids": [
+        "D002177"
+      ],
+      "mesh_labels": [
+        "Candidiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Candidiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Candidiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Candidiasis\"[tiab]) OR \"Candidiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B38",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Coccidioidomycosis",
+      "mesh_ids": [
+        "D003047"
+      ],
+      "mesh_labels": [
+        "Coccidioidomycosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Coccidioidomycosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Coccidioidomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Coccidioidomycosis\"[tiab]) OR \"Coccidioidomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B39",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Histoplasmosis",
+      "mesh_ids": [
+        "D006660"
+      ],
+      "mesh_labels": [
+        "Histoplasmosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Histoplasmosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Histoplasmosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Histoplasmosis\"[tiab]) OR \"Histoplasmosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B40",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Blastomycosis",
+      "mesh_ids": [
+        "D001759"
+      ],
+      "mesh_labels": [
+        "Blastomycosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Blastomycosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Blastomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Blastomycosis\"[tiab]) OR \"Blastomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B41",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Paracoccidioidomycosis",
+      "mesh_ids": [
+        "D010229"
+      ],
+      "mesh_labels": [
+        "Paracoccidioidomycosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Paracoccidioidomycosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Paracoccidioidomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Paracoccidioidomycosis\"[tiab]) OR \"Paracoccidioidomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B42",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Sporotrichosis",
+      "mesh_ids": [
+        "D013174"
+      ],
+      "mesh_labels": [
+        "Sporotrichosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Sporotrichosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Sporotrichosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Sporotrichosis\"[tiab]) OR \"Sporotrichosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B44",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Aspergillosis",
+      "mesh_ids": [
+        "D001228"
+      ],
+      "mesh_labels": [
+        "Aspergillosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Aspergillosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Aspergillosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Aspergillosis\"[tiab]) OR \"Aspergillosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B45",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cryptococcosis",
+      "mesh_ids": [
+        "D003453"
+      ],
+      "mesh_labels": [
+        "Cryptococcosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cryptococcosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cryptococcosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cryptococcosis\"[tiab]) OR \"Cryptococcosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B46",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Zygomycosis",
+      "mesh_ids": [
+        "D020096"
+      ],
+      "mesh_labels": [
+        "Zygomycosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Zygomycosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Zygomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Zygomycosis\"[tiab]) OR \"Zygomycosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B47",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Mycetoma",
+      "mesh_ids": [
+        "D008271"
+      ],
+      "mesh_labels": [
+        "Mycetoma"
+      ],
+      "queries": {
+        "label_tiab": "(\"Mycetoma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Mycetoma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Mycetoma\"[tiab]) OR \"Mycetoma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B50",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Plasmodium falciparum malaria",
+      "mesh_ids": [
+        "D016778"
+      ],
+      "mesh_labels": [
+        "Malaria, Falciparum"
+      ],
+      "queries": {
+        "label_tiab": "(\"Plasmodium falciparum malaria\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Malaria, Falciparum\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Plasmodium falciparum malaria\"[tiab]) OR \"Malaria, Falciparum\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B51",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Plasmodium vivax malaria",
+      "mesh_ids": [
+        "D016780"
+      ],
+      "mesh_labels": [
+        "Malaria, Vivax"
+      ],
+      "queries": {
+        "label_tiab": "(\"Plasmodium vivax malaria\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Malaria, Vivax\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Plasmodium vivax malaria\"[tiab]) OR \"Malaria, Vivax\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B55",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Leishmaniasis",
+      "mesh_ids": [
+        "D007896"
+      ],
+      "mesh_labels": [
+        "Leishmaniasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Leishmaniasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Leishmaniasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Leishmaniasis\"[tiab]) OR \"Leishmaniasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B56",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "African trypanosomiasis",
+      "mesh_ids": [
+        "D014353"
+      ],
+      "mesh_labels": [
+        "Trypanosomiasis, African"
+      ],
+      "queries": {
+        "label_tiab": "(\"African trypanosomiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Trypanosomiasis, African\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"African trypanosomiasis\"[tiab]) OR \"Trypanosomiasis, African\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B57",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Chagas disease",
+      "mesh_ids": [
+        "D014355"
+      ],
+      "mesh_labels": [
+        "Chagas Disease"
+      ],
+      "queries": {
+        "label_tiab": "(\"Chagas disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Chagas Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Chagas disease\"[tiab]) OR \"Chagas Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B58",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Toxoplasmosis",
+      "mesh_ids": [
+        "D014123"
+      ],
+      "mesh_labels": [
+        "Toxoplasmosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Toxoplasmosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Toxoplasmosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Toxoplasmosis\"[tiab]) OR \"Toxoplasmosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B67",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Echinococcosis",
+      "mesh_ids": [
+        "D004443"
+      ],
+      "mesh_labels": [
+        "Echinococcosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Echinococcosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Echinococcosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Echinococcosis\"[tiab]) OR \"Echinococcosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B68",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Taeniasis",
+      "mesh_ids": [
+        "D013622"
+      ],
+      "mesh_labels": [
+        "Taeniasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Taeniasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Taeniasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Taeniasis\"[tiab]) OR \"Taeniasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B69",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cysticercosis",
+      "mesh_ids": [
+        "D003551"
+      ],
+      "mesh_labels": [
+        "Cysticercosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cysticercosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cysticercosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cysticercosis\"[tiab]) OR \"Cysticercosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B72",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Dracunculiasis",
+      "mesh_ids": [
+        "D004320"
+      ],
+      "mesh_labels": [
+        "Dracunculiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dracunculiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dracunculiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dracunculiasis\"[tiab]) OR \"Dracunculiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B73",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Onchocerciasis",
+      "mesh_ids": [
+        "D009855"
+      ],
+      "mesh_labels": [
+        "Onchocerciasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Onchocerciasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Onchocerciasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Onchocerciasis\"[tiab]) OR \"Onchocerciasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B74",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Filariasis",
+      "mesh_ids": [
+        "D005368"
+      ],
+      "mesh_labels": [
+        "Filariasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Filariasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Filariasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Filariasis\"[tiab]) OR \"Filariasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B75",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Trichinellosis",
+      "mesh_ids": [
+        "D014235"
+      ],
+      "mesh_labels": [
+        "Trichinellosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Trichinellosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Trichinellosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Trichinellosis\"[tiab]) OR \"Trichinellosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B77",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Ascariasis",
+      "mesh_ids": [
+        "D001196"
+      ],
+      "mesh_labels": [
+        "Ascariasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Ascariasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Ascariasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Ascariasis\"[tiab]) OR \"Ascariasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B78",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Strongyloidiasis",
+      "mesh_ids": [
+        "D013322"
+      ],
+      "mesh_labels": [
+        "Strongyloidiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Strongyloidiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Strongyloidiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Strongyloidiasis\"[tiab]) OR \"Strongyloidiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B79",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Trichuriasis",
+      "mesh_ids": [
+        "D014257"
+      ],
+      "mesh_labels": [
+        "Trichuriasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Trichuriasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Trichuriasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Trichuriasis\"[tiab]) OR \"Trichuriasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B80",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Enterobiasis",
+      "mesh_ids": [
+        "D017229"
+      ],
+      "mesh_labels": [
+        "Enterobiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Enterobiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Enterobiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Enterobiasis\"[tiab]) OR \"Enterobiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B86",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Scabies",
+      "mesh_ids": [
+        "D012532"
+      ],
+      "mesh_labels": [
+        "Scabies"
+      ],
+      "queries": {
+        "label_tiab": "(\"Scabies\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Scabies\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Scabies\"[tiab]) OR \"Scabies\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "I",
+      "code": "B87",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Myiasis",
+      "mesh_ids": [
+        "D009198"
+      ],
+      "mesh_labels": [
+        "Myiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Myiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Myiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Myiasis\"[tiab]) OR \"Myiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "II",
+      "code": "C45",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Mesothelioma",
+      "mesh_ids": [
+        "D008654"
+      ],
+      "mesh_labels": [
+        "Mesothelioma"
+      ],
+      "queries": {
+        "label_tiab": "(\"Mesothelioma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Mesothelioma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Mesothelioma\"[tiab]) OR \"Mesothelioma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "II",
+      "code": "C46",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Kaposi sarcoma",
+      "mesh_ids": [
+        "D012514"
+      ],
+      "mesh_labels": [
+        "Sarcoma, Kaposi"
+      ],
+      "queries": {
+        "label_tiab": "(\"Kaposi sarcoma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Sarcoma, Kaposi\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Kaposi sarcoma\"[tiab]) OR \"Sarcoma, Kaposi\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "II",
+      "code": "C50",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Malignant neoplasm of breast",
+      "mesh_ids": [
+        "D001943"
+      ],
+      "mesh_labels": [
+        "Breast Neoplasms"
+      ],
+      "queries": {
+        "label_tiab": "(\"Malignant neoplasm of breast\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Breast Neoplasms\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Malignant neoplasm of breast\"[tiab]) OR \"Breast Neoplasms\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "II",
+      "code": "C81",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Hodgkin lymphoma",
+      "mesh_ids": [
+        "D006689"
+      ],
+      "mesh_labels": [
+        "Hodgkin Disease"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hodgkin lymphoma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hodgkin Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hodgkin lymphoma\"[tiab]) OR \"Hodgkin Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "II",
+      "code": "C82",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Follicular lymphoma",
+      "mesh_ids": [
+        "D008224"
+      ],
+      "mesh_labels": [
+        "Lymphoma, Follicular"
+      ],
+      "queries": {
+        "label_tiab": "(\"Follicular lymphoma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Lymphoma, Follicular\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Follicular lymphoma\"[tiab]) OR \"Lymphoma, Follicular\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "II",
+      "code": "D46",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Myelodysplastic syndromes",
+      "mesh_ids": [
+        "D009190"
+      ],
+      "mesh_labels": [
+        "Myelodysplastic Syndromes"
+      ],
+      "queries": {
+        "label_tiab": "(\"Myelodysplastic syndromes\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Myelodysplastic Syndromes\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Myelodysplastic syndromes\"[tiab]) OR \"Myelodysplastic Syndromes\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "III",
+      "code": "D57",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Sickle-cell disorders",
+      "mesh_ids": [
+        "D000755"
+      ],
+      "mesh_labels": [
+        "Anemia, Sickle Cell"
+      ],
+      "queries": {
+        "label_tiab": "(\"Sickle-cell disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Anemia, Sickle Cell\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Sickle-cell disorders\"[tiab]) OR \"Anemia, Sickle Cell\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "III",
+      "code": "D70",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Agranulocytosis",
+      "mesh_ids": [
+        "D000380"
+      ],
+      "mesh_labels": [
+        "Agranulocytosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Agranulocytosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Agranulocytosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Agranulocytosis\"[tiab]) OR \"Agranulocytosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "III",
+      "code": "D83",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Common variable immunodeficiency",
+      "mesh_ids": [
+        "D017074"
+      ],
+      "mesh_labels": [
+        "Common Variable Immunodeficiency"
+      ],
+      "queries": {
+        "label_tiab": "(\"Common variable immunodeficiency\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Common Variable Immunodeficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Common variable immunodeficiency\"[tiab]) OR \"Common Variable Immunodeficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "III",
+      "code": "D86",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Sarcoidosis",
+      "mesh_ids": [
+        "D012507"
+      ],
+      "mesh_labels": [
+        "Sarcoidosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Sarcoidosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Sarcoidosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Sarcoidosis\"[tiab]) OR \"Sarcoidosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E06",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Thyroiditis",
+      "mesh_ids": [
+        "D013966"
+      ],
+      "mesh_labels": [
+        "Thyroiditis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Thyroiditis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Thyroiditis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Thyroiditis\"[tiab]) OR \"Thyroiditis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E10",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Type 1 diabetes mellitus",
+      "mesh_ids": [
+        "D003922"
+      ],
+      "mesh_labels": [
+        "Diabetes Mellitus, Type 1"
+      ],
+      "queries": {
+        "label_tiab": "(\"Type 1 diabetes mellitus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Diabetes Mellitus, Type 1\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Type 1 diabetes mellitus\"[tiab]) OR \"Diabetes Mellitus, Type 1\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E11",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Type 2 diabetes mellitus",
+      "mesh_ids": [
+        "D003924"
+      ],
+      "mesh_labels": [
+        "Diabetes Mellitus, Type 2"
+      ],
+      "queries": {
+        "label_tiab": "(\"Type 2 diabetes mellitus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Diabetes Mellitus, Type 2\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Type 2 diabetes mellitus\"[tiab]) OR \"Diabetes Mellitus, Type 2\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E20",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Hypoparathyroidism",
+      "mesh_ids": [
+        "D007011"
+      ],
+      "mesh_labels": [
+        "Hypoparathyroidism"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hypoparathyroidism\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hypoparathyroidism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hypoparathyroidism\"[tiab]) OR \"Hypoparathyroidism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E24",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cushing syndrome",
+      "mesh_ids": [
+        "D003480"
+      ],
+      "mesh_labels": [
+        "Cushing Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cushing syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cushing Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cushing syndrome\"[tiab]) OR \"Cushing Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E26",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Hyperaldosteronism",
+      "mesh_ids": [
+        "D006929"
+      ],
+      "mesh_labels": [
+        "Hyperaldosteronism"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hyperaldosteronism\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hyperaldosteronism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hyperaldosteronism\"[tiab]) OR \"Hyperaldosteronism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E40",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Kwashiorkor",
+      "mesh_ids": [
+        "D007732"
+      ],
+      "mesh_labels": [
+        "Kwashiorkor"
+      ],
+      "queries": {
+        "label_tiab": "(\"Kwashiorkor\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Kwashiorkor\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Kwashiorkor\"[tiab]) OR \"Kwashiorkor\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E50",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Vitamin A deficiency",
+      "mesh_ids": [
+        "D014802"
+      ],
+      "mesh_labels": [
+        "Vitamin A Deficiency"
+      ],
+      "queries": {
+        "label_tiab": "(\"Vitamin A deficiency\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Vitamin A Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Vitamin A deficiency\"[tiab]) OR \"Vitamin A Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E51",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Thiamine deficiency",
+      "mesh_ids": [
+        "D013832"
+      ],
+      "mesh_labels": [
+        "Thiamine Deficiency"
+      ],
+      "queries": {
+        "label_tiab": "(\"Thiamine deficiency\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Thiamine Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Thiamine deficiency\"[tiab]) OR \"Thiamine Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E54",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Ascorbic acid deficiency",
+      "mesh_ids": [
+        "D001206"
+      ],
+      "mesh_labels": [
+        "Ascorbic Acid Deficiency"
+      ],
+      "queries": {
+        "label_tiab": "(\"Ascorbic acid deficiency\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Ascorbic Acid Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Ascorbic acid deficiency\"[tiab]) OR \"Ascorbic Acid Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E55",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Vitamin D deficiency",
+      "mesh_ids": [
+        "D014808"
+      ],
+      "mesh_labels": [
+        "Vitamin D Deficiency"
+      ],
+      "queries": {
+        "label_tiab": "(\"Vitamin D deficiency\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Vitamin D Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Vitamin D deficiency\"[tiab]) OR \"Vitamin D Deficiency\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E66",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Obesity",
+      "mesh_ids": [
+        "D009765"
+      ],
+      "mesh_labels": [
+        "Obesity"
+      ],
+      "queries": {
+        "label_tiab": "(\"Obesity\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Obesity\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Obesity\"[tiab]) OR \"Obesity\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E73",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Lactose intolerance",
+      "mesh_ids": [
+        "D007787"
+      ],
+      "mesh_labels": [
+        "Lactose Intolerance"
+      ],
+      "queries": {
+        "label_tiab": "(\"Lactose intolerance\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Lactose Intolerance\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Lactose intolerance\"[tiab]) OR \"Lactose Intolerance\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E84",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cystic fibrosis",
+      "mesh_ids": [
+        "D003550"
+      ],
+      "mesh_labels": [
+        "Cystic Fibrosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cystic fibrosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cystic Fibrosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cystic fibrosis\"[tiab]) OR \"Cystic Fibrosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IV",
+      "code": "E85",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Amyloidosis",
+      "mesh_ids": [
+        "D000686"
+      ],
+      "mesh_labels": [
+        "Amyloidosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Amyloidosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Amyloidosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Amyloidosis\"[tiab]) OR \"Amyloidosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F01",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Vascular dementia",
+      "mesh_ids": [
+        "D015140"
+      ],
+      "mesh_labels": [
+        "Dementia, Vascular"
+      ],
+      "queries": {
+        "label_tiab": "(\"Vascular dementia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dementia, Vascular\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Vascular dementia\"[tiab]) OR \"Dementia, Vascular\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F20",
+      "crosswalk_status": "mondo_only",
+      "label": "Schizophrenia",
+      "mesh_ids": [
+        "D012559"
+      ],
+      "mesh_labels": [
+        "Schizophrenia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Schizophrenia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Schizophrenia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Schizophrenia\"[tiab]) OR \"Schizophrenia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F25",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Schizoaffective disorders",
+      "mesh_ids": [
+        "D011618"
+      ],
+      "mesh_labels": [
+        "Psychotic Disorders"
+      ],
+      "queries": {
+        "label_tiab": "(\"Schizoaffective disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Psychotic Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Schizoaffective disorders\"[tiab]) OR \"Psychotic Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F30",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Manic episode",
+      "mesh_ids": [
+        "D000087122"
+      ],
+      "mesh_labels": [
+        "Mania"
+      ],
+      "queries": {
+        "label_tiab": "(\"Manic episode\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Mania\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Manic episode\"[tiab]) OR \"Mania\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F42",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Obsessive-compulsive disorder",
+      "mesh_ids": [
+        "D009771"
+      ],
+      "mesh_labels": [
+        "Obsessive-Compulsive Disorder"
+      ],
+      "queries": {
+        "label_tiab": "(\"Obsessive-compulsive disorder\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Obsessive-Compulsive Disorder\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Obsessive-compulsive disorder\"[tiab]) OR \"Obsessive-Compulsive Disorder\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F45",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Somatoform disorders",
+      "mesh_ids": [
+        "D013001"
+      ],
+      "mesh_labels": [
+        "Somatoform Disorders"
+      ],
+      "queries": {
+        "label_tiab": "(\"Somatoform disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Somatoform Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Somatoform disorders\"[tiab]) OR \"Somatoform Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F50",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Eating disorders",
+      "mesh_ids": [
+        "D001068"
+      ],
+      "mesh_labels": [
+        "Feeding and Eating Disorders"
+      ],
+      "queries": {
+        "label_tiab": "(\"Eating disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Feeding and Eating Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Eating disorders\"[tiab]) OR \"Feeding and Eating Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F64",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Gender identity disorders",
+      "mesh_ids": [
+        "D000068116"
+      ],
+      "mesh_labels": [
+        "Gender Dysphoria"
+      ],
+      "queries": {
+        "label_tiab": "(\"Gender identity disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Gender Dysphoria\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Gender identity disorders\"[tiab]) OR \"Gender Dysphoria\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F91",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Conduct disorders",
+      "mesh_ids": [
+        "D019955"
+      ],
+      "mesh_labels": [
+        "Conduct Disorder"
+      ],
+      "queries": {
+        "label_tiab": "(\"Conduct disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Conduct Disorder\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Conduct disorders\"[tiab]) OR \"Conduct Disorder\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "V",
+      "code": "F95",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Tic disorders",
+      "mesh_ids": [
+        "D013981"
+      ],
+      "mesh_labels": [
+        "Tic Disorders"
+      ],
+      "queries": {
+        "label_tiab": "(\"Tic disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Tic Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Tic disorders\"[tiab]) OR \"Tic Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G10",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Huntington disease",
+      "mesh_ids": [
+        "D006816"
+      ],
+      "mesh_labels": [
+        "Huntington Disease"
+      ],
+      "queries": {
+        "label_tiab": "(\"Huntington disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Huntington Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Huntington disease\"[tiab]) OR \"Huntington Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G11",
+      "crosswalk_status": "mondo_only",
+      "label": "Hereditary ataxia",
+      "mesh_ids": [
+        "D013132"
+      ],
+      "mesh_labels": [
+        "Spinocerebellar Degenerations"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hereditary ataxia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Spinocerebellar Degenerations\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hereditary ataxia\"[tiab]) OR \"Spinocerebellar Degenerations\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G20",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Parkinson disease",
+      "mesh_ids": [
+        "D010300"
+      ],
+      "mesh_labels": [
+        "Parkinson Disease"
+      ],
+      "queries": {
+        "label_tiab": "(\"Parkinson disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Parkinson Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Parkinson disease\"[tiab]) OR \"Parkinson Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G21",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Secondary parkinsonism",
+      "mesh_ids": [
+        "D010302"
+      ],
+      "mesh_labels": [
+        "Parkinson Disease, Secondary"
+      ],
+      "queries": {
+        "label_tiab": "(\"Secondary parkinsonism\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Parkinson Disease, Secondary\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Secondary parkinsonism\"[tiab]) OR \"Parkinson Disease, Secondary\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G24",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Dystonia",
+      "mesh_ids": [
+        "D004421"
+      ],
+      "mesh_labels": [
+        "Dystonia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dystonia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dystonia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dystonia\"[tiab]) OR \"Dystonia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G30",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Alzheimer disease",
+      "mesh_ids": [
+        "D000544"
+      ],
+      "mesh_labels": [
+        "Alzheimer Disease"
+      ],
+      "queries": {
+        "label_tiab": "(\"Alzheimer disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Alzheimer Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Alzheimer disease\"[tiab]) OR \"Alzheimer Disease\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G35",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Multiple sclerosis",
+      "mesh_ids": [
+        "D009103"
+      ],
+      "mesh_labels": [
+        "Multiple Sclerosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Multiple sclerosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Multiple Sclerosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Multiple sclerosis\"[tiab]) OR \"Multiple Sclerosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G40",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Epilepsy",
+      "mesh_ids": [
+        "D004827"
+      ],
+      "mesh_labels": [
+        "Epilepsy"
+      ],
+      "queries": {
+        "label_tiab": "(\"Epilepsy\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Epilepsy\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Epilepsy\"[tiab]) OR \"Epilepsy\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G41",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Status epilepticus",
+      "mesh_ids": [
+        "D013226"
+      ],
+      "mesh_labels": [
+        "Status Epilepticus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Status epilepticus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Status Epilepticus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Status epilepticus\"[tiab]) OR \"Status Epilepticus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G43",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Migraine",
+      "mesh_ids": [
+        "D008881"
+      ],
+      "mesh_labels": [
+        "Migraine Disorders"
+      ],
+      "queries": {
+        "label_tiab": "(\"Migraine\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Migraine Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Migraine\"[tiab]) OR \"Migraine Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G47",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Sleep disorders",
+      "mesh_ids": [
+        "D012893"
+      ],
+      "mesh_labels": [
+        "Sleep Wake Disorders"
+      ],
+      "queries": {
+        "label_tiab": "(\"Sleep disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Sleep Wake Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Sleep disorders\"[tiab]) OR \"Sleep Wake Disorders\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G51",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Facial nerve disorders",
+      "mesh_ids": [
+        "D005155"
+      ],
+      "mesh_labels": [
+        "Facial Nerve Diseases"
+      ],
+      "queries": {
+        "label_tiab": "(\"Facial nerve disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Facial Nerve Diseases\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Facial nerve disorders\"[tiab]) OR \"Facial Nerve Diseases\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G80",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cerebral palsy",
+      "mesh_ids": [
+        "D002547"
+      ],
+      "mesh_labels": [
+        "Cerebral Palsy"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cerebral palsy\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cerebral Palsy\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cerebral palsy\"[tiab]) OR \"Cerebral Palsy\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G81",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Hemiplegia",
+      "mesh_ids": [
+        "D006429"
+      ],
+      "mesh_labels": [
+        "Hemiplegia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hemiplegia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hemiplegia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hemiplegia\"[tiab]) OR \"Hemiplegia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G91",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Hydrocephalus",
+      "mesh_ids": [
+        "D006849"
+      ],
+      "mesh_labels": [
+        "Hydrocephalus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hydrocephalus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hydrocephalus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hydrocephalus\"[tiab]) OR \"Hydrocephalus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VI",
+      "code": "G92",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Toxic encephalopathy",
+      "mesh_ids": [
+        "D020258"
+      ],
+      "mesh_labels": [
+        "Neurotoxicity Syndromes"
+      ],
+      "queries": {
+        "label_tiab": "(\"Toxic encephalopathy\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Neurotoxicity Syndromes\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Toxic encephalopathy\"[tiab]) OR \"Neurotoxicity Syndromes\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VII",
+      "code": "H10",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Conjunctivitis",
+      "mesh_ids": [
+        "D003231"
+      ],
+      "mesh_labels": [
+        "Conjunctivitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Conjunctivitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Conjunctivitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Conjunctivitis\"[tiab]) OR \"Conjunctivitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VII",
+      "code": "H16",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Keratitis",
+      "mesh_ids": [
+        "D007634"
+      ],
+      "mesh_labels": [
+        "Keratitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Keratitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Keratitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Keratitis\"[tiab]) OR \"Keratitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VII",
+      "code": "H20",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Iridocyclitis",
+      "mesh_ids": [
+        "D015863"
+      ],
+      "mesh_labels": [
+        "Iridocyclitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Iridocyclitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Iridocyclitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Iridocyclitis\"[tiab]) OR \"Iridocyclitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VII",
+      "code": "H40",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Glaucoma",
+      "mesh_ids": [
+        "D005901"
+      ],
+      "mesh_labels": [
+        "Glaucoma"
+      ],
+      "queries": {
+        "label_tiab": "(\"Glaucoma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Glaucoma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Glaucoma\"[tiab]) OR \"Glaucoma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VII",
+      "code": "H46",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Optic neuritis",
+      "mesh_ids": [
+        "D009902"
+      ],
+      "mesh_labels": [
+        "Optic Neuritis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Optic neuritis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Optic Neuritis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Optic neuritis\"[tiab]) OR \"Optic Neuritis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VIII",
+      "code": "H60",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Otitis externa",
+      "mesh_ids": [
+        "D010032"
+      ],
+      "mesh_labels": [
+        "Otitis Externa"
+      ],
+      "queries": {
+        "label_tiab": "(\"Otitis externa\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Otitis Externa\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Otitis externa\"[tiab]) OR \"Otitis Externa\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "VIII",
+      "code": "H80",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Otosclerosis",
+      "mesh_ids": [
+        "D010040"
+      ],
+      "mesh_labels": [
+        "Otosclerosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Otosclerosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Otosclerosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Otosclerosis\"[tiab]) OR \"Otosclerosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I02",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Rheumatic chorea",
+      "mesh_ids": [
+        "D002819"
+      ],
+      "mesh_labels": [
+        "Chorea"
+      ],
+      "queries": {
+        "label_tiab": "(\"Rheumatic chorea\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Chorea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Rheumatic chorea\"[tiab]) OR \"Chorea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I20",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Angina pectoris",
+      "mesh_ids": [
+        "D000787"
+      ],
+      "mesh_labels": [
+        "Angina Pectoris"
+      ],
+      "queries": {
+        "label_tiab": "(\"Angina pectoris\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Angina Pectoris\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Angina pectoris\"[tiab]) OR \"Angina Pectoris\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I26",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Pulmonary embolism",
+      "mesh_ids": [
+        "D011655"
+      ],
+      "mesh_labels": [
+        "Pulmonary Embolism"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pulmonary embolism\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pulmonary Embolism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pulmonary embolism\"[tiab]) OR \"Pulmonary Embolism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I42",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cardiomyopathy",
+      "mesh_ids": [
+        "D009202"
+      ],
+      "mesh_labels": [
+        "Cardiomyopathies"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cardiomyopathy\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cardiomyopathies\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cardiomyopathy\"[tiab]) OR \"Cardiomyopathies\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I46",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cardiac arrest",
+      "mesh_ids": [
+        "D006323"
+      ],
+      "mesh_labels": [
+        "Heart Arrest"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cardiac arrest\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Heart Arrest\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cardiac arrest\"[tiab]) OR \"Heart Arrest\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I47",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Paroxysmal tachycardia",
+      "mesh_ids": [
+        "D013614"
+      ],
+      "mesh_labels": [
+        "Tachycardia, Paroxysmal"
+      ],
+      "queries": {
+        "label_tiab": "(\"Paroxysmal tachycardia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Tachycardia, Paroxysmal\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Paroxysmal tachycardia\"[tiab]) OR \"Tachycardia, Paroxysmal\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I50",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Heart failure",
+      "mesh_ids": [
+        "D006333"
+      ],
+      "mesh_labels": [
+        "Heart Failure"
+      ],
+      "queries": {
+        "label_tiab": "(\"Heart failure\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Heart Failure\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Heart failure\"[tiab]) OR \"Heart Failure\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I63",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cerebral infarction",
+      "mesh_ids": [
+        "D002544"
+      ],
+      "mesh_labels": [
+        "Cerebral Infarction"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cerebral infarction\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cerebral Infarction\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cerebral infarction\"[tiab]) OR \"Cerebral Infarction\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I70",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Atherosclerosis",
+      "mesh_ids": [
+        "D050197"
+      ],
+      "mesh_labels": [
+        "Atherosclerosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Atherosclerosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Atherosclerosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Atherosclerosis\"[tiab]) OR \"Atherosclerosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "IX",
+      "code": "I95",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Hypotension",
+      "mesh_ids": [
+        "D007022"
+      ],
+      "mesh_labels": [
+        "Hypotension"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hypotension\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hypotension\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hypotension\"[tiab]) OR \"Hypotension\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J33",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Nasal polyp",
+      "mesh_ids": [
+        "D009298"
+      ],
+      "mesh_labels": [
+        "Nasal Polyps"
+      ],
+      "queries": {
+        "label_tiab": "(\"Nasal polyp\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Nasal Polyps\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Nasal polyp\"[tiab]) OR \"Nasal Polyps\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J36",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Peritonsillar abscess",
+      "mesh_ids": [
+        "D000039"
+      ],
+      "mesh_labels": [
+        "Peritonsillar Abscess"
+      ],
+      "queries": {
+        "label_tiab": "(\"Peritonsillar abscess\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Peritonsillar Abscess\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Peritonsillar abscess\"[tiab]) OR \"Peritonsillar Abscess\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J43",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Emphysema",
+      "mesh_ids": [
+        "D004646"
+      ],
+      "mesh_labels": [
+        "Emphysema"
+      ],
+      "queries": {
+        "label_tiab": "(\"Emphysema\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Emphysema\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Emphysema\"[tiab]) OR \"Emphysema\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J45",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Asthma",
+      "mesh_ids": [
+        "D001249"
+      ],
+      "mesh_labels": [
+        "Asthma"
+      ],
+      "queries": {
+        "label_tiab": "(\"Asthma\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Asthma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Asthma\"[tiab]) OR \"Asthma\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J46",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Status asthmaticus",
+      "mesh_ids": [
+        "D013224"
+      ],
+      "mesh_labels": [
+        "Status Asthmaticus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Status asthmaticus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Status Asthmaticus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Status asthmaticus\"[tiab]) OR \"Status Asthmaticus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J47",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Bronchiectasis",
+      "mesh_ids": [
+        "D001987"
+      ],
+      "mesh_labels": [
+        "Bronchiectasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Bronchiectasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Bronchiectasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Bronchiectasis\"[tiab]) OR \"Bronchiectasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J60",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Coalworker pneumoconiosis",
+      "mesh_ids": [
+        "D055008"
+      ],
+      "mesh_labels": [
+        "Anthracosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Coalworker pneumoconiosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Anthracosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Coalworker pneumoconiosis\"[tiab]) OR \"Anthracosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J80",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Adult respiratory distress syndrome",
+      "mesh_ids": [
+        "D012128"
+      ],
+      "mesh_labels": [
+        "Respiratory Distress Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Adult respiratory distress syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Respiratory Distress Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Adult respiratory distress syndrome\"[tiab]) OR \"Respiratory Distress Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J86",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Pyothorax",
+      "mesh_ids": [
+        "D016724"
+      ],
+      "mesh_labels": [
+        "Empyema, Pleural"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pyothorax\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Empyema, Pleural\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pyothorax\"[tiab]) OR \"Empyema, Pleural\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "X",
+      "code": "J93",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Pneumothorax",
+      "mesh_ids": [
+        "D011030"
+      ],
+      "mesh_labels": [
+        "Pneumothorax"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pneumothorax\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pneumothorax\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pneumothorax\"[tiab]) OR \"Pneumothorax\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K02",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Dental caries",
+      "mesh_ids": [
+        "D003731"
+      ],
+      "mesh_labels": [
+        "Dental Caries"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dental caries\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dental Caries\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dental caries\"[tiab]) OR \"Dental Caries\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K25",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Gastric ulcer",
+      "mesh_ids": [
+        "D013276"
+      ],
+      "mesh_labels": [
+        "Stomach Ulcer"
+      ],
+      "queries": {
+        "label_tiab": "(\"Gastric ulcer\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Stomach Ulcer\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Gastric ulcer\"[tiab]) OR \"Stomach Ulcer\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K26",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Duodenal ulcer",
+      "mesh_ids": [
+        "D004381"
+      ],
+      "mesh_labels": [
+        "Duodenal Ulcer"
+      ],
+      "queries": {
+        "label_tiab": "(\"Duodenal ulcer\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Duodenal Ulcer\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Duodenal ulcer\"[tiab]) OR \"Duodenal Ulcer\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K40",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Inguinal hernia",
+      "mesh_ids": [
+        "D006552"
+      ],
+      "mesh_labels": [
+        "Hernia, Inguinal"
+      ],
+      "queries": {
+        "label_tiab": "(\"Inguinal hernia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hernia, Inguinal\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Inguinal hernia\"[tiab]) OR \"Hernia, Inguinal\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K41",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Femoral hernia",
+      "mesh_ids": [
+        "D006550"
+      ],
+      "mesh_labels": [
+        "Hernia, Femoral"
+      ],
+      "queries": {
+        "label_tiab": "(\"Femoral hernia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hernia, Femoral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Femoral hernia\"[tiab]) OR \"Hernia, Femoral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K42",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Umbilical hernia",
+      "mesh_ids": [
+        "D006554"
+      ],
+      "mesh_labels": [
+        "Hernia, Umbilical"
+      ],
+      "queries": {
+        "label_tiab": "(\"Umbilical hernia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hernia, Umbilical\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Umbilical hernia\"[tiab]) OR \"Hernia, Umbilical\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K43",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Ventral hernia",
+      "mesh_ids": [
+        "D006555"
+      ],
+      "mesh_labels": [
+        "Hernia, Ventral"
+      ],
+      "queries": {
+        "label_tiab": "(\"Ventral hernia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hernia, Ventral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Ventral hernia\"[tiab]) OR \"Hernia, Ventral\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K44",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Diaphragmatic hernia",
+      "mesh_ids": [
+        "D006548"
+      ],
+      "mesh_labels": [
+        "Hernia, Diaphragmatic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Diaphragmatic hernia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hernia, Diaphragmatic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Diaphragmatic hernia\"[tiab]) OR \"Hernia, Diaphragmatic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K51",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Ulcerative colitis",
+      "mesh_ids": [
+        "D003093"
+      ],
+      "mesh_labels": [
+        "Colitis, Ulcerative"
+      ],
+      "queries": {
+        "label_tiab": "(\"Ulcerative colitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Colitis, Ulcerative\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Ulcerative colitis\"[tiab]) OR \"Colitis, Ulcerative\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K58",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Irritable bowel syndrome",
+      "mesh_ids": [
+        "D043183"
+      ],
+      "mesh_labels": [
+        "Irritable Bowel Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Irritable bowel syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Irritable Bowel Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Irritable bowel syndrome\"[tiab]) OR \"Irritable Bowel Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K65",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Peritonitis",
+      "mesh_ids": [
+        "D010538"
+      ],
+      "mesh_labels": [
+        "Peritonitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Peritonitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Peritonitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Peritonitis\"[tiab]) OR \"Peritonitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K70",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Alcoholic liver disease",
+      "mesh_ids": [
+        "D008108"
+      ],
+      "mesh_labels": [
+        "Liver Diseases, Alcoholic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Alcoholic liver disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Liver Diseases, Alcoholic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Alcoholic liver disease\"[tiab]) OR \"Liver Diseases, Alcoholic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K80",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cholelithiasis",
+      "mesh_ids": [
+        "D002769"
+      ],
+      "mesh_labels": [
+        "Cholelithiasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cholelithiasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cholelithiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cholelithiasis\"[tiab]) OR \"Cholelithiasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K81",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cholecystitis",
+      "mesh_ids": [
+        "D002764"
+      ],
+      "mesh_labels": [
+        "Cholecystitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cholecystitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cholecystitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cholecystitis\"[tiab]) OR \"Cholecystitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XI",
+      "code": "K85",
+      "crosswalk_status": "mondo_only",
+      "label": "Acute pancreatitis",
+      "mesh_ids": [
+        "D010195"
+      ],
+      "mesh_labels": [
+        "Pancreatitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Acute pancreatitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pancreatitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Acute pancreatitis\"[tiab]) OR \"Pancreatitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L00",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Staphylococcal scalded skin syndrome",
+      "mesh_ids": [
+        "D013206"
+      ],
+      "mesh_labels": [
+        "Staphylococcal Scalded Skin Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Staphylococcal scalded skin syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Staphylococcal Scalded Skin Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Staphylococcal scalded skin syndrome\"[tiab]) OR \"Staphylococcal Scalded Skin Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L01",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Impetigo",
+      "mesh_ids": [
+        "D007169"
+      ],
+      "mesh_labels": [
+        "Impetigo"
+      ],
+      "queries": {
+        "label_tiab": "(\"Impetigo\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Impetigo\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Impetigo\"[tiab]) OR \"Impetigo\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L03",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cellulitis",
+      "mesh_ids": [
+        "D002481"
+      ],
+      "mesh_labels": [
+        "Cellulitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cellulitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cellulitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cellulitis\"[tiab]) OR \"Cellulitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L05",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Pilonidal cyst",
+      "mesh_ids": [
+        "D010864"
+      ],
+      "mesh_labels": [
+        "Pilonidal Sinus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pilonidal cyst\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pilonidal Sinus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pilonidal cyst\"[tiab]) OR \"Pilonidal Sinus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L10",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Pemphigus",
+      "mesh_ids": [
+        "D010392"
+      ],
+      "mesh_labels": [
+        "Pemphigus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pemphigus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pemphigus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pemphigus\"[tiab]) OR \"Pemphigus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L12",
+      "crosswalk_status": "mondo_only",
+      "label": "Pemphigoid",
+      "mesh_ids": [
+        "D010391"
+      ],
+      "mesh_labels": [
+        "Pemphigoid, Bullous"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pemphigoid\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pemphigoid, Bullous\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pemphigoid\"[tiab]) OR \"Pemphigoid, Bullous\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L20",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Atopic dermatitis",
+      "mesh_ids": [
+        "D003876"
+      ],
+      "mesh_labels": [
+        "Dermatitis, Atopic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Atopic dermatitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dermatitis, Atopic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Atopic dermatitis\"[tiab]) OR \"Dermatitis, Atopic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L23",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Allergic contact dermatitis",
+      "mesh_ids": [
+        "D017449"
+      ],
+      "mesh_labels": [
+        "Dermatitis, Allergic Contact"
+      ],
+      "queries": {
+        "label_tiab": "(\"Allergic contact dermatitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dermatitis, Allergic Contact\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Allergic contact dermatitis\"[tiab]) OR \"Dermatitis, Allergic Contact\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L26",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Exfoliative dermatitis",
+      "mesh_ids": [
+        "D003873"
+      ],
+      "mesh_labels": [
+        "Dermatitis, Exfoliative"
+      ],
+      "queries": {
+        "label_tiab": "(\"Exfoliative dermatitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dermatitis, Exfoliative\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Exfoliative dermatitis\"[tiab]) OR \"Dermatitis, Exfoliative\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L29",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Pruritus",
+      "mesh_ids": [
+        "D011537"
+      ],
+      "mesh_labels": [
+        "Pruritus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pruritus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pruritus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pruritus\"[tiab]) OR \"Pruritus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L40",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Psoriasis",
+      "mesh_ids": [
+        "D011565"
+      ],
+      "mesh_labels": [
+        "Psoriasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Psoriasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Psoriasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Psoriasis\"[tiab]) OR \"Psoriasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L41",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Parapsoriasis",
+      "mesh_ids": [
+        "D010267"
+      ],
+      "mesh_labels": [
+        "Parapsoriasis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Parapsoriasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Parapsoriasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Parapsoriasis\"[tiab]) OR \"Parapsoriasis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L42",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Pityriasis rosea",
+      "mesh_ids": [
+        "D017515"
+      ],
+      "mesh_labels": [
+        "Pityriasis Rosea"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pityriasis rosea\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pityriasis Rosea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pityriasis rosea\"[tiab]) OR \"Pityriasis Rosea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L43",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Lichen planus",
+      "mesh_ids": [
+        "D008010"
+      ],
+      "mesh_labels": [
+        "Lichen Planus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Lichen planus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Lichen Planus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Lichen planus\"[tiab]) OR \"Lichen Planus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L50",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Urticaria",
+      "mesh_ids": [
+        "D014581"
+      ],
+      "mesh_labels": [
+        "Urticaria"
+      ],
+      "queries": {
+        "label_tiab": "(\"Urticaria\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Urticaria\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Urticaria\"[tiab]) OR \"Urticaria\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L51",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Erythema multiforme",
+      "mesh_ids": [
+        "D004892"
+      ],
+      "mesh_labels": [
+        "Erythema Multiforme"
+      ],
+      "queries": {
+        "label_tiab": "(\"Erythema multiforme\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Erythema Multiforme\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Erythema multiforme\"[tiab]) OR \"Erythema Multiforme\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L52",
+      "crosswalk_status": "mondo_only",
+      "label": "Erythema nodosum",
+      "mesh_ids": [
+        "D004893"
+      ],
+      "mesh_labels": [
+        "Erythema Nodosum"
+      ],
+      "queries": {
+        "label_tiab": "(\"Erythema nodosum\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Erythema Nodosum\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Erythema nodosum\"[tiab]) OR \"Erythema Nodosum\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L55",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Sunburn",
+      "mesh_ids": [
+        "D013471"
+      ],
+      "mesh_labels": [
+        "Sunburn"
+      ],
+      "queries": {
+        "label_tiab": "(\"Sunburn\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Sunburn\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Sunburn\"[tiab]) OR \"Sunburn\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L58",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Radiodermatitis",
+      "mesh_ids": [
+        "D011855"
+      ],
+      "mesh_labels": [
+        "Radiodermatitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Radiodermatitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Radiodermatitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Radiodermatitis\"[tiab]) OR \"Radiodermatitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L63",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Alopecia areata",
+      "mesh_ids": [
+        "D000506"
+      ],
+      "mesh_labels": [
+        "Alopecia Areata"
+      ],
+      "queries": {
+        "label_tiab": "(\"Alopecia areata\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Alopecia Areata\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Alopecia areata\"[tiab]) OR \"Alopecia Areata\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L64",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Androgenic alopecia",
+      "mesh_ids": [
+        "D000505"
+      ],
+      "mesh_labels": [
+        "Alopecia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Androgenic alopecia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Alopecia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Androgenic alopecia\"[tiab]) OR \"Alopecia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L68",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Hypertrichosis",
+      "mesh_ids": [
+        "D006983"
+      ],
+      "mesh_labels": [
+        "Hypertrichosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hypertrichosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hypertrichosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hypertrichosis\"[tiab]) OR \"Hypertrichosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L70",
+      "crosswalk_status": "mondo_only",
+      "label": "Acne",
+      "mesh_ids": [
+        "D000152"
+      ],
+      "mesh_labels": [
+        "Acne Vulgaris"
+      ],
+      "queries": {
+        "label_tiab": "(\"Acne\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Acne Vulgaris\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Acne\"[tiab]) OR \"Acne Vulgaris\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L71",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Rosacea",
+      "mesh_ids": [
+        "D012393"
+      ],
+      "mesh_labels": [
+        "Rosacea"
+      ],
+      "queries": {
+        "label_tiab": "(\"Rosacea\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Rosacea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Rosacea\"[tiab]) OR \"Rosacea\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L80",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Vitiligo",
+      "mesh_ids": [
+        "D014820"
+      ],
+      "mesh_labels": [
+        "Vitiligo"
+      ],
+      "queries": {
+        "label_tiab": "(\"Vitiligo\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Vitiligo\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Vitiligo\"[tiab]) OR \"Vitiligo\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L83",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Acanthosis nigricans",
+      "mesh_ids": [
+        "D000052"
+      ],
+      "mesh_labels": [
+        "Acanthosis Nigricans"
+      ],
+      "queries": {
+        "label_tiab": "(\"Acanthosis nigricans\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Acanthosis Nigricans\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Acanthosis nigricans\"[tiab]) OR \"Acanthosis Nigricans\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XII",
+      "code": "L88",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Pyoderma gangrenosum",
+      "mesh_ids": [
+        "D017511"
+      ],
+      "mesh_labels": [
+        "Pyoderma Gangrenosum"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pyoderma gangrenosum\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pyoderma Gangrenosum\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pyoderma gangrenosum\"[tiab]) OR \"Pyoderma Gangrenosum\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M08",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Juvenile arthritis",
+      "mesh_ids": [
+        "D001171"
+      ],
+      "mesh_labels": [
+        "Arthritis, Juvenile"
+      ],
+      "queries": {
+        "label_tiab": "(\"Juvenile arthritis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Arthritis, Juvenile\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Juvenile arthritis\"[tiab]) OR \"Arthritis, Juvenile\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M10",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Gout",
+      "mesh_ids": [
+        "D006073"
+      ],
+      "mesh_labels": [
+        "Gout"
+      ],
+      "queries": {
+        "label_tiab": "(\"Gout\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Gout\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Gout\"[tiab]) OR \"Gout\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M32",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Systemic lupus erythematosus",
+      "mesh_ids": [
+        "D008180"
+      ],
+      "mesh_labels": [
+        "Lupus Erythematosus, Systemic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Systemic lupus erythematosus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Lupus Erythematosus, Systemic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Systemic lupus erythematosus\"[tiab]) OR \"Lupus Erythematosus, Systemic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M33",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Dermatopolymyositis",
+      "mesh_ids": [
+        "D003882"
+      ],
+      "mesh_labels": [
+        "Dermatomyositis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dermatopolymyositis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Dermatomyositis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dermatopolymyositis\"[tiab]) OR \"Dermatomyositis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M34",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Systemic sclerosis",
+      "mesh_ids": [
+        "D012595"
+      ],
+      "mesh_labels": [
+        "Scleroderma, Systemic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Systemic sclerosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Scleroderma, Systemic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Systemic sclerosis\"[tiab]) OR \"Scleroderma, Systemic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M41",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Scoliosis",
+      "mesh_ids": [
+        "D012600"
+      ],
+      "mesh_labels": [
+        "Scoliosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Scoliosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Scoliosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Scoliosis\"[tiab]) OR \"Scoliosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M42",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Spinal osteochondrosis",
+      "mesh_ids": [
+        "D055035"
+      ],
+      "mesh_labels": [
+        "Spinal Osteochondrosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Spinal osteochondrosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Spinal Osteochondrosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Spinal osteochondrosis\"[tiab]) OR \"Spinal Osteochondrosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M45",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Ankylosing spondylitis",
+      "mesh_ids": [
+        "D013167"
+      ],
+      "mesh_labels": [
+        "Spondylitis, Ankylosing"
+      ],
+      "queries": {
+        "label_tiab": "(\"Ankylosing spondylitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Spondylitis, Ankylosing\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Ankylosing spondylitis\"[tiab]) OR \"Spondylitis, Ankylosing\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M47",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Spondylosis",
+      "mesh_ids": [
+        "D055009"
+      ],
+      "mesh_labels": [
+        "Spondylosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Spondylosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Spondylosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Spondylosis\"[tiab]) OR \"Spondylosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M60",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Myositis",
+      "mesh_ids": [
+        "D009220"
+      ],
+      "mesh_labels": [
+        "Myositis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Myositis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Myositis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Myositis\"[tiab]) OR \"Myositis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M86",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Osteomyelitis",
+      "mesh_ids": [
+        "D010019"
+      ],
+      "mesh_labels": [
+        "Osteomyelitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Osteomyelitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Osteomyelitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Osteomyelitis\"[tiab]) OR \"Osteomyelitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIII",
+      "code": "M87",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Osteonecrosis",
+      "mesh_ids": [
+        "D010020"
+      ],
+      "mesh_labels": [
+        "Osteonecrosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Osteonecrosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Osteonecrosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Osteonecrosis\"[tiab]) OR \"Osteonecrosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N04",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Nephrotic syndrome",
+      "mesh_ids": [
+        "D009404"
+      ],
+      "mesh_labels": [
+        "Nephrotic Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Nephrotic syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Nephrotic Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Nephrotic syndrome\"[tiab]) OR \"Nephrotic Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N17",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Acute renal failure",
+      "mesh_ids": [
+        "D058186"
+      ],
+      "mesh_labels": [
+        "Acute Kidney Injury"
+      ],
+      "queries": {
+        "label_tiab": "(\"Acute renal failure\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Acute Kidney Injury\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Acute renal failure\"[tiab]) OR \"Acute Kidney Injury\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N30",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cystitis",
+      "mesh_ids": [
+        "D003556"
+      ],
+      "mesh_labels": [
+        "Cystitis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cystitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cystitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cystitis\"[tiab]) OR \"Cystitis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N35",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Urethral stricture",
+      "mesh_ids": [
+        "D014525"
+      ],
+      "mesh_labels": [
+        "Urethral Stricture"
+      ],
+      "queries": {
+        "label_tiab": "(\"Urethral stricture\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Urethral Stricture\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Urethral stricture\"[tiab]) OR \"Urethral Stricture\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N46",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Male infertility",
+      "mesh_ids": [
+        "D007248"
+      ],
+      "mesh_labels": [
+        "Infertility, Male"
+      ],
+      "queries": {
+        "label_tiab": "(\"Male infertility\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Infertility, Male\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Male infertility\"[tiab]) OR \"Infertility, Male\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N80",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Endometriosis",
+      "mesh_ids": [
+        "D004715"
+      ],
+      "mesh_labels": [
+        "Endometriosis"
+      ],
+      "queries": {
+        "label_tiab": "(\"Endometriosis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Endometriosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Endometriosis\"[tiab]) OR \"Endometriosis\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N87",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Dysplasia of cervix uteri",
+      "mesh_ids": [
+        "D002578"
+      ],
+      "mesh_labels": [
+        "Uterine Cervical Dysplasia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Dysplasia of cervix uteri\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Uterine Cervical Dysplasia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Dysplasia of cervix uteri\"[tiab]) OR \"Uterine Cervical Dysplasia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XIV",
+      "code": "N97",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Female infertility",
+      "mesh_ids": [
+        "D007247"
+      ],
+      "mesh_labels": [
+        "Infertility, Female"
+      ],
+      "queries": {
+        "label_tiab": "(\"Female infertility\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Infertility, Female\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Female infertility\"[tiab]) OR \"Infertility, Female\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O00",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Ectopic pregnancy",
+      "mesh_ids": [
+        "D011271"
+      ],
+      "mesh_labels": [
+        "Pregnancy, Ectopic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Ectopic pregnancy\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pregnancy, Ectopic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Ectopic pregnancy\"[tiab]) OR \"Pregnancy, Ectopic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O01",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Hydatidiform mole",
+      "mesh_ids": [
+        "D006828"
+      ],
+      "mesh_labels": [
+        "Hydatidiform Mole"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hydatidiform mole\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hydatidiform Mole\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hydatidiform mole\"[tiab]) OR \"Hydatidiform Mole\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O03",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Spontaneous abortion",
+      "mesh_ids": [
+        "D000022"
+      ],
+      "mesh_labels": [
+        "Abortion, Spontaneous"
+      ],
+      "queries": {
+        "label_tiab": "(\"Spontaneous abortion\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Abortion, Spontaneous\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Spontaneous abortion\"[tiab]) OR \"Abortion, Spontaneous\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O14",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Pre-eclampsia",
+      "mesh_ids": [
+        "D011225"
+      ],
+      "mesh_labels": [
+        "Pre-Eclampsia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Pre-eclampsia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pre-Eclampsia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Pre-eclampsia\"[tiab]) OR \"Pre-Eclampsia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O15",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Eclampsia",
+      "mesh_ids": [
+        "D004461"
+      ],
+      "mesh_labels": [
+        "Eclampsia"
+      ],
+      "queries": {
+        "label_tiab": "(\"Eclampsia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Eclampsia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Eclampsia\"[tiab]) OR \"Eclampsia\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O40",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Polyhydramnios",
+      "mesh_ids": [
+        "D006831"
+      ],
+      "mesh_labels": [
+        "Polyhydramnios"
+      ],
+      "queries": {
+        "label_tiab": "(\"Polyhydramnios\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Polyhydramnios\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Polyhydramnios\"[tiab]) OR \"Polyhydramnios\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O44",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Placenta praevia",
+      "mesh_ids": [
+        "D010923"
+      ],
+      "mesh_labels": [
+        "Placenta Previa"
+      ],
+      "queries": {
+        "label_tiab": "(\"Placenta praevia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Placenta Previa\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Placenta praevia\"[tiab]) OR \"Placenta Previa\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XV",
+      "code": "O48",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Prolonged pregnancy",
+      "mesh_ids": [
+        "D011273"
+      ],
+      "mesh_labels": [
+        "Pregnancy, Prolonged"
+      ],
+      "queries": {
+        "label_tiab": "(\"Prolonged pregnancy\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Pregnancy, Prolonged\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Prolonged pregnancy\"[tiab]) OR \"Pregnancy, Prolonged\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVI",
+      "code": "P57",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Kernicterus",
+      "mesh_ids": [
+        "D007647"
+      ],
+      "mesh_labels": [
+        "Kernicterus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Kernicterus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Kernicterus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Kernicterus\"[tiab]) OR \"Kernicterus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q01",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Encephalocele",
+      "mesh_ids": [
+        "D004677"
+      ],
+      "mesh_labels": [
+        "Encephalocele"
+      ],
+      "queries": {
+        "label_tiab": "(\"Encephalocele\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Encephalocele\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Encephalocele\"[tiab]) OR \"Encephalocele\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q02",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Microcephaly",
+      "mesh_ids": [
+        "D008831"
+      ],
+      "mesh_labels": [
+        "Microcephaly"
+      ],
+      "queries": {
+        "label_tiab": "(\"Microcephaly\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Microcephaly\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Microcephaly\"[tiab]) OR \"Microcephaly\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q03",
+      "crosswalk_status": "mondo_only",
+      "label": "Congenital hydrocephalus",
+      "mesh_ids": [
+        "D006849"
+      ],
+      "mesh_labels": [
+        "Hydrocephalus"
+      ],
+      "queries": {
+        "label_tiab": "(\"Congenital hydrocephalus\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hydrocephalus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Congenital hydrocephalus\"[tiab]) OR \"Hydrocephalus\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q05",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Spina bifida",
+      "mesh_ids": [
+        "D016135"
+      ],
+      "mesh_labels": [
+        "Spinal Dysraphism"
+      ],
+      "queries": {
+        "label_tiab": "(\"Spina bifida\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Spinal Dysraphism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Spina bifida\"[tiab]) OR \"Spinal Dysraphism\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q35",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cleft palate",
+      "mesh_ids": [
+        "D002972"
+      ],
+      "mesh_labels": [
+        "Cleft Palate"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cleft palate\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cleft Palate\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cleft palate\"[tiab]) OR \"Cleft Palate\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q36",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cleft lip",
+      "mesh_ids": [
+        "D002971"
+      ],
+      "mesh_labels": [
+        "Cleft Lip"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cleft lip\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Cleft Lip\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cleft lip\"[tiab]) OR \"Cleft Lip\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q54",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Hypospadias",
+      "mesh_ids": [
+        "D007021"
+      ],
+      "mesh_labels": [
+        "Hypospadias"
+      ],
+      "queries": {
+        "label_tiab": "(\"Hypospadias\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Hypospadias\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Hypospadias\"[tiab]) OR \"Hypospadias\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q61",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Cystic kidney disease",
+      "mesh_ids": [
+        "D052177"
+      ],
+      "mesh_labels": [
+        "Kidney Diseases, Cystic"
+      ],
+      "queries": {
+        "label_tiab": "(\"Cystic kidney disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Kidney Diseases, Cystic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Cystic kidney disease\"[tiab]) OR \"Kidney Diseases, Cystic\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q69",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Polydactyly",
+      "mesh_ids": [
+        "D017689"
+      ],
+      "mesh_labels": [
+        "Polydactyly"
+      ],
+      "queries": {
+        "label_tiab": "(\"Polydactyly\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Polydactyly\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Polydactyly\"[tiab]) OR \"Polydactyly\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q70",
+      "crosswalk_status": "lexical_only_candidate",
+      "label": "Syndactyly",
+      "mesh_ids": [
+        "D013576"
+      ],
+      "mesh_labels": [
+        "Syndactyly"
+      ],
+      "queries": {
+        "label_tiab": "(\"Syndactyly\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Syndactyly\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Syndactyly\"[tiab]) OR \"Syndactyly\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q81",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Epidermolysis bullosa",
+      "mesh_ids": [
+        "D004820"
+      ],
+      "mesh_labels": [
+        "Epidermolysis Bullosa"
+      ],
+      "queries": {
+        "label_tiab": "(\"Epidermolysis bullosa\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Epidermolysis Bullosa\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Epidermolysis bullosa\"[tiab]) OR \"Epidermolysis Bullosa\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q90",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Down syndrome",
+      "mesh_ids": [
+        "D004314"
+      ],
+      "mesh_labels": [
+        "Down Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Down syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Down Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Down syndrome\"[tiab]) OR \"Down Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q96",
+      "crosswalk_status": "concordant_candidate",
+      "label": "Turner syndrome",
+      "mesh_ids": [
+        "D014424"
+      ],
+      "mesh_labels": [
+        "Turner Syndrome"
+      ],
+      "queries": {
+        "label_tiab": "(\"Turner syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "mesh": "(\"Turner Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "union": "((\"Turner syndrome\"[tiab]) OR \"Turner Syndrome\"[MeSH Terms]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])"
+      },
+      "unlabeled_mesh_ids": []
+    }
+  ],
+  "version": "icd-mapping-sensitivity-v1",
+  "window": [
+    "2021/01/01",
+    "2025/12/31"
+  ]
+}
