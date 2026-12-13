@@ -2057,6 +2057,420 @@
       "scientific_adequacy_validated": false,
       "validated_novelty": false,
       "research_ready": false
+    },
+    {
+      "id": "EXIT_AP_K85",
+      "code_candidate": "K85",
+      "scope": "Acute pancreatitis, with AP plus SIRS and severe AP separately identified; biliary, alcohol-related and hypertriglyceridemic etiologies not pooled for causal response claims.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Separate acinar initiating injury and subsequent immune-endothelial dysfunction."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Etiology, severity and inflammatory markers are distinct axes; no automatic assignment."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct human tissue, clinical cohort and organ-failure prediction evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "2015 mechanistic publication predates CARPO enrollment; private decision not inferred."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Primary-null CARPO and WATERFALL safety finding distinguished from planned development and supportive care trials."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Acute versus chronic pancreatitis injury/repair differ; common biliary trigger not equivalent to gallstone symptoms."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Incremental external value of an early endothelial panel beyond validated clinical organ-failure model needs exact overlap review."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing direct endothelial marker and severity studies strongly constrain generic novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "AP_endothelium_increment_external"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "AP_K85",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch21.json",
+      "prior_dossier_json_sha256": "eca2667ccb3027a7a084168364d5da7b6b7e5c7a540f8fa08ec6c3e4e51f4892",
+      "source_ids": [
+        "ap_orai1",
+        "ap_ca_review",
+        "ap_carpo",
+        "ap_carpo_mirror",
+        "ap_next_design",
+        "ap_pipeline",
+        "ap_waterfall",
+        "ap_fluid_korea",
+        "ap_lipid_registry",
+        "ap_organ_model",
+        "ap_endothelial_tnf",
+        "ap_endothelial_prediction"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; preserve original question links.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_CP_K86",
+      "code_candidate": "K86",
+      "scope": "Chronic pancreatitis (including obstructive and nonobstructive pain, hereditary/idiopathic etiologies); provisional K86 context not all other pancreatic disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Fibroinflammation and altered pain processing distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Hereditary/idiopathic risk, tissue cell states and dynamic pain phenotypes differentiated."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct single-cell/CITE/TCR and longitudinal pain evidence identified."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical academic trial context known, registry/sponsor chronology incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Surgery, pregabalin and enzyme trials have distinct inclusion and outcomes; primary null and exploratory negative prediction retained."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "CP and PDAC fibroblast differences already compared, not evidence of individual malignant progression."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact independent longitudinal joint structural/QST prediction or tissue-outcome link needs verification."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct prior dynamic QST and immune state work; no generic subgroup novelty."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "CP_dynamic_QST_structure_overlap"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "CP_K86",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch21.json",
+      "prior_dossier_json_sha256": "eca2667ccb3027a7a084168364d5da7b6b7e5c7a540f8fa08ec6c3e4e51f4892",
+      "source_ids": [
+        "cp_genetics",
+        "cp_acinar",
+        "cp_spatial",
+        "cp_immune",
+        "cp_geo",
+        "cp_stroma",
+        "cp_escape",
+        "cp_escape_long",
+        "cp_pregabalin",
+        "cp_nepert",
+        "cp_qst_clusters",
+        "cp_qst_multicenter",
+        "cp_qst_long"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; preserve original question links.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_CHOLELITHIASIS_K80",
+      "code_candidate": "K80",
+      "scope": "Uncomplicated symptomatic gallbladder stones; obesity-related formation and post-bariatric prevention separate; CBD stones, cholecystitis, cholangitis and pancreatitis not merged.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Stone formation and symptom attribution distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Stone site/composition, metabolic context and genetic susceptibility are not equivalent validated symptom subtypes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Genetic, multi-omics and clinical model evidence including negative results."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Academic trial conduct and funding recorded; original registration/sponsor readbacks incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Clinical strategy trials and prevention RCT/meta-analysis separate; no current commercial pipeline completeness claimed."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Biliary disease may initiate AP but uncomplicated symptoms and severe AP outcomes differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently specific new molecular-to-symptom question justified by current accessible evidence."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct formation multi-omics and pain model evidence; do not force a candidate."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "CHOLELITHIASIS_K80",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch21.json",
+      "prior_dossier_json_sha256": "eca2667ccb3027a7a084168364d5da7b6b7e5c7a540f8fa08ec6c3e4e51f4892",
+      "source_ids": [
+        "gs_gwas",
+        "gs_baria",
+        "gs_microbiome",
+        "gs_cbd_pilot",
+        "gs_cgall",
+        "gs_cgall_hta",
+        "gs_secure",
+        "gs_perfect",
+        "gs_success",
+        "gs_success_long",
+        "gs_upgrade",
+        "gs_upgrade_markers",
+        "gs_upgrade_meta"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; preserve original question links.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_COPD_J44",
+      "code_candidate": "J44",
+      "scope": "COPD with frequent exacerbations despite inhaled maintenance therapy, emphasizing trial-defined eosinophilic phenotype; non-eosinophilic, asthma, emphysema and chronic bronchitis distinctions retained.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Differentiate type 2 inflammation from multifactorial airflow obstruction and structural injury."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Trial eosinophilic enrichment and airway molecular signatures distinct; not validated mutually exclusive subtypes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Historical and contemporary epithelial RNA-seq, biomarkers and longitudinal variability evidence."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Public 2015/2017 antecedents precede verified MATINEE start; other direct registry start dates incomplete."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Positive selected-population trials and earlier nulls; indirect comparisons not head-to-head."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Compare asthma T2 signature and COPD directly published; avoid treating disease labels as interchangeable."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently specific new question identified without full biomarker and trial-correlative overlap review."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Generic eosinophil/FeNO and drug comparison proposals overlap existing work."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "COPD_J44",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch22.json",
+      "prior_dossier_json_sha256": "4d87e099a70279c31d4b6647f3228ea75d16b83d295c974d88c88d10b1da18d4",
+      "source_ids": [
+        "copd_t2s",
+        "copd_metrex_metreo",
+        "copd_benra",
+        "copd_boreas",
+        "copd_notus",
+        "copd_dupi_pool",
+        "copd_matinee",
+        "copd_matinee_registry",
+        "copd_disarm",
+        "copd_boreas_biomarkers",
+        "copd_dupi_spirometry",
+        "copd_bec_variability",
+        "copd_itc",
+        "copd_maic"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; preserve original question links.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_SIL_J62",
+      "code_candidate": "J62",
+      "scope": "Silicosis due to occupational crystalline silica exposure, especially engineered-stone associated disease; distinguish simple silicosis and PMF, other pneumoconioses and exposure histories.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Separate initial silica injury from persistent inflammation and fibrotic remodeling."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Cell states, PMF and exposure phenotype recorded separately; no clinical endotype assignment."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Human/model single-cell and spatial research, longitudinal progression, Korean series reviewed."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Documented pilot start and EU protocol record; newer mechanisms postdate these programs."
+        },
+        "clinical_outcomes_competition": {
+          "state": "followup_required",
+          "finding": "Two repurposing programs with stale/limited status or no results; current complete clinical landscape not established."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Shared fibrotic and macrophage pathways with ILD cannot establish disease-specific transfer; exposure context differs from HP."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "External prognostic increment after exposure cessation not established from reviewed abstracts."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing direct SPP1 severity and molecular-state research; exact longitudinal overlap search and data access required."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "SIL_post_cessation_SPP1_external_increment"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "SIL_J62",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch22.json",
+      "prior_dossier_json_sha256": "4d87e099a70279c31d4b6647f3228ea75d16b83d295c974d88c88d10b1da18d4",
+      "source_ids": [
+        "sil_progress",
+        "sil_korea",
+        "sil_niche",
+        "sil_spp1",
+        "sil_atf3",
+        "sil_c3a",
+        "sil_eu",
+        "sil_pir_mirror",
+        "sil_nipps_registry"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; preserve original question links.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_HP_J67",
+      "code_candidate": "J67",
+      "scope": "Hypersensitivity pneumonitis due to organic or other inhaled antigens; distinguish nonfibrotic, fibrotic and progressive fibrotic HP, identified versus unidentified antigen, other ILDs excluded.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Antigen-related immune injury and fibrotic progression distinguished."
+        },
+        "molecular_subtype": {
+          "state": "followup_required",
+          "finding": "Preprint endotypes require peer review and independent appraisal; clinical fibrosis/exposure axes separate."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Clinical cohorts and emerging multi-omics preprint, with different evidence levels."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct pirfenidone registry and INBUILD publication recruitment timing; distinguish protocol publication date."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "HP-specific underpowered primary null and INBUILD imprecise subgroup; termination reason distinguished."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Compare progressive fibrotic phenotypes without equating HP, silicosis and IPF mechanisms."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No distinct hypothesis established beyond endotype-validation and treatment-confounding question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct preprint and cohort studies overlap; evaluate peer-reviewed update, cohort independence and exact model."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "HP_preprint_endotype_validation_gate"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "HP_J67",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch22.json",
+      "prior_dossier_json_sha256": "4d87e099a70279c31d4b6647f3228ea75d16b83d295c974d88c88d10b1da18d4",
+      "source_ids": [
+        "hp_avoid",
+        "hp_inbuild",
+        "hp_pir",
+        "hp_pir_registry",
+        "hp_pir_protocol",
+        "hp_ppfe",
+        "hp_ppf",
+        "hp_endotype_preprint",
+        "hp_korean_guideline"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; preserve original question links.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
     }
   ]
 }

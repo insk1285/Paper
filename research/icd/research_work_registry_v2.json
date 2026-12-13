@@ -35,7 +35,7 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "78 scoped parent-code exits (48 fresh, 30 inherited). Six new archive-based scoped appraisals, 6 inherited scopes; no parent scientific completion."
+      "evidence": "90 scoped parent-code exits (54 fresh, 36 inherited). Six new archive-based appraisals, 6 inherited scopes; no parent completion."
     },
     {
       "id": "A06",
@@ -100,7 +100,7 @@
       "area": "clinical",
       "title": "Approved, ongoing and negative evidence comparison",
       "status": "in_progress",
-      "evidence": "EFZO-FIT phase3 steroid-sparing primary null in 2026, ASPEN positive exacerbation endpoint, MIRROR response/immunogenicity and scoped CF trials. Separate registry and published populations."
+      "evidence": "LEAP002 dual primary thresholds missed despite nominal p<.05; LEAP012 intermediate PFS and OS separate. VITAL null primary and nested HRP analysis, PHOENIX age interaction and LY17 arm-level safety stop distinguish evidence roles."
     },
     {
       "id": "B09",
@@ -134,21 +134,21 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "36 question records across current main, 21 conditional and 15 held. Six new scoped reviews advance without forced leads."
+      "evidence": "40 question records, 21 effective conditional and 19 effective held; two prior conditional questions held for linked data after direct overlap review; no forced leads."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "28 retrieved abstracts directly linked to exact source XML hashes and section locators; broad existing overlap in six scoped phenotypes; current exhaustive novelty review not completed."
+      "evidence": "28 actual retrieved abstracts with source hashes and section locators; nine external source records across two reappraisals (K51 and N80), current data access holds. No novelty approval."
     },
     {
       "id": "D01",
       "area": "validation",
       "title": "Public data or new experiment feasibility",
       "status": "in_progress",
-      "evidence": "GSE135893 metadata downloaded and 114396 cells/30 sample keys audited; HAS1-high concentrated in one sample, consistent with earlier same-source analysis. Donor independence and outcomes not verified."
+      "evidence": "K51 ELEVATE participant data subject to sponsor request/review; N80 paired molecular/CSI/pain cohort unconfirmed. Precise required fields and falsifiers retained; no participant-level data acquired."
     },
     {
       "id": "D02",
@@ -180,7 +180,7 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch18/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch19/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
   }
 }

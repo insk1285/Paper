@@ -1,0 +1,183 @@
+{
+  "disease_categories": 1298,
+  "special_categories_excluded_from_mechanism_denominator": 792,
+  "criteria_routes": 10384,
+  "criteria_state_counts": {
+    "pathogenesis": {
+      "source_candidate_only": 255,
+      "source_missing_or_unmapped": 953,
+      "inherited_scoped_review": 36,
+      "scoped_review": 54
+    },
+    "molecular_subtype": {
+      "source_candidate_only": 199,
+      "source_missing_or_unmapped": 1009,
+      "inherited_scoped_review": 35,
+      "scoped_review": 54,
+      "followup_required": 1
+    },
+    "academic_knowledge": {
+      "source_candidate_only": 263,
+      "source_missing_or_unmapped": 945,
+      "inherited_scoped_review": 36,
+      "scoped_review": 54
+    },
+    "clinical_origin": {
+      "source_candidate_only": 542,
+      "source_missing_or_unmapped": 666,
+      "inherited_scoped_review": 26,
+      "followup_required": 48,
+      "scoped_review": 16
+    },
+    "clinical_outcomes_competition": {
+      "source_candidate_only": 542,
+      "source_missing_or_unmapped": 666,
+      "inherited_scoped_review": 35,
+      "scoped_review": 54,
+      "followup_required": 1
+    },
+    "cross_disease": {
+      "source_candidate_only": 370,
+      "source_missing_or_unmapped": 838,
+      "inherited_scoped_review": 24,
+      "scoped_review": 46,
+      "followup_required": 20
+    },
+    "research_gap": {
+      "source_candidate_only": 243,
+      "source_missing_or_unmapped": 965,
+      "followup_required": 77,
+      "scoped_review": 5,
+      "inherited_scoped_review": 8
+    },
+    "preliminary_novelty": {
+      "source_missing_or_unmapped": 1198,
+      "followup_required": 83,
+      "inherited_scoped_review": 7,
+      "source_candidate_only": 10
+    }
+  },
+  "route_counts": {
+    "source_appraisal_ready": 263,
+    "retrieve_and_scope_academic_sources": 945,
+    "level2_conditional": 21,
+    "move_on_existing_overlap": 60,
+    "move_on_missing_specific_gap": 5,
+    "move_on_missing_evidence": 4
+  },
+  "academic_candidate_codes": 306,
+  "clinical_candidate_codes": 622,
+  "subtype_reference_codes": 33,
+  "prior_mechanism_dossier_codes": 39,
+  "legacy_review_codes": 10,
+  "scoped_new_level1_review_codes": 6,
+  "scoped_new_dispositions": {
+    "move_on_existing_overlap": 5,
+    "move_on_missing_specific_gap": 1
+  },
+  "cumulative_fresh_scoped_review_codes": 54,
+  "inherited_exit_record_codes": 36,
+  "cumulative_scoped_exit_record_codes": 90,
+  "level2_new_conditional_questions": 0,
+  "cumulative_level1_conditional_questions": 5,
+  "inherited_conditional_questions_routed": 16,
+  "source_records_reviewed_in_batch": 28,
+  "registry_records_verified": 0,
+  "level1_batches": [
+    {
+      "file": "level1_learning_batch13.json",
+      "sha256": "f9201dde87249a72af28648feb48245bb6b1ec1c3ac7ae57a25a34387d01ff2d",
+      "scoped_codes": 8,
+      "source_records": 35,
+      "registry_records": 12,
+      "dispositions": {
+        "level2_conditional": 2,
+        "move_on_existing_overlap": 5,
+        "move_on_missing_specific_gap": 1
+      },
+      "conditional_questions": 2
+    },
+    {
+      "file": "level1_learning_batch14.json",
+      "sha256": "c8e7204fb28a8e6d2800bdc0487e62690ae05cd9355ffd3ab70c59c7b6efbbd1",
+      "scoped_codes": 10,
+      "source_records": 46,
+      "registry_records": 19,
+      "dispositions": {
+        "move_on_existing_overlap": 7,
+        "move_on_missing_specific_gap": 1,
+        "level2_conditional": 2
+      },
+      "conditional_questions": 2
+    },
+    {
+      "file": "level1_learning_batch15.json",
+      "sha256": "67944ad249b0b0941a182d296e055a0d423e5c8355c927332250ef9a84d4bd5c",
+      "scoped_codes": 10,
+      "source_records": 56,
+      "registry_records": 17,
+      "dispositions": {
+        "move_on_existing_overlap": 8,
+        "level2_conditional": 1,
+        "move_on_missing_specific_gap": 1
+      },
+      "conditional_questions": 1
+    },
+    {
+      "file": "level1_learning_batch16.json",
+      "sha256": "c7440d9264fc11e0ca8a7ccfcceeff5886cb0a33241bcc12669c700f252ccf8b",
+      "scoped_codes": 8,
+      "source_records": 38,
+      "registry_records": 16,
+      "dispositions": {
+        "move_on_existing_overlap": 8
+      },
+      "conditional_questions": 0
+    },
+    {
+      "file": "level1_learning_batch17.json",
+      "sha256": "f210b00b3408198ab95f40c0f3dcc605b9820a3a516adce576c6e764bbde6666",
+      "scoped_codes": 6,
+      "source_records": 30,
+      "registry_records": 10,
+      "dispositions": {
+        "move_on_existing_overlap": 5,
+        "move_on_missing_specific_gap": 1
+      },
+      "conditional_questions": 0
+    },
+    {
+      "file": "level1_learning_batch18.json",
+      "sha256": "33ddb97317643a654d8ebcbfc9d591e691672b2e98a09ff4ba9fa2e7d58d6007",
+      "scoped_codes": 6,
+      "source_records": 28,
+      "registry_records": 0,
+      "dispositions": {
+        "move_on_existing_overlap": 6
+      },
+      "conditional_questions": 0
+    },
+    {
+      "file": "level1_learning_batch19.json",
+      "sha256": "e32aa601023736798a178c3be5816d3ed25bc439e4fd4ab89de49c02076883af",
+      "scoped_codes": 6,
+      "source_records": 28,
+      "registry_records": 0,
+      "dispositions": {
+        "move_on_existing_overlap": 5,
+        "move_on_missing_specific_gap": 1
+      },
+      "conditional_questions": 0
+    }
+  ],
+  "parent_disease_learning_complete": 0,
+  "validated_novelty": 0,
+  "research_ready": 0,
+  "source_digest_summary_sha256": "5c190cc9f9de86646385e98e113017955f9ebbd177f10b521b7c3a908ecd9189",
+  "source_clinical_atlas_summary_sha256": "d181ce717f51707958beeedd21b47879b391357dc7b29bd16d9fd96b70ae1c29",
+  "source_category_knowledge_sha256": "cadaae530e89ace4438f503c7d452d48eb4e7caa6b249fd061168e817af6bd98",
+  "source_atlas_sha256": "467f14c9ef94907cb8cfd0f76961dde99bcdd8b753de6410903921d2df80a5cc",
+  "digest_source_run": 49110662377,
+  "clinical_atlas_literature_source_run": 49095732789,
+  "notes": "Different snapshot ages intentionally preserved. All routes are qualitative work queues, not science completion. Special categories remain in original Atlas."
+}
