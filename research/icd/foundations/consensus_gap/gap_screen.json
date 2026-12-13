@@ -1,6 +1,666 @@
 {
   "candidate_gaps": [
     {
+      "chapter": "I",
+      "code": "A82",
+      "denominator_source": {
+        "count": 2978,
+        "status": "ok"
+      },
+      "expected": 11.247,
+      "label": "Rabies",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "M08",
+        "N30",
+        "O00",
+        "B35",
+        "Q61",
+        "L03",
+        "I02",
+        "K70",
+        "C45",
+        "G51"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 2978,
+      "same_chapter": {
+        "expected": 5.886,
+        "peers": [
+          "B35",
+          "B06",
+          "B01",
+          "A36",
+          "B74",
+          "B51",
+          "B65",
+          "B57",
+          "B05",
+          "A30"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "gwas",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "I",
+      "code": "A97",
+      "denominator_source": {
+        "count": 10595,
+        "status": "ok"
+      },
+      "expected": 20.849,
+      "label": "Dengue",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "M41",
+        "E85",
+        "B55",
+        "G91",
+        "Q03",
+        "Q90",
+        "M34",
+        "N80",
+        "G10",
+        "Q35"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 10595,
+      "same_chapter": {
+        "expected": null,
+        "peers": [
+          "B55",
+          "B37"
+        ],
+        "ratio": null,
+        "status": "insufficient_peers"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "mr",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "I",
+      "code": "B55",
+      "denominator_source": {
+        "count": 6933,
+        "status": "ok"
+      },
+      "expected": 14.343,
+      "label": "Leishmaniasis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "J43",
+        "Q35",
+        "G10",
+        "B37",
+        "M60",
+        "H16",
+        "D86",
+        "M34",
+        "M41",
+        "A97"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 6933,
+      "same_chapter": {
+        "expected": 1.875,
+        "peers": [
+          "B37",
+          "A97",
+          "B57",
+          "A30",
+          "A00",
+          "B05",
+          "B44",
+          "B50",
+          "B65",
+          "B01"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "mr",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "I",
+      "code": "B57",
+      "denominator_source": {
+        "count": 5238,
+        "status": "ok"
+      },
+      "expected": 12.646,
+      "label": "Chagas disease",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "G24",
+        "Q36",
+        "M87",
+        "N04",
+        "B01",
+        "F01",
+        "K35",
+        "M60",
+        "H16",
+        "A30"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 5238,
+      "same_chapter": {
+        "expected": 1.903,
+        "peers": [
+          "B01",
+          "A30",
+          "B05",
+          "B02",
+          "B65",
+          "B55",
+          "B44",
+          "A00",
+          "B37",
+          "A82"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "mr",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "V",
+      "code": "F45",
+      "denominator_source": {
+        "count": 1841,
+        "status": "ok"
+      },
+      "expected": 18.427,
+      "label": "Somatoform disorders",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "B74",
+        "A80",
+        "B06",
+        "N87",
+        "A36",
+        "B35",
+        "C46",
+        "B26",
+        "A39",
+        "A82"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 1841,
+      "same_chapter": {
+        "expected": null,
+        "peers": [],
+        "ratio": null,
+        "status": "insufficient_peers"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "VI",
+      "code": "G24",
+      "denominator_source": {
+        "count": 5293,
+        "status": "ok"
+      },
+      "expected": 12.779,
+      "label": "Dystonia",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "M87",
+        "B57",
+        "Q36",
+        "N04",
+        "H16",
+        "M60",
+        "G10",
+        "B01",
+        "K35",
+        "A30"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 5293,
+      "same_chapter": {
+        "expected": 8.94,
+        "peers": [
+          "G10",
+          "G41",
+          "G51",
+          "G92",
+          "G91",
+          "G80"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "mr",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "IX",
+      "code": "I46",
+      "denominator_source": {
+        "count": 22280,
+        "status": "ok"
+      },
+      "expected": 14.992,
+      "label": "Cardiac arrest",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "H40",
+        "I21",
+        "L40",
+        "K50",
+        "G35",
+        "M32",
+        "L93",
+        "E10",
+        "J80",
+        "K85"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 22280,
+      "same_chapter": {
+        "expected": 7.376,
+        "peers": [
+          "I21",
+          "I26",
+          "I63",
+          "I42",
+          "I70"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "spatial",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XI",
+      "code": "K40",
+      "denominator_source": {
+        "count": 4097,
+        "status": "ok"
+      },
+      "expected": 10.916,
+      "label": "Inguinal hernia",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "K58",
+        "D46",
+        "M45",
+        "H10",
+        "C45",
+        "L50",
+        "N30",
+        "C82",
+        "B02",
+        "G51"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 4097,
+      "same_chapter": {
+        "expected": 16.815,
+        "peers": [
+          "K58",
+          "K43",
+          "K35",
+          "K80"
+        ],
+        "ratio": 0.0,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "metabolomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XI",
+      "code": "K40",
+      "denominator_source": {
+        "count": 4097,
+        "status": "ok"
+      },
+      "expected": 15.036,
+      "label": "Inguinal hernia",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "K58",
+        "D46",
+        "M45",
+        "H10",
+        "C45",
+        "L50",
+        "N30",
+        "C82",
+        "B02",
+        "G51"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 4097,
+      "same_chapter": {
+        "expected": 5.126,
+        "peers": [
+          "K58",
+          "K43",
+          "K35",
+          "K80"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "proteomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XI",
+      "code": "K43",
+      "denominator_source": {
+        "count": 2742,
+        "status": "ok"
+      },
+      "expected": 10.7,
+      "label": "Ventral hernia",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "O42",
+        "L43",
+        "M47",
+        "N30",
+        "J33",
+        "E20",
+        "L80",
+        "B35",
+        "Q96",
+        "M08"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 2742,
+      "same_chapter": {
+        "expected": 28.893,
+        "peers": [
+          "K40",
+          "K70",
+          "K81",
+          "K30"
+        ],
+        "ratio": 0.0,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "metabolomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XI",
+      "code": "K43",
+      "denominator_source": {
+        "count": 2742,
+        "status": "ok"
+      },
+      "expected": 14.743,
+      "label": "Ventral hernia",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "O42",
+        "L43",
+        "M47",
+        "N30",
+        "J33",
+        "E20",
+        "L80",
+        "B35",
+        "Q96",
+        "M08"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 2742,
+      "same_chapter": {
+        "expected": 5.437,
+        "peers": [
+          "K40",
+          "K70",
+          "K81",
+          "K30"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "proteomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XII",
+      "code": "L03",
+      "denominator_source": {
+        "count": 3289,
+        "status": "ok"
+      },
+      "expected": 11.584,
+      "label": "Cellulitis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "H46",
+        "K70",
+        "M33",
+        "G41",
+        "Q61",
+        "M08",
+        "O00",
+        "L23",
+        "A82",
+        "I02"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 3289,
+      "same_chapter": {
+        "expected": 7.339,
+        "peers": [
+          "L23",
+          "L43",
+          "L10",
+          "L80",
+          "L12",
+          "L50"
+        ],
+        "ratio": 0.0,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "metabolomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XII",
+      "code": "L03",
+      "denominator_source": {
+        "count": 3289,
+        "status": "ok"
+      },
+      "expected": 11.731,
+      "label": "Cellulitis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "H46",
+        "K70",
+        "M33",
+        "G41",
+        "Q61",
+        "M08",
+        "O00",
+        "L23",
+        "A82",
+        "I02"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 3289,
+      "same_chapter": {
+        "expected": 13.551,
+        "peers": [
+          "L23",
+          "L43",
+          "L10",
+          "L80",
+          "L12",
+          "L50"
+        ],
+        "ratio": 0.0,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "single_cell",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XIII",
+      "code": "M47",
+      "denominator_source": {
+        "count": 2636,
+        "status": "ok"
+      },
+      "expected": 12.328,
+      "label": "Spondylosis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "K43",
+        "O42",
+        "L43",
+        "N87",
+        "C82",
+        "E20",
+        "J33",
+        "N30",
+        "B35",
+        "Q96"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 2636,
+      "same_chapter": {
+        "expected": null,
+        "peers": [
+          "M08",
+          "M45"
+        ],
+        "ratio": null,
+        "status": "insufficient_peers"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "proteomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "XII",
       "code": "L03",
       "denominator_source": {
@@ -166,61 +826,19 @@
       "ratio": 0.02763,
       "recent_total": 7760,
       "same_chapter": {
-        "expected": 5.301,
+        "expected": 3.484,
         "peers": [
           "B37",
+          "B55",
           "B05",
           "B02",
+          "A30",
+          "B57",
           "A00",
           "B01"
         ],
-        "ratio": 0.18866,
+        "ratio": 0.28705,
         "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "VI",
-      "code": "G41",
-      "denominator_source": {
-        "count": 4341,
-        "status": "ok"
-      },
-      "expected": 30.488,
-      "label": "Status epilepticus",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "K70",
-        "B01",
-        "H46",
-        "L03",
-        "Q36",
-        "M87",
-        "I02",
-        "K81",
-        "J47",
-        "M08"
-      ],
-      "rate_per_1000": 0.2304,
-      "ratio": 0.0328,
-      "recent_total": 4341,
-      "same_chapter": {
-        "expected": 12.531,
-        "peers": [
-          "G51",
-          "G10",
-          "G92"
-        ],
-        "ratio": 0.0798,
-        "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -312,6 +930,52 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "single_cell",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "VI",
+      "code": "G41",
+      "denominator_source": {
+        "count": 4341,
+        "status": "ok"
+      },
+      "expected": 25.276,
+      "label": "Status epilepticus",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 1,
+        "status": "ok"
+      },
+      "observed": 1,
+      "peers": [
+        "K70",
+        "B01",
+        "H46",
+        "L03",
+        "Q36",
+        "M87",
+        "B57",
+        "I02",
+        "K81",
+        "J47"
+      ],
+      "rate_per_1000": 0.2304,
+      "ratio": 0.03956,
+      "recent_total": 4341,
+      "same_chapter": {
+        "expected": 9.188,
+        "peers": [
+          "G24",
+          "G51",
+          "G10",
+          "G92"
+        ],
+        "ratio": 0.10884,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "mr",
       "validated_novelty": false
     },
     {
@@ -561,27 +1225,31 @@
         "M87",
         "K44",
         "D86",
+        "G24",
         "G41",
         "N04",
         "K70",
         "G10",
-        "B01",
-        "H16"
+        "B01"
       ],
       "rate_per_1000": 0.4433,
       "ratio": 0.0787,
       "recent_total": 4512,
       "same_chapter": {
-        "expected": 2.599,
+        "expected": 0.581,
         "peers": [
           "B01",
           "B65",
+          "B57",
           "A00",
+          "A30",
+          "B55",
           "B58",
           "B05",
-          "B37"
+          "B67",
+          "A23"
         ],
-        "ratio": 0.76961,
+        "ratio": 3.44326,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -838,13 +1506,14 @@
       "ratio": 0.08407,
       "recent_total": 4097,
       "same_chapter": {
-        "expected": 1.425,
+        "expected": 1.3,
         "peers": [
           "K58",
+          "K43",
           "K35",
           "K80"
         ],
-        "ratio": 0.70186,
+        "ratio": 0.76951,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -883,7 +1552,7 @@
       "ratio": 0.08417,
       "recent_total": 4512,
       "same_chapter": {
-        "expected": 8.235,
+        "expected": 8.085,
         "peers": [
           "B01",
           "B65",
@@ -893,10 +1562,10 @@
           "B55",
           "B58",
           "B05",
-          "A23",
-          "B37"
+          "B67",
+          "A23"
         ],
-        "ratio": 0.3643,
+        "ratio": 0.37106,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -1077,43 +1746,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "I",
-      "code": "A27",
-      "denominator_source": {
-        "count": 1855,
-        "status": "ok"
-      },
-      "expected": 10.374,
-      "label": "Leptospirosis",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "A20",
-        "Q02",
-        "B67"
-      ],
-      "rate_per_1000": 0.5391,
-      "ratio": 0.09639,
-      "recent_total": 1855,
-      "same_chapter": {
-        "expected": null,
-        "peers": [
-          "A20",
-          "B67"
-        ],
-        "ratio": null,
-        "status": "insufficient_peers"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "metabolomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XII",
       "code": "L03",
       "denominator_source": {
@@ -1178,6 +1810,7 @@
       "observed": 1,
       "peers": [
         "D57",
+        "K35",
         "L50",
         "B02",
         "M10",
@@ -1185,8 +1818,7 @@
         "F42",
         "B37",
         "Q35",
-        "M34",
-        "M60"
+        "M34"
       ],
       "rate_per_1000": 0.1587,
       "ratio": 0.09665,
@@ -1238,7 +1870,8 @@
       "same_chapter": {
         "expected": null,
         "peers": [
-          "G43"
+          "G43",
+          "G24"
         ],
         "ratio": null,
         "status": "insufficient_peers"
@@ -1246,44 +1879,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "mr",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "I",
-      "code": "B03",
-      "denominator_source": {
-        "count": 1689,
-        "status": "ok"
-      },
-      "expected": 10.102,
-      "label": "Smallpox",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "E26",
-        "I81",
-        "L12",
-        "M33",
-        "O44",
-        "L43",
-        "O00"
-      ],
-      "rate_per_1000": 0.5921,
-      "ratio": 0.09899,
-      "recent_total": 1689,
-      "same_chapter": {
-        "expected": null,
-        "peers": [],
-        "ratio": null,
-        "status": "insufficient_peers"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "gwas",
       "validated_novelty": false
     },
     {
@@ -1351,13 +1946,13 @@
         "A30",
         "G92",
         "K80",
+        "G51",
         "H10",
         "N04",
         "L50",
         "B65",
         "K35",
-        "B57",
-        "G24"
+        "B57"
       ],
       "rate_per_1000": 0.4554,
       "ratio": 0.10078,
@@ -1762,10 +2357,10 @@
         "Q90",
         "O14",
         "O15",
+        "A97",
         "N46",
         "Q35",
-        "O03",
-        "G91"
+        "O03"
       ],
       "rate_per_1000": 0.8899,
       "ratio": 0.1267,
@@ -1871,58 +2466,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "single_cell",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "I",
-      "code": "A82",
-      "denominator_source": {
-        "count": 2978,
-        "status": "ok"
-      },
-      "expected": 15.04,
-      "label": "Rabies",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "M08",
-        "N30",
-        "O00",
-        "B35",
-        "Q61",
-        "I02",
-        "K70",
-        "C45",
-        "O42",
-        "C46"
-      ],
-      "rate_per_1000": 0.6716,
-      "ratio": 0.13298,
-      "recent_total": 2978,
-      "same_chapter": {
-        "expected": 4.97,
-        "peers": [
-          "B35",
-          "B06",
-          "B01",
-          "A36",
-          "B74",
-          "B51",
-          "B65",
-          "B57",
-          "B05",
-          "A30"
-        ],
-        "ratio": 0.40241,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "metabolomics",
       "validated_novelty": false
     },
     {
@@ -2057,56 +2600,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "I",
-      "code": "B05",
-      "denominator_source": {
-        "count": 4392,
-        "status": "ok"
-      },
-      "expected": 21.801,
-      "label": "Measles",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 3,
-        "status": "ok"
-      },
-      "observed": 3,
-      "peers": [
-        "G92",
-        "K80",
-        "G51",
-        "H10",
-        "N04",
-        "L50",
-        "B65",
-        "K35",
-        "A00",
-        "M45"
-      ],
-      "rate_per_1000": 0.6831,
-      "ratio": 0.13761,
-      "recent_total": 4392,
-      "same_chapter": {
-        "expected": 1.84,
-        "peers": [
-          "B65",
-          "A00",
-          "B37",
-          "B01",
-          "B02",
-          "B50",
-          "B44",
-          "A36"
-        ],
-        "ratio": 1.63012,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
-      "validated_novelty": false
-    },
-    {
       "chapter": "VI",
       "code": "G80",
       "denominator_source": {
@@ -2190,6 +2683,58 @@
         ],
         "ratio": 0.11411,
         "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "metabolomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "I",
+      "code": "A82",
+      "denominator_source": {
+        "count": 2978,
+        "status": "ok"
+      },
+      "expected": 13.57,
+      "label": "Rabies",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "M08",
+        "N30",
+        "O00",
+        "B35",
+        "Q61",
+        "L03",
+        "I02",
+        "K70",
+        "C45",
+        "G51"
+      ],
+      "rate_per_1000": 0.6716,
+      "ratio": 0.14739,
+      "recent_total": 2978,
+      "same_chapter": {
+        "expected": 4.97,
+        "peers": [
+          "B35",
+          "B06",
+          "B01",
+          "A36",
+          "B74",
+          "B51",
+          "B65",
+          "B57",
+          "B05",
+          "A30"
+        ],
+        "ratio": 0.40241,
+        "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -2375,47 +2920,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "III",
-      "code": "D65",
-      "denominator_source": {
-        "count": 2331,
-        "status": "ok"
-      },
-      "expected": 11.975,
-      "label": "Disseminated intravascular coagulation [defibrination syndrome]",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "A23",
-        "B67",
-        "E24",
-        "A20",
-        "Q05",
-        "K44",
-        "L23",
-        "B45",
-        "M33",
-        "Q61"
-      ],
-      "rate_per_1000": 0.858,
-      "ratio": 0.16702,
-      "recent_total": 2331,
-      "same_chapter": {
-        "expected": null,
-        "peers": [],
-        "ratio": null,
-        "status": "insufficient_peers"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "metabolomics",
       "validated_novelty": false
     },
     {
@@ -2804,15 +3308,16 @@
       "ratio": 0.17964,
       "recent_total": 5751,
       "same_chapter": {
-        "expected": 14.835,
+        "expected": 11.815,
         "peers": [
           "K81",
           "K80",
           "K70",
+          "K40",
           "K44",
           "K25"
         ],
-        "ratio": 0.26963,
+        "ratio": 0.33854,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -3002,51 +3507,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XVII",
-      "code": "Q90",
-      "denominator_source": {
-        "count": 8788,
-        "status": "ok"
-      },
-      "expected": 46.304,
-      "label": "Down syndrome",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 9,
-        "status": "ok"
-      },
-      "observed": 9,
-      "peers": [
-        "M34",
-        "E85",
-        "O15",
-        "O14",
-        "M41",
-        "B37",
-        "N80",
-        "O03",
-        "J43",
-        "B50"
-      ],
-      "rate_per_1000": 1.0241,
-      "ratio": 0.19437,
-      "recent_total": 8788,
-      "same_chapter": {
-        "expected": 14.401,
-        "peers": [
-          "Q35",
-          "Q03",
-          "Q36"
-        ],
-        "ratio": 0.62497,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
-      "validated_novelty": false
-    },
-    {
       "chapter": "IX",
       "code": "I95",
       "denominator_source": {
@@ -3078,51 +3538,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "multiomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "II",
-      "code": "C45",
-      "denominator_source": {
-        "count": 3950,
-        "status": "ok"
-      },
-      "expected": 30.534,
-      "label": "Mesothelioma",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 6,
-        "status": "ok"
-      },
-      "observed": 6,
-      "peers": [
-        "G51",
-        "M45",
-        "H10",
-        "M08",
-        "N30",
-        "L50",
-        "B57",
-        "B05",
-        "K40",
-        "B01"
-      ],
-      "rate_per_1000": 1.519,
-      "ratio": 0.1965,
-      "recent_total": 3950,
-      "same_chapter": {
-        "expected": 9.463,
-        "peers": [
-          "D46",
-          "C82",
-          "C46"
-        ],
-        "ratio": 0.63403,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "gwas",
       "validated_novelty": false
     },
     {
@@ -3171,6 +3586,51 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "single_cell",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q90",
+      "denominator_source": {
+        "count": 8788,
+        "status": "ok"
+      },
+      "expected": 44.855,
+      "label": "Down syndrome",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 9,
+        "status": "ok"
+      },
+      "observed": 9,
+      "peers": [
+        "M34",
+        "E85",
+        "O15",
+        "O14",
+        "M41",
+        "B37",
+        "N80",
+        "O03",
+        "B55",
+        "A97"
+      ],
+      "rate_per_1000": 1.0241,
+      "ratio": 0.20065,
+      "recent_total": 8788,
+      "same_chapter": {
+        "expected": 14.401,
+        "peers": [
+          "Q35",
+          "Q03",
+          "Q36"
+        ],
+        "ratio": 0.62497,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "mr",
       "validated_novelty": false
     },
     {
@@ -3438,43 +3898,50 @@
       "validated_novelty": false
     },
     {
-      "chapter": "II",
-      "code": "C45",
+      "chapter": "I",
+      "code": "B05",
       "denominator_source": {
-        "count": 3950,
+        "count": 4392,
         "status": "ok"
       },
-      "expected": 32.827,
-      "label": "Mesothelioma",
-      "leave_one_out_all_supported": true,
+      "expected": 14.081,
+      "label": "Measles",
+      "leave_one_out_all_supported": false,
       "metric_source": {
-        "count": 7,
+        "count": 3,
         "status": "ok"
       },
-      "observed": 7,
+      "observed": 3,
       "peers": [
+        "A30",
+        "G92",
+        "K80",
         "G51",
-        "M45",
         "H10",
-        "M08",
-        "N30",
+        "N04",
         "L50",
-        "B05",
-        "K40",
-        "B01",
-        "J47"
+        "B65",
+        "K35",
+        "B57"
       ],
-      "rate_per_1000": 1.7722,
-      "ratio": 0.21324,
-      "recent_total": 3950,
+      "rate_per_1000": 0.6831,
+      "ratio": 0.21305,
+      "recent_total": 4392,
       "same_chapter": {
-        "expected": 3.22,
+        "expected": 0.848,
         "peers": [
-          "D46",
-          "C82",
-          "C46"
+          "A30",
+          "B65",
+          "B57",
+          "A00",
+          "B37",
+          "B01",
+          "B02",
+          "B55",
+          "B50",
+          "A82"
         ],
-        "ratio": 2.17399,
+        "ratio": 3.53613,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -3532,55 +3999,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "gwas",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "I",
-      "code": "A80",
-      "denominator_source": {
-        "count": 1497,
-        "status": "ok"
-      },
-      "expected": 13.513,
-      "label": "Acute poliomyelitis",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 3,
-        "status": "ok"
-      },
-      "observed": 3,
-      "peers": [
-        "B06",
-        "B74",
-        "A36",
-        "N87",
-        "A39",
-        "B26",
-        "G81",
-        "B35",
-        "K26",
-        "C46"
-      ],
-      "rate_per_1000": 2.004,
-      "ratio": 0.222,
-      "recent_total": 1497,
-      "same_chapter": {
-        "expected": 15.403,
-        "peers": [
-          "B06",
-          "B74",
-          "A36",
-          "A39",
-          "B26",
-          "B35",
-          "A82"
-        ],
-        "ratio": 0.19476,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
       "validated_novelty": false
     },
     {
@@ -3768,6 +4186,54 @@
         "count": 3289,
         "status": "ok"
       },
+      "expected": 11.731,
+      "label": "Cellulitis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 0,
+        "status": "ok"
+      },
+      "observed": 0,
+      "peers": [
+        "H46",
+        "K70",
+        "M33",
+        "G41",
+        "Q61",
+        "M08",
+        "O00",
+        "L23",
+        "A82",
+        "I02"
+      ],
+      "rate_per_1000": 0.0,
+      "ratio": 0.0,
+      "recent_total": 3289,
+      "same_chapter": {
+        "expected": 13.551,
+        "peers": [
+          "L23",
+          "L43",
+          "L10",
+          "L80",
+          "L12",
+          "L50"
+        ],
+        "ratio": 0.0,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "single_cell",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XII",
+      "code": "L03",
+      "denominator_source": {
+        "count": 3289,
+        "status": "ok"
+      },
       "expected": 66.823,
       "label": "Cellulitis",
       "leave_one_out_all_supported": true,
@@ -3807,51 +4273,6 @@
       "same_chapter_leave_one_out_all_supported": true,
       "status": "candidate_gap",
       "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "VI",
-      "code": "G41",
-      "denominator_source": {
-        "count": 4341,
-        "status": "ok"
-      },
-      "expected": 30.488,
-      "label": "Status epilepticus",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "K70",
-        "B01",
-        "H46",
-        "L03",
-        "Q36",
-        "M87",
-        "I02",
-        "K81",
-        "J47",
-        "M08"
-      ],
-      "rate_per_1000": 0.2304,
-      "ratio": 0.0328,
-      "recent_total": 4341,
-      "same_chapter": {
-        "expected": 12.531,
-        "peers": [
-          "G51",
-          "G10",
-          "G92"
-        ],
-        "ratio": 0.0798,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
       "validated_novelty": false
     },
     {
@@ -4149,13 +4570,13 @@
         "A30",
         "G92",
         "K80",
+        "G51",
         "H10",
         "N04",
         "L50",
         "B65",
         "K35",
-        "B57",
-        "G24"
+        "B57"
       ],
       "rate_per_1000": 0.4554,
       "ratio": 0.10078,
@@ -4507,55 +4928,6 @@
       "status": "candidate_gap",
       "technology": "metabolomics",
       "validated_novelty": false
-    },
-    {
-      "chapter": "I",
-      "code": "A80",
-      "denominator_source": {
-        "count": 1497,
-        "status": "ok"
-      },
-      "expected": 13.513,
-      "label": "Acute poliomyelitis",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 3,
-        "status": "ok"
-      },
-      "observed": 3,
-      "peers": [
-        "B06",
-        "B74",
-        "A36",
-        "N87",
-        "A39",
-        "B26",
-        "G81",
-        "B35",
-        "K26",
-        "C46"
-      ],
-      "rate_per_1000": 2.004,
-      "ratio": 0.222,
-      "recent_total": 1497,
-      "same_chapter": {
-        "expected": 15.403,
-        "peers": [
-          "B06",
-          "B74",
-          "A36",
-          "A39",
-          "B26",
-          "B35",
-          "A82"
-        ],
-        "ratio": 0.19476,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
     }
   ],
   "source": {
@@ -4565,17 +4937,16 @@
     "version": "icd-consensus-gap-v1"
   },
   "summary": {
-    "candidate_gaps": 84,
+    "candidate_gaps": 92,
     "codes": 254,
-    "eligible_codes": 226,
-    "leave_one_out_supported": 69,
-    "robust_candidates": 17,
-    "same_chapter_supported": 17,
+    "eligible_codes": 254,
+    "leave_one_out_supported": 76,
+    "robust_candidates": 16,
+    "same_chapter_supported": 18,
     "status_counts": {
-      "candidate_gap": 84,
-      "hold_warning_or_denominator": 639,
-      "insufficient_peers": 51,
-      "no_screening_gap": 1258
+      "candidate_gap": 92,
+      "insufficient_peers": 152,
+      "no_screening_gap": 1788
     },
     "technology_comparisons": 2032,
     "validated_mappings": 0,

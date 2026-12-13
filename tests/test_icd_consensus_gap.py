@@ -36,5 +36,13 @@ class ConsensusGapTests(unittest.TestCase):
         self.assertEqual(out["summary"]["robust_candidates"], 8)
         self.assertTrue(all(g["code"] == "C00" for g in out["robust_candidates"]))
 
+class ZeroNoticeTests(unittest.TestCase):
+    def test_zero_notice_rules(self):
+        from icd_consensus_gap import zero_notice
+        clean = {"status": "query_warning", "count": 0, "warnings": {"phrasesignored": [], "quotedphrasesnotfound": [], "outputmessages": ["No items found."]}}
+        self.assertTrue(zero_notice(clean))
+        self.assertFalse(zero_notice(dict(clean, warnings={"phrasesignored": ["x"], "quotedphrasesnotfound": [], "outputmessages": ["No items found."]})))
+        self.assertFalse(zero_notice(dict(clean, count=3)))
+
 if __name__ == "__main__":
     unittest.main()

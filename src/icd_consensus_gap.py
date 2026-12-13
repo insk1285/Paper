@@ -66,18 +66,29 @@ def collect(planned, out_path, fetch):
     return True
 
 
+def zero_notice(d):
+    """PubMed's bare "No items found." with no ignored or unfound phrases is a real zero."""
+    w = d.get("warnings") or {}
+    return (d.get("status") == "query_warning" and d.get("count") == 0
+            and not w.get("phrasesignored") and not w.get("quotedphrasesnotfound")
+            and w.get("outputmessages") == ["No items found."] and set(w) <= {"phrasesignored", "quotedphrasesnotfound", "outputmessages"})
+
+
+def usable_status(d): return "ok" if d.get("status") == "ok" or zero_notice(d) else "missing_or_warning"
+
+
 def to_data(planned, paths):
-    """Warnings and failures stay missing, never zero."""
+    """Other warnings and failures stay missing, never zero."""
     raw = C.defaultdict(dict)
     for path in paths:
         for line in Path(path).read_text().splitlines():
             d = json.loads(line)
             prev = raw[d["code"]].get(d["metric"])
-            if prev is None or prev.get("status") != "ok": raw[d["code"]][d["metric"]] = d
+            if prev is None or usable_status(prev) != "ok": raw[d["code"]][d["metric"]] = d
     data = {}
     for p in planned["rows"]:
         data[p["code"]] = {m: {"count": raw[p["code"]].get(m, {}).get("count"),
-                               "status": "ok" if raw[p["code"]].get(m, {}).get("status") == "ok" else "missing_or_warning"}
+                               "status": usable_status(raw[p["code"]].get(m, {}))}
                            for m in p["queries"]}
     return data
 
