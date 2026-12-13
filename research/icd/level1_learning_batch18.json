@@ -1,0 +1,1698 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Actual archive abstract appraisal from newly acquired partial priority records and previously obtained clinical abstracts, paired with source-level metadata and archived trial contexts. No claim of exhaustive 2026 external search, fresh registry verification, or novelty. Six scoped exit decisions, no forced new question.",
+  "sources": [
+    {
+      "id": "mm_gene",
+      "pmid": "17105813",
+      "archive": "priority_partial",
+      "role": "primary_prognostic",
+      "finding": "Microarray analysis of 532 newly diagnosed patients under two protocols identified a 70-gene high-risk expression score enriched for chromosome 1 genes; training HR 5.16 and test HR 4.75. Score frequency increased in paired relapse samples.",
+      "limitation": "Historical prognostic evidence, not a modern drug-specific predictive marker.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17105813/",
+      "title": "A validated gene expression model of high-risk multiple myeloma is defined by deregulated expression of genes mapping to chromosome 1.",
+      "publication_date": "2007 Mar 15",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "24a0b0ce29ad252757e1b6ff7430321c15fe4d32e5e3e78ee7296932c990f9e1",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "d86540878a9b2f76454a2a585012050f1d013732d693c404c2ee53b61b3b917a"
+        }
+      ]
+    },
+    {
+      "id": "mm_cyto",
+      "pmid": "19332768",
+      "archive": "priority_partial",
+      "role": "nested_prognostic",
+      "finding": "In 130 evaluable relapsed/refractory patients receiving lenalidomide/dexamethasone, del17p13 was associated with shorter time to progression and survival.",
+      "limitation": "Open-label subanalysis, treatment-specific prognosis not randomized interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19332768/",
+      "title": "Influence of cytogenetics in patients with relapsed or refractory multiple myeloma treated with lenalidomide plus dexamethasone: adverse effect of deletion 17p13.",
+      "publication_date": "2009 Jul 16",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "c4c49452cccf248131203ef3d23faf502df244f30b38be35ceddf123e77b35e6",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT00179647"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "011d90b4e451a37cc4e8a4a56a263459a41cd19a7c389e4c358d6277587378d5"
+        }
+      ]
+    },
+    {
+      "id": "mm_cass2",
+      "pmid": "34529931",
+      "archive": "direct_clinical",
+      "role": "randomized_maintenance",
+      "finding": "CASSIOPEIA second randomization 886 responders; maintenance vs observation PFS HR 0.53 (95% CI 0.42-0.68); prespecified induction-by-maintenance interaction p<0.0001.",
+      "limitation": "Selected responders, transplant-eligible population and two-stage design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34529931/",
+      "title": "Maintenance with daratumumab or observation following treatment with bortezomib, thalidomide, and dexamethasone with or without daratumumab and autologous stem-cell transplant in patients with newly diagnosed multiple myeloma (CASSIOPEIA): an open-label, randomised, phase 3 trial.",
+      "publication_date": "2021 Oct",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "bbf7cb156b8f6331e5af03e94fca28b2cfc28628fbb4ff6a2adce53d11c15132",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02541383"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "4823b32064e19b9cc7f17948c0614732ff519f6955ee031de2dfd163b55aa6c5"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "d4e3c973fd29b774ccfa57a3eec6af94ffd5feabf863ca6a07e7c06cd1863bf0"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "532049514f69ef70fecac410f703a58b094c5b0c58ade56336fb20b632d9bdf9"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "b198e1efd933fcc771c800598d895e5d91ee2e7c68e734b18e6dbcaaf8c19ee6"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "e25dd52b930d3447ab6012b7af05dd9ae2d48346e85bdd8e7e65aad9b8f67190"
+        }
+      ]
+    },
+    {
+      "id": "mm_cass_final",
+      "pmid": "38889735",
+      "archive": "direct_clinical",
+      "role": "randomized_followup",
+      "finding": "Same 1085 first-randomized and 886 re-randomized patients; long-term maintenance PFS HR 0.49 (95% CI 0.40-0.59). Prior induction-stratum effects differ.",
+      "limitation": "Same trial follow-up, not independent replication.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38889735/",
+      "title": "Bortezomib, thalidomide, and dexamethasone with or without daratumumab and followed by daratumumab maintenance or observation in transplant-eligible newly diagnosed multiple myeloma: long-term follow-up of the CASSIOPEIA randomised controlled phase 3 trial.",
+      "publication_date": "2024 Aug",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "6eb385ebaf4ee76255b25b2af12397b5c81d9798a57a6941fbf09cbc2aa7ef1e",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02541383"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "85907fcb59378510e312d218444e367d1f347c46c8df018a5a9920a5694a7d24"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "9ccdcd6c60f6cc23f10d1fa89483e5e5a5df768f116910e3ad5938020b1e6db7"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "afc0a3868e946fbe0cad86999ee19158e47dfdd0626502b9f721cccae0e36efe"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "203fe24e9aeb96e33ace1862e2c1a3b74385306baeedb8a9d6c269486f6c8187"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "5371d06d8f803a4530abf379223e01b067f4f8b039d9556e430ed2f7d2a5f16d"
+        }
+      ]
+    },
+    {
+      "id": "mm_frail",
+      "pmid": "41038184",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "295 frail patients, median age 81; dexamethasone-sparing daratumumab/lenalidomide regimen PFS 53.4 vs 22.5 months, HR 0.51 (0.37-0.70); grade 3-5 neutropenia 55% vs 24%.",
+      "limitation": "Open-label different population and regimen; no direct comparison with CASSIOPEIA.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41038184/",
+      "title": "Safety and efficacy of a dexamethasone-sparing regimen with daratumumab and lenalidomide in patients with frailty and newly diagnosed multiple myeloma (IFM2017-03): a phase 3, open-label, multicentre, randomised, controlled trial.",
+      "publication_date": "2025 Oct",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "e988b8f5e960c1f0f7554dd568a6acbc8a8532a37eb1be76869664b2219bcbd5",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03993912"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "005b41ba4e31f2ce5448e38cba57777ba134f4c8ee9917b8884ff1e93198dbc9"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "a2ae39b816f2c8687031c64fd8e26cdfca0fdbe23936248bf8cca1a6564c66ee"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": "RESULTS",
+          "text_sha256": "ed788d316ff1cec0efebda4dd5af7b5d320a21023d6b253a655999de91578c60"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "8ab43346209ea5c080bf3736410c284fdd5d2537ef329b3e17333e19d33f998b"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": "BACKGROUND",
+          "text_sha256": "581139d4a172c05c91c9474a7a0baf6171225df6fa7f843f57f830ad3b93aa86"
+        }
+      ]
+    },
+    {
+      "id": "cll_ighv",
+      "pmid": "12149225",
+      "archive": "priority_partial",
+      "role": "primary_prognostic",
+      "finding": "Single-center cohort, 300 tested for VH mutation and genomic abnormalities; unmutated VH, 17p and 11q deletion independently associated with survival.",
+      "limitation": "Historic treatment era and optimized threshold; not modern treatment interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12149225/",
+      "title": "V(H) mutation status, CD38 expression level, genomic aberrations, and survival in chronic lymphocytic leukemia.",
+      "publication_date": "2002 Aug 15",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "0105cbe6c8afc31d13af88cc9159ce8ed37f5d5447880599123ef57115ef2b9b",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "2dc4b17fb0834d69712db886e0f303bfc38b71cba6c5049099c44c2ed120cbcc"
+        }
+      ]
+    },
+    {
+      "id": "cll_zap",
+      "pmid": "12724482",
+      "archive": "priority_partial",
+      "role": "primary_prognostic",
+      "finding": "56 CLL cases; ZAP-70 expression correlated with IGHV mutation status, progression and survival; serial measurements in 30 patients reported.",
+      "limitation": "Small historical cohort; study cutoff not an automatically transferable clinical threshold.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12724482/",
+      "title": "ZAP-70 expression as a surrogate for immunoglobulin-variable-region mutations in chronic lymphocytic leukemia.",
+      "publication_date": "2003 May 1",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "bb122df18695b8229e3314d926720ec141538d6fd99759b7375beffc518d718d",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "36b52d61f253d74a4d9ded89c1256b4587be87925a54d6b6f8383b0129a2eb7c"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "fa871e1ee57607edc47b326205c57511ff701316cba7b9f8d8f27ac126491eea"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "31cc1d3064d76f7e69d7f75470e7ebeda6ae6cdc927609cee30e695897063e44"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "d65ce1cb2bca4cf4119cb3f24c746f63c789ed60564b121638e1c1ab56fa0759"
+        }
+      ]
+    },
+    {
+      "id": "cll12",
+      "pmid": "39602678",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "363 asymptomatic high-risk early-stage patients randomized; ibrutinib delayed symptomatic progression, HR 0.276 (0.188-0.407), but no demonstrated survival benefit (p=.562) at 69.3-month median observation; cardiovascular toxicity increased.",
+      "limitation": "26 deaths, separate 152 low-risk observational patients; does not establish survival equivalence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39602678/",
+      "title": "Ibrutinib in Early-Stage Chronic Lymphocytic Leukemia: The Randomized, Placebo-Controlled, Double-Blind, Phase III CLL12 Trial.",
+      "publication_date": "2025 Feb",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "df07959c7e68fec528569c5e66e3c82ab24085ce3376028398dc30144151e3ef",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02863718"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "35a7845a18da535fa2ea664a1458306df5786a3d1cbe09b86a03ef3baa29d450"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "555a382e4789003f34a98ad57a957280e673aad225041611eaf05086242222d2"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "ea8b29b2e5d2a1af56561c3501bee2534599971ecdd5f2aa1c6857d9f7d0f15c"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": null,
+          "text_sha256": "8b2b35474758027603b07258bc7eb5ff1e0d64e66cb2693e4423ff5df9836eac"
+        }
+      ]
+    },
+    {
+      "id": "cll13",
+      "pmid": "37163621",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "926 fit patients; month15 undetectable MRD 86.5% for venetoclax-obinutuzumab and 92.2% for triple therapy vs 52.0% chemoimmunotherapy. Both comparisons also showed superior three-year PFS; venetoclax-rituximab did not.",
+      "limitation": "Four-arm trial, specific fit population; infection and multiplicity matter.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37163621/",
+      "title": "First-Line Venetoclax Combinations in Chronic Lymphocytic Leukemia.",
+      "publication_date": "2023 May 11",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "938149eaa6c5fe83295364a9540859d9e8e6f9074d854f90f24d25eeca8bc860",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02950051"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "6be75cfc54c265a080d80259e50faf7cb3a04585fe3f266792b04faa98a1dbaa"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "a8a0861d2c620ad7bceeaf4a5aa42283de3b6d723cca09347546c13f04580abc"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "a4b483bafd5434a9879745700383d93597ca6eff04a2765a492241593b9b361c"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "e0e43fc3eff0e578b897f5eb1b310da9b0b8601d170b0f27fc58e96c600c5675"
+        }
+      ]
+    },
+    {
+      "id": "cll13_4y",
+      "pmid": "38821083",
+      "archive": "direct_clinical",
+      "role": "exploratory_followup",
+      "finding": "Same 926 patients; four-year PFS estimated 85.5% triple, 81.8% venetoclax-obinutuzumab, 70.1% venetoclax-rituximab, 62.0% chemoimmunotherapy. Triple-vs-double PFS CI crossed 1 at specified confidence level.",
+      "limitation": "Same core patients; not proof of triple superiority or a universal MRD threshold.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38821083/",
+      "title": "First-line venetoclax combinations versus chemoimmunotherapy in fit patients with chronic lymphocytic leukaemia (GAIA/CLL13): 4-year follow-up from a multicentre, open-label, randomised, phase 3 trial.",
+      "publication_date": "2024 Jun",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "0b368e5a228d8474a1bbf92e2c931180c23f2e84bfa012fea4c5bfe275f15b6b",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02950051"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "70aba5c92a11c38403575a79909497a44a6128489489f4a45769208c645138eb"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "936a634c9b06120ef5bd8c7eb296724d9365aa4aa5f3f12171c8485bedb1dde8"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "66203484725b004792e74323ec0719f44ed6477d0e85cc1aa358ea3b959ffd16"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "85ec02224f4aa99a968361e29723876d9ecd8e08bc7084a08ace3cd69dc9bf57"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "2d544bff27d939543b0f274e4193751fb7361afd7c983a4f559f2842d07b6087"
+        }
+      ]
+    },
+    {
+      "id": "cx_pdl",
+      "pmid": "19825956",
+      "archive": "priority_partial",
+      "role": "primary_mechanism",
+      "finding": "115 cervical cancers; PD-L1 expression 19%, PD-L2 29%; many infiltrating CD8 and regulatory T cells expressed PD-1. No direct survival association for PD-L1 in whole cohort; functional T-cell assay included.",
+      "limitation": "Historical tissue association and in vitro findings, not predictive pembrolizumab interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19825956/",
+      "title": "Tumor-expressed B7-H1 and B7-DC in relation to PD-1+ T-cell infiltration and survival of patients with cervical carcinoma.",
+      "publication_date": "2009 Oct 15",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "a235a84fd1f47d4e39085fdc8e214cda246aab7d359c3426a66dafc8e1f71df0",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "7ece3aa0200fdb5ad47cbe8d1a610eeb5475245ea5485d9dfd7b5a6ee5b4ef54"
+        },
+        {
+          "index": 1,
+          "label": "EXPERIMENTAL DESIGN",
+          "category": "METHODS",
+          "text_sha256": "262631859dd7827b575a830238d466ac1139a52c73ce5f849e16ef0f2c9d4fdd"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "1d615dcd69681e2c8ed7500c4f4b542dd88a4f60dc97164dc5cf6b00df5ce06b"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "34857cc1bfc45ceb1b08b1ae54b7793bc393de700157486c1eedc64d165c9943"
+        }
+      ]
+    },
+    {
+      "id": "cx_e7",
+      "pmid": "18778290",
+      "archive": "priority_partial",
+      "role": "paired_observational",
+      "finding": "32 cervical cancer cases and 16 controls; subset E7-specific IFNG T-helper response increased after radiation (10/14 vs 4/14), not associated with successful clinical response.",
+      "limitation": "Small analysis subset and multiple immune endpoints; not randomized clinical efficacy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18778290/",
+      "title": "Increase of human papillomavirus-16 E7-specific T helper type 1 response in peripheral blood of cervical cancer patients after radiotherapy.",
+      "publication_date": "2009 Apr",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "1630119e9e0233afdda6ab855b70ab3137fabde2934f76312b975cf6b749583c",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "19af6b7d1cd5d4b4e74830e4c732ff7fe330be4d26bd9bda1e49fe0e20bff47b"
+        }
+      ]
+    },
+    {
+      "id": "cx_pi3k",
+      "pmid": "25724520",
+      "archive": "direct_clinical",
+      "role": "randomized_nested_molecular",
+      "finding": "78 randomized radiochemotherapy +/- cetuximab, molecular analysis in 54. No significant DFS improvement; PI3K-pathway-mutated tumors had no complete responses in reported subset.",
+      "limitation": "Small trial, post hoc molecular associations and denominators differ; not proven treatment-by-mutation effect.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25724520/",
+      "title": "PIK3CA Pathway Mutations Predictive of Poor Response Following Standard Radiochemotherapy ± Cetuximab in Cervical Cancer Patients.",
+      "publication_date": "2015 Jun 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "fa4beacf67f963bf605a75ba163fb0b2f625d871046f3a9fc7e8f5dc1a92068d",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "c8ec739282ee5c4c7e31bcea765227749ab50720f7cb30fb1ae1afa3d0db3116"
+        },
+        {
+          "index": 1,
+          "label": "EXPERIMENTAL DESIGN",
+          "category": "METHODS",
+          "text_sha256": "1c6eb5dc67aebb4143d391ed232b83356a41dee5d8862669cbcd5eb2e0db0581"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "5f76e0b702f4bf1fc96985497a69f5a57705d1f336e65b30d931a4956599681c"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "a191d1b9946875d98b140e3c071acb435f107f3b6ffafea427c47c9da503afc6"
+        }
+      ]
+    },
+    {
+      "id": "cx_a18_pfs",
+      "pmid": "38521086",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "1060 randomized high-risk locally advanced cervical cancer; 24-month PFS 68% vs 57%, HR 0.70 (0.55-0.89); OS boundary not crossed at first interim.",
+      "limitation": "Combined concurrent and maintenance strategy; cannot isolate biological contribution of each component.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38521086/",
+      "title": "Pembrolizumab or placebo with chemoradiotherapy followed by pembrolizumab or placebo for newly diagnosed, high-risk, locally advanced cervical cancer (ENGOT-cx11/GOG-3047/KEYNOTE-A18): a randomised, double-blind, phase 3 clinical trial.",
+      "publication_date": "2024 Apr 6",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "002efc1e759c0a1859ff2d78198100b1aee3f93953d26d247b1980fa89ecc9c7",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04221945"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "80a579759c1eab950f6b52034eef3519b643337ff2b7bb4885a810c592c93fda"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "071ed22dc8cd6f165574f658da3e9693da64f12a2d8c03c5e50b8216137788fe"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "93c5bc002dd523dfbb5749ae41e6bd17316534773e4048b519949d3426612b7c"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "3b276a73f839afa1a3efbe301770a03618bc240bf94e66391a5274ce98841fdd"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "0426abb2665e8dd5e7e31956f7481728e143ff76df1d1cac87c23388fb49f872"
+        }
+      ]
+    },
+    {
+      "id": "cx_a18_os",
+      "pmid": "39288779",
+      "archive": "direct_clinical",
+      "role": "randomized_followup",
+      "finding": "Same 1060 participants, second interim 36-month OS 82.6% vs 74.8%, HR 0.67 (0.50-0.90); grade >=3 adverse events 78% vs 70%.",
+      "limitation": "Same trial; not independent confirmation of biomarker prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39288779/",
+      "title": "Pembrolizumab or placebo with chemoradiotherapy followed by pembrolizumab or placebo for newly diagnosed, high-risk, locally advanced cervical cancer (ENGOT-cx11/GOG-3047/KEYNOTE-A18): overall survival results from a randomised, double-blind, placebo-controlled, phase 3 trial.",
+      "publication_date": "2024 Oct 5",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "16a5c26628eaa1e9af2059620464f3f669f016db3e663ccb657384a417984784",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04221945"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "a3170c9fe21c633b2a2c305a3c85a099ad640d0831f95737e6a2f803915c618e"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "52e7b20cdd1832265d9e2cbfad2d44ccc259407a4bbcf3ce1fbf2bbd14a92aea"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "a0343e60996c261684f1c83633115c6f178aa60167ba258b852561b00edf90d4"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "f838a42ff31a1c49c9910d2fd7c5c8b54bf396b9e8f438aa0ac041050a548d21"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "0e896775c451a55ec455487304ea81ecd7dbcf8c72745a56ce44b4ea659413e5"
+        }
+      ]
+    },
+    {
+      "id": "op_structure",
+      "pmid": "19837923",
+      "archive": "priority_partial",
+      "role": "primary_observational",
+      "finding": "27 controls and 31 premenopausal idiopathic osteoporosis cases, including 10 low-BMD without fracture; HR-pQCT and micro-finite element models showed impaired trabecular structure/stiffness even in non-fracture cases.",
+      "limitation": "Premenopausal cohort, modeled stiffness, not postmenopausal fracture-treatment effect.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19837923/",
+      "title": "Bone microarchitecture and stiffness in premenopausal women with idiopathic osteoporosis.",
+      "publication_date": "2009 Nov",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "671a13ff8f8f0b2a0d9e7da7550b5c2abf2dabd2cc296f437211ffb5ccf348fc",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "CONTEXT",
+          "category": "BACKGROUND",
+          "text_sha256": "c2fa5078f0f483f5c366c9c660ed9546552e6f068263fe46c551aec0a6eebee3"
+        },
+        {
+          "index": 1,
+          "label": "OBJECTIVES",
+          "category": "OBJECTIVE",
+          "text_sha256": "8e913b9a049ff50885a5bf1ca816cb090c4b1ee897b936d5495ef4075c13c7ef"
+        },
+        {
+          "index": 2,
+          "label": "DESIGN, SETTING, AND PATIENTS",
+          "category": "METHODS",
+          "text_sha256": "99eeffb72d04d9838a473624a2e2aa036ab526b015051b90244505af16e2c5cb"
+        },
+        {
+          "index": 3,
+          "label": "MAIN OUTCOME MEASURES",
+          "category": "METHODS",
+          "text_sha256": "afc38f9e71273cfdb2233d7b6c9d06dc58da5b86ee5ae116d2426c3bde3f0de6"
+        },
+        {
+          "index": 4,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "3c2545f13a2a38e7554e7928c34b76c41f0fad30a062f5706ed225e58285624a"
+        },
+        {
+          "index": 5,
+          "label": "CONCLUSION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "8db99850d0c9f98fd8b1efb9beeff60243a96c1e20a6bbd159b7798772aa986f"
+        }
+      ]
+    },
+    {
+      "id": "op_datahd",
+      "pmid": "31447409",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "76 randomized postmenopausal women, 69 in mITT; combined high-dose vs standard-dose teriparatide plus denosumab, spine aBMD at 15 months +17.5% vs +9.5%, difference 8.1 percentage points.",
+      "limitation": "Open-label BMD endpoint, not fracture reduction or optimal treatment advice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31447409/",
+      "title": "Combination denosumab and high dose teriparatide for postmenopausal osteoporosis (DATA-HD): a randomised, controlled phase 4 trial.",
+      "publication_date": "2019 Oct",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "f3b1a249947318bcb0db0dab91c78afbbc1470de079d3d34e6fa605c8f2b37d3",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02176382"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "ea5a50b2ee73dc9128b5888a78762721660b463ed965a3bf3f16bd4f3d68472d"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "c780913d373a45a125863fc2b86677c9cdce3a10a9a9ea74e2b1f309e9e0556a"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "56dc8e2856adb2825052716b0e472cf9a1ffc98396f9924890c7f69a6faffe24"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "8575a0f0805d65398c04f326e48f4b7d6ea045c115f74be3158a2faad64e1411"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "8542ee68d644d9ad5c6e694bc38f01b135cd0bd0bb47f8d6c1a4ddce24bb21e1"
+        }
+      ]
+    },
+    {
+      "id": "op_zol",
+      "pmid": "33813753",
+      "archive": "direct_clinical",
+      "role": "randomized_followup",
+      "finding": "61 participants discontinuing denosumab, 58 completed; subsequent zoledronate timing groups lost roughly 4% lumbar BMD by 24 months with no between-group differences; second-year CTX and BMD stabilized.",
+      "limitation": "Small open-label trial, timing comparison, not established fracture-risk differences.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33813753/",
+      "title": "Treatment With Zoledronate Subsequent to Denosumab in Osteoporosis: A 2-Year Randomized Study.",
+      "publication_date": "2021 Jul",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "8576e8296b9d1ff3fc8cf0f1bd508536af16ba04d98e495837a566133cdddfcf",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03087851"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "05bf058253904ad93a52a85e3d946e5d8e96ffda473c17fee5c4cf24d9a15db7"
+        }
+      ]
+    },
+    {
+      "id": "ckd_ace",
+      "pmid": "12965979",
+      "archive": "priority_partial",
+      "role": "patient_level_meta_analysis",
+      "finding": "1860 predominantly nondiabetic patients from 11 randomized studies; ACE inhibitor benefit persisted after adjustment for BP and urine protein, RR 0.67 (0.53-0.84).",
+      "limitation": "Adjusted postbaseline associations not causal mediation; historical population and therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12965979/",
+      "title": "Progression of chronic kidney disease: the role of blood pressure control, proteinuria, and angiotensin-converting enzyme inhibition: a patient-level meta-analysis.",
+      "publication_date": "2003 Aug 19",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "e2059bbd9e532d3bbaa1a9cffc74677df17fbcaf6d2f2a6bd9e81d71f26836a2",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "4d8ae4cb9044ed172a62966b776884e150255cb82dedce19709558ff0c42ffb7"
+        },
+        {
+          "index": 1,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "3abe2c531b1d3e7338da19a5abb12ddc8810d71b212d0c28dab2e61334399496"
+        },
+        {
+          "index": 2,
+          "label": "DATA SOURCES",
+          "category": "METHODS",
+          "text_sha256": "9eec83d9cf823524b6ddf0da10a1e9c25a1ca0a419dfceab4189286e5828413d"
+        },
+        {
+          "index": 3,
+          "label": "STUDY SELECTION",
+          "category": "METHODS",
+          "text_sha256": "3efd7e66e8b74642f75dd3026a0b6148a43a62b0956e0ec867c0dc4f52cda2a3"
+        },
+        {
+          "index": 4,
+          "label": "DATA EXTRACTION",
+          "category": "METHODS",
+          "text_sha256": "a828681a700b0d587cb358cdd9ed136c83c9a15765936763d7adc27d81f88c30"
+        },
+        {
+          "index": 5,
+          "label": "DATA SYNTHESIS",
+          "category": "RESULTS",
+          "text_sha256": "caad56f31bc2d8ed464c0539b9890cc3ded702a927b28d8ab3e0f60c14f5d8c4"
+        },
+        {
+          "index": 6,
+          "label": "CONCLUSION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "53befade917ebdfe9401d5a77f93a56dd07cfbd4e99b7597ac70c6dba6c14de0"
+        }
+      ]
+    },
+    {
+      "id": "ckd_uacr",
+      "pmid": "34619106",
+      "archive": "direct_clinical",
+      "role": "prespecified_exploratory",
+      "finding": "DAPA-CKD 4304 participants. Dapagliflozin UACR reduction 35.1% with T2D vs 14.8% without T2D; interaction p<.0001. Early UACR reduction associated with subsequent eGFR slope.",
+      "limitation": "Same core trial; albuminuria not complete mechanistic mediator.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34619106/",
+      "title": "Effect of dapagliflozin on urinary albumin excretion in patients with chronic kidney disease with and without type 2 diabetes: a prespecified analysis from the DAPA-CKD trial.",
+      "publication_date": "2021 Nov",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "d24618511567ba21d574ad9371f299f598230ca4463b5a3bf9c5982086638e43",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03036150"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "9fe519ece0e6aad5e08802da83f999b76797013b197aee636a0ec9ddf4196a88"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "913fe99cafb290ba596c50322bc775293b2ae6efa649be5e2d58a47aa0ca6d14"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "acc6dff82d692524284363b17c9ba1f60655044b20231befbab26f19d10342e6"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "58a52a7fd2d3c09d7fa94495793fdd2c9cc6c2a8787cd0bb08c6ac5fdd4ed576"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "49845958cd47a41db41f8a89a3b96c8ffe35152788945e7c777c8e2ca76048ad"
+        }
+      ]
+    },
+    {
+      "id": "ckd_slope",
+      "pmid": "34619108",
+      "archive": "direct_clinical",
+      "role": "prespecified_analysis",
+      "finding": "Same DAPA-CKD participants; chronic eGFR slope advantage 2.26 with T2D and 1.29 without T2D mL/min/1.73m2/year, interaction p=.0049; acute dip and total slope analyzed separately.",
+      "limitation": "Nested endpoints, subgroup interaction does not identify tissue-cell mechanism.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34619108/",
+      "title": "Effect of dapagliflozin on the rate of decline in kidney function in patients with chronic kidney disease with and without type 2 diabetes: a prespecified analysis from the DAPA-CKD trial.",
+      "publication_date": "2021 Nov",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "23dd4910540a2ff0368f6c51a498a5c5651408ec902598ae9bc90fd748ff9566",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03036150"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "2c9a3ed0d739526f23bb4391f83b06ddbecc3187cc273b3772829a646bbab85e"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "04491f84c2124d9cfb7111916fc4b1c4d8143c05718e42f91d9672cffd45e58c"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "ef6954eb1049a157dead9ac40b95652cd75a8be28ac0284290aba6d1d40e4a25"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "41b2511fecfb511d3956032d0352eceb35b49a1e816ff8180ec68909b4e03404"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "49845958cd47a41db41f8a89a3b96c8ffe35152788945e7c777c8e2ca76048ad"
+        }
+      ]
+    },
+    {
+      "id": "ckd_delight",
+      "pmid": "38017482",
+      "archive": "direct_clinical",
+      "role": "nested_biomarker",
+      "finding": "360/461 with stored biosamples in DELIGHT; dapagliflozin increased Hb 5.7 g/L and reduced ferritin, urinary MCP-1 and IL-6 vs placebo.",
+      "limitation": "Secondary sample subset in T2D CKD; urinary biomarkers do not prove renal-cell causality.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38017482/",
+      "title": "Effects of dapagliflozin and dapagliflozin-saxagliptin on erythropoiesis, iron and inflammation markers in patients with type 2 diabetes and chronic kidney disease: data from the DELIGHT trial.",
+      "publication_date": "2023 Nov 28",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "ddcdd1122c5928ffba6429773ed4952c7ed8112122704bab91af70a5f0515635",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02547935"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "929ba71b53e374829fda388d1bf28fd42e26ebc00e14d6be89abd2b9a6ea0e5e"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "6ef4355ac26f48a622e552291ba488c9f32bee0ec7af5ffbabd52214ce6b4e03"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "36c455c086c635605440993870b76c60176f9e7c13554d1ec5142b7d6ac69a11"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "9e6f02182b7112048345884e3d7ca230c76b32ae096bad241c9765b95548de5a"
+        },
+        {
+          "index": 4,
+          "label": "TRIAL REGISTRATION",
+          "category": null,
+          "text_sha256": "60642303c692eea4eee3872be3536e2c2cb6fe04bc653dea96c4878d1da676f1"
+        }
+      ]
+    },
+    {
+      "id": "pc_psma",
+      "pmid": "17320151",
+      "archive": "priority_partial",
+      "role": "primary_prognostic",
+      "finding": "450-patient tissue microarray: high PSMA staining associated with PSA recurrence; multivariable HR 1.4 (1.1-2.8).",
+      "limitation": "Prognostic historical cohort, validation required, not radioligand predictive interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17320151/",
+      "title": "Prostate-specific membrane antigen expression as a predictor of prostate cancer progression.",
+      "publication_date": "2007 May",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "f1bb2abda554bf0ff43c8cbc58cf3e485a26e0592f9611b4d9b0607a17fa0d06",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "71458bd5ee229edf8c511e01ff1f7d158956871bd543cdbc193dc5ae68bfda17"
+        }
+      ]
+    },
+    {
+      "id": "pc_probe",
+      "pmid": "19706750",
+      "archive": "priority_partial",
+      "role": "preclinical_targeting",
+      "finding": "PSMA-binding imaging ligands showed target-specific binding and uptake in cell and xenograft experiments.",
+      "limitation": "Different compounds and imaging context, no clinical efficacy or private development rationale.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19706750/",
+      "title": "Preclinical evaluation of novel glutamate-urea-lysine analogues that target prostate-specific membrane antigen as molecular imaging pharmaceuticals for prostate cancer.",
+      "publication_date": "2009 Sep 1",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "66031c1882f41996b5ee1e14971935717726fa43ae7272b7ddb585ebe929b4e2",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "1af90f6aa2362d467022909d479564512b5a21af3a472c59783be0f74c3f5418"
+        }
+      ]
+    },
+    {
+      "id": "pc_vision",
+      "pmid": "34161051",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "831 randomized PSMA-positive, previously treated mCRPC patients; imaging PFS 8.7 vs 3.4 months and OS 15.3 vs 11.3 months, death HR 0.62 (0.52-0.74).",
+      "limitation": "Selection by PSMA PET, protocol-permitted control regimen; not all prostate cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34161051/",
+      "title": "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer.",
+      "publication_date": "2021 Sep 16",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "b283f6d0aeb0846256a7180ed21f1acb33e0e0b7d3e141c685786be6fed99f5f",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03511664"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "727520b1168a4ee8b22d98a5af039d34dd6af3770f62b167a3a5cd524496204d"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "9d2d3ae730bc6815637e3841ac247ac6bf8d2c9ba537a471989957b8a5f8c67b"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "4f6691cf537ed9dd3b15157cfeb8168eb55ac1eb540fdbb3c5f5904ba44eb79b"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "8b3312d631ae5d5b8d74c4530f0c9fe5cf64913433be2fe88a1ab03a42f3c8fa"
+        }
+      ]
+    },
+    {
+      "id": "pc_pet",
+      "pmid": "39162634",
+      "archive": "direct_clinical",
+      "role": "exploratory_nested",
+      "finding": "826 VISION participants; baseline whole-body tumor SUVmean and burden associated with outcomes; benefit seen in all quartiles, no identifiable optimum.",
+      "limitation": "Same trial, exploratory analysis; prognostic association and predictive interaction not interchangeable.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39162634/",
+      "title": "Quantitative (68)Ga-PSMA-11 PET and Clinical Outcomes in Metastatic Castration-resistant Prostate Cancer Following (177)Lu-PSMA-617 (VISION Trial).",
+      "publication_date": "2024 Aug",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "c1e86bbfd33512c3a0cfc3e73ea32d49f29998d8e9f8770c972cf9e83cd17184",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03511664"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "bf02a5a9934ae3e3dd786cd6ea420c87582690c117acfcce977af57d22bbae77"
+        }
+      ]
+    },
+    {
+      "id": "pc_psa",
+      "pmid": "39242323",
+      "archive": "direct_clinical",
+      "role": "posthoc_nested",
+      "finding": "Among 551 VISION patients assigned active treatment, greater best PSA decline through week12 associated with better outcomes.",
+      "limitation": "Postbaseline selected response groups, prognostic association; not independent validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39242323/",
+      "title": "Association of Declining Prostate-specific Antigen Levels with Clinical Outcomes in Patients with Metastatic Castration-resistant Prostate Cancer Receiving [(177)Lu]Lu-PSMA-617 in the Phase 3 VISION Trial.",
+      "publication_date": "2024 Dec",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "5dd01b42200a9f5c270e20c08ec5814d46f0290da1ce44514aa19aaffab27d56",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND AND OBJECTIVE",
+          "category": "OBJECTIVE",
+          "text_sha256": "31567b799b9388f34b67398636ec29089de9ad891445f9c6482fe4601d726680"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "319b000c91dc2e5467d39dfc38c087638c31e6f49c05cd5d42f179ccbb0d48fd"
+        },
+        {
+          "index": 2,
+          "label": "KEY FINDINGS AND LIMITATIONS",
+          "category": "UNASSIGNED",
+          "text_sha256": "cd18416179ca662f82bdac968506d562f5b496b457efc2d72123bef6ade8195b"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS AND CLINICAL IMPLICATIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "e5a6ab10c54af912f24f1649f3901a4f320e1125b3595c77dd05788d233ea52f"
+        }
+      ]
+    },
+    {
+      "id": "pc_kn921",
+      "pmid": "40043230",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "1030 randomized previously treated mCRPC; pembrolizumab/docetaxel did not meet dual primary efficacy objectives; OS HR 0.92 (0.78-1.09), p=.17.",
+      "limitation": "Different population/therapy from VISION or cervical cancer; no general inference against immunotherapy in all prostate subtypes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40043230/",
+      "title": "Pembrolizumab Plus Docetaxel Versus Docetaxel for Previously Treated Metastatic Castration-Resistant Prostate Cancer: The Randomized, Double-Blind, Phase III KEYNOTE-921 Trial.",
+      "publication_date": "2025 May 10",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "dd14897e64b03a9c73f40a03c59f90b38023b6061a664ce25924f497b51acb14",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03834506"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "8a30e3f6e2ed84702408e2e5410c0f248b8742e71dfd113f3a11fa8ac88922b2"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "e7b620ad2843b216984f475835a3388aa8363c08e415676a1a66821c75561bff"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "30f2eca80e78a3d7b659ab0a2cbc1fa9f3b666fc3a230b486452ae7e9259448e"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": null,
+          "text_sha256": "05628b916f3327412bf05c26d62f900adde6669586a15e2f65c213ed21158099"
+        }
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "MM_C90",
+      "code_candidate": "C90",
+      "scope": "Newly diagnosed and relapsed/refractory multiple myeloma kept separate; transplant eligibility and frailty explicit.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Malignant plasma cell heterogeneity; chromosome 1 expression and cytogenetic risk, CD38-directed therapy in clinical context."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Chromosome 1 expression, del17p13, treatment line and frailty are separate prognostic/clinical axes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2007 training/test gene score and 2009 del17p outcome subanalysis; CASSIOPEIA two-stage design and frailty trial separate populations."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical risk research predates 2015 CASSIOPEIA and 2019 IFM2017-03; asset-specific CD38 antecedent research and sponsor rationale not established by risk studies."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Janssen/Johnson & Johnson funded daratumumab studies: maintenance PFS benefit and frailty-specific regimen result; CASSIOPEIA follow-up same patients; no direct between-trial ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare CLL and AML clonal risk vs treatment outcomes; marker and cell lineage differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Broad expression/cytogenetic prognosis already studied; specific independent response interaction remains to be identified."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing archive covers historical risk and clinical context; current CD38-specific genomics/ongoing competition search needed before any new question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "mm_gene",
+        "mm_cyto",
+        "mm_cass2",
+        "mm_cass_final",
+        "mm_frail"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT00179647",
+        "NCT02541383",
+        "NCT03993912"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Actual retrieved abstracts reviewed in defined phenotype. Advance without claiming contemporary exhaustive literature or parent disease completion."
+    },
+    {
+      "id": "CLL_C91",
+      "code_candidate": "C91",
+      "scope": "CLL only, not all C91 leukemia. Separate asymptomatic early stage and treatment-requiring fit first-line populations.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Malignant B-cell survival/signaling; historical immunoglobulin mutation and genomic aberration risk; BTK and BCL2 targeting distinct."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "IGHV status, ZAP70, 17p/11q abnormalities and stage; not validated treatment-specific classifier in these archives."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2002 and 2003 molecular prognosis, CLL12 and CLL13 randomized outcomes; same CLL13 follow-up not new trial."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical molecular risk and watch-and-wait context precede CLL12/13. Exact BTK/BCL2 preclinical and development chronology still pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "German CLL Study Group CLL12 progression delay without demonstrated OS benefit; GAIA/CLL13 funded by AbbVie and others, MRD/PFS and infections differ by regimen."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare myeloma cytogenetic risk and AML clonal monitoring; not transfer MRD cutoffs."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Risk-guided early treatment and MRD depth already examined; no unique new question selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Archive insufficient to exclude current specific predictive models; review ongoing MRD-guided strategies and genomic interaction evidence."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "cll_ighv",
+        "cll_zap",
+        "cll12",
+        "cll13",
+        "cll13_4y"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02863718",
+        "NCT02950051"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Actual retrieved abstracts reviewed in defined phenotype. Advance without claiming contemporary exhaustive literature or parent disease completion."
+    },
+    {
+      "id": "CERV_C53",
+      "code_candidate": "C53",
+      "scope": "High-risk locally advanced cervical cancer; HPV-related tissue studies and older radiochemotherapy cohort separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "HPV-associated tumor immunity and PD1 ligand signaling; radiation-associated immune change, PI3K pathway alterations may mark different biology."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Histology, stage, PD1/ligand expression and PI3K genomic state; historical biomarker association not a validated treatment endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2009 tissue PD1 and HPV-E7 response work; 2015 cetuximab phase2 null; A18 PFS and later OS from same trial."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2009 academic PD1-blockade hypothesis and radiation immune observations predate June2020 A18 enrollment; exact sponsor decision and program-specific mechanistic evidence remain unresolved."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Merck KEYNOTE-A18 positive PFS and OS; older EGFR blockade no DFS benefit; different trials and no comparative ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast KEYNOTE-921 prostate immunotherapy negative result; differing disease, regimen, and patient context do not establish mechanism of difference."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic PD-L1 or radiation-related immune marker proposal overlaps. Exact response-specific tissue/HPV phenotype not established by these archived studies."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Current A18 correlative and immune trial protocols need examination before claiming new question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "cx_pdl",
+        "cx_e7",
+        "cx_pi3k",
+        "cx_a18_pfs",
+        "cx_a18_os"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT04221945"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Actual retrieved abstracts reviewed in defined phenotype. Advance without claiming contemporary exhaustive literature or parent disease completion."
+    },
+    {
+      "id": "OP_M81",
+      "code_candidate": "M81",
+      "scope": "Postmenopausal osteoporosis trial context; premenopausal idiopathic low-BMD observational cohort explicitly separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Bone resorption/formation balance and microarchitecture contribute to density and structural integrity."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Menopausal status, idiopathic low BMD vs fracture history, drug history and turnover; no new molecular classifier."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2009 HR-pQCT/stiffness, DATA-HD BMD benefit and subsequent zoledronate timing study."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior DATA combination rationale reported within DATA-HD abstract; exact antecedent publication and commercial program timeline still pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "NIH/Dart funded DATA-HD and randomized zoledronate timing study; BMD endpoints do not prove fracture reduction; not treatment guidance."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare function vs surrogate discordance in CKD and muscle diseases, not same biological mechanism."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Microstructure beyond BMD and post-treatment turnover already investigated. A precise new question would require contemporary fracture and sequence evidence."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "No generic bone density/structure marker claim; current long-term fracture evidence remains open."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "op_structure",
+        "op_datahd",
+        "op_zol"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02176382",
+        "NCT03087851"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Actual retrieved abstracts reviewed in defined phenotype. Advance without claiming contemporary exhaustive literature or parent disease completion."
+    },
+    {
+      "id": "CKD_N18",
+      "code_candidate": "N18",
+      "scope": "Albuminuric CKD eGFR 25-75, UACR 200-5000 in DAPA-CKD; DELIGHT T2D subgroup separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Glomerular/hemodynamic and tubular/metabolic mechanisms may affect albuminuria and filtration differently; clinical markers are not cellular proof."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "T2D status, UACR, eGFR slope and baseline risk; etiologic CKD subtypes require separate evidence."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2003 ACE inhibitor meta-analysis; DAPA-CKD prespecified UACR and eGFR analyses, DELIGHT biosample analysis."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical proteinuria and filtration research precedes 2017 DAPA-CKD enrollment; target-specific preclinical/clinical rationale not fully appraised."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AstraZeneca DAPA-CKD subgroup interactions and DELIGHT urinary inflammation/iron markers; no claim of complete mediation or all CKD etiologies."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare FSGS and IgAN residual tissue damage; mechanisms and populations differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Albuminuria-independent protection and inflammation/iron markers already investigated; no generic new multiomics question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Current independent clinical/tissue studies and exact causal mediation models not exhaustive."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ckd_ace",
+        "ckd_uacr",
+        "ckd_slope",
+        "ckd_delight"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03036150",
+        "NCT02547935"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Actual retrieved abstracts reviewed in defined phenotype. Advance without claiming contemporary exhaustive literature or parent disease completion."
+    },
+    {
+      "id": "PC_C61",
+      "code_candidate": "C61",
+      "scope": "PSMA-positive previously treated mCRPC in VISION; other mCRPC trial and earlier tissue cohorts separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "PSMA is expressed in prostate cancer; target expression/distribution influences imaging and target accessibility; androgen pathway and immune context differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "PSMA PET uptake/burden, disease stage, prior androgen-pathway/taxane therapy; not universal predictive threshold."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2007 tumor staining prognosis, 2009 specific imaging-targeting models, VISION primary and PET/PSA analyses, KEYNOTE-921 negative efficacy."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical PSMA studies predate 2018 VISION enrollment but use other molecules/contexts; exact asset provenance and sponsor decision not established."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Endocyte/Novartis VISION PFS/OS benefit in selected population; Merck KEYNOTE-921 pembrolizumab/docetaxel primary objectives not met; distinct comparisons."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast cervical cancer checkpoint response and myeloma target selection; no cross-disease treatment inference."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic PSMA PET or PSA response biomarker questions already studied; exact added value and independent outcome verification still required."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Archive evidence of prior direct overlap, not exhaustive recent studies or proof of no further research opportunity."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "pc_psma",
+        "pc_probe",
+        "pc_vision",
+        "pc_pet",
+        "pc_psa",
+        "pc_kn921"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03511664",
+        "NCT03834506"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Actual retrieved abstracts reviewed in defined phenotype. Advance without claiming contemporary exhaustive literature or parent disease completion."
+    }
+  ],
+  "registry_readbacks": [],
+  "archived_trial_contexts": [
+    {
+      "nct_id": "NCT00179647",
+      "source_run": 49088083553,
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "candidate_codes": [
+        "C90"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "09654996bd69500a1b4562a879ac0662b743e76958ce15574433075a5b012090",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02176382",
+      "source_run": 49088083553,
+      "conditions": [
+        "Postmenopausal Osteoporosis"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "6623bc6e5840a623e01953c8ea5fc37e8210922bc70cab4fe079810e809e0765",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02541383",
+      "source_run": 49088083553,
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "candidate_codes": [
+        "C90"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "231ca15f4fc1511723b6bc98c386eee0924eedf2b6cb1fdcbad692ee79c48c81",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02547935",
+      "source_run": 49088083553,
+      "conditions": [
+        "Type 2 Diabetes Mellitus, CKD and Albuminuria"
+      ],
+      "candidate_codes": [
+        "E11"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "07b595a949f92d02047a8f8c99fafe4155986814b2a68474a30418ef31ba49c3",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02863718",
+      "source_run": 49088083553,
+      "conditions": [
+        "Chronic Lymphocytic Leukemia"
+      ],
+      "candidate_codes": [
+        "C91"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "b5ace70c1fc62ef7bc4bef553d1a7b65c3523a4b18d07e799bfa01668d86ea78",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02950051",
+      "source_run": 49088083553,
+      "conditions": [
+        "Chronic Lymphocytic Leukemia"
+      ],
+      "candidate_codes": [
+        "C91"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "230af866506b20dcafaa4fbff059623619b3f511ffe0ec69337974046edd5767",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03036150",
+      "source_run": 49088083553,
+      "conditions": [
+        "Chronic Kidney Disease"
+      ],
+      "candidate_codes": [
+        "N18"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "e45d341096f597c1d025216ad747c7f38be7a37af2caeeac373a86449571260e",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03087851",
+      "source_run": 49088083553,
+      "conditions": [
+        "Osteoporosis"
+      ],
+      "candidate_codes": [
+        "M81"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "7ab9da7b0918059d22c685ce14670261bfae1782e7c3fa71589606b0a1092836",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03511664",
+      "source_run": 49088083553,
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "candidate_codes": [
+        "C61"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "34162b6b4d7cb461e19a5ba51a755da2318840e8d6bd154eaf3abb6b99295058",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03834506",
+      "source_run": 49088083553,
+      "conditions": [
+        "Prostatic Neoplasms"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "6ea3c6596087cbd46fa7bea587b66d2437ed170f68155ab16d0b11a593091249",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03993912",
+      "source_run": 49088083553,
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "candidate_codes": [
+        "C90"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "e2c07fd8dc49cc57968292d005c0a77c0d14ee585021d367101609b6f33bdae8",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04221945",
+      "source_run": 49088083553,
+      "conditions": [
+        "Uterine Cervical Neoplasms"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "602fe9c01b36628a343a7259470dcec077c6118cd067a9953d94a6a5bac0e9e2",
+      "fresh_registry_readback": false
+    }
+  ],
+  "scope_mapping_cautions": [
+    {
+      "nct_id": "NCT04221945",
+      "dossier_code": "C53",
+      "archived_candidate_codes": [],
+      "note": "Publication and condition support scoped review; automatic ICD mapping absent or differently assigned, do not overwrite without adjudication."
+    },
+    {
+      "nct_id": "NCT02176382",
+      "dossier_code": "M81",
+      "archived_candidate_codes": [],
+      "note": "Publication and condition support scoped review; automatic ICD mapping absent or differently assigned, do not overwrite without adjudication."
+    },
+    {
+      "nct_id": "NCT02547935",
+      "dossier_code": "N18",
+      "archived_candidate_codes": [
+        "E11"
+      ],
+      "note": "Publication and condition support scoped review; automatic ICD mapping absent or differently assigned, do not overwrite without adjudication."
+    },
+    {
+      "nct_id": "NCT03834506",
+      "dossier_code": "C61",
+      "archived_candidate_codes": [],
+      "note": "Publication and condition support scoped review; automatic ICD mapping absent or differently assigned, do not overwrite without adjudication."
+    }
+  ]
+}

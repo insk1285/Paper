@@ -1,0 +1,976 @@
+{
+  "source_run": 49120639040,
+  "resume_run": 49121385993,
+  "expected": 25029,
+  "records": 9450,
+  "abstracts_present": 8768,
+  "records_without_abstract": 682,
+  "remaining": 15579,
+  "candidate_codes_with_abstracts": 192,
+  "current_acquisition_route_codes_with_abstracts": 175,
+  "scope_validated": false,
+  "notes": "Candidate mapping only; no automated disease learning completion. Counts not mutually exclusive across codes.",
+  "source_records_sha256": "0950b47b04e187c5a9d9ae72563d591ee02e3c086f456e4aae64ec385b032721",
+  "per_code": [
+    {
+      "code": "A01",
+      "abstract_candidate_pmids": 30,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A07",
+      "abstract_candidate_pmids": 7,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A17",
+      "abstract_candidate_pmids": 26,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A18",
+      "abstract_candidate_pmids": 21,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A30",
+      "abstract_candidate_pmids": 18,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A39",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A68",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A69",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A80",
+      "abstract_candidate_pmids": 18,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A81",
+      "abstract_candidate_pmids": 5,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A83",
+      "abstract_candidate_pmids": 83,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A84",
+      "abstract_candidate_pmids": 11,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A92",
+      "abstract_candidate_pmids": 9,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "A98",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B01",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B02",
+      "abstract_candidate_pmids": 17,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B08",
+      "abstract_candidate_pmids": 6,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B30",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B36",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B53",
+      "abstract_candidate_pmids": 254,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "B65",
+      "abstract_candidate_pmids": 5,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C10",
+      "abstract_candidate_pmids": 6,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C13",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C15",
+      "abstract_candidate_pmids": 90,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C16",
+      "abstract_candidate_pmids": 227,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C22",
+      "abstract_candidate_pmids": 237,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C23",
+      "abstract_candidate_pmids": 8,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C25",
+      "abstract_candidate_pmids": 184,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "C34",
+      "abstract_candidate_pmids": 153,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "C49",
+      "abstract_candidate_pmids": 58,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C53",
+      "abstract_candidate_pmids": 243,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "C54",
+      "abstract_candidate_pmids": 109,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C56",
+      "abstract_candidate_pmids": 119,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C57",
+      "abstract_candidate_pmids": 24,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C61",
+      "abstract_candidate_pmids": 347,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "C71",
+      "abstract_candidate_pmids": 37,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C74",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C83",
+      "abstract_candidate_pmids": 133,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C84",
+      "abstract_candidate_pmids": 21,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C86",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C88",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "C90",
+      "abstract_candidate_pmids": 432,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "C91",
+      "abstract_candidate_pmids": 295,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "D18",
+      "abstract_candidate_pmids": 16,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D25",
+      "abstract_candidate_pmids": 13,
+      "current_route": "level2_conditional"
+    },
+    {
+      "code": "D34",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D47",
+      "abstract_candidate_pmids": 17,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D66",
+      "abstract_candidate_pmids": 40,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D68",
+      "abstract_candidate_pmids": 6,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D69",
+      "abstract_candidate_pmids": 14,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D72",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D74",
+      "abstract_candidate_pmids": 11,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D76",
+      "abstract_candidate_pmids": 30,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "D89",
+      "abstract_candidate_pmids": 191,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E07",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E21",
+      "abstract_candidate_pmids": 20,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E22",
+      "abstract_candidate_pmids": 13,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E23",
+      "abstract_candidate_pmids": 23,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E30",
+      "abstract_candidate_pmids": 8,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E31",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E41",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E71",
+      "abstract_candidate_pmids": 11,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E72",
+      "abstract_candidate_pmids": 17,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E76",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E80",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "E83",
+      "abstract_candidate_pmids": 18,
+      "current_route": "level2_conditional"
+    },
+    {
+      "code": "E88",
+      "abstract_candidate_pmids": 192,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F02",
+      "abstract_candidate_pmids": 41,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F10",
+      "abstract_candidate_pmids": 160,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F11",
+      "abstract_candidate_pmids": 109,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F12",
+      "abstract_candidate_pmids": 7,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F14",
+      "abstract_candidate_pmids": 50,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F17",
+      "abstract_candidate_pmids": 205,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F21",
+      "abstract_candidate_pmids": 9,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F25",
+      "abstract_candidate_pmids": 28,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F34",
+      "abstract_candidate_pmids": 19,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F40",
+      "abstract_candidate_pmids": 31,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F41",
+      "abstract_candidate_pmids": 76,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F43",
+      "abstract_candidate_pmids": 155,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F52",
+      "abstract_candidate_pmids": 75,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F53",
+      "abstract_candidate_pmids": 43,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F63",
+      "abstract_candidate_pmids": 29,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "F64",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G04",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G23",
+      "abstract_candidate_pmids": 52,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G25",
+      "abstract_candidate_pmids": 31,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G31",
+      "abstract_candidate_pmids": 34,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G35",
+      "abstract_candidate_pmids": 326,
+      "current_route": "move_on_missing_evidence"
+    },
+    {
+      "code": "G36",
+      "abstract_candidate_pmids": 9,
+      "current_route": "move_on_missing_evidence"
+    },
+    {
+      "code": "G50",
+      "abstract_candidate_pmids": 5,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G51",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G56",
+      "abstract_candidate_pmids": 70,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G57",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G60",
+      "abstract_candidate_pmids": 59,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G70",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G72",
+      "abstract_candidate_pmids": 9,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "G90",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H02",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H04",
+      "abstract_candidate_pmids": 73,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H11",
+      "abstract_candidate_pmids": 26,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H15",
+      "abstract_candidate_pmids": 20,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H18",
+      "abstract_candidate_pmids": 36,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H33",
+      "abstract_candidate_pmids": 11,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H35",
+      "abstract_candidate_pmids": 25,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "H43",
+      "abstract_candidate_pmids": 6,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H44",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H47",
+      "abstract_candidate_pmids": 5,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H53",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H72",
+      "abstract_candidate_pmids": 8,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "H90",
+      "abstract_candidate_pmids": 62,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I02",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I27",
+      "abstract_candidate_pmids": 21,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "I47",
+      "abstract_candidate_pmids": 33,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I49",
+      "abstract_candidate_pmids": 148,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I62",
+      "abstract_candidate_pmids": 11,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I67",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I72",
+      "abstract_candidate_pmids": 6,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I73",
+      "abstract_candidate_pmids": 45,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "I78",
+      "abstract_candidate_pmids": 9,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "I87",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "J00",
+      "abstract_candidate_pmids": 39,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "J15",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "J30",
+      "abstract_candidate_pmids": 11,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "J31",
+      "abstract_candidate_pmids": 15,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "J35",
+      "abstract_candidate_pmids": 31,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "J96",
+      "abstract_candidate_pmids": 20,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K00",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K04",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K05",
+      "abstract_candidate_pmids": 114,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K22",
+      "abstract_candidate_pmids": 6,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K31",
+      "abstract_candidate_pmids": 66,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K50",
+      "abstract_candidate_pmids": 136,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "K55",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K59",
+      "abstract_candidate_pmids": 53,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K75",
+      "abstract_candidate_pmids": 62,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K76",
+      "abstract_candidate_pmids": 35,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "K86",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "K91",
+      "abstract_candidate_pmids": 72,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "L28",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "L57",
+      "abstract_candidate_pmids": 17,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "L89",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M06",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M19",
+      "abstract_candidate_pmids": 141,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M23",
+      "abstract_candidate_pmids": 19,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M25",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M30",
+      "abstract_candidate_pmids": 34,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M31",
+      "abstract_candidate_pmids": 33,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M35",
+      "abstract_candidate_pmids": 37,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M43",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M48",
+      "abstract_candidate_pmids": 22,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M65",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M77",
+      "abstract_candidate_pmids": 36,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M79",
+      "abstract_candidate_pmids": 121,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M81",
+      "abstract_candidate_pmids": 349,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "M83",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M88",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "M89",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N18",
+      "abstract_candidate_pmids": 399,
+      "current_route": "move_on_existing_overlap"
+    },
+    {
+      "code": "N20",
+      "abstract_candidate_pmids": 7,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N21",
+      "abstract_candidate_pmids": 7,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N23",
+      "abstract_candidate_pmids": 24,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N25",
+      "abstract_candidate_pmids": 20,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N32",
+      "abstract_candidate_pmids": 118,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N40",
+      "abstract_candidate_pmids": 159,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N41",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N60",
+      "abstract_candidate_pmids": 18,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N64",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N76",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N87",
+      "abstract_candidate_pmids": 38,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "N98",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "O60",
+      "abstract_candidate_pmids": 147,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "O82",
+      "abstract_candidate_pmids": 40,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "P22",
+      "abstract_candidate_pmids": 9,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "P29",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "P59",
+      "abstract_candidate_pmids": 8,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "P96",
+      "abstract_candidate_pmids": 10,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q17",
+      "abstract_candidate_pmids": 1,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q21",
+      "abstract_candidate_pmids": 41,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q23",
+      "abstract_candidate_pmids": 18,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q24",
+      "abstract_candidate_pmids": 9,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q30",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q38",
+      "abstract_candidate_pmids": 17,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q43",
+      "abstract_candidate_pmids": 3,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q44",
+      "abstract_candidate_pmids": 24,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q64",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q66",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q75",
+      "abstract_candidate_pmids": 4,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q78",
+      "abstract_candidate_pmids": 16,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q79",
+      "abstract_candidate_pmids": 2,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q82",
+      "abstract_candidate_pmids": 17,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q85",
+      "abstract_candidate_pmids": 41,
+      "current_route": "retrieve_and_scope_academic_sources"
+    },
+    {
+      "code": "Q87",
+      "abstract_candidate_pmids": 29,
+      "current_route": "retrieve_and_scope_academic_sources"
+    }
+  ]
+}

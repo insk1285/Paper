@@ -15,7 +15,7 @@
       "area": "disease",
       "title": "Incremental paper acquisition",
       "status": "in_progress",
-      "evidence": "Other-linked clinical PMID metadata 201600/201605 acquired. 25029 priority abstracts routed from 261 of previously academic-evidence-missing disease codes; not confirmed disease evidence."
+      "evidence": "Priority collection 9450/25029 verified records, 8768 abstracts; resume run 49121385993 for 15579 remaining. No automatic source-scope approval."
     },
     {
       "id": "A03",
@@ -35,7 +35,7 @@
       "area": "disease",
       "title": "Pathogenesis and disease knowledge",
       "status": "in_progress",
-      "evidence": "66 parent-code scoped exit records (42 fresh Level1, 24 inherited). Six new scoped reviews; 12 prior dossier scopes reconciled. No parent scientific completion."
+      "evidence": "78 scoped parent-code exits (48 fresh, 30 inherited). Six new archive-based scoped appraisals, 6 inherited scopes; no parent scientific completion."
     },
     {
       "id": "A06",
@@ -93,7 +93,7 @@
       "area": "clinical",
       "title": "Pre-start scientific rationale and original gap",
       "status": "in_progress",
-      "evidence": "Ten direct registry readbacks, dated 2015 preeclampsia, 2017 CF dual therapy and 2020 WILLOW precedents; early efzofitimod and MIRROR publication chronology not assumed to prove earlier decisions."
+      "evidence": "10 historical source abstracts directly reviewed against later clinical studies; dated scientific precedents, not proof of private development rationale."
     },
     {
       "id": "B08",
@@ -134,14 +134,14 @@
       "area": "discovery",
       "title": "Discover new gaps without a fixed quota",
       "status": "in_progress",
-      "evidence": "32 mechanism-first leads reconciled from all current main records; 19 conditional, 13 held. Six new scopes no forced question."
+      "evidence": "36 question records across current main, 21 conditional and 15 held. Six new scoped reviews advance without forced leads."
     },
     {
       "id": "C04",
       "area": "discovery",
       "title": "Novelty, overlap and contradictory evidence",
       "status": "in_progress",
-      "evidence": "Existing 2026 sarcoidosis spatial/BAL and migraine biomarker studies, WILLOW omics and BRIDGE validation, CF residual sputum and MIRROR immunogenicity narrow broad research questions; no novelty approval."
+      "evidence": "28 retrieved abstracts directly linked to exact source XML hashes and section locators; broad existing overlap in six scoped phenotypes; current exhaustive novelty review not completed."
     },
     {
       "id": "D01",
@@ -180,7 +180,7 @@
       "validation": 10,
       "maintenance": 5
     },
-    "full_scope_routing": "research/icd/evidence/level1_learning_batch17/summary.json",
+    "full_scope_routing": "research/icd/evidence/level1_learning_batch18/summary.json",
     "scope": "1298 disease parent categories; narrow phenotypes do not complete parent category."
   }
 }

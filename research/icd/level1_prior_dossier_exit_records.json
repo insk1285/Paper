@@ -1639,6 +1639,424 @@
       "scientific_adequacy_validated": false,
       "validated_novelty": false,
       "research_ready": false
+    },
+    {
+      "id": "EXIT_SZ_F20",
+      "code_candidate": "F20",
+      "scope": "Adult schizophrenia; acute exacerbation monotherapy trials separated from inadequately controlled outpatient adjunctive setting and cognitive impairment. No inference across all psychotic disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Cholinergic signaling and dopamine modulation are interacting pathways, not a single established etiology."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "PET receptor deficit and cognitive strata are distinct provisional dimensions; no patient assignments."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct symptom, cognition, imaging and negative adjunctive evidence reviewed."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Pilot and phase 2 precedence clear; direct phase 3 start readback remains necessary."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Acute trial, adjunctive null and approval distinguished; no head-to-head ranking."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Cognition outcome overlaps FXS/NT1 at measurement level only; distinct mechanisms."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Specific added predictive value of M1 PET beyond cognitive/clinical measures remains unconfirmed."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "PET authors already propose prediction; exact replication and trial biomarker evidence needed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "SZ_m1_PET_cognition_increment"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "SZ_F20",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch19.json",
+      "prior_dossier_json_sha256": "a5368c6541cd53763b7c60f8a726ee086b1a042672154fde4c1ee9fd914e9609",
+      "source_ids": [
+        "sz_xanomeline_pilot",
+        "sz_emergent1",
+        "sz_emergent_pool",
+        "sz_emergent3",
+        "sz_fda",
+        "sz_fda_snapshot",
+        "sz_arise",
+        "sz_cognition",
+        "sz_extension",
+        "sz_m1_pet"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; retain linked questions separately.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_FXS_Q99",
+      "code_candidate": "Q99",
+      "scope": "Genetically confirmed fragile X syndrome (full mutation or clinically relevant mosaicism); not all intellectual disability, autism, premutation-associated disease or the entire Q99 parent.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Established FMR1/FMRP etiology, distinct downstream hypotheses."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Mosaicism, residual expression, sex and developmental stage are distinct axes."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Direct molecular severity and EEG studies plus counterevidence from randomized clinical translation."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Published 2021 phase 2 precedes verified adult 2022 phase 3 start; earlier model evidence distinct."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Mavoglurant and FXLEARN primary null; zatolmilast late-stage primary null reported by foundation, direct full results pending."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Cognitive endpoint comparability requires age and scale matching; no transfer of mechanism from SZ/NT1."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible joint molecular-EEG external longitudinal validation needs exact overlap and independent cohort."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Molecular and EEG associations already studied; no generic biomarker novelty."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "FXS_joint_molecular_EEG_external_longitudinal"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "FXS_Q99",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch19.json",
+      "prior_dossier_json_sha256": "a5368c6541cd53763b7c60f8a726ee086b1a042672154fde4c1ee9fd914e9609",
+      "source_ids": [
+        "fx_mglur",
+        "fx_ampa",
+        "fx_mavoglurant",
+        "fx_fxlearn",
+        "fx_pde4d",
+        "fx_exp_adult_registry",
+        "fx_exp_adolescent_registry",
+        "fx_exp_program",
+        "fx_exp_topline",
+        "fx_exp_extension",
+        "fx_fmrp_pbmc",
+        "fx_mrna",
+        "fx_alpha",
+        "fx_microstate",
+        "fx_bk"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; retain linked questions separately.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_NT1_G47",
+      "code_candidate": "G47",
+      "scope": "Narcolepsy type 1 with orexin deficiency and cataplexy context; distinguish type 2 narcolepsy and other hypersomnolence or sleep disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Orexin loss and signaling compensation distinguished from neuron regeneration."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "NT1 diagnosis and CSF assay measures, not validated response subtype."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Postmortem, clinical efficacy, secondary cognition and analytical CSF studies."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical precedent identified; direct current registry start readback needed."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Compound-specific safety failure and subsequent efficacy/approval; marketing dates distinct."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Neurocognitive measures can reflect wakefulness differently from FXS or schizophrenia."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct new cognition or CSF prediction question established this pass."
+        },
+        "preliminary_novelty": {
+          "state": "inherited_scoped_review",
+          "finding": "Cognitive and clinically meaningful attention outcomes directly studied."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "NT1_G47",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch19.json",
+      "prior_dossier_json_sha256": "a5368c6541cd53763b7c60f8a726ee086b1a042672154fde4c1ee9fd914e9609",
+      "source_ids": [
+        "nt1_neuron_loss",
+        "nt1_immune",
+        "nt1_tak994",
+        "nt1_ove_phase2",
+        "nt1_ove_phase3",
+        "nt1_fda",
+        "nt1_orphan_date",
+        "nt1_firstlight_mirror",
+        "nt1_cognition",
+        "nt1_pvt",
+        "nt1_csf",
+        "nt1_meta"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; retain linked questions separately.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_WD_E83",
+      "code_candidate": "E83",
+      "scope": "ATP7B-related Wilson disease; hepatic and neurological presentation, treatment-naive versus stable maintenance distinguished; not all copper or mineral disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Copper accumulation and organ injury separated."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Variant-specific observations contrasted with older lack of universal genotype-phenotype relationships."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Copper diagnostic, monitoring and neurological trajectory evidence identified."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Documented public asset history; exact trial start and precursor development evidence need direct readback."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Maintenance noninferiority, FoCus primary endpoint sponsor report, mechanism-study failure and NDA distinct."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Genetic etiology does not guarantee individual clinical recovery; compare cautiously to Fabry or Pompe without therapeutic transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Existing early worsening model requires independent prospective landmark validation."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct biomarker study means generic question overlaps; exact external validation search required."
+        }
+      },
+      "disposition": "level2_conditional",
+      "question": null,
+      "inherited_conditional_question_ids": [
+        "WD_early_copper_external_landmark"
+      ],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "WD_E83",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch20.json",
+      "prior_dossier_json_sha256": "f6e5df1981aeb3117a9a6f8c080663ca17a0422b5b3de7bf4d44a78394c84094",
+      "source_ids": [
+        "wd_gene_review",
+        "wd_chelate",
+        "wd_stop",
+        "wd_license",
+        "wd_focus_neuro",
+        "wd_nda",
+        "wd_cuexc",
+        "wd_monitor",
+        "wd_genetics_diag",
+        "wd_variant",
+        "wd_neuro_worsen"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; retain linked questions separately.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_HAE_D84",
+      "code_candidate": "D84",
+      "scope": "C1-INH-deficient HAE type I/II, provisional D84.1 context; normal-C1INH F12/PLG disease separate. Not all immunodeficiency or acquired angioedema.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Contact-system dysregulation and bradykinin-mediated phenotype distinguished."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Type I/II and normal-C1INH subtypes separated; variant effects not automatic treatment assignments."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Historical and modern HKa assays, family and GI genotype data."
+        },
+        "clinical_origin": {
+          "state": "inherited_scoped_review",
+          "finding": "Public precursor and phase 2 conduct versus publication timing differentiated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "Multiple distinct pathway nodes; original approvals and separate trial populations."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Contrast PNH complement-related disease with HAE contact-system mechanism; no assumption of shared treatment."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Prospective incremental prediction of breakthrough attacks not established in reviewed excerpts."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct disease severity and genotype work already exists; no generic new biomarker claim."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "HAE_D84",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch20.json",
+      "prior_dossier_json_sha256": "f6e5df1981aeb3117a9a6f8c080663ca17a0422b5b3de7bf4d44a78394c84094",
+      "source_ids": [
+        "hae_hk",
+        "hae_help",
+        "hae_gara2",
+        "hae_vanguard",
+        "hae_gara_fda",
+        "hae_oasis",
+        "hae_doni_fda",
+        "hae_hka_assay",
+        "hae_normal_c1",
+        "hae_family",
+        "hae_gi",
+        "hae_switch"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; retain linked questions separately.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EXIT_HHT_I78",
+      "code_candidate": "I78",
+      "scope": "Hereditary hemorrhagic telangiectasia; ENG, ACVRL1 and other genotypes distinct; epistaxis, GI bleeding and visceral AVM separately assessed. Provisional I78.0 context.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "inherited_scoped_review",
+          "finding": "Endothelial signaling, tissue vascular lesions and bleeding outcomes distinct."
+        },
+        "molecular_subtype": {
+          "state": "inherited_scoped_review",
+          "finding": "Gene and organ manifestation separated, no universal ALK1 mechanism assumed."
+        },
+        "academic_knowledge": {
+          "state": "inherited_scoped_review",
+          "finding": "Preclinical and human lesion evidence plus 600-person registry genotype study."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical model and clinical precedent established, exact direct trial dates still pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "inherited_scoped_review",
+          "finding": "PATH-HHT positive, bevacizumab underpowered primary-null, engasertib safety-primary and phase III listing."
+        },
+        "cross_disease": {
+          "state": "inherited_scoped_review",
+          "finding": "Shared BMP-related vascular signaling with PAH does not imply same pathology or therapeutic direction."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact clinical genotype-by-AKT-treatment interaction and lesion-level added value require direct evidence."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct genotype response, lesion grading and published ALK1 scope concern limit novelty."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "inherited_conditional_question_ids": [],
+      "inherited_hold_question_ids": [
+        "HHT_genotype_akt_response_overlap"
+      ],
+      "inherited_cross_scope_conditional_question_ids": [],
+      "inherited_dossier_id": "HHT_I78",
+      "prior_dossier_path": "research/icd/mechanism_driven_discovery_batch20.json",
+      "prior_dossier_json_sha256": "f6e5df1981aeb3117a9a6f8c080663ca17a0422b5b3de7bf4d44a78394c84094",
+      "source_ids": [
+        "hht_pi3k",
+        "hht_alk1",
+        "hht_thalidomide",
+        "hht_path",
+        "hht_inhibit",
+        "hht_bev_rct",
+        "hht_engasertib",
+        "hht_engasertib_correspondence",
+        "hht_phase3_nci",
+        "hht_chorus",
+        "hht_genotype",
+        "hht_endoscopy",
+        "hht_doxy",
+        "hht_review"
+      ],
+      "exit_reason": "Inherited previous scoped record, not fresh appraisal; retain linked questions separately.",
+      "review_provenance": "inherited_prior_dossier",
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false
     }
   ]
 }
