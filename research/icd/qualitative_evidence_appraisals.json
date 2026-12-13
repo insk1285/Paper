@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "policy": "Purpose-specific source appraisals; every domain finding has source URL, locator, rationale and status. Supported means the limited study-level evidence item is documented, not the candidate hypothesis is validated. Selected sections never certify full-text appraisal. Changed context requires recheck. No fixed quota.",
+  "policy": "Purpose-specific source appraisals; every domain finding has source URL, locator, rationale and status. Supported means the limited study-level evidence item is documented, not the candidate hypothesis is validated. Selected sections never certify full-text appraisal. Changed context requires recheck. No fixed quota. Source observation bindings retain study-intrinsic documented facts on exact source/scope match, never current-use adequacy or novelty.",
   "appraisals": [
     {
       "pmid": "34121924",
@@ -78,6 +78,16 @@
           "locator": "Methods 2.1-2.3",
           "rationale": "Transfer to pneumothorax or osteomyelitis would require matching specimen, disease-specific controls and confounder handling."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "d842514dd3bce451c7901a147796b89b71cb1117def3a221f3d49234b9264c43",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope",
+          "population_and_design"
+        ]
       }
     },
     {
@@ -162,6 +172,17 @@
           "locator": "Methods 2.1",
           "rationale": "Bone cellular states cannot be assumed to transfer to pleural disease or muscle."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "d963fa227b3eb4d8eb9b70387226f2c1515cd0be7adab013fac75c15c7fbb729",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope",
+          "population_and_design",
+          "subtype_definition"
+        ]
       }
     },
     {
@@ -234,6 +255,17 @@
           "locator": "Methods Study population; Discussion Limitations",
           "rationale": "Disease-specific baseline, CAD and sampling time must be matched before comparing PE or hypotension; no confirmed transfer."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "5055cf81b1616063214a934f18b892cc33689e708656f2b90967cfc49efa8c26",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "limitations_and_bias",
+          "phenotype_scope",
+          "population_and_design"
+        ]
       }
     },
     {
@@ -300,6 +332,16 @@
           "locator": "Abstract Methods",
           "rationale": "Sorted progenitor profiles cannot be generalized to unsorted PBMC or disease tissues in the proposed donor-to-target comparison."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "61ca37c9a3bac6d26aa8127454e14b8df08f6b068748542a47287572a22b34ac",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope",
+          "population_and_design"
+        ]
       }
     },
     {
@@ -384,6 +426,14 @@
           "locator": "Summary",
           "rationale": "Promising methodological precedent; test against naive matching, same-chapter and held-out benchmarks before transfer."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "dc915ad93269c343a4fc1730620fd425e12c4cbdaa948d6f50425b69df2cb399",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "phenotype_scope"
+        ]
       }
     },
     {
@@ -468,6 +518,16 @@
           "locator": "Discussion",
           "rationale": "Dense genotyping, phenotype harmonization and independent ancestry-matched samples needed before using as donor for another disease."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "d5adfb944f6cb4ac91e27493a5754721ffc6deab38d00222b1868ccd8a61aaf7",
+        "scope_status": "exact_mesh_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "limitations_and_bias",
+          "phenotype_scope"
+        ]
       }
     },
     {
@@ -558,6 +618,16 @@
           "locator": "Abstract Methods and Results",
           "rationale": "Muscle FAP biology is tissue-specific; do not infer equivalent bone or pleural cell mechanisms."
         }
+      },
+      "source_observation_binding": {
+        "source_evidence_sha256": "652dba651bf02ad265de9149f251192e297eb73aa70ec4a068a46812c51983aa",
+        "scope_status": "literal_title_anchor_review",
+        "scope_exclusion": null,
+        "domains": [
+          "assay_and_specimen",
+          "phenotype_scope",
+          "population_and_design"
+        ]
       }
     }
   ]

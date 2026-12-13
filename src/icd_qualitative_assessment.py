@@ -80,6 +80,26 @@ def review_domains(appraisal,identity,required):
     if any(v["status"]=="contradicted" for v in findings.values()):status="conflicting_evidence_review_required"
     return status,findings,appraisal["review_level"]
 
+INTRINSIC_SOURCE_DOMAINS={"phenotype_scope","population_and_design","assay_and_specimen","subtype_definition","limitations_and_bias"}
+
+def source_observations(app,source_sha,scope,exclusion,integrity_hold=False):
+    # Context changes reopen the appraisal. Preserve independently recorded
+    # source facts only with exact source/scope binding, not as current support.
+    if not app or "source_observation_binding" not in app:return {}
+    binding=app["source_observation_binding"]
+    if (integrity_hold or exclusion or binding.get("source_evidence_sha256")!=source_sha or
+        binding.get("scope_status")!=scope or binding.get("scope_exclusion")!=exclusion):return {}
+    domains=binding.get("domains",[])
+    if len(set(domains))!=len(domains) or not set(domains)<=INTRINSIC_SOURCE_DOMAINS:
+        raise ValueError("invalid source observation domains")
+    out={}
+    for d in domains:
+        v=app.get("domain_findings",{}).get(d,{})
+        if v.get("status")!="supported_for_declared_use" or not all(isinstance(v.get(k),str) and v[k].strip() for k in ("source_url","locator","rationale")) or not v["source_url"].startswith("https://"):
+            raise ValueError("invalid source observation provenance")
+        out[d]={"status":"source_fact_recorded_not_current_use_appraisal","source_url":v["source_url"],"locator":v["locator"],"rationale":v["rationale"],"recorded_assessment_identity_sha256":app["assessment_identity_sha256"]}
+    return out
+
 def build(digest,deep,appraisal_registry,feasibility=None):
     base=read(digest/"summary.json"); ds=read(deep/"summary.json")
     if ds["source_run"]!=base["source_run"]:raise ValueError("snapshot mismatch")
@@ -182,6 +202,7 @@ def build(digest,deep,appraisal_registry,feasibility=None):
             identity=sha({"policy_version":VERSION,"pmid":p,"code":code,"paper":r["source_evidence_sha256"],"context":contexts[code],"candidate_refs":sorted(candidate_ids[p,code]),"scope_exclusion":exclusion,"reason":reason})
             app=appraisals.get((p,code))
             astatus,findings,level=review_domains(app,identity,requirements)
+            observations=source_observations(app,r["source_evidence_sha256"],scope,exclusion,"integrity_notice" in reason)
             if app:used.add((p,code))
             missing=sorted(set(requirements)-{k for k,v in findings.items() if v["status"] in {"supported_for_declared_use","not_applicable"}})
             if "integrity_notice" in reason:route="integrity_review_hold"
@@ -200,7 +221,7 @@ def build(digest,deep,appraisal_registry,feasibility=None):
                 "route":route,"reasons":reason,"required_evidence_domains":requirements,"unresolved_evidence_domains":missing,
                 "scope_exclusion":exclusion,"selected_source_review_present":bool(rev),"appraisal_status":astatus,
                 "appraisal_level":level,"assessment_identity_sha256":identity,"category_context_sha256":contexts[code],
-                "source_evidence_sha256":r["source_evidence_sha256"],"domain_findings":findings,
+                "source_evidence_sha256":r["source_evidence_sha256"],"domain_findings":findings,"reusable_source_observations":observations,
                 "evidence_sufficient_for_declared_use":route=="declared_use_appraised","validated_novelty":False}
             pair_rows.append(row);by[code].append(row);paper_pairs.append(row)
         if not paper_pairs:raise ValueError("paper has no category scope")
@@ -216,7 +237,7 @@ def build(digest,deep,appraisal_registry,feasibility=None):
         all_rows.append(row)
         for x in paper_pairs:
             if x["route"] not in {"screening_context_only","declared_use_appraised","excluded_from_direct_evidence"}:
-                review_tasks.append({k:x[k] for k in ("pmid","code","route","reasons","unresolved_evidence_domains","assessment_identity_sha256","appraisal_status")})
+                review_tasks.append({k:x[k] for k in ("pmid","code","route","reasons","unresolved_evidence_domains","assessment_identity_sha256","appraisal_status","reusable_source_observations")})
     # Domain-level knowledge maps do not use PMID counts as adequacy criteria.
     # No completed disease mechanism from counts or co-occurrence. Special
     # categories have their own scope, not automatic disease equivalence.
@@ -264,6 +285,9 @@ def build(digest,deep,appraisal_registry,feasibility=None):
         "recorded_domain_finding_status_counts":dict(findings),
         "recorded_appraisal_unresolved_domain_rows":sum(len(x["unresolved_evidence_domains"]) for x in active)}
 
+    report_counts.update({"source_observation_scope_rows":sum(bool(x["reusable_source_observations"]) for x in pair_rows),
+        "source_observation_count":sum(len(x["reusable_source_observations"]) for x in pair_rows),
+        "stale_scope_rows_with_reusable_source_observations":sum(x["appraisal_status"]=="stale_reassessment_required" and bool(x["reusable_source_observations"]) for x in pair_rows)})
     report={**report_counts,"policy_version":VERSION,"source_run":base["source_run"],"paper_inventory":len(all_rows),"scope_assessment_rows":len(pair_rows),
         "category_knowledge_maps":len(knowledge),"research_candidate_maps":len(cp),"scope_route_counts":dict(counts),
         "unique_pmids_by_route":dict(C.Counter(route for r in all_rows for route in r["routes"])),

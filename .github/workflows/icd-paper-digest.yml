@@ -1,7 +1,7 @@
 name: ICD acquired paper digest
 on:
   pull_request:
-    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
+    paths: ['src/icd_paper_digest.py','tests/test_icd_paper_digest.py','src/icd_deep_digest.py','tests/test_icd_deep_digest.py','research/icd/curated_digest_source_reviews.json','src/icd_candidate_feasibility_review.py','tests/test_icd_candidate_feasibility_review.py','research/icd/priority_candidate_feasibility_reviews.json','research/icd/evidence/GSE311180_20261213/verified_manifest.json','ops/ICD_SOURCE_OBSERVATION_REUSE.md','src/icd_qualitative_assessment.py','tests/test_icd_qualitative_assessment.py','research/icd/qualitative_evidence_appraisals.json','ops/ICD_QUALITATIVE_EVIDENCE_ASSESSMENT.md','.github/workflows/icd-paper-digest.yml']
   workflow_run:
     workflows: ['ICD uploaded paper evidence and full-scope planning']
     types: [completed]
@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49082995020' }}
+      READOUT_RUN: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.id || inputs.readout_run || '49090372243' }}
     steps:
       - uses: actions/checkout@v4
       - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_paper_digest.py'
@@ -128,6 +128,21 @@ jobs:
               assert s["full_text_appraisal_record_pmids"]==s["declared_use_appraised_scope_rows"]==s["stale_appraisal_scope_rows"]==0
               assert s["full_text_required_unique_pmids"]==5291
               print("ICD_ACTUAL_SOURCE_APPRAISAL_VERIFIED",json.dumps(s))
+          if s["source_run"]==49081778579 and len(json.loads(Path("research/icd/qualitative_evidence_appraisals.json").read_text())["appraisals"])==7 and json.loads(Path("result/feasibility/summary.json").read_text())["supplemental_review_entries"]==1:
+              f=json.loads(Path("result/feasibility/summary.json").read_text())
+              receipts=json.loads(Path("result/feasibility/processed_source_readbacks.json").read_text())
+              assert s["source_observation_count"]==21 and s["stale_scope_rows_with_reusable_source_observations"]==7
+              assert s["stale_appraisal_scope_rows"]==7 and s["recorded_appraisal_scope_rows"]==0
+              assert s["paper_inventory"]==34627 and s["full_text_required_unique_pmids"]==7566
+              assert f["current_snapshot_priority_reviews"]==1 and f["priority_reviews_pending"]==0 and f["priority_reviews_recheck_required"]==12
+              assert f["processed_data_file_readbacks"]==f["metadata_file_readbacks"]==len(receipts)==1
+              m=receipts[0]
+              assert m["accession"]=="GSE311180" and m["exact_matched_samples"]==20
+              assert len(m["unmatched_matrix_columns"])==4 and len(m["exact_matched_ais_paired_donors"])==6
+              assert m["matrix_file"]["feature_rows"]==26260 and m["metadata_file"]["sample_count"]==21
+              assert sum(sum(v["invalid_values"].values()) for v in m["column_qc"].values())==16
+              assert not m["analysis_ready"] and not m["count_based_differential_expression_performed"]
+              print("ICD_ACTUAL_INCREMENTAL_SOURCE_REUSE_VERIFIED",json.dumps({"source_run":s["source_run"],"reusable_source_observations":s["source_observation_count"],"reopened_appraisals":s["stale_appraisal_scope_rows"],"new_candidate_review":f["current_snapshot_priority_reviews"],"processed_file_readback":f["processed_data_file_readbacks"],"matched_samples":m["exact_matched_samples"],"paired_donors":len(m["exact_matched_ais_paired_donors"]),"missing_values":16,"validated_novelty":0}))
           PY
       - uses: actions/upload-artifact@v4
         with:

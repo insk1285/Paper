@@ -161,3 +161,27 @@ class QualitativeAssessmentTest(unittest.TestCase):
         s,_,rows,*_=self.run_build(source=2)
         self.assertEqual(s["recorded_appraisal_scope_rows"],0)
         self.assertEqual(s["stale_appraisal_scope_rows"],1)
+
+    def test_source_observations_survive_context_change_without_closing_domains(self):
+        self.papers[0]["method_cues"]=["gwas"]
+        _,_,rows,*_=self.run_build()
+        a=self.appraisal(rows[0],"selected_sections")
+        a["source_observation_binding"]={"source_evidence_sha256":rows[0]["source_evidence_sha256"],"scope_status":rows[0]["scope_status"],"scope_exclusion":None,"domains":["population_and_design","assay_and_specimen"]}
+        self.registry["appraisals"]=[a]
+        self.papers.append(self.paper("2",method_cues=["gwas"]))
+        s,_,rows,*_=self.run_build(source=2)
+        self.assertEqual(s["stale_scope_rows_with_reusable_source_observations"],1)
+        self.assertEqual(s["source_observation_count"],2)
+        self.assertEqual(rows[0]["appraisal_status"],"stale_reassessment_required")
+        self.assertEqual(rows[0]["domain_findings"],{})
+        self.assertIn("population_and_design",rows[0]["unresolved_evidence_domains"])
+        self.assertFalse(rows[0]["evidence_sufficient_for_declared_use"])
+        self.papers[0]["source_evidence_sha256"]="changed"
+        s,*_=self.run_build(source=3)
+        self.assertEqual(s["source_observation_count"],0)
+
+    def test_source_observation_cannot_certify_transfer_or_novelty(self):
+        from icd_qualitative_assessment import source_observations
+        a={"source_observation_binding":{"source_evidence_sha256":"x","scope_status":"s","scope_exclusion":None,"domains":["transfer_applicability"]}}
+        with self.assertRaises(ValueError):source_observations(a,"x","s",None)
+        self.assertEqual(source_observations(a,"x","s",None,True),{})

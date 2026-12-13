@@ -647,5 +647,60 @@
       "validated_novelty": false,
       "analysis_ready": false
     }
+  ],
+  "supplemental_reviews": [
+    {
+      "code": "M41",
+      "research_type": "transcriptomics",
+      "review_source_run": 49081778579,
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "AIS paraspinal muscle and distinct cartilage context",
+      "decision": "sample_identity_and_novelty_hold",
+      "sources": [
+        {
+          "id": "GSE311180",
+          "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE311180",
+          "evidence_kind": "patient_matching_assay",
+          "phenotype_scope": "AIS paraspinal muscle; 21 public GSM records; 6 exact donor-labelled pairs and 4 exact matched adult surgical control records",
+          "modality": "transcriptomics",
+          "access_status": "public_file_listing",
+          "notes": "TPM file and SOFT read back on TH; 24 matrix columns, 20 exact matches, 4 unmatched columns, 1 unmatched registered library, 16 empty entries. File readback tracked separately; no raw-count analysis, donor identity or independence certification.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "42244182",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13316586/",
+          "scope": "Human AIS muscle and cartilage, adult controls",
+          "overlap_summary": "2026 transcriptomics, tissue-specific differential expression and functional enhancer assays already published; EGR1/MYH1 and cartilage SOX5/SOX6 examples. Original sample size and comparator/batch limitations remain."
+        },
+        {
+          "id": "38440359",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910612/",
+          "scope": "Paired idiopathic/congenital scoliosis muscle",
+          "overlap_summary": "GSE254300 contains five IS and five CS paired donors; original side-imbalance analysis already published."
+        },
+        {
+          "id": "41836551",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+          "scope": "AIS muscle fibrosis and reused bulk/scRNA data",
+          "overlap_summary": "GSE254300 and PRJNA722100 used again; cannot count the same accessions as independent evidence."
+        },
+        {
+          "id": "10.1186/s12859-026-06772-x",
+          "source_url": "https://link.springer.com/article/10.1186/s12859-026-06772-x",
+          "scope": "2026-12-09 accepted early article on paired AIS transcriptomic concordance",
+          "overlap_summary": "Published cross-cohort bulk and single-cell signature analyses; selected signature lacked independent support in both cohorts. Source accessions must be checked in full article/supplements; no assumption of cohort identity."
+        }
+      ],
+      "revised_question": "Before a new biological claim, establish verified donor-paired labels and assess whether a prespecified independent replication question remains after accounting for the recent cross-cohort study, tissue composition, age and control differences.",
+      "next_checks": "Resolve DR112/RD112 and four unmatched matrix columns with authoritative metadata; identify missing values and full gene identifiers; obtain count-based inputs for count models; verify independent cohort provenance and recently published analyses; no auto-assignment of labels.",
+      "search_limitations": "Targeted primary-source review; no exhaustive novelty search or analysis-ready verdict. Processed TPM and SOFT verified, no raw counts or differential analysis.",
+      "file_readback_artifact": "research/icd/evidence/GSE311180_20261213/verified_manifest.json",
+      "validated_novelty": false,
+      "analysis_ready": false
+    }
   ]
 }
