@@ -1,0 +1,1738 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Six scoped reviews of actual historical and clinical source abstracts. Archived trial contexts only, no fresh registry readbacks or exhaustive current coverage.",
+  "sources": [
+    {
+      "id": "hcc_raf",
+      "pmid": "17178882",
+      "archive": "priority_partial",
+      "role": "preclinical_mechanism",
+      "finding": "Sorafenib inhibited MEK/ERK signaling and angiogenesis in HCC cells and xenografts.",
+      "limitation": "Preclinical multi-kinase mechanism; not human checkpoint combination benefit.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17178882/",
+      "title": "Sorafenib blocks the RAF/MEK/ERK pathway, inhibits tumor angiogenesis, and induces tumor cell apoptosis in hepatocellular carcinoma model PLC/PRF/5.",
+      "publication_date": "2006 Dec 15",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "c5701270ef800c757f0aa316e61def6308aaef53777dca1d8a3bea4fdd4741c0",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "d8fe37c0dda0e50e5e091f9de3e9f164b9c64b6dc565b81b22a6a2fdaf2a0939"
+        }
+      ]
+    },
+    {
+      "id": "hcc_mir26",
+      "pmid": "19812400",
+      "archive": "priority_partial",
+      "role": "prognostic_and_treatment_association",
+      "finding": "455 patients in three resection cohorts, including 214 patients from two interferon RCTs; low miR-26 related to worse prognosis but greater interferon response.",
+      "limitation": "Distinct adjuvant interferon era; not a marker of modern PD1 or kinase combination response.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19812400/",
+      "title": "MicroRNA expression, survival, and response to interferon in liver cancer.",
+      "publication_date": "2009 Oct 8",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "550eceff6ed426471d56a9e85bd32d97be4488ea3273afe27d9f8515854f3714",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "97b222fc7c8548e63dde975b3ff07a4f728b396f22d81a483f9bb3fce66a4d5a"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "b320bd1e01c04bed99dcdc7a4aae14d0b2df5beaf4c0717d4a69a7f21e51a9a9"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "6fe16bb0c39b19e222f6f1fcacdfecfcb292bd8638f486db6a5d44479f8813dc"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "cc12d876cc2fabe5819678f883ee177bca03dc4d2a09de284c784c9f49eeb27f"
+        }
+      ]
+    },
+    {
+      "id": "hcc_leap002",
+      "pmid": "38039993",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "794 randomized; OS HR .84 p=.023 and PFS HR .87 p=.047 did not meet prespecified one-sided thresholds .019 and .002.",
+      "limitation": "Active comparator, first-line unresectable Child-Pugh A. Do not classify nominal p<.05 as success.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38039993/",
+      "title": "Lenvatinib plus pembrolizumab versus lenvatinib plus placebo for advanced hepatocellular carcinoma (LEAP-002): a randomised, double-blind, phase 3 trial.",
+      "publication_date": "2023 Dec",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "64a039a66e3c3a9f725abe816bd03a220f1b5b17a1f67175b7aa6cd64b0b7151",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03713593"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "71429e4ce4cdf24b6905cee346fec93e65d9dca59750c75e18715d01294c0bd4"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "84390e329747ee2e1dea80130e73853e07acfe2558f058527a167172fe62c11a"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "fcb2f11a6436afac19f5b83f3ac75ea38743ce9bd85e977c599c2d3a1554ea21"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "677ecf742168112256a13d2be8b160fd9484a8f017c1689afb86c37a9a54924d"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "80b41b9a9143db5b671721fa70effdddbafcf58ce9e9b9f4d115a76de61be6ee"
+        }
+      ]
+    },
+    {
+      "id": "hcc_leap012",
+      "pmid": "39798578",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "480 randomized nonmetastatic unresectable HCC; TACE plus lenvatinib/pembrolizumab PFS HR .66 (95% CI .51-.84); interim OS HR .80 (.57-1.11), p=.087; grade >=3 treatment-related AEs 71% vs32%.",
+      "limitation": "Different stage and local treatment context from LEAP002; interim OS inconclusive.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39798578/",
+      "title": "Transarterial chemoembolisation combined with lenvatinib plus pembrolizumab versus dual placebo for unresectable, non-metastatic hepatocellular carcinoma (LEAP-012): a multicentre, randomised, double-blind, phase 3 study.",
+      "publication_date": "2025 Jan 18",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "7db1d92d9916b8dfaa7b25ff9cb133939e0e0aa294f9138f00c3c6d97d79b214",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04246177"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "1d821d0cb51db794116a97e3d28d4acff6e1d2634125fa73c7aab4482ed7fda7"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "270512d7430f167ea21f3e99aed35ea12e522147f2142ef55a58c9ba1d63768b"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "35647424f9f64f616b32fcbd0f1241117196e28ec93bbf275d49a228ae2c20f5"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "9a981c2fe276e9326f44926ecc7fa590a1d07fe4b03b00b418b6be255174fdf3"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "a8c54d38a06df53b4c95cfa33178eb24ce6157d92e7ecaf08073fb4fd7bb74e1"
+        }
+      ]
+    },
+    {
+      "id": "hcc_rationale301",
+      "pmid": "37796513",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "674 analyzed; tislelizumab vs sorafenib met OS noninferiority, not superiority; OS 15.9 vs14.1 months, HR .85 (95.003% CI .71-1.02).",
+      "limitation": "Noninferiority does not establish equality, and response rate and PFS differ.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37796513/",
+      "title": "Tislelizumab vs Sorafenib as First-Line Treatment for Unresectable Hepatocellular Carcinoma: A Phase 3 Randomized Clinical Trial.",
+      "publication_date": "2023 Dec 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "b9aaab98765afe9c839884a32166cd37672ff49dece8fa2889e13d89a0f32a39",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03412773"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "IMPORTANCE",
+          "category": null,
+          "text_sha256": "8c0ff41d11c2bd6da7a4e569e7c1de3be6c6e97f4163945d7946127026557e16"
+        },
+        {
+          "index": 1,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "ac763d1d74577df80a8c0a5553004a8388ef1dd5ae95cd9bdf4caf17803f7a14"
+        },
+        {
+          "index": 2,
+          "label": "DESIGN, SETTING, AND PARTICIPANTS",
+          "category": null,
+          "text_sha256": "e05586d2dcdec73db4dd7d3b21e6ca77c65da77e41e70c129e08da1fdeb4fa74"
+        },
+        {
+          "index": 3,
+          "label": "INTERVENTION",
+          "category": null,
+          "text_sha256": "8b15173b6d0da4ab1d00df7f3a94852637ebb7381ce4b034b62864313ad397fe"
+        },
+        {
+          "index": 4,
+          "label": "MAIN OUTCOMES AND MEASURES",
+          "category": null,
+          "text_sha256": "5d0f44c2054f761ad34c6491a7ba32dd9bfe039bcb2f6447573bf743956028e1"
+        },
+        {
+          "index": 5,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "c0bf6ba4d7ac16630fe6ca7619e8445339f35655f6d150d919aafa57818c8247"
+        },
+        {
+          "index": 6,
+          "label": "CONCLUSIONS AND RELEVANCE",
+          "category": null,
+          "text_sha256": "ff07a8ecf1710aae46a6a02bcdd3f5c4f5b5d22d55a82ad252fe41c2e74e6cc3"
+        },
+        {
+          "index": 7,
+          "label": "TRIAL REGISTRATION",
+          "category": null,
+          "text_sha256": "e7f14a745ca6afd3b262fa71fa21f43dd40390eeaa1b6f666b67d881df969f72"
+        }
+      ]
+    },
+    {
+      "id": "hcc_cares009",
+      "pmid": "41125112",
+      "archive": "direct_clinical",
+      "role": "primary_randomized_interim",
+      "finding": "294 randomized resectable intermediate/high recurrence-risk patients; perioperative camrelizumab/rivoceranib EFS HR .59 (.41-.85), p=.004.",
+      "limitation": "Interim EFS, predominantly Han Chinese population; safety and OS require separate assessment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41125112/",
+      "title": "Perioperative camrelizumab plus rivoceranib versus surgery alone in patients with resectable hepatocellular carcinoma at intermediate or high risk of recurrence (CARES-009): a randomised phase 2/3 trial.",
+      "publication_date": "2025 Nov 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "25eb4b5c4dbc34dc14cc51005b4803694a239326ee4124e471fc121d50abd323",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04521153"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "1b870c22e35c17ec9473e5b76ae1b4cbd6c41a7a3e6a6a2f84b0185ba608e06d"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "f54f7ee69a68a1c14e20cb21a7eb00961097ad0a1174c77b78c621714fe2adfd"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "8a251f01397d3f9017a2670b214904175c4207016366bdab818397114b300d42"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "deabcb17abd986add127de634b4ad75ed3ec93dc483428d6447402851743827c"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "646b52d495d5e515e82186ff10764492e7a82b98d6c545083960792c7cac094c"
+        }
+      ]
+    },
+    {
+      "id": "gc_expression",
+      "pmid": "12460921",
+      "archive": "priority_partial",
+      "role": "historical_expression",
+      "finding": "20 intestinal-type tumors with matched mucosa; microarray identified altered expression, exploratory five-gene lymph-node status score assessed in nine further tumors.",
+      "limitation": "Small historical cohort, no independent modern treatment prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12460921/",
+      "title": "Genome-wide analysis of gene expression in intestinal-type gastric cancers using a complementary DNA microarray representing 23,040 genes.",
+      "publication_date": "2002 Dec 1",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "a9ebda5ff883d6728b4089c81b90c4427c78a7130f6051e8123051d1d4658ec2",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "758138d2f9e090741d08e6f10c7342b37f56aaf9a1ca8b199f24c3a86ac6efbf"
+        }
+      ]
+    },
+    {
+      "id": "gc_her2",
+      "pmid": "19269014",
+      "archive": "priority_partial",
+      "role": "historical_target",
+      "finding": "HER2 amplified in 27/166 gastric adenocarcinomas (16%); selected primary/lymph-node samples and eight positive large-section tumors examined.",
+      "limitation": "Sampling and small positive subgroup do not establish universal intratumor homogeneity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19269014/",
+      "title": "HER-2 amplification is highly homogenous in gastric cancer.",
+      "publication_date": "2009 Jun",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "dd582e5af2d43e38a3350533e9456234b55c4e726c38d737fc826f2336f3be4b",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "52f3c992c9230d431c7252660dd65b50f4342304d94a4d8d0d6982a98de6d070"
+        }
+      ]
+    },
+    {
+      "id": "gc_dg01",
+      "pmid": "32469182",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "187 treated HER2-positive previously treated patients; response 51% vs14%, OS 12.5 vs8.4 months, death HR .59 (.39-.88).",
+      "limitation": "Selected population, physician choice comparison; ILD/pneumonitis and myelosuppression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32469182/",
+      "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Positive Gastric Cancer.",
+      "publication_date": "2020 Jun 18",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "fc3d36f8c3261e96ce0b3a51c7116675322062033e12f07483f541bddc7188ce",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03329690"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "3ad4a745e4a206c91c24bc33e4a5a74dbb99aded981dbfc76aa88fcf98376523"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "9ffd10c2ebafac1142a5d56700581d1229c21a7a5e92afd445d23207c60406dd"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "bfb3840edc8e56141423891d01d647ee5f04873b3885509badbfcb085d2a40a5"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "03e62057f7744c50540561ede85d49f8ddcbe575ef98b0b15ebc7687098da361"
+        }
+      ]
+    },
+    {
+      "id": "gc_kn859",
+      "pmid": "37875143",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "1579 randomized HER2-negative advanced gastric/gastroesophageal junction cohort; OS HR .78 (.70-.87) overall; nested CPS>=1 and >=10 HR .74 and .65.",
+      "limitation": "Nested biomarker subgroups do not establish a formal treatment interaction. Different population from DG01.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37875143/",
+      "title": "Pembrolizumab plus chemotherapy versus placebo plus chemotherapy for HER2-negative advanced gastric cancer (KEYNOTE-859): a multicentre, randomised, double-blind, phase 3 trial.",
+      "publication_date": "2023 Nov",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "23b330822993abf948a7327970f7a2dc7bede6e936d0f14951c8886347934037",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03675737"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "be5e4cdb82ff7083d3399ee8b617588079b2e4c2a52a64c5bbf5992b8fc1cbe1"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "4dd719df21de0d6bf6b0540fcb5c797d4fc26c2eefcf856c0e1457ebf082d46e"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "67fe9a6d77e3117ad47612e42253a10df43a1cb5a9036cee069f9bc8fa29356e"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "3490b69a13590c4210dd41adffc631a34bb64ede4c47ec29cb27b076e73aa146"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "d583c93b2e0a6f2e023163fa122c3aea32949a42044ec6a6d58c9fd06e243117"
+        }
+      ]
+    },
+    {
+      "id": "gc_dante",
+      "pmid": "37963317",
+      "archive": "direct_clinical",
+      "role": "randomized_interim",
+      "finding": "295 resectable esophagogastric patients; pathological complete regression 24% vs15%, subgroup signals in CPS>=10 and MSI.",
+      "limitation": "Interim pathological endpoint, 23 MSI participants; not OS evidence or proven marker interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37963317/",
+      "title": "Perioperative Atezolizumab Plus Fluorouracil, Leucovorin, Oxaliplatin, and Docetaxel for Resectable Esophagogastric Cancer: Interim Results From the Randomized, Multicenter, Phase II/III DANTE/IKF-s633 Trial.",
+      "publication_date": "2024 Feb 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "9940a256cacfd0b4ed3e42352e7467a773a56eb13a1016d82e114c9241c016ae",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03421288"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "63aa32fdcc9226c006faf2c34490f5c98b96e9d90c0a8d72c281f9cc4a16ab58"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "bb0374c314850e3fb8708455645ae9cf8aba692a7a53623ae139623204b7b97d"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "92309cf1e4a5d9e0d0ac156df9852e0861fafb85bf8a20908a5b52e7d35be94a"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": null,
+          "text_sha256": "985a49836f0af32dfc8c3389cea15cf77820757587df8022415279598d76f507"
+        }
+      ]
+    },
+    {
+      "id": "dlbcl_bortez",
+      "pmid": "19380866",
+      "archive": "priority_partial",
+      "role": "historical_subtype_mechanism",
+      "finding": "GEP-defined ABC/GCB with NF-kB context; bortezomib alone inactive, combination response and survival differed by subtype.",
+      "limitation": "Small recurrent-disease program, subtype comparison not a randomized treatment-by-subtype interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19380866/",
+      "title": "Differential efficacy of bortezomib plus chemotherapy within molecular subtypes of diffuse large B-cell lymphoma.",
+      "publication_date": "2009 Jun 11",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "7dbed4771c20a03647ee8d676a6f77b20cabe3982e08e426b10e8b7df4c60829",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT00057902"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "4fa5fc1a5db4620c62eeb9d0cb405b3861d4a5ce32ef3a7811ac5657a23e2235"
+        }
+      ]
+    },
+    {
+      "id": "dlbcl_phoenix",
+      "pmid": "30901302",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "838 randomized non-GCB; ibrutinib/R-CHOP did not improve EFS overall or in ABC, HR .934/.949. Preplanned age interaction with differing toxicity and treatment completion.",
+      "limitation": "Age is not molecular subtype; treatment delivery may modify observed benefit.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30901302/",
+      "title": "Randomized Phase III Trial of Ibrutinib and Rituximab Plus Cyclophosphamide, Doxorubicin, Vincristine, and Prednisone in Non-Germinal Center B-Cell Diffuse Large B-Cell Lymphoma.",
+      "publication_date": "2019 May 20",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "e5ba78a05806ea7925957c3c3d6edd45412fbc296d0cf412a95c5e2b7c47500a",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT01855750"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "853eb96fe5842998dd8546bac3c41f74858b4f1524171f94f07245dbddbfb47a"
+        },
+        {
+          "index": 1,
+          "label": "PATIENTS AND METHODS",
+          "category": null,
+          "text_sha256": "24d2ebf4c11869bdfcb3c07f4a1639087deb21503477b0806023d1cb969ba978"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "53a9d64519b9739d235899a5477feae9060cc8b96a435cab9a8d4e927c30d920"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": null,
+          "text_sha256": "a45acc9db5852f37c79f4340f68828a9c8831025bcd25cc3862877dc3be57fa7"
+        }
+      ]
+    },
+    {
+      "id": "dlbcl_len",
+      "pmid": "28381416",
+      "archive": "direct_clinical",
+      "role": "randomized_exploratory",
+      "finding": "102 treated in stage1, lenalidomide vs investigator choice ORR 27.5 vs11.8%; exploratory PFS/subtype comparisons.",
+      "limitation": "GEP and IHC classification differ; subgroup p values not formal predictive interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28381416/",
+      "title": "A Phase 2/3 Multicenter, Randomized, Open-Label Study to Compare the Efficacy and Safety of Lenalidomide Versus Investigator's Choice in Patients with Relapsed or Refractory Diffuse Large B-Cell Lymphoma.",
+      "publication_date": "2017 Aug 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "3e668b80f18483c62755178cb914944eb64b1b48dde02d17d55c425ba8c0da17",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "185991e329f2f4a2b88657d531149dd18c8eaa199fab775fe56e1e6d18aec7b0"
+        }
+      ]
+    },
+    {
+      "id": "dlbcl_ly17",
+      "pmid": "38802107",
+      "archive": "direct_clinical",
+      "role": "randomized_interim",
+      "finding": "67 randomized salvage regimen comparison; response 65.6 vs48.6%, experimental arm stopped despite crossing response advancement threshold because of toxicity and hospitalization.",
+      "limitation": "Arm-level decision not whole trial termination; transplant-eligible setting.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38802107/",
+      "title": "Canadian cancer trials group LY.17: A randomized phase II study evaluating novel salvage therapy pre-autologous stem cell transplant in relapsed/refractory diffuse large B-cell lymphoma-outcome of rituximab-dose-intensive cyclophosphamide, etoposide, cisplatin (R-DICEP) versus R-GDP.",
+      "publication_date": "2024 Sep",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "25c5194eb3aa655659dc993d052fda852f34bc105c70078e59e1af1c7b5658fb",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02436707"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "0087917b2e935a2fdcf0553da51da912d4855f76d0a9bd4a288b625e7d91d009"
+        }
+      ]
+    },
+    {
+      "id": "ov_treg",
+      "pmid": "15322536",
+      "archive": "priority_partial",
+      "role": "primary_mechanism",
+      "finding": "104 ovarian carcinoma patients; Treg recruitment by tumor/macrophage CCL22 and immune suppression, associated with survival.",
+      "limitation": "Historical human mechanistic and association evidence, not treatment interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15322536/",
+      "title": "Specific recruitment of regulatory T cells in ovarian carcinoma fosters immune privilege and predicts reduced survival.",
+      "publication_date": "2004 Sep",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "fb2cf4f8b6234a6837999d913442a5e7723e3c7331fce9f27584e347113b227e",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "93121cdb809c74777153a04d46e6430db21099dcad0ac227d663ba7f3d81ad9b"
+        }
+      ]
+    },
+    {
+      "id": "ov_vital",
+      "pmid": "33271095",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "91 dosed/analyzed stage III/IV maintenance patients; RFS 11.5 vs8.4 months HR .69 (90% CI .44-1.07), one-sided p=.078; primary endpoint not met.",
+      "limitation": "Selected complete responders; do not interpret subgroup rescue as overall success.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33271095/",
+      "title": "Gemogenovatucel-T (Vigil) immunotherapy as maintenance in frontline stage III/IV ovarian cancer (VITAL): a randomised, double-blind, placebo-controlled, phase 2b trial.",
+      "publication_date": "2020 Dec",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "b67d036e1e4867150788572c1af1b4d0c2236ec81919409f292fee9b5793be90",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02346747"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "d6a33238913cace870fdd83bbc6c36c8c32ff3ccbb502812d113a09b887e8b17"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "e73720f4541016d4a390dbd81719930af57a4f524ca408113e33c7d746731a7c"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "9888402624a17203bd621c0d22ec9689e429b77be0b177dac323b421d951b012"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "18bab2a061773e8ccd93a93027ea31b3af8332d6b613bef1a6cc942a413558fd"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "f5b0ccf328d0d2c08d4e9bd41bf03034894fd1ce4d17994bc6dc17cc8a136ab4"
+        }
+      ]
+    },
+    {
+      "id": "ov_hrp",
+      "pmid": "33715892",
+      "archive": "direct_clinical",
+      "role": "nested_posthoc",
+      "finding": "VITAL HR-proficient subgroup 25 active/20 placebo; RFS HR .386 (90% CI .199-.750).",
+      "limitation": "Same VITAL cohort, post hoc HRP analysis, no independent trial or demonstrated treatment interaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33715892/",
+      "title": "Gemogenovatucel-T (Vigil) immunotherapy demonstrates clinical benefit in homologous recombination proficient (HRP) ovarian cancer.",
+      "publication_date": "2021 Jun",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "9c0c705859833356ef8d4a6b1109aabc61e14a9f42f73904364c8f6b7776c569",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "691b36e8138f7414066aff4f4a99728d4e058a67481e33833b1401b58bd002c4"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "b24bec4fdae58734be576dad307863d8279cf9e25006c7eca6a977632f8d697e"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "fe85dc0682b396fc35e4d7ae6cd6d186c153930b63c3967824d39727afd86354"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": null,
+          "text_sha256": "c5800a949cc89e9d8e67ce65ca6a693e49274097ec6afbc74b7a404372d77242"
+        }
+      ]
+    },
+    {
+      "id": "ov_frail",
+      "pmid": "33885718",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "120 vulnerable older patients; trial stopped on monitoring committee recommendation because single-agent carboplatin survival was worse.",
+      "limitation": "Different first-line treatment question from VITAL; vulnerability not a molecular subtype.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33885718/",
+      "title": "Efficacy and Safety of First-line Single-Agent Carboplatin vs Carboplatin Plus Paclitaxel for Vulnerable Older Adult Women With Ovarian Cancer: A GINECO/GCIG Randomized Clinical Trial.",
+      "publication_date": "2021 Jun 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "97edfa8bcefec8fcc93b1356755eb1080d824a6708d2c98d48be3d914e6c2c19",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02001272"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "IMPORTANCE",
+          "category": "OBJECTIVE",
+          "text_sha256": "c546fe6187fc015ba7ee926a872c942bfdb422364760f4ccab26669a0d2a8119"
+        },
+        {
+          "index": 1,
+          "label": "OBJECTIVE",
+          "category": "OBJECTIVE",
+          "text_sha256": "c1f398f69bb1103be4d906df3fa585baa506e79d76efe17be6406601a975564c"
+        },
+        {
+          "index": 2,
+          "label": "DESIGN, SETTING, AND PARTICIPANTS",
+          "category": "METHODS",
+          "text_sha256": "aeaff0f4e8143593557641366da28a073e90024d8c759ab1ffb0237673ef2f8f"
+        },
+        {
+          "index": 3,
+          "label": "INTERVENTIONS",
+          "category": "METHODS",
+          "text_sha256": "3448479d0e3fe1ebaf6c5495ca4bfbfbb72393492efc16b3b1c4752c5a394f5c"
+        },
+        {
+          "index": 4,
+          "label": "MAIN OUTCOMES AND MEASURES",
+          "category": "METHODS",
+          "text_sha256": "f92ec22f29bb826260d305c8c122e12626046aef170cdd7b348da5ced41e9894"
+        },
+        {
+          "index": 5,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "90dee310cb8bac778bfba2b77be1e837ca15c9b2a55e847f36e7426e1f3deccf"
+        },
+        {
+          "index": 6,
+          "label": "CONCLUSIONS AND RELEVANCE",
+          "category": "CONCLUSIONS",
+          "text_sha256": "00af2a0d6e7887240315199a493707a9717d4028675cfc3df94b1411d2bef2f5"
+        },
+        {
+          "index": 7,
+          "label": "TRIAL REGISTRATION",
+          "category": "BACKGROUND",
+          "text_sha256": "1cbeb7b7f7d3f337dfc94f269b0d4008dc7b2fc313d4406b5931875427d346c3"
+        }
+      ]
+    },
+    {
+      "id": "dry_gland",
+      "pmid": "19034129",
+      "archive": "priority_partial",
+      "role": "clinical_phenotype",
+      "finding": "133 routine eye examination subjects; meibomian gland liquid secretion correlated with dry-eye symptoms.",
+      "limitation": "Cross-sectional function and symptom association; no predictive treatment marker.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19034129/",
+      "title": "Meibomian gland diagnostic expressibility: correlation with dry eye symptoms and gland location.",
+      "publication_date": "2008 Dec",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "52252e01379d382a5b63b29413f9b16d5854b5f3797cad005b1830adfc82b2d6",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "bf9a59d5b22e4c24c18ad7d6d2a27f76d4aa969fbddcc767c6766f36d3ad932d"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "fde5ab1ae1988c08f86b044ddee7811bf5d943e9b5ad9d834905517a3719f92a"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "7954a9bf43ea293cfb414d06cb8be47543354d0be89215dc1420f4e5be130ed2"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "840059b549836e8352d87eee15d0ae333cee340d0797652fde10e47f4bbd4c70"
+        }
+      ]
+    },
+    {
+      "id": "dry_essence",
+      "pmid": "34481407",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "Water-free cyclosporine improved corneal staining at week4, difference -.8 (95% CI -1.3 to -.4), but second hierarchical OSDI endpoint not met (p=.2634).",
+      "limitation": "Signs and symptoms distinct; nominal secondary finding not hierarchical confirmatory effect.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34481407/",
+      "title": "A Water-free 0.1% Cyclosporine A Solution for Treatment of Dry Eye Disease: Results of the Randomized Phase 2B/3 ESSENCE Study.",
+      "publication_date": "2021 Oct 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "80b906c6b0051405979d1c6b95fea4d6729fd53e483b0f1957bd13aed8135273",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03292809"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "733ac5aa983ff680b4522836c26eaa9edffc260fb7e7c81c68eeb744194b2e3f"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "e1077740983aa73ab54331a5d430f0eac20c4c8223550e0d01d38ca9716d70e4"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "1277921f741a4809c2837c6edcb986d01c4a9822fcd4a2155ff3e7101272a92a"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "2766446b362697d9327a6abe14cb05625b530f4d852ce926f04b39fb2c55ae21"
+        }
+      ]
+    },
+    {
+      "id": "dry_seecase",
+      "pmid": "33369937",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "NOV03 improved corneal staining and dryness vs control in evaporative dry-eye trial.",
+      "limitation": "Different phenotype/formulation and comparator; not head-to-head with cyclosporine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33369937/",
+      "title": "A Randomized Clinical Study (SEECASE) to Assess Efficacy, Safety, and Tolerability of NOV03 for Treatment of Dry Eye Disease.",
+      "publication_date": "2021 Sep 1",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "cadfe3e98a87239cd5338bbf87bb150cc6c427caae7b5e5dd13f04e5c40e751b",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03333057"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "37f2750651dfd975b1f646e2823cf63b93504a00595beeefd8482b1fbf7e5586"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "659e171a9ffd07b0e53a52f1c5ad387e6ca340533cf4ec8e17a3eae7684793f0"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "15f8a1e7c424924ef9533e4c18458f5fbec34568708dc00a0649e61de8d2eb95"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "6418667f4937c6338e326f646dc24811ad0a5fe975b2c99d03227a1ecdc69a54"
+        }
+      ]
+    },
+    {
+      "id": "dry_proteome",
+      "pmid": "31800960",
+      "archive": "direct_clinical",
+      "role": "mechanistic_comparison",
+      "finding": "18 non-Sjogren patients, 9/group, paired tear LC-MS across four weeks, 794 proteins; no overall significant pre/post difference, differing candidate protein changes reported.",
+      "limitation": "Small exploratory study, multiple comparisons; no independent predictive marker.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31800960/",
+      "title": "Changes in Human Tear Proteome Following Topical Treatment of Dry Eye Disease: Cyclosporine A Versus Diquafosol Tetrasodium.",
+      "publication_date": "2019 Dec 2",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "11dd0ea2c9d15fd88d7c3e959b4c8ba976f103567b1d19916439b5416a177760",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "efa0f1f059b7e9b7f56152ff66e6fec890e2adbcc9faacffbe65a9ee2ceafed3"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "afad1dc50229e9a8e501d203151bfe521fe6676a61091a1e1a3d46451f5b37b7"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "fb1564fb924bcde84b628f1a915d6638790b51acc98878550133688ca736ec46"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "7b710c5853a6cceec770ac44cfe6c11ded7034dbaf980bded60bdae5af4a1a6d"
+        }
+      ]
+    },
+    {
+      "id": "oab_history",
+      "pmid": "10767450",
+      "archive": "priority_partial",
+      "role": "historical_review",
+      "finding": "2000 review describes antimuscarinic efficacy and tolerability limitations, motivating tissue/receptor selectivity.",
+      "limitation": "Historical review, not modern beta3-specific asset rationale.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10767450/",
+      "title": "Muscarinic receptor antagonists in the treatment of overactive bladder.",
+      "publication_date": "2000 May",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "0b3d77b0a433686ff47a60933f7c6965732359470b0c3b6c44cf6068874b130a",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "ac3632662e62ec88e8006e96aaa8a6d5808291c5dec3ddf35684a26e54c11654"
+        }
+      ]
+    },
+    {
+      "id": "oab_cytokine",
+      "pmid": "19784793",
+      "archive": "priority_partial",
+      "role": "pilot_observational",
+      "finding": "17 idiopathic OAB and eight controls, urine multiplex proteins normalized to creatinine; elevated inflammatory markers reported.",
+      "limitation": "Small case-control pilot, no treatment prediction or proof of bladder-specific origin.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19784793/",
+      "title": "Urine cytokines suggest an inflammatory response in the overactive bladder: a pilot study.",
+      "publication_date": "2010 Sep",
+      "abstract_source_run": 49120639040,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "4f78f71d8f900397c2259a3444e2c1ee6882ad0ad5a166a3df1bdc8e92c6dd71",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "0e4ebffd3197fe415152e8f5b78321ee68de8003b2b9a1af80597519cf4b0333"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "87a0c85da70cc7ff1435fede40d546c20f5947d8155ebadf10cfd61603638082"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "967e132346d5ad60c275f1499bef341cb5e775d85a0b88c4aa9acd6e9522c4d0"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "8e1c28a480af8174e844ea432483800c23cc956d8ca1b02ca110bf9e920880ec"
+        }
+      ]
+    },
+    {
+      "id": "oab_mira",
+      "pmid": "23769122",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "Mirabegron 25/50 mg improved co-primary symptom endpoints vs placebo.",
+      "limitation": "Symptom endpoints and trial population; no inflammation subtype assessment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23769122/",
+      "title": "A phase III, randomized, double-blind, parallel-group, placebo-controlled, multicentre study to assess the efficacy and safety of the β₃ adrenoceptor agonist, mirabegron, in patients with symptoms of overactive bladder.",
+      "publication_date": "2013 Aug",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "eb7eec537da5a1c4e78e892c3815dd9544355cf629676608df970de5e23d6b4b",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT00912964"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "OBJECTIVE",
+          "category": "OBJECTIVE",
+          "text_sha256": "ee2311e40baabacc3b88f8df9b83556d84b3dc1024be22cff938426fbd5d1379"
+        },
+        {
+          "index": 1,
+          "label": "MATERIALS AND METHODS",
+          "category": "METHODS",
+          "text_sha256": "1d239a46461c4b16d703fbd8c24967dbe005f73beca93326efc33222d2aeb79f"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "c4e36c3756ca346642b9e990b70fa8e31804939e344da94a45d79e6e609852a6"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "399346a07c0d551d2da87be43b5adaf92e3f83f4269eb496774e0118eefec38c"
+        }
+      ]
+    },
+    {
+      "id": "oab_btx",
+      "pmid": "28161352",
+      "archive": "direct_clinical",
+      "role": "primary_randomized_and_posthoc",
+      "finding": "OnabotulinumtoxinA and solifenacin improved incontinence vs placebo; active comparison post hoc, more UTI/retention with toxin.",
+      "limitation": "Anticholinergic inadequate/intolerant, solifenacin-naive; no direct ranking for all OAB.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28161352/",
+      "title": "The Efficacy and Safety of OnabotulinumtoxinA or Solifenacin Compared with Placebo in Solifenacin Naïve Patients with Refractory Overactive Bladder: Results from a Multicenter, Randomized, Double-Blind Phase 3b Trial.",
+      "publication_date": "2017 Jul",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "800dabea0adb6b558b440d49d8c60f72e02c0f3b25d7c69615b1831f5974b0fe",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "d8e1d2edf8586ffb0d59859e65c4013f2f6771e457fedb210553f6bcaa88bf15"
+        },
+        {
+          "index": 1,
+          "label": "MATERIALS AND METHODS",
+          "category": null,
+          "text_sha256": "512aa835fe29e202f7b0c4ecb6252bd3dab31816787fd0909c1b367c5ea8d118"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "0d11b979f09839c76dedac9567fe98871d3beb70d9525ca42da3c1b826215d96"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "5b2a89bc62839406a8a71b55a7603584aec39880e098aa0ab2d1581ee3a6b433"
+        }
+      ]
+    },
+    {
+      "id": "oab_contact",
+      "pmid": "31961963",
+      "archive": "direct_clinical",
+      "role": "primary_randomized",
+      "finding": "176 men with residual OAB symptoms on tadalafil; combination with mirabegron improved 12-week OABSS by 1.78 points vs monotherapy.",
+      "limitation": "Male LUTS/BPH setting; not idiopathic OAB or predictive molecular subgroup.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31961963/",
+      "title": "A randomized controlled study of the efficacy of tadalafil monotherapy versus combination of tadalafil and mirabegron for the treatment of persistent overactive bladder symptoms in men presenting with lower urinary tract symptoms (CONTACT Study).",
+      "publication_date": "2020 Feb",
+      "abstract_source_run": 49102779894,
+      "metadata_source_run": 49090693510,
+      "source_xml_sha256": "4281843c05e3db32fcde696af4467c7b894460305b2f4b7f3a8d8e2b29bd221a",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "AIM",
+          "category": null,
+          "text_sha256": "83640f38196f7ebcef9267a67cf61395a746fe52fc2f5b277a251dd7fdc08eaa"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "9df09415d609f1227f6d95d4a75b0b17e6a0044ba1fde22d330b371244f23dd0"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "7f590844313ad43faae871af75795e0fae0ada18c017e28990eb6e30ed677ffa"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "da4e75c96d939740af23a0167e2d581358d68f6899a5849989ce9e50bc0f2303"
+        }
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "HCC_C22",
+      "code_candidate": "C22",
+      "scope": "Hepatocellular carcinoma only; resected, resectable, unresectable nonmetastatic and advanced systemic settings kept separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Angiogenesis/RAF pathway and immune microenvironment are separate biological dimensions. Historical miR26/NFkB-IL6 association and interferon response."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Etiology, tumor burden, liver reserve and treatment setting; miR26 evidence is treatment-specific historic context."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2006 sorafenib model and 2009 miRNA study; contemporary archived randomized comparisons distinguish interim and final endpoints."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical studies precede modern combinations but do not prove sponsor rationale or identical targets."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "LEAP002 dual primary null despite nominal p<.05; LEAP012 TACE-context PFS positive/interim OS not significant; RATIONALE301 OS noninferior only; CARES009 interim EFS positive."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Contrast gastric and ovarian immune therapies; clinical stage, liver function and comparator preclude cross-trial mechanistic inference."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic angiogenic/immune response question has substantial prior overlap, specific new question not selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Need latest trial follow-up, etiology-specific interactions and matched tissue data before new proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "hcc_raf",
+        "hcc_mir26",
+        "hcc_leap002",
+        "hcc_leap012",
+        "hcc_rationale301",
+        "hcc_cares009"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03713593",
+        "NCT04246177",
+        "NCT03412773",
+        "NCT04521153"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Dated source-scoped abstract appraisal; advance without claiming exhaustive current literature or parent completion."
+    },
+    {
+      "id": "GC_C16",
+      "code_candidate": "C16",
+      "scope": "Gastric adenocarcinoma and separately documented GEJ/esophagogastric cohorts; HER2 positive vs negative and treatment line distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "ERBB2 amplification and immune context (MSI/PD-L1) are distinct therapeutic axes; expression relates to histology/metastasis."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "HER2 IHC/amplification, MSI, CPS and stage; no universal assignment from historic limited sampling."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2002 expression and 2009 HER2 target work, DG01, KEYNOTE859 and DANTE interim."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Earlier HER2 studies support target plausibility; exact clinical development records not fully adjudicated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Daiichi Sankyo DG01 response/OS benefit in previously treated HER2+; KEYNOTE859 OS benefit in HER2-negative first-line; DANTE interim pathology not OS."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare PSMA-selected prostate and other immune therapy cohorts; target expression not sufficient for transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Broad HER2/immune predictive questions already studied; no unique question selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Current resistance, assay discordance and formal treatment interactions need review before narrower proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "gc_expression",
+        "gc_her2",
+        "gc_dg01",
+        "gc_kn859",
+        "gc_dante"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03329690",
+        "NCT03675737",
+        "NCT03421288"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Dated source-scoped abstract appraisal; advance without claiming exhaustive current literature or parent completion."
+    },
+    {
+      "id": "DLBCL_C83",
+      "code_candidate": "C83",
+      "scope": "DLBCL within non-follicular lymphoma, first-line non-GCB and relapsed/refractory separately.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "ABC-associated NF-kB activity and B-cell signaling; distinct GEP/IHC classifiers and prior therapies."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "ABC/GCB cell-of-origin, IHC non-GCB, age and transplant eligibility not interchangeable."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2009 bortezomib subtype signal, PHOENIX overall/ABC null, exploratory lenalidomide and LY17 safety-driven arm stop."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Dated historical subtype rationale precedes PHOENIX, not proof of private development choice."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "PHOENIX age interaction and treatment completion; LY17 arm stopped despite response threshold. Do not label targets or entire trial failed."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare CLL BTK signaling, malignant lineage and regimen context differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic ABC treatment-selection and tolerability questions overlap; specific genotype/interaction needs current study comparison."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Need later molecular subclassification/clinical programs and participant-level data, not broad repeat."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "dlbcl_bortez",
+        "dlbcl_phoenix",
+        "dlbcl_len",
+        "dlbcl_ly17"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT00057902",
+        "NCT01855750",
+        "NCT02436707"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Dated source-scoped abstract appraisal; advance without claiming exhaustive current literature or parent completion."
+    },
+    {
+      "id": "OV_C56",
+      "code_candidate": "C56",
+      "scope": "Advanced ovarian carcinoma; VITAL maintenance complete responders and frail first-line populations distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Immune suppressive Treg/CCL22 microenvironment and DNA repair proficiency/deficiency are distinct axes."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "BRCA, HRP/HRD, histology, prior response and vulnerability; HRP post hoc not a validated selection rule."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2004 Treg mechanism; VITAL primary null and nested HRP signal; elderly first-line trial early stop."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical immune context predates VITAL, exact product rationale unresolved."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "VITAL overall primary not met; 45-patient HRP subset is hypothesis-generating only. Vulnerable older trial had worse survival on single-agent regimen."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare DLBCL and myeloma subgroup/fitness context; no direct transfer."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Do not propose generic HRP immunotherapy rescue as new; current direct trial evidence needed."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Search confirmatory HRP programs and independent interaction data before specific proposal."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ov_treg",
+        "ov_vital",
+        "ov_hrp",
+        "ov_frail"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02346747",
+        "NCT02001272"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Dated source-scoped abstract appraisal; advance without claiming exhaustive current literature or parent completion."
+    },
+    {
+      "id": "DRY_H04",
+      "code_candidate": "H04",
+      "scope": "Dry-eye disease as lacrimal-system candidate; evaporative and non-Sjogren cohorts separate; coding not assumed.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Tear film stability, meibomian secretion and inflammatory ocular surface changes; signs and symptoms can diverge."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Evaporative/aqueous-deficient context, gland function and ocular symptoms; not fixed molecular subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2008 gland study, ESSENCE hierarchy, SEECASE and 18-patient tear LC-MS."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Existing gland dysfunction and inflammation research predates trials; exact formulation rationale pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Cyclosporine staining improvement but OSDI hierarchical null; NOV03 evaporative study positive, no cross-trial ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare tissue-fluid proteomic response markers in other compartments, no shared causality."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic tear proteomic treatment response already examined; narrow predictive question not yet supported."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Contemporary external cohorts and prior tear biomarker models needed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "dry_gland",
+        "dry_essence",
+        "dry_seecase",
+        "dry_proteome"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03292809",
+        "NCT03333057"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Dated source-scoped abstract appraisal; advance without claiming exhaustive current literature or parent completion."
+    },
+    {
+      "id": "OAB_N32",
+      "code_candidate": "N32",
+      "scope": "Idiopathic OAB symptom phenotype, refractory incontinence and male LUTS/BPH overlap kept distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Cholinergic and beta3 bladder pathways, possible urinary inflammatory signal; clinical symptoms not proof of immune etiology."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Urgency/incontinence, neurogenic versus idiopathic and outlet context; urinary proteins not fixed subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2000 historical antimuscarinic review, 25-subject urine cytokine pilot, symptom trials and CONTACT."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical tolerability limitations support general alternative mechanism context; no exact sponsor decision established."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Mirabegron placebo comparison, toxin/solifenacin post hoc active comparison and CONTACT distinct settings; safety and endpoint scope retained."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare dry-eye symptom and local fluid markers, distinguish fluid origin and confounding."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic urine cytokine panel has historical overlap, no unique question without prospective response data."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Need contemporary urine biomarkers, infection exclusion and treatment interaction sources before further proposal."
+        }
+      },
+      "disposition": "move_on_missing_specific_gap",
+      "question": null,
+      "source_ids": [
+        "oab_history",
+        "oab_cytokine",
+        "oab_mira",
+        "oab_btx",
+        "oab_contact"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT00912964"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Dated source-scoped abstract appraisal; advance without claiming exhaustive current literature or parent completion."
+    }
+  ],
+  "registry_readbacks": [],
+  "archived_trial_contexts": [
+    {
+      "nct_id": "NCT00912964",
+      "source_run": 49088083553,
+      "conditions": [
+        "Urinary Bladder, Overactive"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "9f33c9e23021a24c55067190fe2020290b94bec6435616fd8998fab2ba80a2ab",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT01855750",
+      "source_run": 49088083553,
+      "conditions": [
+        "Lymphoma"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "b133171e840b3c106fcf7c8eb0a8ece5dd76fd40f335ea6153d3a79b03ac8577",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02001272",
+      "source_run": 49088083553,
+      "conditions": [
+        "Ovarian Cancer"
+      ],
+      "candidate_codes": [
+        "C56"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "b5b9914ce719751cdfd0700a640eaf28f82e92c13f6e1ebe96e250642bcfebb8",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02346747",
+      "source_run": 49088083553,
+      "conditions": [
+        "Ovarian Cancer",
+        "Ovarian Neoplasms"
+      ],
+      "candidate_codes": [
+        "C56"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "44c9dfb8490d03251aacff9b58c9193beb5853889347e9fa7160f95f4ff13939",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02436707",
+      "source_run": 49088083553,
+      "conditions": [
+        "Lymphoma"
+      ],
+      "candidate_codes": [],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "0e4a08b8a7cbcd2b31fc7719e6ccdc9652c81237c0ab523ffe8ae6fb5337e883",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03292809",
+      "source_run": 49088083553,
+      "conditions": [
+        "Dry Eye Disease"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "fd098fd3bc294d253f5d7ab19b0db83fde99b37e54c51163f9f52b37332d87b2",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03329690",
+      "source_run": 49088083553,
+      "conditions": [
+        "Neoplasm, Gastrointestinal"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "2d5ac6486ffb2e6e65cff769060804972486ecacb18945692cdb63eabc32a733",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03333057",
+      "source_run": 49088083553,
+      "conditions": [
+        "Dry Eye Disease (DED)"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "522b31640addb644844fd0e8cb1d7eb7118db6094fd0b889f290a4b5a174b157",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03412773",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hepatocellular Carcinoma (HCC)"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "46050a3a502e8a162492c3d620aef7eeea7978ba77a89c203880a536e19be21f",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03421288",
+      "source_run": 49088083553,
+      "conditions": [
+        "Gastric Cancer",
+        "Gastroesophageal Junction Adenocarcinoma"
+      ],
+      "candidate_codes": [
+        "C16"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "12cf0d0803f2db96ebd815b6961417af160b3c9841172ef59e50741acbdd9afa",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03675737",
+      "source_run": 49088083553,
+      "conditions": [
+        "Stomach Neoplasms"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "6a68bd99cc02cee37c56ff67f3580ae54c4072e6f3ccb7f46480c517bc8e3b9c",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03713593",
+      "source_run": 49088083553,
+      "conditions": [
+        "Carcinoma, Hepatocellular"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "439007bc7cffb8034bebc7748c08ad2078939a5699fd22ed28cba4e610ae7f6c",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04246177",
+      "source_run": 49088083553,
+      "conditions": [
+        "Carcinoma, Hepatocellular"
+      ],
+      "candidate_codes": [],
+      "status": "TERMINATED",
+      "trial_context_sha256": "9226ccdc8919d877148345ace3f544af0c821aeb9a472099109387d154abce1a",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04521153",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hepatocellular Carcinoma",
+        "Immunotherapy",
+        "Molecular Targeted Therapy"
+      ],
+      "candidate_codes": [
+        "C22"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "016c3019a479dffbc76888958462669b2a2039d6abcc8f7eee3bda848b4c66b6",
+      "fresh_registry_readback": false
+    }
+  ],
+  "archived_trial_missing_ids": [
+    "NCT00057902"
+  ],
+  "scope_mapping_cautions": [
+    {
+      "nct_id": "NCT03713593",
+      "dossier_code": "C22",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT04246177",
+      "dossier_code": "C22",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT03412773",
+      "dossier_code": "C22",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT03329690",
+      "dossier_code": "C16",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT03675737",
+      "dossier_code": "C16",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT01855750",
+      "dossier_code": "C83",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT02436707",
+      "dossier_code": "C83",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT03292809",
+      "dossier_code": "H04",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT03333057",
+      "dossier_code": "H04",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    },
+    {
+      "nct_id": "NCT00912964",
+      "dossier_code": "N32",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    }
+  ]
+}

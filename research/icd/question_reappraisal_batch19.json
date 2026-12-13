@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Question-level direct overlap and feasibility reassessment. Original question and Level1 disposition preserved; effective workflow hold until data conditions satisfied. No claim of validated novelty.",
+  "sources": [
+    {
+      "id": "uc_2019_atlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31348891/",
+      "level": "abstract",
+      "finding": "366650 cells from 18 UC and 12 healthy donors; IL13RA2/IL11 inflammatory fibroblast state associated with anti-TNF resistance.",
+      "limitation": "Different therapy class, association not proof of S1P treatment interaction."
+    },
+    {
+      "id": "uc_elevate_2026",
+      "url": "https://academic.oup.com/ecco-jcc/article/20/10/jjag159/8911624",
+      "pmid": "42864953",
+      "pmcid": "PMC13658268",
+      "doi": "10.1093/ecco-jcc/jjag159",
+      "level": "retrieved_body_sections_3_5_3_6_discussion_data_availability",
+      "finding": "782 blood and 611 tissue contributors; week12 fibroblast signatures decreased and epithelial repair increased, especially remitters. Baseline univariate gene and protein comparisons did not distinguish remitters. Authors report no significant baseline differences across studied modalities.",
+      "limitation": "On-treatment response associations not baseline treatment interaction. Bulk deconvolution and sampling timing restrict inference. Participant-level data subject to sponsor request and review; no matrix or linked allocation/outcome data acquired."
+    },
+    {
+      "id": "uc_interaction_2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42887763/",
+      "doi": "10.1016/j.clinre.2026.102943",
+      "level": "abstract",
+      "finding": "Fixed 200-gene score tested in three randomized datasets (681 participants), all interaction CIs crossed 1; prognostic synthesis and donor-aware cellular localization included.",
+      "limitation": "Exact datasets and full protocol not inspected; no claim of S1P overlap specifically. Supports distinction between prognosis and interaction."
+    },
+    {
+      "id": "uc_scp259",
+      "url": "https://singlecell.broadinstitute.org/single_cell/study/SCP259/intra-and-inter-cellular-rewiring-of-the-human-colon-during-ulcerative-colitis",
+      "level": "dataset_landing_page",
+      "finding": "Public atlas provides cell-level reference for stromal state.",
+      "limitation": "No randomized etrasimod patient outcome link established; not independent treatment-effect validation."
+    },
+    {
+      "id": "endo_csi_surgery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36848090/",
+      "level": "abstract",
+      "finding": "Prospective 239-patient surgical cohort; baseline CSI associated with subsequent pelvic pain after controlling for baseline pain.",
+      "limitation": "Surgery cohort, not proof of molecular contribution or causal central sensitization."
+    },
+    {
+      "id": "endo_csi_hormonal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42365867/",
+      "level": "abstract",
+      "finding": "Prospective single-center 114 symptomatic patients; baseline CSI and CSI>=40 associated with hormonal therapy failure at 6 months, defined as <30% pain reduction.",
+      "limitation": "Observational; not linked lesion molecular measurements in retrieved abstract; no randomized treatment comparison."
+    },
+    {
+      "id": "endo_lesion_esr2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37996888/",
+      "level": "abstract",
+      "finding": "Lesion expression across endometrioma 28, superficial 72, deep 78 specimens; ovarian lesion ESR2 association and expression differences by hormone therapy.",
+      "limitation": "Expression associations not prospective pain trajectory or causal predictive interaction; specimens not necessarily unique donors."
+    },
+    {
+      "id": "endo_atlas",
+      "url": "https://www.nature.com/articles/s41588-022-01254-1",
+      "level": "abstract",
+      "finding": "Over 370000 cells across anatomic lesion and reference tissues; epithelial and stromal programs vary by tissue site.",
+      "limitation": "No prospectively linked hormonal response and pain outcome established by inspected abstract."
+    },
+    {
+      "id": "endo_2026_review",
+      "url": "https://www.mdpi.com/1422-0067/27/11/4888",
+      "level": "retrieved_section_3_3",
+      "finding": "Review identifies limited prospective treatment-response validation, invasive tissue sampling and confounding by surgery, lesion phenotype and pain mechanisms.",
+      "limitation": "Secondary synthesis, not proof no specific primary study exists."
+    }
+  ],
+  "reappraisals": [
+    {
+      "question_id": "UC_K51",
+      "code": "K51",
+      "prior_path": "research/icd/level1_learning_batch14.json",
+      "decision": "hold_for_linked_randomized_data",
+      "source_ids": [
+        "uc_2019_atlas",
+        "uc_elevate_2026",
+        "uc_interaction_2026",
+        "uc_scp259"
+      ],
+      "overlap": "Prior baseline prediction already attempted, broad fibroblast response and generic mucosal inflammatory treatment interaction substantially studied.",
+      "remaining_question": "Does a locked pretreatment fibroblast-state score specifically modify randomized S1P treatment effect on a prespecified histologic/endoscopic outcome after accounting for baseline severity, beyond a global inflammation score?",
+      "estimand": "Treatment x continuous locked score interaction in a randomized comparison, with absolute predicted risk contrast and CI, not separate within-arm significance.",
+      "minimum_data": [
+        "Participant-level baseline biopsy expression/cell-state estimates with biopsy site and QC",
+        "Random allocation, blinded baseline severity and outcome labels",
+        "Prespecified endpoint and visit, attrition and prior therapy",
+        "Independent trial or locked external validation cohort with randomized comparator"
+      ],
+      "access": "Sponsor-controlled access per publication; public atlas is reference only. No request submitted or participant-level data acquired.",
+      "falsifier": "No reproducible incremental treatment interaction or score only prognostic after adjustment; inadequate power/measurement yields inconclusive, not proof of no effect.",
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_question_sha256": "698c48e677057fea6b460300147aaaa37cc48d435495082d023129f800824bc2"
+    },
+    {
+      "question_id": "ENDO_N80",
+      "code": "N80",
+      "prior_path": "research/icd/level1_learning_batch14.json",
+      "decision": "hold_for_paired_longitudinal_data",
+      "source_ids": [
+        "endo_csi_surgery",
+        "endo_csi_hormonal",
+        "endo_lesion_esr2",
+        "endo_atlas",
+        "endo_2026_review"
+      ],
+      "overlap": "Existing prospective CSI-hormonal failure study directly addresses nonmolecular comparator; lesion site and hormonal exposure transcriptomics already examined.",
+      "remaining_question": "Does a prespecified lesion neuroimmune/stromal score add reproducible prognostic value for persistent nonmenstrual pelvic pain beyond baseline CSI, pain, lesion site, treatment exposure and surgical context?",
+      "estimand": "Incremental externally validated prediction in a defined treatment cohort, not treatment-effect modification absent randomization; avoid conditioning on postbaseline response unless a prespecified landmark estimand and selection analysis are justified.",
+      "minimum_data": [
+        "Clinically obtained tissue with patient/donor and lesion-site mapping before relevant follow-up",
+        "Baseline pain and CSI, surgery timing/completeness, hormone regimen/adherence and follow-up pain",
+        "Fixed clinically meaningful pain endpoint and missingness handling",
+        "Independent cohort with paired molecular and clinical measures"
+      ],
+      "access": "No linked molecular, CSI and six-month pain dataset confirmed or acquired.",
+      "falsifier": "No reproducible incremental calibration/discrimination or association explained by baseline pain, site or treatment/surgery selection.",
+      "validated_novelty": false,
+      "research_ready": false,
+      "prior_question_sha256": "951b1ca16a2a0bfbd362c5c230c88b238f07dcd764d29fffe794f71c22b88b79"
+    }
+  ]
+}
