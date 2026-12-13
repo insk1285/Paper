@@ -1,0 +1,13 @@
+{
+  "run": 49120639040,
+  "artifact": "icd-other-linked-priority-abstracts-49120639040",
+  "expected": 25029,
+  "attempted": 9450,
+  "returned": 9450,
+  "abstracts_present": 8768,
+  "prior_records_sha256": "0950b47b04e187c5a9d9ae72563d591ee02e3c086f456e4aae64ec385b032721",
+  "prior_checkpoint_sha256": "2eda4e496a3fe06611d94b1ef24a2cf0602a3e2e2a8ec4ef848996c99d63830e",
+  "priority_ids_canonical_sha256": "9866bd39afbf8c5d564e04e03b4e59897c2444f1c1e66c921b146470294cd289",
+  "remaining": 15579,
+  "reason": "IncompleteRead, after 9450 successful records; no missing PMID in attempted prefix."
+}
