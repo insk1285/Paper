@@ -27,16 +27,28 @@ def diagnose(state):
     elif reason=="in_flight":category="interrupted_request"
     elif reason=="source_reconciliation_required":category="legacy_source_review"
     else:category="unclassified_source_error"
-    return {"paper_stop":reason,"category":category,
+    diagnostic=state.get("source_diagnostic") or {}
+    result={"paper_stop":reason,"category":category,
         "automatic_retry_allowed":reason not in {"source_stop","in_flight","source_reconciliation_required"},
         "failed_batch_ids":state.get("in_flight_pmids",[]),
         "requires_source_review":reason in {"source_stop","in_flight","source_reconciliation_required"}}
+    if result["requires_source_review"]:
+        ids=result["failed_batch_ids"]
+        from icd_paper_corpus import batch_sha256
+        if ids:
+            try:result["request_batch_sha256"]=batch_sha256(ids)
+            except ValueError:result["request_batch_sha256"]=None
+        if http:result["http_status"]=int(http.group(1))
+        for key in ("retry_after_present","response_prefix_sha256","response_prefix_bytes","response_prefix_truncated","source_body_category"):
+            if key in diagnostic:result[key]=diagnostic[key]
+    return result
 
 def collection_diagnostic(baseline,expansion,paper,plans):
     """Preserve source holds even when paper index reconstruction succeeds."""
     held={"source_stop","in_flight","source_reconciliation_required"}
     stops={"baseline":baseline.get("stop"),"expansion":expansion.get("stop"),"paper":paper.get("stop")}
     diag={"stops":stops,"requires_source_review":any(v in held for v in stops.values()),"automatic_retry_allowed":not any(v in held for v in stops.values())}
+    if stops["paper"] in held:diag["paper_hold"]=diagnose(paper)
     if stops["expansion"] in held:
         error=expansion.get("source_error") or {}
         h=expansion.get("in_flight_query_sha256")

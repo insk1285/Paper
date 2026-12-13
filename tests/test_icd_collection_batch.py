@@ -88,3 +88,32 @@ class BatchChain(unittest.TestCase):
         calls.clear()
         self.assertEqual(self.run_batch(scheduled=True,runner=fail,rebuild=offline),2)
         self.assertEqual(calls,[])
+
+    def test_manual_paper_recovery_precedes_any_new_search(self):
+        write(self.out/"paper_checkpoint.json",{"stop":"source_stop"})
+        write(self.out/"paper_summary.json",{"stop":"source_stop","paper_records_enriched":10})
+        def fail(stage,plan,out,scheduled,dry):
+            self.calls.append(stage);return 2
+        self.assertEqual(self.run_batch(runner=fail),2)
+        self.assertEqual(self.calls,[STAGES[2]])
+
+    def test_successful_paper_recovery_consumes_one_round(self):
+        write(self.out/"paper_checkpoint.json",{"stop":"source_stop"})
+        write(self.out/"paper_summary.json",{"stop":"source_stop","paper_records_enriched":10})
+        def recover(stage,plan,out,scheduled,dry):
+            if stage==STAGES[2]:
+                write(out/"paper_checkpoint.json",{"stop":"batch_limit"})
+                s=read(out,"paper_summary.json");s["stop"]="batch_limit";write(out/"paper_summary.json",s)
+            return self.runner(stage,plan,out,scheduled,dry)
+        self.assertEqual(self.run_batch(runner=recover),0)
+        self.assertEqual([c[0] for c in self.calls],[STAGES[2]]+list(STAGES)*(MAX_ROUNDS-1))
+        self.assertFalse(self.calls[0][1])
+        self.assertTrue(all(c[1] for c in self.calls[1:]))
+        self.assertTrue(read(self.out,"batch_chain_summary.json")["rounds"][0]["reviewed_paper_recovery_only"])
+
+    def test_multiple_source_holds_stop_without_requests(self):
+        write(self.out/"paper_checkpoint.json",{"stop":"source_stop"})
+        write(self.out/"expansion/checkpoint.json",{"stop":"source_stop"})
+        self.assertEqual(self.run_batch(),2)
+        self.assertEqual(self.calls,[])
+        self.assertTrue(read(self.out,"batch_chain_summary.json")["multiple_source_holds"])

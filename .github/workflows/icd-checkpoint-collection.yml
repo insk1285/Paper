@@ -151,6 +151,47 @@ jobs:
           assert h["query_sha256"]=="73a733b2327ddfa4a8ecd3eb1e922f8aab74837748a8e04ef1165347b3a60bbd"
           print("ICD_PARTIAL_SOURCE_DIAGNOSTIC_VERIFIED",json.dumps(d))
           PY
+      - name: Replay actual EFetch hold and exact recovery routing (PR only)
+        if: github.event_name == 'pull_request'
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/49073712143" | jq -e '.conclusion=="failure" and .head_sha=="9523b08344730940bfca5f020baa934d9a02746b"'
+          gh run download 49073712143 --name icd-destination-checkpoint --dir efetch-hold
+          sha256sum efetch-hold/paper_checkpoint.json efetch-hold/expansion/checkpoint.json efetch-hold/checkpoint.jsonl > efetch-hold.sha256
+          PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint efetch-hold --source-run 49073712143 --output efetch-review
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_evidence_readout.py'
+          PYTHONPATH=src python - <<'PY'
+          import json, shutil, tempfile
+          from pathlib import Path
+          from icd_paper_corpus import batch_sha256, planned_batches
+          from icd_collection_batch import run_chain, STAGES
+          p=Path("efetch-hold")
+          read=lambda n:json.loads((p/n).read_text(encoding="utf-8"))
+          state=read("paper_checkpoint.json")
+          index={r["pmid"]:r for r in read("paper_index.json")}
+          records={r["pmid"]:r for r in read("paper_derived_evidence.json")}
+          ids=state["in_flight_pmids"]
+          assert len(index)==27948 and len(records)==15972 and records==state["records"]
+          assert state["stop"]=="source_stop" and state["source_error"]=="HTTP Error 400: Bad Request"
+          assert len(ids)==20 and set(ids)<=set(index)-set(records)
+          assert batch_sha256(ids)=="2148ef15389a2230f8dd013a465b325960a8c4097c11ab0a1a09980adc181cdd"
+          assert next(planned_batches(ids+["1"],ids))==ids
+          d=json.loads(Path("efetch-review/summary.json").read_text())["collection_source_diagnostic"]
+          assert d["requires_source_review"] and not d["automatic_retry_allowed"] and d["paper_hold"]["http_status"]==400
+          assert d["paper_hold"]["request_batch_sha256"]==batch_sha256(ids)
+          with tempfile.TemporaryDirectory() as t:
+              dest=Path(t)/"result";shutil.copytree(p,dest)
+              calls=[]
+              def simulated_fail(stage,plan,out,scheduled,dry):
+                  calls.append(stage);return 2
+              assert run_chain(Path("plan"),dest,runner=simulated_fail,window=lambda:True)==2
+              assert calls==[STAGES[2]]
+              calls.clear()
+              assert run_chain(Path("plan"),dest,scheduled=True,runner=simulated_fail,window=lambda:True)==2
+              assert not calls
+          print("ICD_ACTUAL_EFETCH_HOLD_VERIFIED",json.dumps({"pmids":len(index),"enriched":len(records),"failed_batch_pmids":len(ids),"batch_sha256":batch_sha256(ids),"automatic_resume":False,"new_pubmed_requests":0}))
+          PY
+          sha256sum -c efetch-hold.sha256
       - name: Execute up to six sequential checkpoint batches
         run: |
           set -euo pipefail

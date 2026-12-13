@@ -1,6 +1,7 @@
 """A bounded PMID corpus, with one shared serialized PubMed collection workflow."""
 import argparse, collections as C, datetime as dt, hashlib, json, os, re, time
-import urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import urllib.request, urllib.parse, urllib.error, xml.etree.ElementTree as ET
+from http import HTTPStatus
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from icd_checkpoint_collect import in_window, make_tasks, digest, restore, check_resume, sample_ids, reconcile as source_reconcile
@@ -110,7 +111,58 @@ def decode_batch(raw,ids):
     return {"records":[r|{"retrieved_at":stamp,"response_sha256":sha} for r in annotate_records(records)],
             "missing_pmids":missing,"response_sha256":sha,"retrieved_at":stamp}
 
+def validate_request_ids(ids):
+    if (not isinstance(ids,(list,tuple)) or not 1<=len(ids)<=BATCH or
+        any(not isinstance(x,str) or not x.isascii() or not x.isdecimal() or int(x)<=0 for x in ids)
+        or len(set(ids))!=len(ids)):
+        raise ValueError("invalid EFetch request identities")
+    return list(ids)
+
+def batch_sha256(ids):
+    return hash_text(",".join(validate_request_ids(ids)))
+
+class EFetchHTTPError(ValueError):
+    """A source hold with bounded, non-secret diagnostics; no retry."""
+    def __init__(self,ids,error):
+        code=error.code
+        try:reason=HTTPStatus(code).phrase
+        except ValueError:reason="Source error"
+        super().__init__(f"HTTP Error {code}: {reason}")
+        headers=error.headers or {}
+        details={"category":f"http_{code}","http_status":code,"requested_pmids":list(ids),
+            "request_batch_sha256":batch_sha256(ids),
+            "retry_after_present":headers.get("Retry-After") is not None,
+            "response_prefix_sha256":None,"response_prefix_bytes":None,
+            "response_prefix_truncated":None,"source_body_category":"unavailable"}
+        # Never retain arbitrary response text, URLs, headers or credentials.
+        # Limit the read, preserve only a digest and conservative notice category.
+        try:
+            raw=error.read(4097)
+            prefix=raw[:4096]
+            message=prefix.decode("utf-8",errors="replace").casefold()
+            category=("rate_limit_notice" if any(x in message for x in ("rate limit","too many requests","api rate limit")) else
+                "access_denied_notice" if any(x in message for x in ("access denied","forbidden","blocked")) else
+                "invalid_identifier_notice" if any(x in message for x in ("invalid uid","invalid id","invalid pmid")) else
+                "bad_request_notice" if "bad request" in message else "unclassified_response")
+            details.update(response_prefix_sha256=hashlib.sha256(prefix).hexdigest(),
+                response_prefix_bytes=len(prefix),response_prefix_truncated=len(raw)>4096,
+                source_body_category=category)
+        except (OSError,ValueError,TypeError,AttributeError):pass
+        self.details=details
+
+def planned_batches(selected,reviewed=()):
+    # A reviewed request must be replayed intact, even if shorter than BATCH.
+    # No request splitting, alternate endpoints, or new IDs in that first call.
+    selected=list(selected)
+    if reviewed:
+        reviewed=validate_request_ids(reviewed)
+        if selected[:len(reviewed)]!=reviewed:raise ValueError("reviewed EFetch batch order changed")
+        yield reviewed
+        selected=selected[len(reviewed):]
+    for i in range(0,len(selected),BATCH):yield selected[i:i+BATCH]
+
 def request(ids):
+    ids=validate_request_ids(ids)
     if not in_window():raise RuntimeError("outside_ncbi_window")
     params={"db":"pubmed","id":",".join(ids),"retmode":"xml","tool":"ICDResearchEvidence"}
     if os.environ.get("NCBI_EMAIL"):params["email"]=os.environ["NCBI_EMAIL"]
@@ -118,7 +170,10 @@ def request(ids):
     if not in_window():raise RuntimeError("outside_ncbi_window")
     url="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?"+urllib.parse.urlencode(params)
     req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0"})
-    with urllib.request.urlopen(req,timeout=45) as f:raw=f.read(8000001)
+    try:
+        with urllib.request.urlopen(req,timeout=45) as f:raw=f.read(8000001)
+    except urllib.error.HTTPError as e:
+        raise EFetchHTTPError(ids,e) from e
     if len(raw)>8000000:raise ValueError("oversized efetch")
     return decode_batch(raw,ids)
 def corpus_digest(index,plan_digest):
@@ -163,7 +218,13 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_g
         previous=[x for x in pending if x in old][:BATCH]
         s["reviewed_legacy_failed_batch"]=previous
     elif not scheduled and prior.get("stop") in {"source_stop","in_flight"}:
-        previous=[x for x in prior.get("in_flight_pmids",[]) if x in set(pending)|eligible_backfill(s["records"],holds)]
+        saved=prior.get("in_flight_pmids",[])
+        if saved:
+            previous=validate_request_ids(saved)
+            if not set(previous)<=set(pending)|eligible_backfill(s["records"],holds):
+                raise ValueError("reviewed EFetch batch no longer entirely eligible")
+            s["reviewed_resume_batch"]={"pmids":previous,"request_batch_sha256":batch_sha256(previous),
+                "prior_stop":prior["stop"],"prior_source_diagnostic":prior.get("source_diagnostic")}
     carryover=s.get("learning_carryover_pmids",[])
     prior_known_ids=prior.get("known_ids")
     pending,selection=choose_incremental(index,s["records"],unresolved,holds,priority_groups or [],MAX_IDS,previous,discovery_groups,carryover,prior_known_ids)
@@ -179,20 +240,31 @@ def enrich(index,h,path,scheduled,legacy_h=None,priority_groups=None,discovery_g
     attempts=0
     start=time.monotonic()
     s.pop("paper_batch_stop_reason",None)
-    for i in range(0,min(len(pending),MAX_IDS),BATCH):
-        if not in_window():s["stop"]="outside_ncbi_window";break
-        # More serial batches, not a faster request rate.
+    for batch in planned_batches(pending[:MAX_IDS],previous):
+        if not in_window():
+            # A closed window before a reviewed request must not release its hold.
+            s["stop"]=prior["stop"] if not attempts and prior.get("stop") in {"source_stop","in_flight"} else "outside_ncbi_window"
+            break
+        # Keep the existing serial request count and elapsed-time budgets.
+        if attempts>=(MAX_IDS+BATCH-1)//BATCH:
+            s["stop"]="batch_limit";s["paper_batch_stop_reason"]="request_budget";break
         if attempts and time.monotonic()-start>=MAX_ENRICH_SECONDS:
             s["stop"]="batch_limit";s["paper_batch_stop_reason"]="elapsed_budget";break
-        batch=pending[i:i+BATCH]
-        s["stop"]="in_flight";s["in_flight_pmids"]=batch;write(path,s)
+        s["stop"]="in_flight";s["in_flight_pmids"]=batch
+        s.pop("source_error",None);s.pop("source_diagnostic",None)
+        write(path,s)
         attempts+=1
         try:answer=request(batch)
-        except BatchIdentityError as e:
+        except (BatchIdentityError,EFetchHTTPError) as e:
             s["stop"]="source_stop";s["source_error"]=str(e);s["source_diagnostic"]=e.details;break
         except RuntimeError as e:
-            s["stop"]="outside_ncbi_window" if str(e)=="outside_ncbi_window" else "source_stop"
-            if s["stop"]=="source_stop":s["source_error"]=str(e)
+            if str(e)=="outside_ncbi_window" and attempts==1 and previous and batch==previous and prior.get("stop") in {"source_stop","in_flight"}:
+                s["stop"]=prior["stop"]
+                for k in ("source_error","source_diagnostic"):
+                    if k in prior:s[k]=prior[k]
+            else:
+                s["stop"]="outside_ncbi_window" if str(e)=="outside_ncbi_window" else "source_stop"
+                if s["stop"]=="source_stop":s["source_error"]=str(e)
             break
         except (OSError,ValueError,KeyError,TypeError,AttributeError,ET.ParseError) as e:
             s["stop"]="source_stop";s["source_error"]=str(e);break
@@ -350,8 +422,8 @@ def main():
                         state,attempts=enrich(index,stable_h,path,a.scheduled,legacy_h,priority_groups,subtype_groups(subtype,expansion))
                     finally:
                         _ANNOTATION_POOL=None
-        else:state={**state,"stop":"source_reconciliation_required"}
-    elif a.live:state={**state,"stop":"count_phase_incomplete"}
+        elif state["stop"] not in {"source_stop","in_flight"}:state={**state,"stop":"source_reconciliation_required"}
+    elif a.live and state["stop"] not in {"source_stop","in_flight"}:state={**state,"stop":"count_phase_incomplete"}
     records=list(state["records"].values())
     unresolved=state.get("unresolved_pmids",{})
     write(out/"paper_derived_evidence.json",records)
