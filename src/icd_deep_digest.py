@@ -16,6 +16,13 @@ def eligible_pair(a,b):
     x,y=exclusive(a,b)
     return (x,y) if len(x)>=MIN_PMIDS and len(y)>=MIN_PMIDS else None
 
+def excluded_scope(review,code):
+    for key,reason in (("adjacent_not_equivalent_codes","adjacent_phenotype_not_equivalent"),
+        ("nonprimary_context_codes","nonprimary_disease_context"),
+        ("protocol_only_codes","protocol_without_reported_outcome")):
+        if code in review.get(key,[]):return reason
+    return None
+
 def build(digest,review_path):
     s=read(digest/"summary.json")
     papers={}
@@ -42,8 +49,9 @@ def build(digest,review_path):
         for c in r["codes"]:
             if c not in cats or cats[c]["track"]!="disease_mechanism_clinical" or r["scope_status_by_code"].get(c) not in ANCHORS:continue
             review=reviewed_by.get(p,{})
-            if c in review.get("adjacent_not_equivalent_codes",[]):
-                adjacent.append({"pmid":p,"code":c,"reason":"source_reviewed_adjacent_phenotype_not_equivalent"})
+            reason=excluded_scope(review,c)
+            if reason:
+                adjacent.append({"pmid":p,"code":c,"reason":reason})
                 continue
             all_anchored[c].add(p)
             for m in set(r["mechanism_cues"]):
@@ -105,7 +113,10 @@ def build(digest,review_path):
                 qleads.append(entry)
         qleads.sort(key=lambda r:(r["review_status"]!="method_cue_supported_review",not r["same_chapter"],-min(len(r["target_context_pmids"]),len(r["donor_exact_query_pmids"])),r["donor_code"],r["mechanism_cue"]))
         leads.extend(qleads)
-        exact=[r["pmid"] for r in q["target_exact_anchored_abstract_references"]]
+        exact_all=[r["pmid"] for r in q["target_exact_anchored_abstract_references"]]
+        excluded_exact=[{"pmid":p,"reason":excluded_scope(reviewed_by.get(p,{}),a)} for p in exact_all if excluded_scope(reviewed_by.get(p,{}),a)]
+        exact=[p for p in exact_all if not excluded_scope(reviewed_by.get(p,{}),a)]
+        for e in excluded_exact:priority[e["pmid"]].add("source_reviewed_scope_exclusion")
         for p in exact:
             priority[p].add("candidate_target_exact_source_review")
         for r in qleads[:3]:
@@ -116,6 +127,7 @@ def build(digest,review_path):
         briefs.append({"code":a,"label":q["label"],"research_type":tech,
             "same_chapter_status":q["same_chapter_status"],"leave_one_out_supported":q["leave_one_out_supported"],
             "target_exact_anchored_pmids":exact,
+            "target_exact_scope_exclusions":excluded_exact,
             "target_dataset_ids":[r["id"] for r in q["target_dataset_references"]],
             "target_datasets_access_verified":False,
             "cue_comparison_leads":len(qleads),"method_cue_supported_leads":sum(r["review_status"]=="method_cue_supported_review" for r in qleads),
@@ -140,7 +152,11 @@ def build(digest,review_path):
             "candidates_with_method_cue_supported_leads":sum(bool(r["method_cue_supported_leads"]) for r in briefs),
             "source_review_queue_pmids":len(queue),"source_review_pending_pmids":sum(r["source_review_status"]=="pending" for r in queue),
             "source_reviewed_studies_present":sum(r["present_in_saved_digest"] for r in joined),
-            "adjacent_phenotype_exclusions":len(adjacent),
+            "adjacent_phenotype_exclusions":sum(r["reason"]=="adjacent_phenotype_not_equivalent" for r in adjacent),
+            "nonprimary_context_exclusions":sum(r["reason"]=="nonprimary_disease_context" for r in adjacent),
+            "protocol_only_exclusions":sum(r["reason"]=="protocol_without_reported_outcome" for r in adjacent),
+            "source_review_excluded_pairs":len(adjacent),
+            "candidate_exact_scope_exclusion_rows":sum(len(r["target_exact_scope_exclusions"]) for r in briefs),
             "validated_shared_mechanisms":0,"validated_transferability":0,"validated_novelty":0}
     return report,profiles,pairs,leads,briefs,queue,joined,adjacent
 

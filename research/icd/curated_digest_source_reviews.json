@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "policy": "Curated partial-source reviews, not complete full-text appraisal. Reported findings remain study-specific. No claim of novelty, causal equivalence or independent replication.",
   "review_date": "2026-12-13",
   "studies": [
@@ -105,6 +105,531 @@
         "Association and cross-method overlap do not prove causality.",
         "Verify tissue relevance, sample overlap, fine-mapping and colocalization before proposing causal targets."
       ]
+    },
+    {
+      "pmid": "33512471",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33512471/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Chronic thrombus fibrosis and CTEPH",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "human CTEPH vascular material, cultured cells, and mouse venous thrombosis model",
+      "reported_findings": "NETs promoted fibrotic remodeling through TGF-beta signaling; DNase1 improved resolution in mice.",
+      "reported_features": "NETs and neutrophilic inflammation; fibroblast RNA-seq and DNase1 perturbation",
+      "gene_or_protein_mentions": [
+        "TGF-beta",
+        "DNase1"
+      ],
+      "cell_type_mentions": [
+        "neutrophils",
+        "monocytes",
+        "fibroblasts"
+      ],
+      "reviewer_cautions": [
+        "Chronic thrombotic obstruction is not an acute PE cohort. Separate mouse perturbation from human tissue observations."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "34965740",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34965740/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "CTEPH endarterectomy tissue",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "scRNA-seq of surgical specimens from five patients; pseudotime and ligand-receptor analysis",
+      "reported_findings": "Immune cell states preceded vascular stromal states in inferred pseudotime; macrophage and vascular cell communication was highlighted.",
+      "reported_features": "11 cell populations; PI3K/Akt and endoplasmic reticulum stress",
+      "gene_or_protein_mentions": [
+        "CRISPLD2",
+        "PI3K/Akt"
+      ],
+      "cell_type_mentions": [
+        "macrophages",
+        "smooth muscle cells",
+        "fibroblasts",
+        "endothelial cells"
+      ],
+      "reviewer_cautions": [
+        "Five patients; trajectory inference is not lineage tracing; CTEPH is not an acute PE sample."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "33336526",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33336526/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Neurological prognosis after cardiac arrest",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "iTRAQ serum proteomics; subsequent ELISA in 32 good-outcome and 46 poor-outcome patients",
+      "reported_findings": "55 differentially abundant proteins reported; three-marker score had AUC 0.865 in the reported evaluation.",
+      "reported_features": "AGT, SERPINA1 and NSE prognostic score",
+      "gene_or_protein_mentions": [
+        "AGT",
+        "SERPINA1",
+        "NSE"
+      ],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "Very small discovery set; verify independent external validation, timing, and treatment-withdrawal bias."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "34032881",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34032881/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "ARDS genetic susceptibility",
+      "target_codes": [
+        "J80"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "GWAS meta-analysis: 1250 European cases/1583 controls and 387 African-American cases/387 controls; multi-omics and MR of 114 exposures",
+      "reported_findings": "European-ancestry association at rs7967111 (OR 1.38); expression evidence implicated BORCS5 and DUSP16.",
+      "reported_features": "rs7967111; BORCS5 and DUSP16; immune-inflammatory signaling",
+      "gene_or_protein_mentions": [
+        "rs7967111",
+        "BORCS5",
+        "DUSP16"
+      ],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "Ancestry heterogeneity and MR assumptions require separate review; gene assignment and causal mechanism not established."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "39153074",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39153074/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Schimke immuno-osseous dysplasia (SIOD)",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [
+        "I26"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "spectral cytometry and multiplex RNA sequencing; ex vivo T-cell assays and UV irradiation",
+      "reported_findings": "Th1 skew, impaired IL-7 responsiveness and increased apoptosis after irradiation were reported.",
+      "reported_features": "SMARCAL1; T-cell exhaustion and IL-7 response",
+      "gene_or_protein_mentions": [
+        "SMARCAL1",
+        "IL-7"
+      ],
+      "cell_type_mentions": [
+        "T cells",
+        "Th1"
+      ],
+      "reviewer_cautions": [
+        "Primary phenotype is rare SMARCAL1-related disease, not pulmonary embolism. PE is a contextual indexing term."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "39192976",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39192976/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "CTEPH blood and endarterectomy tissue",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "I26"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "scRNA-seq of PBMCs and surgical tissue, rat model, flow cytometry and immunofluorescence",
+      "reported_findings": "Increased CD16-positive monocyte proportion and inflammatory macrophage transcriptional states reported; tissue differentiation was inferred.",
+      "reported_features": "CD16-positive monocytes, IL-1beta-high macrophages, platelet/coagulation and lipid metabolism",
+      "gene_or_protein_mentions": [
+        "CD16",
+        "IL-1beta"
+      ],
+      "cell_type_mentions": [
+        "monocytes",
+        "macrophages"
+      ],
+      "reviewer_cautions": [
+        "CTEPH is not acute PE; verify cohort identity and donor-level statistics before claiming replication."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal",
+      "dataset": {
+        "id": "GSE274381",
+        "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274381",
+        "accession_reported_in_article": true,
+        "files_downloaded": false,
+        "independence_verified": false
+      }
+    },
+    {
+      "pmid": "39117430",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39117430/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Chronic Pseudomonas aeruginosa infection within cystic fibrosis",
+      "target_codes": [
+        "E84"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "GWAS of age at chronic infection in 1037 Canadians with CF; PRS and bidirectional MR",
+      "reported_findings": "Two genome-wide significant infection-age loci were reported.",
+      "reported_features": "rs62369766 and rs927553",
+      "gene_or_protein_mentions": [
+        "rs62369766",
+        "rs927553"
+      ],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "Modifier phenotype within CF, not general CF susceptibility; verify ancestry, infection definition and independent replication."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "41461327",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41461327/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Pyrotinib-induced diarrhea",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [
+        "E84"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "24 rats in four groups; intestinal electrophysiology, T84 cells, network pharmacology, MR and western blot",
+      "reported_findings": "Intervention reduced chloride secretion and diarrhea in treated rats; EGF/cAMP/CFTR axis was proposed.",
+      "reported_features": "EGF-cAMP-CFTR chloride secretion",
+      "gene_or_protein_mentions": [
+        "EGF",
+        "CFTR",
+        "cAMP"
+      ],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "CFTR involvement does not make this a cystic fibrosis disease study; MR result is nominal and not proof of mechanism."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "34614147",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34614147/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Age-associated impaired vasodilation in spontaneously hypertensive rats",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [
+        "I95"
+      ],
+      "protocol_only_codes": [],
+      "study_design": "mesenteric artery vasodilation, RNA-seq and molecular assays",
+      "reported_findings": "Reduced NO-mediated relaxation, cGMP-PKG function and pS668-MYPT1 in older hypertensive rats.",
+      "reported_features": "NO/cGMP/PKG; MYPT1 and phosphorylated MYPT1",
+      "gene_or_protein_mentions": [
+        "MYPT1",
+        "PPP1R12A",
+        "PKG1alpha",
+        "sGC"
+      ],
+      "cell_type_mentions": [
+        "vascular smooth muscle"
+      ],
+      "reviewer_cautions": [
+        "Primary model is hypertension and aging, not hypotension; keep as vascular physiology context."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "38585412",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38585412/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Hypotension in Duchenne muscular dystrophy",
+      "target_codes": [
+        "I95"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "hypothesis article using DMD-mutant mouse single-cell evidence",
+      "reported_findings": "Authors proposed vascular smooth muscle ion channels as possible contributors to DMD-associated hypotension.",
+      "reported_features": "KCNQ5 and RYR2 in vascular smooth muscle",
+      "gene_or_protein_mentions": [
+        "KCNQ5",
+        "RYR2",
+        "DMD"
+      ],
+      "cell_type_mentions": [
+        "vascular smooth muscle"
+      ],
+      "reviewer_cautions": [
+        "Disease-specific hypothesis, not confirmed hypotension mechanism or clinical intervention. Do not count as a human outcome study."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "39984674",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39984674/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Post-cardiac arrest brain injury and gut-brain signaling",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "mouse lineage tracking, transcriptome sequencing, 16S sequencing and TREM1 intervention; human association",
+      "reported_findings": "Gut-derived macrophage brain infiltration and TREM1-related injury were supported in mice; increased TREM1 correlated with poor human neurological outcomes.",
+      "reported_features": "TREM1, TLR4, Enterobacter, LPS",
+      "gene_or_protein_mentions": [
+        "TREM1",
+        "TLR4"
+      ],
+      "cell_type_mentions": [
+        "macrophages"
+      ],
+      "reviewer_cautions": [
+        "Separate causal mouse experiments from human association; validate cell origins and cohort independence."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "40608494",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40608494/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "REMODEL trial in type 2 diabetes with chronic kidney disease",
+      "target_codes": [
+        "E11"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [
+        "E11"
+      ],
+      "study_design": "52-week double-blind randomized placebo-controlled mechanism trial design",
+      "reported_findings": "Protocol describes planned kidney outcomes, not treatment results from this publication.",
+      "reported_features": "GLP-1 receptor agonism; MRI oxygenation/perfusion/inflammation",
+      "gene_or_protein_mentions": [
+        "GLP-1 receptor"
+      ],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "Protocol/baseline publication; do not treat proposed outcomes as demonstrated effect."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "40930056",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40930056/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Pneumothorax and genetically predicted circulating inflammatory proteins",
+      "target_codes": [
+        "J93"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "two-sample MR of 91 proteins; multiple estimators and sensitivity analyses",
+      "reported_findings": "Reported nominal associations: ORs 0.83, 0.72, 1.23 and 1.22, respectively.",
+      "reported_features": "IL-17A, SIRT2, IL-13, TRAIL",
+      "gene_or_protein_mentions": [
+        "IL17A",
+        "SIRT2",
+        "IL13",
+        "TNFSF10"
+      ],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "Check multiple testing (91 exposures), instrument validity, phenotype subtype and colocalization before causal claims."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "39604464",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11603036/",
+      "sections_reviewed": [
+        "abstract",
+        "selected available article sections"
+      ],
+      "primary_phenotype": "ARDS lipid-related genetic associations",
+      "target_codes": [
+        "J80"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "two-sample MR of 179 lipid species (375 cases, 406518 controls); plasma and edema fluid of 24 patients; two-step MR",
+      "reported_findings": "Eight lipid traits were associated with ARDS in the reported analysis.",
+      "reported_features": "cholesterol, phosphatidylcholine, phosphatidylethanolamine, triacylglycerols",
+      "gene_or_protein_mentions": [],
+      "cell_type_mentions": [],
+      "reviewer_cautions": [
+        "Verify multiple-testing control, lipid instrument overlap, outcome case count, and whether small clinical validation confirms the same associations."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "40146000",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12220692/",
+      "sections_reviewed": [
+        "abstract",
+        "selected available article sections"
+      ],
+      "primary_phenotype": "Post-cardiac arrest hippocampus in pigs",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "scRNA-seq at 6 and 24 hours after resuscitation versus sham, with molecular and histology validation",
+      "reported_findings": "Identified activated microglial subcluster and inferred neutrophil-microglia communication; oligodendrocyte changes also reported.",
+      "reported_features": "S100A8-high microglia, resistin signaling and BBB disruption",
+      "gene_or_protein_mentions": [
+        "S100A8",
+        "resistin"
+      ],
+      "cell_type_mentions": [
+        "microglia",
+        "neutrophils",
+        "oligodendrocytes"
+      ],
+      "reviewer_cautions": [
+        "Animal tissue and inferred communication do not establish human biomarkers; account for animal-level replication."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "40841922",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369169/",
+      "sections_reviewed": [
+        "abstract",
+        "selected available article sections"
+      ],
+      "primary_phenotype": "Hemiplegic cerebral palsy rat model",
+      "target_codes": [],
+      "adjacent_not_equivalent_codes": [
+        "G81"
+      ],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "CIMT and human umbilical cord MSC combination versus individual interventions; motor tests and label-free proteomics",
+      "reported_findings": "Combined intervention improved motor and myelin outcomes and reduced PRKCD and MEK/ERK phosphorylation.",
+      "reported_features": "PRKCD/MEK/ERK signaling, oligodendrocyte maturation",
+      "gene_or_protein_mentions": [
+        "PRKCD",
+        "MEK",
+        "ERK",
+        "MBP"
+      ],
+      "cell_type_mentions": [
+        "oligodendrocyte precursor cells",
+        "oligodendrocytes"
+      ],
+      "reviewer_cautions": [
+        "Specific cerebral palsy model, not general hemiplegia or human stroke; mechanism is proposed from animal study."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "40620602",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40620602/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Asphyxial cardiac arrest in rats",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "scRNA-seq, rat intervention, primary microglia OGD/reoxygenation; receptor inhibition",
+      "reported_findings": "Electroacupuncture reduced microglial pyroptosis and injury in rats; receptor inhibition removed benefit.",
+      "reported_features": "alpha7nAChR, NLRP3, caspase-1, GSDMD, IL-1beta and IL-18",
+      "gene_or_protein_mentions": [
+        "CHRNA7",
+        "NLRP3",
+        "CASP1",
+        "GSDMD",
+        "IL1B",
+        "IL18"
+      ],
+      "cell_type_mentions": [
+        "microglia"
+      ],
+      "reviewer_cautions": [
+        "Preclinical intervention evidence only; confirm randomization, blinding and donor-level replication."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
+    },
+    {
+      "pmid": "41239323",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41239323/",
+      "sections_reviewed": [
+        "abstract"
+      ],
+      "primary_phenotype": "Post-arrest neuroinflammation in rat model",
+      "target_codes": [
+        "I46"
+      ],
+      "adjacent_not_equivalent_codes": [],
+      "nonprimary_context_codes": [],
+      "protocol_only_codes": [],
+      "study_design": "RNA-seq, flow cytometry, receptor/ligand antibody blockade and human astrocyte cell experiments",
+      "reported_findings": "IL-17 blockade reduced astrocyte inflammatory polarization and improved reported rat outcomes.",
+      "reported_features": "Th17, IL-17A/F, IL-17RA/RC, NF-kappaB and MAPK",
+      "gene_or_protein_mentions": [
+        "IL17A",
+        "IL17F",
+        "IL17RA",
+        "IL17RC"
+      ],
+      "cell_type_mentions": [
+        "Th17 cells",
+        "astrocytes"
+      ],
+      "reviewer_cautions": [
+        "Animal and cell-line effects are not human therapeutic efficacy; verify cell state definition and time point."
+      ],
+      "review_level": "selected_source_sections_not_full_appraisal"
     }
   ]
 }
