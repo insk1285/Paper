@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "source_run": 49077078815,
+  "selection": "same_chapter_status == candidate_gap and leave_one_out_supported == true",
+  "review_date": "2026-12-13",
+  "policy": "Source-specific feasibility screening, no data files downloaded, no cohort independence or novelty validated. Model and proxy assays never count as direct clinical data. Reviewed candidates are bound to code+research_type, phenotype and the screening snapshot; do not automatically approve new candidate revisions.",
+  "reviews": [
+    {
+      "code": "L50",
+      "research_type": "single_cell",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Chronic spontaneous urticaria, sorted blood progenitors",
+      "decision": "prioritize_file_and_donor_audit",
+      "sources": [
+        {
+          "id": "GSE261424",
+          "source_url": "https://www.omicsdi.org/dataset/geo/GSE261424",
+          "evidence_kind": "patient_matching_assay",
+          "phenotype_scope": "CSU blood sorted lineage-negative CD34hi CD117hi progenitors; 8 cases, 4 controls in scRNA subset",
+          "modality": "single_cell",
+          "access_status": "public_registry_record",
+          "notes": "OmicsDI links GEO; primary GEO page not retrieved, file inventory unconfirmed; original study already analyzed treatment response.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GSE72542",
+          "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72542",
+          "evidence_kind": "patient_adjacent_assay",
+          "phenotype_scope": "Moderate/severe CSU tissue and blood; 61 sample records",
+          "modality": "microarray",
+          "access_status": "public_file_listing",
+          "notes": "SuperSeries includes tissue and blood subseries; not independent scRNA replication; donor IDs must be reconciled.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GSE185516",
+          "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185516",
+          "evidence_kind": "patient_adjacent_assay",
+          "phenotype_scope": "5 CSU cases and 5 healthy controls",
+          "modality": "mRNA/lncRNA microarray",
+          "access_status": "public_file_listing",
+          "notes": "Different platform; only directional module-level comparison, donor independence unverified.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "38634175",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38634175/",
+          "scope": "CSU scRNA and flow cytometry",
+          "overlap_summary": "Existing study investigated progenitor abundance and omalizumab response; simple replication is not novelty."
+        },
+        {
+          "id": "28407332",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/28407332/",
+          "scope": "CSU tissue and blood",
+          "overlap_summary": "Existing bulk expression profiling."
+        }
+      ],
+      "revised_question": "Can donor-level progenitor-state transcriptional modules be reproduced directionally in independent blood/tissue data without treating sorted progenitors as whole blood?",
+      "next_checks": "Obtain authorized GSE261424 file inventory and patient/treatment labels; independent donor check; pre-specify donor-level pseudobulk and external module comparison; audit original response analysis.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "M41",
+      "research_type": "single_cell",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Adolescent idiopathic scoliosis, paired paraspinal muscle",
+      "decision": "prioritize_file_and_donor_audit",
+      "sources": [
+        {
+          "id": "PRJNA722100",
+          "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA722100",
+          "evidence_kind": "patient_matching_assay",
+          "phenotype_scope": "AIS bilateral paraspinal muscle; 4 SRA experiments, 4 BioSamples, about 24.9 GB listed",
+          "modality": "single_cell",
+          "access_status": "public_file_listing",
+          "notes": "Previously used in ESR1 and myostatin studies; runs are not necessarily four donors.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GSE254300",
+          "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1069665",
+          "evidence_kind": "patient_adjacent_assay",
+          "phenotype_scope": "Paired idiopathic/congenital scoliosis muscle; bulk RNA-seq",
+          "modality": "transcriptomics",
+          "access_status": "prior_registry_review",
+          "notes": "Previously reviewed source in PR53; used by later fibrosis study; new review does not establish independence.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "35005449",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35005449/",
+          "scope": "AIS cancellous bone",
+          "overlap_summary": "Existing scRNA study already described bone lineage states."
+        },
+        {
+          "id": "PMC10130095",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10130095/",
+          "scope": "AIS muscle",
+          "overlap_summary": "Prior muscle progenitor signaling study explicitly used PRJNA722100."
+        },
+        {
+          "id": "41836551",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41836551/",
+          "scope": "AIS muscle fibrosis",
+          "overlap_summary": "Prior curated review identified reuse of muscle single-cell and bulk data."
+        }
+      ],
+      "revised_question": "Determine whether a prespecified donor-paired muscle state signature has consistent directional support in truly independent, tissue-matched material; retain different tissues as separate evidence.",
+      "next_checks": "Check donor/side/severity and library grouping; verify reuse across all publications; require independent sample set before a new validation claim.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "I46",
+      "research_type": "gwas",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Cardiac arrest registry phenotype, not all ventricular arrhythmias",
+      "decision": "obtain_genetic_access",
+      "sources": [
+        {
+          "id": "I9_CARDARR",
+          "source_url": "https://r9.risteys.finngen.fi/endpoints/I9_CARDARR",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "FinnGen R9 registry cardiac arrest; 2375 endpoint cases, ICD-10 I46 included",
+          "modality": "gwas",
+          "access_status": "registration_required",
+          "notes": "R9 phenotype listing verified; access form required. Release-specific counts and actual summary files not checked.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "FinnGen_DF13",
+          "source_url": "https://www.finngen.fi/en/access_results",
+          "evidence_kind": "access_policy",
+          "phenotype_scope": "FinnGen release 13 announced June 2026",
+          "modality": "gwas",
+          "access_status": "registration_required",
+          "notes": "Official access form and instructions by email; confirm exact I9_CARDARR release 13 availability.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GCST90473567",
+          "source_url": "https://platform.opentargets.org/disease/EFO_0009492",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "UKB ICD10 I46; listed sample size 458440 (not case count)",
+          "modality": "gwas",
+          "access_status": "catalog_only",
+          "notes": "Open Targets association registry; full summary statistics FTP not retrieved.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GCST90480173",
+          "source_url": "https://www.ebi.ac.uk/gwas/studies/GCST90480173",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "MVP PheCode 427.42 cardiac arrest; listed total sample size 569261 via Open Targets",
+          "modality": "gwas",
+          "access_status": "catalog_only",
+          "notes": "Study record found; full summary-stat availability not established.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GCST90043979",
+          "source_url": "https://platform.opentargets.org/disease/EFO_0009492",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "UKB PheCode 427.42 cardiac arrest; listed total 456348",
+          "modality": "gwas",
+          "access_status": "catalog_only",
+          "notes": "Potential UKB overlap with GCST90473567; do not count independent cohorts.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "GCST90473567",
+          "source_url": "https://platform.opentargets.org/disease/EFO_0009492",
+          "scope": "UKB I46",
+          "overlap_summary": "Prior GWAS exists."
+        },
+        {
+          "id": "GCST90480173",
+          "source_url": "https://www.ebi.ac.uk/gwas/studies/GCST90480173",
+          "scope": "MVP cardiac arrest",
+          "overlap_summary": "Separate cohort lead, exact overlap and full files not checked."
+        }
+      ],
+      "revised_question": "Assess ancestry- and phenotype-specific replication of predefined cardiac-arrest loci using comparable independent endpoints.",
+      "next_checks": "Follow authorized access route; verify full sumstats, cases/controls, ancestry, phenotype and UKB/MVP/FinnGen overlap; no meta-analysis until checked.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "I46",
+      "research_type": "mr",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Cardiac arrest outcome defined by registry",
+      "decision": "reformulate_existing_topic",
+      "sources": [
+        {
+          "id": "I9_CARDARR",
+          "source_url": "https://r9.risteys.finngen.fi/endpoints/I9_CARDARR",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "FinnGen R9 registry cardiac arrest; 2375 endpoint cases, ICD-10 I46 included",
+          "modality": "gwas",
+          "access_status": "registration_required",
+          "notes": "R9 phenotype listing verified; access form required. Release-specific counts and actual summary files not checked.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "FinnGen_DF13",
+          "source_url": "https://www.finngen.fi/en/access_results",
+          "evidence_kind": "access_policy",
+          "phenotype_scope": "FinnGen release 13 announced June 2026",
+          "modality": "gwas",
+          "access_status": "registration_required",
+          "notes": "Official access form and instructions by email; confirm exact I9_CARDARR release 13 availability.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GCST90473567",
+          "source_url": "https://platform.opentargets.org/disease/EFO_0009492",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "UKB ICD10 I46; listed sample size 458440 (not case count)",
+          "modality": "gwas",
+          "access_status": "catalog_only",
+          "notes": "Open Targets association registry; full summary statistics FTP not retrieved.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GCST90480173",
+          "source_url": "https://www.ebi.ac.uk/gwas/studies/GCST90480173",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "MVP PheCode 427.42 cardiac arrest; listed total sample size 569261 via Open Targets",
+          "modality": "gwas",
+          "access_status": "catalog_only",
+          "notes": "Study record found; full summary-stat availability not established.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GCST90043979",
+          "source_url": "https://platform.opentargets.org/disease/EFO_0009492",
+          "evidence_kind": "patient_genetic_endpoint",
+          "phenotype_scope": "UKB PheCode 427.42 cardiac arrest; listed total 456348",
+          "modality": "gwas",
+          "access_status": "catalog_only",
+          "notes": "Potential UKB overlap with GCST90473567; do not count independent cohorts.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "37429813",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/37429813/",
+          "scope": "Sleep-related MR",
+          "overlap_summary": "Existing sleep phenotype MR."
+        },
+        {
+          "id": "40298850",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/40298850/",
+          "scope": "Exposome-wide and MR",
+          "overlap_summary": "Broad risk factor analysis already published."
+        },
+        {
+          "id": "PMC13657459",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13657459/",
+          "scope": "2026 SCA MR",
+          "overlap_summary": "Existing blood-pressure/cholesterol MR."
+        },
+        {
+          "id": "PMC13710367",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13710367/",
+          "scope": "2026 immunometabolic cardiac arrest study",
+          "overlap_summary": "Existing gut microbiome genetic association study uses FinnGen R11 I9_CARDARR."
+        }
+      ],
+      "revised_question": "Only consider a narrowly prespecified exposure with documented absence of equivalent prior MR, valid instruments and independent outcome sources.",
+      "next_checks": "User leads MR; build exposure-overlap matrix first; verify data access and sample overlap, instrument strength, pleiotropy, colocalization where appropriate.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "M41",
+      "research_type": "metabolomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Human adolescent idiopathic scoliosis plasma/serum",
+      "decision": "request_data_and_reformulate",
+      "sources": [
+        {
+          "id": "AIS_plasma_2021",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+          "evidence_kind": "patient_matching_assay",
+          "phenotype_scope": "16 AIS and 12 controls, plasma",
+          "modality": "metabolomics",
+          "access_status": "author_request",
+          "notes": "Data availability states corresponding-author request.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "34121924",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/34121924/",
+          "scope": "AIS plasma",
+          "overlap_summary": "Existing untargeted plasma metabolite and clinical correlation study."
+        },
+        {
+          "id": "26928931",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/26928931/",
+          "scope": "AIS serum",
+          "overlap_summary": "Prior discovery 30 cases/31 controls and replication 31 cases/44 controls; lipid signature already studied."
+        }
+      ],
+      "revised_question": "Assess whether reported metabolic changes associate with progression independent of age, sex, maturity, BMI and curve severity; avoid republishing simple AIS-control discrimination.",
+      "next_checks": "Obtain consented individual-level matrices and clinical labels; distinguish plasma/serum and cross-sectional/progression designs; external cohort needed.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "M60",
+      "research_type": "gwas",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Idiopathic inflammatory myopathies, DM/PM/anti-Jo1 strata",
+      "decision": "request_data_and_reformulate",
+      "sources": [
+        {
+          "id": "MYOGEN_2025",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124973/",
+          "evidence_kind": "patient_matching_assay",
+          "phenotype_scope": "3206 IIM cases and 11697 controls; pooled two earlier studies",
+          "modality": "gwas",
+          "access_status": "collaboration_required",
+          "notes": "Paper states data are available through MYOGEN collaboration; do not infer public sumstats.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "39679859",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39679859/",
+          "scope": "IIM meta-analysis",
+          "overlap_summary": "Existing fine mapping, colocalization, pathway/network and subtype analyses."
+        },
+        {
+          "id": "39044428",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39044428/",
+          "scope": "Cross-disease genetic borrowing",
+          "overlap_summary": "Existing immune-disease-informed myositis genetic association discovery."
+        }
+      ],
+      "revised_question": "Focus on an explicitly unresolved clinical subtype or ancestry replication question, not generic GWAS or cross-disease colocalization.",
+      "next_checks": "Request approved collaboration/data access; reconcile reused cohorts and phenotype definitions; calculate power per subtype.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "L03",
+      "research_type": "transcriptomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Human clinical bacterial cellulitis vs model skin macrophage biology",
+      "decision": "model_only_human_cohort_needed",
+      "sources": [
+        {
+          "id": "GSE227758",
+          "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/946769",
+          "evidence_kind": "model_matching_assay",
+          "phenotype_scope": "Mouse dermal/hypodermal macrophage and dendritic-cell RNA profiles; 18 SRA experiments",
+          "modality": "transcriptomics",
+          "access_status": "public_file_listing",
+          "notes": "Same study umbrella GSE228445; not human cellulitis or a proven infected-case/control dataset.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GSE228445",
+          "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/949719",
+          "evidence_kind": "model_umbrella",
+          "phenotype_scope": "Mouse skin cell profiling SuperSeries",
+          "modality": "mixed",
+          "access_status": "public_registry_record",
+          "notes": "Parent/child data; do not treat as independent datasets.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "37402364",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/37402364/",
+          "scope": "Model skin macrophage study",
+          "overlap_summary": "Published skin macrophage transcriptomics and infection-related tissue biology."
+        }
+      ],
+      "revised_question": "Study human cellulitis-associated host inflammatory modules only if direct clinical samples are acquired; use model evidence as context.",
+      "next_checks": "Confirm sample labels and model scope; do not interpret normal mouse cell contrasts as clinical disease effects; obtain clinical comparator cohort.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "B39",
+      "research_type": "transcriptomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Human histoplasmosis, host-response expression",
+      "decision": "model_only_human_cohort_needed",
+      "sources": [
+        {
+          "id": "GSE20022",
+          "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20022",
+          "evidence_kind": "model_matching_assay",
+          "phenotype_scope": "Mouse macrophage expression study; 24 arrays",
+          "modality": "microarray",
+          "access_status": "public_file_listing",
+          "notes": "93.9 MB GPR archive listed; model only.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "GSE23378",
+          "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE23378",
+          "evidence_kind": "model_matching_assay",
+          "phenotype_scope": "Mouse macrophage expression study; 64 sample records",
+          "modality": "microarray",
+          "access_status": "public_registry_record",
+          "notes": "Related experimental context; not independent clinical cohorts.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "20605974",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/20605974/",
+          "scope": "Murine host transcriptomics",
+          "overlap_summary": "Existing host expression study linked to GSE20022."
+        }
+      ],
+      "revised_question": "Clinical host-response profiling for diagnosis or outcome would require a direct patient cohort; existing model data serve only as literature context.",
+      "next_checks": "Confirm clinical disease and specimen; keep host versus organism expression separate; do not extrapolate model findings to patients.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "M86",
+      "research_type": "metabolomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Human bacterial osteomyelitis, exclude sterile CRMO",
+      "decision": "model_only_human_cohort_needed",
+      "sources": [
+        {
+          "id": "DRYAD_bnzs7h4jz",
+          "source_url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.bnzs7h4jz",
+          "evidence_kind": "model_matching_assay",
+          "phenotype_scope": "Mouse bone infection imaging lipidomics",
+          "modality": "spatial_lipidomics",
+          "access_status": "public_file_listing",
+          "notes": "Dryad lists 250.68 GB, no files downloaded; model rather than clinical cohort.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "PRJNA786881",
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9045376/",
+          "evidence_kind": "model_adjacent_assay",
+          "phenotype_scope": "Mouse study microbiome data",
+          "modality": "16S",
+          "access_status": "article_reports_deposit",
+          "notes": "Published metabolomics done in separate uninfected mouse cohort; this accession is 16S, not metabolomics.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "35315698",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/35315698/",
+          "scope": "Mouse metabolic/microbiome study",
+          "overlap_summary": "Existing metabolic intervention study; dedicated metabolomics cohort was not infected."
+        },
+        {
+          "id": "DRYAD_bnzs7h4jz",
+          "source_url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.bnzs7h4jz",
+          "scope": "Mouse in situ lipidomics",
+          "overlap_summary": "Existing spatial lipid profiling."
+        }
+      ],
+      "revised_question": "Clinical host biomarker question stratified by infection phenotype; do not conflate sterile autoinflammation with bacterial disease.",
+      "next_checks": "Identify smaller processed clinical files or establish clinical collaboration; no full 250 GB download; require appropriate infection and inflammatory controls.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "B05",
+      "research_type": "proteomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Clinical measles host biomarker evidence",
+      "decision": "model_only_human_cohort_needed",
+      "sources": [
+        {
+          "id": "PXD015316",
+          "source_url": "https://www.ebi.ac.uk/pride/archive/projects/PXD015316",
+          "evidence_kind": "model_matching_assay",
+          "phenotype_scope": "Cell-line proteomics experiment",
+          "modality": "proteomics",
+          "access_status": "public_file_listing",
+          "notes": "PRIDE lists raw/search files; not patient serum.",
+          "files_downloaded": false,
+          "independence_verified": false
+        },
+        {
+          "id": "PXD054861",
+          "source_url": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD054861-1",
+          "evidence_kind": "model_matching_assay",
+          "phenotype_scope": "Cell-line proteomics associated with lymphoid explant publication",
+          "modality": "proteomics",
+          "access_status": "public_file_listing",
+          "notes": "Model proteome, not clinical patient cohort.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "33515806",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/33515806/",
+          "scope": "Cell-line proteomics",
+          "overlap_summary": "Published protein-level infection study."
+        },
+        {
+          "id": "39253971",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/39253971/",
+          "scope": "Human explants and cell-line proteomics",
+          "overlap_summary": "Published model proteomic and transcriptomic characterization."
+        }
+      ],
+      "revised_question": "Limit follow-up to clinical diagnostic or immune recovery biomarker evidence; do not infer clinical signatures from cell-line data.",
+      "next_checks": "Identify appropriate patient-level clinical biomarker cohort; use published model results only as background; no pathogen experimental optimization.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "L03",
+      "research_type": "proteomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Clinical bacterial cellulitis protein biomarkers",
+      "decision": "reformulate_existing_topic",
+      "sources": [
+        {
+          "id": "Cellulitis_pQTL_MR_2026",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41799426/",
+          "evidence_kind": "genetic_proxy_only",
+          "phenotype_scope": "Bacterial skin disease protein-associated genetic study",
+          "modality": "proteome_wide_MR",
+          "access_status": "article_only",
+          "notes": "Not measured patient proteomic dataset; source data and access not verified.",
+          "files_downloaded": false,
+          "independence_verified": false
+        }
+      ],
+      "prior_studies": [
+        {
+          "id": "41799426",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41799426/",
+          "scope": "2026 bacterial skin disease proteome MR",
+          "overlap_summary": "Prior protein-target genetic study includes cellulitis; not direct measured proteomics."
+        }
+      ],
+      "revised_question": "Assess measured clinical host protein signatures distinguishing bacterial cellulitis from noninfectious mimics and other infections.",
+      "next_checks": "Discover direct patient protein matrix; confirm prospective cohort, clinical reference standard and independent validation.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "L03",
+      "research_type": "metabolomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Clinical bacterial cellulitis vs mimics",
+      "decision": "direct_data_unresolved",
+      "sources": [],
+      "prior_studies": [
+        {
+          "id": "30321312",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/30321312/",
+          "scope": "Human skin microbiota study",
+          "overlap_summary": "Clinical microbiota profiling exists but is not metabolomics."
+        }
+      ],
+      "revised_question": "Investigate clinical metabolic diagnostic signatures only if measured patient data with a reliable comparator can be acquired.",
+      "next_checks": "Continue targeted Metabolomics Workbench/MetaboLights and clinical cohort discovery; negative search is not evidence of absence.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    },
+    {
+      "code": "B05",
+      "research_type": "metabolomics",
+      "reviewed_on": "2026-12-13",
+      "target_phenotype": "Clinical measles host metabolic biomarkers",
+      "decision": "model_study_found_data_unresolved",
+      "sources": [],
+      "prior_studies": [
+        {
+          "id": "42688487",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42688487/",
+          "scope": "2026 primary human cell lipidomics",
+          "overlap_summary": "Existing cell-model lipidomic investigation, not clinical serum data."
+        },
+        {
+          "id": "10.1111/1348-0421.12891",
+          "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/1348-0421.12891",
+          "scope": "Patient biochemical markers",
+          "overlap_summary": "Existing clinical biochemistry study; not comprehensive metabolomics."
+        }
+      ],
+      "revised_question": "Clinical diagnostic or immune recovery metabolism question would require patient-level data and ethical access.",
+      "next_checks": "Verify human clinical datasets and existing publication overlap; no inference of absent studies or pathogen experimental recommendations.",
+      "search_limitations": "Targeted source discovery, not exhaustive systematic review; absence of retrieved data is not proof of no dataset.",
+      "validated_novelty": false,
+      "analysis_ready": false
+    }
+  ]
+}
