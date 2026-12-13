@@ -1,0 +1,49 @@
+{
+  "source_run": 49110662377,
+  "direct_route_metadata_pmids": 38935,
+  "abstracts_present": 37071,
+  "trial_paper_links": 61153,
+  "trial_count": 23679,
+  "all_link_source_role_routes": {
+    "single_nct_structured_result_candidate": 2217,
+    "single_nct_unstructured_or_design_review": 1066,
+    "no_exact_nct_in_abstract_or_accession": 41205,
+    "review_or_comment_scope": 9034,
+    "multiple_nct_attribution_review": 751,
+    "secondary_extension_or_interim_review": 749,
+    "abstract_not_available": 3058,
+    "protocol_or_design_not_outcome": 236,
+    "single_nct_results_section_scope_review": 2766,
+    "correction_or_retraction_review": 71
+  },
+  "post_start_exact_nct_source_role_routes": {
+    "single_nct_structured_result_candidate": 2205,
+    "single_nct_unstructured_or_design_review": 1060,
+    "multiple_nct_attribution_review": 747,
+    "protocol_or_design_not_outcome": 74,
+    "single_nct_results_section_scope_review": 2747,
+    "secondary_extension_or_interim_review": 238,
+    "abstract_not_available": 44,
+    "review_or_comment_scope": 134
+  },
+  "trial_flags": {
+    "both_background_and_exact_post_start_abstracts": 182,
+    "both_background_and_core_result_candidates": 77,
+    "post_start_exact_nct_abstract": 5969,
+    "pre_start_background_abstract": 7131,
+    "pre_start_result_label_conflict_abstract": 4204
+  },
+  "candidate_codes_with_both_background_and_post_context": 61,
+  "curated_source_attribution_links": 11,
+  "curated_development_appraisals": 3,
+  "appraisal_records_reassessed": 24,
+  "appraisal_records_with_additional_linked_abstracts": 2,
+  "new_pubmed_requests": 0,
+  "validated_novelty": 0,
+  "research_ready": 0,
+  "input_sha256": {
+    "direct": "e018566eb988ca7ea35a48c3780d0d30b6154c71fa892ddf9ca01a9c4e3af044",
+    "adjudication": "e966481b8a4595ff1e08374dae2ab78b41e6b51fd6c0d01932859984a81d3f52",
+    "digest": "5c190cc9f9de86646385e98e113017955f9ebbd177f10b521b7c3a908ecd9189"
+  }
+}

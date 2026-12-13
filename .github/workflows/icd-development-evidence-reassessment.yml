@@ -1,0 +1,72 @@
+name: ICD clinical development evidence and gap reassessment
+on:
+  pull_request:
+    paths:
+      - 'src/icd_development_evidence_reassessment.py'
+      - 'tests/test_icd_development_evidence_reassessment.py'
+      - 'research/icd/clinical_development_evidence_reassessment.json'
+      - '.github/workflows/icd-development-evidence-reassessment.yml'
+  workflow_dispatch:
+    inputs:
+      direct_run:
+        description: Verified main abstract acquisition run
+        type: string
+        required: true
+      adjudication_run:
+        description: Matching clinical adjudication run
+        type: string
+        required: true
+      digest_run:
+        description: Verified main paper digest run
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-development-evidence-reassessment-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_development_evidence_reassessment.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  review:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DIRECT: ${{ inputs.direct_run }}
+      ADJ: ${{ inputs.adjudication_run }}
+      DIGEST: ${{ inputs.digest_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified sources
+        run: |
+          set -euo pipefail
+          verify() {
+            [[ "$1" =~ ^[0-9]+$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1" | jq -e --arg name "$2" '.name==$name and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_dispatch" or .event=="workflow_run")'
+          }
+          restore() {
+            local name
+            name=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1/artifacts" | jq -er --arg pattern "$2" '[.artifacts[] | select(.expired==false and (.name|test($pattern)))]|if length==1 then .[0].name else error("expected one artifact") end')
+            gh run download "$1" --repo "$GITHUB_REPOSITORY" --name "$name" --dir "$3"
+          }
+          verify "$DIRECT" "ICD direct clinical publication abstract and rationale review"
+          verify "$ADJ" "ICD clinical source evidence and gap adjudication"
+          verify "$DIGEST" "ICD acquired paper digest"
+          restore "$DIRECT" "^icd-direct-clinical-source-review-abstracts-[0-9]+-$DIRECT$" direct
+          restore "$ADJ" '^icd-clinical-evidence-adjudication-[0-9]+-[0-9]+$' adj
+          restore "$DIGEST" '^icd-paper-digest-[0-9]+$' digest
+      - run: python src/icd_development_evidence_reassessment.py --direct direct --adj adj --digest digest --output result
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-development-evidence-reassessment-${{ inputs.direct_run }}-${{ inputs.digest_run }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90

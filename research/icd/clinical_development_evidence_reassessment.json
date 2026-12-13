@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "source_attributions": [
+    {
+      "pmid": "37059507",
+      "source_xml_sha256": "7eed5d8ac7b343fe2798d3d4236a422d80fbf49f9b6d475eb75faa930f793db0",
+      "nct_id": "NCT03971422",
+      "role": "core_primary_result",
+      "reason": "MycarinG randomized core trial; 200 randomized; day 43 MG-ADL.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37059507/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "37059507",
+      "source_xml_sha256": "7eed5d8ac7b343fe2798d3d4236a422d80fbf49f9b6d475eb75faa930f793db0",
+      "nct_id": "NCT04124965",
+      "role": "extension_mentioned_not_core_outcome",
+      "reason": "The abstract identifies these NCTs as extension studies; the reported randomized result is from NCT03971422.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37059507/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "37059507",
+      "source_xml_sha256": "7eed5d8ac7b343fe2798d3d4236a422d80fbf49f9b6d475eb75faa930f793db0",
+      "nct_id": "NCT04650854",
+      "role": "extension_mentioned_not_core_outcome",
+      "reason": "The abstract identifies these NCTs as extension studies; the reported randomized result is from NCT03971422.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37059507/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "37059508",
+      "source_xml_sha256": "02ab270b49953927f4d73446e25a8ad3491b13371647984f85946b50a2473db9",
+      "nct_id": "NCT04115293",
+      "role": "core_primary_result",
+      "reason": "RAISE randomized AChR-positive trial; 174 randomized; week 12 MG-ADL.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37059508/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "37059508",
+      "source_xml_sha256": "02ab270b49953927f4d73446e25a8ad3491b13371647984f85946b50a2473db9",
+      "nct_id": "NCT04225871",
+      "role": "extension_mentioned_not_core_outcome",
+      "reason": "RAISE-XT extension mentioned; the randomized core results belong to NCT04115293.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37059508/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "39297052",
+      "source_xml_sha256": "a6c5bcdf8ac1b1b59a7df813c673698c4ade484e2c894bec4a9682f8545b2bf9",
+      "nct_id": "NCT03971422",
+      "role": "subgroup_analysis_not_independent_trial",
+      "reason": "MuSK-positive subgroup of 21 of the same 200 randomized participants.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39297052/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "42388397",
+      "source_xml_sha256": "2f0c8fb5e33308e2e7b39ef1813b7ea2d3b14d97b86348e1ac13525b4a6941b2",
+      "nct_id": "NCT03971422",
+      "role": "pooled_long_term_not_independent_primary_outcome",
+      "reason": "Title and abstract identify pooled phase III core and two extensions; not three separate independent randomized results.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42388397/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "42388397",
+      "source_xml_sha256": "2f0c8fb5e33308e2e7b39ef1813b7ea2d3b14d97b86348e1ac13525b4a6941b2",
+      "nct_id": "NCT04124965",
+      "role": "pooled_long_term_not_independent_primary_outcome",
+      "reason": "Title and abstract identify pooled phase III core and two extensions; not three separate independent randomized results.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42388397/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "42388397",
+      "source_xml_sha256": "2f0c8fb5e33308e2e7b39ef1813b7ea2d3b14d97b86348e1ac13525b4a6941b2",
+      "nct_id": "NCT04650854",
+      "role": "pooled_long_term_not_independent_primary_outcome",
+      "reason": "Title and abstract identify pooled phase III core and two extensions; not three separate independent randomized results.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42388397/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "39213194",
+      "source_xml_sha256": "dae4280dedac63ebb36c05fb1a20069047a2fb674403cbd54b12b23074ec13d3",
+      "nct_id": "NCT04153149",
+      "role": "core_primary_result",
+      "reason": "HELIOS-B randomized 655 participants; mortality/recurrent CV event composite.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39213194/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    },
+    {
+      "pmid": "37587492",
+      "source_xml_sha256": "49241e0a6dca3a7c3327517fbbd14372b2182cf7e4f251114aa90778b781cc90",
+      "nct_id": "NCT04839354",
+      "role": "protocol_not_observed_outcome",
+      "reason": "Title identifies STArT trial protocol; discussion and planned methods are not completed results.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37587492/",
+      "review_level": "abstract_source_and_trial_identity_review"
+    }
+  ],
+  "appraisals": [
+    {
+      "nct_id": "NCT03971422",
+      "trial_start": "2019-06-03",
+      "registry_status": "COMPLETED",
+      "code_candidate": "G70",
+      "scope_mapping": "manual candidate; not yet a validated ICD mapping in the landscape",
+      "sponsor": "UCB Biopharma SRL",
+      "asset": "rozanolixizumab",
+      "molecular_context": "FcRn blockade lowers circulating IgG, including pathogenic autoantibodies. AChR-positive and MuSK-positive generalized MG involve different pathogenic mechanisms; MuSK IgG4 can interfere with LRP4-MuSK binding independently of complement.",
+      "development_origin": "Documented pre-start April 2019 phase 2a meeting abstract reported autoantibody reduction and secondary clinical signals despite a nonsignificant primary endpoint. This is dated evidence available before the 2019 core phase III start, not proof of the sponsor's internal decision. The full phase 2 report was published in November 2020 and cannot be counted as pre-start publication.",
+      "clinical_outcome": "MycarinG randomized 200. Day-43 MG-ADL mean difference versus placebo -2.59 and -2.62 across the two randomized dose groups. FDA approved antibody-positive generalized MG on 2023-06-26.",
+      "existing_overlap": "MycarinG MuSK subgroup (21 participants) already examined subgroup efficacy. RAISE separately tested C5 inhibition in AChR-positive gMG. A 2026 efgartigimod study already examined functional AChR antibody mechanisms and response; generic complement activation/titer comparison is not novel. Do not infer comparative efficacy across trials.",
+      "residual_question": "In independently recruited AChR- and MuSK-defined cohorts, does a prespecified functional autoantibody assay panel add predictive value for duration of response and relapse beyond total IgG, serostatus and clinical activity? Treatment-specific interaction requires randomized comparative evidence.",
+      "experiment_option": "Serial patient serum and functional complement, receptor internalization and MuSK-signaling assays linked to independently measured MG-ADL trajectory. Stratify by antibody subtype, baseline activity, prior and concurrent immunotherapy; validate in separate cohort.",
+      "falsifier": "No reproducible incremental prediction over established clinical and serological variables; mechanism-specific assay association cannot be confirmed in relevant subtype.",
+      "sources": [
+        {
+          "date": "2013",
+          "role": "pre_start_functional",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24297891/",
+          "finding": "MuSK IgG4 functional mechanism independent of complement in experimental models."
+        },
+        {
+          "date": "2019-04-09",
+          "role": "pre_start_phase2_conference",
+          "url": "https://www.neurology.org/doi/10.1212/WNL.92.15_supplement.S43.001",
+          "finding": "Earlier primary endpoint nonsignificant; investigators reported proof-of-concept signals."
+        },
+        {
+          "date": "2020-11-20",
+          "role": "post_start_prior_trial_publication",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33219142/",
+          "finding": "43 randomized; QMG primary endpoint P=.221; MG-ADL was secondary."
+        },
+        {
+          "date": "2023-05",
+          "role": "post_start_core_result",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37059507/",
+          "finding": "Core phase III outcome; extension NCT mentions not separate primary results."
+        },
+        {
+          "date": "2023-06-26",
+          "role": "regulatory",
+          "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-rystiggo",
+          "finding": "Original FDA approval for adult AChR- or MuSK-positive gMG."
+        },
+        {
+          "date": "2024-09-12",
+          "role": "existing_subgroup",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39297052/",
+          "finding": "MuSK subgroup from same study, not independent replication."
+        },
+        {
+          "date": "2023-05",
+          "role": "competing_mechanism",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37059508/",
+          "finding": "RAISE core NCT04115293 C5 inhibition in AChR-positive gMG only."
+        },
+        {
+          "date": "2026-06-22",
+          "role": "overlap",
+          "url": "https://jnnp.bmj.com/content/early/2026/06/22/jnnp-2025-338323",
+          "finding": "Functional AChR autoantibody effects and response to efgartigimod already studied."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "nct_id": "NCT04153149",
+      "trial_start": "2019-11-26",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "code_candidate": "E85",
+      "scope_mapping": "E85 and I42 are provisional parent contexts; no equivalence to all amyloidoses or cardiomyopathies",
+      "sponsor": "Alnylam Pharmaceuticals",
+      "asset": "vutrisiran",
+      "molecular_context": "RNA interference reduces hepatic TTR production; separate from tetramer stabilization or removal of deposited fibrils. ATTR wild type and variant phenotypes must stay distinct.",
+      "development_origin": "2019 APOLLO cardiac-subpopulation analysis (126 of 225 participants, original hereditary neuropathy trial) reported exploratory cardiac signals with patisiran before HELIOS-B began. This supports the indication-development trajectory; not proof of direct private decision. FDA orphan designation in 2018 covered ATTR.",
+      "clinical_outcome": "HELIOS-B 655 randomized; mortality/recurrent cardiovascular-event composite HR 0.72 (95% CI 0.56-0.93). FDA indication expansion for ATTR-CM 2025-03-20. Registry active status includes follow-up and does not imply primary result unavailable.",
+      "existing_overlap": "2025 HELIOS-B biomarker analysis already assessed NT-proBNP and troponin and their relationship with subsequent events. 2025/2026 cardiac prognosis literature and amyloid depleter trials address residual progression and reversibility; generic biomarker discovery or combining silencing and depletion is not new.",
+      "residual_question": "Does a prespecified measure of myocardial extracellular matrix/fibrosis and macrophage remodeling add independent prediction of functional recovery beyond baseline amyloid load, TTR suppression, cardiac biomarkers and disease stage? Separate prognosis from differential effect of silencing versus depletion.",
+      "experiment_option": "Longitudinal phenotype, imaging and protein/cell-state measurements in independent ATTR-CM cohorts; tissue sampling only when justified. Randomized comparator for treatment interaction, donor-level and variant-specific analysis.",
+      "falsifier": "No independently replicated incremental prediction over imaging, severity and established biomarkers; correlation not attributable to treatment-specific biology.",
+      "sources": [
+        {
+          "date": "2019-01-22",
+          "role": "pre_start_related_trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30586695/",
+          "finding": "Exploratory cardiac parameters in APOLLO hereditary neuropathy trial."
+        },
+        {
+          "date": "2024-08-30",
+          "role": "post_start_core_result",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39213194/",
+          "finding": "HELIOS-B core randomized primary result, 655 participants."
+        },
+        {
+          "date": "2025-03-20",
+          "role": "regulatory",
+          "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=637618",
+          "finding": "FDA indication-specific approval date and earlier orphan designation."
+        },
+        {
+          "date": "2025-08-04",
+          "role": "overlap",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.04.055",
+          "finding": "Prespecified exploratory cardiac biomarker and outcome analysis."
+        },
+        {
+          "date": "2026",
+          "role": "overlap",
+          "url": "https://www.jacc.org/doi/10.1016/j.jaccao.2026.02.004",
+          "finding": "Current prognostic and progression research review."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    },
+    {
+      "nct_id": "NCT06183931",
+      "trial_start": "2024-01-11",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "code_candidate": "E85",
+      "scope_mapping": "ATTR-CM only; E85 candidate parent",
+      "sponsor": "Alexion Pharmaceuticals, Inc.",
+      "asset": "ALXN2220 / NI006",
+      "molecular_context": "Amyloid-directed antibody aims to remove deposited fibrils through immune-mediated clearance rather than only limiting new TTR production.",
+      "development_origin": "May 2023 phase 1 NI006 publication described dose-dependent imaging surrogate changes and tolerability before January 2024 Phase III initiation. Imaging changes were exploratory, not established mortality or functional benefit.",
+      "clinical_outcome": "2026-12-13 direct registry API readback: 1,182 actual enrolled; active not recruiting; no posted results. Core endpoint is total all-cause mortality and CV clinical events. No primary outcome available in this snapshot.",
+      "existing_overlap": "2026 coramitug phase II randomized 104 participants; high-dose group NT-proBNP improved relative to placebo without significant six-minute walk difference. A separate AstraZeneca trial NCT07608354 initiated 2026-06-11 directly tests adding ALXN2220 to eplontersen, primary peak VO2 at 52 weeks. Combination treatment and generic amyloid clearance are therefore existing development questions.",
+      "residual_question": "What specific tissue-level inflammatory or matrix remodeling states distinguish clearance of amyloid from functional recovery, and can an independently validated biomarker distinguish reversible burden from fixed structural injury? Do not claim that depleters reverse disease or that combination development is new.",
+      "experiment_option": "Prospective serial imaging, blood proteomics and carefully scoped tissue studies; distinguish amyloid burden, fibrosis, macrophage state, functional outcomes, and standard treatment exposure. Independent validation and randomized comparison for treatment interaction.",
+      "falsifier": "Imaging or biomarker differences do not add reproducible independent prediction, or no longitudinal endpoint-matched cohort is available for current validation.",
+      "sources": [
+        {
+          "date": "2023-05-20",
+          "role": "pre_start_phase1",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37212440/",
+          "finding": "Early phase NI006 safety and exploratory imaging surrogate findings."
+        },
+        {
+          "date": "2026-12-13",
+          "role": "registry_readback",
+          "url": "https://clinicaltrials.gov/study/NCT06183931",
+          "finding": "API readback: active not recruiting, 1182 actual, no posted results."
+        },
+        {
+          "date": "2026",
+          "role": "overlap_competing_program",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41212997/",
+          "finding": "Coramitug phase II, biomarker versus functional outcome discordance."
+        },
+        {
+          "date": "2026-12-13",
+          "role": "registry_overlap",
+          "url": "https://clinicaltrials.gov/study/NCT07608354",
+          "finding": "API readback: active not recruiting, 326 estimated, peak VO2 endpoint, combined eplontersen/ALXN2220."
+        }
+      ],
+      "novelty_validated": false,
+      "research_ready": false
+    }
+  ]
+}
