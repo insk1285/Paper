@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Breadth-first clinical infection knowledge and host-recovery appraisal; no forced question quota.",
+  "source_appraisal_note": "Abstracts and selected sections, registry and sponsor pages, one regulator announcement and cohort protocol; not full-text-plus-supplement completion. Existing clinical observational evidence only; no pathogen manipulation, resistance optimization, new treatment interruption or experimental clinical intervention. Registry fields not retrieved for every trial; funding and lead sponsor distinct. Source records include overlapping cohorts and do not equal independent studies.",
+  "sources": [
+    {
+      "id": "tb_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25489785/",
+      "date": "2014-12",
+      "level": "abstract",
+      "finding": "Randomized dose-ranging phase 2 pulmonary TB study (NCT00694629), 334 participants, linked rifapentine treatment and early microbiological response; called for shorter-course evaluation.",
+      "limitation": "Early microbiological surrogate, not durable treatment success or lung-function recovery. Public precedent, not private development rationale."
+    },
+    {
+      "id": "tb_study31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33951360/",
+      "date": "2021-05-06",
+      "level": "abstract",
+      "finding": "Study 31/A5349: 2516 randomized, 2343 microbiologically eligible; unfavorable outcome 15.5% with shortened rifapentine/moxifloxacin regimen vs 14.6% control, difference 1.0 percentage point (CI -2.6 to 4.5), meeting noninferiority. Shortened regimen without moxifloxacin did not meet noninferiority.",
+      "limitation": "Drug-susceptible study population and survival free of TB endpoint. No claim of restored lung architecture; avoid extrapolation to drug-resistant disease."
+    },
+    {
+      "id": "tb_study31_registry",
+      "url": "https://clinicaltrials.gov/study/NCT02410772?rank=10&tab=results&term=MDL-473",
+      "date": "2024-12-04",
+      "level": "official_registry_results",
+      "finding": "CDC lead sponsor; first participant enrolled 2016-01-25, last 2018-10-30; 2516 randomized, 34 sites across 13 countries, completed.",
+      "limitation": "Registry randomized count differs from microbiologically eligible and assessable populations. Public/academic program rather than commercial sponsor."
+    },
+    {
+      "id": "tb_hdt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33740465/",
+      "date": "2021-03-16",
+      "level": "abstract_excerpt",
+      "finding": "Randomized open-label phase 2 study of adjunctive host-directed therapies explicitly addressed residual lung injury despite TB treatment.",
+      "limitation": "Only background and study design excerpt accessible in this pass; no arm-specific effect sizes or efficacy claims extracted."
+    },
+    {
+      "id": "tb_5yr",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41821325/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Prospective 53-person cohort followed through five years: airflow obstruction 7/53 initially, 9/53 at follow-up; seven of latter had air trapping compatible with small-airway disease.",
+      "limitation": "Small selected follow-up cohort; association and imaging phenotype, not definitive mechanism or general prevalence."
+    },
+    {
+      "id": "tb_ptld_signature",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42898833/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Prospective 301-person pulmonary TB cohort with 210 spirometry results at 12 months; 105 had PTLD. Baseline DUSP3/GBP5/TMBIM6 signature associated with obstructive, not restrictive, PTLD at 6 and 12 months.",
+      "limitation": "Direct overlap for transcriptomic prediction; incomplete follow-up and observational design. No independent externally calibrated prediction established in reviewed abstract."
+    },
+    {
+      "id": "tb_ptld_lipid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41950292/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Prospective parent cohort with 10 post-treatment impaired-function cases and 10 normal-recovery controls selected for LC-MS/MS lipid mediator profiling at diagnosis and treatment completion; differences in inflammatory/resolution profiles.",
+      "limitation": "Small outcome-selected analysis; not population incidence or independent incremental predictive model."
+    },
+    {
+      "id": "tb_relapse_proteome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41983578/",
+      "date": "2026-04-15",
+      "level": "abstract",
+      "finding": "Longitudinal LC-MS/MS study of 60 participants selected as 30 durable cures and 30 relapses; differing immune and recovery-related plasma signatures across treatment and follow-up.",
+      "limitation": "Relapse outcome distinct from PTLD; case selection and multiple comparisons; external validation pending."
+    },
+    {
+      "id": "tb_resistant_host",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42982270/",
+      "date": "2026",
+      "level": "abstract_excerpt",
+      "finding": "Ancillary trial NCT02781909 in pre-XDR/XDR TB found microbiological improvement preceded radiological and functional improvement; baseline inflammatory and transcriptomic features associated with recovery.",
+      "limitation": "Drug-resistant setting distinct from drug-susceptible TB; excerpt only; no therapeutic or microbial optimization claims."
+    },
+    {
+      "id": "tb_ptld_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083685/",
+      "date": "2026",
+      "level": "narrative_review_abstract",
+      "finding": "Review distinguishes obstruction, restriction, structural damage and diffusion impairment after TB treatment; calls for prospective and outcome-linked validation.",
+      "limitation": "Narrative review, not exhaustive; not evidence that a specific candidate is novel."
+    },
+    {
+      "id": "tb_life_korea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12784122/",
+      "date": "2025",
+      "level": "protocol_selected_sections",
+      "finding": "Korean LIFE-TB prospective multicenter cohort protocol plans at least 350 participants at seven tertiary centers, recruitment June 2025–December 2026, long-term clinical follow-up through 2031.",
+      "limitation": "Protocol only; actual recruitment, biospecimen availability, outcomes, sharing and collaboration not confirmed. No claim of accessible public data."
+    },
+    {
+      "id": "hbv_bclear",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36346079/",
+      "date": "2022-11",
+      "level": "abstract",
+      "finding": "B-Clear phase 2b (NCT04449029), 457 ITT participants; selected regimen yielded sustained combined antigen/DNA response in 9–10%; GSK funded.",
+      "limitation": "Different NA treatment strata, wide credible intervals and differing design from B-Well; no direct phase-to-phase efficacy ranking."
+    },
+    {
+      "id": "hbv_bwell",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42206582/",
+      "date": "2026-05-28",
+      "level": "abstract",
+      "finding": "Two randomized phase 3 trials in noncirrhotic NA-treated participants: functional cure 127/650 vs 0/328 and 106/570 vs 0/286; GSK funded. Grade >=3 treatment-period events 16% vs 3%.",
+      "limitation": "Defined off-treatment clinical endpoint, not proof of eradication of all HBV genetic material, long-term organ recovery or efficacy in excluded populations."
+    },
+    {
+      "id": "hbv_bwell1_registry",
+      "url": "https://clinicaltrials.gov/study/NCT05630807?rank=1",
+      "date": "2026-07-08",
+      "level": "official_registry_page",
+      "finding": "GSK sponsor; actual start 2022-12-07, completion 2026-04-15, actual enrollment 981; completed.",
+      "limitation": "Registry enrollment 981 vs 978 analyzed in publication; no assumed cause for discrepancy. B-Well 2 direct registry fields unavailable."
+    },
+    {
+      "id": "hbv_dna_source",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39898797/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Paired biopsies in 10 HBV/HIV coinfected individuals, 3436 cells: antigen transcription shifted from predominantly cccDNA to integrated HBV DNA with increasing NA exposure.",
+      "limitation": "Cells nested within participants; selected coinfected cohort and liver sampling; no generalization to every monoinfected patient or proof of durable response."
+    },
+    {
+      "id": "hbv_serum_source",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42668120/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Study indicates serum HBsAg cannot distinguish integrated-DNA-derived from cccDNA-derived expression; supports complementary source-sensitive measures.",
+      "limitation": "Existing direct source-origin overlap; source marker is not automatically clinically predictive."
+    },
+    {
+      "id": "hbv_marker_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41810109/",
+      "date": "2026",
+      "level": "systematic_review_abstract",
+      "finding": "38 studies and 6179 participants receiving PEG-IFN: baseline HBsAg and week24 decline were stronger predictors of functional cure than baseline HBcrAg or HBV RNA in reviewed studies.",
+      "limitation": "PEG-IFN context; not an independent bepirovirsen prediction study."
+    },
+    {
+      "id": "hbv_durable_marker",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35149125/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "PEG-IFN-based cohort: 36/80 end-of-treatment responders, 21 sustained; combined HBcrAg/HBsAb marker related to durable response (AUROC .822, CI .684–.961).",
+      "limitation": "Small selected responders; existing combined marker study, not ASO-specific validation."
+    },
+    {
+      "id": "hbv_eligibility",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093876/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "German tertiary cohort n706; 317 had HBsAg within B-Well window; an operational implementation scenario included 132 (18.7%).",
+      "limitation": "One center, eligibility estimate not treatment response or real-world effectiveness."
+    },
+    {
+      "id": "hbv_approval_us",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+      "date": "2026-10-20",
+      "level": "regulator_announcement",
+      "finding": "FDA approved bepirovirsen for selected adults without cirrhosis, in combination with existing antiviral therapy. Boxed warning for serious hepatic reactions and thrombocytopenia.",
+      "limitation": "Approval is jurisdiction- and indication-specific; no treatment recommendation or universal functional cure claim."
+    },
+    {
+      "id": "hbv_approval_jp",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/hibsago-bepirovirsen-approved-in-japan-as-first-and-only-functional-cure-for-chronic-hepatitis-b",
+      "date": "2026-08-24",
+      "level": "sponsor_announcement",
+      "finding": "GSK reports Japan MHLW first approval for selected chronic HBV patients.",
+      "limitation": "Sponsor-reported approval; Japanese regulator source not independently reviewed."
+    },
+    {
+      "id": "hbv_license",
+      "url": "https://us.gsk.com/en-us/media/press-releases/hibsago-bepirovirsen-approved-in-the-us-for-the-treatment-of-chronic-hepatitis-b-chb",
+      "date": "2026",
+      "level": "sponsor_announcement",
+      "finding": "GSK reports licensing bepirovirsen from Ionis and development collaboration.",
+      "limitation": "Reported commercial relationship, not full contractual history or independent proof of private decision."
+    },
+    {
+      "id": "hiv_bna_precedent",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30258136/",
+      "date": "2018-09-26",
+      "level": "abstract_excerpt",
+      "finding": "Published Nature study of combination anti-HIV antibodies and maintenance of suppression, preceding RIO enrollment.",
+      "limitation": "Historical public precedent, early clinical work; no inference of general cure or protocol recommendation."
+    },
+    {
+      "id": "hiv_rio_primary",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42202839/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "RIO randomized phase 2 (NCT04319367): 68 participants, 34 per group. By week 20 rebound in 8 vs 30, HR .09 (CI .04–.21).",
+      "limitation": "Selected early-ART population; supervised trial endpoint not sterilizing cure or generalizability to all HIV patients. No recommendation to interrupt treatment."
+    },
+    {
+      "id": "hiv_rio_secondary",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42744897/",
+      "date": "2026-09-15",
+      "level": "abstract_and_selected_results",
+      "finding": "RIO secondary analysis links baseline immune features and reservoir dynamics to clinical rebound; paired intact reservoir changes did not correlate with time to ART restart in selected sample.",
+      "limitation": "Same randomized cohort, not independent replication; all male, predominantly white, small subsets; reservoir assay limitations and timing differences. No resistance-engineering details retained."
+    },
+    {
+      "id": "hiv_rio_sponsor",
+      "url": "https://riotrial.org/for-participants/",
+      "date": "reviewed 2026-12-13",
+      "level": "trial_sponsor_page",
+      "finding": "Imperial College London sponsor; coordinated with Oxford and Rockefeller University, Gates Foundation funding. Academic collaboration rather than commercial sponsor.",
+      "limitation": "Trial-site information; current registry status not independently confirmed from official registry fields."
+    },
+    {
+      "id": "hiv_rio_nih",
+      "url": "https://clinicalinfo.hiv.gov/en/drugs/10-1074/health-professional",
+      "date": "reviewed 2026-12-13",
+      "level": "NIH_trial_summary",
+      "finding": "NIH summary corroborates RIO NCT04319367 and Imperial sponsor; reports earlier interim results.",
+      "limitation": "Earlier conference proportions differ from final peer-reviewed time-to-event estimates; use final trial publication for efficacy."
+    },
+    {
+      "id": "hiv_pooled",
+      "url": "https://academic.oup.com/jid/article/232/1/69/8096499?login=false",
+      "date": "2025-03-26",
+      "level": "abstract",
+      "finding": "Pooled individual-level analysis of six intervention studies (91 participants) identified associations of total/intact proviral DNA and treatment history with virologic control.",
+      "limitation": "Existing direct prognostic overlap; small heterogeneous studies and differing endpoint definitions; no new intervention or optimization."
+    },
+    {
+      "id": "hiv_triple",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39266747/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "Phase 1/2a NCT03721510 triple bNAb study reports prolonged virologic control in a small treated cohort; immune activation and exhaustion examined exploratorily.",
+      "limitation": "Small nonconfirmatory cohort; published after RIO enrollment began, not pre-start precedent. No head-to-head ranking."
+    },
+    {
+      "id": "cross_hbv_hiv",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40772511/",
+      "date": "2025",
+      "level": "review_abstract",
+      "finding": "Review explicitly draws lessons for HIV cure from HBV functional cure research, including differences in viral persistence and immune dysfunction.",
+      "limitation": "Cross-disease comparison already exists; no inference that mechanisms or therapies are interchangeable."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "PTB_A15",
+      "code_candidate": "A15",
+      "scope": "Confirmed pulmonary TB; drug-susceptible acute disease and post-treatment lung disease kept separate. Drug-resistant evidence contextual only; A15 provisional parent, not all TB.",
+      "pathogenesis": "Pathogen control and host tissue injury are separate biological dimensions. Persistent airway obstruction, restriction, and fibrosis can remain after microbiological recovery.",
+      "molecular_axes": [
+        "host inflammatory state",
+        "airway vs parenchymal injury",
+        "obstructive vs restrictive phenotype",
+        "treatment history and prior lung disease"
+      ],
+      "historical_environment": "2014 phase 2 clinical microbiological response preceded CDC Study 31 first enrollment in January 2016. 2021 Study 31 trial and separate host-directed trial address different endpoints.",
+      "trials": [
+        {
+          "nct_id": "NCT00694629",
+          "asset": "rifapentine phase 2 program",
+          "source_ids": [
+            "tb_phase2"
+          ]
+        },
+        {
+          "nct_id": "NCT02410772",
+          "asset": "shortened rifapentine-containing regimen",
+          "sponsor": "Centers for Disease Control and Prevention",
+          "registry_first_enrollment": "2016-01-25",
+          "randomized": 2516,
+          "published_microbiologically_eligible": 2343,
+          "source_ids": [
+            "tb_study31",
+            "tb_study31_registry"
+          ]
+        },
+        {
+          "nct_id": "NCT02781909",
+          "asset": "pilot clinical trial ancillary host-response analysis",
+          "source_ids": [
+            "tb_resistant_host"
+          ],
+          "status": "specific intervention and full registry details not appraised"
+        }
+      ],
+      "counterevidence": "2026 transcriptional PTLD study, five-year CT/spirometry cohort, lipid mediator profiling, and relapse proteomics directly overlap broad marker proposals.",
+      "source_ids": [
+        "tb_phase2",
+        "tb_study31",
+        "tb_study31_registry",
+        "tb_hdt",
+        "tb_5yr",
+        "tb_ptld_signature",
+        "tb_ptld_lipid",
+        "tb_relapse_proteome",
+        "tb_resistant_host",
+        "tb_ptld_review",
+        "tb_life_korea"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Separate infection control, inflammation and residual tissue injury."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Clinical airflow phenotypes and host signatures are distinct; no new validated endotype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct 2026 transcriptional, imaging and lipid/protein evidence identified."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Early clinical evidence predates Study 31; public chronology only."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Study 31 noninferiority and failed alternative short regimen; host-directed study design separate."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Common endpoint discordance with HBV/HIV, but different biological persistence and injury."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Independent external prediction of specific post-treatment pulmonary phenotype requires overlap check."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing direct transcriptomic and lipid work makes generic markers nonnovel."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CHB_B18",
+      "code_candidate": "B18",
+      "scope": "Noncirrhotic chronic HBV infection on NA therapy in B-Well eligibility; coinfected liver evidence separate, no generic extrapolation to all chronic hepatitis.",
+      "pathogenesis": "Persistent cccDNA and integrated HBV DNA can contribute to viral antigen expression despite suppression of circulating HBV DNA. Clinical functional cure is not sterilizing cure.",
+      "molecular_axes": [
+        "cccDNA-associated transcription",
+        "integrated HBV DNA antigen expression",
+        "qHBsAg",
+        "HBcrAg",
+        "clinical cirrhosis and treatment strata"
+      ],
+      "historical_environment": "2022 B-Clear publication preceded B-Well 1 actual start on 2022-12-07; 2026 phase 3 results preceded US FDA approval October 20. Licensing collaboration reported by GSK.",
+      "trials": [
+        {
+          "nct_id": "NCT04449029",
+          "asset": "bepirovirsen",
+          "target": "HBV transcripts (ASO)",
+          "funding_report": "GSK",
+          "source_ids": [
+            "hbv_bclear"
+          ]
+        },
+        {
+          "nct_id": "NCT05630807",
+          "asset": "bepirovirsen",
+          "sponsor": "GlaxoSmithKline",
+          "registry_start": "2022-12-07",
+          "registry_enrollment": 981,
+          "published_analysis_n": 978,
+          "source_ids": [
+            "hbv_bwell",
+            "hbv_bwell1_registry"
+          ]
+        },
+        {
+          "nct_id": "NCT05630820",
+          "asset": "bepirovirsen",
+          "funding_report": "GSK",
+          "published_analysis_n": 856,
+          "source_ids": [
+            "hbv_bwell"
+          ],
+          "status": "direct registry detail not obtained"
+        }
+      ],
+      "counterevidence": "Direct 2025 and 2026 source-of-antigen studies and marker meta-analysis; generic HBsAg origin, HBcrAg and combined marker research already addressed.",
+      "source_ids": [
+        "hbv_bclear",
+        "hbv_bwell",
+        "hbv_bwell1_registry",
+        "hbv_dna_source",
+        "hbv_serum_source",
+        "hbv_marker_meta",
+        "hbv_durable_marker",
+        "hbv_eligibility",
+        "hbv_approval_us",
+        "hbv_approval_jp",
+        "hbv_license",
+        "cross_hbv_hiv"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Antigen source and replication suppression distinguished."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Antigen source, qHBsAg strata and cirrhosis are not interchangeable validated response endotypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct source-specific antigen evidence and existing prognosis literature reviewed."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "B-Clear precedes B-Well 1; exact B-Well 2 initiation pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Phase 3 efficacy, registry denominator, regulatory approval and safety separate."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Published HBV/HIV cure comparison already exists; distinct reservoirs."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact ASO-specific external clinical prediction overlap not resolved."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Source-of-antigen and complementary biomarkers already studied; no generic novelty."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "HIV_B24_CONTEXT",
+      "code_candidate": "B24",
+      "scope": "Early-treated HIV-1 in RIO; B24 is provisional historical parent context only, not an assignment to trial participants. Asymptomatic infection, disease stage and local coding require separate validation.",
+      "pathogenesis": "ART suppresses systemic replication while persistent proviral material in long-lived cells remains; measured reservoir and clinical rebound are distinct outcomes.",
+      "molecular_axes": [
+        "intact vs defective proviral measurements",
+        "timing of ART initiation",
+        "immune recovery and chronic inflammation",
+        "clinical viral-control endpoint"
+      ],
+      "historical_environment": "2018 combination antibody clinical publication predates RIO first enrollment May 2021 (reported in 2026 secondary study). RIO is an academic program with foundation support; no private commercial decision inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT04319367",
+          "asset": "long-acting broadly neutralizing antibody program",
+          "sponsor": "Imperial College London",
+          "funding_report": "Gates Foundation",
+          "published_randomized": 68,
+          "source_ids": [
+            "hiv_rio_primary",
+            "hiv_rio_secondary",
+            "hiv_rio_sponsor",
+            "hiv_rio_nih"
+          ]
+        },
+        {
+          "nct_id": "NCT03721510",
+          "asset": "triple antibody clinical program",
+          "source_ids": [
+            "hiv_triple"
+          ]
+        }
+      ],
+      "counterevidence": "2025 pooled prognostic studies, 2026 RIO secondary analysis, and published HBV/HIV comparison already address generic reservoir, immune-marker and cross-disease questions.",
+      "source_ids": [
+        "hiv_bna_precedent",
+        "hiv_rio_primary",
+        "hiv_rio_secondary",
+        "hiv_rio_sponsor",
+        "hiv_rio_nih",
+        "hiv_pooled",
+        "hiv_triple",
+        "cross_hbv_hiv"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Persistent proviral material and systemic suppression separated."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Clinical stage and assay states are not mutually exclusive clinical subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Current pooled and RIO secondary prognosis results and negative reservoir-change correlation identified."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2018 public precedent before 2021 enrollment; academic sponsor."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Trial-defined rebound result, secondary study and other small clinical program kept separate."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Existing HBV/HIV cure review means generic comparison is not new."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "No sufficiently distinct and feasible clinical observational question established in this pass."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic reservoir/immune prediction proposals overlap direct studies."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "PTLD_external_phenotype_validation",
+      "code_candidates": [
+        "A15"
+      ],
+      "scope": "Independent prospective cohort of clinically treated pulmonary TB survivors; no pathogen manipulation or changes to treatment. Separate obstructive, restrictive and mixed impairment.",
+      "phenomenon": "Host transcript score associates with obstructive rather than restrictive PTLD, while small selected studies describe inflammatory lipid mediator differences.",
+      "existing_overlap": "Direct 2026 prospective transcript signature and lipid mediator cohort; five-year CT/spirometry and host-directed trial literature; existing Korean longitudinal protocol.",
+      "question": "Does a previously published host-response score, optionally combined with an independently justified and prespecified inflammation-resolution marker, add externally validated prediction of later obstructive PTLD beyond standard clinical and lung-function measures?",
+      "design": "Observational analysis of consented clinical records and already collected host samples, with an appropriate pre-outcome landmark, independent cohort, locked analysis plan and missingness assessment. No new infectious-agent experiments or treatment assignment.",
+      "primary_endpoint": "Incremental external calibration and discrimination for prespecified post-treatment obstructive impairment; evaluate other phenotypes separately.",
+      "falsifier": "No reproducible increment beyond baseline lung disease, prior smoking, disease extent and available clinical measures; poor calibration or direct prior-study overlap.",
+      "decision": "conditional_exact_external_validation_review",
+      "evidence_ids": [
+        "tb_ptld_signature",
+        "tb_ptld_lipid",
+        "tb_5yr",
+        "tb_life_korea"
+      ],
+      "next_evidence": "Check exact external-validation literature and protocol specimen availability; LIFE-TB is a potential collaboration pointer only, access not obtained.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CHB_source_marker_durability_review",
+      "code_candidates": [
+        "B18"
+      ],
+      "scope": "Previously completed or ongoing ethically approved clinical ASO studies; retrospective source-bound review of already observed clinical outcomes.",
+      "phenomenon": "Serum HBsAg cannot identify source of antigen, and functional cure durability varies.",
+      "existing_overlap": "Direct source-of-antigen research and existing combined-marker prognosis in PEG-IFN; recent B-Well phase 3 results.",
+      "question": "Has incremental external validation of clinically measured complementary markers for sustained functional cure specifically in ASO-treated patients already been performed?",
+      "design": "Evidence mapping first; if unique and independent archived cohort available, observational prediction analysis only, using existing clinical measurements and recorded outcomes. No treatment withdrawal or viral manipulation proposed.",
+      "primary_endpoint": "Direct overlap determination and, only if justified, external predictive value for previously recorded durable clinical outcome.",
+      "falsifier": "Existing direct ASO-specific study, no independent clinical dataset, or no incremental prediction over quantitative HBsAg.",
+      "decision": "hold_for_direct_overlap_and_cohort_access",
+      "evidence_ids": [
+        "hbv_bwell",
+        "hbv_dna_source",
+        "hbv_serum_source",
+        "hbv_marker_meta",
+        "hbv_durable_marker"
+      ],
+      "next_evidence": "Search B-Well secondary marker publications and independent archived clinical cohorts before formulating a new study.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Can host blood transcription predict PTLD?",
+      "reason": "Direct prospective 2026 obstructive PTLD signature study.",
+      "evidence_ids": [
+        "tb_ptld_signature"
+      ]
+    },
+    {
+      "question": "Are lipid mediator profiles different in PTLD?",
+      "reason": "Direct 2026 longitudinal LC-MS/MS analysis.",
+      "evidence_ids": [
+        "tb_ptld_lipid"
+      ]
+    },
+    {
+      "question": "Can plasma proteomics distinguish relapsed and durably cured TB?",
+      "reason": "Direct 2026 longitudinal proteomics study.",
+      "evidence_ids": [
+        "tb_relapse_proteome"
+      ]
+    },
+    {
+      "question": "Can serum HBsAg distinguish HBV antigen transcription sources?",
+      "reason": "Direct 2026 study finds the serum marker does not distinguish sources.",
+      "evidence_ids": [
+        "hbv_serum_source",
+        "hbv_dna_source"
+      ]
+    },
+    {
+      "question": "Can novel viral markers predict HBV functional cure?",
+      "reason": "Existing systematic review and combined marker study; generic proposal not new.",
+      "evidence_ids": [
+        "hbv_marker_meta",
+        "hbv_durable_marker"
+      ]
+    },
+    {
+      "question": "Can HIV reservoir and immune markers explain clinical rebound?",
+      "reason": "Direct pooled and RIO secondary evidence; no new generic question.",
+      "evidence_ids": [
+        "hiv_pooled",
+        "hiv_rio_secondary"
+      ]
+    },
+    {
+      "question": "What can HIV cure research learn from HBV cure?",
+      "reason": "Explicitly published cross-disease review already exists.",
+      "evidence_ids": [
+        "cross_hbv_hiv"
+      ]
+    }
+  ],
+  "summary": {
+    "source_records": 30,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 8,
+    "official_registry_records": 2,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 7,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
