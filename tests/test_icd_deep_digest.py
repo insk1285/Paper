@@ -1,0 +1,31 @@
+import unittest
+from icd_deep_digest import eligible_pair
+class DeepDigestTest(unittest.TestCase):
+    def test_shared_pmids_are_excluded(self):
+        self.assertIsNone(eligible_pair({"1","2"},{"1","3"}))
+        self.assertEqual(eligible_pair({"1","2","3"},{"1","4","5"}),({"2","3"},{"4","5"}))
+    def test_no_single_paper_pair(self):
+        self.assertIsNone(eligible_pair({"1"},{"2","3"}))
+
+    def test_build_excludes_adjacent_and_shared_samples(self):
+        import json,tempfile
+        from pathlib import Path
+        from icd_deep_digest import build
+        with tempfile.TemporaryDirectory() as tmp:
+            d=Path(tmp)
+            def w(n,obj):(d/n).write_text(json.dumps(obj),encoding="utf-8")
+            def paper(p,cs):
+                return {"pmid":str(p),"title":"study","status":"abstract_cues_digested","codes":cs,"scope_status_by_code":{c:"literal_title_anchor_review" for c in cs},"mechanism_cues":["inflammation"],"method_cues":["single_cell"]}
+            rs=[paper(1,["A00"]),paper(2,["A00"]),paper(3,["B00"]),paper(4,["B00"]),paper(5,["A00","B00"]),paper(6,["B00"])]
+            (d/"paper_digests.jsonl").write_text("\n".join(json.dumps(x) for x in rs)+"\n",encoding="utf-8")
+            w("summary.json",{"source_run":1,"unique_pmids":6,"categories_total":2,"candidate_digests":1})
+            w("category_digests.json",[{"code":c,"label":c,"chapter":"I","track":"disease_mechanism_clinical"} for c in ["A00","B00"]])
+            w("candidate_digests.json",[{"code":"A00","label":"A","research_type":"single_cell","same_chapter_status":"supported","leave_one_out_supported":True,"donor_method_review_references":[{"donor_code":"B00","reference":{"pmid":str(p)}} for p in [3,4,5,6]],"target_exact_anchored_abstract_references":[],"target_exact_unresolved_references":[],"target_dataset_references":[],"remaining_gates":[]}])
+            w("reviews.json",{"studies":[{"pmid":"6","adjacent_not_equivalent_codes":["B00"]}]})
+            s,profiles,pairs,leads,briefs,queue,reviewed,adjacent=build(d,d/"reviews.json")
+            self.assertEqual(s["cross_disease_cue_pair_rows"],1)
+            self.assertEqual(s["candidate_transfer_review_leads"],1)
+            self.assertEqual(leads[0]["target_context_pmids"],["1","2"])
+            self.assertEqual(leads[0]["donor_exact_query_pmids"],["3","4"])
+            self.assertEqual(s["adjacent_phenotype_exclusions"],1)
+            self.assertEqual(s["validated_shared_mechanisms"],0)
