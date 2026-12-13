@@ -1,0 +1,1913 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "purpose": "Eight scoped reviews of 26 actual abstracts from completed priority collection 49121385993; no fresh registry readback, no parent completion, no new forced questions.",
+  "sources": [
+    {
+      "id": "ha_inhib",
+      "pmid": "27223147",
+      "role": "primary_randomized",
+      "finding": "Previously untreated severe HA, 264 randomized/251 analyzed; all-inhibitor cumulative incidence 26.8% plasma-derived vs44.5% recombinant; HR1.87 (1.17-2.96).",
+      "limitation": "Specific products and exposure-naive children; high-titer HR1.69 CI .96-2.98; do not generalize to every current product.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27223147/",
+      "title": "A Randomized Trial of Factor VIII and Neutralizing Antibodies in Hemophilia A.",
+      "publication_date": "2016 May 26",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "fea093da360b40120c0b2f2d519ecc1b3166ea9f9843bb7da90db0c3adc15d62",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT01064284"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "de346bd6bf21bea190cb17e1be1d3589aed3f9e7dce140cc849989cb08e8ef59"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "dd5cab7e9ae568f7aea2d91e501ca66c2be67db15f8c87d5ecb8b6f2b26132c3"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "10717c4b31e1bfafec2f1e351cb45a99e98a07e8f282168648249cd40989e81d"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "da23ff5c702474daf6cae4ecaa2dc183c859ea516841d902780b65ab8a5bc368"
+        }
+      ]
+    },
+    {
+      "id": "ha_propel",
+      "pmid": "33150384",
+      "role": "primary_randomized",
+      "finding": "115 full-analysis patients; higher vs reference FVIII trough targets: zero total bleeds 62% vs42%, p=.055; 95 per-protocol patients 67% vs40%, p=.015.",
+      "limitation": "Primary full-analysis comparison not significant at .05; per-protocol subset not independent confirmation.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33150384/",
+      "title": "Rurioctocog alfa pegol PK-guided prophylaxis in hemophilia A: results from the phase 3 PROPEL study.",
+      "publication_date": "2021 Apr 1",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "cead1b109a6a8ccf8869d74e8392513468cfff249304fe711afd6183e4eec38d",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02585960"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "ec48dc04e09899a8833ee19f59d06ebb80206da859883eaec7983ed472f39685"
+        }
+      ]
+    },
+    {
+      "id": "ha_hsc",
+      "pmid": "39655790",
+      "role": "early_single_arm",
+      "finding": "Five adults without inhibitors received HSC-based FVIII gene therapy; zero annualized bleeds over cumulative 81 person-months, median followup14 months. FVIII activity associated with blood vector copy number.",
+      "limitation": "Five patients, uncontrolled and conditioning toxicity; no long-term comparative efficacy, no clinical or engineering recommendation.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39655790/",
+      "title": "Lentiviral Gene Therapy with CD34+ Hematopoietic Cells for Hemophilia A.",
+      "publication_date": "2025 Jan 30",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "2a01c6328e4b70a0d4cd47ff4bb431cfeab868561fbeff4d387d7a7d2dffd868",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT05265767"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "818509c9b03ff5b416a71aa3e7dfe549712753fa385b543d1898928455fb9ded"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "cffa2c71daab42b73cc7a6529296c8969bbe1a92ec3d3f7320683182d76d0bee"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "d5a1cf9ac3b50aba1f74db2f3659451ba057c77588838f48e0cd96b01d6b0514"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "f10c7333d6049cd03d2073986e31fb91ee063848e595f32c500f5e87adf7879b"
+        }
+      ]
+    },
+    {
+      "id": "hb_benegene",
+      "pmid": "39321362",
+      "role": "primary_single_arm_leadin",
+      "finding": "45 treated, 44 completed >=15 months; ABR 4.42 to1.28, difference -3.15 (CI -5.46 to-.83), p=.008. 188/316 screened had exclusionary anti-AAV antibodies.",
+      "limitation": "Within-person lead-in, selected adults, assay-specific FIX and liver/safety monitoring; no direct comparison to HOPE-B.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39321362/",
+      "title": "Gene Therapy with Fidanacogene Elaparvovec in Adults with Hemophilia B.",
+      "publication_date": "2024 Sep 26",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "7f939b055d67d563f9a942af2b55b10db126c5735dbda75d45d276a53bc7891f",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03861273"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "50b2ada63e5e837436622e13ed409065678096eb6bb7b27651dace83df8476ed"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "3203c9d14fdbebb7cedf018a82d741b330e84c408b1f8bfefc2b2ef9830fe7bc"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "331de60a91b946299a25dda8f3d1c8925bdcd565305ad7832a46f99ff3dca36f"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "1f0f7e938c03179fb3d1fecca1cb2ad26993a0b8594849b5d3bf5b95c708aad7"
+        }
+      ]
+    },
+    {
+      "id": "hb_hopeb5",
+      "pmid": "41358585",
+      "role": "final_single_arm_followup",
+      "finding": "54 participants; adjusted ABR 4.16 lead-in vs1.52 months7-60, reduction63% (CI24-82); mean FIX36.1 IU/dL at five years.",
+      "limitation": "Same HOPE-B cohort, nonrandomized lead-in; baseline AAV5 neutralizing antibody subgroup does not establish universal eligibility.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41358585/",
+      "title": "Final Analysis of a Study of Etranacogene Dezaparvovec for Hemophilia B.",
+      "publication_date": "2026 Jan 29",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "7a0e18e8a4fba6dee26e883d2100a3294aef89c166675f379c6be30f718812bd",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03569891"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "32eb47b4191f7a4b774aacea4a9fcbec019ba3367e56c7b17dc99987cc9a2275"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "c8ca65eb90c2059b85997d3a29fbd2b802ce7ac3efadbe48df48e85265110f24"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "18d3ef709dd838f1be4c2cbe0c628293b9026d03130b1fa32380f5a5e88c1508"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "c635efeaa0f1d37513ac1c7737c7edba2df4def6347ed16f3b9c01474d28c3a5"
+        }
+      ]
+    },
+    {
+      "id": "hb_fida6",
+      "pmid": "41734390",
+      "role": "extension",
+      "finding": "Early fidanacogene study:15 initially dosed,14 extension entrants,11 completed year6. Mean FIX26.1% at year6; low treated ABR.",
+      "limitation": "Selected small extension of earlier cohort, not BENEGENE-2 independent randomized comparison.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41734390/",
+      "title": "Safety, efficacy, and patient-reported outcomes 6 years after fidanacogene elaparvovec in adults with hemophilia B.",
+      "publication_date": "2026 May 26",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "b93cef0620eed9c0833ba0e9028f5d4b420cc7c7668d8fa6c692bf7a665dfb67",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03307980"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "a5490cb9035102247a0a5a29b050fc366bccb833d5543959d5e000af8be0cfc3"
+        }
+      ]
+    },
+    {
+      "id": "nf_sprint",
+      "pmid": "37115514",
+      "role": "long_term_single_arm",
+      "finding": "74 children, confirmed volumetric partial response in52/74 (70%); pain changes examined in subsets.",
+      "limitation": "Same SPRINT phase1/2 cohorts, continued treatment and selection; volume not universal functional recovery.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37115514/",
+      "title": "Long-term safety and efficacy of selumetinib in children with neurofibromatosis type 1 on a phase 1/2 trial for inoperable plexiform neurofibromas.",
+      "publication_date": "2023 Oct 3",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "61dae305980ca9e83a6c505434e90725a6741ee5aafe83fe7b07b0b629d00106",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT01362803"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "8aef93f7f303c753394c644876ed0c552feffbd7ab4b92f0282a5463a50041bf"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "56847cbdec9204782207a123b685bc1bf56183bc82389eafcc09ebd1da5d11ce"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "5d4f782a6384da470f5c78c1cd33437c81838f3154241ae3ab960eb3cdd70acb"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "0da356d306ff2e6d6743fe108fa72c77a1c4be0c193bfd33b6ca2f5cfb3718f7"
+        }
+      ]
+    },
+    {
+      "id": "nf_komet",
+      "pmid": "40473450",
+      "role": "primary_randomized",
+      "finding": "145 randomized adults symptomatic inoperable PN; response20% vs5%, p=.011. Pain contrast p=.070 and PlexiQoL nonsignificant.",
+      "limitation": "Specific PN and adult trial, crossover, no proof that radiologic response entails quality-of-life benefit.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40473450/",
+      "title": "Efficacy and safety of selumetinib in adults with neurofibromatosis type 1 and symptomatic, inoperable plexiform neurofibromas (KOMET): a multicentre, international, randomised, placebo-controlled, parallel, double-blind, phase 3 study.",
+      "publication_date": "2025 Jun 21",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "aaf822d5c86ca6fb461c59e6a78f7241e26be57403dc65345a3e0b503a2cd9ff",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04924608"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "e6362525183af082a4422406e5eb0cae25a724e288cc55f2cf44edbe77e564aa"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "864342307e9a98370b71123e884d80f6d5ec3269496a6718ce840ad5ace1c192"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": null,
+          "text_sha256": "2cd5b31d581e294b6f8665b48a3df35754139390ac562d87250d7b04966d3993"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "d2fa1826c1d84b03d892ae20035de78080907dbfb354e3bd44a660b88d25a511"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": null,
+          "text_sha256": "7c8c7f89ec3721af28d4f96385039d90bb378e59ab32e11068cf4c7123809540"
+        }
+      ]
+    },
+    {
+      "id": "nf_excel",
+      "pmid": "39340758",
+      "role": "primary_randomized",
+      "finding": "31 adolescents entered NF1-EXCEL; performance IQ difference -.23 (CI -6.90 to6.44), no demonstrated cognitive benefit.",
+      "limitation": "Different phenotype and drug from PN trials; small complete-case study, not all cognition.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39340758/",
+      "title": "Lamotrigine for cognitive deficits associated with neurofibromatosis type 1: A phase II randomized placebo-controlled trial.",
+      "publication_date": "2025 Apr",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "39e5cf3eebda8fb3b67f404287e886bcfde799332b4bf3ed22a24a2179b922b6",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02256124"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "AIM",
+          "category": null,
+          "text_sha256": "65edb3bba6c2b376a6cd82c34ce87f535f8afd45ab5a450fddfcce953493ea7c"
+        },
+        {
+          "index": 1,
+          "label": "METHOD",
+          "category": null,
+          "text_sha256": "088db35123fccae5015e6bf7302e874374f631c59ac23453fbf82692f8d3f66c"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "9b7c9633234b28aa068abd1054eef64dce9d3d8dc9633a14c4cdce6eeb8cef1f"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "70a8f1e98789b52642cb11baed5cb60ed9efeef2754f836b40233fb8ba9d5253"
+        }
+      ]
+    },
+    {
+      "id": "wm_innovate",
+      "pmid": "29856685",
+      "role": "primary_randomized",
+      "finding": "150 symptomatic WM randomized; 30-month PFS82% vs28%, HR .20; genotype strata assessed.",
+      "limitation": "Authors report benefit across genotypes; no formal interaction evidence extracted, distinct regimen and safety.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29856685/",
+      "title": "Phase 3 Trial of Ibrutinib plus Rituximab in Waldenström's Macroglobulinemia.",
+      "publication_date": "2018 Jun 21",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "a6819c2c947a6583ded191f9808feb945a0614186a6e3806bc61fdb1e9a75ae5",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02165397"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "dd2886948085b337567fe73d1b1e9ddd38ff8f7d42effb89e703ad569e995fe9"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "70a75431b756248d5611e946f6845d03562059493fdd6a48f74e7a30707fa04f"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "9571e2f2986db7a5e4be4882536766fecb29e2be939dcb4561ab22226e255c53"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "fdea81f1e0d077a61b1c877b311ca9a7db16e8f478a3ce9ced231b1f932eed96"
+        }
+      ]
+    },
+    {
+      "id": "wm_cxcr4",
+      "pmid": "34289017",
+      "role": "early_single_arm",
+      "finding": "13 CXCR4-mutated patients enrolled,12 response-evaluable in combination CXCR4 antagonist/BTK inhibitor phase1; rapid responses reported.",
+      "limitation": "Uncontrolled small cohort; no proof of added benefit or predictive genotype interaction.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34289017/",
+      "title": "Phase 1 study of ibrutinib and the CXCR4 antagonist ulocuplumab in CXCR4-mutated Waldenström macroglobulinemia.",
+      "publication_date": "2021 Oct 28",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "ff4b0dea37c71a8d0f9588f3edfc92c272be74b991a889bbf3d25d2377025f5c",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03225716"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "bf78f131d9aeaae0035717c2410dbe9293897d149bc69969d5b59f274d6f3add"
+        }
+      ]
+    },
+    {
+      "id": "wm_clones",
+      "pmid": "41671559",
+      "role": "longitudinal_mechanism",
+      "finding": "74 serial marrow aspirates from17 patients; clonal evolution/devolution and T-cell dysfunction associated with variable BTK response, WIP score and functional LYN experiments reported.",
+      "limitation": "Specimens not independent patients; abstract reports score validation but exact independent cohorts and methods not inspected; not a validated treatment-effect interaction.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41671559/",
+      "title": "Evolution of tumor subclones and T-cell dynamics underlie variable ibrutinib responses in Waldenström macroglobulinemia.",
+      "publication_date": "2026 May 14",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "393345e92e6c6b321eff047ae133e42b65d4461b01002a77929ae9dd7720a8a6",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02604511"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "e39c652d6d98d7b58820d0a99c66bffdf4eed2e20afdd4cf694ad1fa03065c00"
+        }
+      ]
+    },
+    {
+      "id": "egpa_cytokine",
+      "pmid": "16126951",
+      "role": "historical_review_with_experiments",
+      "finding": "2005 review reports stimulated PBMC IL5 elevation and Th1/Th2 context in EGPA.",
+      "limitation": "Historical model and ex vivo findings, not proof of every patient mechanism or ANCA causal effect.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16126951/",
+      "title": "Proinflammatory cytokines and autoimmunity in Churg-Strauss syndrome.",
+      "publication_date": "2005 Jun",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "f02f9ee5ae389de7495cba3c8875284c347a712a20229b300ba330a3f32173a5",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "536e5722b050aa66d4d63172f590ea1bad3cadebbbbf350a561b33870ebd0d4a"
+        }
+      ]
+    },
+    {
+      "id": "egpa_mirra",
+      "pmid": "28514601",
+      "role": "primary_randomized",
+      "finding": "136 relapsing/refractory patients; remission both week36/48 32% vs3%; 47% active and81% placebo never attained protocol remission.",
+      "limitation": "Selected population plus standard care; blood eosinophil lowering does not ensure remission.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28514601/",
+      "title": "Mepolizumab or Placebo for Eosinophilic Granulomatosis with Polyangiitis.",
+      "publication_date": "2017 May 18",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "5ee9853da682aec479a2f009d0eb016d47d8dea0af66bce204461a3cf274f261",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02020889"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "bf11d819d3c4cb2b737c0a793d03cc219cc921e5d82f64a168a054dae29f5d0d"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "322129107a147f4653544fc1f66d1e867c6f46442cbe5a4a43067f35a9477d9c"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "92a6f51feb54662b619065b5739bbb88f879509e0b172b66e9bf76b519d8bb19"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "5e8a469b1a5c05ff24f61056e220eed36bd17eb08d04409446f6285d3ddeb6ad"
+        }
+      ]
+    },
+    {
+      "id": "egpa_mandara",
+      "pmid": "38393328",
+      "role": "primary_randomized",
+      "finding": "140 randomized; benralizumab vs mepolizumab remission59% vs56%, difference3pp (CI -13 to18), noninferior not superior (p=.73).",
+      "limitation": "Noninferiority margin25pp; secondary steroid withdrawal and eosinophils not proof of superior benefit.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38393328/",
+      "title": "Benralizumab versus Mepolizumab for Eosinophilic Granulomatosis with Polyangiitis.",
+      "publication_date": "2024 Mar 7",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "e622ab5259fa76cec434060daec5e7cafb71ae807735da5b7e6b218e46667e5e",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04157348"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "2bc37e0ef895488b0c08d3ab0cf636608c2c5515e583d1232c6da465ac3da6c1"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "40823e87247f202cc3979738a75122daa9baf469ba7ef092325d9a6a56409ff3"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "88f56f3e41297c38a261ff3ef78c990583a2dc42ab611d8226710a66851dae39"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "7b90afdca248e378e308ddcc7f0e4bb25f0de70a38c0327c7fd4dc3ab4ffcd5b"
+        }
+      ]
+    },
+    {
+      "id": "mps_iv",
+      "pmid": "16912578",
+      "role": "primary_randomized",
+      "finding": "96 MPS II patients 5-31 years; one-year composite walk/FVC improved vs placebo; anti-idursulfase antibodies46.9%.",
+      "limitation": "Somatic composite, not cognition. Separate components and immunogenicity.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16912578/",
+      "title": "A phase II/III clinical study of enzyme replacement therapy with idursulfase in mucopolysaccharidosis II (Hunter syndrome).",
+      "publication_date": "2006 Aug",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "4eba922c64f411ad49264d1ae48f5610842ddb487a502e9378eb704bc8133558",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": "OBJECTIVE",
+          "text_sha256": "5242f2128e9c652a443cc2135e5340b4cc20320eb27fb08db21974214b56678c"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "947d9f800d1972d5740d6a387854388ce12edcfc3880495cd22b4335c79dc343"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "d37c2d10f298df2975464ca18156e607d1206caa3548b7918d98200912898256"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "519403be37e5e8fd056660ed227c36f6d58f0e4fad3cdba79752b698a6566060"
+        }
+      ]
+    },
+    {
+      "id": "mps_it",
+      "pmid": "36027721",
+      "role": "primary_randomized",
+      "finding": "49 neuronopathic children, primary week52 DAS-II difference3.0 (CI -7.3 to13.3), p=.5669 despite 72% CSF glycosaminoglycan reduction.",
+      "limitation": "Open-label add-on; younger missense subgroup post hoc; not confirmatory cognitive benefit.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36027721/",
+      "title": "Intrathecal idursulfase-IT in patients with neuronopathic mucopolysaccharidosis II: Results from a phase 2/3 randomized study.",
+      "publication_date": "2022 Sep-Oct",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "44447735e8cdf16b0f285b6c2f23127c1da878188522d461fa831dfad4da9fb1",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02055118"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": null,
+          "category": null,
+          "text_sha256": "f6ac7d5ab899a50855abfedfa17f8bec55ac5557317f411c6b832cdf436c9373"
+        }
+      ]
+    },
+    {
+      "id": "mps_pras",
+      "pmid": "37915038",
+      "role": "nested_posthoc",
+      "finding": "PRAS recalculation in same IT trial and extension distinguishes cognitive growth/plateau/decline; exploratory under6 year1 distribution p=.048.",
+      "limitation": "Same cohort, post hoc alternative scale, groups more similar year2, no independent validation.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37915038/",
+      "title": "A post hoc analysis of Projected Retained Ability Scores (PRAS) for the longitudinal assessment of cognitive functioning in patients with neuronopathic mucopolysaccharidosis II receiving intrathecal idursulfase-IT.",
+      "publication_date": "2023 Nov 2",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "36747797f97c93508c0ab813478b35a815b485dbed118e9b753a70e2ea158607",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02055118",
+        "NCT02412787"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": null,
+          "text_sha256": "793b960e5fac3fbe4c31460f4928dc663a564f8e2e059d23d63558fad3eb1021"
+        },
+        {
+          "index": 1,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "d574fce273a99718e149c8c9a46f907616c863fdca3ddaca824220cad4c2e05e"
+        },
+        {
+          "index": 2,
+          "label": "CONCLUSIONS",
+          "category": null,
+          "text_sha256": "b58239aea91d3524b4004baaff4f65bbfc111424bdc80f88c81f0317d4fa19aa"
+        },
+        {
+          "index": 3,
+          "label": "TRIAL REGISTRATION",
+          "category": null,
+          "text_sha256": "0a9e2eef815d0149fce043848619b9fff6ca47c37a55101d6dbfe2129965f377"
+        }
+      ]
+    },
+    {
+      "id": "ph_b",
+      "pmid": "34906487",
+      "role": "primary_single_arm",
+      "finding": "18 children <6 years with relatively preserved function; 6-month urinary oxalate/creatinine reduction72%, plasma oxalate31.7%.",
+      "limitation": "No randomized comparator; surrogate metabolic endpoint, not prevention of renal failure.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34906487/",
+      "title": "Phase 3 trial of lumasiran for primary hyperoxaluria type 1: A new RNAi therapeutic in infants and young children.",
+      "publication_date": "2022 Mar",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "786dc38543419b2b4609afab69189857a01de49cf428d5d7ae45e3263510f6f2",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03905694"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "PURPOSE",
+          "category": null,
+          "text_sha256": "5aa6a38743a8290d5e649d8cb9f816c2127fc70e9ab5ef8f1aeb73bf3a2cef40"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "02a41d24db7cd1caf78078cb47d655e4c5249849877a90f342bef634c0ea83f3"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "15abb50d9a7af8a62d884014ace0c48f833aa9ca89a7062b88f1c3415649f748"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": null,
+          "text_sha256": "e1b9b7525177325fb2a84e34f1d9b67a9a0400c9a2841be9de2ca2e97c006b85"
+        }
+      ]
+    },
+    {
+      "id": "ph_c",
+      "pmid": "35843439",
+      "role": "primary_single_arm",
+      "finding": "21 advanced kidney disease patients; six nondialysis plasma oxalate reduction33.3% (CI -15.2 to81.8),15 dialysis reduction42.4% (34.2-50.7).",
+      "limitation": "Small distinct renal-stage cohorts, no placebo; oxalate changes not clinical-event proof.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35843439/",
+      "title": "Lumasiran for Advanced Primary Hyperoxaluria Type 1: Phase 3 ILLUMINATE-C Trial.",
+      "publication_date": "2023 Feb",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "1f57f0c5135b723b38c9632519065a78c27f092bbb1562e25a3ff1b44ca5debd",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04152200"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "RATIONALE & OBJECTIVE",
+          "category": "OBJECTIVE",
+          "text_sha256": "b09f6f9986d941c2c17896f2bc2866388707d4f7a92916ae0ec2a225cbae67c2"
+        },
+        {
+          "index": 1,
+          "label": "STUDY DESIGN",
+          "category": "METHODS",
+          "text_sha256": "834e72dee90d32745607bfee58434174c3a69ac1aae0e26785daa9e4642ce786"
+        },
+        {
+          "index": 2,
+          "label": "SETTING & PARTICIPANTS",
+          "category": "METHODS",
+          "text_sha256": "6afac400cd8a5f81635b71e1173b8d31ad9bbb9de7c6e01f534d7d1bc2f0415b"
+        },
+        {
+          "index": 3,
+          "label": "INTERVENTION",
+          "category": "METHODS",
+          "text_sha256": "4c7a426ed3be05e83c05bb720cbc4e8779c81b489f892fa43bc66fd63fba41b0"
+        },
+        {
+          "index": 4,
+          "label": "OUTCOME",
+          "category": "RESULTS",
+          "text_sha256": "0eaa4de46703ba87b5851204dd13918998909667e7548e6632241173551a770c"
+        },
+        {
+          "index": 5,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "e8115cf20d50bb9166816ccb881a4ecb202fc4a8689752782dcc0c7c882bdcb5"
+        },
+        {
+          "index": 6,
+          "label": "LIMITATIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "3a063d672d640e750408234f8a5db42781f34f98eff998188501ef412a12733a"
+        },
+        {
+          "index": 7,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "80d054a8cce6aedd54f70dccf8ff73f44bd69b2319422c312e1e869daa7ca2e9"
+        },
+        {
+          "index": 8,
+          "label": "FUNDING",
+          "category": "BACKGROUND",
+          "text_sha256": "315f10e12b061e41c04e7b0fd29f542b39adfc0b8ef3d60a5e679990de7bdb52"
+        },
+        {
+          "index": 9,
+          "label": "TRIAL REGISTRATION",
+          "category": "BACKGROUND",
+          "text_sha256": "f28a345c454193cbc6553ba38baab69098c7e0781c92674566ff550b6419d228"
+        },
+        {
+          "index": 10,
+          "label": "PLAIN-LANGUAGE SUMMARY",
+          "category": "UNASSIGNED",
+          "text_sha256": "6df296b1c3b1348bcb9f04580c5bdb223da2d9fe2f98da9fd0f1fb2cf997bc33"
+        }
+      ]
+    },
+    {
+      "id": "ph_b30",
+      "pmid": "39355649",
+      "role": "extension",
+      "finding": "Same18 ILLUMINATE-B children, 30-month UOx/Cr -76%, plasma oxalate -42%, stable eGFR and reported nephrocalcinosis changes.",
+      "limitation": "Same uncontrolled cohort, no independent trial or clinical-event proof.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39355649/",
+      "title": "Efficacy and safety of lumasiran for infants and young children with primary hyperoxaluria type 1: 30-month analysis of the phase 3 ILLUMINATE-B trial.",
+      "publication_date": "2024",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "f3270b44483c41812520f11e22517af3052f2900d3455e4ea0352b313b32f44b",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT03905694"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "UNASSIGNED",
+          "text_sha256": "483164d9e859b96f7285cf828b90ffe325626b9a891c3da4bfd607fa8d7eceda"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "UNASSIGNED",
+          "text_sha256": "0a14b5d4a2bc0e4803242635665798904d02496bdf30fdf00fb04da681fa5d42"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "UNASSIGNED",
+          "text_sha256": "8443ea174158e788b184db693dd70fe43d0656195155415613cf5c4ce349e3f5"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSION",
+          "category": "UNASSIGNED",
+          "text_sha256": "27358842f3699cbd3206898bda480b39436055fd6c8a10ad37691ea1e770ff85"
+        },
+        {
+          "index": 4,
+          "label": "CLINICAL TRIAL REGISTRATION",
+          "category": "UNASSIGNED",
+          "text_sha256": "e48c893f354bc5b13ac121eac37b8a32ce9f0ad78de8ae8ffad93816455be7be"
+        }
+      ]
+    },
+    {
+      "id": "mg_nipo",
+      "pmid": "39862879",
+      "role": "primary_randomized",
+      "finding": "196 dosed,153 antibody-positive primary population; MG-ADL difference -1.45 (CI -2.38 to-.52), p=.0024, weeks22-24.",
+      "limitation": "FcRn trial, antibody eligibility and different follow-up from other trials; no indirect ranking.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39862879/",
+      "title": "Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3): a phase 3, randomised, double-blind, placebo-controlled study.",
+      "publication_date": "2025 Feb",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "49aea549aeeefc141c491f2ee16b458f53eb4b2c36e4ce9f8e895e80e5f12752",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04951622"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "3287532663b4522da5ae0acd09f283b48233b4c48abb54063a75e47e0541811f"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "3cf93730fdc10db77c7450b1dcddb64733129266a62db200e82a0beb3eb45b77"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": "RESULTS",
+          "text_sha256": "fa566567f7947e56bb051b37f2fae759d4fa66bf2d0950dcdd4f1588161150e7"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": "CONCLUSIONS",
+          "text_sha256": "52fb1970a92ce579d49c44fb6f5af879015cf9d8f7d2406991f4995670c97f3d"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": "BACKGROUND",
+          "text_sha256": "763aa1916873925d7a2ba59307087cd08aeb9febc53bd5fc22014ad41ae23e82"
+        }
+      ]
+    },
+    {
+      "id": "mg_mint",
+      "pmid": "40202593",
+      "role": "primary_randomized",
+      "finding": "238 randomized AChR/MuSK-positive gMG; week26 MG-ADL adjusted difference -1.9 (CI -2.9 to-1.0), p<.001.",
+      "limitation": "CD19 depletion; different steroid taper, eligibility and regimen; no direct FcRn comparison.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40202593/",
+      "title": "A Phase 3 Trial of Inebilizumab in Generalized Myasthenia Gravis.",
+      "publication_date": "2025 Jun 19",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "0ab5a976910a2d7c3459a9d00333880a11b06d83333dce9653dd841afdb1b5d7",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT04524273"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "5a587ea2badd43696e444081957ab5fc8ea62e33166beec0fde7d1cba7f06f27"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "966a786191a806fc9a930d3be71018496166d97ead23683f10cf5293d836ae89"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": "RESULTS",
+          "text_sha256": "b2fe59a8efe1fc24d5ea210555f38fc3670eda3aa479d49b35e9bf4d18353ce1"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "7a8bab4fde5041806879a12f064174f8082fe2908553b97c705abdfb27bd8c5c"
+        }
+      ]
+    },
+    {
+      "id": "mg_prot",
+      "pmid": "40913424",
+      "role": "exploratory_with_validation",
+      "finding": "49 baseline BeatMG samples (21 early/28 late onset); 768 inflammatory proteins, selected external cohorts; IL18R1/CXCL17/CCL11 reported validated for late-onset context.",
+      "limitation": "Age and sex differences, exploratory disease phenotype biomarker; no randomized drug response classifier.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40913424/",
+      "title": "A Distinct Immunological Signature in Late-Onset Myasthenia Gravis: Insights from an Exploratory Proteomics Study.",
+      "publication_date": "2026 Jan",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "9fc04bc9d667c9c7860ce27cbc372cbf9737220775241e646164048750f96c85",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT02110706"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "OBJECTIVE",
+          "category": null,
+          "text_sha256": "fd442a6b08b059b336d924ac66b8c1d5557cacf2b59f2a830e4ec0cb9199c9f7"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": null,
+          "text_sha256": "9bac7c0d7c73d317c4ad1821fe056a7d5d2cfad7a781b80270d8dba41daf0e91"
+        },
+        {
+          "index": 2,
+          "label": "RESULTS",
+          "category": null,
+          "text_sha256": "efa5099ccb421ea7b2d176511f69a5313ffac0c9e8e9e53b01ec29daafbe9327"
+        },
+        {
+          "index": 3,
+          "label": "INTERPRETATION",
+          "category": null,
+          "text_sha256": "bd08f0b90a75fc5ce8c90a6fa14ac301de5344981507596ae4689c08e0866540"
+        }
+      ]
+    },
+    {
+      "id": "mg_cart",
+      "pmid": "41747738",
+      "role": "early_single_arm_mechanism",
+      "finding": "Six refractory gMG patients in phase1; five reached MG-ADL0 by day90; serial single-cell/flow immune repopulation and clonal changes described.",
+      "limitation": "Small uncontrolled safety-focused study, short follow-up; cannot establish durable efficacy or general safety.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41747738/",
+      "title": "Single-cell profiling of immune reset in patients with refractory generalized myasthenia gravis receiving autologous CD19/BCMA CAR-T cell therapy.",
+      "publication_date": "2026 Apr 10",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "14250b1aa11e6dcf7b18b320436d33fc79b7141a6dfb8350518553b9546d0507",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT06371040"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "BACKGROUND",
+          "category": "BACKGROUND",
+          "text_sha256": "9ef9d3caf7027adfd8524e8e740dcd4c138e1a3e06a36fe0bb9fd1b3c269d011"
+        },
+        {
+          "index": 1,
+          "label": "METHODS",
+          "category": "METHODS",
+          "text_sha256": "0374d69aee0ec0a6ad746fea3ccb3fe5ab876720dc7d9b961ce6e7a241bc18f0"
+        },
+        {
+          "index": 2,
+          "label": "FINDINGS",
+          "category": "RESULTS",
+          "text_sha256": "13783a630cc00fe8c357a5e981d80edf2bd277339863f30bdacdd9fccf61009d"
+        },
+        {
+          "index": 3,
+          "label": "CONCLUSIONS",
+          "category": "CONCLUSIONS",
+          "text_sha256": "725ead1ce0475bb755a1eba02c1c46df42fd21cb13c6abfb74c442ae2052b5ee"
+        },
+        {
+          "index": 4,
+          "label": "FUNDING",
+          "category": "BACKGROUND",
+          "text_sha256": "0b024427a82dfaa8f2dee2d71c886617cfbd80a008e2b728cff2ee3364eef1f2"
+        }
+      ]
+    },
+    {
+      "id": "mg_factorD",
+      "pmid": "42043793",
+      "role": "primary_randomized",
+      "finding": "70 AChR-positive randomized; responder proportions57% in both active groups vs64% placebo, no significant secondary endpoints; terminated for efficacy threshold.",
+      "limitation": "Specific alternative-complement inhibitor and endpoint; fatal hepatic failure and infection-related discontinuation reported, not all complement approaches.",
+      "archive": "priority_complete",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42043793/",
+      "title": "Efficacy and Safety of Vemircopan in Generalized Myasthenia Gravis: A Randomized Clinical Trial.",
+      "publication_date": "2026 Jun 1",
+      "abstract_source_run": 49121385993,
+      "metadata_source_run": 49113569550,
+      "source_xml_sha256": "33067bb1fb1ae134189bbaa9a930f14ad5bbc95998cf138018274c0c585b0a4a",
+      "review_level": "retrieved_abstract",
+      "registered_nct_ids": [
+        "NCT05218096"
+      ],
+      "section_locators": [
+        {
+          "index": 0,
+          "label": "IMPORTANCE",
+          "category": "UNASSIGNED",
+          "text_sha256": "a9a9daffc1b7d1e27c8676b540e6f6c07b213a83ed0610d7ce8f9a1cc9fa2406"
+        },
+        {
+          "index": 1,
+          "label": "OBJECTIVE",
+          "category": "UNASSIGNED",
+          "text_sha256": "4787d29f735e420f72553779b617b166b2bf28e68b52e43d203e18adc266a72b"
+        },
+        {
+          "index": 2,
+          "label": "DESIGN, SETTING, AND PARTICIPANTS",
+          "category": "UNASSIGNED",
+          "text_sha256": "7794dc2fdb064441989cf1100559343ac3bd5fc300952e673280efcffd6599da"
+        },
+        {
+          "index": 3,
+          "label": "INTERVENTION",
+          "category": "UNASSIGNED",
+          "text_sha256": "2d594f24ab3b4668fc81bf0c48bcd15ac87f7e902bd39e5c4996a9d0d61295cd"
+        },
+        {
+          "index": 4,
+          "label": "MAIN OUTCOMES AND MEASURES",
+          "category": "UNASSIGNED",
+          "text_sha256": "b4de12a5ade3d2674d8974ae3764ada3fa73ee3d1009e1b8016f391e4caaf426"
+        },
+        {
+          "index": 5,
+          "label": "RESULTS",
+          "category": "UNASSIGNED",
+          "text_sha256": "dd17d447b2b778532d8226a6ac105c1adacc1f4f81dba08e0ea36578eed17718"
+        },
+        {
+          "index": 6,
+          "label": "CONCLUSIONS AND RELEVANCE",
+          "category": "UNASSIGNED",
+          "text_sha256": "38117489f21f7230260a6d315521c27a9fea526b69a3feb4251da1455ed8000e"
+        },
+        {
+          "index": 7,
+          "label": "TRIAL REGISTRATION",
+          "category": "UNASSIGNED",
+          "text_sha256": "891b5063334ed9521fdbcac7eaa562779add0d225654aee7569fd4a3884127b4"
+        }
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "HA_D66",
+      "code_candidate": "D66",
+      "scope": "Severe hemophilia A; previously untreated children, previously treated prophylaxis and experimental adult cell-based therapy distinct.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "F8 deficiency impairs hemostasis; replacement exposure can induce inhibitors. Functional factor activity and bleeding outcomes differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Inhibitor status, residual FVIII, age, exposure and bleeding phenotype; assay and treatment context matter."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2016 inhibitor RCT, 2021 PROPEL PK-guided trial and 2025 five-patient HSC therapy."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Factor replacement and immunogenicity precede newer approaches; precise dated asset history and company rationale not adjudicated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "SIPPET inhibitor incidence difference; PROPEL primary full-analysis p=.055 versus PP .015; HSC therapy preliminary. No direct ranking or treatment recommendation."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare hemophilia B activity and bleeding endpoints; inhibitors and product mechanisms differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "General factor level versus bleeding and immune response already investigated; no distinct question selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Current trial protocols and longitudinal joint outcomes need independent appraisal before narrower hypothesis."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ha_inhib",
+        "ha_propel",
+        "ha_hsc"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT01064284",
+        "NCT02585960",
+        "NCT05265767"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "HB_D67",
+      "code_candidate": "D67",
+      "scope": "Moderate/severe hemophilia B adult men in FIX gene therapy programs; early extension separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "F9 deficiency and endogenous FIX restoration; pre-existing vector immunity affects selection differently across programs."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Residual FIX activity, antibody eligibility, prior bleeds and organ status; assay-specific measurements."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "BENEGENE-2, five-year HOPE-B and separate early fidanacogene extension."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Older factor replacement context apparent from lead-in design; exact pre-start molecular evidence not reviewed."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Pfizer BENEGENE-2, uniQure/CSL HOPE-B; both nonrandomized lead-in comparisons. Distinguish antibody exclusion and cohort retention."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare HA inhibitor and functional recovery questions without assuming vector or factor equivalence."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Durability and bleeding under restoration studied over five to six years; no generic repeat."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review actual assay harmonization and independent long-term outcomes before residual organ hypothesis."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "hb_benegene",
+        "hb_hopeb5",
+        "hb_fida6"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03861273",
+        "NCT03569891",
+        "NCT03307980"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "NF1_Q85",
+      "code_candidate": "Q85",
+      "scope": "NF1 plexiform neurofibroma in children/adults; separate cognitive phenotype, not all phakomatoses.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "NF1-associated RAS/MAPK pathway and tumor growth; cognitive phenotype is a distinct functional problem."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genotype, PN site/burden, pain and neurological morbidity; adult/child context."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "SPRINT long-term and KOMET randomized tumor response; NF1-EXCEL cognitive primary null."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior PN pediatric studies cited by KOMET; exact dated molecular/asset chronology pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "AstraZeneca/Merck KOMET adult radiologic response benefit but pain contrast and QoL not significant; pediatric extension not independent randomized comparison."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare genetic disorder function versus molecular correction; do not transfer treatment."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic tumor volume versus pain and functional recovery already studied."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Existing prospective function endpoints and ongoing long-term cohorts need exact comparison before new question."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "nf_sprint",
+        "nf_komet",
+        "nf_excel"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT01362803",
+        "NCT04924608",
+        "NCT02256124"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "WM_C88",
+      "code_candidate": "C88",
+      "scope": "Waldenstrom macroglobulinemia, untreated and relapsed symptomatic cohorts distinguished.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "MYD88/CXCR4 and BTK signaling, clonal evolution and immune compartment adaptations."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Genotype, malignant cell state and clinical response; multiple timepoints per donor."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "iNNOVATE phase3, CXCR4-mutant phase1 and 2026 marrow single-cell multiomics/WIP."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior monotherapy activity noted in iNNOVATE; exact pre-start publication records and sponsor rationale pending."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Pharmacyclics/Janssen iNNOVATE randomized benefit; genotype-targeted combination uncontrolled; 2026 clonal response work already exists."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare DLBCL and CLL B-cell signaling with distinct cellular and outcome context."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic clonal resistance and single-cell response prediction directly studied."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Verify WIP independent validation and clinical protocol before any incremental model; no new question forced."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "wm_innovate",
+        "wm_cxcr4",
+        "wm_clones"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02165397",
+        "NCT03225716",
+        "NCT02604511"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "EGPA_M30",
+      "code_candidate": "M30",
+      "scope": "Relapsing/refractory EGPA, candidate parent M30; not all necrotizing vasculitis.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Eosinophilic IL5-related inflammation and vasculitic autoimmunity; remission incorporates organ activity and treatment exposure."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "ANCA status, eosinophilic and vasculitic manifestations; overlap, not fixed predictive classes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2005 IL5-related review/experiments, MIRRA, MANDARA."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "2005 historical IL5 evidence precedes trial publications; precise registry starts and corporate decisions not claimed."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "GSK/NIAID MIRRA positive but residual nonremission common; AstraZeneca MANDARA noninferior not superior, steroid/eosinophil endpoints distinct."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare eosinophilic asthma and other vasculitis; tissue injury and endpoint context differ."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Eosinophil reduction alone insufficient to explain all remission; specific incremental biological question unresolved."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review ANCA/organ-stratified trial analyses and existing predictive models before registration."
+        }
+      },
+      "disposition": "move_on_missing_specific_gap",
+      "question": null,
+      "source_ids": [
+        "egpa_cytokine",
+        "egpa_mirra",
+        "egpa_mandara"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02020889",
+        "NCT04157348"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "MPSII_E76",
+      "code_candidate": "E76",
+      "scope": "Hunter syndrome (MPS II), somatic and neuronopathic presentations separate.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Iduronate-2-sulfatase deficiency, glycosaminoglycan storage; compartment-specific access and cognitive development."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Neuronopathic state, age, IDS variants and pre-existing ability; not universal response class."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "2006 IV replacement composite; 2022 intrathecal primary cognitive null; 2023 same cohort alternative PRAS."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical IV therapy precedes intrathecal add-on program; exact internal rationale not verified."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "IV somatic composite positive; IT CSF GAG -72% but no significant DAS-II primary effect. Later post hoc PRAS not confirmatory."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare Pompe and other storage disorders where biochemical reduction is distinct from organ function."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic CSF biochemical versus cognition discordance already researched; need current CNS-directed program evidence before narrower question."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Review independent longitudinal neurocognitive outcomes and current approaches; no novel claim."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "mps_iv",
+        "mps_it",
+        "mps_pras"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT02055118",
+        "NCT02412787"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "PH1_E72",
+      "code_candidate": "E72",
+      "scope": "Primary hyperoxaluria type1, young children preserved function versus advanced kidney disease.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Genetic hepatic oxalate overproduction; RNA interference reducing production, renal and systemic burden differ."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Age, baseline kidney function, dialysis and oxalate compartment; no automatic transfer to other hyperoxalurias."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "ILLUMINATE-B/C and B extension, renal-stage-specific surrogate outcomes."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Established disease biology and biochemical rationale; exact preclinical target/clinical start chronology not fully appraised."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Alnylam single-arm lumasiran studies; metabolic reductions, small advanced nondialysis uncertainty and uncontrolled long-term outcomes."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare storage disorders and CKD: source reduction versus established tissue damage distinct."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic oxalate response and renal progression already investigated; precise novel clinical question not selected."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Need independent renal and clinical-event outcomes plus prior studies; no proof of renal-failure prevention."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "ph_b",
+        "ph_c",
+        "ph_b30"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT03905694",
+        "NCT04152200"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    },
+    {
+      "id": "MG_G70",
+      "code_candidate": "G70",
+      "scope": "Generalized autoimmune myasthenia gravis, antibody-positive and refractory phenotypes; not all myoneural disorders.",
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Autoantibody-mediated neuromuscular dysfunction; IgG recycling, B cells and complement represent different intervention points."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "AChR/MuSK/LRP4, onset age, thymic context and severity; age-associated proteomic states not proven predictive subtypes."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Vivacity-MG3, MINT, 2026 onset-age proteomics, small cell therapy and factor-D null trial."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Prior phase2 IgG/clinical signals described by later paper; dated pre-start development chain not independently checked."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "FcRn and CD19 trials positive in defined populations; selective factor-D phase2 primary null; phase1 cell therapy exploratory, no class-wide or cross-trial ranking."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Compare autoimmune B-cell and complement-target trials while preserving antigen and organ context."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Generic age-stratified protein discovery or immune reset question already studied; specific prediction needs direct comparator."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "No repeat proteomics just because available; review prespecified treatment interaction and independent cohort access."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "question": null,
+      "source_ids": [
+        "mg_nipo",
+        "mg_mint",
+        "mg_prot",
+        "mg_cart",
+        "mg_factorD"
+      ],
+      "registry_ids": [],
+      "archived_trial_ids": [
+        "NCT04951622",
+        "NCT04524273",
+        "NCT02110706",
+        "NCT06371040",
+        "NCT05218096"
+      ],
+      "scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "scientific_adequacy_validated": false,
+      "validated_novelty": false,
+      "research_ready": false,
+      "exit_reason": "Retrieved source abstracts appraised in narrow phenotype; move on. No exhaustive contemporary search or validated novelty."
+    }
+  ],
+  "registry_readbacks": [],
+  "archived_trial_contexts": [
+    {
+      "nct_id": "NCT01064284",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophilia A"
+      ],
+      "candidate_codes": [
+        "D66"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "78362f4a19e94fb094b9adc01b112549178be52c2c343c0bf802690c81b01846",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT01362803",
+      "source_run": 49088083553,
+      "conditions": [
+        "Neurofibromatosis 1",
+        "Neurofibromatosis Type 1",
+        "NF1",
+        "Neurofibroma, Plexiform"
+      ],
+      "candidate_codes": [
+        "Q85"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "9695ae974e683cba9a01661104a154ddf0cd9d4148f39202fea49b2ad2b7a6c1",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02020889",
+      "source_run": 49088083553,
+      "conditions": [
+        "Churg-Strauss Syndrome"
+      ],
+      "candidate_codes": [
+        "M30"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "77be63d1361b749e5b6b114f12c6e1a117d969eb438e5a12038e4c15829c8567",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02055118",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hunter Syndrome"
+      ],
+      "candidate_codes": [
+        "E76"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "4fc8f598cdb35ae47f4c7e7a22f04657f8b481eed418cc96482f9e1325d31f74",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02110706",
+      "source_run": 49088083553,
+      "conditions": [
+        "Myasthenia Gravis"
+      ],
+      "candidate_codes": [
+        "G70"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "4adf309ee58476d958caa35a1d741616a3db7610fa2931086efa7513f9f33f7a",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02165397",
+      "source_run": 49088083553,
+      "conditions": [
+        "Waldenström's Macroglobulinemia"
+      ],
+      "candidate_codes": [],
+      "status": "COMPLETED",
+      "trial_context_sha256": "cb671778dd1c8043e4e59e04aaf0222d6e8035a78a8da88b97eb19ec7cd522e3",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02256124",
+      "source_run": 49088083553,
+      "conditions": [
+        "Neurofibromatosis Type 1"
+      ],
+      "candidate_codes": [
+        "Q85"
+      ],
+      "status": "TERMINATED",
+      "trial_context_sha256": "c20a2c5feb0b1d01b79299a0e43be286ef75bf3782e3f00fb1d2bc4d086d971d",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02412787",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hunter Syndrome"
+      ],
+      "candidate_codes": [
+        "E76"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "def0cd22b7e4958a4f751be8912a935b08669b42d44275aba54e13c84fbe5cc8",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02585960",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophilia A"
+      ],
+      "candidate_codes": [
+        "D66"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "4c9ebe48fbcd2b9ed911d41df9b52d668edb7b39038cbdb7e83ee3bf0b781a0e",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT02604511",
+      "source_run": 49088083553,
+      "conditions": [
+        "Waldenstrom's Macroglobulinemia"
+      ],
+      "candidate_codes": [
+        "C88"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "d73e56b792851a9e939fad5942eda4ae63d36d5e3c55c17986fb0e7405b5d99f",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03225716",
+      "source_run": 49088083553,
+      "conditions": [
+        "Waldenstrom's Macroglobulinemia"
+      ],
+      "candidate_codes": [
+        "C88"
+      ],
+      "status": "TERMINATED",
+      "trial_context_sha256": "addca07136b8b76ce0648bff5eed9f4d6d539ed0f5c9e7d2d87be594322af019",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03307980",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophilia B"
+      ],
+      "candidate_codes": [
+        "D67"
+      ],
+      "status": "TERMINATED",
+      "trial_context_sha256": "164997172ec2bbf249498a5d83fa7854a4d8d33401b2b4d5715922e4cd2b8ae9",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03569891",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophilia B"
+      ],
+      "candidate_codes": [
+        "D67"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "97059c94974f292a0051017ec442be53d6d5e37fedf68285861b5f9220ca7e92",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03861273",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophilia B"
+      ],
+      "candidate_codes": [
+        "D67"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "ee190d757704c7b1ff38feaf3820214683590842ea0632a0c10a892f8b77b27b",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT03905694",
+      "source_run": 49088083553,
+      "conditions": [
+        "Primary Hyperoxaluria",
+        "Primary Hyperoxaluria Type 1 (PH1)"
+      ],
+      "candidate_codes": [
+        "E72"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "ac6e51038cd93204cd5b5df4ce8f10d1387281383eee848f4f9c551105568048",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04152200",
+      "source_run": 49088083553,
+      "conditions": [
+        "Primary Hyperoxaluria Type 1",
+        "Primary Hyperoxaluria"
+      ],
+      "candidate_codes": [
+        "E72"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "d1da6730a896420f474aeecf096bcbda89b5fef1607f6ef50210447cb5387b14",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04157348",
+      "source_run": 49088083553,
+      "conditions": [
+        "Eosinophilic Granulomatous Vasculitis"
+      ],
+      "candidate_codes": [
+        "M30"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "1f64c5718f9b9155a62bcf4db942f651597b15f3a7f7fac674abcaa92284e4bf",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04524273",
+      "source_run": 49088083553,
+      "conditions": [
+        "Myasthenia Gravis"
+      ],
+      "candidate_codes": [
+        "G70"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "8a42b0b7c052e18a283b32c8f2a053f17420bd5a68395f41b8e22b56b02a581a",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04924608",
+      "source_run": 49088083553,
+      "conditions": [
+        "Neurofibromatosis 1",
+        "Plexiform Neurofibroma (PN)"
+      ],
+      "candidate_codes": [
+        "Q85"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "trial_context_sha256": "ddd6a84ceeda10a2de601acca2a31f05e95060590389134fa26efe18ac9c6539",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT04951622",
+      "source_run": 49088083553,
+      "conditions": [
+        "Myasthenia Gravis"
+      ],
+      "candidate_codes": [
+        "G70"
+      ],
+      "status": "RECRUITING",
+      "trial_context_sha256": "4b6e7efa85bf8a25d3ad4cfd608a37064db8504198769ddc82e51243f7d49f37",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT05218096",
+      "source_run": 49088083553,
+      "conditions": [
+        "Generalized Myasthenia Gravis",
+        "Myasthenia Gravis"
+      ],
+      "candidate_codes": [
+        "G70"
+      ],
+      "status": "TERMINATED",
+      "trial_context_sha256": "fa3d00884ff079ce9c4c5510e8595c6e1f152ac03be47046b5828257a268ab3c",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT05265767",
+      "source_run": 49088083553,
+      "conditions": [
+        "Hemophilia A"
+      ],
+      "candidate_codes": [
+        "D66"
+      ],
+      "status": "COMPLETED",
+      "trial_context_sha256": "61e63efc270fbaeecbca25021366d9a244c1c079940f07f30f1c4e7ac83ea721",
+      "fresh_registry_readback": false
+    },
+    {
+      "nct_id": "NCT06371040",
+      "source_run": 49088083553,
+      "conditions": [
+        "Myasthenia Gravis"
+      ],
+      "candidate_codes": [
+        "G70"
+      ],
+      "status": "RECRUITING",
+      "trial_context_sha256": "a1b97c7a3f43a4cc7fa13816bd2510f91be95b57e1d4b2c9c9ec2196409f8f7c",
+      "fresh_registry_readback": false
+    }
+  ],
+  "archived_trial_missing_ids": [],
+  "scope_mapping_cautions": [
+    {
+      "nct_id": "NCT02165397",
+      "dossier_code": "C88",
+      "archived_candidate_codes": [],
+      "note": "Publication scope and registry code require adjudication; do not overwrite."
+    }
+  ]
+}
