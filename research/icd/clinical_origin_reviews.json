@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "review_policy": "A dated pre-start source supports a development context, not proof of private corporate decision-making. Registration criteria and later findings are separate. Residual gaps are hypotheses pending independent literature and feasibility review.",
+  "condition_aliases": [
+    {
+      "condition": "Refractory Systemic Lupus Erythematosus",
+      "code": "M32",
+      "source_url": "https://clinicaltrials.gov/study/NCT06530849",
+      "scope_note": "Refractory SLE is narrower than M32; no parent equivalence."
+    },
+    {
+      "condition": "Systemic Lupus Erythematosus",
+      "code": "M32",
+      "source_url": "https://clinicaltrials.gov/study/NCT06530849",
+      "scope_note": "Lexical disease mapping candidate."
+    },
+    {
+      "condition": "Idiopathic Pulmonary Fibrosis (IPF)",
+      "code": "J84",
+      "source_url": "https://clinicaltrials.gov/study/NCT07194382",
+      "scope_note": "IPF is a narrower phenotype within J84; not all interstitial disease."
+    },
+    {
+      "condition": "Idiopathic Pulmonary Fibrosis",
+      "code": "J84",
+      "source_url": "https://clinicaltrials.gov/study/NCT07194382",
+      "scope_note": "Narrower phenotype; mapping candidate."
+    }
+  ],
+  "reviews": [
+    {
+      "nct_id": "NCT06530849",
+      "reviewed_on": "2026-12-13",
+      "indication": "refractory systemic lupus erythematosus",
+      "trial_start": "2024-08-22",
+      "sponsor_as_registered": "Gracell Biotechnologies (Shanghai) Co., Ltd.",
+      "asset": "GC012F / AZD0120",
+      "target_hypothesis": [
+        {
+          "target": "CD19",
+          "role": "B-cell antigen"
+        },
+        {
+          "target": "BCMA",
+          "role": "plasmablast/plasma-cell antigen"
+        }
+      ],
+      "modality": "autologous dual-target CAR-T",
+      "origin_status": "pre_start_related_program_statement_reviewed",
+      "declared_context": "A 2023 sponsor announcement of a related investigator-initiated study described the intent to more broadly deplete autoantibody-producing cells in refractory SLE. It precedes this registered study but is not proof of the exact internal decision to start it.",
+      "sources": [
+        {
+          "type": "sponsor_related_program_announcement",
+          "date": "2023-05-15",
+          "temporal_role": "pre_start",
+          "url": "https://www.gracellbio.com/html/media/147.html",
+          "finding": "Dual antigen targeting for broader depletion of antibody-producing cells; earlier IIT, not identical NCT."
+        },
+        {
+          "type": "registered_trial",
+          "date": "2024-07-31",
+          "temporal_role": "pre_start_registration",
+          "url": "https://clinicaltrials.gov/study/NCT06530849",
+          "finding": "Phase 1/2, refractory SLE, safety and efficacy endpoints; trial registry details may have changed subsequently."
+        },
+        {
+          "type": "sponsor_registry",
+          "date": "2026-09-01",
+          "temporal_role": "post_start",
+          "url": "https://www.astrazenecaclinicaltrials.com/study/D8313C00002/",
+          "finding": "Sponsor registry identifies study start, investigational product and collaborators."
+        },
+        {
+          "type": "conference_interim_abstract",
+          "date": "2026-11-08",
+          "temporal_role": "post_start",
+          "url": "https://acrabstracts.org/abstract/safety-and-efficacy-of-azd0120-gc012f-a-dual-targeting-cd19-bcma-car-t-cell-therapy-in-refractory-systemic-lupus-erythematosus-phase-1-2-interim-results/",
+          "finding": "Preliminary uncontrolled phase 1 findings, not definitive efficacy or a pre-start rationale."
+        }
+      ],
+      "residual_gap_questions": [
+        "Can pretreatment B-cell and plasma-cell states predict differential response?",
+        "Do immune reconstitution and tissue-specific antigen expression predict relapse?",
+        "Can findings be replicated with an independent cohort and clinically relevant comparator?"
+      ],
+      "novelty_validated": false,
+      "causal_attribution_validated": false
+    },
+    {
+      "nct_id": "NCT07194382",
+      "reviewed_on": "2026-12-13",
+      "indication": "idiopathic pulmonary fibrosis",
+      "trial_start": "2026-03-10",
+      "sponsor_as_registered": "Avalyn Pharma Inc.",
+      "asset": "AP02 inhaled nintedanib solution",
+      "target_hypothesis": [],
+      "modality": "inhaled formulation of existing drug",
+      "origin_status": "trial_design_context_only_pre_start_source_required",
+      "declared_context": "The registry describes inhaled delivery, placebo-controlled comparison, lung function and fibrosis endpoints, and eligibility after stopping oral nintedanib or pirfenidone. This establishes the trial design, not the sponsor's original rationale.",
+      "sources": [
+        {
+          "type": "registered_trial_current_version",
+          "date": "2026-10-15",
+          "temporal_role": "post_start",
+          "url": "https://clinicaltrials.gov/study/NCT07194382",
+          "finding": "Phase 2 inhaled nintedanib trial; no pre-start development rationale verified."
+        }
+      ],
+      "residual_gap_questions": [
+        "Does inhaled delivery alter lung exposure and tolerability relative to oral therapy?",
+        "Can molecular fibrosis phenotypes predict benefit?",
+        "Which prior treatment intolerance or response groups remain underrepresented?"
+      ],
+      "novelty_validated": false,
+      "causal_attribution_validated": false
+    },
+    {
+      "nct_id": "NCT05638295",
+      "reviewed_on": "2026-12-13",
+      "indication": "KRAS G12C mutant solid tumors; cohort-specific exclusions",
+      "trial_start": null,
+      "sponsor_as_registered": null,
+      "asset": "sotorasib + panitumumab",
+      "target_hypothesis": [
+        {
+          "target": "KRAS G12C",
+          "role": "molecular eligibility and intervention hypothesis"
+        },
+        {
+          "target": "EGFR",
+          "role": "combination intervention hypothesis"
+        }
+      ],
+      "modality": "targeted combination",
+      "origin_status": "trial_design_context_only_pre_start_source_required",
+      "declared_context": "Cohort II requires progression after a KRAS G12C inhibitor; cohort I excludes colorectal and non-small-cell lung cancer. Keep cohorts distinct and do not attribute the rationale to a company without a source.",
+      "sources": [
+        {
+          "type": "registered_trial_current_version",
+          "date": null,
+          "temporal_role": "retrieved_current_version",
+          "url": "https://clinicaltrials.gov/study/NCT05638295",
+          "finding": "Cohort-specific eligibility and combination design; original dated rationale not yet reviewed."
+        }
+      ],
+      "residual_gap_questions": [
+        "Which acquired resistance mechanisms differ by tumor tissue?",
+        "What molecular features predict added benefit from EGFR blockade after KRAS G12C inhibitor progression?"
+      ],
+      "novelty_validated": false,
+      "causal_attribution_validated": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+name: ICD clinical pipeline and research-gap census
+on:
+  pull_request:
+    paths:
+      - 'src/icd_clinical_pipeline.py'
+      - 'tests/test_icd_clinical_pipeline.py'
+      - 'research/icd/clinical_origin_reviews.json'
+      - 'ops/ICD_CLINICAL_PIPELINE_GAPS.md'
+      - '.github/workflows/icd-clinical-pipeline.yml'
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: 'Pages per status shard; 0 = complete registry census, positive = pilot only'
+        type: number
+        default: 1
+      page_size:
+        description: 'Records per page'
+        type: number
+        default: 100
+permissions:
+  contents: read
+concurrency:
+  group: icd-clinical-pipeline-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical_pipeline.py'
+  census:
+    if: github.event_name == 'workflow_dispatch' && github.repository == 'insk1285/Paper'
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        group: [active, completed, stopped, unknown]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect public registry records
+        env:
+          GROUP: ${{ matrix.group }}
+          PAGE_SIZE: ${{ inputs.page_size }}
+          MAX_PAGES: ${{ inputs.max_pages }}
+        run: python src/icd_clinical_pipeline.py --group "$GROUP" --page-size "$PAGE_SIZE" --max-pages "$MAX_PAGES" --output result
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-clinical-${{ matrix.group }}-${{ github.run_id }}
+          path: result/
+          retention-days: 90
+          if-no-files-found: warn
