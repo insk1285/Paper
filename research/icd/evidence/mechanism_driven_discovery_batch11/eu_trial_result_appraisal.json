@@ -1,0 +1,57 @@
+{
+  "eudract": "2020-004612-97",
+  "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-004612-97/results",
+  "publication_date": "2025-11-08",
+  "end_date": "2024-09-27",
+  "sponsor": "Dr. Falk Pharma GmbH",
+  "registered_nct": null,
+  "randomized": 397,
+  "mitt": 338,
+  "primary_endpoint": "12-week histologic and symptom composite responder",
+  "groups": [
+    {
+      "label": "placebo",
+      "n": 83,
+      "estimate": 19.3,
+      "ci": [
+        12.4,
+        30
+      ]
+    },
+    {
+      "label": "10 mg TID",
+      "n": 85,
+      "estimate": 27.1,
+      "ci": [
+        19.1,
+        38.4
+      ],
+      "p": 0.2377,
+      "within_trial_difference_vs_placebo_pp": 7.8
+    },
+    {
+      "label": "50 mg QD",
+      "n": 87,
+      "estimate": 25.3,
+      "ci": [
+        17.6,
+        36.3
+      ],
+      "p": 0.3509,
+      "within_trial_difference_vs_placebo_pp": 6.0
+    },
+    {
+      "label": "25 mg TID",
+      "n": 83,
+      "estimate": 16.9,
+      "ci": [
+        10.4,
+        27.2
+      ],
+      "p": 0.6873,
+      "within_trial_difference_vs_placebo_pp": -2.4
+    }
+  ],
+  "primary_significant": false,
+  "secondary_note": "50mg group nominal histologic P=.0375; no inference of confirmatory efficacy."
+}

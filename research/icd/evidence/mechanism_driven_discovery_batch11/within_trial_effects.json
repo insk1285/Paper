@@ -1,0 +1,74 @@
+[
+  {
+    "trial": "NCT04543409",
+    "endpoint": "24-week histologic response",
+    "active": 87.4,
+    "placebo": 6.5,
+    "raw_rounded_difference": 80.9,
+    "published_adjusted_difference": 80.8,
+    "published_ci": [
+      72.9,
+      88.8
+    ],
+    "unit": "percentage points",
+    "source_id": "eoe_messina",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "trial": "NCT04543409",
+    "endpoint": "24-week DSQ change",
+    "published_adjusted_difference": 3.0,
+    "published_ci": [
+      -1.4,
+      7.4
+    ],
+    "p": 0.18,
+    "unit": "DSQ points",
+    "source_id": "eoe_messina",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "trial": "NCT06101095",
+    "endpoint": "24-week distensibility",
+    "published_adjusted_difference": 1.3,
+    "published_ci": [
+      0.31,
+      2.29
+    ],
+    "unit": "mm",
+    "source_id": "eoe_remodel",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "trial": "NCT05030311",
+    "endpoint": "week12 UAS7 change",
+    "active": -20.0,
+    "placebo": -13.8,
+    "raw_rounded_difference": -6.2,
+    "unit": "UAS7 points",
+    "source_id": "csu_remix",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "trial": "NCT05032157",
+    "endpoint": "week12 UAS7 change",
+    "active": -19.4,
+    "placebo": -11.7,
+    "raw_rounded_difference": -7.7,
+    "unit": "UAS7 points",
+    "source_id": "csu_remix",
+    "cross_trial_ranking_valid": false
+  },
+  {
+    "trial": "NCT05513001",
+    "endpoint": "time to first relapse (conference withdrawal analysis)",
+    "published_hr": 0.28,
+    "published_ci": [
+      0.21,
+      0.38
+    ],
+    "source_id": "csu_remixed",
+    "registry_results_posted": false,
+    "cross_trial_ranking_valid": false
+  }
+]
