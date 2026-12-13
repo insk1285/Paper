@@ -11,6 +11,7 @@ These are scoped exit decisions, not complete disease knowledge or validated nov
 | Effective question decisions | [question_inventory.json](evidence/level1_learning_batch21/question_inventory.json) |
 | Acquisition state | [completed priority scope](evidence/level1_learning_batch21/completed_priority_scope/summary.json) |
 | Scope triage | [summary](evidence/level1_learning_batch21/priority_scope_triage/summary.json), [category index](evidence/level1_learning_batch21/priority_scope_triage/category_triage.json), [compressed complete queue](evidence/level1_learning_batch21/priority_scope_triage/scope_triage_queue.jsonl.gz) |
+| ICD classification foundations (ICD-11, coding accuracy, mapping, auto-coding; Korean digests and gap candidates) | [foundations/README.md](foundations/README.md) |
 | Triage source provenance | [source receipt](evidence/level1_learning_batch21/priority_scope_triage/source_receipt.json) |
 
 ## Source archives
