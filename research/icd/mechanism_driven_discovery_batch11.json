@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Expand mechanism-first discovery beyond legacy 101 candidates, contrasting drug target engagement, disease tissue recovery and patient outcomes.",
+  "source_appraisal_note": "Sources are reviewed abstracts, selected sections, one conference result and an official EU result record. Not complete full-text-plus-supplement appraisal. Questions are unvalidated hypotheses, not treatment advice.",
+  "sources": [
+    {
+      "id": "eoe_mepo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19828470/",
+      "date": "2010",
+      "level": "abstract",
+      "finding": "Small randomized mepolizumab study in active EoE reported substantial eosinophil reduction. Historical IL5 pathway precedent.",
+      "limitation": "Small early trial; not evidence of benralizumab efficacy or internal sponsor rationale."
+    },
+    {
+      "id": "eoe_messina",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38924732/",
+      "date": "2024",
+      "level": "abstract",
+      "finding": "MESSINA randomized 211; histologic response 87.4% vs 6.5%, adjusted difference 80.8 points (95% CI 72.9–88.8). DSQ difference 3.0 (95% CI -1.4–7.4), P=.18. No substantial EREFS difference.",
+      "limitation": "Discordant co-primary outcomes; histology response is not symptomatic benefit. Do not equate registry termination with absence of biological activity."
+    },
+    {
+      "id": "eoe_epithelial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734470/",
+      "date": "2024",
+      "level": "abstract_and_selected_sections",
+      "finding": "Retrospective benralizumab cohort n11, compared with active EoE, remission and non-EoE biopsies; epithelial histologic features and expression of POSTN, CDH26, CCL26 and DSG1 remained abnormal despite eosinophil depletion.",
+      "limitation": "Small nonrandomized cohort. Persistent epithelial dysfunction already investigated."
+    },
+    {
+      "id": "eoe_deep_remission",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38154664/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "51 pediatric and 52 adult remission subjects; 25 and 18 differential transcripts respectively even at 0 eos/hpf. CDH26 elevated in both ages; POSTN related to adult rings.",
+      "limitation": "Cross-sectional remission analysis; epigenetic persistence hypothesized, not demonstrated causally."
+    },
+    {
+      "id": "eoe_dup_rna",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42031097/",
+      "date": "2026-04-22",
+      "level": "abstract",
+      "finding": "Dupilumab normalized disease-associated transcription including eosinophil, mast cell, barrier and remodeling programs; sustained through week52.",
+      "limitation": "Clinical trial secondary transcriptomic analysis; source data overlap; not independent treatment-specific mechanistic comparison."
+    },
+    {
+      "id": "eoe_remodel",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42861971/",
+      "date": "2026-10-12",
+      "level": "abstract",
+      "finding": "REMODEL randomized 69; week24 EndoFLIP distensibility difference +1.30 mm (95% CI .31–2.29); low baseline DP subgroup +2.21 mm (nominal P=.0024).",
+      "limitation": "Existing structural-function outcome trial. Subgroup nominal estimate not a proven treatment interaction."
+    },
+    {
+      "id": "eoe_treet_post",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42658181/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Pooled TREET post hoc endoscopic inflammatory and fibrostenotic improvements, maintained through week52.",
+      "limitation": "Same underlying trial; not independent outcome validation."
+    },
+    {
+      "id": "eoe_endotypes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42059451/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "2026 replicated 3 diagnostic-panel endotypes; whole transcriptome yielded 2 predominant clusters; after topical steroid treatment endotypes did not persist.",
+      "limitation": "Panel and bulk clusters are different classifiers; post-treatment expression depends on response; no assumption of immutable endotype."
+    },
+    {
+      "id": "eoe_cenda",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41067281/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Anti-IL13 cendakimab reverses CCL26, DSG1, POSTN, mast-cell genes; even some nonremitters show molecular improvement.",
+      "limitation": "Existing drug-associated RNA changes; gene expression response not identical to clinical benefit."
+    },
+    {
+      "id": "eoe_nix",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42779802/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "BNIP3L/NIX depletion interferes with mitochondrial clearance and epithelial differentiation; IL13 reduces BNIP3L in epithelial model. Active human EoE lower BNIP3L, steroid-associated remission restores it.",
+      "limitation": "Perturbation model and patient association; residual NIX-mediated memory after verified cytokine withdrawal not established in abstract."
+    },
+    {
+      "id": "eoe_foxm1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40501685/",
+      "date": "2025",
+      "level": "preprint",
+      "finding": "FOXM1 studied in biopsies, organoids and mouse model; IL13 stimulation, RCM1 and siRNA inhibition, barrier and differentiation assays.",
+      "limitation": "Preprint as indexed in PubMed; existing functional epithelial study, not peer-reviewed clinical efficacy."
+    },
+    {
+      "id": "csu_btk_discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32083858/",
+      "date": "2020-03-04",
+      "level": "abstract",
+      "finding": "Discovery and preclinical profiling of selective covalent BTK inhibitor; phase2 CSU and Sjogren development underway.",
+      "limitation": "Precedes REMIX phase3; not direct evidence of private decision or success in other indications."
+    },
+    {
+      "id": "csu_btk_phase1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33834628/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Randomized healthy-subject phase1, BTK occupancy and basophil CD63/skin prick inhibition pharmacodynamics.",
+      "limitation": "Precedes REMIX phase3; healthy/asymptomatic atopic subjects, not clinical CSU effectiveness."
+    },
+    {
+      "id": "csu_remix",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40043237/",
+      "date": "2025-03-05",
+      "level": "abstract",
+      "finding": "REMIX1 n470, REMIX2 n455; week12 UAS7 change -20.0 vs -13.8 and -19.4 vs -11.7. Petechiae 3.8% vs .3% pooled.",
+      "limitation": "Separate randomized trials; efficacy during treatment not durable off-treatment remission."
+    },
+    {
+      "id": "csu_remix52",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41115533/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "52-week REMIX follow-up after 24-week controlled phase and 28-week open-label period.",
+      "limitation": "Same 925 randomized core participants; not independent new controlled replication or evidence of drug-free remission."
+    },
+    {
+      "id": "csu_remixed",
+      "url": "https://eaaci2026.process.y-congress.com/ScientificProcess/Data/67/685/Abstracts/3d0a918d804384bfbcf5dec5a57b36ae.html",
+      "date": "2026",
+      "level": "conference_abstract",
+      "finding": "REMIXED selected core completers, 454 randomized in withdrawal; HR .28 (95% CI .21–.38) for first relapse with continued treatment; placebo median 4.5 weeks.",
+      "limitation": "Conference evidence; subset of registry enrollment 696 and prior trial participants; not independent trial of treatment initiation. Registry no posted results."
+    },
+    {
+      "id": "csu_serum",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9985467/",
+      "date": "2023-03-04",
+      "level": "selected_main_text_sections",
+      "finding": "22 CSU,22 inducible CU; ex vivo serum-induced CD63 activation suppressed by remibrutinib irrespective of omalizumab response; Fc receptor crosslinking controls.",
+      "limitation": "After REMIX start. Existing functional serum suppression; distinguish CSU from inducible CU and drug-free intrinsic state from residual drug."
+    },
+    {
+      "id": "csu_panel",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42831033/",
+      "date": "2026-09-24",
+      "level": "abstract",
+      "finding": "125 CSU and independent 40-patient cytokine cohort; IgG anti-TPO plus ASST identifies probable IIb; cytokine patterns and nomogram studied.",
+      "limitation": "Probable classification not definitive triple-positive IIb or predictive treatment interaction."
+    },
+    {
+      "id": "csu_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42903800/",
+      "date": "2026",
+      "level": "review_abstract",
+      "finding": "Type2 axis partly overlaps type I/IIb; available biomarkers cannot reliably guide individual treatment selection; multiple targeted strategies.",
+      "limitation": "Review not primary source; simple endotype and biomarker discovery already crowded."
+    },
+    {
+      "id": "ced_tg2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9623982/",
+      "date": "1998-06",
+      "level": "abstract",
+      "finding": "TG2 modification of gliadin peptides alters recognition by gut T cells in HLA-associated CeD.",
+      "limitation": "External foundational mechanism; not sponsor internal decision."
+    },
+    {
+      "id": "ced_zed_poc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34192430/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "CEC3 163 assigned; 142 adequate biopsies. All doses attenuated challenge-associated VH:CrD loss; 100mg difference .48 (95% CI .20–.77). EU ID 2017-002241-30.",
+      "limitation": "Controlled challenge in well-controlled disease, not reversal of established symptoms on gluten-free diet."
+    },
+    {
+      "id": "ced_amg714",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31494096/",
+      "date": "2019-09-04",
+      "level": "abstract",
+      "finding": "64 randomized, 49 challenged per protocol; IL15 blockade did not significantly improve primary VH:CrD relative change; 300mg P=.34, IEL and symptom signals secondary.",
+      "limitation": "Small study and distinct endpoint population. Nominal secondary effects not proof of clinical efficacy."
+    },
+    {
+      "id": "ced_cec4",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-004612-97/results",
+      "date": "2025-11-08",
+      "level": "official_eu_results",
+      "finding": "CEC4 final results 397 randomized, mITT 338. Histologic and symptom composite week12 adjusted responder estimates 19.3% placebo, 27.1%,25.3%,16.9% ZED; prespecified P=.2377,.3509,.6873. 50mg histology secondary P=.0375.",
+      "limitation": "No NCT ID listed. Primary null, nominal secondary not confirmatory. Different population/endpoint from CEC3."
+    },
+    {
+      "id": "ced_tg2_rna",
+      "url": "https://www.nature.com/articles/s41590-024-01867-0",
+      "date": "2024-06-24",
+      "level": "selected_main_text_sections",
+      "finding": "Paired duodenal RNA from challenge trial, nearly half gluten-induced changes linked to epithelial IFNG response. HLA gene-dose stratification and intestinal organoid IFNG plus ZED experiments reported. Data EGA EGAS50000000337 and EGAS50000000338.",
+      "limitation": "Same challenge study, exploratory subgroup; no independent CEC4 response. EGA individual data access not obtained."
+    },
+    {
+      "id": "ced_multiomic",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42032651/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Paired plasma lipidome/proteome/methylome of challenge subset (28 ZED,19 placebo), matched histology.",
+      "limitation": "Same intervention context; multiomics not novel by itself; no independent CEC4 cohort."
+    },
+    {
+      "id": "ced_il7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747932/",
+      "date": "2024",
+      "level": "selected_main_text_sections",
+      "finding": "135 donors total, 81 CeD and 54 controls. ALI organoids preserve tissue-resident immunity; deamidated gliadin induces injury; IL7 necessity/sufficiency and CD8 NKG2C/D regulation already tested.",
+      "limitation": "Model uses deamidated HLA-DQ2.5 epitopes; not direct evidence of clinical benefit of IL7 perturbation. Existing mechanistic overlap."
+    },
+    {
+      "id": "ced_atlas",
+      "url": "https://www.nature.com/articles/s41590-025-02146-2",
+      "date": "2025-05-06",
+      "level": "abstract",
+      "finding": "86,442 cells from 35 participants, spatial from20; IFN-responsive progenitor shift and immune–epithelial–stromal networks described.",
+      "limitation": "Cell numbers not patient n; cross-sectional tissue state not proof of recovery kinetics."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "EOE_K20",
+      "code_candidate": "K20",
+      "scope": "Eosinophilic esophagitis only; ICD-10 parent K20 is a provisional context, not all esophagitis.",
+      "pathogenesis": "Type2 immune signals and epithelial susceptibility sustain esophageal inflammation; eosinophil abundance, epithelial differentiation/barrier, mast cell activation and fibrostenotic mechanical dysfunction are distinct. IL5R depletion acts downstream whereas IL4Ralpha/IL13 modulation affects broader transcriptional programs.",
+      "molecular_axes": [
+        "IL5-dependent eosinophil abundance",
+        "IL4/IL13-associated epithelial differentiation and barrier",
+        "mast cell and matrix remodeling",
+        "EDP endotypes vs bulk transcriptomic clusters; treatment-state-dependent"
+      ],
+      "historical_environment": "2010 mepolizumab anti-IL5 study preceded 2020 MESSINA start. Existing early eosinophil reduction signal is external precedent, not internal rationale. MESSINA co-primary discordance and 2026 REMODEL structural endpoint refine development context.",
+      "trials": [
+        {
+          "nct_id": "NCT04543409",
+          "asset": "benralizumab",
+          "target": "IL5RA",
+          "source_ids": [
+            "eoe_messina"
+          ],
+          "published_analysis_n": 211,
+          "outcome": "histologic positive, DSQ nonsignificant",
+          "registry_start": {
+            "date": "2020-09-22",
+            "type": "ACTUAL"
+          },
+          "registry_status": "TERMINATED",
+          "registered_enrollment": {
+            "count": 211,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "AstraZeneca",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "8c3bebc233675c65028f744b6f9212ab013974c69d464c24163cf38f6afd0e6e",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT06101095",
+          "asset": "dupilumab",
+          "target": "IL4R",
+          "source_ids": [
+            "eoe_remodel"
+          ],
+          "published_analysis_n": 69,
+          "outcome": "EndoFLIP distensibility improved",
+          "registry_start": {
+            "date": "2023-11-29",
+            "type": "ACTUAL"
+          },
+          "registry_status": "ACTIVE_NOT_RECRUITING",
+          "registered_enrollment": {
+            "count": 69,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Sanofi",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "b478ab89614679655edc1ca440bbb450a69463d11ed27c4e91fe3a980dc6caaa",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT03633617",
+          "asset": "dupilumab",
+          "target": "IL4R",
+          "source_ids": [
+            "eoe_dup_rna",
+            "eoe_treet_post"
+          ],
+          "published_analysis_n": null,
+          "outcome": "secondary molecular/endoscopic analyses, not independent cohorts",
+          "registry_start": {
+            "date": "2018-09-24",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 321,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Regeneron Pharmaceuticals",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "626f3e1b249d776603581a52cca38d5e74f19447a9f14a20160cf8cec6c06249"
+        }
+      ],
+      "counterevidence": "Persistent epithelial injury already demonstrated, including deep remission. Recent BNIP3L and FOXM1 experimental work overlaps mechanism; REMODEL already tests structural change and EDP endotypes change with treatment.",
+      "source_ids": [
+        "eoe_mepo",
+        "eoe_messina",
+        "eoe_epithelial",
+        "eoe_deep_remission",
+        "eoe_dup_rna",
+        "eoe_remodel",
+        "eoe_treet_post",
+        "eoe_endotypes",
+        "eoe_cenda",
+        "eoe_nix",
+        "eoe_foxm1"
+      ],
+      "icd_parent_label": "Oesophagitis",
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "CSU_L50",
+      "code_candidate": "L50",
+      "scope": "Antihistamine-refractory chronic spontaneous urticaria; not inducible urticaria or all L50.",
+      "pathogenesis": "Autoallergic IgE and autoimmune IgG activation can overlap; effector mast cells/basophils converge on intracellular BTK signaling, whereas complement and type2 inflammatory signaling are partly independent axes. Treatment suppression and remission are distinct.",
+      "molecular_axes": [
+        "IgE autoallergic vs IgG anti-FcERI/IgE IIb",
+        "overlapping type2 and inflammatory/coagulation contexts",
+        "functional serum activity versus cellular BTK target occupancy"
+      ],
+      "historical_environment": "2020 medicinal chemistry and 2021 phase1 blood/skin PD precede Nov/Dec 2021 REMIX; 2023 patient-serum work is later evidence. Prior antihistamine and anti-IgE care leaves refractory patients; mechanism convergence motivated development, not inferred private decision.",
+      "trials": [
+        {
+          "nct_id": "NCT05030311",
+          "asset": "remibrutinib",
+          "target": "BTK",
+          "source_ids": [
+            "csu_remix",
+            "csu_remix52"
+          ],
+          "published_analysis_n": 470,
+          "outcome": "positive on-treatment UAS7",
+          "registry_start": {
+            "date": "2021-11-30",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 470,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Novartis Pharmaceuticals",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "b38635cd7741de87e9ca80d269c209b2230c3eeb078af582b66b9da4df11c338",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT05032157",
+          "asset": "remibrutinib",
+          "target": "BTK",
+          "source_ids": [
+            "csu_remix",
+            "csu_remix52"
+          ],
+          "published_analysis_n": 455,
+          "outcome": "positive on-treatment UAS7",
+          "registry_start": {
+            "date": "2021-12-01",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 455,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Novartis Pharmaceuticals",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "0ec34a47d0e80002bca63f2e22b6d5544b4d916d8fcdcabf3bd8d85b8549675c",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT05513001",
+          "asset": "remibrutinib",
+          "target": "BTK",
+          "source_ids": [
+            "csu_remixed"
+          ],
+          "published_analysis_n": 454,
+          "outcome": "conference withdrawal analysis, not registry result",
+          "registry_start": {
+            "date": "2022-12-09",
+            "type": "ACTUAL"
+          },
+          "registry_status": "ACTIVE_NOT_RECRUITING",
+          "registered_enrollment": {
+            "count": 696,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Novartis Pharmaceuticals",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": false,
+          "registry_readback_sha256": "d1dbd05b26160991a43ee6b42dd2426f8a8d5726ef25789c5d66cd0ea91f3dbc",
+          "registered_minus_published_analysis_n": 242
+        }
+      ],
+      "counterevidence": "2026 clinical panel already predicts probable IIb; 2023 serum assay already measures BTK-sensitive activation and REMIXED tests relapse after withdrawal. Do not propose these alone as novel.",
+      "source_ids": [
+        "csu_btk_discovery",
+        "csu_btk_phase1",
+        "csu_remix",
+        "csu_remix52",
+        "csu_remixed",
+        "csu_serum",
+        "csu_panel",
+        "csu_review"
+      ],
+      "icd_parent_label": "Urticaria",
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "CED_K90",
+      "code_candidate": "K90",
+      "scope": "Biopsy-confirmed celiac disease, K90.0 candidate; distinguish controlled gluten challenge, nonresponsive disease on gluten-free diet, refractory CeD and non-CeD symptoms.",
+      "pathogenesis": "TG2 deamidates gliadin, enabling HLA-DQ2/8 presentation to gluten-specific T cells. IFNG, epithelial IL15 and mesenchymal IL7/CD8 cytotoxic networks contribute to injury, with impaired differentiation and stromal remodeling. Distinguish initiating antigen recognition from established tissue injury.",
+      "molecular_axes": [
+        "HLA-DQ2/DQ8 and gene-dose context",
+        "TG2-dependent antigen modification",
+        "IL15/IL7 and downstream resident cytotoxic network",
+        "active antigen-driven injury vs unresolved epithelial repair and symptoms"
+      ],
+      "historical_environment": "1998 TG2 mechanism, 2019 IL15 trial, 2021 TG2 challenge proof-of-concept and 2024/2026 molecular studies. EU CEC4 final results posted 2025 reveal composite primary null in nonresponsive population; CEC013 ongoing symptom-focused study started in 2024 before CEC4 final publication. Do not infer CEC013 launched because of CEC4 final data.",
+      "trials": [
+        {
+          "nct_id": "NCT02637141",
+          "asset": "AMG714",
+          "target": "IL15",
+          "source_ids": [
+            "ced_amg714"
+          ],
+          "published_analysis_n": 64,
+          "outcome": "primary histology null",
+          "registry_start": {
+            "date": "2016-04-13",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 64,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Amgen",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "ca693419bce06f9cd06c1ae8b4646fa2d5f3cdf9fd1cbfde98ec9e144e470f4e",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT07298343",
+          "asset": "ZED1227",
+          "target": "TGM2",
+          "published_analysis_n": null,
+          "outcome": "ongoing, no result; cited sources are related trials not this trial's results",
+          "registry_start": {
+            "date": "2024-06-10",
+            "type": "ACTUAL"
+          },
+          "registry_status": "RECRUITING",
+          "registered_enrollment": {
+            "count": 356,
+            "type": "ESTIMATED"
+          },
+          "lead_sponsor_readback": {
+            "name": "Dr. Falk Pharma GmbH",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": false,
+          "registry_readback_sha256": "829b8d3b1b41c1d59e6471111bd72b423e9405d7997ef6e81baf8c7ce4f7a50c",
+          "related_source_ids": [
+            "ced_cec4",
+            "ced_tg2_rna"
+          ],
+          "source_ids": []
+        }
+      ],
+      "eu_trials": [
+        {
+          "id": "2017-002241-30",
+          "source_ids": [
+            "ced_zed_poc"
+          ],
+          "outcome": "positive challenge histology, publication source"
+        },
+        {
+          "id": "2020-004612-97",
+          "source_ids": [
+            "ced_cec4"
+          ],
+          "outcome": "official primary composite null, no NCT listed"
+        }
+      ],
+      "counterevidence": "IL7 necessity/sufficiency, IFNG transcriptome and HLA dosage, and challenge multiomics already investigated. CEC4 null does not imply TG2 target invalid; distinguish established disease setting from prevention of experimental injury.",
+      "source_ids": [
+        "ced_tg2",
+        "ced_zed_poc",
+        "ced_amg714",
+        "ced_cec4",
+        "ced_tg2_rna",
+        "ced_multiomic",
+        "ced_il7",
+        "ced_atlas"
+      ],
+      "icd_parent_label": "Intestinal malabsorption",
+      "icd_scope_mapping_validated": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "EOE_cytokine_withdrawal_differentiation_recovery",
+      "code_candidates": [
+        "K20"
+      ],
+      "scope": "Patient-derived esophageal epithelial models from active and deep-remission EoE and non-EoE controls",
+      "phenomenon": "Histologic eosinophil clearance may not restore epithelial differentiation or biomechanics; existing NIX evidence suggests specific recovery machinery.",
+      "existing_overlap": "Deep remission expression, FOXM1 perturbation, NIX-associated differentiation, and IL4R/IL13 transcript normalization already studied. REMODEL already measures distensibility; no generic barrier/biomarker discovery.",
+      "question": "After verified removal of IL13 stimulation, does recovery of differentiation depend on restoration of NIX-mediated mitochondrial clearance, or merely track cytokine disappearance? Is recovery delay distinct in EoE-derived epithelial models?",
+      "design": "Pre-specified donor-level cytokine exposure/washout with time course, matched non-EoE organoids, NIX perturbation and rescue; verify upstream signal cessation and cell viability. Separate downstream recovery from continued stimulus; independent donor replication. No clinical treatment claims.",
+      "primary_endpoint": "Time to recovery of epithelial barrier/differentiation and mitochondrial clearance after washout; NIX perturbation-by-time contrast.",
+      "falsifier": "Recovery normalizes without NIX rescue or does not differ after matching exposure and differentiation state; signal attributable to proliferation or viability.",
+      "decision": "conditional_functional_overlap_review",
+      "evidence_ids": [
+        "eoe_messina",
+        "eoe_epithelial",
+        "eoe_deep_remission",
+        "eoe_nix",
+        "eoe_foxm1",
+        "eoe_dup_rna",
+        "eoe_endotypes"
+      ],
+      "next_evidence": "Check full NIX/FOXM1 time-course and withdrawal studies before claiming novelty; distinguish epithelial cultures from tissue mechanics.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CSU_btk_recovery_serum_activity",
+      "code_candidates": [
+        "L50"
+      ],
+      "scope": "CSU selected responders under a registered or ethically approved withdrawal protocol; no withdrawal for research outside clinical oversight",
+      "phenomenon": "Clinical control under BTK inhibition need not remove upstream activating serum factors; recurrence may follow restored effector-cell signaling.",
+      "existing_overlap": "REMIXED measures relapse and prior serum experiments already demonstrate drug suppression. 2026 probable IIb biomarker panels exist.",
+      "question": "Does the persistence of serum activating capacity measured in untreated standardized donor cells, together with recovery of patient effector-cell BTK occupancy/signaling, distinguish relapse kinetics from prolonged drug carryover?",
+      "design": "Use stored samples from approved withdrawal studies; blinded repeated drug-naive donor-cell functional assays, verify residual inhibitor interference, assay BTK occupancy in patient effector cells; compare fixed markers vs UAS7, anti-TPO, IgE and functional baseline. No intervention allocation from assay.",
+      "primary_endpoint": "Prespecified time-to-relapse within appropriate trial population and mechanistic separation of serum activity from occupancy recovery.",
+      "falsifier": "No reproducible separation after carryover controls, or no incremental association beyond clinical and functional baseline.",
+      "decision": "hold_for_existing_withdrawal_biospecimen_overlap",
+      "evidence_ids": [
+        "csu_btk_phase1",
+        "csu_serum",
+        "csu_remixed",
+        "csu_panel",
+        "csu_remix52"
+      ],
+      "next_evidence": "Check REMIXED biomarker analyses, sample rights and PK/PD assays; conference result not yet registry posted.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "CED_downstream_injury_after_antigen_block",
+      "code_candidates": [
+        "K90"
+      ],
+      "scope": "Human CeD organoid models of active and remission disease, HLA and gluten context explicit",
+      "phenomenon": "TG2 inhibition prevents challenge-associated damage yet CEC4 established symptomatic disease composite null; existing IL7/IL15 downstream network offers mechanistic distinction.",
+      "existing_overlap": "IL7 necessity/sufficiency and IFNG response already tested, including IFNG plus ZED organoids. Generic combination, HLA stratification and multiomics are not new.",
+      "question": "Does epithelial injury persist after experimentally confirmed interruption of ongoing TG2-dependent antigen presentation in established injury, through resident downstream immune state, and does recovery require distinct downstream intervention?",
+      "design": "Use immune-retaining organoids; compare native versus predeamidated antigen (bypass control), early versus delayed TG2 perturbation, antigen removal, verified target engagement and downstream cytokine perturbation/rescue. Control donor HLA, baseline disease, viability and exposure. Existing IL7 work must be reviewed for exact temporal contrast.",
+      "primary_endpoint": "Within-donor recovery trajectory of epithelial injury/differentiation after upstream interruption, not clinical symptom proxy.",
+      "falsifier": "Injury resolves whenever upstream activation is removed, or persistent injury is attributable to residual antigen, inadequate drug engagement or nonspecific toxicity.",
+      "decision": "conditional_functional_overlap_review",
+      "evidence_ids": [
+        "ced_tg2",
+        "ced_zed_poc",
+        "ced_cec4",
+        "ced_tg2_rna",
+        "ced_il7",
+        "ced_amg714",
+        "ced_atlas"
+      ],
+      "next_evidence": "Review CEC4 biospecimens and CEC013 protocol, organoid source methods and exact temporal perturbation overlap; no clinical combination recommendation.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "EOE_CED_epithelial_recovery_contrast",
+      "code_candidates": [
+        "K20",
+        "K90"
+      ],
+      "scope": "Esophageal squamous vs duodenal columnar epithelia kept separate; disease-specific donor models",
+      "phenomenon": "Both diseases show immune-triggered epithelial differentiation changes; triggers and epithelial architecture differ.",
+      "existing_overlap": "EoE NIX/FOXM1 and CeD IFNG/IL7/stromal programs already studied. Shared gene list or common immune signal alone is not a shared causal mechanism.",
+      "question": "Can a shared recovery-stage biological process be demonstrated by matched trigger removal and perturbation in each tissue, or are apparent shared signatures attributable to tissue-specific differentiation and cell mixture?",
+      "design": "Use within-tissue contrasts first, tissue-appropriate differentiation markers and matched injury/viability, then compare direction of a prespecified recovery pathway; require independent donor data and functional rescue in each tissue. Do not pool cells or transfer drug targets.",
+      "primary_endpoint": "Replicated tissue-specific recovery effect of the same predeclared pathway perturbation, with evidence of specificity.",
+      "falsifier": "Effect is not reproduced in both tissues, or depends on tissue composition, ongoing cytokine signaling or platform.",
+      "decision": "hold_for_specific_cross_tissue_perturbation_and_data",
+      "evidence_ids": [
+        "eoe_nix",
+        "eoe_deep_remission",
+        "eoe_dup_rna",
+        "ced_tg2_rna",
+        "ced_il7",
+        "ced_atlas"
+      ],
+      "next_evidence": "Find distinct paired tissue datasets and pathway overlap literature; EGA access not acquired.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "eu_result": {
+    "eudract": "2020-004612-97",
+    "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-004612-97/results",
+    "publication_date": "2025-11-08",
+    "end_date": "2024-09-27",
+    "sponsor": "Dr. Falk Pharma GmbH",
+    "registered_nct": null,
+    "randomized": 397,
+    "mitt": 338,
+    "primary_endpoint": "12-week histologic and symptom composite responder",
+    "groups": [
+      {
+        "label": "placebo",
+        "n": 83,
+        "estimate": 19.3,
+        "ci": [
+          12.4,
+          30
+        ]
+      },
+      {
+        "label": "10 mg TID",
+        "n": 85,
+        "estimate": 27.1,
+        "ci": [
+          19.1,
+          38.4
+        ],
+        "p": 0.2377,
+        "within_trial_difference_vs_placebo_pp": 7.8
+      },
+      {
+        "label": "50 mg QD",
+        "n": 87,
+        "estimate": 25.3,
+        "ci": [
+          17.6,
+          36.3
+        ],
+        "p": 0.3509,
+        "within_trial_difference_vs_placebo_pp": 6.0
+      },
+      {
+        "label": "25 mg TID",
+        "n": 83,
+        "estimate": 16.9,
+        "ci": [
+          10.4,
+          27.2
+        ],
+        "p": 0.6873,
+        "within_trial_difference_vs_placebo_pp": -2.4
+      }
+    ],
+    "primary_significant": false,
+    "secondary_note": "50mg group nominal histologic P=.0375; no inference of confirmatory efficacy."
+  },
+  "data_access": [
+    {
+      "accession": "EGAS50000000337",
+      "url": "https://ega-archive.org/studies/EGAS50000000337",
+      "source_id": "ced_tg2_rna",
+      "role": "published challenge biopsy/organoid RNA study",
+      "access_obtained": false,
+      "independent_validation": false
+    },
+    {
+      "accession": "EGAS50000000338",
+      "url": "https://ega-archive.org/studies/EGAS50000000338",
+      "source_id": "ced_tg2_rna",
+      "role": "published challenge biopsy/organoid RNA study",
+      "access_obtained": false,
+      "independent_validation": false
+    }
+  ],
+  "legacy_comparison": {
+    "digest_actions_run": 49115214479,
+    "baseline_candidates": 101,
+    "baseline_overlap_parent_codes": [],
+    "baseline_reviewed": 42,
+    "new_discovery_ids": [
+      "CED_downstream_injury_after_antigen_block",
+      "CSU_btk_recovery_serum_activity",
+      "EOE_CED_epithelial_recovery_contrast",
+      "EOE_cytokine_withdrawal_differentiation_recovery"
+    ]
+  },
+  "registry_receipt": "evidence/mechanism_driven_discovery_batch11/trial_registry_readbacks.json"
+}
