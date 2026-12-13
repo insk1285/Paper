@@ -29,3 +29,11 @@ class DeepDigestTest(unittest.TestCase):
             self.assertEqual(leads[0]["donor_exact_query_pmids"],["3","4"])
             self.assertEqual(s["adjacent_phenotype_exclusions"],1)
             self.assertEqual(s["validated_shared_mechanisms"],0)
+
+    def test_distinct_scope_exclusion_reasons(self):
+        from icd_deep_digest import excluded_scope
+        r={"adjacent_not_equivalent_codes":["A"],"nonprimary_context_codes":["B"],"protocol_only_codes":["C"]}
+        self.assertEqual(excluded_scope(r,"A"),"adjacent_phenotype_not_equivalent")
+        self.assertEqual(excluded_scope(r,"B"),"nonprimary_disease_context")
+        self.assertEqual(excluded_scope(r,"C"),"protocol_without_reported_outcome")
+        self.assertIsNone(excluded_scope(r,"D"))
