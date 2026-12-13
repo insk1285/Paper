@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "policy": "Source-specific selected section and abstract appraisal. No stored external full texts, no validated novelty or research readiness. Review priority is evidence relevance, not quotas.",
+  "sources": [
+    {
+      "id": "ais_metabolites",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8172289/",
+      "year": 2021,
+      "level": "selected_main_text_sections",
+      "locator": "Methods 2.1–2.3; Results 3.3–3.4; Data Availability",
+      "finding": "16 AIS/12 controls; untargeted plasma LC-MS/MS; 72 differential metabolites, selected with nominal p<0.05 and fold change; BMI, weight and BMD differed.",
+      "limitation": "Cross-sectional, small; adjusted effects and multiplicity not established from selected results; individual data on request."
+    },
+    {
+      "id": "ais_bone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35005449/",
+      "year": 2021,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Human spinal cancellous bone scRNA identifies distinct MSC/osteoblast/CPC states.",
+      "limitation": "Not paraspinal muscle, progression or experimental proof of inferred trajectories."
+    },
+    {
+      "id": "ais_myostatin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12988521/",
+      "year": 2026,
+      "level": "abstract_and_data_availability",
+      "locator": "Abstract; Data availability",
+      "finding": "Ten surgical AIS patients, paired sides; reanalysis of 5 paired bulk and prior scRNA plus mouse FAP and animal intervention supports myostatin/SMAD3 hypothesis.",
+      "limitation": "Severe surgical cases; reused public datasets not independent replication; mouse intervention not human therapy."
+    },
+    {
+      "id": "ais_ros",
+      "url": "https://www.nature.com/articles/s12276-026-01658-7",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Results; Fig. 1",
+      "finding": "Paired muscle and progenitor cells show increased ROS and reduced METTL3 on concave side; AIS 9 and congenital controls 10 in ROS measurement.",
+      "limitation": "Paired surgical samples, experimental model work does not prove early progression prediction."
+    },
+    {
+      "id": "ais_proteome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12860931/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Experimental Procedures, Study Design and Patient Cohort; Results, Plasma Proteome Characterization",
+      "finding": "304 discovery samples (235 AIS/69 controls), 67 validation (43 AIS/24 controls), different times at same hospital; 3 proteomic subtypes and reported progression-state model.",
+      "limitation": "Cross-sectional severity/model endpoints must be distinguished from observed future Cobb change. Same-center temporal validation is not multicenter external validation. No raw/supplement review."
+    },
+    {
+      "id": "ais_replication",
+      "url": "https://doi.org/10.1186/s12859-026-06772-x",
+      "year": 2026,
+      "level": "abstract_accepted_version",
+      "locator": "Abstract Results/Conclusions, accepted article 2026-12-09",
+      "finding": "144-gene score from 2 donors; independent bulk samples 5 and 7; pooled nominal signal lost with effective-length correction (p=.0649) and harmonized 117 genes (p=.0825). Bulk concordance persists but not robust score validation.",
+      "limitation": "Public-data reanalysis; accepted version, no supplements read; no AIS specificity or composition-independent mechanism established."
+    },
+    {
+      "id": "ais_multitissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42244182/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "Muscle and cartilage RNA-seq, known risk loci and functional enhancer assays at several AIS loci.",
+      "limitation": "Does not establish prospective progression prediction or matched plasma-protein mediation."
+    },
+    {
+      "id": "pe_metabolites",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272531/",
+      "year": 2023,
+      "level": "abstract_and_selected_main_text",
+      "locator": "Abstract Methods/Results; Limitations",
+      "finding": "19 APE, 35 NSTEMI, 14 healthy controls; serum UPLC-MS untargeted model using LASSO/logistic regression, reported AUC>0.9.",
+      "limitation": "Hospital selection, small sample, need multicenter and targeted assay validation; diagnostic model not subsequent CTEPH prediction."
+    },
+    {
+      "id": "pe_complement",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42874174/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "196 suspected PE, 89 confirmed; Olink inflammation panel and functional complement/coagulation assays identify proteomic endotypes and high-mortality cluster.",
+      "limitation": "Observational; no CTEPH-specific prospective endpoint or independent cohort verified from abstract. Mortality is not chronic obstruction."
+    },
+    {
+      "id": "pe_ccr2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42210291/",
+      "year": 2026,
+      "level": "abstract_and_figure_captions",
+      "locator": "Abstract; Figs 1–5 captions",
+      "finding": "32 CTEPH/20 healthy controls; 5 acute thrombus donors, 24,399 cells; MCP-1/CCR2/CD16 monocyte programs, histology and mouse perturbation.",
+      "limitation": "Separate human groups and selected thrombectomy donors; no within-person acute-to-chronic trajectory established; animal treatment does not imply human benefit."
+    },
+    {
+      "id": "pe_stress",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42956928/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract",
+      "finding": "60 acute PE (30 provoked and 30 unprovoked), 30 controls; serum UPR/apoptosis protein differences.",
+      "limitation": "Case-control, no independent longitudinal validation; provoking factors and severity confounding."
+    },
+    {
+      "id": "ards_mannose",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841460/",
+      "year": 2021,
+      "level": "selected_main_text_sections",
+      "locator": "Methods, Study Populations and Validation; Abstract",
+      "finding": "403 ARDS/1227 at-risk controls in MEARDS; MR mannose OR .64, 83 matched pairs measured metabolite validation.",
+      "limitation": "Genetic-proxy association and measured exposure association not randomized intervention; confirm cohort/instrument overlap and no reuse as independent genetic replication."
+    },
+    {
+      "id": "ards_gwas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516505/",
+      "year": 2025,
+      "level": "selected_main_text_sections",
+      "locator": "Methods, Study design; Results, Table 1",
+      "finding": "716 cases/4399 at-risk controls across GEN-SEP, SepNet, UKBB; rs116066418 near HMGCR OR 2.54, CI 1.83–3.54.",
+      "limitation": "Locus proximity not causal gene or direction of inhibition; three cohorts within published meta-analysis are not a new external replication."
+    },
+    {
+      "id": "ards_endotypes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688287/",
+      "year": 2021,
+      "level": "abstract",
+      "locator": "Abstract Methods",
+      "finding": "Independent application of latent class approach to VALID 624 and EARLI 335 observational cohorts, prior parsimonious classifier evaluated.",
+      "limitation": "Classifiers and risk are already investigated; drug-by-class interaction distinct."
+    },
+    {
+      "id": "ards_harp",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30078618/",
+      "year": 2018,
+      "level": "abstract",
+      "locator": "Abstract Findings",
+      "finding": "Secondary HARP-2 analysis of 539: hyperinflammatory class had favorable simvastatin signal.",
+      "limitation": "Overall trial neutral; retrospective subgroup signal is not prospective confirmation."
+    },
+    {
+      "id": "ards_sails",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317524/",
+      "year": 2018,
+      "level": "selected_main_text_sections",
+      "locator": "Abstract; Discussion",
+      "finding": "Secondary SAILS analysis did not find outcome benefit of rosuvastatin in hyperinflammatory class.",
+      "limitation": "Different drug and population from HARP-2; cannot infer universal statin response."
+    },
+    {
+      "id": "ards_il18",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9175337/",
+      "year": 2022,
+      "level": "selected_main_text_sections",
+      "locator": "Discussion; abstract source PMID 35672834",
+      "finding": "HARP-2 secondary analysis and macrophage assays already explore IL-18 and differential inflammasome response to simvastatin vs rosuvastatin.",
+      "limitation": "Same HARP-2 participants, not independent trial. Do not propose IL-18-only rediscovery."
+    },
+    {
+      "id": "ards_mr_new",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42305318/",
+      "year": 2026,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "Existing inflammatory cytokine/metabolite bidirectional MR and mediation screen.",
+      "limitation": "Summary-level MR and mediation assumptions require independent checking; no therapeutic causality."
+    },
+    {
+      "id": "ais_uncoil",
+      "url": "https://clinicaltrials.gov/study/NCT07634627",
+      "year": 2026,
+      "level": "registry_protocol",
+      "locator": "Study Overview; Enrollment; Primary Outcome Measures",
+      "finding": "Existing observational UNCOIL study started 2024-12-05, estimated 500 participants, protein markers and serial Cobb outcome at 6?12 months, retains DNA/RNA. Estimated primary completion December 2029.",
+      "limitation": "Registered protocol only; no observed outcomes. Generic longitudinal proteomics is already planned; exact assay and overlap must be reconciled."
+    },
+    {
+      "id": "ais_mirna",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12870172/",
+      "year": 2026,
+      "level": "selected_main_text_sections",
+      "locator": "Methods Patient cohort and controls; Abstract Results",
+      "finding": "114 pediatric IS patients, 89 controls; 24-month follow-up, corset treatment; 7-miRNA prognostic signature AUC .83 and internal LOOCV.",
+      "limitation": "Juvenile and adolescent IS; end-of-follow-up Cobb groups not necessarily change from baseline; no external validation established."
+    },
+    {
+      "id": "ais_clinical_model",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39287215/",
+      "year": 2024,
+      "level": "abstract",
+      "locator": "Abstract Methods/Results",
+      "finding": "127 patients in final prognostic model; Cobb progression >6 degrees, concordance .79; Risser, Cobb, pSAQ, menarche and treatment exposure relevant.",
+      "limitation": "Internal prognostic model; use clinical model as comparator, not independent proof of molecular prediction."
+    },
+    {
+      "id": "pe_focus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9492241/",
+      "year": 2022,
+      "level": "selected_main_text_sections",
+      "locator": "Methods Study design; Results Co-primary outcomes; Table 2",
+      "finding": "17 centers, 1017 analyzed; CTEPH diagnosed in 16; estimated 2-year cumulative incidence 2.3%; PPEI 16.0% among evaluable cohort.",
+      "limitation": "CTEPH rare; study already establishes standardized follow-up. Need sufficient events and differentiate persistent perfusion defect, impairment and confirmed CTEPH."
+    }
+  ],
+  "decisions": [
+    {
+      "code": "M41",
+      "research_type": "metabolomics",
+      "decision": "reformulate",
+      "overlap": "Existing plasma metabolomics already compares AIS vs controls. UNCOIL already plans longitudinal protein/progression analysis; prospective miRNA and clinical risk models also published.",
+      "residual_question": "Prospective targeted metabolite signature for future Cobb progression beyond growth, BMI and maturity, with independent validation.",
+      "evidence_ids": [
+        "ais_metabolites",
+        "ais_proteome",
+        "ais_uncoil",
+        "ais_mirna",
+        "ais_clinical_model"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Metabolite and pathway differences in Scoliosis",
+      "candidate_identity_sha256": "2c4070843c847f0e83d84a8b9aac926d11835b36d857874a993a44804c38bbe3",
+      "evidence_context_sha256": "be340b1d7e826340f52f9d9a88e914017764de227b121ac11d651daf3ad93ed7"
+    },
+    {
+      "code": "M41",
+      "research_type": "multiomics",
+      "decision": "reformulate",
+      "overlap": "Muscle/cartilage molecular analyses and circulating protein signatures already exist; unpaired tissues cannot establish cross-layer association. UNCOIL already plans longitudinal protein/progression analysis; prospective miRNA and clinical risk models also published.",
+      "residual_question": "Patient-matched targeted plasma/clinical trajectories with a prespecified cross-layer score; tissue only in ethically justified subset.",
+      "evidence_ids": [
+        "ais_multitissue",
+        "ais_proteome",
+        "ais_myostatin",
+        "ais_uncoil",
+        "ais_mirna",
+        "ais_clinical_model"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cross-layer molecular associations in Scoliosis",
+      "candidate_identity_sha256": "2e80154ef2e84382f8c8604a9a4458d2a4eb8cce19d7868a409605ef8e4b8acd",
+      "evidence_context_sha256": "be340b1d7e826340f52f9d9a88e914017764de227b121ac11d651daf3ad93ed7"
+    },
+    {
+      "code": "M41",
+      "research_type": "proteomics",
+      "decision": "hold_for_competing_protocol_differentiation",
+      "overlap": "Large discovery and same-center temporal validation, molecular subtyping and progression-state prediction already published. UNCOIL already plans longitudinal protein/progression analysis; prospective miRNA and clinical risk models also published.",
+      "residual_question": "Generic longitudinal proteomics overlaps UNCOIL. Compare protocols, assays, locked models and intended estimands; only pursue a distinct, evidence-backed incremental or external validation question.",
+      "evidence_ids": [
+        "ais_proteome",
+        "ais_uncoil",
+        "ais_mirna",
+        "ais_clinical_model"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Scoliosis",
+      "candidate_identity_sha256": "00753e5a3b08019ba2ba2c25d05b8c54aaaa75983e181cd2fef86f72d58734b7",
+      "evidence_context_sha256": "be340b1d7e826340f52f9d9a88e914017764de227b121ac11d651daf3ad93ed7"
+    },
+    {
+      "code": "M41",
+      "research_type": "single_cell",
+      "decision": "reformulate",
+      "overlap": "Bone and muscle cellular studies already exist; replication of muscle signature limited.",
+      "residual_question": "Independent donor-level validation of specified cell states, distinguishing baseline severity, tissue composition and future progression.",
+      "evidence_ids": [
+        "ais_bone",
+        "ais_myostatin",
+        "ais_ros",
+        "ais_replication"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cell-type-specific disease state in Scoliosis",
+      "candidate_identity_sha256": "0ca153063f273355b20742649039c21b0863abb471960188b7aec23351fd9394",
+      "evidence_context_sha256": "be340b1d7e826340f52f9d9a88e914017764de227b121ac11d651daf3ad93ed7"
+    },
+    {
+      "code": "M41",
+      "research_type": "transcriptomics",
+      "decision": "reformulate",
+      "overlap": "Published multicellular signature and cross-cohort comparisons with sensitivity limitations.",
+      "residual_question": "Prespecified side/level matched donor-level analysis of a locked signal, with RNA quality/composition and independent clinical endpoint.",
+      "evidence_ids": [
+        "ais_replication",
+        "ais_multitissue",
+        "ais_myostatin"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Disease-relevant expression signature in Scoliosis",
+      "candidate_identity_sha256": "b7ff35cdf34a13a8c60311529a1307415d3d6bf7a851eb76804df38c3e66c13d",
+      "evidence_context_sha256": "be340b1d7e826340f52f9d9a88e914017764de227b121ac11d651daf3ad93ed7"
+    },
+    {
+      "code": "I26",
+      "research_type": "metabolomics",
+      "decision": "reformulate",
+      "overlap": "Serum diagnostic metabolomic models already studied.",
+      "residual_question": "Targeted metabolite trajectory after objectively confirmed APE, association with residual perfusion defects and independent validation.",
+      "evidence_ids": [
+        "pe_metabolites",
+        "pe_ccr2",
+        "pe_focus"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Metabolite and pathway differences in Pulmonary embolism",
+      "candidate_identity_sha256": "3d93f764f179a6181db1ad72f92f1fe7365cd313baaf397141dd8e4edcd2a747",
+      "evidence_context_sha256": "e07a3b1d7d53e1ee24c24a1c18377b4d517015608b62782554a5baa176ce4521"
+    },
+    {
+      "code": "I26",
+      "research_type": "multiomics",
+      "decision": "reformulate",
+      "overlap": "Existing proteomics/endotypes, metabolism and multi-level monocyte mechanism studies.",
+      "residual_question": "Same-patient longitudinal complement activity, metabolite and monocyte state models for chronic obstruction; incremental benefit over clinical baseline.",
+      "evidence_ids": [
+        "pe_complement",
+        "pe_metabolites",
+        "pe_ccr2",
+        "pe_focus"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cross-layer molecular associations in Pulmonary embolism",
+      "candidate_identity_sha256": "21dac21a143874b14f77a3c331e1b5e8c0225bb6be0b120a288a6225f367e2f1",
+      "evidence_context_sha256": "e07a3b1d7d53e1ee24c24a1c18377b4d517015608b62782554a5baa176ce4521"
+    },
+    {
+      "code": "I26",
+      "research_type": "proteomics",
+      "decision": "reformulate",
+      "overlap": "Complement-related high-mortality protein endotype already published.",
+      "residual_question": "Externally validate locked complement/functional marker trajectory for chronic obstruction distinct from mortality and recurrent VTE.",
+      "evidence_ids": [
+        "pe_complement",
+        "pe_stress",
+        "pe_ccr2",
+        "pe_focus"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Protein-level disease signature in Pulmonary embolism",
+      "candidate_identity_sha256": "1beaef3d16caab7ef0322f8c33f7c8524f86eb8416ed56e4c8c5a9ee0fff5353",
+      "evidence_context_sha256": "e07a3b1d7d53e1ee24c24a1c18377b4d517015608b62782554a5baa176ce4521"
+    },
+    {
+      "code": "I26",
+      "research_type": "single_cell",
+      "decision": "reformulate",
+      "overlap": "Human acute thrombi and profibrotic monocyte axis already characterized.",
+      "residual_question": "Longitudinal blood monocyte signature linked to post-PE remodeling; thrombus sampling only when clinically indicated; independent donor inference.",
+      "evidence_ids": [
+        "pe_ccr2",
+        "pe_complement",
+        "pe_focus"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Cell-type-specific disease state in Pulmonary embolism",
+      "candidate_identity_sha256": "84ca2ed9d79cf2823a9b1655ef011fbc152a91c41237f413da490320ac968c6c",
+      "evidence_context_sha256": "e07a3b1d7d53e1ee24c24a1c18377b4d517015608b62782554a5baa176ce4521"
+    },
+    {
+      "code": "I26",
+      "research_type": "transcriptomics",
+      "decision": "reformulate",
+      "overlap": "Thrombus transcriptional programs and profibrotic monocytes already described.",
+      "residual_question": "Evaluate a locked monocyte program over follow-up with donor-level model and independent perfusion/function outcomes.",
+      "evidence_ids": [
+        "pe_ccr2",
+        "pe_focus"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Disease-relevant expression signature in Pulmonary embolism",
+      "candidate_identity_sha256": "36fb530895bdb54380b140a4d85692a4a8f9244a8563ab63ef57e293c427c7fa",
+      "evidence_context_sha256": "e07a3b1d7d53e1ee24c24a1c18377b4d517015608b62782554a5baa176ce4521"
+    },
+    {
+      "code": "J80",
+      "research_type": "gwas",
+      "decision": "reformulate",
+      "overlap": "Existing 3-cohort susceptibility GWAS and independent inflammatory classes.",
+      "residual_question": "Etiology-specific reproducibility of existing loci using independent at-risk controls and harmonized ARDS definition; do not relabel discovery replication.",
+      "evidence_ids": [
+        "ards_gwas",
+        "ards_endotypes"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetic association and replication in Adult respiratory distress syndrome",
+      "candidate_identity_sha256": "f189120759c0e2f2c28c3fc2b290b438bd6970ce59259433e86b63ac423f0632",
+      "evidence_context_sha256": "aafd388aef401f4bbc88a136e530846661be82a278b60bdac64fa8a6d7cd6f93"
+    },
+    {
+      "code": "J80",
+      "research_type": "mr",
+      "decision": "hold_for_specific_exposure_and_independence",
+      "overlap": "Mannose and broad metabolite/cytokine MR already investigated; unspecified exposure cannot be novelty assessed.",
+      "residual_question": "Specify distinct biologically justified exposure, independent outcome GWAS, instrument strength/overlap and colocalization where relevant before analysis.",
+      "evidence_ids": [
+        "ards_mannose",
+        "ards_mr_new",
+        "ards_gwas"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetically proxied exposure and disease outcome in Adult respiratory distress syndrome",
+      "candidate_identity_sha256": "5a33ee4aab0731648e5cde7c380c2e7056c1ffad7dda9cdb392f214adc51e810",
+      "evidence_context_sha256": "aafd388aef401f4bbc88a136e530846661be82a278b60bdac64fa8a6d7cd6f93"
+    },
+    {
+      "code": "J80",
+      "research_type": "drug_target_mr",
+      "decision": "hold_for_target_direction_and_contradictory_evidence",
+      "overlap": "HMGCR region association and prior statin trials/secondary biomarker work; proximal locus is not functional inhibition evidence.",
+      "residual_question": "Require tissue-relevant cis QTL, allele direction, locus fine mapping/colocalization and no sample overlap; distinguish drug-specific pharmacology and prospective trial interaction.",
+      "evidence_ids": [
+        "ards_gwas",
+        "ards_harp",
+        "ards_sails",
+        "ards_il18"
+      ],
+      "validated_novelty": false,
+      "research_ready": false,
+      "original_question": "Genetic proxy of a candidate target in Adult respiratory distress syndrome",
+      "candidate_identity_sha256": "b6fedb72f5a43f30a75b7c714e6d42e7b47d70af53864910b2a3986b22cfb8d7",
+      "evidence_context_sha256": "aafd388aef401f4bbc88a136e530846661be82a278b60bdac64fa8a6d7cd6f93"
+    }
+  ],
+  "designs": [
+    {
+      "id": "ais_prospective",
+      "code": "M41",
+      "scope": "Untreated or newly managed AIS with baseline growth/maturity and serial standardized imaging; not congenital scoliosis",
+      "question": "Does a locked plasma marker panel add prediction of future curve progression over clinical baseline?",
+      "primary_endpoint": "Prespecified clinically meaningful Cobb progression over 12–24 months, adjudicated blinded to assays; account for bracing and surgery.",
+      "analysis": "Development vs external site holdout; locked model; compare calibration, discrimination and incremental prediction against baseline Cobb, age, sex, Risser/Sanders and BMI. Plan sample size from event incidence and model complexity, not case-control AUC.",
+      "falsifier": "No reproducible incremental performance, or outcome/time confounding.",
+      "dependency": "HOLD: UNCOIL already plans longitudinal protein/progression analysis; compare exact outcomes, proteins, cohorts and models. Establish distinctive, nonduplicative validation or collaboration first. Include known clinical and miRNA comparator evidence.",
+      "evidence_ids": [
+        "ais_proteome",
+        "ais_replication",
+        "ais_metabolites",
+        "ais_uncoil",
+        "ais_mirna",
+        "ais_clinical_model"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "pe_resolution",
+      "code": "I26",
+      "scope": "Objectively confirmed acute PE; separate provoked, unprovoked and coexisting cancer; do not equate CTEPH with residual perfusion defect",
+      "question": "Does serial complement activity and monocyte state improve prediction of persistent pulmonary vascular obstruction?",
+      "primary_endpoint": "Prespecified 3–6 month residual perfusion/obstruction, clinically confirmed CTEPH separate secondary outcome; account for death and recurrent VTE.",
+      "analysis": "Baseline and standardized follow-up blood; targeted assays and donor-level monocyte analysis; compare locked incremental model to baseline severity, anticoagulation, comorbidity and time. Independent center validation; avoid causal claims from observational associations. FOCUS observed only 16 confirmed CTEPH events among 1017 patients. Power using event rate for selected primary endpoint; do not use confirmed CTEPH as a high-dimensional discovery endpoint without multicenter event accrual. Evaluate endpoint adjudication and competing risk.",
+      "falsifier": "No incremental prediction after clinical adjustment, or independent cohort does not replicate.",
+      "dependency": "Confirm existing longitudinal CTEPH biomarkers, sample timing and access; prospectively collect if necessary. Existing FOCUS follow-up and PPEI criteria must serve as comparator/context, not be rediscovered.",
+      "evidence_ids": [
+        "pe_complement",
+        "pe_ccr2",
+        "pe_metabolites",
+        "pe_focus"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "ards_target",
+      "code": "J80",
+      "scope": "Etiology-defined ARDS versus at-risk ICU controls; not mortality or COVID alone",
+      "question": "Does a causal gene-specific regulatory signal support an ARDS susceptibility mechanism distinct from clinical statin pharmacology?",
+      "primary_endpoint": "Etiology-stratified ARDS susceptibility in independent at-risk cohort",
+      "analysis": "Review fine mapping, allele harmonization and cis eQTL/pQTL, tissue match, conditional colocalization and independent GWAS; report null or ambiguous outcomes. Do not extrapolate MR to short-term therapy; existing contradictory trials constrain translation.",
+      "falsifier": "No independent association or credible shared causal signal, inadequate instrument, unresolved direction or overlap.",
+      "dependency": "Verify summary statistics, instrument strength and ancestry-matched LD; no MR execution yet.",
+      "evidence_ids": [
+        "ards_gwas",
+        "ards_harp",
+        "ards_sails",
+        "ards_il18"
+      ],
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "source_run": 49110662377
+}
