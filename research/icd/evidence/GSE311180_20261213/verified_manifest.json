@@ -1,0 +1,409 @@
+{
+  "accession": "GSE311180",
+  "source_run": 49081778579,
+  "matrix_file": {
+    "accession": "GSE311180",
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311180/suppl/GSE311180_TPM_allSamples.txt.gz",
+    "compressed_sha256": "b344f80f289d7f3ca9450ed4b8da80f62fb35d24fbc6957d5e2f5f5605522fd5",
+    "compressed_bytes": 1927875,
+    "uncompressed_bytes": 4437006,
+    "feature_rows": 26260,
+    "column_count": 25,
+    "width_mismatch_rows": 0,
+    "file_kind": "TPM, not raw count matrix",
+    "downloaded": true,
+    "cohort_independence_verified": false,
+    "differential_expression_performed": false
+  },
+  "metadata_file": {
+    "accession": "GSE311180",
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311180/soft/GSE311180_family.soft.gz",
+    "sha256": "bf4dd6c2711da12ab0eaeaa228c3b1733bc8d886d406a7198295f4016309cd39",
+    "bytes": 4029,
+    "sample_count": 21,
+    "exact_label_matched_samples": 20
+  },
+  "registry_samples": [
+    {
+      "gsm": "GSM9320745",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 1,
+      "declared_library": "DR35",
+      "exact_matrix_column": "DR35"
+    },
+    {
+      "gsm": "GSM9320746",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 2,
+      "declared_library": "DR144",
+      "exact_matrix_column": "DR144"
+    },
+    {
+      "gsm": "GSM9320747",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 3,
+      "declared_library": "DR113",
+      "exact_matrix_column": "DR113"
+    },
+    {
+      "gsm": "GSM9320748",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 4,
+      "declared_library": "DR115",
+      "exact_matrix_column": "DR115"
+    },
+    {
+      "gsm": "GSM9320749",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 5,
+      "declared_library": "DR118",
+      "exact_matrix_column": "DR118"
+    },
+    {
+      "gsm": "GSM9320750",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 6,
+      "declared_library": "DR145",
+      "exact_matrix_column": "DR145"
+    },
+    {
+      "gsm": "GSM9320751",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 7,
+      "declared_library": "DR146",
+      "exact_matrix_column": "DR146"
+    },
+    {
+      "gsm": "GSM9320752",
+      "diagnosis": "AIS",
+      "side": "concave",
+      "study_local_donor": 8,
+      "declared_library": "DR147",
+      "exact_matrix_column": "DR147"
+    },
+    {
+      "gsm": "GSM9320753",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 2,
+      "declared_library": "DR73",
+      "exact_matrix_column": "DR73"
+    },
+    {
+      "gsm": "GSM9320754",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 3,
+      "declared_library": "DR140",
+      "exact_matrix_column": "DR140"
+    },
+    {
+      "gsm": "GSM9320755",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 4,
+      "declared_library": "DR141",
+      "exact_matrix_column": "DR141"
+    },
+    {
+      "gsm": "GSM9320756",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 5,
+      "declared_library": "DR148",
+      "exact_matrix_column": "DR148"
+    },
+    {
+      "gsm": "GSM9320757",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 6,
+      "declared_library": "DR75",
+      "exact_matrix_column": "DR75"
+    },
+    {
+      "gsm": "GSM9320758",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 8,
+      "declared_library": "DR50",
+      "exact_matrix_column": "DR50"
+    },
+    {
+      "gsm": "GSM9320759",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 9,
+      "declared_library": "DR81",
+      "exact_matrix_column": "DR81"
+    },
+    {
+      "gsm": "GSM9320760",
+      "diagnosis": "AIS",
+      "side": "convex",
+      "study_local_donor": 10,
+      "declared_library": "DR100",
+      "exact_matrix_column": "DR100"
+    },
+    {
+      "gsm": "GSM9320761",
+      "diagnosis": "control",
+      "side": null,
+      "study_local_donor": 1,
+      "declared_library": "DR51",
+      "exact_matrix_column": "DR51"
+    },
+    {
+      "gsm": "GSM9320762",
+      "diagnosis": "control",
+      "side": null,
+      "study_local_donor": 2,
+      "declared_library": "DR111",
+      "exact_matrix_column": "DR111"
+    },
+    {
+      "gsm": "GSM9320763",
+      "diagnosis": "control",
+      "side": null,
+      "study_local_donor": 3,
+      "declared_library": "DR112",
+      "exact_matrix_column": null
+    },
+    {
+      "gsm": "GSM9320764",
+      "diagnosis": "control",
+      "side": null,
+      "study_local_donor": 4,
+      "declared_library": "DR152",
+      "exact_matrix_column": "DR152"
+    },
+    {
+      "gsm": "GSM9320765",
+      "diagnosis": "control",
+      "side": null,
+      "study_local_donor": 5,
+      "declared_library": "DR154",
+      "exact_matrix_column": "DR154"
+    }
+  ],
+  "exact_matched_samples": 20,
+  "unmatched_matrix_columns": [
+    "DR132",
+    "DR136",
+    "DR82",
+    "RD112"
+  ],
+  "unmatched_registry_samples": [
+    {
+      "gsm": "GSM9320763",
+      "declared_library": "DR112"
+    }
+  ],
+  "exact_matched_ais_paired_donors": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "exact_matched_ais_unpaired_donors": [
+    1,
+    7,
+    9,
+    10
+  ],
+  "exact_matched_controls": 4,
+  "feature_name_duplicates": 0,
+  "unique_feature_names": 26260,
+  "column_qc": {
+    "DR35": {
+      "finite_nonnegative": 26259,
+      "zero": 11523,
+      "sum_tpm": 1000000.0000249976,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR113": {
+      "finite_nonnegative": 26259,
+      "zero": 8395,
+      "sum_tpm": 1000000.0000149974,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR115": {
+      "finite_nonnegative": 26259,
+      "zero": 8777,
+      "sum_tpm": 999999.9999839999,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR118": {
+      "finite_nonnegative": 26259,
+      "zero": 8539,
+      "sum_tpm": 999999.9999380003,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR144": {
+      "finite_nonnegative": 26259,
+      "zero": 9945,
+      "sum_tpm": 1000000.0000149924,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR145": {
+      "finite_nonnegative": 26259,
+      "zero": 9324,
+      "sum_tpm": 1000005.4407800001,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR146": {
+      "finite_nonnegative": 26259,
+      "zero": 9257,
+      "sum_tpm": 1000000.0000130022,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR147": {
+      "finite_nonnegative": 26259,
+      "zero": 9294,
+      "sum_tpm": 1000000.0000529977,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR50": {
+      "finite_nonnegative": 26260,
+      "zero": 9694,
+      "sum_tpm": 1000009.7153089991,
+      "invalid_values": {}
+    },
+    "DR73": {
+      "finite_nonnegative": 26260,
+      "zero": 8524,
+      "sum_tpm": 1000014.1855350011,
+      "invalid_values": {}
+    },
+    "DR75": {
+      "finite_nonnegative": 26260,
+      "zero": 8853,
+      "sum_tpm": 1000005.8649219995,
+      "invalid_values": {}
+    },
+    "DR81": {
+      "finite_nonnegative": 26260,
+      "zero": 8559,
+      "sum_tpm": 1000009.1255260004,
+      "invalid_values": {}
+    },
+    "DR100": {
+      "finite_nonnegative": 26260,
+      "zero": 9158,
+      "sum_tpm": 1000007.5450750038,
+      "invalid_values": {}
+    },
+    "DR140": {
+      "finite_nonnegative": 26260,
+      "zero": 9250,
+      "sum_tpm": 1000012.711172002,
+      "invalid_values": {}
+    },
+    "DR141": {
+      "finite_nonnegative": 26260,
+      "zero": 9270,
+      "sum_tpm": 1000006.975983997,
+      "invalid_values": {}
+    },
+    "DR148": {
+      "finite_nonnegative": 26260,
+      "zero": 10588,
+      "sum_tpm": 1000003.2466679994,
+      "invalid_values": {}
+    },
+    "DR111": {
+      "finite_nonnegative": 26259,
+      "zero": 9816,
+      "sum_tpm": 999999.999995,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "RD112": {
+      "finite_nonnegative": 26259,
+      "zero": 8852,
+      "sum_tpm": 1000000.0000200013,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR152": {
+      "finite_nonnegative": 26259,
+      "zero": 9804,
+      "sum_tpm": 1000000.0000170008,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR154": {
+      "finite_nonnegative": 26259,
+      "zero": 9447,
+      "sum_tpm": 1000000.000067997,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR51": {
+      "finite_nonnegative": 26259,
+      "zero": 9591,
+      "sum_tpm": 1000000.0000439945,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR132": {
+      "finite_nonnegative": 26259,
+      "zero": 11957,
+      "sum_tpm": 999999.9999759954,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR136": {
+      "finite_nonnegative": 26259,
+      "zero": 8401,
+      "sum_tpm": 1000000.0000350012,
+      "invalid_values": {
+        "empty": 1
+      }
+    },
+    "DR82": {
+      "finite_nonnegative": 26259,
+      "zero": 8644,
+      "sum_tpm": 999999.9999550034,
+      "invalid_values": {
+        "empty": 1
+      }
+    }
+  },
+  "decision": "sample_identity_and_matrix_value_discrepancies_require_review_before_case_control_analysis",
+  "unmatched_columns_used": false,
+  "count_based_differential_expression_performed": false,
+  "independent_cohort_verified": false,
+  "analysis_ready": false
+}

@@ -38,3 +38,13 @@ class FeasibilityReviewTest(unittest.TestCase):
         self.source["evidence_kind"]="model_matching_assay"
         s,_,_=self.fixture()
         self.assertEqual(s["direct_patient_assay_registry_leads"],0)
+
+    def test_snapshot_bound_supplement_does_not_change_historical_replay(self):
+        supplement=self.r|{"code":"M42","review_source_run":2}
+        self.reg["supplemental_reviews"]=[supplement]
+        s,_,_=self.fixture(run=1)
+        self.assertEqual(s["supplemental_review_entries"],0)
+        s,rows,_=self.fixture(run=2,candidates=[self.c,self.c|{"code":"M42"}])
+        self.assertEqual(s["current_snapshot_priority_reviews"],1)
+        self.assertEqual(s["priority_reviews_recheck_required"],1)
+        self.assertEqual(s["supplemental_review_entries"],1)
