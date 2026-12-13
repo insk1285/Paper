@@ -29,3 +29,14 @@ class Readout(unittest.TestCase):
         self.assertEqual(rows[0]["abstract_available_exact_query_pmids"],1)
         self.assertEqual(len(rows[0]["dataset_roles"]),3)
         self.assertFalse(rows[0]["validated_novelty"])
+
+    def test_collection_diagnostic_preserves_expansion_hold(self):
+        from icd_evidence_readout import collection_diagnostic
+        e={"stop":"source_stop","source_error":{"error":"'count'"},"in_flight_scope":"literal","in_flight_query_sha256":"x"}
+        result=collection_diagnostic({"stop":"complete"},e,{"stop":"batch_limit"},[[{"query_sha256":"x","code":"F20","metrics":["question:gwas_eas_component_2"]}]])
+        self.assertTrue(result["requires_source_review"])
+        self.assertFalse(result["automatic_retry_allowed"])
+        self.assertEqual(result["expansion_hold"]["code"],"F20")
+        self.assertEqual(result["expansion_hold"]["category"],"esearch_missing_count")
+        self.assertEqual(result["expansion_hold"]["query_identity_matches"],1)
+        self.assertFalse(collection_diagnostic({"stop":"complete"},{"stop":"batch_limit"},{"stop":"batch_limit"},[])["requires_source_review"])

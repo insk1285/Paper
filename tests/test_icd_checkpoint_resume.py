@@ -97,3 +97,38 @@ class ResumeSafety(unittest.TestCase):
         with patch("icd_checkpoint_collect._fetch_once",return_value=fail) as req,patch("icd_checkpoint_collect.in_window",side_effect=[True,False]),patch("icd_checkpoint_collect.time.sleep"):
             self.assertEqual(fetch("test"),fail)
             self.assertEqual(req.call_count,1)
+
+    def test_esearch_shape_diagnostics_never_invent_zero(self):
+        from icd_checkpoint_collect import esearch_shape
+        import json
+        for payload,category,retryable in [
+            ({"esearchresult":{"retmax":"10","idlist":[]}},"esearch_missing_count",True),
+            ({"esearchresult":{"ERROR":"backend error"}},"esearch_missing_count",False),
+            ({"esearchresult":{"idlist":[],"errorlist":{"error":"rate limit"}}},"esearch_missing_count",False),
+            ({"error":"API rate limit exceeded"},"esearch_source_reported_error",False),
+            ({"esearchresult":{"count":True}},"esearch_invalid_count",False),
+            ({"esearchresult":{"count":-1}},"esearch_invalid_count",False),
+            ({},"esearch_missing_result",False),
+        ]:
+            result=esearch_shape(payload,json.dumps(payload).encode())
+            self.assertEqual(result["error_category"],category)
+            self.assertIsNone(result["count"])
+            self.assertEqual(result["status"],"source_stop")
+            self.assertEqual(result.get("retryable_shape",False),retryable)
+        self.assertIsNone(esearch_shape({"esearchresult":{"count":"0","idlist":[]}},b"x"))
+
+    def test_missing_count_single_bounded_retry(self):
+        from unittest.mock import patch
+        from icd_checkpoint_collect import fetch
+        fail={"status":"source_stop","count":None,"error_category":"esearch_missing_count","retryable_shape":True,"retry_after":None}
+        with patch("icd_checkpoint_collect._fetch_once",return_value=fail) as req,patch("icd_checkpoint_collect.in_window",return_value=True),patch("icd_checkpoint_collect.time.sleep") as delay:
+            result=fetch("test")
+        self.assertEqual(req.call_count,2)
+        delay.assert_called_once_with(30)
+        self.assertEqual(result["status"],"source_stop")
+        self.assertIsNone(result["count"])
+        for invalid in [fail|{"retryable_shape":False},fail|{"retry_after":"120"}]:
+            with patch("icd_checkpoint_collect._fetch_once",return_value=invalid) as req,patch("icd_checkpoint_collect.in_window",return_value=True),patch("icd_checkpoint_collect.time.sleep") as delay:
+                self.assertEqual(fetch("test"),invalid)
+                self.assertEqual(req.call_count,1)
+                delay.assert_not_called()

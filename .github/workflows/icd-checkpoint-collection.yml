@@ -129,6 +129,28 @@ jobs:
           assert report["unique_pmids"]==21135 and report["enriched_records"]==7180 and report["new_pubmed_requests"]==0
           print("ICD_ACTUAL_RECOVERY_VERIFIED",json.dumps({"pmids":s["unique_pmid_index"],"enriched":len(records),"source_hold_preserved":True,"new_pubmed_requests":0}))
           PY
+      - name: Verify latest partial checkpoint and source diagnostic (PR only)
+        if: github.event_name == 'pull_request'
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/49066004055" | jq -e '.conclusion=="failure" and .head_sha=="c9373d72a1742faea443f93e039bfdcb23686c24"'
+          gh run download 49066004055 --name icd-destination-checkpoint --dir latest-partial
+          sha256sum latest-partial/paper_checkpoint.json latest-partial/expansion/checkpoint.json latest-partial/checkpoint.jsonl > latest-partial.sha256
+          PYTHONPATH=src python src/icd_evidence_readout.py --plan plan --checkpoint latest-partial --source-run 49066004055 --output latest-review
+          sha256sum -c latest-partial.sha256
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("latest-review")
+          s=json.loads((p/"summary.json").read_text())
+          d=s["collection_source_diagnostic"]
+          h=d["expansion_hold"]
+          assert (s["unique_pmids"],s["enriched_records"],s["new_pubmed_requests"])==(26840,15392,0)
+          assert d["requires_source_review"] and not d["automatic_retry_allowed"]
+          assert h["code"]=="F20" and h["scope"]=="literal" and h["category"]=="esearch_missing_count" and h["query_identity_matches"]==1
+          assert h["query_sha256"]=="73a733b2327ddfa4a8ecd3eb1e922f8aab74837748a8e04ef1165347b3a60bbd"
+          print("ICD_PARTIAL_SOURCE_DIAGNOSTIC_VERIFIED",json.dumps(d))
+          PY
       - name: Execute up to six sequential checkpoint batches
         run: |
           set -euo pipefail

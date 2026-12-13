@@ -67,6 +67,29 @@ def sample_ids(payload,count):
         raise ValueError("invalid PMID sample")
     return ids
 
+def esearch_shape(payload,raw,retry_after=None):
+    """Classify structural failures without recording arbitrary source text."""
+    def fail(category,**extra):
+        return dict(status="source_stop",count=None,error_category=category,
+            response_sha256=hashlib.sha256(raw).hexdigest(),retry_after=retry_after,**extra)
+    if not isinstance(payload,dict):return fail("esearch_invalid_envelope")
+    if any(k.lower() in {"error","errors","message"} for k in payload):
+        return fail("esearch_source_reported_error")
+    r=payload.get("esearchresult")
+    if not isinstance(r,dict):return fail("esearch_missing_result")
+    if "count" not in r:
+        expected={"retmax","retstart","idlist","translationset","querytranslation","translationstack","warninglist","errorlist","querykey","webenv"}
+        # Only a structurally recognizable response without explicit notices
+        # qualifies for one bounded retry. Unknown/explicit errors stay held.
+        retryable=(bool(set(r)&{"retmax","retstart","idlist"}) and set(r)<=expected
+            and not r.get("warninglist") and not r.get("errorlist"))
+        return fail("esearch_missing_count",retryable_shape=retryable)
+    n=r["count"]
+    if type(n) is not int and not (isinstance(n,str) and n.isascii() and n.isdecimal()):
+        return fail("esearch_invalid_count")
+    if int(n)<0:return fail("esearch_invalid_count")
+    return None
+
 def _fetch_once(q):
     params=dict(db="pubmed",term=q,retmode="json",retmax=10,sort="relevance",tool="ICDResearchEvidence")
     if os.environ.get("NCBI_EMAIL"):params["email"]=os.environ["NCBI_EMAIL"]
@@ -74,12 +97,13 @@ def _fetch_once(q):
     time.sleep(1.2)
     try:
         req=urllib.request.Request(url,headers={"User-Agent":"ICDResearchEvidence/1.0"})
-        with urllib.request.urlopen(req,timeout=45) as f: raw=f.read(2000001)
+        with urllib.request.urlopen(req,timeout=45) as f:
+            raw=f.read(2000001);retry_after=f.headers.get("Retry-After")
         if len(raw)>2000000:raise ValueError("oversized")
         d=json.loads(raw)
-        if d.get("error"):raise ValueError(str(d["error"]))
+        failure=esearch_shape(d,raw,retry_after)
+        if failure:return failure
         r=d["esearchresult"];n=int(r["count"])
-        if n<0:raise ValueError("negative count")
         w=r.get("warninglist",{});e=r.get("errorlist",{})
         from icd_query_evidence import classify,only_no_items
         # For a candidate zero, validate the actual returned sample rather than
@@ -94,17 +118,20 @@ def _fetch_once(q):
         return dict(status="source_stop",count=None,error=str(e))
 
 # A bounded retry applies only to read-only ESearch requests. Rate limits,
-# Retry-After, malformed responses and identity failures remain hard holds.
+# Retry-After, explicit errors and identity failures remain hard holds.
 TRANSIENT_HTTP={500,502,503,504}
 TRANSIENT_DELAYS=(10,30)
 
 def fetch(q):
     answer=_fetch_once(q)
     for i,delay in enumerate(TRANSIENT_DELAYS,1):
-        if (answer.get("status")!="source_stop" or answer.get("http_status") not in TRANSIENT_HTTP
+        http=answer.get("http_status") in TRANSIENT_HTTP
+        shape=(i==1 and answer.get("error_category")=="esearch_missing_count" and answer.get("retryable_shape") is True)
+        if (answer.get("status")!="source_stop" or not (http or shape)
             or answer.get("retry_after") is not None or not in_window()):
             break
-        time.sleep(delay)
+        # An incomplete success envelope gets at most one delayed attempt.
+        time.sleep(30 if shape else delay)
         if not in_window():break
         answer=_fetch_once(q)
         answer["transient_retries"]=i
