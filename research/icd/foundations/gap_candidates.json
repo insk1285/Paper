@@ -1,0 +1,127 @@
+{
+  "schema_note": "Mirrors question_inventory.json fields; not merged into the shared ledger. Classification-methodology track, separate from disease-mechanism questions.",
+  "as_of": "2026-12-13",
+  "validated_novelty": 0,
+  "questions": [
+    {
+      "id": "ICDSYS_G6_bibliometric_volume_sensitivity_to_icd_mapping",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Research-volume ranks across ICD categories vary with classification/mapping method (title query vs MONDO-MeSH crosswalk vs ICD-11 route)",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G1_icd10_to_icd11_comparability_loss_atlas",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Category/chapter-level loss of comparability when moving ICD-10 2019 scope to ICD-11 MMS (1:1, 1:N, N:1, unmappable, residual)",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G5_diseases_without_dedicated_icd_code",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Literature-active disease concepts (MONDO/MeSH) lacking a dedicated ICD-10 code and whether ICD-11 resolves them",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 2,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G4_korean_claims_icd_validity_by_chapter",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Chapter-level evidence map of ICD code validity in Korean (East Asian) claims data",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 2,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G7_korean_text_to_icd11_autocoding",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Korean clinical text to ICD-11 automated coding with LLM plus ICD-11 API retrieval",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 3,
+      "data_feasibility": "medium_low"
+    },
+    {
+      "id": "ICDSYS_G2_icd11_comorbidity_index_validation",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Predictive validity of ICD-11 Charlson/Elixhauser on real ICD-11 coded data",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 3,
+      "data_feasibility": "low"
+    },
+    {
+      "id": "ICDSYS_G3_kcd_to_icd11_mapping",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Coverage and accuracy of automated KCD to ICD-11 mapping",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 3,
+      "data_feasibility": "medium"
+    },
+    {
+      "id": "ICDSYS_G8_icd11_garbage_code_redistribution_korea",
+      "codes": [
+        "ALL"
+      ],
+      "question": "ICD-11-based ill-defined cause list and redistribution in Korean mortality statistics",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 4,
+      "data_feasibility": "medium"
+    }
+  ]
+}
