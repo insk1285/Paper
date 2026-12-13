@@ -57,10 +57,28 @@ jobs:
           a,b=read("inventory/summary.json"),read(pin/"summary.json")
           for k in ("requested","metadata_returned","links","paper_routes","link_scope_routes","publication_timing_counts","priority_abstract_pmids","missing_codes_with_priority_abstract_candidate"):
               assert a[k]==b[k], k
+          receipt=read(pin/"source_hash_reconciliation.json")
+          import hashlib
+          def normalized(p):
+              h=hashlib.sha256()
+              n=0
+              with Path(p).open(encoding="utf-8") as f:
+                  for line in f:
+                      h.update(line.encode("utf-8"))
+                      n+=1
+              return h.hexdigest(),n
+          assert receipt["local_landscape_sha256"]==b["source_hashes"]["landscape"]
+          assert receipt["json_record_differences"]==receipt["normalized_line_differences"]==0
+          assert normalized("landscape/trial_landscape.jsonl")==(
+              receipt["normalized_landscape_sha256"],receipt["record_count"])
+          assert normalized("research/icd/evidence/level1_learning_batch15/disease_learning_routes.jsonl")==(
+              receipt["learning_routes_normalized_sha256"],receipt["learning_routes_records"])
           for k,h in b["source_hashes"].items():
-              if k!="learning_routes":
+              if k=="landscape":
+                  assert a["source_hashes"][k]==receipt["official_landscape_sha256"], k
+              elif k!="learning_routes":
                   assert a["source_hashes"][k]==h, k
-          print("Verified priority PMID identities:",len(actual))
+          print("Verified priority PMID identities and official source hashes:",len(actual))
           PY
       - uses: actions/upload-artifact@v4
         with:

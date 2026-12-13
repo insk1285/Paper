@@ -1,0 +1,14 @@
+{
+  "failed_actions_run": 49120109770,
+  "official_landscape_run": 49088083553,
+  "artifact": "icd-clinical-mechanism-landscape-49087122468",
+  "local_landscape_sha256": "3d52e04912e343bbc71161117419da5a922e3d4dc4d079156dc8881b1f56644d",
+  "official_landscape_sha256": "cf23fabcdaf45c96bb1ccdc8a809bfd631bf7f1854fee8feafdb0b707a6351ed",
+  "normalized_landscape_sha256": "cf23fabcdaf45c96bb1ccdc8a809bfd631bf7f1854fee8feafdb0b707a6351ed",
+  "record_count": 226221,
+  "normalized_line_differences": 0,
+  "json_record_differences": 0,
+  "learning_routes_normalized_sha256": "fecfa3524a46324822eefb01a24526fc9d30fe0588f6d6b80738e9d7c90cbccb",
+  "learning_routes_records": 1298,
+  "diagnosis": "Official and local JSONL records are identical after universal newline conversion. Preserve original raw hash as audit trail; require official artifact byte hash plus normalized source-route hash on server. Priority PMID list and route count checks remain unchanged."
+}
