@@ -40,3 +40,15 @@ class Readout(unittest.TestCase):
         self.assertEqual(result["expansion_hold"]["category"],"esearch_missing_count")
         self.assertEqual(result["expansion_hold"]["query_identity_matches"],1)
         self.assertFalse(collection_diagnostic({"stop":"complete"},{"stop":"batch_limit"},{"stop":"batch_limit"},[])["requires_source_review"])
+
+    def test_collection_diagnostic_preserves_paper_http_400(self):
+        from icd_evidence_readout import collection_diagnostic
+        from icd_paper_corpus import batch_sha256
+        p={"stop":"source_stop","source_error":"HTTP Error 400: Bad Request","in_flight_pmids":["12","34"],
+           "source_diagnostic":{"retry_after_present":True,"response_prefix_sha256":"x","source_body_category":"bad_request_notice"}}
+        d=collection_diagnostic({"stop":"complete"},{"stop":"batch_limit"},p,[])
+        self.assertTrue(d["requires_source_review"])
+        self.assertFalse(d["automatic_retry_allowed"])
+        self.assertEqual(d["paper_hold"]["http_status"],400)
+        self.assertEqual(d["paper_hold"]["request_batch_sha256"],batch_sha256(["12","34"]))
+        self.assertTrue(d["paper_hold"]["retry_after_present"])

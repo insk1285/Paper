@@ -75,6 +75,16 @@ def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_win
         return result
     if not dry and scheduled and (h:=hold(out)):
         save("source_hold",hold=h);return 2
+    paper_first=False
+    if not dry and not scheduled:
+        # A manual resume of a paper hold must recover the held paper stage
+        # before any new discovery requests. Multiple held stages require review.
+        if any(read(out,n).get("stop") in SOURCE_HOLDS for n in (SUMMARY_FILES[2],STATE_FILES[1])):
+            for n in (SUMMARY_FILES[0],SUMMARY_FILES[1],STATE_FILES[0]):
+                reason=read(out,n).get("stop")
+                if reason in SOURCE_HOLDS:
+                    save("source_hold",hold={"file":n,"reason":reason},multiple_source_holds=True);return 2
+            paper_first=True
     for i in range(1,(1 if dry else MAX_ROUNDS)+1):
         if not dry and not window():
             save("outside_ncbi_window");return 0
@@ -83,7 +93,8 @@ def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_win
         # A manual first round has already passed the exact prior-run check.
         # Every subsequent round uses the same fail-closed scheduled guards.
         auto=scheduled or i>1
-        for stage in STAGES:
+        stages=(STAGES[2],) if paper_first and i==1 else STAGES
+        for stage in stages:
             save("in_flight",round=i,stage=stage)
             rc=runner(stage,plan,out,auto,dry)
             if rc:
@@ -107,7 +118,7 @@ def run_chain(plan,out,scheduled=False,dry=False,runner=call_stage,window=in_win
         if any(a<b for a,b in zip(after,before)):
             save("checkpoint_regression",round=i);return 2
         delta=[a-b for a,b in zip(after,before)]
-        history.append({"round":i,"new_count_responses":delta[0],
+        history.append({"round":i,"reviewed_paper_recovery_only":paper_first and i==1,"new_count_responses":delta[0],
             "new_expansion_responses":delta[1],"new_paper_records":delta[2],
             "new_structured_abstracts":delta[3],"new_structure_review_holds":delta[4],"new_literal_responses":delta[5],"new_repair_responses":delta[6],"new_atlas_responses":delta[7],"new_subtype_abstracts":delta[8],"new_subtype_queries":delta[9],"new_repair_followup_queries":delta[10]})
         before=after

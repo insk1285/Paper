@@ -26,3 +26,8 @@ Read-only ESearch retries at most twice (10s, 30s plus normal pacing) for HTTP 5
 ## Incomplete ESearch response diagnostics
 
 A missing count is never interpreted as zero. Recognizable response envelopes with a missing count and no explicit warning/error qualify for one 30-second delayed retry inside the allowed source window; unknown shapes, explicit errors and Retry-After remain held. The next request after a held checkpoint still requires reviewed manual resume. Offline readout now exposes a combined collection source diagnostic including the failing query identity, even if the paper checkpoint and reconstructed index are healthy. Actual run 49066004055 is covered by a no-network-source replay regression: 26,840 PMIDs, 15,392 enriched records and a held F20 literal query, with unchanged source checkpoints.
+
+
+## Reviewed EFetch hold recovery
+
+The actual 2026-12-13 checkpoint (49073712143) contains 27,948 PMIDs and 15,972 enriched records. The failed EFetch batch has 20 valid distinct, pending PMIDs; HTTP 400 alone does not establish the source-side cause. On a reviewed manual resume of a paper hold, use a paper-only first round before any new discovery; consume one of the existing six rounds. Replay the exact held request without padding or splitting. If the request fails again, retain the source hold. Scheduled runs and multiple simultaneous source holds remain fail-closed. HTTP errors retain a bounded response prefix hash, notice category, Retry-After presence and request identity hash; no raw server error text, credentials or alternate source/client. The existing request pacing, time window and request budgets remain unchanged. PR CI validates actual failed checkpoint lineage without PubMed calls.

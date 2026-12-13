@@ -296,3 +296,49 @@ class CorpusTests(unittest.TestCase):
                 with self.assertRaises(ValueError):annotation_workers()
         with patch.dict(os.environ,{"ICD_OFFLINE_ANNOTATION_WORKERS":"4"}):
             self.assertEqual(annotation_workers(),4)
+
+    def test_http_400_diagnostic_does_not_retry_or_store_body(self):
+        import io,hashlib
+        from urllib.error import HTTPError
+        from unittest.mock import patch
+        from icd_paper_corpus import request,EFetchHTTPError,batch_sha256
+        body=b"Bad Request: invalid id. Private server details."
+        error=HTTPError("https://example.invalid",400,"Bad Request",{"Retry-After":"60"},io.BytesIO(body))
+        with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.time.sleep"),patch("icd_paper_corpus.urllib.request.urlopen",side_effect=error) as fetch:
+            with self.assertRaises(EFetchHTTPError) as ctx:request(["12","34"])
+        self.assertEqual(fetch.call_count,1)
+        d=ctx.exception.details
+        self.assertEqual(d["http_status"],400)
+        self.assertTrue(d["retry_after_present"])
+        self.assertEqual(d["request_batch_sha256"],batch_sha256(["12","34"]))
+        self.assertEqual(d["response_prefix_sha256"],hashlib.sha256(body).hexdigest())
+        self.assertEqual(d["source_body_category"],"invalid_identifier_notice")
+        self.assertNotIn("Private server",str(d))
+    def test_exact_reviewed_short_batch_is_not_padded(self):
+        from icd_paper_corpus import planned_batches,validate_request_ids
+        self.assertEqual(list(planned_batches(["3","4","1","2"],["3","4"])),[["3","4"],["1","2"]])
+        with self.assertRaises(ValueError):list(planned_batches(["1","2","3"],["3","4"]))
+        for ids in ([],["0"],["1","1"],["not_id"],["１２"]):
+            with self.assertRaises(ValueError):validate_request_ids(ids)
+    def test_reviewed_http_400_remains_held_after_failed_exact_retry(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        import io
+        from icd_paper_corpus import enrich,write,EFetchHTTPError
+        with TemporaryDirectory() as d:
+            p=Path(d)/"state.json";index={str(i):{"archived_titles":[]} for i in range(1,31)}
+            prior={"version":2,"known_ids":list(index),"plan_sha256":"h","stop":"source_stop",
+                   "source_error":"HTTP Error 400: Bad Request","in_flight_pmids":["21","23"],"records":{"1":{"pmid":"1"}}}
+            write(p,prior)
+            err=EFetchHTTPError(["21","23"],HTTPError("https://example.invalid",400,"Bad Request",{},io.BytesIO(b"bad request")))
+            with patch("icd_paper_corpus.in_window",return_value=True),patch("icd_paper_corpus.request",side_effect=err) as fetch:
+                state,n=enrich(index,"h",p,True)
+                self.assertEqual(n,0);fetch.assert_not_called()
+                state,n=enrich(index,"h",p,False)
+                self.assertEqual(n,1);fetch.assert_called_once_with(["21","23"])
+            self.assertEqual(state["stop"],"source_stop")
+            self.assertEqual(state["in_flight_pmids"],["21","23"])
+            self.assertEqual(state["source_diagnostic"]["http_status"],400)
+            self.assertEqual(state["records"],prior["records"])
