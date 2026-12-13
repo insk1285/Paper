@@ -1,0 +1,86 @@
+name: ICD clinical literature research-gap synthesis
+on:
+  pull_request:
+    paths:
+      - 'src/icd_clinical_literature_join.py'
+      - 'tests/test_icd_clinical_literature_join.py'
+      - 'research/icd/clinical_origin_reviews.json'
+      - '.github/workflows/icd-clinical-literature-join.yml'
+  workflow_run:
+    workflows: ['ICD clinical pipeline and research-gap census']
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      clinical_run:
+        description: 'Successful complete main clinical census run ID'
+        type: string
+        required: true
+      digest_run:
+        description: 'Successful main qualitative ICD paper digest run ID'
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-clinical-literature-join-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical_literature_join.py'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical_pipeline.py'
+  synthesis:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CLINICAL: ${{ github.event.workflow_run.id || inputs.clinical_run }}
+      DIGEST: ${{ inputs.digest_run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified main artifacts
+        run: |
+          set -euo pipefail
+          [[ "$CLINICAL" =~ ^[0-9]+$ ]]
+          if [[ -z "$DIGEST" ]]; then
+            DIGEST=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow icd-paper-digest.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          fi
+          [[ "$DIGEST" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CLINICAL" | jq -e '.name=="ICD clinical pipeline and research-gap census" and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and .event=="workflow_dispatch"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$DIGEST" | jq -e '.name=="ICD acquired paper digest" and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_run" or .event=="workflow_dispatch")'
+          for group in active completed stopped unknown; do
+            gh run download "$CLINICAL" --repo "$GITHUB_REPOSITORY" --name "icd-clinical-$group-$CLINICAL" --dir "clinical/$group"
+          done
+          artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$DIGEST/artifacts" | jq -er '[.artifacts[] | select(.expired==false and (.name|test("^icd-paper-digest-[0-9]+$")))] | if length==1 then .[0].name else error("expected one digest") end')
+          gh run download "$DIGEST" --repo "$GITHUB_REPOSITORY" --name "$artifact" --dir literature
+          test -f literature/qualitative/category_knowledge_assessments.json
+          source=$(jq -er '.source_run | tostring' literature/summary.json)
+          [[ "$artifact" == "icd-paper-digest-$source" ]]
+          echo "CLINICAL_RUN_ID=$CLINICAL" >> "$GITHUB_ENV"
+          echo "DIGEST_RUN_ID=$DIGEST" >> "$GITHUB_ENV"
+      - name: Synthesize review queues and category context
+        run: |
+          python src/icd_clinical_literature_join.py --clinical clinical --literature literature --output result
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path("result/summary.json")
+          d=json.loads(p.read_text())
+          assert d["clinical_complete_census"] and d["icd_categories"]==2090
+          assert d["validated_novelty"]==d["research_ready"]==d["validated_absence"]==0
+          d["clinical_actions_run_id"]=os.environ["CLINICAL_RUN_ID"]
+          d["digest_actions_run_id"]=os.environ["DIGEST_RUN_ID"]
+          p.write_text(json.dumps(d,indent=2)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icd-clinical-literature-gap-${{ env.CLINICAL_RUN_ID }}-${{ env.DIGEST_RUN_ID }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
