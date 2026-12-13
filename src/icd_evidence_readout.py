@@ -32,6 +32,27 @@ def diagnose(state):
         "failed_batch_ids":state.get("in_flight_pmids",[]),
         "requires_source_review":reason in {"source_stop","in_flight","source_reconciliation_required"}}
 
+def collection_diagnostic(baseline,expansion,paper,plans):
+    """Preserve source holds even when paper index reconstruction succeeds."""
+    held={"source_stop","in_flight","source_reconciliation_required"}
+    stops={"baseline":baseline.get("stop"),"expansion":expansion.get("stop"),"paper":paper.get("stop")}
+    diag={"stops":stops,"requires_source_review":any(v in held for v in stops.values()),"automatic_retry_allowed":not any(v in held for v in stops.values())}
+    if stops["expansion"] in held:
+        error=expansion.get("source_error") or {}
+        h=expansion.get("in_flight_query_sha256")
+        rows=[row for plan in plans if plan for row in plan if row.get("query_sha256")==h]
+        category=error.get("error_category")
+        if not category and error.get("http_status") is not None:category="http_"+str(error["http_status"])
+        if not category and error.get("error")=="'count'":category="esearch_missing_count"
+        diag["expansion_hold"]={"category":category or stops["expansion"],
+            "scope":expansion.get("in_flight_scope"),"query_sha256":h,
+            "code":rows[0]["code"] if len(rows)==1 else None,
+            "metrics":rows[0].get("metrics",[]) if len(rows)==1 else [],
+            "query_identity_matches":len(rows),"http_status":error.get("http_status"),
+            "retry_after":error.get("retry_after"),"transient_retries":error.get("transient_retries",0),
+            "response_sha256":error.get("response_sha256")}
+    return diag
+
 def cue_counts(records,field):
     return dict(C.Counter(x for r in records for x in set(r.get(field,[]))).most_common())
 
@@ -298,7 +319,10 @@ def main():
     with (a.output/"held_full_scope_baseline_queries.jsonl").open("w",encoding="utf-8") as f:
         for r in drafts:f.write(json.dumps(r,ensure_ascii=False)+"\n")
     rs=list(records.values())
-    report={"source_run":a.source_run,"new_pubmed_requests":0,"source_diagnostic":diagnose(state),
+    source_diag=collection_diagnostic(c,estate,state,[expanded]+[p.get("rows",[]) for p in (active_literal,active_repair,active_atlas,active_subtype,active_followup) if p])
+    write(a.output/"collection_source_diagnostic.json",source_diag)
+    print("ICD_COLLECTION_SOURCE_DIAGNOSTIC",json.dumps(source_diag),flush=True)
+    report={"source_run":a.source_run,"new_pubmed_requests":0,"source_diagnostic":diagnose(state),"collection_source_diagnostic":source_diag,
         "initial_responses":len(done),"initial_clean":c["clean"],"initial_warnings":c["warnings"],
         "initial_remaining":c["remaining"],"incremental_learning_queue":learning["summary"],"last_learning_batch":learning["last_batch"],"unique_pmids":len(index),"linked_codes":sum(r["sampled_pmids"]>0 for r in rows),
         "enriched_records":len(records),"unresolved_pmids":len(state.get("unresolved_pmids",{})),"abstracts_available":sum(r["abstract_available"] for r in rs),

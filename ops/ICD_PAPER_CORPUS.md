@@ -21,3 +21,8 @@ The collection job budget is 300 minutes, with up to six serial rounds and a 210
 ## Partial ESearch failure recovery
 
 Read-only ESearch retries at most twice (10s, 30s plus normal pacing) for HTTP 500/502/503/504 without Retry-After, only inside the approved NCBI window. Other failures retain their original hold. If the expansion stage reports source_stop after saving verified query responses, the chain rebuilds derived paper files offline from the checked exact-query checkpoint and existing paper state, then still exits nonzero. The --rebuild-only mode never contacts PubMed or changes the source checkpoints; it also retains the old paper known_ids so newly indexed records remain identifiable during later enrichment. The explicit reviewed manual resume must reference the latest completed live run; scheduled runs still cannot bypass source holds. PR preflight replays the actual 2026-12-12 failure artifact without source calls and verifies all 7,180 records and 21,135 PMIDs against the strict readout.
+
+
+## Incomplete ESearch response diagnostics
+
+A missing count is never interpreted as zero. Recognizable response envelopes with a missing count and no explicit warning/error qualify for one 30-second delayed retry inside the allowed source window; unknown shapes, explicit errors and Retry-After remain held. The next request after a held checkpoint still requires reviewed manual resume. Offline readout now exposes a combined collection source diagnostic including the failing query identity, even if the paper checkpoint and reconstructed index are healthy. Actual run 49066004055 is covered by a no-network-source replay regression: 26,840 PMIDs, 15,392 enriched records and a held F20 literal query, with unchanged source checkpoints.
