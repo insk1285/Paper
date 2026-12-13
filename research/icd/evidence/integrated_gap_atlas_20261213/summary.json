@@ -1,0 +1,58 @@
+{
+  "atlas_categories": 2090,
+  "disease_categories": 1298,
+  "diseases_with_clinical_mapping_candidates": 622,
+  "diseases_without_clinical_mapping_candidates": 676,
+  "diseases_with_active_trial_context": 484,
+  "diseases_with_completed_trial_context": 575,
+  "diseases_with_stopped_trial_context": 450,
+  "diseases_with_academic_review_pmids": 276,
+  "diseases_with_subtype_reference": 24,
+  "diseases_with_curated_clinical_case_context": 7,
+  "diseases_with_clinical_target_candidates": 425,
+  "special_categories": 792,
+  "literature_source_run": 49077078815,
+  "literature_unique_pmids": 32018,
+  "clinical_source_run": "49086472329",
+  "clinical_trials": 226221,
+  "review_routes": {
+    "pathogenesis_and_unresolved_molecular_question": 1298,
+    "subtype_endotype_assessment": 1298,
+    "historical_standard_care_and_research_environment": 1298,
+    "academic_to_clinical_translation_review": 1298,
+    "novel_question_discovery_independent_of_data_access": 1298,
+    "ongoing_development_rationale": 484,
+    "completed_trial_outcome_and_regulatory_review": 575,
+    "negative_or_stopped_program_rationale_review": 450,
+    "uncertain_registry_status_review": 453,
+    "appraise_academic_sources_and_counterevidence": 276,
+    "retrieve_missing_academic_evidence": 1022,
+    "unresolved_trial_mapping_not_evidence_of_absence": 676,
+    "special_scope_clinical_or_epidemiological_review": 792
+  },
+  "shared_target_cross_disease_candidates": 1169,
+  "shared_targets_with_multiple_active_codes": 659,
+  "curated_new_cases": 3,
+  "curated_new_case_routes": {
+    "active_genetically_defined_development": 1,
+    "regulatory_approval_with_published_outcome": 2
+  },
+  "curated_unmapped_case_ids": [
+    "NCT05312879"
+  ],
+  "prior_negative_appraisals": 5,
+  "work_task_status": {
+    "complete": 6,
+    "in_progress": 14,
+    "planned": 4
+  },
+  "legacy_candidate_count": 99,
+  "new_questions_not_validated": 3,
+  "validated_novelty": 0,
+  "research_ready": 0,
+  "source_summary_sha256": {
+    "digest": "3b1ea992fe451a89098264211e796e243e5b66d33ed4548ff0f77782698fd8ba",
+    "synthesis": "4c187b73ce1a2ae7f7f5b6feb73ea1a0b85b05879c30077355bce04635304d2e",
+    "landscape": "823a86628139262de0870fa9cb3ede3188c5c57877670d56da5ecf03147160c8"
+  }
+}

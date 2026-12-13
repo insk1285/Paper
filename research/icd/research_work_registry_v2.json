@@ -1,0 +1,159 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-13",
+  "objective": "Find and continuously reassess unresolved scientific questions across the entire ICD scope. Clinical history is one evidence axis; no existing candidate quota or data-access veto at discovery.",
+  "completion_definition": "A complete engine or snapshot is not completed scientific appraisal.",
+  "tasks": [
+    {
+      "id": "A01",
+      "area": "disease",
+      "title": "ICD scope",
+      "status": "complete"
+    },
+    {
+      "id": "A02",
+      "area": "disease",
+      "title": "Incremental paper acquisition",
+      "status": "in_progress"
+    },
+    {
+      "id": "A03",
+      "area": "disease",
+      "title": "Paper digest engine",
+      "status": "complete"
+    },
+    {
+      "id": "A04",
+      "area": "disease",
+      "title": "Incremental learning for new and unprocessed papers",
+      "status": "planned"
+    },
+    {
+      "id": "A05",
+      "area": "disease",
+      "title": "Pathogenesis and disease knowledge",
+      "status": "in_progress"
+    },
+    {
+      "id": "A06",
+      "area": "disease",
+      "title": "Molecular subtype and endotype",
+      "status": "in_progress"
+    },
+    {
+      "id": "A07",
+      "area": "disease",
+      "title": "Historical standard care and research environment",
+      "status": "in_progress"
+    },
+    {
+      "id": "B01",
+      "area": "clinical",
+      "title": "Defined ClinicalTrials.gov census",
+      "status": "complete"
+    },
+    {
+      "id": "B02",
+      "area": "clinical",
+      "title": "International registries and preclinical programs",
+      "status": "planned"
+    },
+    {
+      "id": "B03",
+      "area": "clinical",
+      "title": "Sponsor, asset ownership and collaboration",
+      "status": "in_progress"
+    },
+    {
+      "id": "B04",
+      "area": "clinical",
+      "title": "Indication and ICD subtype mapping",
+      "status": "in_progress"
+    },
+    {
+      "id": "B05",
+      "area": "clinical",
+      "title": "Drug target pathway engine",
+      "status": "complete"
+    },
+    {
+      "id": "B06",
+      "area": "clinical",
+      "title": "Trial publication chronology engine",
+      "status": "complete"
+    },
+    {
+      "id": "B07",
+      "area": "clinical",
+      "title": "Pre-start scientific rationale and original gap",
+      "status": "in_progress"
+    },
+    {
+      "id": "B08",
+      "area": "clinical",
+      "title": "Approved, ongoing and negative evidence comparison",
+      "status": "in_progress"
+    },
+    {
+      "id": "B09",
+      "area": "clinical",
+      "title": "Competitive strategy and common targets",
+      "status": "in_progress"
+    },
+    {
+      "id": "B10",
+      "area": "clinical",
+      "title": "Clinical paper acquisition and appraisal",
+      "status": "in_progress"
+    },
+    {
+      "id": "C01",
+      "area": "discovery",
+      "title": "Cross-disease molecular transfer evidence",
+      "status": "in_progress"
+    },
+    {
+      "id": "C02",
+      "area": "discovery",
+      "title": "Integrated disease literature clinical knowledge",
+      "status": "complete"
+    },
+    {
+      "id": "C03",
+      "area": "discovery",
+      "title": "Discover new gaps without a fixed quota",
+      "status": "in_progress"
+    },
+    {
+      "id": "C04",
+      "area": "discovery",
+      "title": "Novelty, overlap and contradictory evidence",
+      "status": "in_progress"
+    },
+    {
+      "id": "D01",
+      "area": "validation",
+      "title": "Public data or new experiment feasibility",
+      "status": "in_progress"
+    },
+    {
+      "id": "D02",
+      "area": "validation",
+      "title": "Research design and publication plan",
+      "status": "planned"
+    },
+    {
+      "id": "D03",
+      "area": "validation",
+      "title": "Incremental refresh and gap reassessment",
+      "status": "planned"
+    }
+  ],
+  "rules": [
+    "Keep every ICD category and disease scope; special categories remain a separate track.",
+    "Separate documented finding, hypothesis, novelty and feasibility.",
+    "Do not interpret absence of trial mapping, sparse publications, or unavailable datasets as a scientific gap.",
+    "Approved indication, registry status and efficacy results are separate.",
+    "Compare academic-only, approved, active and negative programs; no fixed quota."
+  ]
+}
