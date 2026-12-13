@@ -1,0 +1,90 @@
+{
+  "requested": 201605,
+  "metadata_returned": 201600,
+  "metadata_missing": 5,
+  "links": 248158,
+  "trials": 67947,
+  "paper_routes": {
+    "unmapped_or_special_scope_review": 116148,
+    "acquire_other_mapped_context": 59237,
+    "acquire_singleton_missing_academic_scope": 25029,
+    "integrity_context_review": 312,
+    "existing_digest_abstract_reuse_first": 874,
+    "metadata_missing_retry": 5
+  },
+  "link_scope_routes": {
+    "unmapped_or_special": 148278,
+    "multiple_or_conflicted_candidate": 15626,
+    "singleton_candidate": 84254
+  },
+  "publication_timing_counts": {
+    "post_start_nonoverlap": 94952,
+    "pre_start_nonoverlap": 149775,
+    "unresolved_date_bounds": 2916,
+    "overlap_or_same_day": 515
+  },
+  "timing_transitions": [
+    {
+      "original": "date_or_start_unresolved",
+      "refined": "overlap_or_same_day",
+      "count": 290
+    },
+    {
+      "original": "date_or_start_unresolved",
+      "refined": "post_start_nonoverlap",
+      "count": 47829
+    },
+    {
+      "original": "date_or_start_unresolved",
+      "refined": "pre_start_nonoverlap",
+      "count": 60085
+    },
+    {
+      "original": "date_or_start_unresolved",
+      "refined": "unresolved_date_bounds",
+      "count": 2916
+    },
+    {
+      "original": "overlaps_trial_start_or_same_day",
+      "refined": "overlap_or_same_day",
+      "count": 222
+    },
+    {
+      "original": "overlaps_trial_start_or_same_day",
+      "refined": "pre_start_nonoverlap",
+      "count": 1
+    },
+    {
+      "original": "recorded_publication_after_start",
+      "refined": "overlap_or_same_day",
+      "count": 3
+    },
+    {
+      "original": "recorded_publication_after_start",
+      "refined": "post_start_nonoverlap",
+      "count": 47123
+    },
+    {
+      "original": "recorded_publication_pre_start",
+      "refined": "pre_start_nonoverlap",
+      "count": 89689
+    }
+  ],
+  "previously_missing_academic_codes": 981,
+  "missing_codes_with_any_trial_link_candidate": 291,
+  "missing_codes_with_singleton_trial_link_candidate": 261,
+  "missing_codes_with_priority_abstract_candidate": 261,
+  "priority_abstract_pmids": 25029,
+  "priority_abstracts_acquired": 0,
+  "validated_new_disease_coverage": 0,
+  "scientific_review_complete": false,
+  "novelty_validated": 0,
+  "source_hashes": {
+    "chronology_summary": "9c35ebab1159452f196bd2eb474f9ac569fd3646dd744e1fb56063b0182ca3ae",
+    "metadata": "89210c2f2c33c1a9b40bc4cc5741440264fe096cdd15422bd9969d62c543eb32",
+    "chronology_links": "312b22dfaebb016583b82cfb9c980fd4733984e74bc8f8c4adb5b477e4aa2b93",
+    "landscape": "3d52e04912e343bbc71161117419da5a922e3d4dc4d079156dc8881b1f56644d",
+    "digest_summary": "5c190cc9f9de86646385e98e113017955f9ebbd177f10b521b7c3a908ecd9189",
+    "learning_routes": "a07dd521fc71dcd62ae097549d61251692e4951ca06e9282cfc6937988cd9e02"
+  }
+}
