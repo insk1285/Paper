@@ -1,0 +1,20 @@
+{
+  "accession": "GSE280852",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE280nnn/GSE280852/matrix/GSE280852_series_matrix.txt.gz",
+  "bytes": 2863,
+  "sha256": "330ca14512b404b452c0c5dda7a520f50e353bdc89419f7766cb02a6e7c803d4",
+  "sample_records": 6,
+  "source_counts": {
+    "liver": 6
+  },
+  "characteristic_counts": [
+    {
+      "tissue: liver": 6
+    }
+  ],
+  "status": "metadata_download_verified",
+  "treatment_response_verified": false,
+  "source_scope": "Six pseudonormal human liver controls per GEO series design; not disease outcome cohort.",
+  "source_scope_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE280852",
+  "eligible_for_pbc_or_hs_outcome_validation": false
+}
