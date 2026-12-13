@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Mechanism-first discovery, prioritizing tissue-specific biology, model validity and falsifiable functional contrasts instead of generic omics or count targets.",
+  "source_appraisal_note": "Reviewed abstracts, explicit selected sections, a preprint, repository records and registry readbacks. No complete full-text-plus-supplement appraisal or validated novelty. Results are research evidence, not treatment recommendations.",
+  "sources": [
+    {
+      "id": "ipf_inpulsis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24836310/",
+      "date": "2014-05",
+      "level": "abstract",
+      "finding": "Two randomized phase III trials (total 1066) found slower FVC decline under nintedanib. Acute exacerbation endpoint discordant between trials.",
+      "limitation": "Pre-SENSCIS cross-indication clinical precedent, not sponsor private rationale or fibrosis reversal."
+    },
+    {
+      "id": "ipf_pde4_preclinical",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35517783/",
+      "date": "2022-05",
+      "level": "abstract",
+      "finding": "Preferential PDE4B inhibitor BI1015550 inhibits TGF-beta-induced transformation and ECM transcripts in cultured IPF fibroblasts; bFGF/IL1beta proliferation response and nintedanib combination also examined.",
+      "limitation": "Published before FIBRONEER phase III starts, not before phase II. Culture may change fibroblast identity; no clinical response prediction."
+    },
+    {
+      "id": "ipf_pde4_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35569036/",
+      "date": "2022-05-15",
+      "level": "abstract",
+      "finding": "Randomized phase II of preferential PDE4B inhibition in IPF preceded phase III initiation.",
+      "limitation": "Early trial establishes development precedent, not long-term outcome or patient subtype effects."
+    },
+    {
+      "id": "ipf_fibroneer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40387033/",
+      "date": "2025-05",
+      "level": "abstract",
+      "finding": "1177 randomized. At week52 FVC change -114.7 mL at 18mg vs -183.5 placebo, adjusted difference 68.8 (95% CI 30.3 to 107.4); 9mg difference 44.9.",
+      "limitation": "FVC preservation is not evidence of reversal of established scars."
+    },
+    {
+      "id": "ild_fibroneer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40388329/",
+      "date": "2025-05-19",
+      "level": "abstract",
+      "finding": "1176 treated patients with progressive pulmonary fibrosis; 18mg adjusted FVC difference 67.2 mL and 9mg 81.1 mL vs placebo at week52.",
+      "limitation": "Different disease eligibility/background therapy from IPF trial. Two-dose estimates do not establish comparative dose efficacy or each underlying disease benefit."
+    },
+    {
+      "id": "ipf_fibroneer_followup",
+      "url": "https://academic.oup.com/ajrccm/article/212/5/972/8494300",
+      "date": "2026-02-21",
+      "level": "abstract",
+      "finding": "Full follow-up of same 1177 participants: exacerbation/respiratory hospitalization/death composite HR 0.99 (0.75-1.31) for 18mg and 0.92 (0.69-1.22) for 9mg.",
+      "limitation": "Secondary outcomes and same trial participants, not independent replication; no established composite benefit."
+    },
+    {
+      "id": "ipf_spatial_nfat",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985369/",
+      "date": "2026-01-22",
+      "level": "abstract",
+      "finding": "Spatial and snRNA atlas links CTHRC1-high fibroblasts and aberrant transitional epithelial cells; organoids implicate combined TGF-beta, IL1beta and TNF-alpha; NFATC4 regulates fibroblast response to soluble/mechanical cues.",
+      "limitation": "Existing causal model-level research; spatial proximity does not itself prove patient-level causality."
+    },
+    {
+      "id": "ipf_culture",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41993306/",
+      "date": "2026-04",
+      "level": "abstract",
+      "finding": "Six fibroblast/mesenchymal states, spatial CTHRC1 enrichment; cultured fibroblasts progressively lose distinct native CTHRC1 state and gain pro-fibrotic profiles.",
+      "limitation": "Actual culture-induced state changes already described. No claim of drug-specific treatment effect from this source."
+    },
+    {
+      "id": "ipf_pak",
+      "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.00022-2025",
+      "date": "2025",
+      "level": "selected_result_section",
+      "finding": "Integrated spatial/scRNA identifies WNT5A+CTHRC1+ intermediate myofibroblast state and PAK-related therapeutic candidate.",
+      "limitation": "Existing target work; cluster/trajectory and expression alone not proof of cell lineage or benefit."
+    },
+    {
+      "id": "ipf_pcls",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078415/",
+      "date": "2026-11-24",
+      "level": "abstract",
+      "finding": "Hydrogel-embedded precision-cut lung slices (PCLS) maintain viability over weeks, dynamic mechanical and biochemical cues induce remodeling; nintedanib response assessed.",
+      "limitation": "Existing dynamic stiffness platform and drug testing; abstract does not establish nerandomilast-by-native-state interaction. Related preprint not counted separately."
+    },
+    {
+      "id": "ipf_matrix_imaging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41430670/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "Human PCLS ECM architecture and tensile stiffness measured across healthy, PF and emphysema; elastase perturbs collagen texture.",
+      "limitation": "Existing structural and mechanical readouts; not clinical drug response."
+    },
+    {
+      "id": "ipf_geo",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135893",
+      "date": "2019-09-05",
+      "level": "repository_metadata",
+      "finding": "114k cells, 20 fibrotic and 10 control lungs; public processed data and submitter labels.",
+      "limitation": "Mixed PF diagnoses, 34 GSM samples vs 30 sample-name keys; no new donor-outcome association."
+    },
+    {
+      "id": "ipf_has1_replication",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11755616/",
+      "date": "2025",
+      "level": "selected_methods_section",
+      "finding": "Earlier reanalysis of GSE135893 explicitly noted about 180 HAS1-high fibroblasts from one IPF patient and excluded the cluster.",
+      "limitation": "Same dataset, not independent replication; our current metadata counts 179, a small version/count difference not a novel discovery."
+    },
+    {
+      "id": "ssc_senscis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31112379/",
+      "date": "2019-05",
+      "level": "abstract",
+      "finding": "576 treated; nintedanib FVC annual slope difference 41.0 mL (95% CI 2.9-79.0), p=.04; missing-data sensitivity p=.06-.10. Skin and quality-of-life outcomes not significantly improved.",
+      "limitation": "Primary result sensitive to missingness assumptions. Lung vs skin not interchangeable."
+    },
+    {
+      "id": "ssc_focus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32866440/",
+      "date": "2020",
+      "level": "abstract",
+      "finding": "210 randomized early diffuse SSc, tocilizumab did not meet primary skin mRSS endpoint; secondary FVC suggests preservation.",
+      "limitation": "Not primary lung endpoint; source has published errata, use primary corrected source for any effect extraction."
+    },
+    {
+      "id": "ssc_focus_ild",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33538094/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "Post hoc focuSSced: 136 with ILD; FVC percent predicted change -0.1 vs -6.3 at 48 weeks.",
+      "limitation": "Subset of same 210 participants; not independent confirmation."
+    },
+    {
+      "id": "ssc_fibroblast_il6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29853453/",
+      "date": "2018",
+      "level": "abstract",
+      "finding": "Matched skin biopsies from 12 faSScinate participants; IL6R blockade altered cultured dermal fibroblast activation and TGF-beta-related expression.",
+      "limitation": "Publication after focuSSced began; cultured skin fibroblast evidence not lung-cell mechanism or primary clinical skin efficacy."
+    },
+    {
+      "id": "ssc_biomarkers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42532724/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "SENSCIS serum/plasma biomarkers include KL6, VICM, Pro-C3, CCL2, CA125 and Pro-C6; different associations with FVC and mRSS. Exploratory CA125 mediation reported.",
+      "limitation": "Same trial, baseline FVC associations uncorrected, mediation assumptions unverified. Generic paired skin/lung biomarker study already performed."
+    },
+    {
+      "id": "ssc_biomarker_meta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43040900/",
+      "date": "2026-11",
+      "level": "abstract",
+      "finding": "44-study review of KL6, CCL18, SP-D associations with severity/progression.",
+      "limitation": "Different disease definitions and thresholds; association not predictive treatment interaction."
+    },
+    {
+      "id": "ssc_ipf_compare",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43060380/",
+      "date": "2026",
+      "level": "preprint",
+      "finding": "SSc-NSIP 6, SSc-UIP 6, IPF 6, controls 12; convergent epithelial remodeling but different fibroblast programs and enhanced UIP TGF-beta signaling.",
+      "limitation": "Preprint, end-stage explants. Histologic NSIP/UIP is not validated response endotype; cross-disease scRNA comparison already exists."
+    },
+    {
+      "id": "ssc_geo",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128169",
+      "date": "2019-08-14",
+      "level": "repository_metadata",
+      "finding": "13 main specimens from 4 control and 4 SSc-ILD donors; three additional CITE-seq samples. Five control GSMs re-used from GSE128033.",
+      "limitation": "Repeated lung regions and shared controls; no independent replication or response labels verified."
+    },
+    {
+      "id": "psc_cilofexor_phase2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6767458/",
+      "date": "2019-03-10",
+      "level": "abstract",
+      "finding": "52 noncirrhotic large-duct PSC patients in 12-week FXR agonist phase II; biochemical and pharmacodynamic outcomes.",
+      "limitation": "Published before registry PRIMIS start 2019-03-27. Short biochemical readout distinct from fibrosis progression."
+    },
+    {
+      "id": "psc_primis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41173015/",
+      "date": "2025-10-28",
+      "level": "abstract",
+      "finding": "419 randomized; stopped early after futility. 197 with paired biopsies, progression 41/133 vs 21/64, adjusted difference -1.4 percentage points (95% CI -15.2 to 12.3), p=.42.",
+      "limitation": "Analysis set amended after stopping; biopsy selection and wide uncertainty; no evidence of benefit on defined endpoint, not proof all FXR biology irrelevant."
+    },
+    {
+      "id": "psc_norudca_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28529147/",
+      "date": "2017",
+      "level": "abstract",
+      "finding": "161 randomized; 12-week ALP decline at 1500mg -26.0% vs +1.2 placebo; dose-related signal.",
+      "limitation": "Pre-NUC5 context. ALP signal alone not histologic or clinical efficacy."
+    },
+    {
+      "id": "psc_nuc5_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03872921",
+      "date": "2024-08-06",
+      "level": "registry",
+      "finding": "NorUDCA phase III primary descriptions address partial ALP normalization and histology, last verified Aug2024.",
+      "limitation": "Direct API currently UNKNOWN with no posted results; do not infer no result or equate status with actual trial outcome."
+    },
+    {
+      "id": "psc_atlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38199298/",
+      "date": "2024-01-08",
+      "level": "abstract",
+      "finding": "10 PSC explants, 24 donor controls and 3 PBC livers; scar-adjacent cholangiocyte-like hepatocytes, recruitment signals, reduced stimulation responsiveness of resident macrophages.",
+      "limitation": "Late-stage PSC explants, not early noncirrhotic PRIMIS population. Existing PSC-PBC comparison and functional macrophage evidence."
+    },
+    {
+      "id": "psc_organoid",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11489200/",
+      "date": "2024-08-19",
+      "level": "selected_result_section",
+      "finding": "ERCP-derived organoids from 10 PSC and 3 non-PSC subjects overlap transcriptionally after stable culture.",
+      "limitation": "Non-PSC clinical controls, not healthy volunteers. Culture overlap does not prove all PSC disease signals are lost."
+    },
+    {
+      "id": "psc_cd226",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42833310/",
+      "date": "2026-10-05",
+      "level": "abstract",
+      "finding": "Mouse time-course spatial/scRNA identifies CD226-NECTIN2 T-cell/cholangiocyte interaction, knockdown/blocking reduces activation; human inflamed ducts show co-localization.",
+      "limitation": "Existing functional pathway evidence in model, human co-localization not proof of treatment effect or causality."
+    },
+    {
+      "id": "psc_ba_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41903685/",
+      "date": "2026-03",
+      "level": "review_abstract",
+      "finding": "Shared ductular reaction across biliary atresia and PSC, but adaptive immune differences; early noncirrhotic samples identified as need.",
+      "limitation": "Cross-disease common stromal program already reviewed."
+    },
+    {
+      "id": "psc_ibd_overlap",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138228/",
+      "date": "2026-12",
+      "level": "abstract",
+      "finding": "Public PSC-IBD gut program mapped onto unpaired PSC liver, MIF-CD74/CXCR4 prioritized; spatial null not significant.",
+      "limitation": "Source cohorts unpaired; liver IBD status unknown. Not direct gut-liver causal evidence."
+    },
+    {
+      "id": "psc_cap",
+      "url": "https://celltype.info/project/1098",
+      "date": "2026-12-07",
+      "level": "repository_metadata",
+      "finding": "New CAP listing of the 2024 PSC atlas and its 10 PSC patients.",
+      "limitation": "Same atlas, not a newly recruited independent cohort; no file acquisition or outcome linkage."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "IPF_J84",
+      "code_candidate": "J84",
+      "scope": "Idiopathic pulmonary fibrosis and progressive pulmonary fibrosis compared in separate trial-defined groups; J84 parent is provisional and not all ILD.",
+      "pathogenesis": "Repeated epithelial injury and maladaptive differentiation coexist with fibroblast activation and ECM remodeling; stiffness can feed back on fibroblast activation. Disease-specific initiation and common progression phenotype are distinct.",
+      "molecular_axes": [
+        "PDE4B/cAMP-associated immunomodulation and fibroblast activity",
+        "TGF-beta/IL1beta/TNF epithelial niche",
+        "CTHRC1-high native fibroblasts and NFATC4 mechanosensing",
+        "cell-state heterogeneity and culture effects"
+      ],
+      "historical_environment": "2014 nintedanib IPF trials preceded later SSc/PPF applications. Preclinical and phase II BI1015550 publications in May 2022 preceded FIBRONEER phase III starts in Oct/Nov 2022; external scientific sequence, not private decision proof.",
+      "trials": [
+        {
+          "nct_id": "NCT05321069",
+          "asset": "nerandomilast",
+          "target": "preferential PDE4B inhibition",
+          "source_ids": [
+            "ipf_fibroneer",
+            "ipf_fibroneer_followup"
+          ],
+          "published_analysis_n": 1177,
+          "outcome": "FVC decline slowed, later composite not significantly improved",
+          "registry_start": {
+            "date": "2022-10-06",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 1177,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Boehringer Ingelheim",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "0b481cd1c4138450bfde96d2592dc727599b8d2391b712926bc966f0dacbf253",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT05321082",
+          "asset": "nerandomilast",
+          "target": "preferential PDE4B inhibition",
+          "source_ids": [
+            "ild_fibroneer"
+          ],
+          "published_analysis_n": 1176,
+          "outcome": "FVC decline slowed in progressive pulmonary fibrosis",
+          "registry_start": {
+            "date": "2022-11-16",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 1178,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Boehringer Ingelheim",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "b75f859076b5955286ec6daa15d26be45c119e7a6f14611dcb5cc520294e6ead",
+          "registered_minus_published_analysis_n": 2
+        }
+      ],
+      "counterevidence": "Existing dynamic stiffness PCLS nintedanib experiment, NFATC4 and PAK studies, and culture-induced state loss constrain novelty. GSE135893 HAS1-high concentration was reported in earlier analysis.",
+      "source_ids": [
+        "ipf_inpulsis",
+        "ipf_pde4_preclinical",
+        "ipf_pde4_phase2",
+        "ipf_fibroneer",
+        "ild_fibroneer",
+        "ipf_fibroneer_followup",
+        "ipf_spatial_nfat",
+        "ipf_culture",
+        "ipf_pak",
+        "ipf_pcls",
+        "ipf_matrix_imaging",
+        "ipf_geo",
+        "ipf_has1_replication"
+      ],
+      "icd_parent_label": "Other interstitial pulmonary diseases",
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "SSC_M34",
+      "code_candidate": "M34",
+      "scope": "Systemic sclerosis-associated ILD; distinguish diffuse/limited cutaneous disease and UIP/NSIP patterns, not all systemic sclerosis.",
+      "pathogenesis": "Autoimmunity, vasculopathy and tissue-specific fibrosis contribute to organ disease. Skin and lung remodeling can differ; histopathologic pattern is not a proven treatment response endotype.",
+      "molecular_axes": [
+        "IL6R-associated inflammation",
+        "multikinase antifibrotic pathways",
+        "epithelial injury and organ-specific matrix turnover",
+        "histologic UIP vs NSIP fibroblast programs"
+      ],
+      "historical_environment": "2014 INPULSIS IPF results predate SENSCIS Nov2015. Published 2018 faSScinate fibroblast study is subsequent to 2015 focuSSced initiation; it cannot prove pre-start public rationale. Existing clinical and organ biology supports distinct endpoint analysis.",
+      "trials": [
+        {
+          "nct_id": "NCT02597933",
+          "asset": "nintedanib",
+          "target": "multikinase inhibition",
+          "source_ids": [
+            "ssc_senscis",
+            "ssc_biomarkers"
+          ],
+          "published_analysis_n": 576,
+          "outcome": "lung FVC primary positive, mRSS null; missingness sensitivity",
+          "registry_start": {
+            "date": "2015-11-12",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 580,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Boehringer Ingelheim",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "9404674e3b992c9d2484ad1de317978658a371eab423c1a3353e474dda71dbb9",
+          "registered_minus_published_analysis_n": 4
+        },
+        {
+          "nct_id": "NCT02453256",
+          "asset": "tocilizumab",
+          "target": "IL6R",
+          "source_ids": [
+            "ssc_focus",
+            "ssc_focus_ild"
+          ],
+          "published_analysis_n": 210,
+          "outcome": "skin primary not met; secondary lung preservation signal",
+          "registry_start": {
+            "date": "2015-11-20",
+            "type": "ACTUAL"
+          },
+          "registry_status": "COMPLETED",
+          "registered_enrollment": {
+            "count": 212,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Hoffmann-La Roche",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "88327bae2e353f11af000ac26625d49330d35126c7c267a3019858d7ec8a1ced",
+          "registered_minus_published_analysis_n": 2
+        }
+      ],
+      "counterevidence": "Existing SENSCIS biomarkers already compare FVC/mRSS, faSScinate dermal fibroblast functional data, and 2026 preprint comparing IPF and SSc-UIP/NSIP. Do not repeat generic biomarkers or tissue comparisons.",
+      "source_ids": [
+        "ipf_inpulsis",
+        "ssc_senscis",
+        "ssc_focus",
+        "ssc_focus_ild",
+        "ssc_fibroblast_il6",
+        "ssc_biomarkers",
+        "ssc_biomarker_meta",
+        "ssc_ipf_compare",
+        "ssc_geo"
+      ],
+      "icd_parent_label": "Systemic sclerosis",
+      "icd_scope_mapping_validated": false
+    },
+    {
+      "id": "PSC_K83",
+      "code_candidate": "K83",
+      "scope": "Primary sclerosing cholangitis, large-duct and noncirrhotic context where specified; K83 provisional parent. Distinguish PBC, biliary atresia and secondary cholangitis.",
+      "pathogenesis": "Biliary epithelial injury, cholestasis, recruited immune cells, resident myeloid dysfunction and periductal ECM remodeling are separable processes. Bile-acid biochemical response does not establish tissue fibrosis response.",
+      "molecular_axes": [
+        "FXR-mediated bile acid signaling",
+        "norUDCA bile-acid physiology",
+        "cholangiocyte-T-cell CD226-NECTIN2 interface",
+        "stage-dependent resident macrophage dysfunction and ductular reaction"
+      ],
+      "historical_environment": "2019 phase II cilofexor biochemical study appeared shortly before PRIMIS registered start. 2017 norUDCA trial preceded Phase III. Publication date and enrollment clocks differ; no private rationale inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT03890120",
+          "asset": "cilofexor",
+          "target": "FXR agonism",
+          "source_ids": [
+            "psc_primis"
+          ],
+          "published_analysis_n": 419,
+          "primary_evaluable_n": 197,
+          "outcome": "terminated after futility; histologic endpoint null",
+          "registry_start": {
+            "date": "2019-03-27",
+            "type": "ACTUAL"
+          },
+          "registry_status": "TERMINATED",
+          "registered_enrollment": {
+            "count": 419,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Gilead Sciences",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": true,
+          "registry_readback_sha256": "945acf617ae0ae93dd98f00fc687c0a0364379b344a6558d65485c8babefa0d6",
+          "registered_minus_published_analysis_n": 0
+        },
+        {
+          "nct_id": "NCT03872921",
+          "asset": "norUDCA/norucholic acid",
+          "target": "modified bile acid physiology",
+          "source_ids": [],
+          "related_source_ids": [
+            "psc_norudca_phase2",
+            "psc_nuc5_registry"
+          ],
+          "published_analysis_n": null,
+          "outcome": "CT.gov UNKNOWN/no posted results; no phase III result conclusion in this appraisal",
+          "registry_start": {
+            "date": "2018-02-08",
+            "type": "ACTUAL"
+          },
+          "registry_status": "UNKNOWN",
+          "registered_enrollment": {
+            "count": 303,
+            "type": "ACTUAL"
+          },
+          "lead_sponsor_readback": {
+            "name": "Dr. Falk Pharma GmbH",
+            "class": "INDUSTRY"
+          },
+          "registry_results_posted": false,
+          "registry_readback_sha256": "d36569adb49540fcf65ddd224925418327377ea7c109b86d1939522d31639a0a"
+        }
+      ],
+      "counterevidence": "2024 human PSC-PBC atlas already includes macrophage function, 2024 cultured PSC/non-PSC organoids overlap, 2026 functional CD226-NECTIN2 and gut-liver association are existing. Need early-stage matched models, not generic cell discovery.",
+      "source_ids": [
+        "psc_cilofexor_phase2",
+        "psc_primis",
+        "psc_norudca_phase2",
+        "psc_nuc5_registry",
+        "psc_atlas",
+        "psc_organoid",
+        "psc_cd226",
+        "psc_ba_review",
+        "psc_ibd_overlap",
+        "psc_cap"
+      ],
+      "icd_parent_label": "Other diseases of biliary tract",
+      "icd_scope_mapping_validated": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "IPF_native_matrix_pde4_response",
+      "code_candidates": [
+        "J84"
+      ],
+      "scope": "Human IPF donor-derived native tissue and matched culture, separate healthy and other fibrotic comparators.",
+      "phenomenon": "Cultured fibroblasts change their identity; drug responses may depend on retained matrix context.",
+      "existing_overlap": "PDE4B inhibition already tested in cultured IPF fibroblasts; dynamic stiffness PCLS and nintedanib response, CTHRC1 niches, NFATC4 and PAK mechanisms already investigated.",
+      "question": "Does baseline native fibroblast state preservation and matrix stiffness modify the ex vivo PDE4B-inhibitor effect on ECM synthesis independently of viability and drug exposure, compared with the same donor's expanded fibroblasts?",
+      "design": "Paired donor-level native PCLS and cultured cell assay, predeclared stiffness/state marker measurements, vehicle and reference compound, target engagement and viable cell controls; matched timing and functional ECM readouts; independent donor replication. No clinical extrapolation.",
+      "primary_endpoint": "Prespecified within-donor state-by-exposure interaction for newly synthesized ECM and state preservation; compare tissue and culture.",
+      "falsifier": "Interaction absent, explained by exposure or viability, or state lost before intervention.",
+      "decision": "conditional_functional_overlap_review",
+      "evidence_ids": [
+        "ipf_pde4_preclinical",
+        "ipf_culture",
+        "ipf_pcls",
+        "ipf_matrix_imaging",
+        "ipf_spatial_nfat",
+        "ipf_pak"
+      ],
+      "next_evidence": "Search exact PDE4B native PCLS and matrix interaction studies before novelty decision; source tissue access and power required.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "SSC_organ_specific_fibroblast_response",
+      "code_candidates": [
+        "M34"
+      ],
+      "scope": "Matched skin/lung molecular material if ethically available, otherwise tissue-specific donor cohorts, with exact SSc-ILD phenotype.",
+      "phenomenon": "Skin and lung endpoints diverge under targeted therapies; underlying fibroblast programs may differ by tissue.",
+      "existing_overlap": "faSScinate skin fibroblast functional study and SENSCIS circulating skin/lung biomarker analyses already exist; SSc-UIP/NSIP comparison preprint exists.",
+      "question": "Can a prespecified organ-specific fibroblast response module distinguish tissue response to IL6-related versus matrix-related perturbation under matched experimental conditions, without relying on blood as a proxy for tissue?",
+      "design": "Use clinically available tissue or appropriate human models, explicit tissue identity, antibody and histologic context, donor-level standardized stimulation and perturbation; separate organ-specific readouts; no inferred between-drug clinical superiority.",
+      "primary_endpoint": "Reproducible within-tissue perturbation response on ECM synthesis and validated state markers; skin/lung interaction if truly paired.",
+      "falsifier": "No independent response difference or effect driven by tissue sampling, culture or disease severity.",
+      "decision": "hold_for_matched_tissue_and_prior_interaction_review",
+      "evidence_ids": [
+        "ssc_fibroblast_il6",
+        "ssc_biomarkers",
+        "ssc_focus",
+        "ssc_senscis",
+        "ssc_ipf_compare",
+        "ssc_geo"
+      ],
+      "next_evidence": "Review prior tissue perturbation protocols and verify specimen access and matched donor identity; generic blood biomarkers excluded.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "PSC_epithelial_immune_context_cholestasis",
+      "code_candidates": [
+        "K83"
+      ],
+      "scope": "Noncirrhotic large-duct PSC where feasible; late transplant PSC, PBC and non-PSC obstructive controls separate.",
+      "phenomenon": "Early biochemical response failed to translate to histologic benefit in PRIMIS; stable organoid cultures overlap while native tissue shows immune dysfunction.",
+      "existing_overlap": "CD226-NECTIN2 functional pathway already tested in mouse/model; PSC-PBC atlas and macrophage dysfunction already studied; generic organoid expression and ligand-receptor screens not new.",
+      "question": "After controlling bile-acid exposure and epithelial stress, does reconstituting donor-matched immune/stromal context restore a PSC-associated profibrotic response absent in stable organoids, with differential dependence on immune contact versus soluble cues?",
+      "design": "Compare matched native/early-passage epithelial model, immune/stromal co-culture versus conditioned medium and appropriate non-PSC obstruction/PBC controls; predeclared contact-dependence contrast, independent donor replication, separate cell survival and cholestasis effects. Target-specific follow-up only after exact overlap review.",
+      "primary_endpoint": "Donor-level ECM/epithelial injury response under controlled contact versus soluble context, not clinical ALP proxy.",
+      "falsifier": "Response explained by nonspecific obstruction/handling or no reproducible added effect of matched immune context.",
+      "decision": "conditional_functional_overlap_review",
+      "evidence_ids": [
+        "psc_cilofexor_phase2",
+        "psc_primis",
+        "psc_organoid",
+        "psc_atlas",
+        "psc_cd226",
+        "psc_ba_review"
+      ],
+      "next_evidence": "Verify human co-culture and organoid studies with the same contrast; find noncirrhotic tissues or ethically feasible new models; no claim that FXR failure establishes this mechanism.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "FIBROSIS_state_conservation_vs_induction",
+      "code_candidates": [
+        "J84",
+        "M34",
+        "K83"
+      ],
+      "scope": "Separate pulmonary and biliary tissue; compare donor-level effects only within appropriate compartment before cross-tissue synthesis.",
+      "phenomenon": "Progressive matrix remodeling may converge even when epithelial injury and immune initiation differ.",
+      "existing_overlap": "Existing IPF-SSc preprint and BA-PSC review already describe convergent and divergent programs, plus PSC-PBC atlas. Shared gene-list novelty is insufficient.",
+      "question": "Is a prespecified mechanosensitive matrix-response state preserved across tissues under controlled matrix cues, or does its apparent conservation disappear after harmonizing cell identity, sampling site, stage and culture effects?",
+      "design": "Require independently obtained disease/control datasets with source donor linkage, harmonized state markers and stage; verify within-tissue changes before meta-analysis. Test common perturbation only with tissue-appropriate models, controls and functional response. No pooled cells or therapeutic transfer claims.",
+      "primary_endpoint": "Independent donor-level directional replication of prespecified functional state response in each tissue.",
+      "falsifier": "Overlap attributable to sample concentration, stage, tissue identity or generic stress; functional effect not reproduced.",
+      "decision": "hold_for_existing_cross_tissue_overlap_and_data",
+      "evidence_ids": [
+        "ipf_spatial_nfat",
+        "ipf_culture",
+        "ipf_has1_replication",
+        "ssc_ipf_compare",
+        "psc_atlas",
+        "psc_ba_review",
+        "psc_organoid"
+      ],
+      "next_evidence": "Search direct cross-organ matrix perturbation studies; confirm independent donor identity and stage. HAS1-high finding is same-source reproduction, not target prioritization.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "datasets": [
+    {
+      "accession": "GSE135893",
+      "source_id": "ipf_geo",
+      "metadata_file": "GSE135893_IPF_metadata.csv.gz",
+      "role": "same-source cell composition audit",
+      "expression_matrix_downloaded": false,
+      "independent_validation": false
+    },
+    {
+      "accession": "GSE128169",
+      "source_id": "ssc_geo",
+      "role": "candidate for SSc-specific donor-level analysis; shared control identifiers require reconciliation",
+      "downloaded": false,
+      "independent_validation": false
+    },
+    {
+      "accession": "CAP project 1098",
+      "source_id": "psc_cap",
+      "role": "2024 PSC atlas listing, not independent new cohort",
+      "downloaded": false,
+      "independent_validation": false
+    }
+  ],
+  "legacy_comparison": {
+    "digest_actions_run": 49115214479,
+    "baseline_candidates": 101,
+    "baseline_overlap_parent_codes": [],
+    "baseline_reviewed": 42,
+    "new_discovery_ids": [
+      "FIBROSIS_state_conservation_vs_induction",
+      "IPF_native_matrix_pde4_response",
+      "PSC_epithelial_immune_context_cholestasis",
+      "SSC_organ_specific_fibroblast_response"
+    ]
+  },
+  "registry_receipt": "evidence/mechanism_driven_discovery_batch12/trial_registry_readbacks.json",
+  "composition_receipt": "evidence/mechanism_driven_discovery_batch12/gse135893_composition.json"
+}
