@@ -1,0 +1,37 @@
+{
+  "source_run": 49110662377,
+  "digest_actions_run": 49115214479,
+  "legacy_candidate_total": 101,
+  "batch_question_reviews": 19,
+  "cumulative_unique_candidate_reviews": 32,
+  "remaining_legacy_candidates": 69,
+  "prior_review_context_changed": [],
+  "batch_decision_counts": {
+    "reformulate": 14,
+    "hold_for_specific_exposure_and_independence": 2,
+    "hold_for_tissue_and_cell_specific_hypothesis": 1,
+    "hold_for_direct_human_overlap_and_endpoint": 1,
+    "hold_for_direct_overlap_and_sampling_design": 1
+  },
+  "cumulative_decision_counts": {
+    "reformulate": 24,
+    "hold_for_competing_protocol_differentiation": 1,
+    "hold_for_specific_exposure_and_independence": 3,
+    "hold_for_target_direction_and_contradictory_evidence": 1,
+    "hold_for_tissue_and_cell_specific_hypothesis": 1,
+    "hold_for_direct_human_overlap_and_endpoint": 1,
+    "hold_for_direct_overlap_and_sampling_design": 1
+  },
+  "batch_source_records": 28,
+  "cumulative_source_records": 50,
+  "batch_preliminary_designs": 3,
+  "cumulative_preliminary_designs": 6,
+  "dataset_registry_readbacks": 3,
+  "download_verified_files": 3,
+  "download_verified_bytes": 6311560,
+  "independent_outcome_cohorts_verified": 0,
+  "scientific_data_analysis_completed": 0,
+  "full_text_and_supplements_reviewed": 0,
+  "validated_novelty": 0,
+  "research_ready": 0
+}
