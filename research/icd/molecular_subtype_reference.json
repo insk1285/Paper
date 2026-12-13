@@ -869,5 +869,348 @@
     "study_size": {
       "patients": 49
     }
+  },
+  {
+    "id": "pdac_tumor_expression_2015",
+    "codes": [
+      "C25"
+    ],
+    "scope": "Pancreatic ductal adenocarcinoma, tumor compartment only",
+    "axis": "transcriptome",
+    "scheme_type": "study_expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "Virtual microdissection of bulk gene expression; tumor-specific profiles",
+    "source_pmids": [
+      "26343385"
+    ],
+    "labels": [
+      "Classical",
+      "Basal-like"
+    ],
+    "disease_terms": [
+      "pancreatic ductal adenocarcinoma",
+      "pancreatic adenocarcinoma"
+    ],
+    "caution": "Do not collapse tumor and stromal subtype axes; mixed states and specimen effects require review.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26343385/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "pdac_stroma_expression_2015",
+    "codes": [
+      "C25"
+    ],
+    "scope": "PDAC stromal compartment only",
+    "axis": "transcriptome",
+    "scheme_type": "study_stromal_expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "Virtual microdissection of bulk expression; stromal component",
+    "source_pmids": [
+      "26343385"
+    ],
+    "labels": [
+      "Normal stroma",
+      "Activated stroma"
+    ],
+    "disease_terms": [
+      "pancreatic ductal adenocarcinoma"
+    ],
+    "caution": "Not a tumor-cell intrinsic classification; no direct treatment selection.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26343385/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "mibc_consensus_2020",
+    "codes": [
+      "C67"
+    ],
+    "scope": "Muscle-invasive bladder cancer, not all bladder neoplasms",
+    "axis": "transcriptome",
+    "scheme_type": "consensus_expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "Consensus MIBC single-sample expression classifier",
+    "source_pmids": [
+      "31563503"
+    ],
+    "labels": [
+      "Luminal papillary",
+      "Luminal nonspecified",
+      "Luminal unstable",
+      "Stroma-rich",
+      "Basal/squamous",
+      "Neuroendocrine-like"
+    ],
+    "disease_terms": [
+      "muscle-invasive bladder cancer",
+      "muscle invasive bladder cancer"
+    ],
+    "caution": "1750 profiles; survival association not a validated predictive treatment classifier. Retrospective incomplete treatment data.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31563503/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "hgsovca_tcga_expression_2011",
+    "codes": [
+      "C56"
+    ],
+    "scope": "High-grade serous ovarian carcinoma, not other ovarian histologies",
+    "axis": "transcriptome",
+    "scheme_type": "study_expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "TCGA NMF consensus clustering of mRNA expression",
+    "source_pmids": [
+      "21720365"
+    ],
+    "labels": [
+      "Immunoreactive",
+      "Differentiated",
+      "Proliferative",
+      "Mesenchymal"
+    ],
+    "disease_terms": [
+      "high-grade serous ovarian cancer",
+      "high-grade serous ovarian carcinoma",
+      "high grade serous ovarian carcinoma"
+    ],
+    "caution": "489 tumors overall; transcriptional classes did not significantly separate survival in original TCGA cohort. Do not equate with HRD or assign predictive benefit.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/21720365/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_results_section_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "hcc_tcga_integrative_2017",
+    "codes": [
+      "C22"
+    ],
+    "scope": "Hepatocellular carcinoma only, not all primary liver malignancy",
+    "axis": "multiomics",
+    "scheme_type": "study_integrative_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "Integrated clustering of five molecular platforms",
+    "source_pmids": [
+      "28622513"
+    ],
+    "labels": [
+      "iCluster1",
+      "iCluster2",
+      "iCluster3"
+    ],
+    "disease_terms": [
+      "hepatocellular carcinoma"
+    ],
+    "caution": "363 genomics cases; 196 multiple platform cases. Study-defined clustering; no transfer to cholangiocarcinoma.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28622513/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "aml_genomic_selected_strata_2016",
+    "codes": [
+      "C92"
+    ],
+    "scope": "Acute myeloid leukemia only; selected named groups from 11-class 2016 research taxonomy",
+    "axis": "somatic",
+    "scheme_type": "nonexhaustive_genomic_reference",
+    "exclusive": "non_exhaustive",
+    "assay": "Somatic driver sequencing, cytogenetics and co-mutation patterns",
+    "source_pmids": [
+      "27276561"
+    ],
+    "labels": [
+      "Chromatin-spliceosome",
+      "TP53-aneuploidy",
+      "IDH2 R172"
+    ],
+    "disease_terms": [
+      "acute myeloid leukemia",
+      "acute myeloid leukaemia"
+    ],
+    "caution": "Only three selected groups from the historical taxonomy. IDH2 R172 provisional. Not current WHO or ICC clinical assignment.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27276561/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "ssc_skin_intrinsic_2008",
+    "codes": [
+      "M34"
+    ],
+    "scope": "Systemic sclerosis skin intrinsic expression subsets",
+    "axis": "transcriptome",
+    "scheme_type": "study_expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "Skin biopsy microarray intrinsic-gene hierarchical clustering",
+    "source_pmids": [
+      "18648520",
+      "22318389",
+      "25607805"
+    ],
+    "labels": [
+      "Fibroproliferative",
+      "Inflammatory",
+      "Limited",
+      "Normal-like"
+    ],
+    "disease_terms": [
+      "systemic sclerosis"
+    ],
+    "caution": "Skin-specific expression groups, not identical to clinical limited/diffuse phenotypes. Some programs overlap; treatment-response prediction is not established by clustering.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/18648520/",
+      "https://pubmed.ncbi.nlm.nih.gov/22318389/",
+      "https://pubmed.ncbi.nlm.nih.gov/25607805/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "sjd_blood_four_2021",
+    "codes": [
+      "M35"
+    ],
+    "scope": "Primary Sjogren disease only; M35.0 child context",
+    "axis": "transcriptome",
+    "scheme_type": "study_expression_classifier",
+    "exclusive": "classifier_specific",
+    "assay": "Whole-blood RNA-based four-cluster classifier, with multiomic characterization",
+    "source_pmids": [
+      "34112769",
+      "41448992"
+    ],
+    "labels": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "disease_terms": [
+      "primary Sjogren syndrome",
+      "Sjogren's syndrome",
+      "Sjogren disease",
+      "Sjögren's syndrome",
+      "Sjögren disease"
+    ],
+    "caution": "304 pSS in discovery/validation cohort; separate 37 patient inception cohort. Later retrospective trial analyses are not prospective validation. Cluster numbers are source-specific and not aliases.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/34112769/",
+      "https://pubmed.ncbi.nlm.nih.gov/41448992/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_results_section_reviewed",
+    "clinical_assignment_validated": false,
+    "child_code": "M35.0"
+  },
+  {
+    "id": "sjd_ssa_cell_state_2026",
+    "codes": [
+      "M35"
+    ],
+    "scope": "Sjogren disease only; SSA status-defined peripheral blood comparison",
+    "axis": "cell_spatial",
+    "scheme_type": "serostatus_cell_state_stratification",
+    "exclusive": "study_specific",
+    "assay": "scRNA-seq and surface protein profiling stratified by anti-SSA",
+    "source_pmids": [
+      "42703760"
+    ],
+    "labels": [
+      "Anti-SSA positive",
+      "Anti-SSA negative"
+    ],
+    "disease_terms": [
+      "Sjogren disease",
+      "Sjögren disease",
+      "Sjogren's syndrome"
+    ],
+    "caution": "333 participants including controls. Not equivalent to four-cluster whole-blood taxonomy; anti-SSA negative group may be heterogeneous.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42703760/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false,
+    "child_code": "M35.0"
+  },
+  {
+    "id": "cmn_nras_mosaic_2013",
+    "codes": [
+      "D22"
+    ],
+    "scope": "Multiple congenital melanocytic nevi with or without neurocutaneous involvement; not all nevi",
+    "axis": "somatic",
+    "scheme_type": "nonexhaustive_mosaic_genotype_reference",
+    "exclusive": "non_exhaustive",
+    "assay": "Lesion and constitutional DNA sequencing to assess postzygotic mosaicism",
+    "source_pmids": [
+      "23392294"
+    ],
+    "labels": [
+      "NRAS codon 61 mosaic"
+    ],
+    "disease_terms": [
+      "congenital melanocytic nevi",
+      "congenital melanocytic nevus",
+      "congenital melanocytic naevi"
+    ],
+    "caution": "Reference to one documented mechanism only; other genotypes and noncongenital nevi not classified.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/23392294/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
+  },
+  {
+    "id": "ch_neuroprogenitor_genetic_2022",
+    "codes": [
+      "Q03"
+    ],
+    "scope": "Congenital hydrocephalus, neurodevelopmental genetic subtype only",
+    "axis": "germline",
+    "scheme_type": "nonexhaustive_mechanistic_reference",
+    "exclusive": "non_exhaustive",
+    "assay": "Human WES with developmental brain expression and functional model evidence",
+    "source_pmids": [
+      "33077954",
+      "35379995",
+      "42418557"
+    ],
+    "labels": [
+      "Neuroprogenitor-related genetic subtype"
+    ],
+    "disease_terms": [
+      "congenital hydrocephalus"
+    ],
+    "caution": "Not all congenital hydrocephalus. A mechanistic subgroup, not an exhaustive classifier or patient-level assignment.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/33077954/",
+      "https://pubmed.ncbi.nlm.nih.gov/35379995/",
+      "https://pubmed.ncbi.nlm.nih.gov/42418557/"
+    ],
+    "reviewed_on": "2026-12-13",
+    "reference_review_level": "publication_abstract_reviewed",
+    "clinical_assignment_validated": false
   }
 ]
