@@ -1,0 +1,140 @@
+{
+  "mode": "inventory",
+  "requested_pmids": 38935,
+  "metadata_pmids": 38935,
+  "trials": 23679,
+  "unique_nct_pmid_links": 61153,
+  "reference_role_links": 61153,
+  "publication_timing_counts": {
+    "post_start_nonoverlap": 18700,
+    "pre_start_nonoverlap": 41824,
+    "unresolved_date_bounds": 531,
+    "overlap_or_same_day": 98
+  },
+  "role_timing_counts": [
+    {
+      "role": "BACKGROUND",
+      "timing": "overlap_or_same_day",
+      "count": 24
+    },
+    {
+      "role": "BACKGROUND",
+      "timing": "post_start_nonoverlap",
+      "count": 662
+    },
+    {
+      "role": "BACKGROUND",
+      "timing": "pre_start_nonoverlap",
+      "count": 16139
+    },
+    {
+      "role": "BACKGROUND",
+      "timing": "unresolved_date_bounds",
+      "count": 100
+    },
+    {
+      "role": "DERIVED",
+      "timing": "overlap_or_same_day",
+      "count": 1
+    },
+    {
+      "role": "DERIVED",
+      "timing": "post_start_nonoverlap",
+      "count": 1806
+    },
+    {
+      "role": "DERIVED",
+      "timing": "pre_start_nonoverlap",
+      "count": 2
+    },
+    {
+      "role": "DERIVED",
+      "timing": "unresolved_date_bounds",
+      "count": 5
+    },
+    {
+      "role": "RESULT",
+      "timing": "overlap_or_same_day",
+      "count": 73
+    },
+    {
+      "role": "RESULT",
+      "timing": "post_start_nonoverlap",
+      "count": 16232
+    },
+    {
+      "role": "RESULT",
+      "timing": "pre_start_nonoverlap",
+      "count": 25683
+    },
+    {
+      "role": "RESULT",
+      "timing": "unresolved_date_bounds",
+      "count": 426
+    }
+  ],
+  "previously_unresolved_role_links_reclassified": {
+    "pre_start_nonoverlap": 12263,
+    "post_start_nonoverlap": 12573,
+    "unresolved_date_bounds": 531,
+    "overlap_or_same_day": 61
+  },
+  "review_routes": {
+    "post_start_context_review": 2457,
+    "post_start_registry_result_scope_review": 16195,
+    "pre_start_rationale_or_context_review": 16125,
+    "pre_start_result_label_conflict_review": 25624,
+    "correction_or_retraction_context_review": 114,
+    "date_and_scope_review": 627,
+    "post_start_exact_nct_primary_or_secondary_source_review": 11
+  },
+  "review_routes_by_registry_group": {
+    "active": {
+      "post_start_context_review": 100,
+      "post_start_registry_result_scope_review": 351,
+      "pre_start_rationale_or_context_review": 3160,
+      "pre_start_result_label_conflict_review": 5985,
+      "correction_or_retraction_context_review": 23,
+      "date_and_scope_review": 33,
+      "post_start_exact_nct_primary_or_secondary_source_review": 1
+    },
+    "completed": {
+      "pre_start_result_label_conflict_review": 9800,
+      "pre_start_rationale_or_context_review": 7083,
+      "post_start_registry_result_scope_review": 14767,
+      "post_start_context_review": 2027,
+      "date_and_scope_review": 466,
+      "correction_or_retraction_context_review": 57,
+      "post_start_exact_nct_primary_or_secondary_source_review": 8
+    },
+    "stopped": {
+      "pre_start_rationale_or_context_review": 2270,
+      "post_start_registry_result_scope_review": 702,
+      "post_start_context_review": 125,
+      "pre_start_result_label_conflict_review": 1741,
+      "date_and_scope_review": 49,
+      "correction_or_retraction_context_review": 7,
+      "post_start_exact_nct_primary_or_secondary_source_review": 1
+    },
+    "unknown": {
+      "pre_start_rationale_or_context_review": 3612,
+      "pre_start_result_label_conflict_review": 8098,
+      "post_start_context_review": 205,
+      "date_and_scope_review": 79,
+      "post_start_registry_result_scope_review": 375,
+      "correction_or_retraction_context_review": 27,
+      "post_start_exact_nct_primary_or_secondary_source_review": 1
+    }
+  },
+  "trials_with_pre_start_and_post_start_candidates": 827,
+  "existing_digest_overlap_pmids": 135,
+  "existing_digest_abstract_overlap_pmids": 128,
+  "pmc_identifier_candidates": 14448,
+  "abstract_xml_records_returned": 0,
+  "abstracts_present": 0,
+  "digest_source_run": 49095732789,
+  "source_chronology_summary_sha256": "64ea29683321b2edaa766d66913afda564446f43f354e50eb7d15c8f810e32ef",
+  "validated_primary_outcomes": 0,
+  "validated_development_rationale": 0,
+  "validated_novelty": 0
+}

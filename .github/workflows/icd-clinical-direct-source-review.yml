@@ -1,0 +1,77 @@
+name: ICD direct clinical publication abstract and rationale review
+on:
+  pull_request:
+    paths:
+      - 'src/icd_clinical_direct_source_review.py'
+      - 'tests/test_icd_clinical_direct_source_review.py'
+      - '.github/workflows/icd-clinical-direct-source-review.yml'
+  workflow_dispatch:
+    inputs:
+      chronology_run:
+        description: Successful main direct_result chronology run
+        required: true
+        type: string
+      adjudication_run:
+        description: Matching successful main adjudication run
+        required: true
+        type: string
+      digest_run:
+        description: Latest verified main disease paper digest
+        required: true
+        type: string
+      mode:
+        description: Inventory only or acquire all direct-result-route abstracts
+        type: choice
+        options: [abstracts, inventory]
+        default: abstracts
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  review:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    concurrency:
+      group: icd-clinical-chronology-ncbi
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CHRONO: ${{ inputs.chronology_run }}
+      ADJ: ${{ inputs.adjudication_run }}
+      DIGEST: ${{ inputs.digest_run }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified source artifacts
+        run: |
+          set -euo pipefail
+          verify() {
+            [[ "$1" =~ ^[0-9]+$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1" | jq -e --arg name "$2" '.name==$name and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and (.event=="workflow_dispatch" or .event=="workflow_run")'
+          }
+          restore() {
+            local name
+            name=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$1/artifacts" | jq -er --arg pattern "$2" '[.artifacts[] | select(.expired==false and (.name|test($pattern)))]|if length==1 then .[0].name else error("expected one artifact") end')
+            gh run download "$1" --repo "$GITHUB_REPOSITORY" --name "$name" --dir "$3"
+          }
+          verify "$CHRONO" "ICD clinical publication chronology and source review"
+          verify "$ADJ" "ICD clinical source evidence and gap adjudication"
+          verify "$DIGEST" "ICD acquired paper digest"
+          restore "$CHRONO" "^icd-clinical-chronology-direct_result-$ADJ-$CHRONO$" chrono
+          restore "$ADJ" '^icd-clinical-evidence-adjudication-[0-9]+-[0-9]+$' adj
+          restore "$DIGEST" '^icd-paper-digest-[0-9]+$' digest
+      - run: python src/icd_clinical_direct_source_review.py --chrono chrono --adj adj --digest digest --output result --mode "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-direct-clinical-source-review-${{ inputs.mode }}-${{ inputs.chronology_run }}-${{ github.run_id }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 90
