@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-13",
+  "objective": "Learn joint, retinal and uterine disease mechanisms, structure-function discordance, and clinical-development evidence without forced molecular subtypes or novelty quotas.",
+  "source_appraisal_note": "Abstracts and selected sections, one ClinicalTrials.gov record, one HRA research summary, one original FDA snapshot, one sponsor statement, and repository metadata. Other registry identities publication-reported; current status and sponsor not inferred. No full-text-plus-supplement completion or downloaded expression data. Shared trial populations not independent replication. No treatment recommendations.",
+  "sources": [
+    {
+      "id": "oa_fgf18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15896984/",
+      "date": "2005-07",
+      "level": "abstract",
+      "finding": "FGF18 stimulated cartilage formation in a rat injury-induced OA model and reduced histological degeneration scores; the highest tested dose also changed subchondral bone and chondrophytes.",
+      "limitation": "Animal injury model, not human symptomatic improvement or evidence of private development decision."
+    },
+    {
+      "id": "oa_early_sprifermin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24740822/",
+      "date": "2014",
+      "level": "abstract",
+      "finding": "Randomized early human study, 192 randomized; 168 evaluated for primary efficacy. No significant dose-response for central medial femorotibial cartilage thickness; secondary whole/lateral compartment effects reported.",
+      "limitation": "Primary endpoint not met; secondary structural signals and later FORWARD study must be distinguished. Publication after FORWARD enrollment began."
+    },
+    {
+      "id": "oa_forward",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31593273/",
+      "date": "2019",
+      "level": "abstract_and_selected_sections",
+      "finding": "FORWARD randomized 549 symptomatic radiographic knee OA participants, KL2/3; 474 completed two years. Higher-frequency 100-microgram arm showed adjusted cartilage thickness difference +0.05 mm (CI .03-.07) versus placebo; WOMAC total not significantly different. Funded by Merck KGaA and EMD Serono Research Institute.",
+      "limitation": "Structural imaging endpoint has uncertain clinical importance; enrollment July 2013 to May 2014 is publication-reported, registry start not independently read."
+    },
+    {
+      "id": "oa_forward_5y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33962962/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "378/549 completed five years; structural difference +0.05 mm (CI 0-.10) persisted in selected arm, pain improved about half from baseline in all groups.",
+      "limitation": "Same trial and attrition; no independent evidence of clinical recovery."
+    },
+    {
+      "id": "oa_forward_risk",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0049017221000354",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "FORWARD post hoc at-risk subgroup n161 defined by joint space and baseline pain; year-three pain difference -8.75 (CI -22.42 to 4.92).",
+      "limitation": "Exploratory subgroup with interval crossing zero; not confirmed predictive enrichment."
+    },
+    {
+      "id": "oa_stepup",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42230587/",
+      "date": "2026-06-02",
+      "level": "abstract_and_selected_results",
+      "finding": "STEpUP OA synovial-fluid proteomics across 1361 knee OA participants found a molecular continuum, not distinct unsupervised clusters. Remodeling pathways associated with radiographic severity; pain associations weaker and did not replicate across discovery and replication sets at individual-protein level.",
+      "limitation": "Cross-sectional; lack of discrete clusters in this compartment and assay does not exclude clinically useful subgroups or continuous treatment interactions."
+    },
+    {
+      "id": "oa_serum_endotypes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42092979/",
+      "date": "2026-05-07",
+      "level": "abstract_and_selected_results",
+      "finding": "Serum-marker classifier trained on 226 IMI-APPROACH participants with previously assigned structural-damage/inflammation/low-turnover endotypes; explored differential effects in three former randomized trials: MIV-711 n244, calcitonin n947, UBX0101 n175. Overall between-endotype differential evidence weak.",
+      "limitation": "Classifier depends on prior labels; retrospective hypotheses and multiplicity; distinct assay and cohort from STEpUP. Do not assert validated discrete biological subtypes."
+    },
+    {
+      "id": "oa_korean_sf",
+      "url": "https://www.nature.com/articles/s41598-026-63579-9",
+      "date": "2026-07-25",
+      "level": "abstract_and_selected_results",
+      "finding": "Korean OsteoArth discovery samples n43, with additional datasets and ELISA subset; lumican and complement factor I were associated mainly with structural severity and less strongly with pain.",
+      "limitation": "Small discovery cohort; cross-sectional associations, external assay datasets and non-overlapping ELISA subset do not validate treatment-specific response."
+    },
+    {
+      "id": "oa_synovial_pain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42814736/",
+      "date": "2026",
+      "level": "abstract",
+      "finding": "Exploratory transcriptomic analyses used public synovial datasets and spatial cohort GSE248454 (32 knee OA patients). Studied stromal-remodeling expression in relation to pain.",
+      "limitation": "Abstract-level design review only; no new expression computation or proof of causal pain mechanism."
+    },
+    {
+      "id": "oa_tanezumab",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31265100/",
+      "date": "2019-07-02",
+      "level": "abstract",
+      "finding": "Randomized trial in 698 hip or knee OA participants found modest symptomatic improvement under NGF inhibition and more joint safety events/total joint replacements.",
+      "limitation": "Mixed joint sites; not directly comparable with FORWARD structural trial. Current program regulatory status not read."
+    },
+    {
+      "id": "ga_cfh",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15761122/",
+      "date": "2005-03-10",
+      "level": "abstract",
+      "finding": "Genome-wide case-control screen linked CFH variation to AMD susceptibility; homozygous risk allele association odds estimate 7.4 (CI 2.9-19).",
+      "limitation": "Susceptibility association, not GA-specific progression or response to complement therapy; small early discovery sample."
+    },
+    {
+      "id": "ga_filly",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31474439/",
+      "date": "2019-07-16",
+      "level": "abstract",
+      "finding": "FILLY randomized 246; phase 2 pegcetacoplan reduced GA growth by 29% in monthly arm versus sham, other schedule estimate 20% (P=.067); safety concerns included endophthalmitis.",
+      "limitation": "Publication follows OAKS actual start; not evidence of published phase 2 result preceding phase 3. Structural endpoint and safety separate."
+    },
+    {
+      "id": "ga_oaks_registry",
+      "url": "https://clinicaltrials.gov/study/NCT03525613",
+      "date": "registry updated 2023-07-06",
+      "level": "official_registry_page",
+      "finding": "Apellis Pharmaceuticals; actual start 2018-08-31; completed 2022-06-28; actual enrollment 637; primary lesion-area endpoint at month 12.",
+      "limitation": "Registry snapshot read; separate from publication mITT n614 and later regulatory history."
+    },
+    {
+      "id": "ga_oaks_derby",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37865470/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "Two phase 3 trials enrolled 1258; OAKS month-12 lesion growth difference significant (21% and 16% relative reduction for two schedules), DERBY month-12 reductions not significant. At 24 months reductions in both trials; key visual-function secondary endpoints did not differ. Exudative AMD more frequent in active arms.",
+      "limitation": "Different endpoints/timepoints, mITT populations, and safety. No proof of restoration of lost vision."
+    },
+    {
+      "id": "ga_lampalizumab",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29801123/",
+      "date": "2018",
+      "level": "abstract",
+      "finding": "CHROMA n906 and SPECTRI n975; complement factor D inhibition did not slow lesion growth at week48. No benefit across prespecified subgroups including CFI-profile marker.",
+      "limitation": "Target-specific negative result, not evidence that all complement inhibition fails; biomarker-based response cannot be inferred from susceptibility."
+    },
+    {
+      "id": "ga_lampa_decision",
+      "url": "https://www.gene.com/media/statements/ps_110917",
+      "date": "2017-11-09",
+      "level": "sponsor_statement",
+      "finding": "Genentech stated after negative CHROMA/SPECTRI primary outcomes that it would not seek US approval of lampalizumab for GA.",
+      "limitation": "Sponsor-reported decision at that date, not present registry status; historical negative development context."
+    },
+    {
+      "id": "ga_gather2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37696275/",
+      "date": "2023-09-08",
+      "level": "abstract",
+      "finding": "C5 inhibitor avacincaptad pegol versus sham; 12-month square-root lesion-growth rates .336 versus .392 mm/year; difference .056 (CI .016-.096). Iveric Bio, an Astellas company, funded.",
+      "limitation": "Non-center-involving GA context and distinct transformed endpoint from OAKS/DERBY. No direct head-to-head efficacy ranking."
+    },
+    {
+      "id": "ga_gather2_2y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41407269/",
+      "date": "2025",
+      "level": "abstract",
+      "finding": "GATHER2 225 versus 222 randomized initially; active group rerandomized at month12; two-year lesion growth reduction persisted. Choroidal neovascularization in 11.6% active vs 9.0% sham.",
+      "limitation": "Same cohort, altered year-two allocation and incomplete follow-up; not independent replication."
+    },
+    {
+      "id": "ga_izervay_fda",
+      "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-izervay",
+      "date": "2023-08-04",
+      "level": "regulator_approval_snapshot",
+      "finding": "FDA original approval for GA secondary to AMD, Iveric Bio, based on clinical evidence using lesion growth endpoints.",
+      "limitation": "Original approval snapshot, not present label or patient-specific advice."
+    },
+    {
+      "id": "ga_ez_rpe",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39151755/",
+      "date": "2024-08 online; 2025 issue",
+      "level": "abstract",
+      "finding": "OAKS/DERBY post hoc OCT analysis 897 eyes from 897 patients: quantified ellipsoid-zone and RPE loss; baseline difference associated with lesion evolution and structural treatment response.",
+      "limitation": "Same phase 3 participants; post hoc segmentation and quartile association, not validated patient-selection rule or functional benefit."
+    },
+    {
+      "id": "ga_faf_ez",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42621407/",
+      "date": "2026-06-30 online",
+      "level": "abstract",
+      "finding": "Post hoc OAKS/DERBY analysis investigated perilesional autofluorescence patterns and OCT EZ/RPE loss ratio in progression and pegcetacoplan response.",
+      "limitation": "Direct overlap for imaging marker question; available design/abstract excerpt only, no unverified effect estimate."
+    },
+    {
+      "id": "ga_fovea_qol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40449644/",
+      "date": "2025-05-29",
+      "level": "abstract",
+      "finding": "Post hoc OAKS/DERBY subset n888: stratified lesion distance from fovea and assessed BCVA/QoL. Directionally slower decline in distant-lesion group, both P values above .05.",
+      "limitation": "Same underlying trials, propensity weighting and selected subsets; not confirmatory evidence of functional benefit."
+    },
+    {
+      "id": "fib_med12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21868628/",
+      "date": "2011-08-25 online",
+      "level": "abstract",
+      "finding": "Early human sequencing study identified recurrent MED12 variants in uterine leiomyomas.",
+      "limitation": "Somatic driver evidence, not predictive drug-response assay."
+    },
+    {
+      "id": "fib_single_cell",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36001050/",
+      "date": "2022",
+      "level": "abstract",
+      "finding": "Five MED12-positive leiomyomas and five myometrial specimens from eight hysterectomy patients; scRNA-seq characterized smooth-muscle, fibroblast and endothelial heterogeneity; MED12 variant and wild-type reads observed in smooth-muscle cells.",
+      "limitation": "Small, selected MED12-positive sample, no other genotype or treatment-response validation; nested cells not independent patients."
+    },
+    {
+      "id": "fib_geo",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162122",
+      "date": "public 2022-08-27",
+      "level": "repository_metadata",
+      "finding": "GSE162122 lists 10 samples (five myometrium and five MED12-positive leiomyomas); processed count data and raw archive referenced, 233.1 MB supplementary tar; associated publication PMID 36001050.",
+      "limitation": "Same study, not independent cohort. No linked longitudinal MRI/bleeding outcomes established; files not downloaded in this pass."
+    },
+    {
+      "id": "fib_tdo2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37607000/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "MED12-associated chromatin and transcriptional analyses identified TDO2/tryptophan-kynurenine/AHR signaling as a growth-associated mechanism.",
+      "limitation": "Mechanistic context, not established predictor of GnRH antagonist outcomes."
+    },
+    {
+      "id": "fib_jp_phase2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34711224/",
+      "date": "2021",
+      "level": "abstract",
+      "finding": "2011-2012 Japanese phase 2 study randomized 216; dose-related bleeding response to relugolix compared with placebo.",
+      "limitation": "Trial conducted earlier than LIBERTY but publication later; no assumption of public pre-start results or equivalence to add-back combination."
+    },
+    {
+      "id": "fib_jp_phase3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30741797/",
+      "date": "2019",
+      "level": "abstract",
+      "finding": "Japanese active-comparator trial randomized 281 during 2016-2017; relugolix noninferior to leuprorelin on defined bleeding endpoint. Takeda and NovaQuest affiliate funded.",
+      "limitation": "Publication after LIBERTY program registration; agonist comparison and different regimen, no extrapolation to every genotype."
+    },
+    {
+      "id": "fib_liberty_hra",
+      "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/liberty-1/",
+      "date": "2017 research summary",
+      "level": "official_ethics_research_summary",
+      "finding": "UK HRA identifies Myovant Sciences GmbH as LIBERTY 1 sponsor, NCT03049735 and EudraCT 2016-003727-27; evaluates relugolix with and without hormonal add-back.",
+      "limitation": "Official HRA summary, not ClinicalTrials.gov current status, actual first enrollment date or result readback."
+    },
+    {
+      "id": "fib_liberty",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33596357/",
+      "date": "2021-02-17",
+      "level": "abstract_and_selected_sections",
+      "finding": "LIBERTY 1 and 2 randomized 388 and 382. Bleeding response 73% versus 19% and 71% versus 15%; uterine volume improved but fibroid volume did not significantly differ. Funded by Myovant Sciences.",
+      "limitation": "Symptom and lesion-volume endpoints distinct; no proof of eradication, fertility benefit or molecular treatment interaction."
+    },
+    {
+      "id": "fib_withdrawal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37666383/",
+      "date": "2023",
+      "level": "abstract",
+      "finding": "LIBERTY randomized withdrawal among selected prior responders: at week104 bleeding below defined threshold 69.8% continued combination vs 11.8% placebo; 88.3% placebo relapsed.",
+      "limitation": "Enriched extension of same original program, not independent inception cohort; no recommendation to interrupt care."
+    },
+    {
+      "id": "fib_genotyped720",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42692323/",
+      "date": "2026-09-03 online",
+      "level": "abstract_and_selected_results",
+      "finding": "Single-center surgical cohort n720 separated MED12, HMGA2, FH-deficient and 3X groups; agonist subset n84: MED12 showed less volume reduction than 3X. MRI and post-surgical reintervention analyses in separate subsets.",
+      "limitation": "Retrospective selected surgical cohort, agonist rather than antagonist, mutually exclusive classification by study design. Independent validation required."
+    },
+    {
+      "id": "fib_mri_antagonist",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42908236/",
+      "date": "2026-10-21",
+      "level": "abstract",
+      "finding": "106 relugolix-treated patients with pre/on-treatment MRI, dominant lesion; 60 achieved >=30% shrinkage. T2 signal ratio and lesion location prediction model apparent AUC .746, optimism-corrected .671.",
+      "limitation": "Single-center retrospective, internal validation only, no genotyping shown in reviewed abstract. Clinical bleeding and shrinkage not interchangeable."
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "KNEE_OA_M17",
+      "code_candidate": "M17",
+      "scope": "Symptomatic primary radiographic knee OA, KL2/3 in FORWARD; do not extrapolate to hip OA, inflammatory arthritis or all disease stages.",
+      "pathogenesis": "Whole-joint disease with cartilage matrix damage, subchondral bone remodeling, synovial inflammation and nociceptive mechanisms; structural and symptomatic dimensions may be partly independent.",
+      "molecular_axes": [
+        "FGF18 anabolic cartilage pathway",
+        "ECM turnover",
+        "synovial remodeling and complement",
+        "continuous molecular state vs classifier-defined serum strata",
+        "pain phenotype"
+      ],
+      "historical_environment": "2005 rat cartilage-repair evidence predates 2013 FORWARD enrollment. Early phase 2 primary structural endpoint not met in report published 2014. Merck KGaA/EMD Serono funding documented; private decisions and current pipeline status not inferred.",
+      "trials": [
+        {
+          "nct_id": "NCT01919164",
+          "asset": "sprifermin",
+          "funding_report": "Merck KGaA and EMD Serono Research Institute Inc.",
+          "published_randomized": 549,
+          "published_two_year_complete": 474,
+          "source_ids": [
+            "oa_forward",
+            "oa_forward_5y",
+            "oa_forward_risk"
+          ]
+        },
+        {
+          "nct_id": "NCT02705625",
+          "asset": "MIV-711",
+          "published_secondary_analysis_n": 244,
+          "source_ids": [
+            "oa_serum_endotypes"
+          ]
+        },
+        {
+          "nct_id": "NCT00486434",
+          "asset": "salmon calcitonin",
+          "published_secondary_analysis_n": 947,
+          "source_ids": [
+            "oa_serum_endotypes"
+          ]
+        },
+        {
+          "nct_id": "NCT04129944",
+          "asset": "UBX0101",
+          "published_secondary_analysis_n": 175,
+          "source_ids": [
+            "oa_serum_endotypes"
+          ]
+        }
+      ],
+      "counterevidence": "STEpUP provides direct negative evidence against forced discrete fluid-proteomic endotypes; serum classifier study uses different prior-defined strata and reports weak differential effects. Structural-pain biomarkers and spatial transcriptomic pain analyses already performed.",
+      "source_ids": [
+        "oa_fgf18",
+        "oa_early_sprifermin",
+        "oa_forward",
+        "oa_forward_5y",
+        "oa_forward_risk",
+        "oa_stepup",
+        "oa_serum_endotypes",
+        "oa_korean_sf",
+        "oa_synovial_pain",
+        "oa_tanezumab"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Separate cartilage injury, whole-joint remodeling and pain pathways."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Continuum and operational classifier labels distinguished; no forced subtype."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Large replicated cross-sectional fluid proteomics, clinical trial reanalysis and direct structural-pain studies."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "2005 preclinical antecedent before 2013 enrollment; publication dates and sponsor funding separated."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "FORWARD structure vs WOMAC discordance, symptomatic NGF pathway and other experimental trial contexts; current statuses pending."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Structure-function discordance shared at endpoint level with GA, not same tissue mechanism."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Assess whether validated continuous joint-state predictors add information about pain trajectory beyond structural and clinical baseline."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Strong direct biomarker overlap, independent longitudinal treatment cohort not confirmed."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "GA_AMD_H35",
+      "code_candidate": "H35",
+      "scope": "Geographic atrophy secondary to AMD; not all retinal disorders or inherited retinal atrophy. Non-center-involving eligibility and lesion location explicitly retained.",
+      "pathogenesis": "Age-related retinal pigment epithelium and photoreceptor degeneration with complement-related susceptibility and local tissue injury; anatomical lesion expansion and patient-level visual functioning distinct.",
+      "molecular_axes": [
+        "CFH susceptibility",
+        "C3, C5 and factor D pathway nodes",
+        "RPE and photoreceptor EZ loss",
+        "foveal distance and lesion morphology",
+        "risk of exudative AMD"
+      ],
+      "historical_environment": "2005 CFH association preceded OAKS actual start 2018-08-31. FILLY journal publication 2019 followed OAKS start; no claim of pre-start publication. Genentech's 2017 public non-pursuit decision illustrates negative competitor context.",
+      "trials": [
+        {
+          "nct_id": "NCT03525613",
+          "asset": "pegcetacoplan",
+          "sponsor": "Apellis Pharmaceuticals, Inc.",
+          "registry_start": "2018-08-31",
+          "registry_enrollment": 637,
+          "published_mitt": 614,
+          "source_ids": [
+            "ga_oaks_registry",
+            "ga_oaks_derby",
+            "ga_ez_rpe",
+            "ga_faf_ez",
+            "ga_fovea_qol"
+          ]
+        },
+        {
+          "nct_id": "NCT03525600",
+          "asset": "pegcetacoplan",
+          "funding_report": "Apellis Pharmaceuticals",
+          "published_enrollment": 621,
+          "source_ids": [
+            "ga_oaks_derby",
+            "ga_ez_rpe",
+            "ga_faf_ez",
+            "ga_fovea_qol"
+          ]
+        },
+        {
+          "nct_id": "NCT02247479",
+          "asset": "lampalizumab",
+          "published_enrollment": 906,
+          "source_ids": [
+            "ga_lampalizumab",
+            "ga_lampa_decision"
+          ]
+        },
+        {
+          "nct_id": "NCT02247531",
+          "asset": "lampalizumab",
+          "published_enrollment": 975,
+          "source_ids": [
+            "ga_lampalizumab",
+            "ga_lampa_decision"
+          ]
+        },
+        {
+          "nct_id": "NCT04435366",
+          "asset": "avacincaptad pegol",
+          "funding_report": "Iveric Bio, an Astellas company",
+          "published_randomized": 447,
+          "source_ids": [
+            "ga_gather2",
+            "ga_gather2_2y",
+            "ga_izervay_fda"
+          ]
+        }
+      ],
+      "counterevidence": "Factor D and CFI-profile negative phase 3, structural efficacy of C3/C5 without demonstrated key functional benefits in OAKS/DERBY, and multiple direct post hoc OCT/FAF/foveal analyses. Do not turn shared complement susceptibility into response classification.",
+      "source_ids": [
+        "ga_cfh",
+        "ga_filly",
+        "ga_oaks_registry",
+        "ga_oaks_derby",
+        "ga_lampalizumab",
+        "ga_lampa_decision",
+        "ga_gather2",
+        "ga_gather2_2y",
+        "ga_izervay_fda",
+        "ga_ez_rpe",
+        "ga_faf_ez",
+        "ga_fovea_qol"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Complement susceptibility and retinal degeneration, separate from visual outcome."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "CFH risk genotype vs imaging phenotype vs predictive endotype distinguished."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Direct OCT, autofluorescence, foveal function and CFI analyses."
+        },
+        "clinical_origin": {
+          "state": "scoped_review",
+          "finding": "Documented OAKS start; FILLY publication later, genetic precedent earlier."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Negative factor D vs structural C3/C5 results; treatment safety and regulatory approval separate."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Complement is also active in PNH and immune diseases but target/cell compartment differ; no transfer inference."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Exact independent structure-function validation remains unresolved but strong overlap."
+        },
+        "preliminary_novelty": {
+          "state": "scoped_review",
+          "finding": "Generic imaging and functional subgroup proposals excluded."
+        }
+      },
+      "disposition": "move_on_existing_overlap",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "FIBROID_D25",
+      "code_candidate": "D25",
+      "scope": "Histologically or clinically confirmed uterine leiomyoma; symptomatic heavy menstrual bleeding in LIBERTY; genotype in selected surgical cohorts, not all tumors or infertility.",
+      "pathogenesis": "Benign smooth-muscle neoplasia with somatic driver-specific stromal composition and hormone-dependent growth, extracellular matrix and vascular/endometrial factors; clinical bleeding differs from individual fibroid shrinkage.",
+      "molecular_axes": [
+        "MED12",
+        "HMGA2",
+        "FH deficiency",
+        "smooth-muscle and fibroblast states",
+        "TDO2/kynurenine/AHR",
+        "GnRH signaling and lesion location"
+      ],
+      "historical_environment": "2011 MED12 sequencing and pre-LIBERTY Japanese relugolix study conduct are distinct biological and clinical antecedents. Japanese phase 2 publication 2021 follows trial registration; no public pre-start result assumed. HRA confirms Myovant sponsor and EudraCT for LIBERTY 1.",
+      "trials": [
+        {
+          "nct_id": "NCT01452659",
+          "asset": "relugolix",
+          "published_randomized": 216,
+          "source_ids": [
+            "fib_jp_phase2"
+          ]
+        },
+        {
+          "nct_id": "NCT02655237",
+          "asset": "relugolix versus leuprorelin",
+          "funding_report": "Takeda and NovaQuest affiliate",
+          "published_randomized": 281,
+          "source_ids": [
+            "fib_jp_phase3"
+          ]
+        },
+        {
+          "nct_id": "NCT03049735",
+          "asset": "relugolix combination",
+          "sponsor": "Myovant Sciences GmbH (HRA)",
+          "published_randomized": 388,
+          "source_ids": [
+            "fib_liberty_hra",
+            "fib_liberty",
+            "fib_withdrawal"
+          ]
+        },
+        {
+          "nct_id": "NCT03103087",
+          "asset": "relugolix combination",
+          "funding_report": "Myovant Sciences",
+          "published_randomized": 382,
+          "source_ids": [
+            "fib_liberty",
+            "fib_withdrawal"
+          ]
+        }
+      ],
+      "counterevidence": "2026 genotyped 720-cohort study integrates agonist response/MRI/reintervention; 2026 antagonist-specific MRI model directly predicts shrinkage. Single-cell MED12 atlas already exists. Neither generic subtype discovery nor MRI shrinkage prediction is a new question.",
+      "source_ids": [
+        "fib_med12",
+        "fib_single_cell",
+        "fib_geo",
+        "fib_tdo2",
+        "fib_jp_phase2",
+        "fib_jp_phase3",
+        "fib_liberty_hra",
+        "fib_liberty",
+        "fib_withdrawal",
+        "fib_genotyped720",
+        "fib_mri_antagonist"
+      ],
+      "criteria": {
+        "pathogenesis": {
+          "state": "scoped_review",
+          "finding": "Distinct somatic drivers, stromal remodeling and hormone dependence."
+        },
+        "molecular_subtype": {
+          "state": "scoped_review",
+          "finding": "Study-defined MED12/HMGA2/FH/3X groups, cell-state heterogeneity and lesion location separate."
+        },
+        "academic_knowledge": {
+          "state": "scoped_review",
+          "finding": "Genotype-specific agonist response, antagonist MRI model and public scRNA atlas already exist."
+        },
+        "clinical_origin": {
+          "state": "followup_required",
+          "finding": "Historical trial conduct and publication chronology separated; official actual LIBERTY start not recovered."
+        },
+        "clinical_outcomes_competition": {
+          "state": "scoped_review",
+          "finding": "Bleeding and fibroid volume outcomes diverge; agonist, antagonist and surgery contexts not interchangeable."
+        },
+        "cross_disease": {
+          "state": "scoped_review",
+          "finding": "Similar structural-symptomatic discordance in OA but distinct hormonal mechanism."
+        },
+        "research_gap": {
+          "state": "followup_required",
+          "finding": "Possible incremental genotype information in antagonist-specific prediction beyond MRI, separate from bleeding endpoints."
+        },
+        "preliminary_novelty": {
+          "state": "followup_required",
+          "finding": "Direct agonist genotype and antagonist MRI studies strongly constrain novelty; exact combined validation requires review."
+        }
+      },
+      "disposition": "level2_conditional",
+      "icd_scope_mapping_validated": false,
+      "parent_disease_learning_complete": false,
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "FIBROID_antagonist_genotype_increment",
+      "code_candidates": [
+        "D25"
+      ],
+      "scope": "Independent clinically characterized relugolix-treated leiomyoma cohort with preexisting linked lesion-level genotype, MRI and recorded symptoms, if available.",
+      "phenomenon": "Genotype-associated agonist shrinkage and MRI-based antagonist prediction are published; clinical bleeding benefit can occur without significant fibroid-volume benefit.",
+      "existing_overlap": "720-case molecular study includes n84 agonist treatment and MRI; 106-case antagonist MRI model exists; LIBERTY bleeding and volume endpoints differ.",
+      "question": "Does a prespecified genotype classification improve external prediction of antagonist-associated individual lesion shrinkage beyond a locked T2 MRI/location model, and is that association distinct from patient-level bleeding response?",
+      "design": "Check exact joint genotype-antagonist studies first. If unresolved, use independently collected consented clinical data with matched genotype and lesion identity; preserve within-patient clustering and measurement timing, compare incremental calibration/discrimination and separately model recorded bleeding. No therapy assignment or claims of predictive treatment effect.",
+      "primary_endpoint": "Externally validated increment in prediction of prespecified lesion volume change beyond MRI/clinical model; bleeding is a separate endpoint.",
+      "falsifier": "Existing direct combined-model validation, no linked independent cohort, or absent reproducible added information.",
+      "decision": "conditional_exact_joint_model_review",
+      "evidence_ids": [
+        "fib_genotyped720",
+        "fib_mri_antagonist",
+        "fib_liberty",
+        "fib_single_cell",
+        "fib_geo"
+      ],
+      "next_evidence": "Appraise full 720-cohort and MRI model methods, look for independent antagonist/genotype studies and paired lesion-level clinical data. GSE162122 is mechanistic context only.",
+      "validated_novelty": false,
+      "research_ready": false
+    },
+    {
+      "id": "OA_continuous_state_function_overlap",
+      "code_candidates": [
+        "M17"
+      ],
+      "scope": "Existing longitudinal symptomatic knee OA studies with baseline synovial or serum measures, structural and patient-reported outcomes.",
+      "phenomenon": "Continuous fluid proteomic states, weak pain replication and exploratory serum-derived endotypes are documented.",
+      "existing_overlap": "STEpUP, Korean synovial proteomics, serum endotype trial reanalysis, spatial pain study, and FORWARD at-risk analysis directly overlap broad proposals.",
+      "question": "Has a continuous, locked joint-state biomarker score been externally validated for future pain trajectory conditional on MRI and clinical severity in an independent longitudinal population?",
+      "design": "Evidence-only overlap review first. If justified, secondary analysis of independent, already collected consented data with pre-outcome measures; no dichotomization forced and no treatment-selection inference without randomized interaction evidence.",
+      "primary_endpoint": "Determine exact prior validation and, only if justified, external incremental prognostic value.",
+      "falsifier": "Prior direct validation, absent independent data or lack of incremental prediction.",
+      "decision": "hold_for_existing_overlap_and_longitudinal_data",
+      "evidence_ids": [
+        "oa_stepup",
+        "oa_serum_endotypes",
+        "oa_korean_sf",
+        "oa_synovial_pain",
+        "oa_forward_risk"
+      ],
+      "next_evidence": "Review exact longitudinal models, serum versus joint-fluid assay correspondence, and independently accessible datasets. Do not count cross-sectional associations as prediction.",
+      "validated_novelty": false,
+      "research_ready": false
+    }
+  ],
+  "excluded_generic_questions": [
+    {
+      "question": "Discover discrete synovial-fluid molecular knee OA endotypes.",
+      "reason": "Large STEpUP study explicitly investigated and did not identify distinct clusters; serum operational classifiers also published.",
+      "evidence_ids": [
+        "oa_stepup",
+        "oa_serum_endotypes"
+      ]
+    },
+    {
+      "question": "Find knee OA proteomic markers of structural damage and pain.",
+      "reason": "Direct Korean study with orthogonal assessment and larger cross-sectional study.",
+      "evidence_ids": [
+        "oa_korean_sf",
+        "oa_stepup"
+      ]
+    },
+    {
+      "question": "Identify symptomatic knee OA subgroup responding to sprifermin.",
+      "reason": "FORWARD at-risk post hoc subgroup already investigated, not confirmatory.",
+      "evidence_ids": [
+        "oa_forward_risk",
+        "oa_forward_5y"
+      ]
+    },
+    {
+      "question": "Predict pegcetacoplan structural response using EZ/RPE or FAF patterns.",
+      "reason": "Direct OCT and combined FAF post hoc analyses exist.",
+      "evidence_ids": [
+        "ga_ez_rpe",
+        "ga_faf_ez"
+      ]
+    },
+    {
+      "question": "Assess functional GA response by foveal lesion distance.",
+      "reason": "Published OAKS/DERBY post hoc visual function/QoL study.",
+      "evidence_ids": [
+        "ga_fovea_qol"
+      ]
+    },
+    {
+      "question": "Discover CFI-profile predictive subgroup for factor D inhibition.",
+      "reason": "Prespecified phase 3 subgroup failed to show benefit.",
+      "evidence_ids": [
+        "ga_lampalizumab"
+      ]
+    },
+    {
+      "question": "Identify MED12-related leiomyoma single-cell heterogeneity.",
+      "reason": "Direct single-cell study and public dataset exist.",
+      "evidence_ids": [
+        "fib_single_cell",
+        "fib_geo"
+      ]
+    },
+    {
+      "question": "Link leiomyoma genotypes to agonist shrinkage and surgical prognosis.",
+      "reason": "2026 retrospective cohort directly addresses.",
+      "evidence_ids": [
+        "fib_genotyped720"
+      ]
+    },
+    {
+      "question": "Predict relugolix-associated fibroid shrinkage from baseline MRI.",
+      "reason": "2026 internally validated MRI model directly addresses.",
+      "evidence_ids": [
+        "fib_mri_antagonist"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "accession": "GSE162122",
+      "source_id": "fib_geo",
+      "publication_source_id": "fib_single_cell",
+      "status": "public_repository_metadata_verified_not_downloaded",
+      "samples": 10,
+      "myometrium": 5,
+      "med12_positive_leiomyoma": 5,
+      "reported_patients": 8,
+      "archive_size_reported_mb": 233.1,
+      "scope": "descriptive tissue/cell-state study; no longitudinal relugolix response or independent genotype comparison established",
+      "independent_validation": false
+    }
+  ],
+  "summary": {
+    "source_records": 33,
+    "disease_dossiers": 3,
+    "criteria_records": 24,
+    "trial_records": 13,
+    "unique_trial_ids": 13,
+    "official_registry_records": 1,
+    "official_ethics_records": 1,
+    "regulator_records": 1,
+    "public_dataset_metadata_records": 1,
+    "new_question_candidates": 2,
+    "conditional": 1,
+    "hold": 1,
+    "generic_questions_excluded": 9,
+    "parent_disease_learning_complete": 0,
+    "validated_novelty": 0,
+    "research_ready": 0
+  }
+}
