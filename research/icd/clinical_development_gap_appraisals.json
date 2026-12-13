@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "appraisals": [
+    {
+      "registry_status": "TERMINATED",
+      "novelty_validated": false,
+      "mechanistic_failure_causality_validated": false,
+      "reviewed_on": "2026-12-13",
+      "nct_id": "NCT04181762",
+      "trial_start": "2020-07-07",
+      "code": "M32",
+      "phenotype": "active lupus nephritis",
+      "sponsor": "Novartis",
+      "asset": "secukinumab",
+      "target": "IL17A",
+      "design": "phase III placebo-controlled add-on to glucocorticoids and mycophenolic acid or cyclophosphamide",
+      "origin_evidence": "Pre-start case report and biologic plausibility; later paper confirms related rationale, not exact internal decision.",
+      "outcome": "No superior complete renal response at week 52; 24.2% vs 36.3%; planned futility analysis; extension also terminated, not independent evidence.",
+      "gap": "Whether biopsy-defined IL-17-active cell states identify a reproducible subtype distinct from broader LN, and whether these states relate to standard-care response. Existing Th17 finding is not novel.",
+      "alternative_explanations": [
+        "background care and heterogeneous pathogenesis",
+        "proteinuria-related exposure differences",
+        "early termination"
+      ],
+      "next_gate": "Review existing renal single-cell/spatial data, treatment-linked cohorts, competing B-cell and calcineurin therapies; no clinical re-use without new evidence.",
+      "sources": [
+        {
+          "role": "pre_start",
+          "date": "2018-03-09",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29523055/",
+          "locator": "Abstract; Article date",
+          "finding": "Single refractory LN case with psoriasis, activated Th17 and IL-17-positive kidney infiltrate, improved after treatment. No comparator."
+        },
+        {
+          "role": "after_start",
+          "date": "2026-01-08",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12862366/",
+          "locator": "Methods, Efficacy and Discussion; journal issue date",
+          "finding": "Core randomized trial did not show superiority; extension not interpretable. Background care and proteinuria-related exposure discussed; target failure not proven for all subtypes."
+        },
+        {
+          "role": "after_start",
+          "date": "2024-01-03",
+          "url": "https://kdigo.org/guidelines/lupus-nephritis/",
+          "locator": "2024 guideline overview",
+          "finding": "Updated care includes belimumab and voclosporin; modern research comparator differs from historical environment."
+        },
+        {
+          "role": "after_start",
+          "date": "2024-04-03",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38569663/",
+          "locator": "Abstract",
+          "finding": "Case of membranous LN following secukinumab for psoriasis; causality uncertain."
+        }
+      ]
+    },
+    {
+      "registry_status": "TERMINATED",
+      "novelty_validated": false,
+      "mechanistic_failure_causality_validated": false,
+      "reviewed_on": "2026-12-13",
+      "nct_id": "NCT05182476",
+      "trial_start": "2021-12-07",
+      "code": "F20",
+      "phenotype": "cognitive impairment associated with schizophrenia",
+      "sponsor": "Neurocrine Biosciences",
+      "asset": "luvadaxistat",
+      "target": "DAAO/D-serine/NMDAR signaling",
+      "design": "phase II randomized placebo-controlled add-on to background antipsychotic therapy",
+      "origin_evidence": "Dated 2021 company announcement identified positive cognitive secondary endpoints despite negative primary negative-symptom endpoint and explicitly supported further evaluation.",
+      "outcome": "ERUDITE did not reproduce cognitive signal; BACS differences vs placebo -0.7 (20 mg) and -0.5 (50 mg); no statistically significant benefit. This is not proof that all DAAO inhibitors or biomarker-defined patients fail.",
+      "gap": "Can a preregistered, independently validated molecular or pharmacodynamic signature of D-serine metabolism identify a biologically coherent cognitive phenotype, distinct from nonspecific cognitive test variability?",
+      "alternative_explanations": [
+        "baseline imbalances and outcome variability as sponsor hypotheses",
+        "nominal secondary endpoint signal not robust replication",
+        "target engagement not equivalent to patient benefit"
+      ],
+      "next_gate": "Review existing DAAO/NMDAR genetic and metabolomic studies; verify that available biospecimens, cognitive phenotypes and independent cohorts support the question.",
+      "sources": [
+        {
+          "role": "pre_start",
+          "date": "2021-03-02",
+          "url": "https://neurocrine.gcs-web.com/news-releases/news-release-details/neurocrine-biosciences-announces-top-line-results-phase-ii",
+          "locator": "Dated top-line results; primary and secondary endpoints",
+          "finding": "INTERACT missed negative-symptom primary outcome; cognitive secondary signals motivated further investigation."
+        },
+        {
+          "role": "after_start",
+          "date": "2024-06-28",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38943928/",
+          "locator": "Abstract and online date",
+          "finding": "INTERACT publication reports nominal one-sided secondary cognitive findings at 50 mg; publication itself postdates ERUDITE start."
+        },
+        {
+          "role": "after_start",
+          "date": "2026-04-24",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42032293/",
+          "locator": "Abstract; Article date",
+          "finding": "203 randomized, no statistically significant BACS difference; tolerability comparable."
+        }
+      ]
+    },
+    {
+      "registry_status": "TERMINATED",
+      "novelty_validated": false,
+      "mechanistic_failure_causality_validated": false,
+      "reviewed_on": "2026-12-13",
+      "nct_id": "NCT04173273",
+      "trial_start": "2020-01-06",
+      "code": "K50",
+      "phenotype": "moderate to severe active Crohn disease refractory or intolerant to at least one current therapy",
+      "sponsor": "Pfizer (registry current sponsor; historical ownership not assigned)",
+      "asset": "etrasimod",
+      "target": "S1P receptor modulation",
+      "design": "phase II/III substudies",
+      "origin_evidence": "Pre-start randomized ulcerative colitis study showed clinical/endoscopic activity; cross-indication context, not proof of Crohn-specific efficacy or internal rationale.",
+      "outcome": "Registry reports early discontinuation owing to lack of efficacy in substudy 1; other substudy results need separate appraisal.",
+      "gap": "Does tissue-specific immune trafficking and cellular composition explain differences in response between Crohn disease and UC? Need cell-state/compartment-aware study, not assume common IBD mechanism.",
+      "alternative_explanations": [
+        "different disease distribution and endpoints",
+        "prior treatment exposure",
+        "trial sub-study scope"
+      ],
+      "next_gate": "Check existing S1P/IBD single-cell and tissue studies, registry outcome tables, and paired treatment-response cohorts.",
+      "sources": [
+        {
+          "role": "pre_start",
+          "date": "2019-11-09",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31711921/",
+          "locator": "Article date and abstract",
+          "finding": "UC phase II demonstrated improvement at 2 mg versus placebo; does not establish Crohn response."
+        },
+        {
+          "role": "after_start",
+          "date": "2026-07-01",
+          "url": "https://clinicaltrials.gov/study/NCT04173273?a=13&tab=history",
+          "locator": "Status and last update; trial history",
+          "finding": "Current record attributes early termination to lack of efficacy in substudy 1."
+        },
+        {
+          "role": "after_start",
+          "date": "2025-05-08",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39575597/",
+          "locator": "Title and journal issue date",
+          "finding": "Ocular safety across development program; derived reference is not evidence for the Crohn efficacy failure."
+        }
+      ]
+    },
+    {
+      "registry_status": "TERMINATED",
+      "novelty_validated": false,
+      "mechanistic_failure_causality_validated": false,
+      "reviewed_on": "2026-12-13",
+      "nct_id": "NCT04601467",
+      "trial_start": "2021-07-12",
+      "code": null,
+      "phenotype": "acute coronary syndrome",
+      "sponsor": "National University Heart Centre, Singapore",
+      "asset": "atuliflapon/AZD5718",
+      "target": null,
+      "design": "phase II",
+      "origin_evidence": "Not appraised.",
+      "outcome": "Registered reason is financial futility, not scientific futility. No efficacy failure inference.",
+      "gap": "No molecular research gap inferred from financial termination alone.",
+      "alternative_explanations": [
+        "funding withdrawal"
+      ],
+      "next_gate": "Obtain trial results and pre-start mechanistic evidence separately.",
+      "sources": [
+        {
+          "role": "registry_current",
+          "date": null,
+          "url": "https://clinicaltrials.gov/study/NCT04601467",
+          "locator": "Why stopped field in census snapshot",
+          "finding": "Early termination by funding company for financial futility."
+        }
+      ]
+    }
+  ]
+}

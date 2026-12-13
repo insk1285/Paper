@@ -1,0 +1,60 @@
+name: ICD clinical publication chronology and source review
+on:
+  pull_request:
+    paths:
+      - 'src/icd_clinical_chronology.py'
+      - 'tests/test_icd_clinical_chronology.py'
+      - 'src/icd_clinical_evidence_adjudication.py'
+      - 'research/icd/clinical_development_gap_appraisals.json'
+      - '.github/workflows/icd-clinical-chronology.yml'
+  workflow_dispatch:
+    inputs:
+      adjudication_run:
+        description: Successful main clinical source evidence run ID
+        required: true
+        type: string
+      route:
+        description: Evidence-purpose group (disjoint, no sample cap)
+        required: true
+        type: choice
+        options: [scientific_stop, direct_result, other_linked, inventory]
+        default: scientific_stop
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: icd-clinical-chronology-ncbi
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_clinical*.py'
+  chronology:
+    needs: tests
+    if: github.repository == 'insk1285/Paper' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ADJ: ${{ inputs.adjudication_run }}
+      ROUTE: ${{ inputs.route }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified adjudication artifact
+        run: |
+          set -euo pipefail
+          [[ "$ADJ" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ADJ" | jq -e '.name=="ICD clinical source evidence and gap adjudication" and .conclusion=="success" and .head_branch=="main" and .head_repository.full_name==.repository.full_name and .event=="workflow_dispatch"'
+          artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ADJ/artifacts" | jq -er '[.artifacts[]|select(.expired==false and (.name|test("^icd-clinical-evidence-adjudication-[0-9]+-[0-9]+$")))]|if length==1 then .[0].name else error("expected one adjudication artifact") end')
+          gh run download "$ADJ" --repo "$GITHUB_REPOSITORY" --name "$artifact" --dir adjudication
+      - name: Resolve references, obtain publication dates and route source review
+        run: python src/icd_clinical_chronology.py --adjudication adjudication --output result --route "$ROUTE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-clinical-chronology-${{ inputs.route }}-${{ inputs.adjudication_run }}-${{ github.run_id }}
+          path: result/
+          retention-days: 90
+          if-no-files-found: warn

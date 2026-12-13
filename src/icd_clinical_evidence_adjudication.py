@@ -18,7 +18,7 @@ RULES={
  "efficacy_explicit":r"\b(?:lack of efficacy|insufficient efficacy|failed to (?:meet|achieve) (?:the )?(?:primary |efficacy )?endpoint|futility|no (?:clinical )?benefit|lack of (?:clinical )?response)\b",
  "safety_explicit":r"\b(?:unacceptable toxicity|dose.limiting toxicit\w*|safety concerns?|safety issue\w*|adverse events?|toxicity concerns?)\b",
  "recruitment":r"\b(?:slow|poor|low|insufficient|inadequate|lack of|difficulty (?:with|in))\s+(?:patient\s+)?(?:recruit\w*|enrol\w*|accrual)\b|\b(?:recruit\w*|enrol\w*|accrual)\s+(?:difficulty|challenges?|issues?|failure)\b",
- "business_funding":r"\b(?:business decision|strategic decision|portfolio (?:decision|priorit\w*)|lack of funding|funding (?:withdrawn|unavailable)|financial reasons?|commercial reasons?)\b",
+ "business_funding":r"\b(?:business decision|strategic decision|portfolio (?:decision|priorit\w*)|lack of funding|funding (?:withdrawn|unavailable)|financial reasons?|financial futility|commercial reasons?|commercial futility|funding futility)\b",
  "positive_or_endpoint_met":r"\b(?:primary endpoint (?:was |has been )?met|study objectives (?:were |have been )?achieved|early success|efficacy demonstrated)\b",
  "other_study":r"\b(?:another study|alternative study|replacement study|merged (?:with|into))\b",
  "regulatory":r"\b(?:clinical hold|regulatory decision|FDA hold|IRB decision)\b",
@@ -33,6 +33,8 @@ def stop_review(reason):
     for kind,pattern in RULES.items():
         for m in re.finditer(pattern,reason,re.I):
             before=reason[max(0,m.start()-75):m.start()]
+            if kind=="efficacy_explicit" and m.group().casefold()=="futility" and re.search(r"\b(?:financial|commercial|funding|business|recruitment|enrollment|enrolment|operational)\s*$",before,re.I):
+                continue
             after=reason[m.end():m.end()+55]
             clause=re.split(r"[.;\n]|\bbut\b|\bhowever\b",before,flags=re.I)[-1]
             # Suppress negated mentions; 'no benefit' is itself an explicit negative endpoint cue.
