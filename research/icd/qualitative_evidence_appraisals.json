@@ -433,6 +433,15 @@
         "domains": [
           "phenotype_scope"
         ]
+      },
+      "icd_scope_correction": {
+        "search_code": "M60",
+        "assigned_icd_codes": [
+          "M33",
+          "G72.4"
+        ],
+        "scope_version": "who2019-scope-v2",
+        "note": "Idiopathic inflammatory myopathy is M33 (dermatomyositis, polymyositis) and G72.4 (inclusion body myositis) in WHO ICD-10 2019. M60 is the search code that linked these papers and stays the record key."
       }
     },
     {
@@ -527,6 +536,15 @@
           "limitations_and_bias",
           "phenotype_scope"
         ]
+      },
+      "icd_scope_correction": {
+        "search_code": "M60",
+        "assigned_icd_codes": [
+          "M33",
+          "G72.4"
+        ],
+        "scope_version": "who2019-scope-v2",
+        "note": "Idiopathic inflammatory myopathy is M33 (dermatomyositis, polymyositis) and G72.4 (inclusion body myositis) in WHO ICD-10 2019. M60 is the search code that linked these papers and stays the record key."
       }
     },
     {

@@ -7,6 +7,7 @@ import math
 from pathlib import Path
 from icd_baseline_followup import build, keyed, integer, read_csv, read_json, write_csv
 from icd_evidence_guard import audit as role_audit
+import icd_scope
 
 B="48265583773"
 O="48264663303"
@@ -79,7 +80,8 @@ def profile(root,out):
         valid=all(n is not None for n in (total,past,recent,ytd)) and past+recent+ytd<=total
         growth=recent/past if valid and past>0 else None
         rows.append({"code":code,"label":r["label"],"chapter":r["chapter"],"block":r.get("parent"),
-            "scope":"special_review" if r["non_disease_or_special"] else "disease_priority",
+            "scope":{"placeholder_excluded":"placeholder_excluded","special":"special_review","disease":"disease_priority"}[icd_scope.track(r)],
+            "search_label":icd_scope.search_label(r),
             "query_type":b["mapping_status"],"decision":q[code]["decision"],**values,
             **{k+"_status":v for k,v in status.items()},"internally_consistent":valid,
             "growth_ratio":growth,"mapping_validated":False})
@@ -88,11 +90,16 @@ def profile(root,out):
         ch.append({"chapter":chapter,"categories":len(items),"blocks":len({r["block"] for r in items}),
             "disease_priority":sum(r["scope"]=="disease_priority" for r in items),
             "special_review":sum(r["scope"]=="special_review" for r in items),
+            "placeholder_excluded":sum(r["scope"]=="placeholder_excluded" for r in items),
             "consistent_baseline":sum(r["internally_consistent"] for r in items)})
-    assert sum(r["disease_priority"] for r in ch)==1298 and sum(r["special_review"] for r in ch)==792
+    scope=icd_scope.check_counts(m["rows"])
+    assert sum(r["disease_priority"] for r in ch)==scope["disease"] and sum(r["special_review"] for r in ch)==scope["special"]
+    assert sum(r["placeholder_excluded"] for r in ch)==scope["placeholders"]
     csvout(out,"disease_profiles.csv",rows);csvout(out,"chapter_inventory.csv",ch)
     return {"categories":len(rows),"chapters":len(ch),"blocks":len({(r["chapter"],r["block"]) for r in rows}),
-        "disease_priority":1298,"special_review":792,"consistent_baselines":sum(r["internally_consistent"] for r in rows),
+        "scope_version":icd_scope.SCOPE_VERSION,"active_categories":scope["active"],"placeholder_excluded":scope["placeholders"],
+        "disease_priority":scope["disease"],"special_review":scope["special"],
+        "consistent_baselines":sum(r["internally_consistent"] for r in rows if r["scope"]!="placeholder_excluded"),
         "mapping_validated":0,"note":"Counts are provisional search hits; do not sum overlapping ICD counts."}
 
 def paper_identity(records):

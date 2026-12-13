@@ -1105,7 +1105,7 @@
       ],
       "primary_phenotype": "Idiopathic inflammatory myopathies with immune disease GWAS comparators",
       "target_codes": [
-        "M60"
+        "M33"
       ],
       "adjacent_not_equivalent_codes": [],
       "nonprimary_context_codes": [
@@ -1135,7 +1135,16 @@
         "Systemic sclerosis is a comparison disease; no project-level novelty claim."
       ],
       "review_level": "selected_source_sections_not_full_appraisal",
-      "review_date": "2026-12-13"
+      "review_date": "2026-12-13",
+      "icd_scope_correction": {
+        "search_code": "M60",
+        "assigned_icd_codes": [
+          "M33",
+          "G72.4"
+        ],
+        "scope_version": "who2019-scope-v2",
+        "note": "Idiopathic inflammatory myopathy is M33 (dermatomyositis, polymyositis) and G72.4 (inclusion body myositis) in WHO ICD-10 2019. M60 is the search code that linked these papers and stays the record key."
+      }
     },
     {
       "pmid": "39914254",

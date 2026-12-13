@@ -6,6 +6,7 @@ from icd_baseline_followup import keyed, integer, read_csv, read_json, write_csv
 from icd_literature_screen import TECH
 from icd_precision_screen import queries as precision_queries
 from icd_question_counts import QUESTIONS, queries as question_queries
+import icd_scope
 
 SPECIAL_TRACKS={
     "XVIII":"symptom_phenotype",
@@ -23,11 +24,14 @@ def scope_rows(manifest,plan,review,ordered,audit_queue):
         raise ValueError("scope inventory mismatch")
     rows=[]
     for r in sorted(original.values(),key=lambda x:(x["code"] not in ranks,ranks.get(x["code"],{}).get("rank",0),x["code"])):
-        c=r["code"];special=r["non_disease_or_special"]
-        if special and c in ready:raise ValueError("special mapping needs separate review")
-        track=SPECIAL_TRACKS[r["chapter"]] if special else "disease_mechanism_clinical"
-        status="special_scope_review" if special else "provisional_query_ready" if c in ready else "mapping_review_required"
-        rows.append({"work_order":len(rows)+1,"code":c,"label":r["label"],"chapter":r["chapter"],
+        # Scope v2: COVID-19 group in disease track, empty placeholders outside every denominator.
+        c=r["code"];placeholder=icd_scope.is_placeholder(r);special=icd_scope.is_special(r)
+        if (special or placeholder) and c in ready:raise ValueError("special mapping needs separate review")
+        track=SPECIAL_TRACKS[r["chapter"]] if special or placeholder else "disease_mechanism_clinical"
+        status=("placeholder_excluded" if placeholder else "special_scope_review" if special else
+                "provisional_query_ready" if c in ready else "mapping_review_required")
+        rows.append({"work_order":len(rows)+1,"code":c,"label":icd_scope.search_label(r),"who_label":r["label"],
+            "scope_version":icd_scope.SCOPE_VERSION,"in_denominator":not placeholder,"chapter":r["chapter"],
             "block":r.get("parent"),"research_track":track,"scope_status":status,
             "baseline_decision":audit[c]["decision"],"mapping_status":rv[c]["mapping_status"],
             "query_base":ready[c]["query_base"] if c in ready else None,
@@ -59,6 +63,7 @@ def run_full_scope(manifest,plan,review,ordered,queue,root,out,gap_types):
     allq=[];allt=[];nqueries=0;aliases=0;exact=set()
     with (out/"provisional_exact_query_plan.jsonl").open("w",encoding="utf-8") as f:
         for row in rows:
+            if not row["in_denominator"]:continue
             c=row["code"];p=pilot.get(c);mapped=ready.get(c)
             info={"code":c,"chapter":row["chapter"],"track":row["research_track"],"scope_status":row["scope_status"]}
             hold={"applicability_status":"review_required","scientific_status":"hold","mapping_validated":False,"novelty_validated":False}
@@ -85,14 +90,19 @@ def run_full_scope(manifest,plan,review,ordered,queue,root,out,gap_types):
         part=[r for r in rows if r["chapter"]==ch];status=C.Counter(r["scope_status"] for r in part)
         bychapter.append({"chapter":ch,"categories":len(part),"provisional_query_ready":status["provisional_query_ready"],
             "mapping_review_required":status["mapping_review_required"],"special_scope_review":status["special_scope_review"],
-            "question_slots":len(part)*len(QUESTIONS),"technology_slots":len(part)*len(METHODS)})
+            "placeholder_excluded":status["placeholder_excluded"],
+            "question_slots":sum(r["in_denominator"] for r in part)*len(QUESTIONS),
+            "technology_slots":sum(r["in_denominator"] for r in part)*len(METHODS)})
     save_csv(out,"full_scope_chapter_progress.csv",bychapter)
     (out/"provisional_mapping_manifest.json").write_text(json.dumps({**plan,
         "note":"All available provisional mappings. Non-executing plan; reconcile prior requests before dispatch."},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    assert len(rows)==2090 and len(allq)==2090*12 and len(allt)==2090*8
+    active=sum(r["in_denominator"] for r in rows)
+    assert len(rows)==2090 and active==icd_scope.EXPECTED_COUNTS["active"]
+    assert len(allq)==active*len(QUESTIONS) and len(allt)==active*len(METHODS)
     assert len({(r["code"],r["question"]) for r in allq})==len(allq)
     assert len({(r["code"],r["technology"]) for r in allt})==len(allt)
-    return {"requested":len(manifest["rows"]),"selected":len(rows),"mapping_candidates":len(ready),
+    return {"requested":len(manifest["rows"]),"selected":len(rows),"scope_version":icd_scope.SCOPE_VERSION,
+        "active_categories":active,"mapping_candidates":len(ready),
         "scope_counts":dict(C.Counter(r["scope_status"] for r in rows)),
         "track_counts":dict(C.Counter(r["research_track"] for r in rows)),
         "chapter_counts":dict(C.Counter(r["chapter"] for r in rows)),

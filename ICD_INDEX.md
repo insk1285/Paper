@@ -7,10 +7,10 @@ Map of the ICD part of this repository. It changes no code, plan or data; it onl
 A literature and clinical-evidence engine that looks for unresolved research questions across every WHO ICD-10 2019 three-character category. It does not use patient data or diagnosis-code definitions for a cohort.
 
 - Inventory: WHO ICD-10 2019 ClaML, SHA-256 `344c571a…`, parsed by `src/icd_literature_screen.py` (`migration/evidence/*/full-icd-manifest/manifest.json`).
-- 2,090 categories, 22 chapters, 263 blocks; 1,298 in disease chapters I–XVII and 792 in chapters XVIII–XXII ("special" tracks). Codes, chapter ranges and labels were checked: no duplicate or malformed code, and every code and label used in `research/icd/**` matches the inventory.
-- 38 of the 2,090 are placeholders labelled "Emergency use of Uxx" (U07, U13–U49). See open decisions.
+- 2,090 categories, 22 chapters, 263 blocks; 1,298 in disease chapters I–XVII and 792 in chapters XVIII–XXII ("special" tracks) as flagged in the manifest (scope v1). Codes, chapter ranges and labels were checked: no duplicate or malformed code, and every code and label used in `research/icd/**` matches the inventory.
+- 38 of the 2,090 are labelled "Emergency use of Uxx" (U07, U13–U49). U07 holds COVID-19; the other 37 are empty. See Scope v2.
 - Slot arithmetic used across docs: 2,090 × 20 method slots = 41,800; × 16 mechanisms = 33,440; × 12 questions = 25,080; × 8 technologies = 16,720; 792 × 3 special questions = 2,376.
-- Tests: `PYTHONPATH=src python -m unittest discover -s tests` (281 tests). `migration/legacy-tests` is archived and is not run.
+- Tests: `PYTHONPATH=src python -m unittest discover -s tests` (287 tests). `migration/legacy-tests` is archived and is not run.
 
 ## Stages
 
@@ -41,11 +41,29 @@ Workflow → scripts it runs → related ops docs. Grouping of docs is by topic.
 
 Scripts run by no workflow: `icd_level1_learning_routes`, `icd_gse135893_composition`, `icd_gse272200_descriptive` (tested, run by hand); `icd_abstract_review`, `icd_literature_evidence`, `icd_mesh_candidates`, `icd_precision_screen`, `icd_question_counts`, `icd_research_triage`, `icd_triage_queue` (imported by other stages); `icd_literature_screen`, `icd_analysis_plan`, `icd_cohort_validation`, `icd_epmc_screen`, `icd_evidence_integration`, `icd_matched_gap`, `icd_ontology_crosswalk` (used only by the archived workflows in `migration/legacy-workflows`).
 
+## Scope v2 (2026-12-13)
+
+`src/icd_scope.py` holds the corrected review scope. It reads the pinned WHO manifest without changing it.
+
+| | Scope v1 (manifest flags) | Scope v2 |
+|---|---|---|
+| Categories in inventory | 2,090 | 2,090 |
+| Empty placeholders (U13–U49) | counted | 37, outside every denominator |
+| Active categories | 2,090 | 2,053 |
+| Disease track | 1,298 | 1,302 (adds U04, U07, U09, U10) |
+| Special tracks | 792 | 751 |
+| Question / technology slots in the workbench | 25,080 / 16,720 | 24,636 / 16,424 |
+
+- **COVID-19:** U07 is labelled "Emergency use of U07" but holds COVID-19 (U07.1, U07.2). Scope v2 searches it as "COVID-19". Its literal draft `"COVID-19"[tiab]` is held for review like every other draft; no PubMed request was made.
+- **Chapter XXII diseases:** SARS (U04), COVID-19 (U07), post COVID-19 condition (U09) and MIS-C (U10) are in the disease track.
+- **Myositis:** reviewed idiopathic inflammatory myopathy records now carry `icd_scope_correction` with assigned codes M33 and G72.4. M60 stays the record key because the M60 search linked those papers and the review identities depend on it. Files: `research/icd/question_level_evidence_review_batch09.json`, `priority_candidate_feasibility_reviews.json`, `qualitative_evidence_appraisals.json`, `curated_digest_source_reviews.json` (target code M33).
+
+Stages on scope v2: `icd-mapping-expansion.yml` (mapping packets), `icd-offline-workbench.yml` (profile and all-code registry).
+
+Stages still on scope v1, unchanged on purpose: the scheduled collection (`icd-checkpoint-collection.yml`) and every readout, atlas and plan it freezes by digest (`icd_evidence_readout`, `icd_atlas_collection`, `icd_subtype_collection`, `icd_literal_collection`, `icd_repair_collection`, `icd_staged_expansion`, `icd_paper_corpus`), the biological review (41,800 method slots), the clinical pipeline, and the Level 1 learning routes (1,298 disease routes). Changing them would change frozen plan digests and stop the live collection, so COVID-19 is searched only once a new collection tranche includes the scope v2 drafts. The M60 papers also still count toward M60 evidence in the paper digest until the digest's exclusion list is updated against a new pinned run.
+
 ## Open decisions
 
-1. **COVID-19 has no query.** In the WHO 2019 file COVID-19 sits under U07.1 and U07.2, but the U07 category label is "Emergency use of U07". `RESERVED` in `src/icd_mapping_expansion.py:19` treats it as a reserved placeholder, and its baseline literal query found nothing (`migration/evidence/48265583773/full-icd-part-2/part-2.jsonl`).
-2. **Diseases in chapter XXII are in the special track.** U04 (SARS), U07 (COVID-19), U09 (post COVID-19 condition) and U10 (MIS-C) are flagged `non_disease_or_special` because the whole chapter is (`src/icd_literature_screen.py:57`), so they get no disease mechanism or clinical mapping. Changing this alters the 1,298/792 split that many workflows assert.
-3. **37 empty placeholders count toward 2,090.** U13–U49 have no content; coverage percentages over 2,090 include them.
-4. **Idiopathic inflammatory myopathy is filed under M60.** Records for dermatomyositis, polymyositis and anti-HMGCR myopathy use M60 (Myositis: infective, interstitial, foreign-body), while WHO ICD-10 files dermatomyositis and polymyositis under M33 and inclusion-body myositis under G72.4: `research/icd/question_level_evidence_review_batch09.json`, `priority_candidate_feasibility_reviews.json`, `qualitative_evidence_appraisals.json`, `curated_digest_source_reviews.json`. Batch 09 already notes M33 as related.
-5. **Labels with parentheses never had a clean baseline.** `title_query` strips parentheses and brackets, so labels such as I10 "Essential (primary) hypertension" became phrases PubMed does not contain; all 11 parenthesised labels returned warnings. These are held, not counted as zero.
-6. **Open PR #2** ("Run one-time ICD migration import", 2026-12-09) looks superseded by the completed import in `migration/`.
+1. **Labels with parentheses or brackets never had a clean baseline.** `title_query` strips them, so I10 "Essential (primary) hypertension" and U04 "Severe acute respiratory syndrome [SARS]" became phrases PubMed does not contain; all 11 parenthesised labels and 21 of 41 bracketed labels returned warnings. These are held, not counted as zero.
+2. **Open PR #2** ("Run one-time ICD migration import", 2026-12-09) looks superseded by the completed import in `migration/`.
+3. **New collection tranche for scope v2:** needed before COVID-19 and the other three moved codes get PubMed counts.

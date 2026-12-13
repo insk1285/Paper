@@ -424,7 +424,16 @@
       "research_ready": false,
       "original_question": "Genetic association and replication in Myositis",
       "candidate_identity_sha256": "4d0283516225f48e527cd98e8ea8096ee7899877c9ac1f6b1dd9f642ca5928a8",
-      "evidence_context_sha256": "80af413f8f7dbe0a7644467f156ed742b43494f8d1e72e6a163938982438fba0"
+      "evidence_context_sha256": "80af413f8f7dbe0a7644467f156ed742b43494f8d1e72e6a163938982438fba0",
+      "icd_scope_correction": {
+        "search_code": "M60",
+        "assigned_icd_codes": [
+          "M33",
+          "G72.4"
+        ],
+        "scope_version": "who2019-scope-v2",
+        "note": "Idiopathic inflammatory myopathy is M33 (dermatomyositis, polymyositis) and G72.4 (inclusion body myositis) in WHO ICD-10 2019. M60 is the search code that linked these papers and stays the record key."
+      }
     },
     {
       "code": "M60",
@@ -442,7 +451,16 @@
       "research_ready": false,
       "original_question": "Genetically proxied exposure and disease outcome in Myositis",
       "candidate_identity_sha256": "3dd8c23683998609911625c10cac185faa85aff5b52e98df238b03775e9c960c",
-      "evidence_context_sha256": "80af413f8f7dbe0a7644467f156ed742b43494f8d1e72e6a163938982438fba0"
+      "evidence_context_sha256": "80af413f8f7dbe0a7644467f156ed742b43494f8d1e72e6a163938982438fba0",
+      "icd_scope_correction": {
+        "search_code": "M60",
+        "assigned_icd_codes": [
+          "M33",
+          "G72.4"
+        ],
+        "scope_version": "who2019-scope-v2",
+        "note": "Idiopathic inflammatory myopathy is M33 (dermatomyositis, polymyositis) and G72.4 (inclusion body myositis) in WHO ICD-10 2019. M60 is the search code that linked these papers and stays the record key."
+      }
     },
     {
       "code": "M86",
@@ -528,11 +546,12 @@
     },
     {
       "id": "iim_ifn_regeneration",
-      "code": "M60",
+      "code": "M33",
       "related_codes": [
-        "M33"
+        "M60",
+        "G72.4"
       ],
-      "scope": "Antibody-defined dermatomyositis versus anti-HMGCR IMNM, with exact clinical ICD code checked; not generic M60.",
+      "scope": "Antibody-defined dermatomyositis (M33) versus anti-HMGCR immune-mediated necrotizing myopathy, with the exact clinical ICD code checked; M60 was the search code only.",
       "question": "Does a prespecified IFN-response/regeneration state explain dissociation of skin activity and muscle functional recovery beyond antibody subtype and treatment?",
       "primary_endpoint": "Longitudinal muscle strength or validated total improvement measure, with CDASI-A as distinct skin outcome.",
       "analysis": "Donor-level longitudinal assay; compare standardized IFN markers, regenerative signature, baseline activity and therapy; independent cohort. Treatment-by-biomarker interaction requires randomized data, not cross-trial comparisons.",
@@ -546,7 +565,16 @@
         "dm_extension"
       ],
       "validated_novelty": false,
-      "research_ready": false
+      "research_ready": false,
+      "icd_scope_correction": {
+        "search_code": "M60",
+        "assigned_icd_codes": [
+          "M33",
+          "G72.4"
+        ],
+        "scope_version": "who2019-scope-v2",
+        "note": "Idiopathic inflammatory myopathy is M33 (dermatomyositis, polymyositis) and G72.4 (inclusion body myositis) in WHO ICD-10 2019. M60 is the search code that linked these papers and stays the record key."
+      }
     },
     {
       "id": "om_site_specific",

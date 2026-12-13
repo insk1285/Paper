@@ -13,6 +13,7 @@ from icd_baseline_followup import keyed, read_json, phrase, write_csv
 from icd_full_scope import SPECIAL_TRACKS, grouped_queries
 from icd_mesh_candidates import normalize
 from icd_checkpoint_collect import make_tasks, digest
+import icd_scope
 
 RESIDUAL=re.compile(r"\b(other|unspecified|not elsewhere classified|not elsewhere specified|multiple|ill-defined|unknown)\b",re.I)
 COMPOSITE=re.compile(r"\b(and|or|with|without|due to|following|associated with|in diseases classified elsewhere)\b",re.I)
@@ -37,7 +38,10 @@ def text_variants(label):
         variants.append({"term":changed,"basis":"orthographic_variant_only","validated":False})
     return variants
 
-def packet(row,lex,ont,existing,audit):
+def packet(row,lex,ont,existing,audit,scope_v2=False):
+    # scope_v2 applies icd_scope corrections; frozen collection stages keep the v1 default.
+    who_label=row["label"]
+    if scope_v2:row=icd_scope.corrected(row)
     c=row["code"];label=row["label"];special=row["non_disease_or_special"]
     flags=[]
     if RESIDUAL.search(label):flags.append("residual_or_unspecified_scope")
@@ -47,8 +51,9 @@ def packet(row,lex,ont,existing,audit):
     if ont["status"] in ("ontology_lexical_conflict","ontology_ambiguous","lexical_scope_review"):
         flags.append("ontology_or_lexical_conflict")
     if special:flags.append("track_specific_applicability")
-    reserved=bool(RESERVED.fullmatch(label.strip()))
+    reserved=row["placeholder"] if scope_v2 else bool(RESERVED.fullmatch(label.strip()))
     if reserved:flags.append("reserved_code_no_disease_query")
+    if scope_v2 and label!=who_label:flags.append("search_label_replaces_placeholder_who_label")
     variants=[] if reserved else text_variants(label)
     draft=None
     if variants and "cross_reference_review" not in flags:
@@ -57,12 +62,13 @@ def packet(row,lex,ont,existing,audit):
     direct=[]
     for h in lex["mesh_candidates"]:
         direct.append({"mesh_id":h["mesh_id"],"mesh_label":h["mesh_label"],"basis":"archived_lexical_match","validated":False})
-    status=("existing_provisional_mapping" if existing else "reserved_scope_review" if reserved else
+    status=("existing_provisional_mapping" if existing else ("placeholder_excluded" if scope_v2 else "reserved_scope_review") if reserved else
             "special_track_review" if special else "manual_scope_review" if flags else
             "ontology_evidence_review" if direct or ont["mondo_ids"] or ont["ontology_mesh_ids"] or ont["subcategory_evidence"] else
             "literal_candidate_review")
-    return {"code":c,"label":label,"chapter":row["chapter"],"block":row.get("parent"),
-        "research_track":SPECIAL_TRACKS[row["chapter"]] if special else "disease_mechanism_clinical",
+    extra={"who_label":who_label,"scope_version":icd_scope.SCOPE_VERSION,"in_denominator":not reserved} if scope_v2 else {}
+    return {"code":c,"label":label,**extra,"chapter":row["chapter"],"block":row.get("parent"),
+        "research_track":SPECIAL_TRACKS[row["chapter"]] if special or reserved else "disease_mechanism_clinical",
         "mapping_status":status,"baseline_decision":audit["decision"],"scope_flags":flags,
         "literal_variants":variants,"literal_draft":draft,"existing_provisional_query":existing["query_base"] if existing else None,
         "archived_lexical_candidates":direct,"archived_mondo_ids":ont["mondo_ids"],
@@ -78,15 +84,18 @@ def packets(root,out,track):
     ont=keyed(read_json(base/"results/ontology_crosswalk.json")["rows"])
     ready=keyed(plan["rows"]);audit=keyed(queue)
     if set(keyed(m["rows"]))!=set(lex) or set(lex)!=set(ont):raise ValueError("source coverage mismatch")
-    selected=[r for r in m["rows"] if (SPECIAL_TRACKS[r["chapter"]] if r["non_disease_or_special"] else "disease_mechanism_clinical")==track]
-    rows=[packet(r,lex[r["code"]],ont[r["code"]],ready.get(r["code"]),audit[r["code"]]) for r in selected]
+    scope=icd_scope.check_counts(m["rows"])
+    every=[packet(r,lex[r["code"]],ont[r["code"]],ready.get(r["code"]),audit[r["code"]],scope_v2=True) for r in m["rows"]]
+    rows=[r for r in every if r["research_track"]==track]
     if not rows:raise ValueError("empty track")
     (out/"mapping_packets.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     flat=[{k:v for k,v in r.items() if not isinstance(v,list)}|{"scope_flags":";".join(r["scope_flags"]),
         "variant_count":len(r["literal_variants"]),"lexical_candidates":len(r["archived_lexical_candidates"]),
         "ontology_mesh_ids":";".join(r["archived_ontology_mesh_ids"])} for r in rows]
     write_csv(out/"mapping_review_queue.csv",flat,list(flat[0]))
-    return {"mode":"mapping_packets","track":track,"categories":len(rows),"existing_provisional":sum(bool(r["existing_provisional_query"]) for r in rows),
+    return {"mode":"mapping_packets","track":track,"scope_version":icd_scope.SCOPE_VERSION,"inventory_scope_counts":scope,
+        "categories":len(rows),"active_categories":sum(r["in_denominator"] for r in rows),
+        "placeholder_codes":sum(not r["in_denominator"] for r in rows),"existing_provisional":sum(bool(r["existing_provisional_query"]) for r in rows),
         "new_literal_drafts":sum(bool(r["literal_draft"]) and not r["existing_provisional_query"] for r in rows),
         "new_codes_with_ontology_or_lexical_evidence":sum(not r["existing_provisional_query"] and bool(r["archived_lexical_candidates"] or r["archived_mondo_ids"] or r["archived_ontology_mesh_ids"] or r["archived_subcategory_evidence"]) for r in rows),
         "orthographic_variant_codes":sum(len(r["literal_variants"])>1 for r in rows),
