@@ -1,0 +1,2375 @@
+{
+  "analyzed_codes": 228,
+  "bottom_overlap": {
+    "label_tiab_vs_mesh_bottom10": 0.3143,
+    "label_tiab_vs_mesh_bottom25": 0.443,
+    "label_tiab_vs_union_bottom10": 0.3939,
+    "label_tiab_vs_union_bottom25": 0.52,
+    "mesh_vs_union_bottom10": 0.7692,
+    "mesh_vs_union_bottom25": 0.7812
+  },
+  "by_chapter_median_log_ratio": {
+    "I": {
+      "median": -0.4036,
+      "n": 67
+    },
+    "II": {
+      "median": -0.5994,
+      "n": 6
+    },
+    "III": {
+      "median": 0.5032,
+      "n": 4
+    },
+    "IV": {
+      "median": -0.4177,
+      "n": 15
+    },
+    "IX": {
+      "median": -0.4096,
+      "n": 10
+    },
+    "V": {
+      "median": 0.6553,
+      "n": 10
+    },
+    "VI": {
+      "median": -0.6007,
+      "n": 16
+    },
+    "VII": {
+      "median": -0.6119,
+      "n": 5
+    },
+    "VIII": {
+      "median": -0.6744,
+      "n": 2
+    },
+    "X": {
+      "median": -0.6662,
+      "n": 10
+    },
+    "XI": {
+      "median": -0.4328,
+      "n": 15
+    },
+    "XII": {
+      "median": -0.6798,
+      "n": 27
+    },
+    "XIII": {
+      "median": -0.4101,
+      "n": 12
+    },
+    "XIV": {
+      "median": -0.3925,
+      "n": 7
+    },
+    "XV": {
+      "median": -0.4263,
+      "n": 8
+    },
+    "XVI": {
+      "median": -0.6011,
+      "n": 1
+    },
+    "XVII": {
+      "median": -0.5125,
+      "n": 13
+    }
+  },
+  "held_codes": {
+    "label_tiab": 2
+  },
+  "label_zero_but_mesh_positive": {
+    "median_mesh_count": null,
+    "n": 0,
+    "of_label_zero": 0
+  },
+  "largest_label_excess": [
+    {
+      "code": "O15",
+      "label": "Eclampsia",
+      "label_tiab": 4902,
+      "mesh": 350,
+      "union": 4910
+    },
+    {
+      "code": "A26",
+      "label": "Erysipeloid",
+      "label_tiab": 31,
+      "mesh": 4,
+      "union": 31
+    },
+    {
+      "code": "A36",
+      "label": "Diphtheria",
+      "label_tiab": 2249,
+      "mesh": 372,
+      "union": 2256
+    },
+    {
+      "code": "O40",
+      "label": "Polyhydramnios",
+      "label_tiab": 741,
+      "mesh": 158,
+      "union": 749
+    },
+    {
+      "code": "C81",
+      "label": "Hodgkin lymphoma",
+      "label_tiab": 9202,
+      "mesh": 1978,
+      "union": 9320
+    },
+    {
+      "code": "A46",
+      "label": "Erysipelas",
+      "label_tiab": 314,
+      "mesh": 67,
+      "union": 319
+    },
+    {
+      "code": "I95",
+      "label": "Hypotension",
+      "label_tiab": 13913,
+      "mesh": 3110,
+      "union": 14307
+    },
+    {
+      "code": "B03",
+      "label": "Smallpox",
+      "label_tiab": 1373,
+      "mesh": 347,
+      "union": 1384
+    },
+    {
+      "code": "L01",
+      "label": "Impetigo",
+      "label_tiab": 312,
+      "mesh": 82,
+      "union": 319
+    },
+    {
+      "code": "A95",
+      "label": "Yellow fever",
+      "label_tiab": 1837,
+      "mesh": 506,
+      "union": 1843
+    },
+    {
+      "code": "A20",
+      "label": "Plague",
+      "label_tiab": 1523,
+      "mesh": 440,
+      "union": 1565
+    },
+    {
+      "code": "E40",
+      "label": "Kwashiorkor",
+      "label_tiab": 87,
+      "mesh": 25,
+      "union": 88
+    },
+    {
+      "code": "K65",
+      "label": "Peritonitis",
+      "label_tiab": 6012,
+      "mesh": 1798,
+      "union": 6175
+    },
+    {
+      "code": "L83",
+      "label": "Acanthosis nigricans",
+      "label_tiab": 381,
+      "mesh": 116,
+      "union": 387
+    },
+    {
+      "code": "J93",
+      "label": "Pneumothorax",
+      "label_tiab": 6124,
+      "mesh": 1876,
+      "union": 6262
+    }
+  ],
+  "largest_mesh_excess": [
+    {
+      "code": "C50",
+      "label": "Malignant neoplasm of breast",
+      "label_tiab": 14,
+      "mesh": 72547,
+      "union": 72554
+    },
+    {
+      "code": "I02",
+      "label": "Rheumatic chorea",
+      "label_tiab": 5,
+      "mesh": 2543,
+      "union": 2545
+    },
+    {
+      "code": "A80",
+      "label": "Acute poliomyelitis",
+      "label_tiab": 5,
+      "mesh": 887,
+      "union": 890
+    },
+    {
+      "code": "D57",
+      "label": "Sickle-cell disorders",
+      "label_tiab": 35,
+      "mesh": 4526,
+      "union": 4550
+    },
+    {
+      "code": "G51",
+      "label": "Facial nerve disorders",
+      "label_tiab": 25,
+      "mesh": 2756,
+      "union": 2771
+    },
+    {
+      "code": "F25",
+      "label": "Schizoaffective disorders",
+      "label_tiab": 92,
+      "mesh": 8451,
+      "union": 8499
+    },
+    {
+      "code": "M33",
+      "label": "Dermatopolymyositis",
+      "label_tiab": 21,
+      "mesh": 1631,
+      "union": 1648
+    },
+    {
+      "code": "J60",
+      "label": "Coalworker pneumoconiosis",
+      "label_tiab": 1,
+      "mesh": 117,
+      "union": 118
+    },
+    {
+      "code": "J80",
+      "label": "Adult respiratory distress syndrome",
+      "label_tiab": 152,
+      "mesh": 7429,
+      "union": 7529
+    },
+    {
+      "code": "F64",
+      "label": "Gender identity disorders",
+      "label_tiab": 18,
+      "mesh": 643,
+      "union": 658
+    },
+    {
+      "code": "G92",
+      "label": "Toxic encephalopathy",
+      "label_tiab": 124,
+      "mesh": 3229,
+      "union": 3320
+    },
+    {
+      "code": "M42",
+      "label": "Spinal osteochondrosis",
+      "label_tiab": 3,
+      "mesh": 61,
+      "union": 62
+    },
+    {
+      "code": "Q03",
+      "label": "Congenital hydrocephalus",
+      "label_tiab": 238,
+      "mesh": 3469,
+      "union": 3577
+    },
+    {
+      "code": "G11",
+      "label": "Hereditary ataxia",
+      "label_tiab": 128,
+      "mesh": 1632,
+      "union": 1694
+    },
+    {
+      "code": "B46",
+      "label": "Zygomycosis",
+      "label_tiab": 108,
+      "mesh": 1299,
+      "union": 1360
+    }
+  ],
+  "note": "Exploratory measurement-sensitivity analysis. Not a novelty or burden claim.",
+  "pairs": {
+    "label_tiab_vs_mesh": {
+      "spearman": 0.7372
+    },
+    "label_tiab_vs_union": {
+      "spearman": 0.8545
+    },
+    "mesh_vs_union": {
+      "spearman": 0.9625
+    }
+  },
+  "plan_sha256": "5288c58e784ece837716b5726b34804ea94aea3d2b2abe9f13471f6bde83ed59",
+  "rows": [
+    {
+      "chapter": "I",
+      "code": "A00",
+      "label": "Cholera",
+      "label_tiab": 2416,
+      "log_ratio_mesh_vs_label": -0.9681,
+      "mesh": 917,
+      "union": 2480
+    },
+    {
+      "chapter": "I",
+      "code": "A03",
+      "label": "Shigellosis",
+      "label_tiab": 451,
+      "log_ratio_mesh_vs_label": -0.0663,
+      "mesh": 422,
+      "union": 644
+    },
+    {
+      "chapter": "I",
+      "code": "A06",
+      "label": "Amoebiasis",
+      "label_tiab": 300,
+      "log_ratio_mesh_vs_label": 1.1876,
+      "mesh": 986,
+      "union": 1194
+    },
+    {
+      "chapter": "I",
+      "code": "A19",
+      "label": "Miliary tuberculosis",
+      "label_tiab": 242,
+      "log_ratio_mesh_vs_label": -0.3057,
+      "mesh": 178,
+      "union": 339
+    },
+    {
+      "chapter": "I",
+      "code": "A20",
+      "label": "Plague",
+      "label_tiab": 1523,
+      "log_ratio_mesh_vs_label": -1.24,
+      "mesh": 440,
+      "union": 1565
+    },
+    {
+      "chapter": "I",
+      "code": "A22",
+      "label": "Anthrax",
+      "label_tiab": 843,
+      "log_ratio_mesh_vs_label": -0.8717,
+      "mesh": 352,
+      "union": 849
+    },
+    {
+      "chapter": "I",
+      "code": "A23",
+      "label": "Brucellosis",
+      "label_tiab": 2272,
+      "log_ratio_mesh_vs_label": -0.4676,
+      "mesh": 1423,
+      "union": 2467
+    },
+    {
+      "chapter": "I",
+      "code": "A26",
+      "label": "Erysipeloid",
+      "label_tiab": 31,
+      "log_ratio_mesh_vs_label": -1.8563,
+      "mesh": 4,
+      "union": 31
+    },
+    {
+      "chapter": "I",
+      "code": "A27",
+      "label": "Leptospirosis",
+      "label_tiab": 1788,
+      "log_ratio_mesh_vs_label": -0.53,
+      "mesh": 1052,
+      "union": 1842
+    },
+    {
+      "chapter": "I",
+      "code": "A32",
+      "label": "Listeriosis",
+      "label_tiab": 853,
+      "log_ratio_mesh_vs_label": -0.1833,
+      "mesh": 710,
+      "union": 1193
+    },
+    {
+      "chapter": "I",
+      "code": "A36",
+      "label": "Diphtheria",
+      "label_tiab": 2249,
+      "log_ratio_mesh_vs_label": -1.7971,
+      "mesh": 372,
+      "union": 2256
+    },
+    {
+      "chapter": "I",
+      "code": "A37",
+      "label": "Whooping cough",
+      "label_tiab": 453,
+      "log_ratio_mesh_vs_label": 0.8479,
+      "mesh": 1059,
+      "union": 1247
+    },
+    {
+      "chapter": "I",
+      "code": "A38",
+      "label": "Scarlet fever",
+      "label_tiab": 203,
+      "log_ratio_mesh_vs_label": -1.0696,
+      "mesh": 69,
+      "union": 207
+    },
+    {
+      "chapter": "I",
+      "code": "A39",
+      "label": "Meningococcal infection",
+      "label_tiab": 74,
+      "log_ratio_mesh_vs_label": 2.3052,
+      "mesh": 751,
+      "union": 794
+    },
+    {
+      "chapter": "I",
+      "code": "A42",
+      "label": "Actinomycosis",
+      "label_tiab": 499,
+      "log_ratio_mesh_vs_label": -0.3257,
+      "mesh": 360,
+      "union": 661
+    },
+    {
+      "chapter": "I",
+      "code": "A43",
+      "label": "Nocardiosis",
+      "label_tiab": 602,
+      "log_ratio_mesh_vs_label": 0.1746,
+      "mesh": 717,
+      "union": 992
+    },
+    {
+      "chapter": "I",
+      "code": "A44",
+      "label": "Bartonellosis",
+      "label_tiab": 159,
+      "log_ratio_mesh_vs_label": 0.9312,
+      "mesh": 405,
+      "union": 490
+    },
+    {
+      "chapter": "I",
+      "code": "A46",
+      "label": "Erysipelas",
+      "label_tiab": 314,
+      "log_ratio_mesh_vs_label": -1.5331,
+      "mesh": 67,
+      "union": 319
+    },
+    {
+      "chapter": "I",
+      "code": "A50",
+      "label": "Congenital syphilis",
+      "label_tiab": 601,
+      "log_ratio_mesh_vs_label": -0.4949,
+      "mesh": 366,
+      "union": 626
+    },
+    {
+      "chapter": "I",
+      "code": "A57",
+      "label": "Chancroid",
+      "label_tiab": 48,
+      "log_ratio_mesh_vs_label": -0.5596,
+      "mesh": 27,
+      "union": 54
+    },
+    {
+      "chapter": "I",
+      "code": "A58",
+      "label": "Granuloma inguinale",
+      "label_tiab": 9,
+      "log_ratio_mesh_vs_label": -0.5108,
+      "mesh": 5,
+      "union": 13
+    },
+    {
+      "chapter": "I",
+      "code": "A59",
+      "label": "Trichomoniasis",
+      "label_tiab": 547,
+      "log_ratio_mesh_vs_label": -0.4036,
+      "mesh": 365,
+      "union": 713
+    },
+    {
+      "chapter": "I",
+      "code": "A66",
+      "label": "Yaws",
+      "label_tiab": 112,
+      "log_ratio_mesh_vs_label": -0.6669,
+      "mesh": 57,
+      "union": 113
+    },
+    {
+      "chapter": "I",
+      "code": "A68",
+      "label": "Relapsing fevers",
+      "label_tiab": 15,
+      "log_ratio_mesh_vs_label": 1.9981,
+      "mesh": 117,
+      "union": 130
+    },
+    {
+      "chapter": "I",
+      "code": "A71",
+      "label": "Trachoma",
+      "label_tiab": 491,
+      "log_ratio_mesh_vs_label": -0.4815,
+      "mesh": 303,
+      "union": 501
+    },
+    {
+      "chapter": "I",
+      "code": "A78",
+      "label": "Q fever",
+      "label_tiab": 894,
+      "log_ratio_mesh_vs_label": -0.5624,
+      "mesh": 509,
+      "union": 957
+    },
+    {
+      "chapter": "I",
+      "code": "A80",
+      "label": "Acute poliomyelitis",
+      "label_tiab": 5,
+      "log_ratio_mesh_vs_label": 4.9972,
+      "mesh": 887,
+      "union": 890
+    },
+    {
+      "chapter": "I",
+      "code": "A82",
+      "label": "Rabies",
+      "label_tiab": 2753,
+      "log_ratio_mesh_vs_label": -0.8621,
+      "mesh": 1162,
+      "union": 2765
+    },
+    {
+      "chapter": "I",
+      "code": "A87",
+      "label": "Viral meningitis",
+      "label_tiab": 268,
+      "log_ratio_mesh_vs_label": 0.2575,
+      "mesh": 347,
+      "union": 536
+    },
+    {
+      "chapter": "I",
+      "code": "A95",
+      "label": "Yellow fever",
+      "label_tiab": 1837,
+      "log_ratio_mesh_vs_label": -1.2879,
+      "mesh": 506,
+      "union": 1843
+    },
+    {
+      "chapter": "I",
+      "code": "A97",
+      "label": "Dengue",
+      "label_tiab": 10237,
+      "log_ratio_mesh_vs_label": -0.7953,
+      "mesh": 4621,
+      "union": 10292
+    },
+    {
+      "chapter": "I",
+      "code": "B03",
+      "label": "Smallpox",
+      "label_tiab": 1373,
+      "log_ratio_mesh_vs_label": -1.3733,
+      "mesh": 347,
+      "union": 1384
+    },
+    {
+      "chapter": "I",
+      "code": "B04",
+      "label": "Monkeypox",
+      "label_tiab": 4382,
+      "log_ratio_mesh_vs_label": -0.18,
+      "mesh": 3660,
+      "union": 5267
+    },
+    {
+      "chapter": "I",
+      "code": "B05",
+      "label": "Measles",
+      "label_tiab": 4066,
+      "log_ratio_mesh_vs_label": -0.9988,
+      "mesh": 1497,
+      "union": 4153
+    },
+    {
+      "chapter": "I",
+      "code": "B26",
+      "label": "Mumps",
+      "label_tiab": 1396,
+      "log_ratio_mesh_vs_label": -1.1395,
+      "mesh": 446,
+      "union": 1418
+    },
+    {
+      "chapter": "I",
+      "code": "B27",
+      "label": "Infectious mononucleosis",
+      "label_tiab": 620,
+      "log_ratio_mesh_vs_label": -1.0152,
+      "mesh": 224,
+      "union": 630
+    },
+    {
+      "chapter": "I",
+      "code": "B30",
+      "label": "Viral conjunctivitis",
+      "label_tiab": 77,
+      "log_ratio_mesh_vs_label": 0.2973,
+      "mesh": 104,
+      "union": 153
+    },
+    {
+      "chapter": "I",
+      "code": "B35",
+      "label": "Dermatophytosis",
+      "label_tiab": 823,
+      "log_ratio_mesh_vs_label": 0.3892,
+      "mesh": 1215,
+      "union": 1681
+    },
+    {
+      "chapter": "I",
+      "code": "B37",
+      "label": "Candidiasis",
+      "label_tiab": 4556,
+      "log_ratio_mesh_vs_label": -0.2685,
+      "mesh": 3483,
+      "union": 6240
+    },
+    {
+      "chapter": "I",
+      "code": "B38",
+      "label": "Coccidioidomycosis",
+      "label_tiab": 539,
+      "log_ratio_mesh_vs_label": -0.6784,
+      "mesh": 273,
+      "union": 565
+    },
+    {
+      "chapter": "I",
+      "code": "B39",
+      "label": "Histoplasmosis",
+      "label_tiab": 964,
+      "log_ratio_mesh_vs_label": -0.8037,
+      "mesh": 431,
+      "union": 995
+    },
+    {
+      "chapter": "I",
+      "code": "B40",
+      "label": "Blastomycosis",
+      "label_tiab": 279,
+      "log_ratio_mesh_vs_label": -0.7985,
+      "mesh": 125,
+      "union": 289
+    },
+    {
+      "chapter": "I",
+      "code": "B41",
+      "label": "Paracoccidioidomycosis",
+      "label_tiab": 310,
+      "log_ratio_mesh_vs_label": -0.5413,
+      "mesh": 180,
+      "union": 323
+    },
+    {
+      "chapter": "I",
+      "code": "B42",
+      "label": "Sporotrichosis",
+      "label_tiab": 561,
+      "log_ratio_mesh_vs_label": -0.6047,
+      "mesh": 306,
+      "union": 580
+    },
+    {
+      "chapter": "I",
+      "code": "B44",
+      "label": "Aspergillosis",
+      "label_tiab": 4007,
+      "log_ratio_mesh_vs_label": -0.5881,
+      "mesh": 2225,
+      "union": 4461
+    },
+    {
+      "chapter": "I",
+      "code": "B45",
+      "label": "Cryptococcosis",
+      "label_tiab": 1300,
+      "log_ratio_mesh_vs_label": 0.0318,
+      "mesh": 1342,
+      "union": 1987
+    },
+    {
+      "chapter": "I",
+      "code": "B46",
+      "label": "Zygomycosis",
+      "label_tiab": 108,
+      "log_ratio_mesh_vs_label": 2.4788,
+      "mesh": 1299,
+      "union": 1360
+    },
+    {
+      "chapter": "I",
+      "code": "B47",
+      "label": "Mycetoma",
+      "label_tiab": 382,
+      "log_ratio_mesh_vs_label": -0.5231,
+      "mesh": 226,
+      "union": 424
+    },
+    {
+      "chapter": "I",
+      "code": "B50",
+      "label": "Plasmodium falciparum malaria",
+      "label_tiab": 655,
+      "log_ratio_mesh_vs_label": 1.7826,
+      "mesh": 3899,
+      "union": 4100
+    },
+    {
+      "chapter": "I",
+      "code": "B51",
+      "label": "Plasmodium vivax malaria",
+      "label_tiab": 325,
+      "log_ratio_mesh_vs_label": 1.2006,
+      "mesh": 1082,
+      "union": 1178
+    },
+    {
+      "chapter": "I",
+      "code": "B55",
+      "label": "Leishmaniasis",
+      "label_tiab": 6108,
+      "log_ratio_mesh_vs_label": -0.4685,
+      "mesh": 3823,
+      "union": 6485
+    },
+    {
+      "chapter": "I",
+      "code": "B56",
+      "label": "African trypanosomiasis",
+      "label_tiab": 622,
+      "log_ratio_mesh_vs_label": -0.1692,
+      "mesh": 525,
+      "union": 836
+    },
+    {
+      "chapter": "I",
+      "code": "B57",
+      "label": "Chagas disease",
+      "label_tiab": 3216,
+      "log_ratio_mesh_vs_label": -0.3864,
+      "mesh": 2185,
+      "union": 3462
+    },
+    {
+      "chapter": "I",
+      "code": "B58",
+      "label": "Toxoplasmosis",
+      "label_tiab": 2952,
+      "log_ratio_mesh_vs_label": -0.2443,
+      "mesh": 2312,
+      "union": 3695
+    },
+    {
+      "chapter": "I",
+      "code": "B67",
+      "label": "Echinococcosis",
+      "label_tiab": 2251,
+      "log_ratio_mesh_vs_label": -0.195,
+      "mesh": 1852,
+      "union": 2753
+    },
+    {
+      "chapter": "I",
+      "code": "B68",
+      "label": "Taeniasis",
+      "label_tiab": 161,
+      "log_ratio_mesh_vs_label": 1.2668,
+      "mesh": 574,
+      "union": 660
+    },
+    {
+      "chapter": "I",
+      "code": "B69",
+      "label": "Cysticercosis",
+      "label_tiab": 585,
+      "log_ratio_mesh_vs_label": -0.1195,
+      "mesh": 519,
+      "union": 830
+    },
+    {
+      "chapter": "I",
+      "code": "B72",
+      "label": "Dracunculiasis",
+      "label_tiab": 45,
+      "log_ratio_mesh_vs_label": -0.1398,
+      "mesh": 39,
+      "union": 61
+    },
+    {
+      "chapter": "I",
+      "code": "B73",
+      "label": "Onchocerciasis",
+      "label_tiab": 551,
+      "log_ratio_mesh_vs_label": -0.561,
+      "mesh": 314,
+      "union": 572
+    },
+    {
+      "chapter": "I",
+      "code": "B74",
+      "label": "Filariasis",
+      "label_tiab": 1154,
+      "log_ratio_mesh_vs_label": 0.0918,
+      "mesh": 1265,
+      "union": 1877
+    },
+    {
+      "chapter": "I",
+      "code": "B75",
+      "label": "Trichinellosis",
+      "label_tiab": 293,
+      "log_ratio_mesh_vs_label": 0.1424,
+      "mesh": 338,
+      "union": 456
+    },
+    {
+      "chapter": "I",
+      "code": "B77",
+      "label": "Ascariasis",
+      "label_tiab": 272,
+      "log_ratio_mesh_vs_label": -0.3314,
+      "mesh": 195,
+      "union": 350
+    },
+    {
+      "chapter": "I",
+      "code": "B78",
+      "label": "Strongyloidiasis",
+      "label_tiab": 549,
+      "log_ratio_mesh_vs_label": -0.2531,
+      "mesh": 426,
+      "union": 674
+    },
+    {
+      "chapter": "I",
+      "code": "B79",
+      "label": "Trichuriasis",
+      "label_tiab": 90,
+      "log_ratio_mesh_vs_label": 0.5064,
+      "mesh": 150,
+      "union": 202
+    },
+    {
+      "chapter": "I",
+      "code": "B80",
+      "label": "Enterobiasis",
+      "label_tiab": 61,
+      "log_ratio_mesh_vs_label": 0.016,
+      "mesh": 62,
+      "union": 100
+    },
+    {
+      "chapter": "I",
+      "code": "B86",
+      "label": "Scabies",
+      "label_tiab": 1042,
+      "log_ratio_mesh_vs_label": -0.6345,
+      "mesh": 552,
+      "union": 1131
+    },
+    {
+      "chapter": "I",
+      "code": "B87",
+      "label": "Myiasis",
+      "label_tiab": 533,
+      "log_ratio_mesh_vs_label": -0.6002,
+      "mesh": 292,
+      "union": 571
+    },
+    {
+      "chapter": "II",
+      "code": "C45",
+      "label": "Mesothelioma",
+      "label_tiab": 3682,
+      "log_ratio_mesh_vs_label": -0.6272,
+      "mesh": 1966,
+      "union": 3740
+    },
+    {
+      "chapter": "II",
+      "code": "C46",
+      "label": "Kaposi sarcoma",
+      "label_tiab": 1871,
+      "log_ratio_mesh_vs_label": -0.864,
+      "mesh": 788,
+      "union": 1984
+    },
+    {
+      "chapter": "II",
+      "code": "C50",
+      "label": "Malignant neoplasm of breast",
+      "label_tiab": 14,
+      "log_ratio_mesh_vs_label": 8.484,
+      "mesh": 72547,
+      "union": 72554
+    },
+    {
+      "chapter": "II",
+      "code": "C81",
+      "label": "Hodgkin lymphoma",
+      "label_tiab": 9202,
+      "log_ratio_mesh_vs_label": -1.5369,
+      "mesh": 1978,
+      "union": 9320
+    },
+    {
+      "chapter": "II",
+      "code": "C82",
+      "label": "Follicular lymphoma",
+      "label_tiab": 2264,
+      "log_ratio_mesh_vs_label": -0.5715,
+      "mesh": 1278,
+      "union": 2415
+    },
+    {
+      "chapter": "II",
+      "code": "D46",
+      "label": "Myelodysplastic syndromes",
+      "label_tiab": 2246,
+      "log_ratio_mesh_vs_label": 0.5618,
+      "mesh": 3940,
+      "union": 4805
+    },
+    {
+      "chapter": "III",
+      "code": "D57",
+      "label": "Sickle-cell disorders",
+      "label_tiab": 35,
+      "log_ratio_mesh_vs_label": 4.8343,
+      "mesh": 4526,
+      "union": 4550
+    },
+    {
+      "chapter": "III",
+      "code": "D70",
+      "label": "Agranulocytosis",
+      "label_tiab": 506,
+      "log_ratio_mesh_vs_label": 1.5354,
+      "mesh": 2353,
+      "union": 2697
+    },
+    {
+      "chapter": "III",
+      "code": "D83",
+      "label": "Common variable immunodeficiency",
+      "label_tiab": 851,
+      "log_ratio_mesh_vs_label": -0.529,
+      "mesh": 501,
+      "union": 906
+    },
+    {
+      "chapter": "III",
+      "code": "D86",
+      "label": "Sarcoidosis",
+      "label_tiab": 5256,
+      "log_ratio_mesh_vs_label": -0.7485,
+      "mesh": 2486,
+      "union": 5458
+    },
+    {
+      "chapter": "IV",
+      "code": "E06",
+      "label": "Thyroiditis",
+      "label_tiab": 4003,
+      "log_ratio_mesh_vs_label": -0.4674,
+      "mesh": 2508,
+      "union": 5000
+    },
+    {
+      "chapter": "IV",
+      "code": "E10",
+      "label": "Type 1 diabetes mellitus",
+      "label_tiab": 5255,
+      "log_ratio_mesh_vs_label": 1.0153,
+      "mesh": 14507,
+      "union": 16718
+    },
+    {
+      "chapter": "IV",
+      "code": "E11",
+      "label": "Type 2 diabetes mellitus",
+      "label_tiab": 32184,
+      "log_ratio_mesh_vs_label": 0.5258,
+      "mesh": 54450,
+      "union": 66847
+    },
+    {
+      "chapter": "IV",
+      "code": "E20",
+      "label": "Hypoparathyroidism",
+      "label_tiab": 1690,
+      "log_ratio_mesh_vs_label": -0.338,
+      "mesh": 1205,
+      "union": 2245
+    },
+    {
+      "chapter": "IV",
+      "code": "E24",
+      "label": "Cushing syndrome",
+      "label_tiab": 1928,
+      "log_ratio_mesh_vs_label": -0.6178,
+      "mesh": 1039,
+      "union": 2064
+    },
+    {
+      "chapter": "IV",
+      "code": "E26",
+      "label": "Hyperaldosteronism",
+      "label_tiab": 732,
+      "log_ratio_mesh_vs_label": 0.7604,
+      "mesh": 1567,
+      "union": 1889
+    },
+    {
+      "chapter": "IV",
+      "code": "E40",
+      "label": "Kwashiorkor",
+      "label_tiab": 87,
+      "log_ratio_mesh_vs_label": -1.2192,
+      "mesh": 25,
+      "union": 88
+    },
+    {
+      "chapter": "IV",
+      "code": "E50",
+      "label": "Vitamin A deficiency",
+      "label_tiab": 676,
+      "log_ratio_mesh_vs_label": -0.6233,
+      "mesh": 362,
+      "union": 777
+    },
+    {
+      "chapter": "IV",
+      "code": "E51",
+      "label": "Thiamine deficiency",
+      "label_tiab": 482,
+      "log_ratio_mesh_vs_label": -0.2139,
+      "mesh": 389,
+      "union": 673
+    },
+    {
+      "chapter": "IV",
+      "code": "E54",
+      "label": "Ascorbic acid deficiency",
+      "label_tiab": 31,
+      "log_ratio_mesh_vs_label": 2.0149,
+      "mesh": 239,
+      "union": 253
+    },
+    {
+      "chapter": "IV",
+      "code": "E55",
+      "label": "Vitamin D deficiency",
+      "label_tiab": 6349,
+      "log_ratio_mesh_vs_label": -0.0776,
+      "mesh": 5875,
+      "union": 9031
+    },
+    {
+      "chapter": "IV",
+      "code": "E66",
+      "label": "Obesity",
+      "label_tiab": 127935,
+      "log_ratio_mesh_vs_label": -0.6632,
+      "mesh": 65914,
+      "union": 137470
+    },
+    {
+      "chapter": "IV",
+      "code": "E73",
+      "label": "Lactose intolerance",
+      "label_tiab": 380,
+      "log_ratio_mesh_vs_label": -0.8866,
+      "mesh": 156,
+      "union": 410
+    },
+    {
+      "chapter": "IV",
+      "code": "E84",
+      "label": "Cystic fibrosis",
+      "label_tiab": 10740,
+      "log_ratio_mesh_vs_label": -0.5942,
+      "mesh": 5928,
+      "union": 10923
+    },
+    {
+      "chapter": "IV",
+      "code": "E85",
+      "label": "Amyloidosis",
+      "label_tiab": 8323,
+      "log_ratio_mesh_vs_label": -0.4177,
+      "mesh": 5481,
+      "union": 9580
+    },
+    {
+      "chapter": "V",
+      "code": "F01",
+      "label": "Vascular dementia",
+      "label_tiab": 2738,
+      "log_ratio_mesh_vs_label": -0.7568,
+      "mesh": 1284,
+      "union": 3133
+    },
+    {
+      "chapter": "V",
+      "code": "F20",
+      "label": "Schizophrenia",
+      "label_tiab": 29869,
+      "log_ratio_mesh_vs_label": -0.7569,
+      "mesh": 14011,
+      "union": 30338
+    },
+    {
+      "chapter": "V",
+      "code": "F25",
+      "label": "Schizoaffective disorders",
+      "label_tiab": 92,
+      "log_ratio_mesh_vs_label": 4.5096,
+      "mesh": 8451,
+      "union": 8499
+    },
+    {
+      "chapter": "V",
+      "code": "F30",
+      "label": "Manic episode",
+      "label_tiab": 288,
+      "log_ratio_mesh_vs_label": 0.8875,
+      "mesh": 701,
+      "union": 888
+    },
+    {
+      "chapter": "V",
+      "code": "F42",
+      "label": "Obsessive-compulsive disorder",
+      "label_tiab": 4932,
+      "log_ratio_mesh_vs_label": -0.4636,
+      "mesh": 3102,
+      "union": 5560
+    },
+    {
+      "chapter": "V",
+      "code": "F45",
+      "label": "Somatoform disorders",
+      "label_tiab": 315,
+      "log_ratio_mesh_vs_label": 1.5153,
+      "mesh": 1437,
+      "union": 1660
+    },
+    {
+      "chapter": "V",
+      "code": "F50",
+      "label": "Eating disorders",
+      "label_tiab": 8479,
+      "log_ratio_mesh_vs_label": -0.0121,
+      "mesh": 8377,
+      "union": 12219
+    },
+    {
+      "chapter": "V",
+      "code": "F64",
+      "label": "Gender identity disorders",
+      "label_tiab": 18,
+      "log_ratio_mesh_vs_label": 3.5233,
+      "mesh": 643,
+      "union": 658
+    },
+    {
+      "chapter": "V",
+      "code": "F91",
+      "label": "Conduct disorders",
+      "label_tiab": 176,
+      "log_ratio_mesh_vs_label": 1.2258,
+      "mesh": 602,
+      "union": 748
+    },
+    {
+      "chapter": "V",
+      "code": "F95",
+      "label": "Tic disorders",
+      "label_tiab": 561,
+      "log_ratio_mesh_vs_label": 0.4231,
+      "mesh": 857,
+      "union": 1108
+    },
+    {
+      "chapter": "VI",
+      "code": "G10",
+      "label": "Huntington disease",
+      "label_tiab": 4775,
+      "log_ratio_mesh_vs_label": -0.8019,
+      "mesh": 2141,
+      "union": 4848
+    },
+    {
+      "chapter": "VI",
+      "code": "G11",
+      "label": "Hereditary ataxia",
+      "label_tiab": 128,
+      "log_ratio_mesh_vs_label": 2.5384,
+      "mesh": 1632,
+      "union": 1694
+    },
+    {
+      "chapter": "VI",
+      "code": "G20",
+      "label": "Parkinson disease",
+      "label_tiab": 42951,
+      "log_ratio_mesh_vs_label": -0.6253,
+      "mesh": 22983,
+      "union": 43823
+    },
+    {
+      "chapter": "VI",
+      "code": "G21",
+      "label": "Secondary parkinsonism",
+      "label_tiab": 53,
+      "log_ratio_mesh_vs_label": 1.84,
+      "mesh": 339,
+      "union": 385
+    },
+    {
+      "chapter": "VI",
+      "code": "G24",
+      "label": "Dystonia",
+      "label_tiab": 4648,
+      "log_ratio_mesh_vs_label": -0.9662,
+      "mesh": 1768,
+      "union": 4903
+    },
+    {
+      "chapter": "VI",
+      "code": "G30",
+      "label": "Alzheimer disease",
+      "label_tiab": 67283,
+      "log_ratio_mesh_vs_label": -0.5487,
+      "mesh": 38868,
+      "union": 69881
+    },
+    {
+      "chapter": "VI",
+      "code": "G35",
+      "label": "Multiple sclerosis",
+      "label_tiab": 27332,
+      "log_ratio_mesh_vs_label": -0.5782,
+      "mesh": 15331,
+      "union": 27620
+    },
+    {
+      "chapter": "VI",
+      "code": "G40",
+      "label": "Epilepsy",
+      "label_tiab": 37965,
+      "log_ratio_mesh_vs_label": -0.5996,
+      "mesh": 20844,
+      "union": 40041
+    },
+    {
+      "chapter": "VI",
+      "code": "G41",
+      "label": "Status epilepticus",
+      "label_tiab": 4246,
+      "log_ratio_mesh_vs_label": -0.8139,
+      "mesh": 1881,
+      "union": 4315
+    },
+    {
+      "chapter": "VI",
+      "code": "G43",
+      "label": "Migraine",
+      "label_tiab": 11938,
+      "log_ratio_mesh_vs_label": -0.6154,
+      "mesh": 6451,
+      "union": 12115
+    },
+    {
+      "chapter": "VI",
+      "code": "G47",
+      "label": "Sleep disorders",
+      "label_tiab": 8195,
+      "log_ratio_mesh_vs_label": 1.2713,
+      "mesh": 29222,
+      "union": 33740
+    },
+    {
+      "chapter": "VI",
+      "code": "G51",
+      "label": "Facial nerve disorders",
+      "label_tiab": 25,
+      "log_ratio_mesh_vs_label": 4.6638,
+      "mesh": 2756,
+      "union": 2771
+    },
+    {
+      "chapter": "VI",
+      "code": "G80",
+      "label": "Cerebral palsy",
+      "label_tiab": 8140,
+      "log_ratio_mesh_vs_label": -0.6018,
+      "mesh": 4459,
+      "union": 8224
+    },
+    {
+      "chapter": "VI",
+      "code": "G81",
+      "label": "Hemiplegia",
+      "label_tiab": 1921,
+      "log_ratio_mesh_vs_label": -1.0361,
+      "mesh": 681,
+      "union": 2149
+    },
+    {
+      "chapter": "VI",
+      "code": "G91",
+      "label": "Hydrocephalus",
+      "label_tiab": 7438,
+      "log_ratio_mesh_vs_label": -0.7626,
+      "mesh": 3469,
+      "union": 7810
+    },
+    {
+      "chapter": "VI",
+      "code": "G92",
+      "label": "Toxic encephalopathy",
+      "label_tiab": 124,
+      "log_ratio_mesh_vs_label": 3.2519,
+      "mesh": 3229,
+      "union": 3320
+    },
+    {
+      "chapter": "VII",
+      "code": "H10",
+      "label": "Conjunctivitis",
+      "label_tiab": 3119,
+      "log_ratio_mesh_vs_label": -0.6119,
+      "mesh": 1691,
+      "union": 3949
+    },
+    {
+      "chapter": "VII",
+      "code": "H16",
+      "label": "Keratitis",
+      "label_tiab": 4528,
+      "log_ratio_mesh_vs_label": -0.5333,
+      "mesh": 2656,
+      "union": 5178
+    },
+    {
+      "chapter": "VII",
+      "code": "H20",
+      "label": "Iridocyclitis",
+      "label_tiab": 139,
+      "log_ratio_mesh_vs_label": -0.8145,
+      "mesh": 61,
+      "union": 170
+    },
+    {
+      "chapter": "VII",
+      "code": "H40",
+      "label": "Glaucoma",
+      "label_tiab": 18609,
+      "log_ratio_mesh_vs_label": -0.6136,
+      "mesh": 10074,
+      "union": 19102
+    },
+    {
+      "chapter": "VII",
+      "code": "H46",
+      "label": "Optic neuritis",
+      "label_tiab": 2388,
+      "log_ratio_mesh_vs_label": 0.0931,
+      "mesh": 2621,
+      "union": 3888
+    },
+    {
+      "chapter": "VIII",
+      "code": "H60",
+      "label": "Otitis externa",
+      "label_tiab": 592,
+      "log_ratio_mesh_vs_label": -0.8439,
+      "mesh": 254,
+      "union": 620
+    },
+    {
+      "chapter": "VIII",
+      "code": "H80",
+      "label": "Otosclerosis",
+      "label_tiab": 516,
+      "log_ratio_mesh_vs_label": -0.505,
+      "mesh": 311,
+      "union": 533
+    },
+    {
+      "chapter": "IX",
+      "code": "I02",
+      "label": "Rheumatic chorea",
+      "label_tiab": 5,
+      "log_ratio_mesh_vs_label": 6.0497,
+      "mesh": 2543,
+      "union": 2545
+    },
+    {
+      "chapter": "IX",
+      "code": "I20",
+      "label": "Angina pectoris",
+      "label_tiab": 1857,
+      "log_ratio_mesh_vs_label": -0.1672,
+      "mesh": 1571,
+      "union": 2903
+    },
+    {
+      "chapter": "IX",
+      "code": "I26",
+      "label": "Pulmonary embolism",
+      "label_tiab": 13223,
+      "log_ratio_mesh_vs_label": -0.7859,
+      "mesh": 6025,
+      "union": 14479
+    },
+    {
+      "chapter": "IX",
+      "code": "I42",
+      "label": "Cardiomyopathy",
+      "label_tiab": 29382,
+      "log_ratio_mesh_vs_label": -0.3463,
+      "mesh": 20782,
+      "union": 38057
+    },
+    {
+      "chapter": "IX",
+      "code": "I46",
+      "label": "Cardiac arrest",
+      "label_tiab": 16639,
+      "log_ratio_mesh_vs_label": -0.4729,
+      "mesh": 10369,
+      "union": 19983
+    },
+    {
+      "chapter": "IX",
+      "code": "I47",
+      "label": "Paroxysmal tachycardia",
+      "label_tiab": 23,
+      "log_ratio_mesh_vs_label": 1.4171,
+      "mesh": 98,
+      "union": 121
+    },
+    {
+      "chapter": "IX",
+      "code": "I50",
+      "label": "Heart failure",
+      "label_tiab": 82557,
+      "log_ratio_mesh_vs_label": -0.8324,
+      "mesh": 35911,
+      "union": 86238
+    },
+    {
+      "chapter": "IX",
+      "code": "I63",
+      "label": "Cerebral infarction",
+      "label_tiab": 6601,
+      "log_ratio_mesh_vs_label": -0.1087,
+      "mesh": 5921,
+      "union": 10605
+    },
+    {
+      "chapter": "IX",
+      "code": "I70",
+      "label": "Atherosclerosis",
+      "label_tiab": 33768,
+      "log_ratio_mesh_vs_label": -0.6019,
+      "mesh": 18497,
+      "union": 41365
+    },
+    {
+      "chapter": "IX",
+      "code": "I95",
+      "label": "Hypotension",
+      "label_tiab": 13913,
+      "log_ratio_mesh_vs_label": -1.498,
+      "mesh": 3110,
+      "union": 14307
+    },
+    {
+      "chapter": "X",
+      "code": "J33",
+      "label": "Nasal polyp",
+      "label_tiab": 801,
+      "log_ratio_mesh_vs_label": 0.9247,
+      "mesh": 2021,
+      "union": 2332
+    },
+    {
+      "chapter": "X",
+      "code": "J36",
+      "label": "Peritonsillar abscess",
+      "label_tiab": 272,
+      "log_ratio_mesh_vs_label": -0.6466,
+      "mesh": 142,
+      "union": 291
+    },
+    {
+      "chapter": "X",
+      "code": "J43",
+      "label": "Emphysema",
+      "label_tiab": 5008,
+      "log_ratio_mesh_vs_label": -1.0637,
+      "mesh": 1728,
+      "union": 5706
+    },
+    {
+      "chapter": "X",
+      "code": "J45",
+      "label": "Asthma",
+      "label_tiab": 38094,
+      "log_ratio_mesh_vs_label": -0.6858,
+      "mesh": 19187,
+      "union": 38837
+    },
+    {
+      "chapter": "X",
+      "code": "J46",
+      "label": "Status asthmaticus",
+      "label_tiab": 148,
+      "log_ratio_mesh_vs_label": -0.8143,
+      "mesh": 65,
+      "union": 168
+    },
+    {
+      "chapter": "X",
+      "code": "J47",
+      "label": "Bronchiectasis",
+      "label_tiab": 3863,
+      "log_ratio_mesh_vs_label": -0.9019,
+      "mesh": 1567,
+      "union": 4055
+    },
+    {
+      "chapter": "X",
+      "code": "J60",
+      "label": "Coalworker pneumoconiosis",
+      "label_tiab": 1,
+      "log_ratio_mesh_vs_label": 4.0775,
+      "mesh": 117,
+      "union": 118
+    },
+    {
+      "chapter": "X",
+      "code": "J80",
+      "label": "Adult respiratory distress syndrome",
+      "label_tiab": 152,
+      "log_ratio_mesh_vs_label": 3.8828,
+      "mesh": 7429,
+      "union": 7529
+    },
+    {
+      "chapter": "X",
+      "code": "J86",
+      "label": "Pyothorax",
+      "label_tiab": 120,
+      "log_ratio_mesh_vs_label": 1.1982,
+      "mesh": 400,
+      "union": 491
+    },
+    {
+      "chapter": "X",
+      "code": "J93",
+      "label": "Pneumothorax",
+      "label_tiab": 6124,
+      "log_ratio_mesh_vs_label": -1.1827,
+      "mesh": 1876,
+      "union": 6262
+    },
+    {
+      "chapter": "XI",
+      "code": "K02",
+      "label": "Dental caries",
+      "label_tiab": 7587,
+      "log_ratio_mesh_vs_label": -0.0632,
+      "mesh": 7122,
+      "union": 10439
+    },
+    {
+      "chapter": "XI",
+      "code": "K25",
+      "label": "Gastric ulcer",
+      "label_tiab": 1462,
+      "log_ratio_mesh_vs_label": -0.4328,
+      "mesh": 948,
+      "union": 1805
+    },
+    {
+      "chapter": "XI",
+      "code": "K26",
+      "label": "Duodenal ulcer",
+      "label_tiab": 571,
+      "log_ratio_mesh_vs_label": -0.7808,
+      "mesh": 261,
+      "union": 671
+    },
+    {
+      "chapter": "XI",
+      "code": "K40",
+      "label": "Inguinal hernia",
+      "label_tiab": 3452,
+      "log_ratio_mesh_vs_label": -0.4517,
+      "mesh": 2197,
+      "union": 3846
+    },
+    {
+      "chapter": "XI",
+      "code": "K41",
+      "label": "Femoral hernia",
+      "label_tiab": 250,
+      "log_ratio_mesh_vs_label": -0.7297,
+      "mesh": 120,
+      "union": 277
+    },
+    {
+      "chapter": "XI",
+      "code": "K42",
+      "label": "Umbilical hernia",
+      "label_tiab": 547,
+      "log_ratio_mesh_vs_label": -0.3073,
+      "mesh": 402,
+      "union": 761
+    },
+    {
+      "chapter": "XI",
+      "code": "K43",
+      "label": "Ventral hernia",
+      "label_tiab": 1474,
+      "log_ratio_mesh_vs_label": 0.3528,
+      "mesh": 2098,
+      "union": 2590
+    },
+    {
+      "chapter": "XI",
+      "code": "K44",
+      "label": "Diaphragmatic hernia",
+      "label_tiab": 2065,
+      "log_ratio_mesh_vs_label": -0.0029,
+      "mesh": 2059,
+      "union": 2976
+    },
+    {
+      "chapter": "XI",
+      "code": "K51",
+      "label": "Ulcerative colitis",
+      "label_tiab": 18675,
+      "log_ratio_mesh_vs_label": -0.6164,
+      "mesh": 10082,
+      "union": 19149
+    },
+    {
+      "chapter": "XI",
+      "code": "K58",
+      "label": "Irritable bowel syndrome",
+      "label_tiab": 5307,
+      "log_ratio_mesh_vs_label": -0.6045,
+      "mesh": 2899,
+      "union": 5456
+    },
+    {
+      "chapter": "XI",
+      "code": "K65",
+      "label": "Peritonitis",
+      "label_tiab": 6012,
+      "log_ratio_mesh_vs_label": -1.2067,
+      "mesh": 1798,
+      "union": 6175
+    },
+    {
+      "chapter": "XI",
+      "code": "K70",
+      "label": "Alcoholic liver disease",
+      "label_tiab": 1864,
+      "log_ratio_mesh_vs_label": 0.1886,
+      "mesh": 2251,
+      "union": 3433
+    },
+    {
+      "chapter": "XI",
+      "code": "K80",
+      "label": "Cholelithiasis",
+      "label_tiab": 1716,
+      "log_ratio_mesh_vs_label": 0.2936,
+      "mesh": 2302,
+      "union": 3482
+    },
+    {
+      "chapter": "XI",
+      "code": "K81",
+      "label": "Cholecystitis",
+      "label_tiab": 3825,
+      "log_ratio_mesh_vs_label": -1.0733,
+      "mesh": 1307,
+      "union": 3872
+    },
+    {
+      "chapter": "XI",
+      "code": "K85",
+      "label": "Acute pancreatitis",
+      "label_tiab": 7224,
+      "log_ratio_mesh_vs_label": -0.0078,
+      "mesh": 7168,
+      "union": 10085
+    },
+    {
+      "chapter": "XII",
+      "code": "L00",
+      "label": "Staphylococcal scalded skin syndrome",
+      "label_tiab": 76,
+      "log_ratio_mesh_vs_label": -0.8781,
+      "mesh": 31,
+      "union": 77
+    },
+    {
+      "chapter": "XII",
+      "code": "L01",
+      "label": "Impetigo",
+      "label_tiab": 312,
+      "log_ratio_mesh_vs_label": -1.3274,
+      "mesh": 82,
+      "union": 319
+    },
+    {
+      "chapter": "XII",
+      "code": "L03",
+      "label": "Cellulitis",
+      "label_tiab": 3104,
+      "log_ratio_mesh_vs_label": -1.1522,
+      "mesh": 980,
+      "union": 3283
+    },
+    {
+      "chapter": "XII",
+      "code": "L05",
+      "label": "Pilonidal cyst",
+      "label_tiab": 67,
+      "log_ratio_mesh_vs_label": 1.6298,
+      "mesh": 346,
+      "union": 389
+    },
+    {
+      "chapter": "XII",
+      "code": "L10",
+      "label": "Pemphigus",
+      "label_tiab": 1933,
+      "log_ratio_mesh_vs_label": -0.6798,
+      "mesh": 979,
+      "union": 1949
+    },
+    {
+      "chapter": "XII",
+      "code": "L12",
+      "label": "Pemphigoid",
+      "label_tiab": 2199,
+      "log_ratio_mesh_vs_label": -0.7599,
+      "mesh": 1028,
+      "union": 2236
+    },
+    {
+      "chapter": "XII",
+      "code": "L20",
+      "label": "Atopic dermatitis",
+      "label_tiab": 12854,
+      "log_ratio_mesh_vs_label": -0.5949,
+      "mesh": 7090,
+      "union": 13298
+    },
+    {
+      "chapter": "XII",
+      "code": "L23",
+      "label": "Allergic contact dermatitis",
+      "label_tiab": 1863,
+      "log_ratio_mesh_vs_label": 0.0739,
+      "mesh": 2006,
+      "union": 2667
+    },
+    {
+      "chapter": "XII",
+      "code": "L26",
+      "label": "Exfoliative dermatitis",
+      "label_tiab": 62,
+      "log_ratio_mesh_vs_label": 1.0159,
+      "mesh": 173,
+      "union": 216
+    },
+    {
+      "chapter": "XII",
+      "code": "L29",
+      "label": "Pruritus",
+      "label_tiab": 6439,
+      "log_ratio_mesh_vs_label": -0.829,
+      "mesh": 2810,
+      "union": 7567
+    },
+    {
+      "chapter": "XII",
+      "code": "L40",
+      "label": "Psoriasis",
+      "label_tiab": 17520,
+      "log_ratio_mesh_vs_label": -0.4518,
+      "mesh": 11151,
+      "union": 19319
+    },
+    {
+      "chapter": "XII",
+      "code": "L41",
+      "label": "Parapsoriasis",
+      "label_tiab": 43,
+      "log_ratio_mesh_vs_label": 0.5596,
+      "mesh": 76,
+      "union": 104
+    },
+    {
+      "chapter": "XII",
+      "code": "L42",
+      "label": "Pityriasis rosea",
+      "label_tiab": 195,
+      "log_ratio_mesh_vs_label": -0.8837,
+      "mesh": 80,
+      "union": 201
+    },
+    {
+      "chapter": "XII",
+      "code": "L43",
+      "label": "Lichen planus",
+      "label_tiab": 2567,
+      "log_ratio_mesh_vs_label": -0.6218,
+      "mesh": 1378,
+      "union": 2814
+    },
+    {
+      "chapter": "XII",
+      "code": "L50",
+      "label": "Urticaria",
+      "label_tiab": 3923,
+      "log_ratio_mesh_vs_label": -0.3483,
+      "mesh": 2769,
+      "union": 5129
+    },
+    {
+      "chapter": "XII",
+      "code": "L51",
+      "label": "Erythema multiforme",
+      "label_tiab": 531,
+      "log_ratio_mesh_vs_label": 0.7025,
+      "mesh": 1073,
+      "union": 1415
+    },
+    {
+      "chapter": "XII",
+      "code": "L52",
+      "label": "Erythema nodosum",
+      "label_tiab": 587,
+      "log_ratio_mesh_vs_label": -0.9214,
+      "mesh": 233,
+      "union": 620
+    },
+    {
+      "chapter": "XII",
+      "code": "L55",
+      "label": "Sunburn",
+      "label_tiab": 548,
+      "log_ratio_mesh_vs_label": -0.494,
+      "mesh": 334,
+      "union": 699
+    },
+    {
+      "chapter": "XII",
+      "code": "L58",
+      "label": "Radiodermatitis",
+      "label_tiab": 213,
+      "log_ratio_mesh_vs_label": 0.4688,
+      "mesh": 341,
+      "union": 462
+    },
+    {
+      "chapter": "XII",
+      "code": "L63",
+      "label": "Alopecia areata",
+      "label_tiab": 2415,
+      "log_ratio_mesh_vs_label": -0.6267,
+      "mesh": 1290,
+      "union": 2534
+    },
+    {
+      "chapter": "XII",
+      "code": "L64",
+      "label": "Androgenic alopecia",
+      "label_tiab": 406,
+      "log_ratio_mesh_vs_label": 2.2589,
+      "mesh": 3895,
+      "union": 4085
+    },
+    {
+      "chapter": "XII",
+      "code": "L68",
+      "label": "Hypertrichosis",
+      "label_tiab": 391,
+      "log_ratio_mesh_vs_label": -0.9343,
+      "mesh": 153,
+      "union": 448
+    },
+    {
+      "chapter": "XII",
+      "code": "L70",
+      "label": "Acne",
+      "label_tiab": 6206,
+      "log_ratio_mesh_vs_label": -0.9142,
+      "mesh": 2487,
+      "union": 6341
+    },
+    {
+      "chapter": "XII",
+      "code": "L71",
+      "label": "Rosacea",
+      "label_tiab": 1546,
+      "log_ratio_mesh_vs_label": -0.72,
+      "mesh": 752,
+      "union": 1591
+    },
+    {
+      "chapter": "XII",
+      "code": "L80",
+      "label": "Vitiligo",
+      "label_tiab": 3314,
+      "log_ratio_mesh_vs_label": -0.6971,
+      "mesh": 1650,
+      "union": 3330
+    },
+    {
+      "chapter": "XII",
+      "code": "L83",
+      "label": "Acanthosis nigricans",
+      "label_tiab": 381,
+      "log_ratio_mesh_vs_label": -1.1832,
+      "mesh": 116,
+      "union": 387
+    },
+    {
+      "chapter": "XII",
+      "code": "L88",
+      "label": "Pyoderma gangrenosum",
+      "label_tiab": 1144,
+      "log_ratio_mesh_vs_label": -0.7152,
+      "mesh": 559,
+      "union": 1169
+    },
+    {
+      "chapter": "XIII",
+      "code": "M08",
+      "label": "Juvenile arthritis",
+      "label_tiab": 336,
+      "log_ratio_mesh_vs_label": 1.7029,
+      "mesh": 1849,
+      "union": 1972
+    },
+    {
+      "chapter": "XIII",
+      "code": "M10",
+      "label": "Gout",
+      "label_tiab": 4956,
+      "log_ratio_mesh_vs_label": -0.6635,
+      "mesh": 2552,
+      "union": 5245
+    },
+    {
+      "chapter": "XIII",
+      "code": "M32",
+      "label": "Systemic lupus erythematosus",
+      "label_tiab": 15901,
+      "log_ratio_mesh_vs_label": -0.378,
+      "mesh": 10896,
+      "union": 17686
+    },
+    {
+      "chapter": "XIII",
+      "code": "M33",
+      "label": "Dermatopolymyositis",
+      "label_tiab": 21,
+      "log_ratio_mesh_vs_label": 4.3065,
+      "mesh": 1631,
+      "union": 1648
+    },
+    {
+      "chapter": "XIII",
+      "code": "M34",
+      "label": "Systemic sclerosis",
+      "label_tiab": 5969,
+      "log_ratio_mesh_vs_label": -0.5269,
+      "mesh": 3524,
+      "union": 6196
+    },
+    {
+      "chapter": "XIII",
+      "code": "M41",
+      "label": "Scoliosis",
+      "label_tiab": 8098,
+      "log_ratio_mesh_vs_label": -0.6306,
+      "mesh": 4310,
+      "union": 8295
+    },
+    {
+      "chapter": "XIII",
+      "code": "M42",
+      "label": "Spinal osteochondrosis",
+      "label_tiab": 3,
+      "log_ratio_mesh_vs_label": 2.7408,
+      "mesh": 61,
+      "union": 62
+    },
+    {
+      "chapter": "XIII",
+      "code": "M45",
+      "label": "Ankylosing spondylitis",
+      "label_tiab": 4287,
+      "log_ratio_mesh_vs_label": -0.619,
+      "mesh": 2308,
+      "union": 4533
+    },
+    {
+      "chapter": "XIII",
+      "code": "M47",
+      "label": "Spondylosis",
+      "label_tiab": 1133,
+      "log_ratio_mesh_vs_label": 0.4954,
+      "mesh": 1860,
+      "union": 2632
+    },
+    {
+      "chapter": "XIII",
+      "code": "M60",
+      "label": "Myositis",
+      "label_tiab": 4046,
+      "log_ratio_mesh_vs_label": -0.0109,
+      "mesh": 4002,
+      "union": 6034
+    },
+    {
+      "chapter": "XIII",
+      "code": "M86",
+      "label": "Osteomyelitis",
+      "label_tiab": 6457,
+      "log_ratio_mesh_vs_label": -0.9363,
+      "mesh": 2531,
+      "union": 6743
+    },
+    {
+      "chapter": "XIII",
+      "code": "M87",
+      "label": "Osteonecrosis",
+      "label_tiab": 4466,
+      "log_ratio_mesh_vs_label": -0.4421,
+      "mesh": 2870,
+      "union": 5221
+    },
+    {
+      "chapter": "XIV",
+      "code": "N04",
+      "label": "Nephrotic syndrome",
+      "label_tiab": 4188,
+      "log_ratio_mesh_vs_label": -0.8913,
+      "mesh": 1717,
+      "union": 4255
+    },
+    {
+      "chapter": "XIV",
+      "code": "N17",
+      "label": "Acute renal failure",
+      "label_tiab": 2589,
+      "log_ratio_mesh_vs_label": 1.6929,
+      "mesh": 14076,
+      "union": 16077
+    },
+    {
+      "chapter": "XIV",
+      "code": "N30",
+      "label": "Cystitis",
+      "label_tiab": 3088,
+      "log_ratio_mesh_vs_label": -0.8495,
+      "mesh": 1320,
+      "union": 3157
+    },
+    {
+      "chapter": "XIV",
+      "code": "N35",
+      "label": "Urethral stricture",
+      "label_tiab": 1185,
+      "log_ratio_mesh_vs_label": -0.3925,
+      "mesh": 800,
+      "union": 1447
+    },
+    {
+      "chapter": "XIV",
+      "code": "N46",
+      "label": "Male infertility",
+      "label_tiab": 5547,
+      "log_ratio_mesh_vs_label": -0.15,
+      "mesh": 4774,
+      "union": 7595
+    },
+    {
+      "chapter": "XIV",
+      "code": "N80",
+      "label": "Endometriosis",
+      "label_tiab": 9797,
+      "log_ratio_mesh_vs_label": -0.5145,
+      "mesh": 5856,
+      "union": 10065
+    },
+    {
+      "chapter": "XIV",
+      "code": "N97",
+      "label": "Female infertility",
+      "label_tiab": 1703,
+      "log_ratio_mesh_vs_label": 0.82,
+      "mesh": 3868,
+      "union": 4822
+    },
+    {
+      "chapter": "XV",
+      "code": "O00",
+      "label": "Ectopic pregnancy",
+      "label_tiab": 2381,
+      "log_ratio_mesh_vs_label": -0.6226,
+      "mesh": 1277,
+      "union": 2719
+    },
+    {
+      "chapter": "XV",
+      "code": "O01",
+      "label": "Hydatidiform mole",
+      "label_tiab": 436,
+      "log_ratio_mesh_vs_label": -0.3337,
+      "mesh": 312,
+      "union": 523
+    },
+    {
+      "chapter": "XV",
+      "code": "O03",
+      "label": "Spontaneous abortion",
+      "label_tiab": 1959,
+      "log_ratio_mesh_vs_label": 1.0177,
+      "mesh": 5422,
+      "union": 6424
+    },
+    {
+      "chapter": "XV",
+      "code": "O14",
+      "label": "Pre-eclampsia",
+      "label_tiab": 3631,
+      "log_ratio_mesh_vs_label": 0.7021,
+      "mesh": 7328,
+      "union": 9245
+    },
+    {
+      "chapter": "XV",
+      "code": "O15",
+      "label": "Eclampsia",
+      "label_tiab": 4902,
+      "log_ratio_mesh_vs_label": -2.6368,
+      "mesh": 350,
+      "union": 4910
+    },
+    {
+      "chapter": "XV",
+      "code": "O40",
+      "label": "Polyhydramnios",
+      "label_tiab": 741,
+      "log_ratio_mesh_vs_label": -1.5404,
+      "mesh": 158,
+      "union": 749
+    },
+    {
+      "chapter": "XV",
+      "code": "O44",
+      "label": "Placenta praevia",
+      "label_tiab": 100,
+      "log_ratio_mesh_vs_label": 1.7785,
+      "mesh": 597,
+      "union": 667
+    },
+    {
+      "chapter": "XV",
+      "code": "O48",
+      "label": "Prolonged pregnancy",
+      "label_tiab": 83,
+      "log_ratio_mesh_vs_label": -0.5188,
+      "mesh": 49,
+      "union": 114
+    },
+    {
+      "chapter": "XVI",
+      "code": "P57",
+      "label": "Kernicterus",
+      "label_tiab": 165,
+      "log_ratio_mesh_vs_label": -0.6011,
+      "mesh": 90,
+      "union": 208
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q01",
+      "label": "Encephalocele",
+      "label_tiab": 516,
+      "log_ratio_mesh_vs_label": -0.2516,
+      "mesh": 401,
+      "union": 708
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q02",
+      "label": "Microcephaly",
+      "label_tiab": 3188,
+      "log_ratio_mesh_vs_label": -0.9766,
+      "mesh": 1200,
+      "union": 3426
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q03",
+      "label": "Congenital hydrocephalus",
+      "label_tiab": 238,
+      "log_ratio_mesh_vs_label": 2.6754,
+      "mesh": 3469,
+      "union": 3577
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q05",
+      "label": "Spina bifida",
+      "label_tiab": 1667,
+      "log_ratio_mesh_vs_label": -0.6005,
+      "mesh": 914,
+      "union": 1807
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q35",
+      "label": "Cleft palate",
+      "label_tiab": 3088,
+      "log_ratio_mesh_vs_label": 0.2189,
+      "mesh": 3844,
+      "union": 4994
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q36",
+      "label": "Cleft lip",
+      "label_tiab": 4117,
+      "log_ratio_mesh_vs_label": -0.2475,
+      "mesh": 3214,
+      "union": 4577
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q54",
+      "label": "Hypospadias",
+      "label_tiab": 1571,
+      "log_ratio_mesh_vs_label": -0.6484,
+      "mesh": 821,
+      "union": 1620
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q61",
+      "label": "Cystic kidney disease",
+      "label_tiab": 256,
+      "log_ratio_mesh_vs_label": 2.0538,
+      "mesh": 2003,
+      "union": 2138
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q69",
+      "label": "Polydactyly",
+      "label_tiab": 828,
+      "log_ratio_mesh_vs_label": -0.974,
+      "mesh": 312,
+      "union": 861
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q70",
+      "label": "Syndactyly",
+      "label_tiab": 489,
+      "log_ratio_mesh_vs_label": 0.0498,
+      "mesh": 514,
+      "union": 841
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q81",
+      "label": "Epidermolysis bullosa",
+      "label_tiab": 1359,
+      "log_ratio_mesh_vs_label": -0.547,
+      "mesh": 786,
+      "union": 1374
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q90",
+      "label": "Down syndrome",
+      "label_tiab": 4914,
+      "log_ratio_mesh_vs_label": -0.5125,
+      "mesh": 2943,
+      "union": 5287
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q96",
+      "label": "Turner syndrome",
+      "label_tiab": 1266,
+      "log_ratio_mesh_vs_label": -0.7814,
+      "mesh": 579,
+      "union": 1297
+    }
+  ],
+  "version": "icd-mapping-sensitivity-v1",
+  "window": [
+    "2021/01/01",
+    "2025/12/31"
+  ]
+}
