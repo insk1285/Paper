@@ -122,6 +122,53 @@
       "validated_novelty": false,
       "priority": 4,
       "data_feasibility": "medium"
+    },
+    {
+      "id": "CG_L03_cellulitis_host_response_omics",
+      "codes": [
+        "L03"
+      ],
+      "question": "Human host-response transcriptomic/proteomic signatures distinguishing bacterial cellulitis from mimics and predicting recurrence",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "conditional_source_and_protocol_review",
+      "effective_decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/foundations/consensus_gap/README.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "to_check_GEO_CELLxGENE"
+    },
+    {
+      "id": "CG_I26_acute_pe_to_cteph_transition_single_cell",
+      "codes": [
+        "I26",
+        "I27"
+      ],
+      "question": "Acute-phase cellular programs of thrombus non-resolution that precede CTEPH after pulmonary embolism",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "conditional_source_and_protocol_review",
+      "effective_decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/foundations/consensus_gap/README.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "to_check_GEO_CELLxGENE"
+    },
+    {
+      "id": "CG_I46_cardiac_arrest_gwas",
+      "codes": [
+        "I46"
+      ],
+      "question": "GWAS of cardiac arrest",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "held_mapping_artifact",
+      "effective_decision": "held_mapping_artifact",
+      "source": "research/icd/foundations/consensus_gap/README.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": null,
+      "data_feasibility": null,
+      "note": "Sudden cardiac death GWAS literature (138 PubMed hits) sits under a different MeSH concept"
     }
   ]
 }

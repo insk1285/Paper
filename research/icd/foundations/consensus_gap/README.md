@@ -46,3 +46,11 @@
 1. **유망** 후보(L03 cellulitis 오믹스, I26 PE 전사체/단일세포, I46 GWAS)에 대해 기존 파이프라인 규칙대로 질문 단위 선행연구 확인(E1→E2)과 공개 데이터 존재 여부(GEO/CELLxGENE/GWAS Catalog)를 점검한다.
 2. 불일치 172개는 철자 변형·MeSH 진입어 보강으로 재매칭해 robust 범위를 넓힌다(II·XV·XVI·XVII장 우선).
 3. 구조적으로 설명되는 후보(단일유전 질환의 MR, 무세포 조직의 단일세포)를 자동으로 거르는 규칙을 추가한다.
+
+## 5. 유망 후보 선행연구 1차 확인 (PubMed, 2026-12-14, E1 제목 수준)
+
+| 후보 | 넓은 검색(전체 기간) | 확인 내용 | 판정 |
+| --- | --- | --- | --- |
+| L03 봉와직염 오믹스 | `cellulitis AND (transcriptome OR RNA-seq OR single-cell OR proteomic)` 23건 | 상위 20건 제목 전수 확인. 사람 봉와직염 숙주반응 오믹스는 사실상 없다. 대부분 동물·병원체 유전체·증례이고, 관련 있는 것은 진단검사 필요성 논의(PMID 27656884, 2016), 피지 지질과 연쇄상구균 중증도(42690049, 2026), 프로테옴 MR(41799426, 2026) 정도다 | **유지(상)**. 질문 예: 봉와직염과 유사질환(pseudocellulitis)을 구분하는 숙주 전사체 신호, 재발 예측. 임상 오진이 흔해 실용적 가치가 있다 |
+| I26 폐색전증 단일세포·전사체 | `pulmonary embolism AND (single-cell OR transcriptomic OR RNA-seq)` 78건 | 상위 20건 중 단일세포 연구는 대부분 **CTEPH(만성 혈전색전성 폐고혈압, 후유증)** 대상이고, 급성 PE 자체는 드물다(36624378 등 일부) | **유지(상), 질문 구체화**: "급성 PE의 혈전 해소 실패 → CTEPH 전이"를 급성기 세포 수준에서 추적하는 연구(V2.0의 Disease Transition 유형) |
+| I46 심정지 GWAS | `sudden cardiac arrest GWAS` 138건 | 돌연심장사(MeSH "Death, Sudden, Cardiac") 쪽에 GWAS 문헌이 많다. I46 쿼리는 "cardiac/heart arrest" 표현만 잡아 **개념이 갈라진 매핑 산물**이다 | **강등**: 매핑 분할(I46 ↔ 돌연심장사) 사례로 기록 |
