@@ -74,4 +74,4 @@ PDF가 없는 8편(Reed 2019, Lee & Kim 2023·Lee 2025 한국 코딩 연구, Fun
 - **근거 수준**: `corpus_manifest.json`의 모든 문헌은 현재 **E1**(초록·주요 결과 확인)이다. PDF 20편은 limitation/discussion 발췌까지 읽었지만 방법·통계 검토는 하지 않았으므로 E2로 올리지 않았다. 전문이 저장소에 있어 E2 승격이 가능하다.
 - **연구 질문 등록**: 빈틈 후보 8개는 [gap_candidates.json](gap_candidates.json)에 `ICDSYS_` 접두 고유 ID와 `question_inventory.json` 호환 필드로 기록했다. 질병 기전 질문과 구분하기 위해 `track: classification_methodology`. **공유 원장(question_inventory)에는 아직 병합하지 않았다**: 원장 소유 Worker와의 합의 후 병합.
 - **역할 분담상 위치**: 현재 Worker의 "학술 근거 수집·검증"과 "공개 데이터 확보" 축의 기반 작업이며, 특히 G6·G1은 전체 ICD 범위 정의(공동 업무)의 robustness 검증에 해당한다.
-- **중복 방지**: PMID·DOI 기준. 기존 23,873편 초록 아카이브(Actions artifact)와의 PMID 중복 대조는 아직 하지 않았다.
+- **중복 방지**: PMID·DOI 기준. 07에서 현재 아카이브(44,401 PMID)와 대조한 결과 코퍼스 36편 중 1편만 겹친다([archive_link/README.md](archive_link/README.md)).
