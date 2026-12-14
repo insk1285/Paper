@@ -1,0 +1,35 @@
+name: 05 Consensus gap rescreen after repair
+on:
+  pull_request:
+    paths: ['src/icd_consensus_rescreen.py','tests/test_icd_consensus_rescreen.py','.github/workflows/icd-consensus-rescreen.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: icd-consensus-rescreen-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  rescreen:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_consensus_rescreen.py'
+      - name: Live PubMed metrics for newly robust categories and combined screen (NCBI off-hours only)
+        run: |
+          if [ -f research/icd/foundations/consensus_rescreen/gap_screen.json ]; then echo "rescreen already recorded"; exit 0; fi
+          if [ ! -f research/icd/foundations/consensus_repair/repair_mapping.json ]; then echo "repair not recorded yet"; exit 0; fi
+          PYTHONPATH=src python src/icd_consensus_rescreen.py --live
+          gzip -9 -f research/icd/foundations/consensus_rescreen/live_counts.jsonl
+      - name: Commit results to the PR branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/icd/foundations/consensus_rescreen || true
+          if git diff --cached --quiet; then echo "no result changes"; exit 0; fi
+          git commit -m "Rescreen: record combined gap screen from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
