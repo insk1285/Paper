@@ -1,0 +1,675 @@
+{
+ "summary": {
+  "version": "coverage-followup-v1",
+  "rules": "gap-statements-v2",
+  "status": "complete",
+  "codes": 10,
+  "sample_per_code": 300,
+  "window": "2021_2025",
+  "papers": 2776,
+  "median_remaining_share": 0.102,
+  "archive_median_remaining_share_08": 0.11,
+  "note": "Relevance-ranked sample per category, not the full literature. Abstract text kept only as an Actions artifact."
+ },
+ "by_code": {
+  "J98": {
+   "sampled": 300,
+   "with_abstract": 227,
+   "papers_remaining_gap": 15,
+   "papers_background_gap": 17,
+   "remaining_topics": {
+    "treatment": 2,
+    "prognosis": 2,
+    "trial": 1,
+    "mechanism": 1,
+    "epidemiology": 1
+   },
+   "examples": [
+    {
+     "pmid": "35331625",
+     "year": "2022",
+     "sentence": "There is no consensual management of spontaneous pneumediastinum because of the lack of randomized prospective studies."
+    },
+    {
+     "pmid": "35576305",
+     "year": "2022",
+     "sentence": "It is unclear from history and clinical assessment; whether this complication was directly related to COVID-19 pneumonia and it worsened with the initiation of CPAP, OR it was a direct complication of CPAP."
+    },
+    {
+     "pmid": "38670566",
+     "year": "2024",
+     "sentence": "This case highlights the importance of considering delayed atelectasis as a possible outcome of EBV placement and suggests the need for further exploration of the long-term implications and associations of this procedure."
+    },
+    {
+     "pmid": "37395501",
+     "year": "2023",
+     "sentence": "After 3 min of pre-oxygenation, F E' O 2 , even in the elderly, indicated a high enough alveolar oxygen concentration to promote atelectasis after induction, therefore, it is still unclear why atelectasis formation diminishes after middle age."
+    },
+    {
+     "pmid": "33734150",
+     "year": "2022",
+     "sentence": "Future prospective studies are necessary to understand the impact of protocolized ventilation strategies for bronchoscopic biopsy of peripheral lung lesions."
+    },
+    {
+     "pmid": "37675598",
+     "year": "2023",
+     "sentence": "Corticosteroids may contribute to the pathogenesis of these complications; however, further studies are needed to investigate this relationship in more detail."
+    },
+    {
+     "pmid": "34581165",
+     "year": "2021",
+     "sentence": "Chest radiography and computed tomography showed pneumomediastinum and subcutaneous emphysema which have not been reported in previous studies due to PAM."
+    },
+    {
+     "pmid": "35356983",
+     "year": "2022",
+     "sentence": "The effects of pepper spray, which is a lachrymatory agent, on the respiratory system have not been reported."
+    },
+    {
+     "pmid": "39498704",
+     "year": "2024",
+     "sentence": "Since the etiologies are very different, each patient should be evaluated separately."
+    },
+    {
+     "pmid": "34391638",
+     "year": "2021",
+     "sentence": "Further studies are necessary to assess its role as a prognostic marker of poor outcome."
+    }
+   ],
+   "remaining_gap_share": 0.066
+  },
+  "C49": {
+   "sampled": 300,
+   "with_abstract": 255,
+   "papers_remaining_gap": 25,
+   "papers_background_gap": 31,
+   "remaining_topics": {
+    "treatment": 11,
+    "biomarker": 2,
+    "prognosis": 2,
+    "trial": 2,
+    "mechanism": 1,
+    "genetic": 1
+   },
+   "examples": [
+    {
+     "pmid": "35952688",
+     "year": "2022",
+     "sentence": "The use of radiation therapy for retroperitoneal sarcoma is controversial; when used, preoperative delivery of radiation is recommended."
+    },
+    {
+     "pmid": "36884163",
+     "year": "2023",
+     "sentence": "The pathogenic drivers of the heterogeneity observed in tumor behavior are not well understood."
+    },
+    {
+     "pmid": "37604068",
+     "year": "2023",
+     "sentence": "Despite the use of doxorubicin as first-line therapy for soft-tissue sarcomas for over 40 years, pseudoprogression has not been described."
+    },
+    {
+     "pmid": "40184845",
+     "year": "2025",
+     "sentence": "Sixty-four experts discussed 141 controversies during the conference and reached strong consensus (> 90 %) on 24 and consensus (> 75 %) on 45 key diagnostic and therapeutic issues, while unresolved controversies emphasized the need for further research."
+    },
+    {
+     "pmid": "38879356",
+     "year": "2024",
+     "sentence": "Future studies should identify biomarkers of IO response and facilitators for treatment receipt."
+    },
+    {
+     "pmid": "36877374",
+     "year": "2023",
+     "sentence": "In adults, the cumulative evidence supporting preoperative chemoradiotherapy or adjuvant chemotherapy remains controversial."
+    },
+    {
+     "pmid": "39523913",
+     "year": "2025",
+     "sentence": "Prospective studies are warranted to determine the optimal approach to surgical margin assessment."
+    },
+    {
+     "pmid": "38531265",
+     "year": "2024",
+     "sentence": "A recurrent somatic mutation pair in cis position (NGS) of the NTRK1 c.1810C>T (p.H604Y) and c.1838G>T (p.G613V) was identified in six cases (13%) that have never been reported in DDLPS."
+    },
+    {
+     "pmid": "39523920",
+     "year": "2025",
+     "sentence": "Given there is no evidence to support or refute this practice, Further investigation is required to determine the clinical utility of routine intraoperative peripheral margin sampling."
+    },
+    {
+     "pmid": "34593019",
+     "year": "2021",
+     "sentence": "Further studies are needed to confirm if the observed efficacy of combined treatments results in a prolonged time of disease-free survival and overall survival."
+    }
+   ],
+   "remaining_gap_share": 0.098
+  },
+  "H04": {
+   "sampled": 300,
+   "with_abstract": 270,
+   "papers_remaining_gap": 15,
+   "papers_background_gap": 8,
+   "remaining_topics": {
+    "mechanism": 2,
+    "trial": 1,
+    "treatment": 1,
+    "genetic": 1
+   },
+   "examples": [
+    {
+     "pmid": "31558059",
+     "year": "2021",
+     "sentence": "Further study in a larger prospective trial is recommended."
+    },
+    {
+     "pmid": "37917111",
+     "year": "2024",
+     "sentence": "Future multi-center clinical trials are needed to determine whether the use of artificial tears after RAI therapy may decrease the risk of NLDO."
+    },
+    {
+     "pmid": "37157128",
+     "year": "2023",
+     "sentence": "Further studies are needed to prove the mechanism of meibomian gland function disturbance in PANDO."
+    },
+    {
+     "pmid": "36305558",
+     "year": "2024",
+     "sentence": "Except for a mention of a nasolacrimal duct obstruction without many details, lacrimal drainage anomalies have not been reported earlier to the best of the authors' knowledge."
+    },
+    {
+     "pmid": "41186765",
+     "year": "2025",
+     "sentence": "Whether these variations stem from genetic, environmental or other influences has yet to be established."
+    },
+    {
+     "pmid": "38909080",
+     "year": "2024",
+     "sentence": "It is crucial for early detection and preventive measures by ophthalmologists and the need for further studies to elucidate the mechanisms underlying the disease."
+    },
+    {
+     "pmid": "35475433",
+     "year": "2022",
+     "sentence": "The long-term results of these interventions warrant further investigation."
+    },
+    {
+     "pmid": "32912011",
+     "year": "2021",
+     "sentence": "Further prospective and controlled studies are required to confirm these encouraging results."
+    },
+    {
+     "pmid": "36053206",
+     "year": "2023",
+     "sentence": "Anterior segment optical coherence tomography (OCT) is being utilized to evaluate punctum and canaliculus, but no previous study has applied anterior OCT for canaliculitis."
+    },
+    {
+     "pmid": "38713859",
+     "year": "2025",
+     "sentence": "While navigation-guided dacryocystorhinostomies into the contralateral nasal cavity are described for unilateral arhinia, the way forward for the complete absence of the nose and nasal cavity is still unclear."
+    }
+   ],
+   "remaining_gap_share": 0.056
+  },
+  "J92": {
+   "sampled": 300,
+   "with_abstract": 228,
+   "papers_remaining_gap": 24,
+   "papers_background_gap": 16,
+   "remaining_topics": {
+    "treatment": 12,
+    "biomarker": 1,
+    "trial": 1,
+    "prognosis": 1,
+    "pediatric": 1,
+    "mechanism": 1
+   },
+   "examples": [
+    {
+     "pmid": "34266984",
+     "year": "2021",
+     "sentence": "Combination immunotherapy with CAR T cells and PD-1 blockade agents should be further evaluated in patients with solid tumors."
+    },
+    {
+     "pmid": "36229045",
+     "year": "2023",
+     "sentence": "Since publication of the MIST-2 study, there has been considerable data supporting safety and efficacy of IET, but further studies are needed to optimise dosing using individualised biomarkers of treatment failure."
+    },
+    {
+     "pmid": "37067054",
+     "year": "2023",
+     "sentence": "Recent developments in mesenchymal stem cells (MSCs) transplantation technology and three-dimensional (3D) printed stents have also contributed to the treatment of bronchopleural fistula, but more research is needed to investigate the long-term benefits."
+    },
+    {
+     "pmid": "34738099",
+     "year": "2022",
+     "sentence": "Although bronchial closure for bronchopleural fistula could not be described as clinical conditions were not reproduced, we collected essential data on bronchial closure; however, further experiments are warranted."
+    },
+    {
+     "pmid": "41100460",
+     "year": "2025",
+     "sentence": "However, the role of collagen VII and PMCs in pleural fibrosis was poorly understood."
+    },
+    {
+     "pmid": "40174960",
+     "year": "2025",
+     "sentence": "However, larger prospective studies are needed for validation."
+    },
+    {
+     "pmid": "33555686",
+     "year": "2021",
+     "sentence": "Further randomized studies are needed to determine the efficacy of this technique for BPF prevention."
+    },
+    {
+     "pmid": "37166901",
+     "year": "2023",
+     "sentence": "Our results warrant further validation."
+    },
+    {
+     "pmid": "36377497",
+     "year": "2022",
+     "sentence": "After reviewing all available literature on pharmacokinetics of antibiotics for pleural infection, the scarcity of data and knowledge gaps are highlighted."
+    },
+    {
+     "pmid": "36377497",
+     "year": "2022",
+     "sentence": "The possibility of intrapleural administration is also an area that warrants additional research."
+    }
+   ],
+   "remaining_gap_share": 0.105
+  },
+  "M46": {
+   "sampled": 300,
+   "with_abstract": 267,
+   "papers_remaining_gap": 21,
+   "papers_background_gap": 27,
+   "remaining_topics": {
+    "treatment": 6
+   },
+   "examples": [
+    {
+     "pmid": "38090933",
+     "year": "2024",
+     "sentence": "This, along with defined protocols for the treatment of varying infections, can provide the data needed for improved treatment of spinal infections."
+    },
+    {
+     "pmid": "34198146",
+     "year": "2021",
+     "sentence": "There have only been a few studies assessing biologics in patients with PsA with axial involvement, and most treatment plans are based on evidence from patients with axial spondyloarthritis."
+    },
+    {
+     "pmid": "34476510",
+     "year": "2022",
+     "sentence": "Prospective studies are necessary to improve prevention and postoperative management in patients with pyogenic spondylodiscitis."
+    },
+    {
+     "pmid": "35798496",
+     "year": "2022",
+     "sentence": "Arthritis is less common, and acute sacroiliitis has not yet been described."
+    },
+    {
+     "pmid": "36894008",
+     "year": "2023",
+     "sentence": "Further research is required to understand this variation in clinical practice and to enhance the evidence base in LPS."
+    },
+    {
+     "pmid": "37018900",
+     "year": "2023",
+     "sentence": "Further studies are needed to determine if these parameters can also be integrated into ASAS criteria for reaching a more precise classification of AS based not only on visual assessment of SIJ but also on measurable data."
+    },
+    {
+     "pmid": "39051573",
+     "year": "2024",
+     "sentence": "Colchicine-resistant FMF patients should be evaluated for sacroiliitis symptoms at each visit."
+    },
+    {
+     "pmid": "40504240",
+     "year": "2025",
+     "sentence": "Infection recurrence was low at 1.54%, and no study attributed reinfection to rhBMP-2 use."
+    },
+    {
+     "pmid": "38483064",
+     "year": "2024",
+     "sentence": "Additional studies are required to determine ideal treatment regimens."
+    },
+    {
+     "pmid": "41010981",
+     "year": "2025",
+     "sentence": "These findings may help optimize diagnostic strategies and should be validated in larger, prospective studies."
+    }
+   ],
+   "remaining_gap_share": 0.079
+  },
+  "F78": {
+   "sampled": 300,
+   "with_abstract": 242,
+   "papers_remaining_gap": 22,
+   "papers_background_gap": 24,
+   "remaining_topics": {
+    "genetic": 3,
+    "treatment": 2,
+    "pediatric": 2,
+    "mechanism": 2,
+    "prognosis": 1
+   },
+   "examples": [
+    {
+     "pmid": "40139232",
+     "year": "2025",
+     "sentence": "More research is needed to further understand how employers can provide sufficient support to their workers, and successfully hire and retain workers with ID."
+    },
+    {
+     "pmid": "33670152",
+     "year": "2021",
+     "sentence": "However, there are few reports on the use of digital technologies in the mental health care of people with intellectual disabilities."
+    },
+    {
+     "pmid": "31735106",
+     "year": "2021",
+     "sentence": "Limited evidence was identified with some insight into the processes underpinning medication management and administration."
+    },
+    {
+     "pmid": "31735106",
+     "year": "2021",
+     "sentence": "There is a need for further practice development and research to be undertaken that takes note of the unique issues that can present in intellectual disability settings."
+    },
+    {
+     "pmid": "37436702",
+     "year": "2024",
+     "sentence": "The results demonstrate six main challenges: First, Being alone with the responsibility of medication management - a challenge; Second, The need for further competence development; Third, Teaching and supervising unskilled colleagues in safe medication management; Fourth, Interpreting residents with little or only nonverbal communication; Fifth, The need to act as advocates when residents require "
+    },
+    {
+     "pmid": "37876076",
+     "year": "2023",
+     "sentence": "This variant has not yet been reported in genetic databases."
+    },
+    {
+     "pmid": "36548373",
+     "year": "2023",
+     "sentence": "Despite success by young children with ASD and ID, the application of this instruction for adults with ASD with and without ID is still largely unknown."
+    },
+    {
+     "pmid": "39815969",
+     "year": "2024",
+     "sentence": "However, there is limited empirical research exploring the role and design of Microboards in the lives of children with intellectual disability and therefore further research is needed."
+    },
+    {
+     "pmid": "38566589",
+     "year": "2024",
+     "sentence": "Although the existence of OGT-CDG suggests that O-GlcNAcylation is crucial for neurodevelopment and/or cognitive function, the underlying pathophysiologic mechanisms remain unknown."
+    },
+    {
+     "pmid": "36454614",
+     "year": "2022",
+     "sentence": "Further research is needed for generalizability of results."
+    }
+   ],
+   "remaining_gap_share": 0.091
+  },
+  "F79": {
+   "sampled": 300,
+   "with_abstract": 245,
+   "papers_remaining_gap": 26,
+   "papers_background_gap": 23,
+   "remaining_topics": {
+    "genetic": 4,
+    "mechanism": 2,
+    "treatment": 1,
+    "pediatric": 1,
+    "prognosis": 1
+   },
+   "examples": [
+    {
+     "pmid": "40139232",
+     "year": "2025",
+     "sentence": "More research is needed to further understand how employers can provide sufficient support to their workers, and successfully hire and retain workers with ID."
+    },
+    {
+     "pmid": "33670152",
+     "year": "2021",
+     "sentence": "However, there are few reports on the use of digital technologies in the mental health care of people with intellectual disabilities."
+    },
+    {
+     "pmid": "37436702",
+     "year": "2024",
+     "sentence": "The results demonstrate six main challenges: First, Being alone with the responsibility of medication management - a challenge; Second, The need for further competence development; Third, Teaching and supervising unskilled colleagues in safe medication management; Fourth, Interpreting residents with little or only nonverbal communication; Fifth, The need to act as advocates when residents require "
+    },
+    {
+     "pmid": "37876076",
+     "year": "2023",
+     "sentence": "This variant has not yet been reported in genetic databases."
+    },
+    {
+     "pmid": "36548373",
+     "year": "2023",
+     "sentence": "Despite success by young children with ASD and ID, the application of this instruction for adults with ASD with and without ID is still largely unknown."
+    },
+    {
+     "pmid": "38566589",
+     "year": "2024",
+     "sentence": "Although the existence of OGT-CDG suggests that O-GlcNAcylation is crucial for neurodevelopment and/or cognitive function, the underlying pathophysiologic mechanisms remain unknown."
+    },
+    {
+     "pmid": "36454614",
+     "year": "2022",
+     "sentence": "Further research is needed for generalizability of results."
+    },
+    {
+     "pmid": "34553462",
+     "year": "2022",
+     "sentence": "Current process evaluation frameworks require further adaptation to guide research and innovation in these populations."
+    },
+    {
+     "pmid": "35536379",
+     "year": "2023",
+     "sentence": "Future work is warranted to explore the multilevel mechanisms contributing to social and emotional development in individuals with DDX3X variants."
+    },
+    {
+     "pmid": "38545818",
+     "year": "2024",
+     "sentence": "Future research is needed to replicate and generalize findings, as well as explore additional supports that may be needed for individuals who have more extensive support needs."
+    }
+   ],
+   "remaining_gap_share": 0.106
+  },
+  "M25": {
+   "sampled": 300,
+   "with_abstract": 277,
+   "papers_remaining_gap": 29,
+   "papers_background_gap": 33,
+   "remaining_topics": {
+    "mechanism": 5,
+    "treatment": 3,
+    "prognosis": 2,
+    "epidemiology": 2,
+    "trial": 1,
+    "biomarker": 1
+   },
+   "examples": [
+    {
+     "pmid": "38848443",
+     "year": "2024",
+     "sentence": "We were not able to estimate all predefined outcomes, highlighting the existing data gap."
+    },
+    {
+     "pmid": "34385978",
+     "year": "2021",
+     "sentence": "The pathophysiology of AIMSS is not fully understood though has been proposed to be related to estrogen deprivation within the musculoskeletal and nervous systems."
+    },
+    {
+     "pmid": "36099656",
+     "year": "2022",
+     "sentence": "Limited evidence showed inconsistent results on acupuncture for chemotherapy-induced peripheral neuropathy (3 SRs, 6 RCTs), depression and anxiety (3 SRs, 9 RCTs)."
+    },
+    {
+     "pmid": "41318933",
+     "year": "2025",
+     "sentence": "There is unclear or negative evidence for imaging."
+    },
+    {
+     "pmid": "38714500",
+     "year": "2024",
+     "sentence": "MAYV biology is largely inferred from related alphaviruses and reflected by few studies focusing on target proteins or mechanisms of action for MAYV."
+    },
+    {
+     "pmid": "37293258",
+     "year": "2023",
+     "sentence": "Further studies are warranted to investigate arthralgia incidence in this population."
+    },
+    {
+     "pmid": "37477269",
+     "year": "2023",
+     "sentence": "We argue that mansonellosis, despite being widely considered a benign infection, may represent a direct or indirect cause of significant morbidity that remains poorly characterized at present."
+    },
+    {
+     "pmid": "38320970",
+     "year": "2024",
+     "sentence": "Although the etiology remains unclear, joint trauma, inflammation, instability, and lipid abnormalities have been proposed as causes."
+    },
+    {
+     "pmid": "36050642",
+     "year": "2022",
+     "sentence": "The underlying mechanism is still unclear."
+    },
+    {
+     "pmid": "36101994",
+     "year": "2022",
+     "sentence": "More studies are required to support the predictive role of this antibody to the absence of progression to a well-defined connective tissue disease."
+    }
+   ],
+   "remaining_gap_share": 0.105
+  },
+  "J96": {
+   "sampled": 300,
+   "with_abstract": 232,
+   "papers_remaining_gap": 33,
+   "papers_background_gap": 34,
+   "remaining_topics": {
+    "prognosis": 7,
+    "treatment": 7,
+    "trial": 2,
+    "pediatric": 1,
+    "epidemiology": 1
+   },
+   "examples": [
+    {
+     "pmid": "38159215",
+     "year": "2024",
+     "sentence": "While PP during CPAP may improve oxygenation, the impact on the need for intubation and mortality remains unclear."
+    },
+    {
+     "pmid": "39587388",
+     "year": "2024",
+     "sentence": "Future research will focus on improving risk stratification, cytoreduction, oxygenation strategies, and diagnostic techniques for ARF."
+    },
+    {
+     "pmid": "37988236",
+     "year": "2024",
+     "sentence": "While the most objective method used to determine the psychosocial status of these children is quality of life measurement, more studies are needed to determine the ideal questionnaire."
+    },
+    {
+     "pmid": "37302904",
+     "year": "2023",
+     "sentence": "Telemonitoring allows a medical professional to remotely interpret the data necessary for follow-up and, if necessary, to make decisions regarding management of a given patient."
+    },
+    {
+     "pmid": "40205969",
+     "year": "2025",
+     "sentence": "Other techniques, such as central venous pressure swings (ΔCVP), are promising but require further investigation."
+    },
+    {
+     "pmid": "40205969",
+     "year": "2025",
+     "sentence": "Noninvasive alternatives such as ΔCVP deserve further evaluation."
+    },
+    {
+     "pmid": "36655874",
+     "year": "2023",
+     "sentence": "Criteria for noninvasive ventilation (NIV) initiation are controversial, and few guidelines exist on the ideal subsequent adjustments of NIV with evolving disease."
+    },
+    {
+     "pmid": "33965950",
+     "year": "2021",
+     "sentence": "Quality of life was not studied extensively, but some studies reported positive effects of HMV on symptoms of chronic respiratory failure."
+    },
+    {
+     "pmid": "33965950",
+     "year": "2021",
+     "sentence": "Future studies should focus on developing strategies to optimize the timing of HMV initiation and to promote compliance."
+    },
+    {
+     "pmid": "39158188",
+     "year": "2024",
+     "sentence": "The need for more care, including prone positioning, invasive support (e.g. mechanical ventilation, ECMO) and deep sedation are probably adjunctive risk factors for poor long-term outcomes."
+    }
+   ],
+   "remaining_gap_share": 0.142
+  },
+  "D66": {
+   "sampled": 300,
+   "with_abstract": 226,
+   "papers_remaining_gap": 23,
+   "papers_background_gap": 10,
+   "remaining_topics": {
+    "treatment": 10,
+    "genetic": 4,
+    "mechanism": 3,
+    "trial": 3,
+    "prognosis": 2,
+    "pediatric": 1
+   },
+   "examples": [
+    {
+     "pmid": "40886555",
+     "year": "2025",
+     "sentence": "The pathogenic basis of anti-FVIII autoantibodies production remains unknown and our narrative review explores the possible causes and provides an overview of evidence data."
+    },
+    {
+     "pmid": "34776294",
+     "year": "2022",
+     "sentence": "Current treatment guidelines are based on the literature in the form of cases and observational studies due to a lack of randomized controlled trials."
+    },
+    {
+     "pmid": "37563315",
+     "year": "2023",
+     "sentence": "Further research is needed on the use of thrombelastometry to guide substitution of factor VIII perioperatively."
+    },
+    {
+     "pmid": "40859655",
+     "year": "2025",
+     "sentence": "Tailored therapy and multicenter validation are warranted to refine management strategies."
+    },
+    {
+     "pmid": "34397591",
+     "year": "2021",
+     "sentence": "Most interestingly, bleeding tendency is also observed in some hemophilia A carriers with normal factor VIII levels and requires further investigation."
+    },
+    {
+     "pmid": "38843379",
+     "year": "2024",
+     "sentence": "The long-term risk of hepatocellular carcinoma associated with gene therapy is unknown."
+    },
+    {
+     "pmid": "41436689",
+     "year": "2025",
+     "sentence": "To the best of our knowledge, there have been no prior reports of AHA cases requiring hemodialysis that were successfully treated with susoctocog alfa and emicizumab."
+    },
+    {
+     "pmid": "40368339",
+     "year": "2025",
+     "sentence": "Further long-term studies are warranted to establish its sustained safety and efficacy."
+    },
+    {
+     "pmid": "38588706",
+     "year": "2025",
+     "sentence": "This review article highlights the success and development of HA gene therapy trials, challenges including adverse outcomes and variability of response, and perspectives on approach to gene therapy including shared decision-making and need for future strategies to overcome the several unmet needs."
+    },
+    {
+     "pmid": "41127589",
+     "year": "2025",
+     "sentence": "However, its cost-effectiveness compared to rFVIII was unclear and varied across different countries."
+    }
+   ],
+   "remaining_gap_share": 0.102
+  }
+ }
+}
