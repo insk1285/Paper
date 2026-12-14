@@ -1,0 +1,42 @@
+name: 07 Archive to candidate link
+on:
+  pull_request:
+    paths: ['src/icd_archive_candidate_link.py','tests/test_icd_archive_candidate_link.py','.github/workflows/icd-archive-candidate-link.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: icd-archive-candidate-link-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  link:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_archive_candidate_link.py'
+      - name: Restore latest destination checkpoint and link candidates (no PubMed calls)
+        run: |
+          set -euo pipefail
+          if [ -f research/icd/foundations/archive_link/archive_link.json ]; then echo "link already recorded"; exit 0; fi
+          art=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=icd-destination-checkpoint&per_page=20" --jq '[.artifacts[] | select(.expired==false and .workflow_run.head_branch=="main")][0]')
+          run=$(echo "$art" | jq -er '.workflow_run.id')
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" | jq -e '.name=="ICD destination checkpoint collection" and .head_branch=="main" and .head_repository.full_name==.repository.full_name'
+          gh run download "$run" --name icd-destination-checkpoint --dir checkpoint
+          ls -la checkpoint
+          PYTHONPATH=src python src/icd_archive_candidate_link.py --checkpoint checkpoint --output research/icd/foundations/archive_link --source-run "$run"
+      - name: Commit results to the PR branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/icd/foundations/archive_link || true
+          if git diff --cached --quiet; then echo "no result changes"; exit 0; fi
+          git commit -m "Archive link: record candidate links from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
