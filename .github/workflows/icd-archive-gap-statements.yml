@@ -1,0 +1,65 @@
+name: 08 Whole-archive digestion (author-stated gaps)
+on:
+  pull_request:
+    paths: ['src/icd_archive_gap_statements.py','tests/test_icd_archive_gap_statements.py','.github/workflows/icd-archive-gap-statements.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: icd-archive-gap-statements-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  digest:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OUT: research/icd/foundations/archive_digest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_archive_gap_statements.py'
+      - name: Check whether a complete digestion is already recorded
+        id: guard
+        run: |
+          if [ -f "$OUT/summary.json" ] && jq -e '.status=="complete"' "$OUT/summary.json" >/dev/null; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "already complete"; fi
+      - name: Restore destination checkpoint (same source as 07)
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          set -euo pipefail
+          run=$(jq -er '.source_run' research/icd/foundations/archive_link/archive_link.json)
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" | jq -e '.name=="ICD destination checkpoint collection" and .head_branch=="main" and .head_repository.full_name==.repository.full_name'
+          gh run download "$run" --name icd-destination-checkpoint --dir checkpoint
+          echo "SOURCE_RUN=$run" >> "$GITHUB_ENV"
+      - name: Restore partial abstracts from an earlier 08 run, if any
+        if: steps.guard.outputs.skip != '1'
+        continue-on-error: true
+        run: |
+          prev=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=icd-archive-abstracts&per_page=1" --jq '.artifacts[0].workflow_run.id // empty')
+          if [ -n "$prev" ]; then gh run download "$prev" --name icd-archive-abstracts --dir work; fi
+      - name: Re-fetch abstracts (NCBI off-hours only) and extract gap statements
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          mkdir -p work
+          PYTHONPATH=src python src/icd_archive_gap_statements.py --checkpoint checkpoint --abstracts work/abstracts.jsonl.gz --output "$OUT"
+          jq --arg r "$SOURCE_RUN" '.source_run=$r' "$OUT/summary.json" > s.tmp && mv s.tmp "$OUT/summary.json"
+      - name: Keep abstract text as an artifact only
+        if: steps.guard.outputs.skip != '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: icd-archive-abstracts
+          path: work/abstracts.jsonl.gz
+          retention-days: 90
+      - name: Commit derived results to the PR branch
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT"
+          if git diff --cached --quiet; then echo "no result changes"; exit 0; fi
+          git commit -m "Archive digest: record author-stated gaps from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
