@@ -62,6 +62,7 @@ PDF가 없는 8편(Reed 2019, Lee & Kim 2023·Lee 2025 한국 코딩 연구, Fun
 3. [digests/C_mapping_interoperability.md](digests/C_mapping_interoperability.md) — 버전 간/용어 간 연결
 4. [digests/B_icd11_transition.md](digests/B_icd11_transition.md), [digests/E_automated_coding_ai.md](digests/E_automated_coding_ai.md), [digests/F_research_priority_burden.md](digests/F_research_priority_burden.md)
 5. [research_gaps.md](research_gaps.md)
+6. [digests/G_candidate_deep_dive.md](digests/G_candidate_deep_dive.md) — 질환 후보(봉와직염, 급성 PE→CTEPH) 원문 정독, E2
 
 ## 출처 및 한계
 - 검색: PubMed (2026-12-13). 선정은 주제 대표성 기준 수작업이며 체계적 문헌고찰이 아니다.

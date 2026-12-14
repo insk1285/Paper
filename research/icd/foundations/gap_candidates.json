@@ -128,15 +128,16 @@
       "codes": [
         "L03"
       ],
-      "question": "Human host-response transcriptomic/proteomic signatures distinguishing bacterial cellulitis from mimics and predicting recurrence",
+      "question": "Host-response transcriptomic/proteomic signature separating microbiologically confirmed cellulitis from pseudocellulitis, with tissue validation of MR-nominated proteins (CSK, ULK3, FN1)",
       "track": "disease_mechanism_consensus_gap",
       "decision": "conditional_source_and_protocol_review",
       "effective_decision": "conditional_source_and_protocol_review",
-      "source": "research/icd/foundations/consensus_gap/README.md",
-      "evidence_level": "E1",
+      "source": "research/icd/foundations/digests/G_candidate_deep_dive.md",
+      "evidence_level": "E2",
       "validated_novelty": false,
       "priority": 1,
-      "data_feasibility": "to_check_GEO_CELLxGENE"
+      "data_feasibility": "to_check_GEO_CELLxGENE",
+      "prior_work_note": "Only human host omics study is a 28-person NanoString pilot (Pallin 2016, PMID 27656884; 3/15 confirmed). Proteome-wide MR 2026 (PMID 41799426) nominates CSK/ULK3. Main obstacle: no reference standard."
     },
     {
       "id": "CG_I26_acute_pe_to_cteph_transition_single_cell",
@@ -144,15 +145,16 @@
         "I26",
         "I27"
       ],
-      "question": "Acute-phase cellular programs of thrombus non-resolution that precede CTEPH after pulmonary embolism",
+      "question": "Do CD16+/SPP1+ monocyte programs and MCP-1 at acute PE diagnosis predict non-resolution and CTEPD/CTEPH at 3-6 months (prospective longitudinal)",
       "track": "disease_mechanism_consensus_gap",
       "decision": "conditional_source_and_protocol_review",
       "effective_decision": "conditional_source_and_protocol_review",
-      "source": "research/icd/foundations/consensus_gap/README.md",
-      "evidence_level": "E1",
+      "source": "research/icd/foundations/digests/G_candidate_deep_dive.md",
+      "evidence_level": "E2",
       "validated_novelty": false,
       "priority": 1,
-      "data_feasibility": "to_check_GEO_CELLxGENE"
+      "data_feasibility": "to_check_GEO_CELLxGENE",
+      "prior_work_note": "Acute PE thrombus scRNA already exists (Chen 2026, PMID 42210291, n=5); screen premise corrected. No longitudinal acute PE to CTEPH cell-state study found; authors call for one. Public data: GSE274381, GSE224143, PRJNA929967, GSE216009."
     },
     {
       "id": "CG_I46_cardiac_arrest_gwas",
