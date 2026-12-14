@@ -1,15 +1,14 @@
 {
   "by_chapter": {
     "I": {
-      "discordant_methods": 36,
-      "query_failed": 2,
+      "discordant_methods": 38,
       "robust_curated": 39,
       "skipped_curated": 18
     },
     "II": {
-      "discordant_methods": 68,
-      "query_failed": 8,
-      "robust_curated": 35,
+      "discordant_methods": 69,
+      "robust_curated": 37,
+      "single_method": 5,
       "skipped_curated": 6
     },
     "III": {
@@ -19,20 +18,19 @@
     },
     "IV": {
       "discordant_methods": 20,
-      "query_failed": 2,
       "robust_curated": 29,
+      "single_method": 2,
       "skipped_curated": 3
     },
     "IX": {
       "discordant_methods": 21,
-      "query_failed": 1,
-      "robust_curated": 31,
+      "robust_curated": 32,
       "skipped_curated": 9
     },
     "V": {
       "discordant_methods": 37,
-      "query_failed": 3,
       "robust_curated": 22,
+      "single_method": 3,
       "skipped_curated": 6
     },
     "VI": {
@@ -41,63 +39,60 @@
       "skipped_curated": 18
     },
     "VII": {
-      "discordant_methods": 4,
-      "query_failed": 3,
-      "robust_curated": 19,
+      "discordant_methods": 5,
+      "robust_curated": 21,
       "skipped_curated": 14
     },
     "VIII": {
-      "discordant_methods": 5,
-      "query_failed": 3,
+      "discordant_methods": 7,
       "robust_curated": 7,
+      "single_method": 1,
       "skipped_curated": 6
     },
     "X": {
-      "discordant_methods": 25,
-      "query_failed": 2,
-      "robust_curated": 24,
+      "discordant_methods": 26,
+      "robust_curated": 25,
       "skipped_curated": 3
     },
     "XI": {
-      "discordant_methods": 15,
-      "query_failed": 3,
-      "robust_curated": 31,
+      "discordant_methods": 16,
+      "robust_curated": 32,
+      "single_method": 1,
       "skipped_curated": 5
     },
     "XII": {
-      "discordant_methods": 10,
-      "query_failed": 9,
-      "robust_curated": 17,
+      "discordant_methods": 14,
+      "robust_curated": 21,
+      "single_method": 1,
       "skipped_curated": 6
     },
     "XIII": {
-      "discordant_methods": 14,
-      "query_failed": 6,
-      "robust_curated": 33,
+      "discordant_methods": 15,
+      "robust_curated": 37,
+      "single_method": 1,
       "skipped_curated": 13
     },
     "XIV": {
-      "discordant_methods": 20,
-      "query_failed": 3,
-      "robust_curated": 38,
+      "discordant_methods": 22,
+      "robust_curated": 39,
       "skipped_curated": 12
     },
     "XV": {
-      "discordant_methods": 25,
-      "query_failed": 7,
-      "robust_curated": 16,
+      "discordant_methods": 28,
+      "robust_curated": 17,
+      "single_method": 3,
       "skipped_curated": 18
     },
     "XVI": {
-      "discordant_methods": 31,
-      "query_failed": 5,
+      "discordant_methods": 32,
       "robust_curated": 13,
+      "single_method": 4,
       "skipped_curated": 8
     },
     "XVII": {
-      "discordant_methods": 29,
-      "query_failed": 8,
-      "robust_curated": 33,
+      "discordant_methods": 34,
+      "robust_curated": 35,
+      "single_method": 1,
       "skipped_curated": 3
     }
   },
@@ -966,18 +961,18 @@
       "code": "A88",
       "counts": {
         "curated_mesh": 56475,
-        "curated_tiab": null
+        "curated_tiab": 214
       },
       "dropped_terms": [
         "enterovirus infection of central nervous system"
       ],
-      "fold": null,
+      "fold": 263.9,
       "label": "Other viral infections of central nervous system, not elsewhere classified",
       "mesh_used": [
         "Enterovirus Infections"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "enteroviral meningitis"
       ]
@@ -1665,20 +1660,20 @@
       "chapter": "I",
       "code": "B81",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 6027,
         "curated_tiab": 932
       },
       "dropped_terms": [
         "Capillariasis"
       ],
-      "fold": null,
+      "fold": 6.47,
       "label": "Other intestinal helminthiases, not elsewhere classified",
       "mesh_used": [
         "Anisakiasis",
         "Trichostrongyloidiasis"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "anisakiasis",
         "intestinal capillariasis",
@@ -2545,20 +2540,20 @@
       "chapter": "II",
       "code": "C44",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 368126,
         "curated_tiab": 23345
       },
       "dropped_terms": [
         "Carcinoma, Basal Cell"
       ],
-      "fold": null,
+      "fold": 15.77,
       "label": "Other malignant neoplasms of skin",
       "mesh_used": [
         "Carcinoma, Squamous Cell",
         "Skin Neoplasms"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "basal cell carcinoma",
         "cutaneous squamous cell carcinoma",
@@ -3402,18 +3397,18 @@
       "code": "D04",
       "counts": {
         "curated_mesh": 2076,
-        "curated_tiab": null
+        "curated_tiab": 2477
       },
       "dropped_terms": [
         "squamous cell carcinoma in situ of skin"
       ],
-      "fold": null,
+      "fold": 1.19,
       "label": "Carcinoma in situ of skin",
       "mesh_used": [
         "Bowen's Disease"
       ],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "bowen disease"
       ]
@@ -3442,19 +3437,19 @@
       "chapter": "II",
       "code": "D06",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 16166,
         "curated_tiab": 10864
       },
       "dropped_terms": [
         "Cervical Intraepithelial Neoplasia"
       ],
-      "fold": null,
+      "fold": 1.49,
       "label": "Carcinoma in situ of cervix uteri",
       "mesh_used": [
         "Uterine Cervical Dysplasia"
       ],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "cervical intraepithelial neoplasia",
         "cervical carcinoma in situ"
@@ -3881,7 +3876,7 @@
       "code": "D28",
       "counts": {
         "curated_mesh": 285523,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "vulvar benign tumor"
@@ -3892,7 +3887,7 @@
         "Genital Neoplasms, Female"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -4072,7 +4067,7 @@
       "code": "D38",
       "counts": {
         "curated_mesh": 4327670,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "pulmonary nodule of uncertain behaviour",
@@ -4084,7 +4079,7 @@
         "Neoplasms"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -4111,7 +4106,7 @@
       "code": "D40",
       "counts": {
         "curated_mesh": 29023,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "testicular tumor of uncertain behaviour"
@@ -4122,7 +4117,7 @@
         "Testicular Neoplasms"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -4130,7 +4125,7 @@
       "code": "D41",
       "counts": {
         "curated_mesh": 70566,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "bladder tumor of uncertain malignant potential"
@@ -4141,7 +4136,7 @@
         "Urinary Bladder Neoplasms"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -4168,7 +4163,7 @@
       "code": "D43",
       "counts": {
         "curated_mesh": 193609,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "brain tumor of uncertain behaviour"
@@ -4179,7 +4174,7 @@
         "Brain Neoplasms"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -4769,7 +4764,7 @@
       "code": "E02",
       "counts": {
         "curated_mesh": 37362,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "subclinical hypothyroidism iodine deficiency"
@@ -4780,7 +4775,7 @@
         "Hypothyroidism"
       ],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -5434,7 +5429,7 @@
       "code": "E64",
       "counts": {
         "curated_mesh": 146711,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "sequelae of malnutrition"
@@ -5445,7 +5440,7 @@
         "Malnutrition"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -6337,7 +6332,7 @@
       "chapter": "V",
       "code": "F32",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 0,
         "curated_tiab": 72348
       },
       "dropped_terms": [
@@ -6347,7 +6342,7 @@
       "label": "Depressive episode",
       "mesh_used": [],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "major depressive disorder",
         "major depression",
@@ -6358,7 +6353,7 @@
       "chapter": "V",
       "code": "F33",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 0,
         "curated_tiab": 1682
       },
       "dropped_terms": [
@@ -6368,7 +6363,7 @@
       "label": "Recurrent depressive disorder",
       "mesh_used": [],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "recurrent depression",
         "recurrent depressive disorder"
@@ -7067,7 +7062,7 @@
       "code": "F92",
       "counts": {
         "curated_mesh": 4216,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "conduct disorder with depression",
@@ -7079,7 +7074,7 @@
         "Conduct Disorder"
       ],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -8126,20 +8121,20 @@
       "chapter": "VII",
       "code": "H04",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 34764,
         "curated_tiab": 9384
       },
       "dropped_terms": [
         "Nasolacrimal Duct Obstruction"
       ],
-      "fold": null,
+      "fold": 3.7,
       "label": "Disorders of lacrimal system",
       "mesh_used": [
         "Lacrimal Apparatus Diseases",
         "Dry Eye Syndromes"
       ],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "dry eye disease",
         "nasolacrimal duct obstruction",
@@ -8181,19 +8176,19 @@
       "chapter": "VII",
       "code": "H11",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 2970,
         "curated_tiab": 4816
       },
       "dropped_terms": [
         "Conjunctivochalasis"
       ],
-      "fold": null,
+      "fold": 1.62,
       "label": "Other disorders of conjunctiva",
       "mesh_used": [
         "Pterygium"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "pterygium",
         "pinguecula",
@@ -8212,18 +8207,18 @@
       "chapter": "VII",
       "code": "H15",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 1747,
         "curated_tiab": 2992
       },
       "dropped_terms": [
         "Episcleritis",
         "Scleritis"
       ],
-      "fold": null,
+      "fold": 1.71,
       "label": "Disorders of sclera",
       "mesh_used": [],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "scleritis",
         "episcleritis"
@@ -8734,19 +8729,19 @@
       "code": "H61",
       "counts": {
         "curated_mesh": 3601,
-        "curated_tiab": null
+        "curated_tiab": 76
       },
       "dropped_terms": [
         "exostosis of external ear canal"
       ],
-      "fold": null,
+      "fold": 47.38,
       "label": "Other disorders of external ear",
       "mesh_used": [
         "Cerumen",
         "Otitis Externa"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "impacted cerumen"
       ]
@@ -8886,7 +8881,7 @@
       "chapter": "VIII",
       "code": "H73",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 0,
         "curated_tiab": 702
       },
       "dropped_terms": [
@@ -8896,7 +8891,7 @@
       "label": "Other disorders of tympanic membrane",
       "mesh_used": [],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "myringitis",
         "tympanosclerosis"
@@ -9032,19 +9027,19 @@
       "chapter": "VIII",
       "code": "H92",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 890,
         "curated_tiab": 3979
       },
       "dropped_terms": [
         "Otorrhea"
       ],
-      "fold": null,
+      "fold": 4.47,
       "label": "Otalgia and effusion of ear",
       "mesh_used": [
         "Earache"
       ],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "otalgia",
         "otorrhea"
@@ -9271,18 +9266,18 @@
       "code": "I13",
       "counts": {
         "curated_mesh": 1658,
-        "curated_tiab": null
+        "curated_tiab": 2056
       },
       "dropped_terms": [
         "hypertensive heart and kidney disease"
       ],
-      "fold": null,
+      "fold": 1.24,
       "label": "Hypertensive heart and renal disease",
       "mesh_used": [
         "Cardio-Renal Syndrome"
       ],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "cardiorenal syndrome"
       ]
@@ -11050,19 +11045,19 @@
       "chapter": "X",
       "code": "J68",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 1448,
         "curated_tiab": 2782
       },
       "dropped_terms": [
         "Inhalation Injury"
       ],
-      "fold": null,
+      "fold": 1.92,
       "label": "Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours",
       "mesh_used": [
         "Smoke Inhalation Injury"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "chemical pneumonitis",
         "inhalation injury",
@@ -11307,19 +11302,19 @@
       "chapter": "X",
       "code": "J98",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 4144,
         "curated_tiab": 16410
       },
       "dropped_terms": [
         "Atelectasis"
       ],
-      "fold": null,
+      "fold": 3.96,
       "label": "Other respiratory disorders",
       "mesh_used": [
         "Mediastinal Emphysema"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "atelectasis",
         "pneumomediastinum",
@@ -11513,19 +11508,19 @@
       "chapter": "XI",
       "code": "K09",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 7666,
         "curated_tiab": 3270
       },
       "dropped_terms": [
         "Nasopalatine Duct Cyst"
       ],
-      "fold": null,
+      "fold": 2.34,
       "label": "Cysts of oral region, not elsewhere classified",
       "mesh_used": [
         "Odontogenic Cysts"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "odontogenic cyst",
         "radicular cyst",
@@ -11829,8 +11824,8 @@
       "chapter": "XI",
       "code": "K38",
       "counts": {
-        "curated_mesh": null,
-        "curated_tiab": null
+        "curated_mesh": 0,
+        "curated_tiab": 400
       },
       "dropped_terms": [
         "Appendiceal Diseases",
@@ -11840,7 +11835,7 @@
       "label": "Other diseases of appendix",
       "mesh_used": [],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "appendiceal mucocele"
       ]
@@ -12070,20 +12065,20 @@
       "chapter": "XI",
       "code": "K63",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 31646,
         "curated_tiab": 6654
       },
       "dropped_terms": [
         "Small Intestinal Bacterial Overgrowth"
       ],
-      "fold": null,
+      "fold": 4.76,
       "label": "Other diseases of intestine",
       "mesh_used": [
         "Intestinal Perforation",
         "Intestinal Fistula"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "intestinal perforation",
         "small intestinal bacterial overgrowth",
@@ -12698,18 +12693,18 @@
       "chapter": "XII",
       "code": "L53",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 29382,
         "curated_tiab": 539
       },
       "dropped_terms": [
         "Erythema",
         "Erythema Annulare Centrifugum"
       ],
-      "fold": null,
+      "fold": 54.51,
       "label": "Other erythematous conditions",
       "mesh_used": [],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "figurate erythema",
         "erythema annulare centrifugum",
@@ -12728,20 +12723,20 @@
       "chapter": "XII",
       "code": "L56",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 15380,
         "curated_tiab": 11126
       },
       "dropped_terms": [
         "Polymorphic Light Eruption"
       ],
-      "fold": null,
+      "fold": 1.38,
       "label": "Other acute skin changes due to ultraviolet radiation",
       "mesh_used": [
         "Photosensitivity Disorders",
         "Sunburn"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "sunburn",
         "polymorphic light eruption",
@@ -12794,20 +12789,20 @@
       "chapter": "XII",
       "code": "L60",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 12873,
         "curated_tiab": 2332
       },
       "dropped_terms": [
         "Ingrown Nails"
       ],
-      "fold": null,
+      "fold": 5.52,
       "label": "Nail disorders",
       "mesh_used": [
         "Nail Diseases",
         "Onycholysis"
       ],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "ingrown toenail",
         "onycholysis",
@@ -12826,19 +12821,19 @@
       "chapter": "XII",
       "code": "L65",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 18957,
         "curated_tiab": 1170
       },
       "dropped_terms": [
         "Telogen Effluvium"
       ],
-      "fold": null,
+      "fold": 16.2,
       "label": "Other nonscarring hair loss",
       "mesh_used": [
         "Alopecia"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "telogen effluvium",
         "chemotherapy-induced alopecia"
@@ -12848,20 +12843,20 @@
       "chapter": "XII",
       "code": "L66",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 18957,
         "curated_tiab": 2158
       },
       "dropped_terms": [
         "Folliculitis Decalvans",
         "Lichen Planopilaris"
       ],
-      "fold": null,
+      "fold": 8.78,
       "label": "Cicatricial alopecia [scarring hair loss]",
       "mesh_used": [
         "Alopecia"
       ],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "cicatricial alopecia",
         "lichen planopilaris",
@@ -12916,20 +12911,20 @@
       "chapter": "XII",
       "code": "L73",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 6644,
         "curated_tiab": 9993
       },
       "dropped_terms": [
         "Folliculitis",
         "Pseudofolliculitis Barbae"
       ],
-      "fold": null,
+      "fold": 1.5,
       "label": "Other follicular disorders",
       "mesh_used": [
         "Hidradenitis Suppurativa"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "hidradenitis suppurativa",
         "folliculitis",
@@ -12961,19 +12956,19 @@
       "chapter": "XII",
       "code": "L75",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 147,
         "curated_tiab": 290
       },
       "dropped_terms": [
         "Bromhidrosis"
       ],
-      "fold": null,
+      "fold": 1.97,
       "label": "Apocrine sweat disorders",
       "mesh_used": [
         "Fox-Fordyce Disease"
       ],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "bromhidrosis",
         "fox-fordyce disease"
@@ -13076,7 +13071,7 @@
       "chapter": "XII",
       "code": "L87",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 0,
         "curated_tiab": 543
       },
       "dropped_terms": [
@@ -13087,7 +13082,7 @@
       "label": "Transepidermal elimination disorders",
       "mesh_used": [],
       "previous_status": "single_method",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "acquired perforating dermatosis",
         "reactive perforating collagenosis",
@@ -13184,19 +13179,19 @@
       "chapter": "XII",
       "code": "L94",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 5094,
         "curated_tiab": 2814
       },
       "dropped_terms": [
         "Morphea"
       ],
-      "fold": null,
+      "fold": 1.81,
       "label": "Other localized connective tissue disorders",
       "mesh_used": [
         "Scleroderma, Localized"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "morphea",
         "localized scleroderma"
@@ -13932,7 +13927,7 @@
       "chapter": "XIII",
       "code": "M53",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 0,
         "curated_tiab": 284
       },
       "dropped_terms": [
@@ -13942,7 +13937,7 @@
       "label": "Other dorsopathies, not elsewhere classified",
       "mesh_used": [],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "coccydynia",
         "cervicocranial syndrome"
@@ -13976,19 +13971,19 @@
       "chapter": "XIII",
       "code": "M61",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 2246,
         "curated_tiab": 7285
       },
       "dropped_terms": [
         "Heterotopic Ossification"
       ],
-      "fold": null,
+      "fold": 3.24,
       "label": "Calcification and ossification of muscle",
       "mesh_used": [
         "Myositis Ossificans"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "heterotopic ossification",
         "myositis ossificans"
@@ -14144,20 +14139,20 @@
       "chapter": "XIII",
       "code": "M72",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 6771,
         "curated_tiab": 9412
       },
       "dropped_terms": [
         "Plantar Fasciitis"
       ],
-      "fold": null,
+      "fold": 1.39,
       "label": "Fibroblastic disorders",
       "mesh_used": [
         "Dupuytren Contracture",
         "Fasciitis, Necrotizing"
       ],
       "previous_status": "discordant_methods",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "dupuytren contracture",
         "plantar fasciitis",
@@ -14381,20 +14376,20 @@
       "chapter": "XIII",
       "code": "M89",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 8226,
         "curated_tiab": 12525
       },
       "dropped_terms": [
         "Algodystrophy",
         "Hypertrophic Osteoarthropathy"
       ],
-      "fold": null,
+      "fold": 1.52,
       "label": "Other disorders of bone",
       "mesh_used": [
         "Osteolysis"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "osteolysis",
         "hypertrophic osteoarthropathy",
@@ -14433,19 +14428,19 @@
       "chapter": "XIII",
       "code": "M92",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 1716,
         "curated_tiab": 642
       },
       "dropped_terms": [
         "Osgood-Schlatter Disease"
       ],
-      "fold": null,
+      "fold": 2.67,
       "label": "Other juvenile osteochondrosis",
       "mesh_used": [
         "Osteochondrosis"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "osgood-schlatter disease",
         "kohler disease",
@@ -14507,19 +14502,19 @@
       "chapter": "XIII",
       "code": "M96",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 505,
         "curated_tiab": 1262
       },
       "dropped_terms": [
         "Postlaminectomy Syndrome"
       ],
-      "fold": null,
+      "fold": 2.5,
       "label": "Postprocedural musculoskeletal disorders, not elsewhere classified",
       "mesh_used": [
         "Failed Back Surgery Syndrome"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "failed back surgery syndrome",
         "post-laminectomy syndrome"
@@ -14769,19 +14764,19 @@
       "chapter": "XIV",
       "code": "N14",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 65596,
         "curated_tiab": 3840
       },
       "dropped_terms": [
         "Analgesic Nephropathy"
       ],
-      "fold": null,
+      "fold": 17.08,
       "label": "Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions",
       "mesh_used": [
         "Acute Kidney Injury"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "drug-induced nephrotoxicity",
         "contrast-induced nephropathy",
@@ -15602,20 +15597,20 @@
       "chapter": "XIV",
       "code": "N83",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 29626,
         "curated_tiab": 5776
       },
       "dropped_terms": [
         "Hydrosalpinx"
       ],
-      "fold": null,
+      "fold": 5.13,
       "label": "Noninflammatory disorders of ovary, fallopian tube and broad ligament",
       "mesh_used": [
         "Ovarian Cysts",
         "Ovarian Torsion"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "ovarian cyst",
         "ovarian torsion",
@@ -15689,19 +15684,19 @@
       "chapter": "XIV",
       "code": "N88",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 1760,
         "curated_tiab": 1867
       },
       "dropped_terms": [
         "Cervical Stenosis"
       ],
-      "fold": null,
+      "fold": 1.06,
       "label": "Other noninflammatory disorders of cervix uteri",
       "mesh_used": [
         "Uterine Cervical Incompetence"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "cervical insufficiency",
         "cervical stenosis"
@@ -16002,19 +15997,19 @@
       "code": "O10",
       "counts": {
         "curated_mesh": 64996,
-        "curated_tiab": null
+        "curated_tiab": 127
       },
       "dropped_terms": [
         "pre-existing hypertension pregnancy"
       ],
-      "fold": null,
+      "fold": 511.78,
       "label": "Pre-existing hypertension complicating pregnancy, childbirth and the puerperium",
       "mesh_used": [
         "Hypertension, Pregnancy-Induced",
         "Pregnancy Complications, Cardiovascular"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "chronic hypertension in pregnancy"
       ]
@@ -16155,19 +16150,19 @@
       "code": "O23",
       "counts": {
         "curated_mesh": 107738,
-        "curated_tiab": null
+        "curated_tiab": 64
       },
       "dropped_terms": [
         "asymptomatic bacteriuria pregnancy"
       ],
-      "fold": null,
+      "fold": 1683.41,
       "label": "Infections of genitourinary tract in pregnancy",
       "mesh_used": [
         "Pregnancy Complications, Infectious",
         "Urinary Tract Infections"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "urinary tract infection in pregnancy"
       ]
@@ -16247,7 +16242,7 @@
       "code": "O29",
       "counts": {
         "curated_mesh": 14134,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "obstetric anaesthesia complications",
@@ -16259,7 +16254,7 @@
         "Anesthesia, Obstetrical"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -16547,18 +16542,18 @@
       "code": "O64",
       "counts": {
         "curated_mesh": 5170,
-        "curated_tiab": null
+        "curated_tiab": 1993
       },
       "dropped_terms": [
         "malposition obstructed labor"
       ],
-      "fold": null,
+      "fold": 2.59,
       "label": "Obstructed labour due to malposition and malpresentation of fetus",
       "mesh_used": [
         "Dystocia"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "shoulder dystocia"
       ]
@@ -16733,7 +16728,7 @@
       "code": "O74",
       "counts": {
         "curated_mesh": 14134,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "failed spinal anesthesia caesarean",
@@ -16745,7 +16740,7 @@
         "Anesthesia, Obstetrical"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -16895,7 +16890,7 @@
       "code": "O89",
       "counts": {
         "curated_mesh": 14134,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "postpartum anaesthesia complications"
@@ -16906,7 +16901,7 @@
         "Anesthesia, Obstetrical"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -17008,18 +17003,18 @@
       "code": "O98",
       "counts": {
         "curated_mesh": 54365,
-        "curated_tiab": null
+        "curated_tiab": 3527
       },
       "dropped_terms": [
         "maternal infection in pregnancy"
       ],
-      "fold": null,
+      "fold": 15.41,
       "label": "Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",
       "mesh_used": [
         "Pregnancy Complications, Infectious"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "infection during pregnancy"
       ]
@@ -17165,7 +17160,7 @@
       "code": "P10",
       "counts": {
         "curated_mesh": 399647,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "birth trauma intracranial hemorrhage",
@@ -17178,7 +17173,7 @@
         "Birth Injuries"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -17186,7 +17181,7 @@
       "code": "P11",
       "counts": {
         "curated_mesh": 1588129,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "birth injury spinal cord"
@@ -17198,7 +17193,7 @@
         "Central Nervous System"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -17916,7 +17911,7 @@
       "code": "P78",
       "counts": {
         "curated_mesh": 217348,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "spontaneous intestinal perforation preterm"
@@ -17928,7 +17923,7 @@
         "Infant, Newborn, Diseases"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -18039,19 +18034,19 @@
       "code": "P92",
       "counts": {
         "curated_mesh": 204097,
-        "curated_tiab": null
+        "curated_tiab": 22
       },
       "dropped_terms": [
         "feeding problems preterm"
       ],
-      "fold": null,
+      "fold": 9277.14,
       "label": "Feeding problems of newborn",
       "mesh_used": [
         "Feeding and Eating Disorders of Childhood",
         "Infant, Newborn, Diseases"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "neonatal feeding difficulties"
       ]
@@ -18060,8 +18055,8 @@
       "chapter": "XVI",
       "code": "P93",
       "counts": {
-        "curated_mesh": null,
-        "curated_tiab": null
+        "curated_mesh": 0,
+        "curated_tiab": 12
       },
       "dropped_terms": [
         "Gray Syndrome",
@@ -18071,7 +18066,7 @@
       "label": "Reactions and intoxications due to drugs administered to fetus and newborn",
       "mesh_used": [],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": [
         "gray baby syndrome"
       ]
@@ -18159,19 +18154,19 @@
       "chapter": "XVII",
       "code": "Q06",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 4406,
         "curated_tiab": 936
       },
       "dropped_terms": [
         "Diastematomyelia"
       ],
-      "fold": null,
+      "fold": 4.71,
       "label": "Other congenital malformations of spinal cord",
       "mesh_used": [
         "Syringomyelia"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "diastematomyelia",
         "split cord malformation"
@@ -18348,19 +18343,19 @@
       "chapter": "XVII",
       "code": "Q17",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 935,
         "curated_tiab": 2309
       },
       "dropped_terms": [
         "Microtia"
       ],
-      "fold": null,
+      "fold": 2.47,
       "label": "Other congenital malformations of ear",
       "mesh_used": [
         "Congenital Microtia"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "microtia",
         "preauricular sinus"
@@ -18846,19 +18841,19 @@
       "chapter": "XVII",
       "code": "Q45",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 34,
         "curated_tiab": 1855
       },
       "dropped_terms": [
         "Annular Pancreas"
       ],
-      "fold": null,
+      "fold": 54.56,
       "label": "Other congenital malformations of digestive system",
       "mesh_used": [
         "Pancreas Divisum"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "annular pancreas",
         "pancreas divisum"
@@ -18869,7 +18864,7 @@
       "code": "Q50",
       "counts": {
         "curated_mesh": 116139,
-        "curated_tiab": null
+        "curated_tiab": 0
       },
       "dropped_terms": [
         "congenital ovarian anomaly"
@@ -18881,7 +18876,7 @@
         "Fallopian Tubes"
       ],
       "previous_status": "unmapped",
-      "status": "query_failed",
+      "status": "single_method",
       "tiab_used": []
     },
     {
@@ -19037,19 +19032,19 @@
       "chapter": "XVII",
       "code": "Q63",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 591,
         "curated_tiab": 2692
       },
       "dropped_terms": [
         "Kidney, Horseshoe"
       ],
-      "fold": null,
+      "fold": 4.55,
       "label": "Other congenital malformations of kidney",
       "mesh_used": [
         "Multicystic Dysplastic Kidney"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "multicystic dysplastic kidney",
         "horseshoe kidney",
@@ -19146,18 +19141,18 @@
       "code": "Q68",
       "counts": {
         "curated_mesh": 2418,
-        "curated_tiab": null
+        "curated_tiab": 54
       },
       "dropped_terms": [
         "congenital bowing tibia"
       ],
-      "fold": null,
+      "fold": 44.78,
       "label": "Other congenital musculoskeletal deformities",
       "mesh_used": [
         "Arthrogryposis"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "congenital knee dislocation"
       ]
@@ -19390,19 +19385,19 @@
       "code": "Q84",
       "counts": {
         "curated_mesh": 21241,
-        "curated_tiab": null
+        "curated_tiab": 114
       },
       "dropped_terms": [
         "congenital nail anomaly"
       ],
-      "fold": null,
+      "fold": 186.32,
       "label": "Other congenital malformations of integument",
       "mesh_used": [
         "Alopecia",
         "Nails, Malformed"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "discordant_methods",
       "tiab_used": [
         "congenital alopecia"
       ]
@@ -19477,19 +19472,19 @@
       "chapter": "XVII",
       "code": "Q89",
       "counts": {
-        "curated_mesh": null,
+        "curated_mesh": 5486,
         "curated_tiab": 5227
       },
       "dropped_terms": [
         "Conjoined Twins"
       ],
-      "fold": null,
+      "fold": 1.05,
       "label": "Other congenital malformations, not elsewhere classified",
       "mesh_used": [
         "Situs Inversus"
       ],
       "previous_status": "parent_concept_only_residual",
-      "status": "query_failed",
+      "status": "robust_curated",
       "tiab_used": [
         "situs inversus",
         "conjoined twins"
@@ -19633,9 +19628,9 @@
     }
   ],
   "status_counts": {
-    "discordant_methods": 382,
-    "query_failed": 65,
-    "robust_curated": 424,
+    "discordant_methods": 406,
+    "robust_curated": 443,
+    "single_method": 22,
     "skipped_curated": 149
   },
   "version": "icd-coverage-fill-v1"

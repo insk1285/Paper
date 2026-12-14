@@ -1,7 +1,7 @@
 {
-  "codes": 424,
-  "plan_sha256": "bceeb2a281f2a2655d99c45a5f321c74b858c8263236d3634a4d202683f2be77",
-  "query_count": 5512,
+  "codes": 443,
+  "plan_sha256": "f1e8161438444f02cc8aec6414c4ed429c320abcf8c7715c62957126d07791b2",
+  "query_count": 5759,
   "rows": [
     {
       "chapter": "I",
@@ -1479,6 +1479,28 @@
     },
     {
       "chapter": "II",
+      "code": "D04",
+      "disease_query": "(\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])",
+      "label": "Carcinoma in situ of skin",
+      "queries": {
+        "2016_2020": "((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Bowen's Disease\"[MeSH Terms]) OR (\"bowen disease\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "II",
       "code": "D05",
       "disease_query": "(\"Carcinoma, Intraductal, Noninfiltrating\"[MeSH Terms]) OR (\"ductal carcinoma in situ\"[tiab] OR \"lobular carcinoma in situ\"[tiab])",
       "label": "Carcinoma in situ of breast",
@@ -1496,6 +1518,28 @@
         "tech_spatial": "(((\"Carcinoma, Intraductal, Noninfiltrating\"[MeSH Terms]) OR (\"ductal carcinoma in situ\"[tiab] OR \"lobular carcinoma in situ\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Carcinoma, Intraductal, Noninfiltrating\"[MeSH Terms]) OR (\"ductal carcinoma in situ\"[tiab] OR \"lobular carcinoma in situ\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Carcinoma, Intraductal, Noninfiltrating\"[MeSH Terms]) OR (\"ductal carcinoma in situ\"[tiab] OR \"lobular carcinoma in situ\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "II",
+      "code": "D06",
+      "disease_query": "(\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])",
+      "label": "Carcinoma in situ of cervix uteri",
+      "queries": {
+        "2016_2020": "((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Uterine Cervical Dysplasia\"[MeSH Terms]) OR (\"cervical intraepithelial neoplasia\"[tiab] OR \"cervical carcinoma in situ\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -3635,6 +3679,50 @@
     },
     {
       "chapter": "VII",
+      "code": "H11",
+      "disease_query": "(\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])",
+      "label": "Other disorders of conjunctiva",
+      "queries": {
+        "2016_2020": "((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Pterygium\"[MeSH Terms]) OR (\"pterygium\"[tiab] OR \"pinguecula\"[tiab] OR \"subconjunctival hemorrhage\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "VII",
+      "code": "H15",
+      "disease_query": "(\"scleritis\"[tiab] OR \"episcleritis\"[tiab])",
+      "label": "Disorders of sclera",
+      "queries": {
+        "2016_2020": "((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"scleritis\"[tiab] OR \"episcleritis\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "VII",
       "code": "H17",
       "disease_query": "(\"Corneal Opacity\"[MeSH Terms]) OR (\"corneal scar\"[tiab] OR \"corneal opacity\"[tiab])",
       "label": "Corneal scars and opacities",
@@ -4158,6 +4246,28 @@
         "tech_spatial": "(((\"Rheumatic Heart Disease\"[MeSH Terms]) OR (\"rheumatic heart disease\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Rheumatic Heart Disease\"[MeSH Terms]) OR (\"rheumatic heart disease\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Rheumatic Heart Disease\"[MeSH Terms]) OR (\"rheumatic heart disease\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "IX",
+      "code": "I13",
+      "disease_query": "(\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])",
+      "label": "Hypertensive heart and renal disease",
+      "queries": {
+        "2016_2020": "((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Cardio-Renal Syndrome\"[MeSH Terms]) OR (\"cardiorenal syndrome\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -5175,6 +5285,28 @@
     },
     {
       "chapter": "X",
+      "code": "J68",
+      "disease_query": "(\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])",
+      "label": "Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours",
+      "queries": {
+        "2016_2020": "((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Smoke Inhalation Injury\"[MeSH Terms]) OR (\"chemical pneumonitis\"[tiab] OR \"inhalation injury\"[tiab] OR \"toxic inhalation\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "X",
       "code": "J69",
       "disease_query": "(\"Pneumonia, Aspiration\"[MeSH Terms]) OR (\"aspiration pneumonia\"[tiab] OR \"aspiration pneumonitis\"[tiab])",
       "label": "Pneumonitis due to solids and liquids",
@@ -5478,6 +5610,28 @@
         "tech_spatial": "(((\"Tooth Loss\"[MeSH Terms] OR \"Jaw, Edentulous\"[MeSH Terms]) OR (\"tooth loss\"[tiab] OR \"edentulism\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Tooth Loss\"[MeSH Terms] OR \"Jaw, Edentulous\"[MeSH Terms]) OR (\"tooth loss\"[tiab] OR \"edentulism\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Tooth Loss\"[MeSH Terms] OR \"Jaw, Edentulous\"[MeSH Terms]) OR (\"tooth loss\"[tiab] OR \"edentulism\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XI",
+      "code": "K09",
+      "disease_query": "(\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])",
+      "label": "Cysts of oral region, not elsewhere classified",
+      "queries": {
+        "2016_2020": "((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Odontogenic Cysts\"[MeSH Terms]) OR (\"odontogenic cyst\"[tiab] OR \"radicular cyst\"[tiab] OR \"dentigerous cyst\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -6187,6 +6341,28 @@
     },
     {
       "chapter": "XII",
+      "code": "L56",
+      "disease_query": "(\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])",
+      "label": "Other acute skin changes due to ultraviolet radiation",
+      "queries": {
+        "2016_2020": "((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Photosensitivity Disorders\"[MeSH Terms] OR \"Sunburn\"[MeSH Terms]) OR (\"sunburn\"[tiab] OR \"polymorphic light eruption\"[tiab] OR \"photosensitivity\"[tiab] OR \"solar urticaria\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XII",
       "code": "L57",
       "disease_query": "(\"Keratosis, Actinic\"[MeSH Terms] OR \"Skin Aging\"[MeSH Terms]) OR (\"actinic keratosis\"[tiab] OR \"photoaging\"[tiab])",
       "label": "Skin changes due to chronic exposure to nonionizing radiation",
@@ -6253,6 +6429,28 @@
     },
     {
       "chapter": "XII",
+      "code": "L73",
+      "disease_query": "(\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])",
+      "label": "Other follicular disorders",
+      "queries": {
+        "2016_2020": "((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Hidradenitis Suppurativa\"[MeSH Terms]) OR (\"hidradenitis suppurativa\"[tiab] OR \"folliculitis\"[tiab] OR \"pseudofolliculitis barbae\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XII",
       "code": "L74",
       "disease_query": "(\"Hyperhidrosis\"[MeSH Terms] OR \"Miliaria\"[MeSH Terms]) OR (\"hyperhidrosis\"[tiab] OR \"miliaria\"[tiab])",
       "label": "Eccrine sweat disorders",
@@ -6270,6 +6468,28 @@
         "tech_spatial": "(((\"Hyperhidrosis\"[MeSH Terms] OR \"Miliaria\"[MeSH Terms]) OR (\"hyperhidrosis\"[tiab] OR \"miliaria\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Hyperhidrosis\"[MeSH Terms] OR \"Miliaria\"[MeSH Terms]) OR (\"hyperhidrosis\"[tiab] OR \"miliaria\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Hyperhidrosis\"[MeSH Terms] OR \"Miliaria\"[MeSH Terms]) OR (\"hyperhidrosis\"[tiab] OR \"miliaria\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XII",
+      "code": "L75",
+      "disease_query": "(\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])",
+      "label": "Apocrine sweat disorders",
+      "queries": {
+        "2016_2020": "((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Fox-Fordyce Disease\"[MeSH Terms]) OR (\"bromhidrosis\"[tiab] OR \"fox-fordyce disease\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -6380,6 +6600,28 @@
         "tech_spatial": "(((\"Granuloma Annulare\"[MeSH Terms] OR \"Necrobiosis Lipoidica\"[MeSH Terms]) OR (\"granuloma annulare\"[tiab] OR \"necrobiosis lipoidica\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Granuloma Annulare\"[MeSH Terms] OR \"Necrobiosis Lipoidica\"[MeSH Terms]) OR (\"granuloma annulare\"[tiab] OR \"necrobiosis lipoidica\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Granuloma Annulare\"[MeSH Terms] OR \"Necrobiosis Lipoidica\"[MeSH Terms]) OR (\"granuloma annulare\"[tiab] OR \"necrobiosis lipoidica\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XII",
+      "code": "L94",
+      "disease_query": "(\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])",
+      "label": "Other localized connective tissue disorders",
+      "queries": {
+        "2016_2020": "((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Scleroderma, Localized\"[MeSH Terms]) OR (\"morphea\"[tiab] OR \"localized scleroderma\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -6913,6 +7155,28 @@
     },
     {
       "chapter": "XIII",
+      "code": "M72",
+      "disease_query": "(\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])",
+      "label": "Fibroblastic disorders",
+      "queries": {
+        "2016_2020": "((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Dupuytren Contracture\"[MeSH Terms] OR \"Fasciitis, Necrotizing\"[MeSH Terms]) OR (\"dupuytren contracture\"[tiab] OR \"plantar fasciitis\"[tiab] OR \"necrotizing fasciitis\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XIII",
       "code": "M75",
       "disease_query": "(\"Rotator Cuff Injuries\"[MeSH Terms] OR \"Bursitis\"[MeSH Terms] OR \"Shoulder Impingement Syndrome\"[MeSH Terms]) OR (\"rotator cuff tear\"[tiab] OR \"frozen shoulder\"[tiab] OR \"adhesive capsulitis\"[tiab] OR \"shoulder impingement\"[tiab])",
       "label": "Shoulder lesions",
@@ -7067,6 +7331,28 @@
     },
     {
       "chapter": "XIII",
+      "code": "M89",
+      "disease_query": "(\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])",
+      "label": "Other disorders of bone",
+      "queries": {
+        "2016_2020": "((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Osteolysis\"[MeSH Terms]) OR (\"osteolysis\"[tiab] OR \"hypertrophic osteoarthropathy\"[tiab] OR \"physeal growth arrest\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XIII",
       "code": "M91",
       "disease_query": "(\"Legg-Calve-Perthes Disease\"[MeSH Terms]) OR (\"legg-calve-perthes disease\"[tiab] OR \"perthes disease\"[tiab])",
       "label": "Juvenile osteochondrosis of hip and pelvis",
@@ -7084,6 +7370,28 @@
         "tech_spatial": "(((\"Legg-Calve-Perthes Disease\"[MeSH Terms]) OR (\"legg-calve-perthes disease\"[tiab] OR \"perthes disease\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Legg-Calve-Perthes Disease\"[MeSH Terms]) OR (\"legg-calve-perthes disease\"[tiab] OR \"perthes disease\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Legg-Calve-Perthes Disease\"[MeSH Terms]) OR (\"legg-calve-perthes disease\"[tiab] OR \"perthes disease\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XIII",
+      "code": "M92",
+      "disease_query": "(\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])",
+      "label": "Other juvenile osteochondrosis",
+      "queries": {
+        "2016_2020": "((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Osteochondrosis\"[MeSH Terms]) OR (\"osgood-schlatter disease\"[tiab] OR \"kohler disease\"[tiab] OR \"sever disease\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -7128,6 +7436,28 @@
         "tech_spatial": "(((\"Polychondritis, Relapsing\"[MeSH Terms] OR \"Tietze's Syndrome\"[MeSH Terms]) OR (\"relapsing polychondritis\"[tiab] OR \"costochondritis\"[tiab] OR \"tietze syndrome\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Polychondritis, Relapsing\"[MeSH Terms] OR \"Tietze's Syndrome\"[MeSH Terms]) OR (\"relapsing polychondritis\"[tiab] OR \"costochondritis\"[tiab] OR \"tietze syndrome\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Polychondritis, Relapsing\"[MeSH Terms] OR \"Tietze's Syndrome\"[MeSH Terms]) OR (\"relapsing polychondritis\"[tiab] OR \"costochondritis\"[tiab] OR \"tietze syndrome\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XIII",
+      "code": "M96",
+      "disease_query": "(\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])",
+      "label": "Postprocedural musculoskeletal disorders, not elsewhere classified",
+      "queries": {
+        "2016_2020": "((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Failed Back Surgery Syndrome\"[MeSH Terms]) OR (\"failed back surgery syndrome\"[tiab] OR \"post-laminectomy syndrome\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -7859,6 +8189,28 @@
     },
     {
       "chapter": "XIV",
+      "code": "N88",
+      "disease_query": "(\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])",
+      "label": "Other noninflammatory disorders of cervix uteri",
+      "queries": {
+        "2016_2020": "((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Uterine Cervical Incompetence\"[MeSH Terms]) OR (\"cervical insufficiency\"[tiab] OR \"cervical stenosis\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XIV",
       "code": "N91",
       "disease_query": "(\"Amenorrhea\"[MeSH Terms] OR \"Oligomenorrhea\"[MeSH Terms]) OR (\"amenorrhea\"[tiab] OR \"oligomenorrhea\"[tiab])",
       "label": "Absent, scanty and rare menstruation",
@@ -8228,6 +8580,28 @@
         "tech_spatial": "(((\"Uterine Inertia\"[MeSH Terms]) OR (\"uterine inertia\"[tiab] OR \"labor dystocia\"[tiab] OR \"labour dystocia\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Uterine Inertia\"[MeSH Terms]) OR (\"uterine inertia\"[tiab] OR \"labor dystocia\"[tiab] OR \"labour dystocia\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Uterine Inertia\"[MeSH Terms]) OR (\"uterine inertia\"[tiab] OR \"labor dystocia\"[tiab] OR \"labour dystocia\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XV",
+      "code": "O64",
+      "disease_query": "(\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])",
+      "label": "Obstructed labour due to malposition and malpresentation of fetus",
+      "queries": {
+        "2016_2020": "((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Dystocia\"[MeSH Terms]) OR (\"shoulder dystocia\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -8690,6 +9064,28 @@
         "tech_spatial": "(((\"Microphthalmos\"[MeSH Terms] OR \"Anophthalmos\"[MeSH Terms]) OR (\"microphthalmia\"[tiab] OR \"anophthalmia\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Microphthalmos\"[MeSH Terms] OR \"Anophthalmos\"[MeSH Terms]) OR (\"microphthalmia\"[tiab] OR \"anophthalmia\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Microphthalmos\"[MeSH Terms] OR \"Anophthalmos\"[MeSH Terms]) OR (\"microphthalmia\"[tiab] OR \"anophthalmia\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q17",
+      "disease_query": "(\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])",
+      "label": "Other congenital malformations of ear",
+      "queries": {
+        "2016_2020": "((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Congenital Microtia\"[MeSH Terms]) OR (\"microtia\"[tiab] OR \"preauricular sinus\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },
@@ -9284,6 +9680,28 @@
         "tech_spatial": "(((\"Marfan Syndrome\"[MeSH Terms] OR \"Noonan Syndrome\"[MeSH Terms] OR \"Prader-Willi Syndrome\"[MeSH Terms]) OR (\"Marfan syndrome\"[tiab] OR \"Noonan syndrome\"[tiab] OR \"Prader-Willi syndrome\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "tech_transcriptomics": "(((\"Marfan Syndrome\"[MeSH Terms] OR \"Noonan Syndrome\"[MeSH Terms] OR \"Prader-Willi Syndrome\"[MeSH Terms]) OR (\"Marfan syndrome\"[tiab] OR \"Noonan syndrome\"[tiab] OR \"Prader-Willi syndrome\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
         "total": "((\"Marfan Syndrome\"[MeSH Terms] OR \"Noonan Syndrome\"[MeSH Terms] OR \"Prader-Willi Syndrome\"[MeSH Terms]) OR (\"Marfan syndrome\"[tiab] OR \"Noonan syndrome\"[tiab] OR \"Prader-Willi syndrome\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
+      },
+      "source": "curated"
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q89",
+      "disease_query": "(\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])",
+      "label": "Other congenital malformations, not elsewhere classified",
+      "queries": {
+        "2016_2020": "((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+        "2021_2025": "((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "2026_ytd": "((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])",
+        "tech_clinical_trial": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND \"Clinical Trial\"[Publication Type]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_gwas": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_metabolomics": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (metabolom*[tiab] OR metabonom*[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_mr": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_multiomics": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_proteomics": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_single_cell": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_spatial": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "tech_transcriptomics": "(((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+        "total": "((\"Situs Inversus\"[MeSH Terms]) OR (\"situs inversus\"[tiab] OR \"conjoined twins\"[tiab])) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/13\"[Date - Publication])"
       },
       "source": "curated"
     },

@@ -44,6 +44,7 @@ class CoverageFillTests(unittest.TestCase):
     def test_usable_rejects_other_warnings(self):
         self.assertFalse(usable({"status": "query_warning", "count": 5, "warnings": {"phrasesignored": ["of"]}}))
         self.assertFalse(usable({"status": "source_stop", "count": None}))
+        self.assertTrue(usable({"status": "query_warning", "count": 5, "warnings": {"phrasesignored": [], "quotedphrasesnotfound": ['"x"[tiab]'], "outputmessages": []}}))
         self.assertEqual(keep_terms(["A b", "c"], ['"a b"[MeSH Terms]']), ["c"])
 
 

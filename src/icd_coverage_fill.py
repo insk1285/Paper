@@ -81,7 +81,7 @@ def usable(d):
     """ok, or a count whose only warnings are not-found terms (those terms add 0)."""
     if d is None or d.get("count") is None: return False
     if d.get("status") == "ok": return True
-    w = d.get("warnings") or {}
+    w = {k: v for k, v in (d.get("warnings") or {}).items() if v}
     return d.get("status") == "query_warning" and set(w) <= ACCEPT_WARN and not d.get("query_errors")
 
 
