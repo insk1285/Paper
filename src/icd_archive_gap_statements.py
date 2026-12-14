@@ -20,11 +20,12 @@ from icd_checkpoint_collect import in_window
 EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 BATCH = 200
 
+VERSION = "gap-statements-v2"
 PATTERNS = {
-    "unknown": r"\b(remains?|is|are|was|were|still)\s+(largely\s+|still\s+|poorly\s+|not\s+(?:yet\s+|fully\s+|well\s+|completely\s+)?)?(unclear|unknown|uncertain|elusive|controversial|understood|characteri[sz]ed|elucidated|established|defined|explored)\b|\bto be (determined|elucidated|established|clarified)\b|\bpoorly understood\b",
-    "lack_of_data": r"\b(little|limited|scarce|sparse|insufficient|scant)\s+(is known|data|evidence|information|research|knowledge|studies)\b|\b(lack|paucity|dearth|absence) of (data|evidence|studies|research|information|knowledge|consensus|robust|high-quality|prospective|large)\b",
+    "unknown": r"\b(remains?|is|are|was|were|still)\s+(largely\s+|still\s+|currently\s+)?(unclear|unknown|uncertain|elusive|controversial|debated|unexplored|unresolved|obscure|enigmatic)\b|\b(poorly|incompletely|insufficiently|not\s+(?:yet\s+|fully\s+|well\s+|completely\s+|clearly\s+)?)(understood|characteri[sz]ed|elucidated|established|defined|explored|known|studied|investigated|clarified)\b|\bto be (determined|elucidated|established|clarified|explored)\b",
+    "lack_of_data": r"\b(little|limited|scarce|sparse|insufficient|scant)\s+(is known|data|evidence|information|research|knowledge|studies)\b|\b(lack|paucity|dearth|absence) of (data|evidence|studies|research|information|knowledge|consensus|robust|high-quality|prospective|large|randomi[sz]ed)\b",
     "not_yet_studied": r"\b(has|have)\s+(not|never|rarely)\s+(yet\s+)?been\s+(studied|investigated|explored|examined|evaluated|elucidated|reported|characteri[sz]ed|assessed|addressed|described)\b|\bno (previous |prior |published )?(study|studies|data|reports?|trials?)\b|\bfew (studies|data|reports|trials)\b",
-    "call_for_research": r"\b(further|future|additional|larger|more|prospective|randomi[sz]ed|well-designed|multicenter|multicentre|longitudinal|mechanistic)\s+([\w-]+\s+){0,2}(studies|research|investigations?|trials?|work|cohorts?|validation)\s+(is|are|will be|would be)?\s*(needed|required|warranted|necessary|essential|recommended)\b|\bwarrants? further\b|\bneeds? (to be|further)\b",
+    "call_for_research": r"\b(studies|research|investigations?|trials?|work|cohorts?|validation|evaluation|exploration|data|analyses|experiments)\s+(is|are|will be|would be|should be|remain)?\s*(still\s+|urgently\s+)?(needed|required|warranted|necessary|essential|recommended)\b|\bwarrants? (further|additional|more)\b|\b(requires?|need for|merits?|deserves?) (further|additional|more|future)\b|\bshould be (further )?(investigated|explored|studied|evaluated|validated|confirmed|examined|clarified)\b|\bfuture (studies|research|work|trials) (should|could|may|will)\b",
     "knowledge_gap": r"\b(knowledge|research|evidence|data) gaps?\b|\bgaps? in (the )?(knowledge|literature|evidence|understanding)\b",
     "first_claim": r"\b(first|novel) (study|report|evidence|demonstration|description|investigation)\b|\bfor the first time\b|\bto (our|the authors') knowledge\b",
 }
@@ -185,7 +186,7 @@ def aggregate(index, abstracts_path, out_dir, status):
         b["remaining_topics"] = dict(b["remaining_topics"].most_common())
         b["remaining_gap_share"] = round(b["papers_remaining_gap"] / b["with_abstract"], 3) if b["with_abstract"] else None
         codes[c] = b
-    summary = {"status": status, "archive_pmids": len(index), "fetched": fetched, "with_abstract": with_abs,
+    summary = {"version": VERSION, "status": status, "archive_pmids": len(index), "fetched": fetched, "with_abstract": with_abs,
                "statement_categories": dict(cat_total), "codes": len(codes),
                "note": "Abstract text kept only as Actions artifact. Gap sentences are author statements, regex-selected; read before use."}
     (out_dir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n")

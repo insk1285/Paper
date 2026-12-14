@@ -25,12 +25,13 @@ jobs:
       - name: Check whether a complete digestion is already recorded
         id: guard
         run: |
-          if [ -f "$OUT/summary.json" ] && jq -e '.status=="complete"' "$OUT/summary.json" >/dev/null; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "already complete"; fi
+          if [ -f "$OUT/summary.json" ] && jq -e --arg v "$(PYTHONPATH=src python -c 'import icd_archive_gap_statements as m;print(m.VERSION)')" '.status=="complete" and .version==$v' "$OUT/summary.json" >/dev/null; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "already complete"; fi
       - name: Restore destination checkpoint (same source as 07)
         if: steps.guard.outputs.skip != '1'
         run: |
           set -euo pipefail
           run=$(jq -er '.source_run' research/icd/foundations/archive_link/archive_link.json)
+          echo "pinned checkpoint run $run"
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run" | jq -e '.name=="ICD destination checkpoint collection" and .head_branch=="main" and .head_repository.full_name==.repository.full_name'
           gh run download "$run" --name icd-destination-checkpoint --dir checkpoint
           echo "SOURCE_RUN=$run" >> "$GITHUB_ENV"

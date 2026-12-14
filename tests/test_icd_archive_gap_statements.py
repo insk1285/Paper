@@ -25,6 +25,12 @@ class T(unittest.TestCase):
         self.assertIn("single_cell", call["topics"])
         self.assertFalse(m.remaining([s for s in st if s["section"] == "background"][0]))
 
+    def test_positive_statements_not_gaps(self):
+        for t in ["The diagnosis is established by biopsy.", "Cases were defined by ICD codes.", "Patients were explored."]:
+            self.assertFalse(any(rx.search(t) for k, rx in m.RX.items() if k != "first_claim"), t)
+        for t in ["Its role is not well understood.", "The pathogenesis remains poorly understood.", "These findings warrant further validation.", "Prospective studies should be conducted; mechanisms should be further investigated."]:
+            self.assertTrue(any(rx.search(t) for rx in m.RX.values()), t)
+
     def test_unlabelled_position(self):
         self.assertEqual(m.section_of("", 0, 8), "background")
         self.assertEqual(m.section_of("", 7, 8), "conclusion")
