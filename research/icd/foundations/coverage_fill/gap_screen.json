@@ -99,46 +99,6 @@
     },
     {
       "chapter": "II",
-      "code": "D17",
-      "denominator_source": {
-        "count": 2233,
-        "status": "ok"
-      },
-      "expected": 10.419,
-      "label": "Benign lipomatous neoplasm",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 0,
-        "status": "ok"
-      },
-      "observed": 0,
-      "peers": [
-        "A27",
-        "G06",
-        "A20",
-        "Q02",
-        "B67",
-        "Q22",
-        "B58",
-        "A32",
-        "J62"
-      ],
-      "rate_per_1000": 0.0,
-      "ratio": 0.0,
-      "recent_total": 2233,
-      "same_chapter": {
-        "expected": null,
-        "peers": [],
-        "ratio": null,
-        "status": "insufficient_peers"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "metabolomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "II",
       "code": "D37",
       "denominator_source": {
         "count": 2771,
@@ -157,18 +117,18 @@
         "C10",
         "C86",
         "M47",
+        "M72",
         "H81",
         "L43",
         "K43",
         "K13",
-        "E20",
-        "P91"
+        "E20"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
       "recent_total": 2771,
       "same_chapter": {
-        "expected": 3.074,
+        "expected": 4.257,
         "peers": [
           "C10",
           "C86",
@@ -176,10 +136,10 @@
           "C21",
           "C23",
           "C82",
+          "D06",
           "C51",
           "C46",
-          "C37",
-          "D45"
+          "C37"
         ],
         "ratio": 0.0,
         "status": "no_screening_gap"
@@ -862,8 +822,8 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
@@ -1354,7 +1314,7 @@
         "count": 2742,
         "status": "ok"
       },
-      "expected": 13.292,
+      "expected": 12.002,
       "label": "Ventral hernia",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -1367,12 +1327,12 @@
         "H81",
         "O42",
         "L43",
+        "M72",
         "M47",
         "P91",
         "C10",
         "M43",
-        "D37",
-        "O41"
+        "D37"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
@@ -1689,9 +1649,10 @@
       "ratio": 0.0,
       "recent_total": 1298,
       "same_chapter": {
-        "expected": 14.977,
+        "expected": 16.262,
         "peers": [
           "L51",
+          "L94",
           "L10",
           "L74",
           "L90",
@@ -1710,63 +1671,13 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XII",
-      "code": "L74",
-      "denominator_source": {
-        "count": 1001,
-        "status": "ok"
-      },
-      "expected": 13.42,
-      "label": "Eccrine sweat disorders",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 0,
-        "status": "ok"
-      },
-      "observed": 0,
-      "peers": [
-        "C88",
-        "J00",
-        "D67",
-        "H27",
-        "C93",
-        "L24",
-        "P15",
-        "K64",
-        "F95",
-        "E50"
-      ],
-      "rate_per_1000": 0.0,
-      "ratio": 0.0,
-      "recent_total": 1001,
-      "same_chapter": {
-        "expected": 15.553,
-        "peers": [
-          "L24",
-          "L55",
-          "L71",
-          "L90",
-          "L72",
-          "L59",
-          "L21",
-          "L28"
-        ],
-        "ratio": 0.0,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XIII",
       "code": "M47",
       "denominator_source": {
         "count": 2636,
         "status": "ok"
       },
-      "expected": 13.785,
+      "expected": 11.538,
       "label": "Spondylosis",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -1775,6 +1686,7 @@
       },
       "observed": 0,
       "peers": [
+        "M72",
         "M16",
         "C86",
         "K43",
@@ -1783,15 +1695,15 @@
         "H81",
         "C10",
         "P91",
-        "K13",
-        "P77"
+        "K13"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
       "recent_total": 2636,
       "same_chapter": {
-        "expected": 4.758,
+        "expected": 4.453,
         "peers": [
+          "M72",
           "M16",
           "M43",
           "M48",
@@ -1884,16 +1796,16 @@
         "J86",
         "Q86",
         "N03",
+        "L94",
         "C13",
         "N45",
-        "C80",
-        "A96"
+        "C80"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
       "recent_total": 769,
       "same_chapter": {
-        "expected": 2.09,
+        "expected": 2.353,
         "peers": [
           "N03",
           "N45",
@@ -1901,6 +1813,7 @@
           "N64",
           "N34",
           "N48",
+          "N88",
           "N44",
           "N07"
         ],
@@ -1919,7 +1832,7 @@
         "count": 3096,
         "status": "ok"
       },
-      "expected": 13.738,
+      "expected": 13.958,
       "label": "Multiple gestation",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -1937,7 +1850,7 @@
         "H44",
         "C23",
         "N30",
-        "I86"
+        "L56"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
@@ -2005,47 +1918,6 @@
     },
     {
       "chapter": "XVI",
-      "code": "P37",
-      "denominator_source": {
-        "count": 914,
-        "status": "ok"
-      },
-      "expected": 10.397,
-      "label": "Other congenital infectious and parasitic diseases",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 0,
-        "status": "ok"
-      },
-      "observed": 0,
-      "peers": [
-        "A52",
-        "A75",
-        "A78",
-        "B39",
-        "Q24",
-        "A43",
-        "Q70",
-        "Q98",
-        "Q11",
-        "Q07"
-      ],
-      "rate_per_1000": 0.0,
-      "ratio": 0.0,
-      "recent_total": 914,
-      "same_chapter": {
-        "expected": null,
-        "peers": [],
-        "ratio": null,
-        "status": "insufficient_peers"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "XVI",
       "code": "P77",
       "denominator_source": {
         "count": 3413,
@@ -2065,11 +1937,11 @@
         "P91",
         "L80",
         "G56",
+        "M72",
         "M47",
         "K13",
         "C86",
-        "C82",
-        "K43"
+        "C82"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
@@ -2318,17 +2190,19 @@
       "ratio": 0.01609,
       "recent_total": 3289,
       "same_chapter": {
-        "expected": 50.379,
+        "expected": 54.15,
         "peers": [
           "L23",
+          "L56",
           "L43",
           "L10",
+          "L73",
           "L80",
           "L12",
           "L91",
           "L50"
         ],
-        "ratio": 0.01985,
+        "ratio": 0.01847,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -2531,57 +2405,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XIII",
-      "code": "M47",
-      "denominator_source": {
-        "count": 2636,
-        "status": "ok"
-      },
-      "expected": 37.898,
-      "label": "Spondylosis",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "M16",
-        "C86",
-        "K43",
-        "D37",
-        "O42",
-        "H81",
-        "C10",
-        "P91",
-        "K13",
-        "P77"
-      ],
-      "rate_per_1000": 0.3794,
-      "ratio": 0.02639,
-      "recent_total": 2636,
-      "same_chapter": {
-        "expected": 9.348,
-        "peers": [
-          "M16",
-          "M43",
-          "M48",
-          "M08",
-          "M80",
-          "M21",
-          "M65",
-          "M45",
-          "M71"
-        ],
-        "ratio": 0.10698,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "VI",
       "code": "G95",
       "denominator_source": {
@@ -2634,13 +2457,65 @@
       "validated_novelty": false
     },
     {
+      "chapter": "XIII",
+      "code": "M47",
+      "denominator_source": {
+        "count": 2636,
+        "status": "ok"
+      },
+      "expected": 34.446,
+      "label": "Spondylosis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 1,
+        "status": "ok"
+      },
+      "observed": 1,
+      "peers": [
+        "M72",
+        "M16",
+        "C86",
+        "K43",
+        "D37",
+        "O42",
+        "H81",
+        "C10",
+        "P91",
+        "K13"
+      ],
+      "rate_per_1000": 0.3794,
+      "ratio": 0.02903,
+      "recent_total": 2636,
+      "same_chapter": {
+        "expected": 8.822,
+        "peers": [
+          "M72",
+          "M16",
+          "M43",
+          "M48",
+          "M08",
+          "M80",
+          "M21",
+          "M65",
+          "M45",
+          "M71"
+        ],
+        "ratio": 0.11336,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "II",
       "code": "D17",
       "denominator_source": {
         "count": 2233,
         "status": "ok"
       },
-      "expected": 28.338,
+      "expected": 28.218,
       "label": "Benign lipomatous neoplasm",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -2657,10 +2532,11 @@
         "Q22",
         "B58",
         "A32",
-        "J62"
+        "J62",
+        "K09"
       ],
       "rate_per_1000": 0.4478,
-      "ratio": 0.03529,
+      "ratio": 0.03544,
       "recent_total": 2233,
       "same_chapter": {
         "expected": null,
@@ -2828,7 +2704,7 @@
         "count": 2096,
         "status": "ok"
       },
-      "expected": 23.614,
+      "expected": 23.609,
       "label": "Pneumonitis due to solids and liquids",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -2846,10 +2722,10 @@
         "N31",
         "G11",
         "N96",
-        "G50"
+        "M72"
       ],
       "rate_per_1000": 0.4771,
-      "ratio": 0.04235,
+      "ratio": 0.04236,
       "recent_total": 2096,
       "same_chapter": {
         "expected": 25.488,
@@ -2874,7 +2750,7 @@
         "count": 4081,
         "status": "ok"
       },
-      "expected": 21.788,
+      "expected": 22.013,
       "label": "Nonrheumatic tricuspid valve disorders",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -2891,11 +2767,11 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.245,
-      "ratio": 0.0459,
+      "ratio": 0.04543,
       "recent_total": 4081,
       "same_chapter": {
         "expected": 18.407,
@@ -3135,8 +3011,8 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.245,
       "ratio": 0.05151,
@@ -3842,6 +3718,49 @@
       "validated_novelty": false
     },
     {
+      "chapter": "V",
+      "code": "F64",
+      "denominator_source": {
+        "count": 2725,
+        "status": "ok"
+      },
+      "expected": 31.011,
+      "label": "Gender identity disorders",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "D76",
+        "O43",
+        "Q44",
+        "I81",
+        "G50",
+        "G96",
+        "Q23",
+        "J94",
+        "E30",
+        "L73"
+      ],
+      "rate_per_1000": 0.7339,
+      "ratio": 0.06449,
+      "recent_total": 2725,
+      "same_chapter": {
+        "expected": null,
+        "peers": [
+          "F80"
+        ],
+        "ratio": null,
+        "status": "insufficient_peers"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "XIII",
       "code": "M40",
       "denominator_source": {
@@ -4019,19 +3938,20 @@
       "ratio": 0.06906,
       "recent_total": 1107,
       "same_chapter": {
-        "expected": 15.758,
+        "expected": 14.48,
         "peers": [
           "Q24",
           "Q11",
           "Q93",
           "Q70",
           "Q98",
+          "Q89",
           "Q42",
           "Q04",
           "Q41",
           "Q39"
         ],
-        "ratio": 0.06346,
+        "ratio": 0.06906,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -4439,58 +4359,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "I",
-      "code": "B39",
-      "denominator_source": {
-        "count": 996,
-        "status": "ok"
-      },
-      "expected": 13.028,
-      "label": "Histoplasmosis",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "A78",
-        "Q11",
-        "P37",
-        "Q93",
-        "A75",
-        "Q24",
-        "A43",
-        "Q70",
-        "G60",
-        "A52"
-      ],
-      "rate_per_1000": 1.004,
-      "ratio": 0.07676,
-      "recent_total": 996,
-      "same_chapter": {
-        "expected": 11.175,
-        "peers": [
-          "A78",
-          "A75",
-          "A43",
-          "A52",
-          "B66",
-          "B69",
-          "A84",
-          "B27",
-          "A42",
-          "A22"
-        ],
-        "ratio": 0.08949,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "IX",
       "code": "I26",
       "denominator_source": {
@@ -4648,41 +4516,43 @@
     },
     {
       "chapter": "V",
-      "code": "F64",
+      "code": "F82",
       "denominator_source": {
-        "count": 2725,
+        "count": 798,
         "status": "ok"
       },
-      "expected": 24.962,
-      "label": "Gender identity disorders",
+      "expected": 12.304,
+      "label": "Specific developmental disorder of motor function",
       "leave_one_out_all_supported": true,
       "metric_source": {
-        "count": 2,
+        "count": 1,
         "status": "ok"
       },
-      "observed": 2,
+      "observed": 1,
       "peers": [
-        "D76",
-        "O43",
-        "Q44",
-        "I81",
-        "G50",
-        "G96",
-        "Q23",
-        "J94",
-        "E30",
-        "H34"
+        "N98",
+        "D67",
+        "O64",
+        "J70",
+        "L24",
+        "L55",
+        "C93",
+        "H11",
+        "C80",
+        "J82"
       ],
-      "rate_per_1000": 0.7339,
-      "ratio": 0.08012,
-      "recent_total": 2725,
+      "rate_per_1000": 1.2531,
+      "ratio": 0.08128,
+      "recent_total": 798,
       "same_chapter": {
-        "expected": null,
+        "expected": 0.693,
         "peers": [
-          "F80"
+          "F34",
+          "F91",
+          "F95"
         ],
-        "ratio": null,
-        "status": "insufficient_peers"
+        "ratio": 1.44236,
+        "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -4739,58 +4609,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "single_cell",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "XVII",
-      "code": "Q22",
-      "denominator_source": {
-        "count": 1458,
-        "status": "ok"
-      },
-      "expected": 12.248,
-      "label": "Congenital malformations of pulmonary and tricuspid valves",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "J85",
-        "G06",
-        "Q20",
-        "A20",
-        "C58",
-        "A07",
-        "A81",
-        "B66",
-        "A06",
-        "G60"
-      ],
-      "rate_per_1000": 0.6859,
-      "ratio": 0.08164,
-      "recent_total": 1458,
-      "same_chapter": {
-        "expected": 5.475,
-        "peers": [
-          "Q20",
-          "Q43",
-          "Q75",
-          "Q11",
-          "Q04",
-          "Q39",
-          "Q93",
-          "Q05",
-          "Q78",
-          "Q44"
-        ],
-        "ratio": 0.18264,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "proteomics",
       "validated_novelty": false
     },
     {
@@ -5105,58 +4923,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XVII",
-      "code": "Q22",
-      "denominator_source": {
-        "count": 1458,
-        "status": "ok"
-      },
-      "expected": 23.544,
-      "label": "Congenital malformations of pulmonary and tricuspid valves",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "J85",
-        "G06",
-        "Q20",
-        "A20",
-        "C58",
-        "A07",
-        "A81",
-        "B66",
-        "A06",
-        "G60"
-      ],
-      "rate_per_1000": 1.3717,
-      "ratio": 0.08495,
-      "recent_total": 1458,
-      "same_chapter": {
-        "expected": 32.166,
-        "peers": [
-          "Q20",
-          "Q43",
-          "Q75",
-          "Q11",
-          "Q04",
-          "Q39",
-          "Q93",
-          "Q05",
-          "Q78",
-          "Q44"
-        ],
-        "ratio": 0.06218,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XIII",
       "code": "M84",
       "denominator_source": {
@@ -5307,6 +5073,52 @@
       "validated_novelty": false
     },
     {
+      "chapter": "XV",
+      "code": "O64",
+      "denominator_source": {
+        "count": 776,
+        "status": "ok"
+      },
+      "expected": 11.585,
+      "label": "Obstructed labour due to malposition and malpresentation of fetus",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 1,
+        "status": "ok"
+      },
+      "observed": 1,
+      "peers": [
+        "D67",
+        "L24",
+        "C93",
+        "L74",
+        "L55",
+        "E54",
+        "C88",
+        "H27",
+        "B73",
+        "E50"
+      ],
+      "rate_per_1000": 1.2887,
+      "ratio": 0.08632,
+      "recent_total": 776,
+      "same_chapter": {
+        "expected": 1.09,
+        "peers": [
+          "O32",
+          "O68",
+          "O71",
+          "O45"
+        ],
+        "ratio": 0.91781,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "III",
       "code": "D50",
       "denominator_source": {
@@ -5348,6 +5160,53 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "multiomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XV",
+      "code": "O30",
+      "denominator_source": {
+        "count": 3096,
+        "status": "ok"
+      },
+      "expected": 34.621,
+      "label": "Multiple gestation",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 3,
+        "status": "ok"
+      },
+      "observed": 3,
+      "peers": [
+        "A82",
+        "I85",
+        "A54",
+        "M43",
+        "M48",
+        "M08",
+        "H44",
+        "C23",
+        "N30",
+        "L56"
+      ],
+      "rate_per_1000": 0.969,
+      "ratio": 0.08665,
+      "recent_total": 3096,
+      "same_chapter": {
+        "expected": 32.525,
+        "peers": [
+          "O41",
+          "O42",
+          "O00",
+          "O36",
+          "O72"
+        ],
+        "ratio": 0.09224,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
       "validated_novelty": false
     },
     {
@@ -5542,14 +5401,14 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XV",
-      "code": "O31",
+      "chapter": "I",
+      "code": "B39",
       "denominator_source": {
-        "count": 565,
+        "count": 996,
         "status": "ok"
       },
-      "expected": 11.286,
-      "label": "Complications specific to multiple gestation",
+      "expected": 11.265,
+      "label": "Histoplasmosis",
       "leave_one_out_all_supported": true,
       "metric_source": {
         "count": 1,
@@ -5557,33 +5416,38 @@
       },
       "observed": 1,
       "peers": [
-        "M12",
-        "A68",
-        "B85",
-        "J39",
-        "Q80",
-        "H60",
-        "M11",
-        "E65",
-        "B38",
-        "L92"
+        "A78",
+        "K09",
+        "Q11",
+        "P37",
+        "Q89",
+        "Q93",
+        "A75",
+        "Q24",
+        "A43",
+        "Q70"
       ],
-      "rate_per_1000": 1.7699,
-      "ratio": 0.0886,
-      "recent_total": 565,
+      "rate_per_1000": 1.004,
+      "ratio": 0.08877,
+      "recent_total": 996,
       "same_chapter": {
-        "expected": 0.754,
+        "expected": 11.175,
         "peers": [
-          "O21",
-          "O40",
-          "O32",
-          "O73",
-          "O45"
+          "A78",
+          "A75",
+          "A43",
+          "A52",
+          "B66",
+          "B69",
+          "A84",
+          "B27",
+          "A42",
+          "A22"
         ],
-        "ratio": 1.32566,
-        "status": "no_screening_gap"
+        "ratio": 0.08949,
+        "status": "candidate_gap"
       },
-      "same_chapter_leave_one_out_all_supported": false,
+      "same_chapter_leave_one_out_all_supported": true,
       "status": "candidate_gap",
       "technology": "transcriptomics",
       "validated_novelty": false
@@ -5676,70 +5540,18 @@
           "M48",
           "M08",
           "M47",
+          "M72",
           "M80",
+          "M89",
           "M33",
           "M16",
           "M40",
-          "M45",
-          "M07",
-          "M00"
+          "M45"
         ],
         "ratio": 0.19048,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "I",
-      "code": "A42",
-      "denominator_source": {
-        "count": 663,
-        "status": "ok"
-      },
-      "expected": 10.89,
-      "label": "Actinomycosis",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "Q41",
-        "D71",
-        "Q04",
-        "B66",
-        "A52",
-        "P37",
-        "A28",
-        "B39",
-        "A19",
-        "Q98"
-      ],
-      "rate_per_1000": 1.5083,
-      "ratio": 0.09182,
-      "recent_total": 663,
-      "same_chapter": {
-        "expected": 6.309,
-        "peers": [
-          "B66",
-          "A52",
-          "A28",
-          "B39",
-          "A19",
-          "A78",
-          "A21",
-          "B88",
-          "A44",
-          "A75"
-        ],
-        "ratio": 0.15851,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "transcriptomics",
       "validated_novelty": false
@@ -5775,20 +5587,73 @@
       "ratio": 0.09195,
       "recent_total": 1762,
       "same_chapter": {
-        "expected": 2.225,
+        "expected": 3.885,
         "peers": [
           "M65",
           "M20",
           "M22",
           "M77",
           "M71",
+          "M72",
           "M47",
           "M16"
         ],
-        "ratio": 0.44949,
+        "ratio": 0.2574,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q22",
+      "denominator_source": {
+        "count": 1458,
+        "status": "ok"
+      },
+      "expected": 21.747,
+      "label": "Congenital malformations of pulmonary and tricuspid valves",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "J85",
+        "G06",
+        "Q20",
+        "A20",
+        "C58",
+        "A07",
+        "A81",
+        "B66",
+        "A06",
+        "K09"
+      ],
+      "rate_per_1000": 1.3717,
+      "ratio": 0.09196,
+      "recent_total": 1458,
+      "same_chapter": {
+        "expected": 24.112,
+        "peers": [
+          "Q20",
+          "Q89",
+          "Q43",
+          "Q75",
+          "Q11",
+          "Q04",
+          "Q39",
+          "Q93",
+          "Q05",
+          "Q78"
+        ],
+        "ratio": 0.08295,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
       "status": "candidate_gap",
       "technology": "transcriptomics",
       "validated_novelty": false
@@ -5886,51 +5751,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "V",
-      "code": "F82",
-      "denominator_source": {
-        "count": 798,
-        "status": "ok"
-      },
-      "expected": 10.312,
-      "label": "Specific developmental disorder of motor function",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "N98",
-        "D67",
-        "J70",
-        "L24",
-        "L55",
-        "C93",
-        "C80",
-        "J82",
-        "H72",
-        "E43"
-      ],
-      "rate_per_1000": 1.2531,
-      "ratio": 0.09697,
-      "recent_total": 798,
-      "same_chapter": {
-        "expected": 0.693,
-        "peers": [
-          "F34",
-          "F91",
-          "F95"
-        ],
-        "ratio": 1.44236,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XIII",
       "code": "M75",
       "denominator_source": {
@@ -6003,8 +5823,8 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.9802,
       "ratio": 0.10063,
@@ -6227,6 +6047,52 @@
       "validated_novelty": false
     },
     {
+      "chapter": "VII",
+      "code": "H30",
+      "denominator_source": {
+        "count": 1020,
+        "status": "ok"
+      },
+      "expected": 18.919,
+      "label": "Chorioretinal inflammation",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "L94",
+        "B86",
+        "A84",
+        "J67",
+        "Q42",
+        "D83",
+        "O45",
+        "H17",
+        "Q66",
+        "N45"
+      ],
+      "rate_per_1000": 1.9608,
+      "ratio": 0.10571,
+      "recent_total": 1020,
+      "same_chapter": {
+        "expected": 11.84,
+        "peers": [
+          "H17",
+          "H43",
+          "H11",
+          "H27"
+        ],
+        "ratio": 0.16892,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "XII",
       "code": "L03",
       "denominator_source": {
@@ -6257,17 +6123,19 @@
       "ratio": 0.10585,
       "recent_total": 3289,
       "same_chapter": {
-        "expected": 14.394,
+        "expected": 15.303,
         "peers": [
           "L23",
+          "L56",
           "L43",
           "L10",
+          "L73",
           "L80",
           "L12",
           "L91",
           "L50"
         ],
-        "ratio": 0.13895,
+        "ratio": 0.13069,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -7320,20 +7188,20 @@
       "ratio": 0.12275,
       "recent_total": 3106,
       "same_chapter": {
-        "expected": 9.404,
+        "expected": 6.994,
         "peers": [
           "M48",
           "M08",
           "M47",
+          "M72",
           "M80",
+          "M89",
           "M33",
           "M16",
           "M40",
-          "M45",
-          "M07",
-          "M00"
+          "M45"
         ],
-        "ratio": 0.21268,
+        "ratio": 0.28596,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -7437,6 +7305,51 @@
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "gwas",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XVI",
+      "code": "P77",
+      "denominator_source": {
+        "count": 3413,
+        "status": "ok"
+      },
+      "expected": 15.877,
+      "label": "Necrotizing enterocolitis of fetus and newborn",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "P27",
+        "J33",
+        "P91",
+        "L80",
+        "G56",
+        "M72",
+        "M47",
+        "K13",
+        "C86",
+        "C82"
+      ],
+      "rate_per_1000": 0.586,
+      "ratio": 0.12597,
+      "recent_total": 3413,
+      "same_chapter": {
+        "expected": 2.736,
+        "peers": [
+          "P27",
+          "P91",
+          "P08"
+        ],
+        "ratio": 0.73113,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "gwas",
       "validated_novelty": false
@@ -8235,16 +8148,17 @@
       "ratio": 0.14045,
       "recent_total": 4907,
       "same_chapter": {
-        "expected": 20.668,
+        "expected": 15.084,
         "peers": [
           "C11",
           "C45",
+          "D06",
           "C32",
           "C82",
           "C23"
         ],
-        "ratio": 0.19354,
-        "status": "candidate_gap"
+        "ratio": 0.26518,
+        "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -8446,57 +8360,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "II",
-      "code": "C86",
-      "denominator_source": {
-        "count": 2743,
-        "status": "ok"
-      },
-      "expected": 13.877,
-      "label": "Other specified types of T/NK-cell lymphoma",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "D37",
-        "M47",
-        "M16",
-        "L91",
-        "P77",
-        "O42",
-        "C10",
-        "K43",
-        "P91",
-        "H81"
-      ],
-      "rate_per_1000": 0.7291,
-      "ratio": 0.14412,
-      "recent_total": 2743,
-      "same_chapter": {
-        "expected": 3.117,
-        "peers": [
-          "D37",
-          "C10",
-          "C82",
-          "C21",
-          "D05",
-          "C23",
-          "D45",
-          "C51",
-          "C46"
-        ],
-        "ratio": 0.64163,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XIII",
       "code": "M48",
       "denominator_source": {
@@ -8527,21 +8390,21 @@
       "ratio": 0.14608,
       "recent_total": 3494,
       "same_chapter": {
-        "expected": 16.73,
+        "expected": 7.868,
         "peers": [
           "M43",
           "M08",
           "M80",
           "M47",
+          "M72",
           "M45",
           "M07",
           "M40",
           "M16",
-          "M33",
-          "M10"
+          "M33"
         ],
-        "ratio": 0.17932,
-        "status": "candidate_gap"
+        "ratio": 0.3813,
+        "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -8598,51 +8461,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "single_cell",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "XVI",
-      "code": "P77",
-      "denominator_source": {
-        "count": 3413,
-        "status": "ok"
-      },
-      "expected": 13.422,
-      "label": "Necrotizing enterocolitis of fetus and newborn",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "P27",
-        "J33",
-        "P91",
-        "L80",
-        "G56",
-        "M47",
-        "K13",
-        "C86",
-        "C82",
-        "K43"
-      ],
-      "rate_per_1000": 0.586,
-      "ratio": 0.149,
-      "recent_total": 3413,
-      "same_chapter": {
-        "expected": 2.736,
-        "peers": [
-          "P27",
-          "P91",
-          "P08"
-        ],
-        "ratio": 0.73113,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "gwas",
       "validated_novelty": false
     },
     {
@@ -8747,102 +8565,6 @@
       "same_chapter_leave_one_out_all_supported": true,
       "status": "candidate_gap",
       "technology": "mr",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "II",
-      "code": "C86",
-      "denominator_source": {
-        "count": 2743,
-        "status": "ok"
-      },
-      "expected": 13.326,
-      "label": "Other specified types of T/NK-cell lymphoma",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "D37",
-        "M47",
-        "M16",
-        "L91",
-        "P77",
-        "O42",
-        "C10",
-        "K43",
-        "P91",
-        "H81"
-      ],
-      "rate_per_1000": 0.7291,
-      "ratio": 0.15008,
-      "recent_total": 2743,
-      "same_chapter": {
-        "expected": 7.969,
-        "peers": [
-          "D37",
-          "C10",
-          "C82",
-          "C21",
-          "D05",
-          "C23",
-          "D45",
-          "C51",
-          "C46"
-        ],
-        "ratio": 0.25097,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "gwas",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "VII",
-      "code": "H30",
-      "denominator_source": {
-        "count": 1020,
-        "status": "ok"
-      },
-      "expected": 13.229,
-      "label": "Chorioretinal inflammation",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "B86",
-        "A84",
-        "J67",
-        "Q42",
-        "D83",
-        "O45",
-        "H17",
-        "Q66",
-        "N45",
-        "E51"
-      ],
-      "rate_per_1000": 1.9608,
-      "ratio": 0.15119,
-      "recent_total": 1020,
-      "same_chapter": {
-        "expected": 3.344,
-        "peers": [
-          "H17",
-          "H43",
-          "H27"
-        ],
-        "ratio": 0.59804,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
       "validated_novelty": false
     },
     {
@@ -8988,55 +8710,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "IX",
-      "code": "I36",
-      "denominator_source": {
-        "count": 4081,
-        "status": "ok"
-      },
-      "expected": 12.891,
-      "label": "Nonrheumatic tricuspid valve disorders",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "H46",
-        "M33",
-        "D34",
-        "G23",
-        "G61",
-        "N85",
-        "L03",
-        "J47",
-        "H34",
-        "E79"
-      ],
-      "rate_per_1000": 0.4901,
-      "ratio": 0.15515,
-      "recent_total": 4081,
-      "same_chapter": {
-        "expected": 10.518,
-        "peers": [
-          "I66",
-          "I81",
-          "I44",
-          "I85",
-          "I15",
-          "I02",
-          "I86"
-        ],
-        "ratio": 0.19015,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "metabolomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "VI",
       "code": "G41",
       "denominator_source": {
@@ -9157,6 +8830,7 @@
       "observed": 8,
       "peers": [
         "E70",
+        "M89",
         "D59",
         "C46",
         "C37",
@@ -9164,8 +8838,7 @@
         "B35",
         "L10",
         "N25",
-        "G11",
-        "Q78"
+        "G11"
       ],
       "rate_per_1000": 3.2963,
       "ratio": 0.1592,
@@ -9243,53 +8916,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XV",
-      "code": "O30",
-      "denominator_source": {
-        "count": 3096,
-        "status": "ok"
-      },
-      "expected": 18.748,
-      "label": "Multiple gestation",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 3,
-        "status": "ok"
-      },
-      "observed": 3,
-      "peers": [
-        "A82",
-        "I85",
-        "A54",
-        "M43",
-        "M48",
-        "M08",
-        "H44",
-        "C23",
-        "N30",
-        "I86"
-      ],
-      "rate_per_1000": 0.969,
-      "ratio": 0.16002,
-      "recent_total": 3096,
-      "same_chapter": {
-        "expected": 32.525,
-        "peers": [
-          "O41",
-          "O42",
-          "O00",
-          "O36",
-          "O72"
-        ],
-        "ratio": 0.09224,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XII",
       "code": "L50",
       "denominator_source": {
@@ -9320,7 +8946,7 @@
       "ratio": 0.16049,
       "recent_total": 5183,
       "same_chapter": {
-        "expected": 8.874,
+        "expected": 8.402,
         "peers": [
           "L70",
           "L64",
@@ -9328,9 +8954,10 @@
           "L89",
           "L29",
           "L57",
+          "L56",
           "L03"
         ],
-        "ratio": 0.33808,
+        "ratio": 0.35704,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -9781,6 +9408,110 @@
       "validated_novelty": false
     },
     {
+      "chapter": "II",
+      "code": "D37",
+      "denominator_source": {
+        "count": 2771,
+        "status": "ok"
+      },
+      "expected": 12.15,
+      "label": "Neoplasm of uncertain or unknown behaviour of oral cavity and digestive organs",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "O42",
+        "C10",
+        "C86",
+        "M47",
+        "M72",
+        "H81",
+        "L43",
+        "K43",
+        "K13",
+        "E20"
+      ],
+      "rate_per_1000": 0.7218,
+      "ratio": 0.16461,
+      "recent_total": 2771,
+      "same_chapter": {
+        "expected": 6.449,
+        "peers": [
+          "C10",
+          "C86",
+          "D05",
+          "C21",
+          "C23",
+          "C82",
+          "D06",
+          "C51",
+          "C46",
+          "C37"
+        ],
+        "ratio": 0.31013,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "gwas",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "II",
+      "code": "C86",
+      "denominator_source": {
+        "count": 2743,
+        "status": "ok"
+      },
+      "expected": 12.027,
+      "label": "Other specified types of T/NK-cell lymphoma",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "M72",
+        "D37",
+        "M47",
+        "M16",
+        "L91",
+        "P77",
+        "O42",
+        "C10",
+        "K43",
+        "P91"
+      ],
+      "rate_per_1000": 0.7291,
+      "ratio": 0.16629,
+      "recent_total": 2743,
+      "same_chapter": {
+        "expected": 7.27,
+        "peers": [
+          "D37",
+          "C10",
+          "C82",
+          "C21",
+          "D05",
+          "D06",
+          "C23",
+          "D45",
+          "C51",
+          "C46"
+        ],
+        "ratio": 0.27509,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "gwas",
+      "validated_novelty": false
+    },
+    {
       "chapter": "VII",
       "code": "H53",
       "denominator_source": {
@@ -10051,12 +9782,12 @@
         "H81",
         "O42",
         "L43",
+        "M72",
         "M47",
         "P91",
         "C10",
         "M43",
-        "D37",
-        "O41"
+        "D37"
       ],
       "rate_per_1000": 2.1882,
       "ratio": 0.16745,
@@ -10321,15 +10052,16 @@
       "ratio": 0.17468,
       "recent_total": 4907,
       "same_chapter": {
-        "expected": 17.768,
+        "expected": 17.285,
         "peers": [
           "C11",
           "C45",
+          "D06",
           "C32",
           "C82",
           "C23"
         ],
-        "ratio": 0.39396,
+        "ratio": 0.40497,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -11341,20 +11073,20 @@
       "ratio": 0.1928,
       "recent_total": 3494,
       "same_chapter": {
-        "expected": 8.371,
+        "expected": 4.123,
         "peers": [
           "M43",
           "M08",
           "M80",
           "M47",
+          "M72",
           "M45",
           "M07",
           "M40",
           "M16",
-          "M33",
-          "M10"
+          "M33"
         ],
-        "ratio": 0.23891,
+        "ratio": 0.48512,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -11411,6 +11143,55 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "mr",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "IX",
+      "code": "I36",
+      "denominator_source": {
+        "count": 4081,
+        "status": "ok"
+      },
+      "expected": 10.283,
+      "label": "Nonrheumatic tricuspid valve disorders",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "H46",
+        "M33",
+        "D34",
+        "G23",
+        "G61",
+        "N85",
+        "L03",
+        "J47",
+        "L73",
+        "H34"
+      ],
+      "rate_per_1000": 0.4901,
+      "ratio": 0.19449,
+      "recent_total": 4081,
+      "same_chapter": {
+        "expected": 10.518,
+        "peers": [
+          "I66",
+          "I81",
+          "I44",
+          "I85",
+          "I15",
+          "I02",
+          "I86"
+        ],
+        "ratio": 0.19015,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "metabolomics",
       "validated_novelty": false
     },
     {
@@ -11556,6 +11337,7 @@
       },
       "observed": 2,
       "peers": [
+        "M89",
         "K57",
         "E75",
         "L23",
@@ -11564,8 +11346,7 @@
         "I02",
         "D05",
         "Q61",
-        "A83",
-        "C46"
+        "A83"
       ],
       "rate_per_1000": 0.6835,
       "ratio": 0.19526,
@@ -11590,58 +11371,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "metabolomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "II",
-      "code": "D37",
-      "denominator_source": {
-        "count": 2771,
-        "status": "ok"
-      },
-      "expected": 10.157,
-      "label": "Neoplasm of uncertain or unknown behaviour of oral cavity and digestive organs",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "O42",
-        "C10",
-        "C86",
-        "M47",
-        "H81",
-        "L43",
-        "K43",
-        "K13",
-        "E20",
-        "P91"
-      ],
-      "rate_per_1000": 0.7218,
-      "ratio": 0.19691,
-      "recent_total": 2771,
-      "same_chapter": {
-        "expected": 7.345,
-        "peers": [
-          "C10",
-          "C86",
-          "D05",
-          "C21",
-          "C23",
-          "C82",
-          "C51",
-          "C46",
-          "C37",
-          "D45"
-        ],
-        "ratio": 0.27231,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "gwas",
       "validated_novelty": false
     },
     {
@@ -12227,17 +11956,18 @@
       "ratio": 0.2087,
       "recent_total": 5841,
       "same_chapter": {
-        "expected": 24.849,
+        "expected": 24.725,
         "peers": [
           "C45",
           "D46",
           "C23",
+          "D06",
           "C32",
           "C10",
           "C82",
           "C62"
         ],
-        "ratio": 0.32194,
+        "ratio": 0.32355,
         "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
@@ -12540,50 +12270,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "VI",
-      "code": "G06",
-      "denominator_source": {
-        "count": 1604,
-        "status": "ok"
-      },
-      "expected": 18.377,
-      "label": "Intracranial and intraspinal abscess and granuloma",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 4,
-        "status": "ok"
-      },
-      "observed": 4,
-      "peers": [
-        "A27",
-        "A20",
-        "Q22",
-        "D17",
-        "B66",
-        "A07",
-        "J85",
-        "Q20",
-        "A32",
-        "J62"
-      ],
-      "rate_per_1000": 2.4938,
-      "ratio": 0.21766,
-      "recent_total": 1604,
-      "same_chapter": {
-        "expected": null,
-        "peers": [
-          "G60",
-          "G08"
-        ],
-        "ratio": null,
-        "status": "insufficient_peers"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "proteomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "VIII",
       "code": "H93",
       "denominator_source": {
@@ -12620,6 +12306,57 @@
         ],
         "ratio": null,
         "status": "insufficient_peers"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q67",
+      "denominator_source": {
+        "count": 1083,
+        "status": "ok"
+      },
+      "expected": 13.652,
+      "label": "Congenital musculoskeletal deformities of head, face, spine and chest",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 3,
+        "status": "ok"
+      },
+      "observed": 3,
+      "peers": [
+        "L90",
+        "O45",
+        "K42",
+        "C80",
+        "H11",
+        "I78",
+        "H30",
+        "B86",
+        "Q86",
+        "C13"
+      ],
+      "rate_per_1000": 2.7701,
+      "ratio": 0.21975,
+      "recent_total": 1083,
+      "same_chapter": {
+        "expected": 9.025,
+        "peers": [
+          "Q86",
+          "Q66",
+          "Q42",
+          "Q81",
+          "Q77",
+          "Q70",
+          "Q54",
+          "Q39",
+          "Q38"
+        ],
+        "ratio": 0.33241,
+        "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -12972,6 +12709,58 @@
       "validated_novelty": false
     },
     {
+      "chapter": "XIII",
+      "code": "M72",
+      "denominator_source": {
+        "count": 2542,
+        "status": "ok"
+      },
+      "expected": 35.17,
+      "label": "Fibroblastic disorders",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 8,
+        "status": "ok"
+      },
+      "observed": 8,
+      "peers": [
+        "M47",
+        "C86",
+        "H81",
+        "K43",
+        "D37",
+        "L91",
+        "O42",
+        "M16",
+        "K13",
+        "L43"
+      ],
+      "rate_per_1000": 3.1471,
+      "ratio": 0.22747,
+      "recent_total": 2542,
+      "same_chapter": {
+        "expected": 5.206,
+        "peers": [
+          "M47",
+          "M16",
+          "M43",
+          "M48",
+          "M08",
+          "M21",
+          "M65",
+          "M80",
+          "M22",
+          "M71"
+        ],
+        "ratio": 1.5368,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "VI",
       "code": "G81",
       "denominator_source": {
@@ -13208,58 +12997,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "proteomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "IV",
-      "code": "E23",
-      "denominator_source": {
-        "count": 3335,
-        "status": "ok"
-      },
-      "expected": 17.355,
-      "label": "Hypofunction and other disorders of pituitary gland",
-      "leave_one_out_all_supported": false,
-      "metric_source": {
-        "count": 4,
-        "status": "ok"
-      },
-      "observed": 4,
-      "peers": [
-        "Q25",
-        "E22",
-        "G51",
-        "O00",
-        "H91",
-        "N02",
-        "E83",
-        "B01",
-        "K81",
-        "I66"
-      ],
-      "rate_per_1000": 1.1994,
-      "ratio": 0.23048,
-      "recent_total": 3335,
-      "same_chapter": {
-        "expected": 5.218,
-        "peers": [
-          "E22",
-          "E83",
-          "E75",
-          "E27",
-          "E34",
-          "E24",
-          "E70",
-          "E06",
-          "E21",
-          "E79"
-        ],
-        "ratio": 0.76664,
-        "status": "no_screening_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
       "validated_novelty": false
     },
     {
@@ -13885,13 +13622,14 @@
       "ratio": 0.24479,
       "recent_total": 1920,
       "same_chapter": {
-        "expected": null,
+        "expected": 10.657,
         "peers": [
           "K57",
+          "K09",
           "K42"
         ],
-        "ratio": null,
-        "status": "insufficient_peers"
+        "ratio": 0.28151,
+        "status": "no_screening_gap"
       },
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
@@ -14099,6 +13837,57 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "gwas",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q25",
+      "denominator_source": {
+        "count": 3440,
+        "status": "ok"
+      },
+      "expected": 12.072,
+      "label": "Congenital malformations of great arteries",
+      "leave_one_out_all_supported": false,
+      "metric_source": {
+        "count": 3,
+        "status": "ok"
+      },
+      "observed": 3,
+      "peers": [
+        "E23",
+        "G51",
+        "E83",
+        "E22",
+        "C45",
+        "H91",
+        "I86",
+        "L56",
+        "H31",
+        "G82"
+      ],
+      "rate_per_1000": 0.8721,
+      "ratio": 0.24851,
+      "recent_total": 3440,
+      "same_chapter": {
+        "expected": 3.581,
+        "peers": [
+          "Q61",
+          "Q36",
+          "Q37",
+          "Q87",
+          "Q79",
+          "Q35",
+          "Q78",
+          "Q96",
+          "Q05"
+        ],
+        "ratio": 0.83765,
+        "status": "no_screening_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "metabolomics",
       "validated_novelty": false
     }
   ],
@@ -14428,8 +14217,8 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
@@ -14815,56 +14604,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XII",
-      "code": "L74",
-      "denominator_source": {
-        "count": 1001,
-        "status": "ok"
-      },
-      "expected": 13.42,
-      "label": "Eccrine sweat disorders",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 0,
-        "status": "ok"
-      },
-      "observed": 0,
-      "peers": [
-        "C88",
-        "J00",
-        "D67",
-        "H27",
-        "C93",
-        "L24",
-        "P15",
-        "K64",
-        "F95",
-        "E50"
-      ],
-      "rate_per_1000": 0.0,
-      "ratio": 0.0,
-      "recent_total": 1001,
-      "same_chapter": {
-        "expected": 15.553,
-        "peers": [
-          "L24",
-          "L55",
-          "L71",
-          "L90",
-          "L72",
-          "L59",
-          "L21",
-          "L28"
-        ],
-        "ratio": 0.0,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XIII",
       "code": "M84",
       "denominator_source": {
@@ -14923,7 +14662,7 @@
         "count": 3096,
         "status": "ok"
       },
-      "expected": 13.738,
+      "expected": 13.958,
       "label": "Multiple gestation",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -14941,7 +14680,7 @@
         "H44",
         "C23",
         "N30",
-        "I86"
+        "L56"
       ],
       "rate_per_1000": 0.0,
       "ratio": 0.0,
@@ -15098,17 +14837,19 @@
       "ratio": 0.01609,
       "recent_total": 3289,
       "same_chapter": {
-        "expected": 50.379,
+        "expected": 54.15,
         "peers": [
           "L23",
+          "L56",
           "L43",
           "L10",
+          "L73",
           "L80",
           "L12",
           "L91",
           "L50"
         ],
-        "ratio": 0.01985,
+        "ratio": 0.01847,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -15424,7 +15165,7 @@
         "count": 2096,
         "status": "ok"
       },
-      "expected": 23.614,
+      "expected": 23.609,
       "label": "Pneumonitis due to solids and liquids",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -15442,10 +15183,10 @@
         "N31",
         "G11",
         "N96",
-        "G50"
+        "M72"
       ],
       "rate_per_1000": 0.4771,
-      "ratio": 0.04235,
+      "ratio": 0.04236,
       "recent_total": 2096,
       "same_chapter": {
         "expected": 25.488,
@@ -15470,7 +15211,7 @@
         "count": 4081,
         "status": "ok"
       },
-      "expected": 21.788,
+      "expected": 22.013,
       "label": "Nonrheumatic tricuspid valve disorders",
       "leave_one_out_all_supported": true,
       "metric_source": {
@@ -15487,11 +15228,11 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.245,
-      "ratio": 0.0459,
+      "ratio": 0.04543,
       "recent_total": 4081,
       "same_chapter": {
         "expected": 18.407,
@@ -16098,19 +15839,20 @@
       "ratio": 0.06906,
       "recent_total": 1107,
       "same_chapter": {
-        "expected": 15.758,
+        "expected": 14.48,
         "peers": [
           "Q24",
           "Q11",
           "Q93",
           "Q70",
           "Q98",
+          "Q89",
           "Q42",
           "Q04",
           "Q41",
           "Q39"
         ],
-        "ratio": 0.06346,
+        "ratio": 0.06906,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -16321,58 +16063,6 @@
       "same_chapter_leave_one_out_all_supported": true,
       "status": "candidate_gap",
       "technology": "metabolomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "I",
-      "code": "B39",
-      "denominator_source": {
-        "count": 996,
-        "status": "ok"
-      },
-      "expected": 13.028,
-      "label": "Histoplasmosis",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 1,
-        "status": "ok"
-      },
-      "observed": 1,
-      "peers": [
-        "A78",
-        "Q11",
-        "P37",
-        "Q93",
-        "A75",
-        "Q24",
-        "A43",
-        "Q70",
-        "G60",
-        "A52"
-      ],
-      "rate_per_1000": 1.004,
-      "ratio": 0.07676,
-      "recent_total": 996,
-      "same_chapter": {
-        "expected": 11.175,
-        "peers": [
-          "A78",
-          "A75",
-          "A43",
-          "A52",
-          "B66",
-          "B69",
-          "A84",
-          "B27",
-          "A42",
-          "A22"
-        ],
-        "ratio": 0.08949,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
       "validated_novelty": false
     },
     {
@@ -16635,58 +16325,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "XVII",
-      "code": "Q22",
-      "denominator_source": {
-        "count": 1458,
-        "status": "ok"
-      },
-      "expected": 23.544,
-      "label": "Congenital malformations of pulmonary and tricuspid valves",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "J85",
-        "G06",
-        "Q20",
-        "A20",
-        "C58",
-        "A07",
-        "A81",
-        "B66",
-        "A06",
-        "G60"
-      ],
-      "rate_per_1000": 1.3717,
-      "ratio": 0.08495,
-      "recent_total": 1458,
-      "same_chapter": {
-        "expected": 32.166,
-        "peers": [
-          "Q20",
-          "Q43",
-          "Q75",
-          "Q11",
-          "Q04",
-          "Q39",
-          "Q93",
-          "Q05",
-          "Q78",
-          "Q44"
-        ],
-        "ratio": 0.06218,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
-      "validated_novelty": false
-    },
-    {
       "chapter": "XIII",
       "code": "M84",
       "denominator_source": {
@@ -16783,6 +16421,53 @@
       "same_chapter_leave_one_out_all_supported": true,
       "status": "candidate_gap",
       "technology": "single_cell",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XV",
+      "code": "O30",
+      "denominator_source": {
+        "count": 3096,
+        "status": "ok"
+      },
+      "expected": 34.621,
+      "label": "Multiple gestation",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 3,
+        "status": "ok"
+      },
+      "observed": 3,
+      "peers": [
+        "A82",
+        "I85",
+        "A54",
+        "M43",
+        "M48",
+        "M08",
+        "H44",
+        "C23",
+        "N30",
+        "L56"
+      ],
+      "rate_per_1000": 0.969,
+      "ratio": 0.08665,
+      "recent_total": 3096,
+      "same_chapter": {
+        "expected": 32.525,
+        "peers": [
+          "O41",
+          "O42",
+          "O00",
+          "O36",
+          "O72"
+        ],
+        "ratio": 0.09224,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
       "validated_novelty": false
     },
     {
@@ -16888,6 +16573,58 @@
       "validated_novelty": false
     },
     {
+      "chapter": "I",
+      "code": "B39",
+      "denominator_source": {
+        "count": 996,
+        "status": "ok"
+      },
+      "expected": 11.265,
+      "label": "Histoplasmosis",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 1,
+        "status": "ok"
+      },
+      "observed": 1,
+      "peers": [
+        "A78",
+        "K09",
+        "Q11",
+        "P37",
+        "Q89",
+        "Q93",
+        "A75",
+        "Q24",
+        "A43",
+        "Q70"
+      ],
+      "rate_per_1000": 1.004,
+      "ratio": 0.08877,
+      "recent_total": 996,
+      "same_chapter": {
+        "expected": 11.175,
+        "peers": [
+          "A78",
+          "A75",
+          "A43",
+          "A52",
+          "B66",
+          "B69",
+          "A84",
+          "B27",
+          "A42",
+          "A22"
+        ],
+        "ratio": 0.08949,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "XIII",
       "code": "M43",
       "denominator_source": {
@@ -16923,15 +16660,67 @@
           "M48",
           "M08",
           "M47",
+          "M72",
           "M80",
+          "M89",
           "M33",
           "M16",
           "M40",
-          "M45",
-          "M07",
-          "M00"
+          "M45"
         ],
         "ratio": 0.19048,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": true,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
+      "chapter": "XVII",
+      "code": "Q22",
+      "denominator_source": {
+        "count": 1458,
+        "status": "ok"
+      },
+      "expected": 21.747,
+      "label": "Congenital malformations of pulmonary and tricuspid valves",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "J85",
+        "G06",
+        "Q20",
+        "A20",
+        "C58",
+        "A07",
+        "A81",
+        "B66",
+        "A06",
+        "K09"
+      ],
+      "rate_per_1000": 1.3717,
+      "ratio": 0.09196,
+      "recent_total": 1458,
+      "same_chapter": {
+        "expected": 24.112,
+        "peers": [
+          "Q20",
+          "Q89",
+          "Q43",
+          "Q75",
+          "Q11",
+          "Q04",
+          "Q39",
+          "Q93",
+          "Q05",
+          "Q78"
+        ],
+        "ratio": 0.08295,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -17012,8 +16801,8 @@
         "N85",
         "L03",
         "J47",
-        "H34",
-        "E79"
+        "L73",
+        "H34"
       ],
       "rate_per_1000": 0.9802,
       "ratio": 0.10063,
@@ -17090,6 +16879,52 @@
       "validated_novelty": false
     },
     {
+      "chapter": "VII",
+      "code": "H30",
+      "denominator_source": {
+        "count": 1020,
+        "status": "ok"
+      },
+      "expected": 18.919,
+      "label": "Chorioretinal inflammation",
+      "leave_one_out_all_supported": true,
+      "metric_source": {
+        "count": 2,
+        "status": "ok"
+      },
+      "observed": 2,
+      "peers": [
+        "L94",
+        "B86",
+        "A84",
+        "J67",
+        "Q42",
+        "D83",
+        "O45",
+        "H17",
+        "Q66",
+        "N45"
+      ],
+      "rate_per_1000": 1.9608,
+      "ratio": 0.10571,
+      "recent_total": 1020,
+      "same_chapter": {
+        "expected": 11.84,
+        "peers": [
+          "H17",
+          "H43",
+          "H11",
+          "H27"
+        ],
+        "ratio": 0.16892,
+        "status": "candidate_gap"
+      },
+      "same_chapter_leave_one_out_all_supported": false,
+      "status": "candidate_gap",
+      "technology": "transcriptomics",
+      "validated_novelty": false
+    },
+    {
       "chapter": "XII",
       "code": "L03",
       "denominator_source": {
@@ -17120,17 +16955,19 @@
       "ratio": 0.10585,
       "recent_total": 3289,
       "same_chapter": {
-        "expected": 14.394,
+        "expected": 15.303,
         "peers": [
           "L23",
+          "L56",
           "L43",
           "L10",
+          "L73",
           "L80",
           "L12",
           "L91",
           "L50"
         ],
-        "ratio": 0.13895,
+        "ratio": 0.13069,
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
@@ -17994,53 +17831,6 @@
       "validated_novelty": false
     },
     {
-      "chapter": "II",
-      "code": "D46",
-      "denominator_source": {
-        "count": 4907,
-        "status": "ok"
-      },
-      "expected": 28.48,
-      "label": "Myelodysplastic syndromes",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 4,
-        "status": "ok"
-      },
-      "observed": 4,
-      "peers": [
-        "G45",
-        "D50",
-        "J34",
-        "N40",
-        "N97",
-        "K20",
-        "L50",
-        "G25",
-        "F42",
-        "K11"
-      ],
-      "rate_per_1000": 0.8152,
-      "ratio": 0.14045,
-      "recent_total": 4907,
-      "same_chapter": {
-        "expected": 20.668,
-        "peers": [
-          "C11",
-          "C45",
-          "C32",
-          "C82",
-          "C23"
-        ],
-        "ratio": 0.19354,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "mr",
-      "validated_novelty": false
-    },
-    {
       "chapter": "IX",
       "code": "I46",
       "denominator_source": {
@@ -18138,58 +17928,6 @@
         "status": "candidate_gap"
       },
       "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "proteomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "XIII",
-      "code": "M48",
-      "denominator_source": {
-        "count": 3494,
-        "status": "ok"
-      },
-      "expected": 20.537,
-      "label": "Other spondylopathies",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 3,
-        "status": "ok"
-      },
-      "observed": 3,
-      "peers": [
-        "H44",
-        "N30",
-        "M43",
-        "M08",
-        "C23",
-        "P91",
-        "O30",
-        "I85",
-        "C10",
-        "K13"
-      ],
-      "rate_per_1000": 0.8586,
-      "ratio": 0.14608,
-      "recent_total": 3494,
-      "same_chapter": {
-        "expected": 16.73,
-        "peers": [
-          "M43",
-          "M08",
-          "M80",
-          "M47",
-          "M45",
-          "M07",
-          "M40",
-          "M16",
-          "M33",
-          "M10"
-        ],
-        "ratio": 0.17932,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "proteomics",
       "validated_novelty": false
@@ -18347,55 +18085,6 @@
     },
     {
       "chapter": "IX",
-      "code": "I36",
-      "denominator_source": {
-        "count": 4081,
-        "status": "ok"
-      },
-      "expected": 12.891,
-      "label": "Nonrheumatic tricuspid valve disorders",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 2,
-        "status": "ok"
-      },
-      "observed": 2,
-      "peers": [
-        "H46",
-        "M33",
-        "D34",
-        "G23",
-        "G61",
-        "N85",
-        "L03",
-        "J47",
-        "H34",
-        "E79"
-      ],
-      "rate_per_1000": 0.4901,
-      "ratio": 0.15515,
-      "recent_total": 4081,
-      "same_chapter": {
-        "expected": 10.518,
-        "peers": [
-          "I66",
-          "I81",
-          "I44",
-          "I85",
-          "I15",
-          "I02",
-          "I86"
-        ],
-        "ratio": 0.19015,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": false,
-      "status": "candidate_gap",
-      "technology": "metabolomics",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "IX",
       "code": "I46",
       "denominator_source": {
         "count": 22280,
@@ -18443,53 +18132,6 @@
       "same_chapter_leave_one_out_all_supported": false,
       "status": "candidate_gap",
       "technology": "gwas",
-      "validated_novelty": false
-    },
-    {
-      "chapter": "XV",
-      "code": "O30",
-      "denominator_source": {
-        "count": 3096,
-        "status": "ok"
-      },
-      "expected": 18.748,
-      "label": "Multiple gestation",
-      "leave_one_out_all_supported": true,
-      "metric_source": {
-        "count": 3,
-        "status": "ok"
-      },
-      "observed": 3,
-      "peers": [
-        "A82",
-        "I85",
-        "A54",
-        "M43",
-        "M48",
-        "M08",
-        "H44",
-        "C23",
-        "N30",
-        "I86"
-      ],
-      "rate_per_1000": 0.969,
-      "ratio": 0.16002,
-      "recent_total": 3096,
-      "same_chapter": {
-        "expected": 32.525,
-        "peers": [
-          "O41",
-          "O42",
-          "O00",
-          "O36",
-          "O72"
-        ],
-        "ratio": 0.09224,
-        "status": "candidate_gap"
-      },
-      "same_chapter_leave_one_out_all_supported": true,
-      "status": "candidate_gap",
-      "technology": "transcriptomics",
       "validated_novelty": false
     },
     {
@@ -19633,7 +19275,9 @@
         "C91",
         "C93",
         "C96",
+        "D04",
         "D05",
+        "D06",
         "D17",
         "D18",
         "D32",
@@ -19731,6 +19375,8 @@
         "H00",
         "H01",
         "H02",
+        "H11",
+        "H15",
         "H17",
         "H18",
         "H27",
@@ -19755,6 +19401,7 @@
         "H91",
         "H93",
         "I09",
+        "I13",
         "I15",
         "I23",
         "I24",
@@ -19801,6 +19448,7 @@
         "J65",
         "J66",
         "J67",
+        "J68",
         "J69",
         "J70",
         "J82",
@@ -19815,6 +19463,7 @@
         "K06",
         "K07",
         "K08",
+        "K09",
         "K11",
         "K12",
         "K13",
@@ -19847,15 +19496,19 @@
         "L25",
         "L28",
         "L44",
+        "L56",
         "L57",
         "L59",
         "L72",
+        "L73",
         "L74",
+        "L75",
         "L82",
         "L89",
         "L90",
         "L91",
         "L92",
+        "L94",
         "L95",
         "M00",
         "M02",
@@ -19880,6 +19533,7 @@
         "M62",
         "M65",
         "M71",
+        "M72",
         "M75",
         "M77",
         "M79",
@@ -19887,9 +19541,12 @@
         "M81",
         "M83",
         "M84",
+        "M89",
         "M91",
+        "M92",
         "M93",
         "M94",
+        "M96",
         "N02",
         "N03",
         "N05",
@@ -19923,6 +19580,7 @@
         "N82",
         "N85",
         "N86",
+        "N88",
         "N91",
         "N92",
         "N94",
@@ -19940,6 +19598,7 @@
         "O45",
         "O60",
         "O62",
+        "O64",
         "O68",
         "O71",
         "O73",
@@ -19961,6 +19620,7 @@
         "Q04",
         "Q07",
         "Q11",
+        "Q17",
         "Q20",
         "Q21",
         "Q22",
@@ -19988,33 +19648,34 @@
         "Q85",
         "Q86",
         "Q87",
+        "Q89",
         "Q93",
         "Q98"
       ],
       "rows_by_source": {
-        "curated": 424,
+        "curated": 443,
         "original": 254,
         "repair": 24
       }
     },
-    "plan_sha256": "e2d0345c3b9a3aa40c71b7bebca5751ecfed2d92247cc904ef7bbd62c35ea3cc",
+    "plan_sha256": "7f5b1f921843c366817feed1cf76f1d76bdcbb3eff0328f2be056e2b49321a4e",
     "rule": "robust = global candidate AND same-chapter candidate AND leave-one-out supported",
     "snapshot": "2026/12/13",
     "version": "icd-consensus-gap-v1"
   },
   "summary": {
-    "candidate_gaps": 286,
-    "codes": 702,
-    "eligible_codes": 702,
-    "leave_one_out_supported": 232,
-    "robust_candidates": 108,
-    "same_chapter_supported": 117,
+    "candidate_gaps": 281,
+    "codes": 721,
+    "eligible_codes": 721,
+    "leave_one_out_supported": 229,
+    "robust_candidates": 105,
+    "same_chapter_supported": 115,
     "status_counts": {
-      "candidate_gap": 286,
-      "insufficient_peers": 120,
-      "no_screening_gap": 5210
+      "candidate_gap": 281,
+      "insufficient_peers": 128,
+      "no_screening_gap": 5359
     },
-    "technology_comparisons": 5616,
+    "technology_comparisons": 5768,
     "validated_mappings": 0,
     "validated_novelty": 0
   }
