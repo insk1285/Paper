@@ -68,7 +68,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default="research/icd/foundations")
     ap.add_argument("--abstracts", type=Path, required=True)
-    a = ap.parse_args(); root = Path(a.root); out = root / "coverage_fill"
+    ap.add_argument("--dir", default="coverage_fill", help="coverage_fill (10) or coverage_rescue (11)")
+    a = ap.parse_args(); root = Path(a.root); out = root / a.dir
     if not in_window(): raise SystemExit("outside NCBI off-hours window")
     screen = json.loads((out / "gap_screen.json").read_text())
     plan = {r["code"]: r for r in json.loads((out / "gap_plan.json").read_text())["rows"]}
