@@ -75,3 +75,10 @@
 1. GEO/CELLxGENE 데이터 가용성 체크(워크플로 "06") — 봉와직염 피부·혈액, 급성 PE 혈액 데이터셋 유무.
 2. 기흉(J93) 선행연구 확인.
 3. 최종 후보에 한해 Embase/KCI 완결성 검색.
+
+---
+
+## 추가 (06 공개 데이터·선행연구 확인 반영)
+- L03: 2021 리뷰(Goldenberg, PMID 34263717)도 "기준 진단이 없고 바이오마커가 필요하다"고 결론. 공백 판정 유지.
+- I26: 급성 PE 이후 CTEPH를 예측하는 **단백질**(SUNSET sPE 2차분석, PMID 37353154: CCL2·CXCL10·PTX3 등 진단·퇴원·3개월) 및 **miRNA**(GSE247365, miR-let7a) 종단 연구가 이미 있다. 남은 공백은 세포 상태 수준의 종단 추적으로 더 좁아짐.
+- J93 기흉: 신규 후보 추가. 상세는 [../candidate_data_check/README.md](../candidate_data_check/README.md).
