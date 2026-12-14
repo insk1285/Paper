@@ -29,7 +29,11 @@ DISEASE_IN_SPECIAL_CHAPTER = {
     "U10": "Multisystem inflammatory syndrome associated with COVID-19",
 }
 # Search label used when the WHO category label is an administrative placeholder.
-SEARCH_LABELS = {"U07": "COVID-19"}
+SEARCH_LABELS = {"U07": "COVID-19",
+                 # WHO label "Severe acute respiratory syndrome [SARS]"; the bracketed
+                 # abbreviation is dropped so the literal phrase can occur in a title.
+                 # It also matches "severe acute respiratory syndrome coronavirus 2".
+                 "U04": "Severe acute respiratory syndrome"}
 # Disease assignments corrected in reviewed records. The search code stays the
 # key that linked the papers; the assigned codes are where the phenotype belongs.
 PHENOTYPE_CODE_CORRECTIONS = {
@@ -46,7 +50,7 @@ EXPECTED_COUNTS = {"categories": 2090, "placeholders": 37, "active": 2053,
 
 
 def is_placeholder(row):
-    return row["code"] not in SEARCH_LABELS and bool(PLACEHOLDER.fullmatch(row["label"].strip()))
+    return row["code"] not in DISEASE_IN_SPECIAL_CHAPTER and bool(PLACEHOLDER.fullmatch(row["label"].strip()))
 
 
 def is_special(row):

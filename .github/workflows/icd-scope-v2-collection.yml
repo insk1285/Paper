@@ -1,0 +1,62 @@
+name: ICD scope v2 chapter XXII baseline collection
+on:
+  pull_request:
+    paths: ['src/icd_scope.py','src/icd_scope_v2_collection.py','tests/test_icd_scope_v2_collection.py','tests/test_icd_scope.py','.github/workflows/icd-scope-v2-collection.yml']
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Make the 16 PubMed requests (otherwise plan only)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('icd-scope-v2-pr-{0}', github.event.pull_request.number) || 'icd-scope-v2-collection' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  collect:
+    if: github.repository == 'insk1285/Paper'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NCBI_EMAIL: ${{ vars.NCBI_EMAIL }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test scope v2 collection offline
+        run: |
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_scope.py'
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_scope_v2_collection.py'
+      - name: Build plan (no PubMed requests)
+        if: github.event_name == 'pull_request' || !inputs.live
+        run: PYTHONPATH=src python src/icd_scope_v2_collection.py --output icd-scope-v2-collection
+      - name: Wait for the daily checkpoint collection to be idle
+        if: github.event_name == 'workflow_dispatch' && inputs.live
+        run: |
+          # The daily collection owns PubMed; never send requests beside it.
+          for state in in_progress queued; do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/icd-checkpoint-collection.yml/runs?status=$state&per_page=1" --jq .total_count)
+            if [ "$n" != "0" ]; then echo "checkpoint collection is $state; not starting"; exit 1; fi
+          done
+      - name: Collect 16 baseline queries
+        if: github.event_name == 'workflow_dispatch' && inputs.live
+        run: PYTHONPATH=src python src/icd_scope_v2_collection.py --output icd-scope-v2-collection --live
+      - name: Summary
+        if: always()
+        run: |
+          test -f icd-scope-v2-collection/summary.json || exit 0
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          s=json.load(open("icd-scope-v2-collection/summary.json"))
+          print(f"stop: {s['stop']}, returned {s['returned']}/{s['planned']}, clean {s['clean']}, warnings {s['warnings']}\n")
+          print("| code | total | 2016-2020 | 2021-2025 | 2026 YTD |\n|---|---|---|---|---|")
+          for code,m in sorted(s["counts"].items()):
+              print("| "+code+" | "+" | ".join("missing" if m.get(k) is None else str(m[k]) for k in ("total","2016_2020","2021_2025","2026_ytd"))+" |")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: icd-scope-v2-collection
+          path: icd-scope-v2-collection
+          if-no-files-found: ignore
