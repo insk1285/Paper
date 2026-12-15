@@ -16,5 +16,23 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(v.row_query("OA", "Chondrocytes", "context"), '"Chondrocytes"[mh]')
 
 
+class ShortlistTests(unittest.TestCase):
+    def test_shortlist(self):
+        import json, tempfile
+        from pathlib import Path
+        import deep5_shortlist as sl
+        with tempfile.TemporaryDirectory() as d:
+            deep5.OUT = Path(d); (deep5.OUT / "CKD").mkdir()
+            hole = {"disease": "CKD", "kind": "subheading", "row": "mortality", "method": "mendelian_randomization", "kept": True,
+                    "pubmed": {"CKD": {"row": 4000, "row_and_method": 2}}, "pubmed_ratio_vs_others": 0.08}
+            (deep5.OUT / "validated_holes.json").write_text(json.dumps({"holes": [hole]}))
+            (deep5.OUT / "CKD" / "pmc_summary.json").write_text(json.dumps({"author_demand": [
+                {"facet": "q:mortality", "method": "mendelian_randomization", "papers": 5, "examples": []},
+                {"facet": "q:therapy", "method": "rct", "papers": 40, "examples": []}]}))
+            res = sl.shortlist(3)
+            self.assertEqual(len(res["confirmed_and_demanded"]), 1)
+            self.assertEqual(res["demanded_not_hole"][0]["method"], "rct")
+
+
 if __name__ == "__main__":
     unittest.main()

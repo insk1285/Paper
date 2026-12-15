@@ -242,6 +242,19 @@ def analyze(key):
     # one verdict per paper: full text when we have it, otherwise the abstract
     best = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "from_fulltext": 0, "examples": []})
     n_best = n_best_gap = 0
+    demand = C.defaultdict(lambda: {"papers": 0, "examples": []})  # (facet, method authors ask for) -> papers
+
+    def add_demand(labels, gaps, pmid, year, source):
+        asked = set()
+        for st in gaps:
+            asked |= {m for m, rx in deep5.METHOD_RX.items() if rx.search(st["sentence"])}
+        for lab in labels:
+            if lab == "all" or lab.startswith("m:"): continue
+            for m in asked:
+                e = demand[(lab, m)]; e["papers"] += 1
+                if len(e["examples"]) < 4:
+                    sent = next(st["sentence"] for st in gaps if deep5.METHOD_RX[m].search(st["sentence"]))
+                    e["examples"].append({"pmid": pmid, "year": year, "source": source, "sentence": sent[:300]})
     for pmid, r in recs.items():
         q, x, p = deep5.facets(r, key); m = deep5.methods_of(r)
         labels = ["all"] + ["q:" + a for a in q] + ["m:" + a for a in m] + ["x:" + a for a in x] + ["p:" + a for a in p]
@@ -254,6 +267,7 @@ def analyze(key):
             if r["abstract"]:
                 ab = [st for st in statements(r) if remaining(st)]
                 n_best += 1; n_best_gap += bool(ab)
+                if ab: add_demand(labels, ab, pmid, r["year"], "abstract")
                 for lab in labels:
                     e = best[lab]; e["papers"] += 1; e["with_gap"] += bool(ab)
                     if ab and len(e["examples"]) < 6:
@@ -269,6 +283,7 @@ def analyze(key):
         if g and not ab and len(found_only_in_fulltext) < 25:
             found_only_in_fulltext.append({"pmid": pmid, "year": r["year"], "sentence": g[0]["sentence"][:300]})
         n_best += 1; n_best_gap += bool(g)
+        if g: add_demand(labels, g, pmid, r["year"], "fulltext")
         for lab in labels:
             e = best[lab]; e["papers"] += 1; e["with_gap"] += bool(g); e["from_fulltext"] += 1
             if g and len(e["examples"]) < 6:
@@ -297,14 +312,17 @@ def analyze(key):
                               # full text finds more gaps, so a facet with more open access reads higher
                               "fulltext_share": round(e["from_fulltext"] / e["papers"], 3), "examples": e["examples"]})
     best_rows.sort(key=lambda z: -z["share"])
-    res = {"version": "deep5-pmc-v3", "disease": key, "papers": len(recs), "with_meta": len(metas),
+    res = {"version": "deep5-pmc-v4", "disease": key, "papers": len(recs), "with_meta": len(metas),
            "open_access": sum(1 for r in metas.values() if r.get("oa")), "with_fulltext_sections": n_ft,
            "fulltext_gap_share": round(base, 3),
            # same open-access papers, abstract only vs discussion/limitations sections
            "abstract_vs_fulltext": {"papers": n_ft, "gap_in_abstract": n_ab_gap, "gap_in_fulltext": n_ft_gap,
                                     "gap_in_either": n_either, "fulltext_only_examples": found_only_in_fulltext}, 
            "best_available": {"papers": n_best, "with_gap": n_best_gap, "share": round(bbase, 3)},
-           "best_available_gap_by_facet": best_rows[:150], "citations_by_facet": cite_rows[:200], "fulltext_gap_by_facet": gap_rows[:150]}
+           "best_available_gap_by_facet": best_rows[:150],
+           # what authors say should be done next: facet x method named in their gap sentences
+           "author_demand": sorted(({"facet": f, "method": m, "papers": e["papers"], "examples": e["examples"]}
+                                    for (f, m), e in demand.items() if e["papers"] >= 3), key=lambda z: -z["papers"])[:400], "citations_by_facet": cite_rows[:200], "fulltext_gap_by_facet": gap_rows[:150]}
     d = deep5.OUT / key; d.mkdir(parents=True, exist_ok=True)
     (d / "pmc_summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(key, "papers", len(recs), "meta", len(metas), "oa", res["open_access"], "fulltext", n_ft, "gap share", res["fulltext_gap_share"], flush=True)

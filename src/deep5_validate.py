@@ -45,10 +45,43 @@ PUBMED_METHOD = {
 }
 
 
+# Free-text stand-ins for MeSH subheadings, so papers indexed only under related headings
+# (e.g. MR studies of "kidney function" rather than CKD/genetics) still count.
+SUBHEADING_TEXT = {
+    "mortality": "mortality OR death OR survival", "complications": "complication* OR comorbid*",
+    "etiology": "risk OR cause* OR causal", "genetics": "genetic* OR gene OR genes OR variant*",
+    "drug therapy": "drug* OR medication* OR treatment", "therapy": "treatment OR therapy OR intervention",
+    "diagnosis": "diagnos* OR detection OR screening", "epidemiology": "prevalence OR incidence",
+    "prevention & control": "prevention OR prevent*", "physiopathology": "mechanism* OR pathophysiolog*",
+    "metabolism": "metabolism OR metabolic", "pathology": "patholog* OR histolog*", "blood": "serum OR plasma OR blood",
+    "psychology": "psycholog* OR quality of life", "economics": "cost* OR economic*", "surgery": "surgery OR surgical",
+    "nursing": "nursing OR nurse*", "rehabilitation": "rehabilitation OR exercise", "diet therapy": "diet*",
+    "immunology": "immun* OR inflammat*", "urine": "urine OR urinary", "diagnostic imaging": "imaging",
+}
+
+
+def disease_text(key):
+    d = deep5.DISEASES[key]
+    t = " OR ".join('"%s"[tiab]' % w for w in d.get("title", []))
+    if d.get("title_not"): t = "(%s) NOT (%s)" % (t, " OR ".join('"%s"[tiab]' % w for w in d["title_not"]))
+    return "(%s)" % t
+
+
 def row_query(key, row, kind):
     if kind == "subheading":
-        return "(%s)" % " OR ".join('"%s/%s"[mh]' % (m, row) for m in deep5.DISEASES[key]["mesh"] + deep5.DISEASES[key].get("family", []))
+        mesh = " OR ".join('"%s/%s"[mh]' % (m, row) for m in deep5.DISEASES[key]["mesh"] + deep5.DISEASES[key].get("family", []))
+        return "(%s)" % mesh
     return '"%s"[mh]' % row
+
+
+def row_query_broad(key, row, kind):
+    """MeSH OR free text, for the second, wider count."""
+    if kind == "subheading":
+        words = SUBHEADING_TEXT.get(row)
+        if not words: return None
+        tw = " OR ".join("%s[tiab]" % w.strip() for w in words.split(" OR "))
+        return "(%s OR (%s AND (%s)))" % (row_query(key, row, kind), disease_text(key), tw)
+    return '("%s"[mh] OR "%s"[tiab])' % (row, row.split(",")[0])
 
 
 def count(term, y0, y1):
@@ -80,14 +113,26 @@ def validate(y0, y1, top):
                     n = count(base, y0, y1)
                     res[k] = (n, count("%s AND %s" % (base, meth), y0, y1) if n else 0)
                 ratio, keep = judge(*res[key], [v for k, v in res.items() if k != key])
+                broad = {}
+                if keep and row_query_broad(key, h["row"], kind):
+                    for k in deep5.DISEASES:  # wider count: disease (MeSH or title/abstract words) AND row (MeSH or text)
+                        b = "((%s) OR %s) AND %s" % (deep5.query(k), disease_text(k), row_query_broad(k, h["row"], kind))
+                        n = count(b, y0, y1)
+                        broad[k] = (n, count("%s AND %s" % (b, meth), y0, y1) if n else 0)
+                    bratio, bkeep = judge(*broad[key], [v for k, v in broad.items() if k != key])
+                    keep = keep and bkeep
+                else:
+                    bratio = None
                 out.append({"disease": key, "kind": kind, "row": h["row"], "method": h["method"],
                             "tagger": {"observed": h["observed"], "expected": h["expected"]},
                             "pubmed": {k: {"row": n, "row_and_method": m} for k, (n, m) in res.items()},
-                            "pubmed_ratio_vs_others": ratio, "kept": keep})
+                            "pubmed_ratio_vs_others": ratio,
+                            "pubmed_broad": {k: {"row": n, "row_and_method": m} for k, (n, m) in broad.items()},
+                            "broad_ratio_vs_others": bratio, "kept": keep})
                 print(key, kind, h["row"], "x", h["method"], "pubmed", res[key], "ratio", ratio, "KEEP" if keep else "drop", flush=True)
     kept = [x for x in out if x["kept"]]
     (deep5.OUT / "validated_holes.json").write_text(json.dumps(
-        {"version": "deep5-validate-v1", "years": [y0, y1], "checked": len(out), "kept": len(kept),
+        {"version": "deep5-validate-v2", "years": [y0, y1], "checked": len(out), "kept": len(kept),
          "holes": sorted(out, key=lambda x: (not x["kept"], x["pubmed_ratio_vs_others"] if x["pubmed_ratio_vs_others"] is not None else 9))},
         ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("checked", len(out), "kept", len(kept), flush=True)
