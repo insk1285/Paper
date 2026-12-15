@@ -1,0 +1,190 @@
+"""16: Europe PMC supplement for the deep5 corpus (run after `deep5.py collect`).
+
+  python src/deep5_pmc.py meta              # citation counts and open-access flags, all papers
+  python src/deep5_pmc.py fulltext          # open-access full text: discussion/limitations/future sections
+  python src/deep5_pmc.py analyze           # citations and full-text author gaps by facet
+  python src/deep5_pmc.py all [--only HTN] [--data data/deep5_pilot --out research/icd/deep5_pilot]
+
+Only articles Europe PMC marks open access (licensed for text mining) are downloaded in full.
+Europe PMC has no off-peak window; requests are paced at about 5 per second.
+Raw files stay in data/deep5/pmc/ (not committed); analyze writes research/icd/deep5/<KEY>/pmc_summary.json.
+"""
+import argparse, collections as C, gzip, json, re, statistics, sys, time
+import urllib.error, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import deep5  # noqa: E402
+from icd_archive_gap_statements import statements, remaining  # noqa: E402
+
+REST = "https://www.ebi.ac.uk/europepmc/webservices/rest/"
+IDS_PER_QUERY = 100
+DELAY = 0.2
+# Section titles where authors say what is still unknown.
+KEEP = re.compile(r"discussion|limitation|strength|future|conclusion|implication|perspective|outlook|unanswered|gap", re.I)
+
+
+def get(url, params=None, as_json=True):
+    if params: url += "?" + urllib.parse.urlencode(params)
+    for wait in (0, 5, 20, 60, 120):
+        time.sleep(wait or DELAY)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "deep5-research/1.0"})
+            with urllib.request.urlopen(req, timeout=120) as f:
+                body = f.read()
+            return json.loads(body) if as_json else body
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return None
+            last = e
+        except (urllib.error.URLError, OSError, ValueError) as e:
+            last = e
+    raise RuntimeError("Europe PMC failed: %s" % last)
+
+
+def pmc_dir():
+    d = deep5.DATA / "pmc"; d.mkdir(parents=True, exist_ok=True); return d
+
+
+def corpus(key):
+    return {r["pmid"]: r for r in deep5.read_records(deep5.DATA / ("%s_abstracts.jsonl" % key))}
+
+
+def done_pmids(path, field="pmid"):
+    return {r[field] for r in deep5.read_records(path)}
+
+
+def meta(key):
+    recs = corpus(key)
+    out = pmc_dir() / ("%s_meta.jsonl" % key)
+    todo = sorted(set(recs) - done_pmids(out), key=int)
+    print(key, "meta: papers", len(recs), "to query", len(todo), flush=True)
+    with open(out, "a", encoding="utf-8") as f:
+        f.write("\n")
+        for i in range(0, len(todo), IDS_PER_QUERY):
+            batch = todo[i:i + IDS_PER_QUERY]
+            q = "SRC:MED AND (%s)" % " OR ".join("EXT_ID:%s" % p for p in batch)
+            d = get(REST + "search", {"query": q, "resultType": "lite", "format": "json", "pageSize": 1000})
+            found = {}
+            for x in (d or {}).get("resultList", {}).get("result", []):
+                if x.get("pmid") in recs:
+                    found[x["pmid"]] = {"pmid": x["pmid"], "pmcid": x.get("pmcid", ""), "cited": int(x.get("citedByCount") or 0),
+                                        "oa": x.get("isOpenAccess") == "Y", "in_epmc": x.get("inEPMC") == "Y"}
+            for p in batch:  # write a row for every queried PMID so a rerun skips it
+                f.write(json.dumps(found.get(p, {"pmid": p, "pmcid": "", "cited": None, "oa": False, "in_epmc": False})) + "\n")
+            f.flush()
+            if (i // IDS_PER_QUERY) % 50 == 0: print(key, "meta", min(i + IDS_PER_QUERY, len(todo)), "/", len(todo), flush=True)
+
+
+def jats_sections(xml):
+    """[(title, text)] for top-level body sections whose title matches KEEP; nested sections are folded in."""
+    root = ET.fromstring(xml)
+    body = root.find(".//body")
+    out = []
+    if body is None: return out
+    for sec in body.findall("sec"):
+        title = "".join(sec.find("title").itertext()).strip() if sec.find("title") is not None else ""
+        subs = [("".join(s.find("title").itertext()).strip() if s.find("title") is not None else "") for s in sec.iter("sec")]
+        if KEEP.search(title) or any(KEEP.search(t) for t in subs):
+            paras = [" ".join("".join(p.itertext()).split()) for p in sec.iter("p")]
+            out.append((title, " ".join(paras)))
+    return out
+
+
+def fulltext(key):
+    metaf = pmc_dir() / ("%s_meta.jsonl" % key)
+    rows = [r for r in deep5.read_records(metaf) if r.get("oa") and r.get("pmcid")]
+    secf = pmc_dir() / ("%s_sections.jsonl" % key)
+    have = done_pmids(secf)
+    raw = pmc_dir() / "xml" / key; raw.mkdir(parents=True, exist_ok=True)
+    todo = [r for r in rows if r["pmid"] not in have]
+    print(key, "fulltext: open access", len(rows), "to fetch", len(todo), flush=True)
+    with open(secf, "a", encoding="utf-8") as f:
+        f.write("\n")
+        for i, r in enumerate(todo):
+            xml = get(REST + "%s/fullTextXML" % r["pmcid"], as_json=False)
+            secs = []
+            if xml:
+                with gzip.open(raw / ("%s.xml.gz" % r["pmcid"]), "wb") as g: g.write(xml)
+                try: secs = jats_sections(xml)
+                except ET.ParseError: secs = []
+            f.write(json.dumps({"pmid": r["pmid"], "pmcid": r["pmcid"], "got": bool(xml),
+                                "sections": [{"title": t, "text": x[:20000]} for t, x in secs]}, ensure_ascii=False) + "\n")
+            if i % 50 == 0: f.flush()
+            if i % 1000 == 0: print(key, "fulltext", i, "/", len(todo), flush=True)
+
+
+def fulltext_gaps(row, year):
+    rec = {"pmid": row["pmid"], "year": year,
+           "abstract": [{"label": "CONCLUSIONS", "text": s["text"]} for s in row["sections"]]}
+    return [s for s in statements(rec) if remaining(s)]
+
+
+def analyze(key):
+    recs = corpus(key)
+    metas = {r["pmid"]: r for r in deep5.read_records(pmc_dir() / ("%s_meta.jsonl" % key))}
+    secs = {r["pmid"]: r for r in deep5.read_records(pmc_dir() / ("%s_sections.jsonl" % key))}
+    cites = C.defaultdict(list)
+    ft = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "examples": []})
+    n_ft = n_ft_gap = n_ab_gap = n_either = 0
+    found_only_in_fulltext = []
+    for pmid, r in recs.items():
+        q, x, p = deep5.facets(r, key); m = deep5.methods_of(r)
+        labels = ["all"] + ["q:" + a for a in q] + ["m:" + a for a in m] + ["x:" + a for a in x] + ["p:" + a for a in p]
+        c = metas.get(pmid, {}).get("cited")
+        yr = int(r["year"]) if r["year"].isdigit() else 0
+        if c is not None and yr:
+            for lab in labels: cites[lab].append(c / max(1, 2026 - yr))  # citations per year since publication
+        s = secs.get(pmid)
+        if not s or not s["sections"]: continue
+        n_ft += 1
+        g = fulltext_gaps(s, r["year"]); n_ft_gap += bool(g)
+        ab = [st for st in statements(r) if remaining(st)] if r["abstract"] else []
+        n_ab_gap += bool(ab); n_either += bool(g or ab)
+        if g and not ab and len(found_only_in_fulltext) < 25:
+            found_only_in_fulltext.append({"pmid": pmid, "year": r["year"], "sentence": g[0]["sentence"][:300]})
+        for lab in labels:
+            e = ft[lab]; e["papers"] += 1; e["with_gap"] += bool(g)
+            if g and len(e["examples"]) < 6:
+                e["examples"].append({"pmid": pmid, "year": r["year"], "sentence": g[0]["sentence"][:300]})
+    base = n_ft_gap / n_ft if n_ft else 0
+    cite_rows = sorted(({"facet": k, "papers": len(v), "median_cites_per_year": round(statistics.median(v), 2)}
+                        for k, v in cites.items() if len(v) >= 50), key=lambda z: -z["median_cites_per_year"])
+    gap_rows = []
+    for k, e in ft.items():
+        if e["papers"] >= 30:
+            sh = e["with_gap"] / e["papers"]
+            gap_rows.append({"facet": k, "papers": e["papers"], "with_gap": e["with_gap"], "share": round(sh, 3),
+                             "vs_disease": round(sh / base, 2) if base else None, "examples": e["examples"]})
+    gap_rows.sort(key=lambda z: -z["share"])
+    res = {"version": "deep5-pmc-v1", "disease": key, "papers": len(recs), "with_meta": len(metas),
+           "open_access": sum(1 for r in metas.values() if r.get("oa")), "with_fulltext_sections": n_ft,
+           "fulltext_gap_share": round(base, 3),
+           # same open-access papers, abstract only vs discussion/limitations sections
+           "abstract_vs_fulltext": {"papers": n_ft, "gap_in_abstract": n_ab_gap, "gap_in_fulltext": n_ft_gap,
+                                    "gap_in_either": n_either, "fulltext_only_examples": found_only_in_fulltext}, "citations_by_facet": cite_rows[:200], "fulltext_gap_by_facet": gap_rows[:150]}
+    d = deep5.OUT / key; d.mkdir(parents=True, exist_ok=True)
+    (d / "pmc_summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(key, "papers", len(recs), "meta", len(metas), "oa", res["open_access"], "fulltext", n_ft, "gap share", res["fulltext_gap_share"], flush=True)
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("step", choices=["meta", "fulltext", "analyze", "all"])
+    ap.add_argument("--only", choices=list(deep5.DISEASES))
+    ap.add_argument("--data", help="PubMed corpus folder (default data/deep5), e.g. a pilot folder")
+    ap.add_argument("--out", help="summary folder (default research/icd/deep5)")
+    a = ap.parse_args()
+    if a.data: deep5.DATA = Path(a.data)
+    if a.out: deep5.OUT = Path(a.out)
+    for k in [a.only] if a.only else list(deep5.DISEASES):
+        if not (deep5.DATA / ("%s_abstracts.jsonl" % k)).exists():
+            print(k, "no PubMed corpus yet; skipped", flush=True); continue
+        if a.step in ("meta", "all"): meta(k)
+        if a.step in ("fulltext", "all"): fulltext(k)
+        if a.step in ("analyze", "all"): analyze(k)
+
+
+if __name__ == "__main__":
+    main()
