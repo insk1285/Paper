@@ -39,6 +39,7 @@ class PMCTests(unittest.TestCase):
             self.assertEqual((res["open_access"], res["with_fulltext_sections"]), (1, 1))
             self.assertEqual(res["abstract_vs_fulltext"]["gap_in_abstract"], 0)
             self.assertEqual(res["abstract_vs_fulltext"]["gap_in_fulltext"], 1)
+            self.assertEqual(res["best_available"], {"papers": 1, "with_gap": 1, "share": 1.0})
 
     def test_aws_fulltext_latest_version(self):
         listing = (b'<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">'

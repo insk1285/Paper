@@ -218,6 +218,9 @@ def analyze(key):
     ft = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "examples": []})
     n_ft = n_ft_gap = n_ab_gap = n_either = 0
     found_only_in_fulltext = []
+    # one verdict per paper: full text when we have it, otherwise the abstract
+    best = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "from_fulltext": 0, "examples": []})
+    n_best = n_best_gap = 0
     for pmid, r in recs.items():
         q, x, p = deep5.facets(r, key); m = deep5.methods_of(r)
         labels = ["all"] + ["q:" + a for a in q] + ["m:" + a for a in m] + ["x:" + a for a in x] + ["p:" + a for a in p]
@@ -226,7 +229,15 @@ def analyze(key):
         if c is not None and yr:
             for lab in labels: cites[lab].append(c / max(1, 2026 - yr))  # citations per year since publication
         s = secs.get(pmid)
-        if not s or not s["sections"]: continue
+        if not s or not s["sections"]:
+            if r["abstract"]:
+                ab = [st for st in statements(r) if remaining(st)]
+                n_best += 1; n_best_gap += bool(ab)
+                for lab in labels:
+                    e = best[lab]; e["papers"] += 1; e["with_gap"] += bool(ab)
+                    if ab and len(e["examples"]) < 6:
+                        e["examples"].append({"pmid": pmid, "year": r["year"], "source": "abstract", "sentence": ab[0]["sentence"][:300]})
+            continue
         n_ft += 1
         xml = raw_xml(key, s.get("pmcid", ""))
         try: g = fulltext_gaps(s, r["year"], key, xml)
@@ -236,6 +247,11 @@ def analyze(key):
         n_ab_gap += bool(ab); n_either += bool(g or ab)
         if g and not ab and len(found_only_in_fulltext) < 25:
             found_only_in_fulltext.append({"pmid": pmid, "year": r["year"], "sentence": g[0]["sentence"][:300]})
+        n_best += 1; n_best_gap += bool(g)
+        for lab in labels:
+            e = best[lab]; e["papers"] += 1; e["with_gap"] += bool(g); e["from_fulltext"] += 1
+            if g and len(e["examples"]) < 6:
+                e["examples"].append({"pmid": pmid, "year": r["year"], "source": "fulltext", "sentence": g[0]["sentence"][:300]})
         for lab in labels:
             e = ft[lab]; e["papers"] += 1; e["with_gap"] += bool(g)
             if g and len(e["examples"]) < 6:
@@ -250,12 +266,24 @@ def analyze(key):
             gap_rows.append({"facet": k, "papers": e["papers"], "with_gap": e["with_gap"], "share": round(sh, 3),
                              "vs_disease": round(sh / base, 2) if base else None, "examples": e["examples"]})
     gap_rows.sort(key=lambda z: -z["share"])
-    res = {"version": "deep5-pmc-v2", "disease": key, "papers": len(recs), "with_meta": len(metas),
+    bbase = n_best_gap / n_best if n_best else 0
+    best_rows = []
+    for k, e in best.items():
+        if e["papers"] >= 50:
+            sh = e["with_gap"] / e["papers"]
+            best_rows.append({"facet": k, "papers": e["papers"], "with_gap": e["with_gap"], "share": round(sh, 3),
+                              "vs_disease": round(sh / bbase, 2) if bbase else None,
+                              # full text finds more gaps, so a facet with more open access reads higher
+                              "fulltext_share": round(e["from_fulltext"] / e["papers"], 3), "examples": e["examples"]})
+    best_rows.sort(key=lambda z: -z["share"])
+    res = {"version": "deep5-pmc-v3", "disease": key, "papers": len(recs), "with_meta": len(metas),
            "open_access": sum(1 for r in metas.values() if r.get("oa")), "with_fulltext_sections": n_ft,
            "fulltext_gap_share": round(base, 3),
            # same open-access papers, abstract only vs discussion/limitations sections
            "abstract_vs_fulltext": {"papers": n_ft, "gap_in_abstract": n_ab_gap, "gap_in_fulltext": n_ft_gap,
-                                    "gap_in_either": n_either, "fulltext_only_examples": found_only_in_fulltext}, "citations_by_facet": cite_rows[:200], "fulltext_gap_by_facet": gap_rows[:150]}
+                                    "gap_in_either": n_either, "fulltext_only_examples": found_only_in_fulltext}, 
+           "best_available": {"papers": n_best, "with_gap": n_best_gap, "share": round(bbase, 3)},
+           "best_available_gap_by_facet": best_rows[:150], "citations_by_facet": cite_rows[:200], "fulltext_gap_by_facet": gap_rows[:150]}
     d = deep5.OUT / key; d.mkdir(parents=True, exist_ok=True)
     (d / "pmc_summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(key, "papers", len(recs), "meta", len(metas), "oa", res["open_access"], "fulltext", n_ft, "gap share", res["fulltext_gap_share"], flush=True)
