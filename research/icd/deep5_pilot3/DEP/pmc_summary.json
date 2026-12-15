@@ -1,0 +1,2502 @@
+{
+ "version": "deep5-pmc-v3",
+ "disease": "DEP",
+ "papers": 1471,
+ "with_meta": 1471,
+ "open_access": 580,
+ "with_fulltext_sections": 561,
+ "fulltext_gap_share": 0.556,
+ "abstract_vs_fulltext": {
+  "papers": 561,
+  "gap_in_abstract": 78,
+  "gap_in_fulltext": 312,
+  "gap_in_either": 332,
+  "fulltext_only_examples": [
+   {
+    "pmid": "38194498",
+    "year": "2025",
+    "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+   },
+   {
+    "pmid": "38603522",
+    "year": "2025",
+    "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+   },
+   {
+    "pmid": "38971895",
+    "year": "2025",
+    "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+   },
+   {
+    "pmid": "39248306",
+    "year": "2025",
+    "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+   },
+   {
+    "pmid": "39307923",
+    "year": "2025",
+    "sentence": "Furthermore, we did not differentiate between dementia types due to data limitations stemming from a lack of information on imaging findings, laboratory data, and symptoms/signs, which constrained a more detailed interpretation of the study results."
+   },
+   {
+    "pmid": "39318215",
+    "year": "2025",
+    "sentence": "Hence, future research should focus on uncovering the molecular mechanisms that drive this interaction to better understand these conditions and identify potential therapeutic targets."
+   },
+   {
+    "pmid": "39432746",
+    "year": "2025",
+    "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+   },
+   {
+    "pmid": "39433921",
+    "year": "2025",
+    "sentence": "An effect of sex or gender on clinical efficacy was not expected, although this warrants further investigation."
+   },
+   {
+    "pmid": "39469979",
+    "year": "2025",
+    "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+   },
+   {
+    "pmid": "39589015",
+    "year": "2025",
+    "sentence": "It has been argued that such interpretations require further strong assumptions,42 which may not be satisfied in the context of our study."
+   },
+   {
+    "pmid": "39613493",
+    "year": "2025",
+    "sentence": "Therefore, future studies should include a wide range of MDD subtypes to improve the identification of more reliable biomarkers."
+   },
+   {
+    "pmid": "39701054",
+    "year": "2025",
+    "sentence": "If effective, the treatment could offer a new management approach, with further research needed to evaluate ketogenic therapies in routine clinical practice."
+   },
+   {
+    "pmid": "39739535",
+    "year": "2025",
+    "sentence": "Therefore, we suggest that future research should use both blank control and pharmacological interventions in the control group."
+   },
+   {
+    "pmid": "39756801",
+    "year": "2025",
+    "sentence": "These factors may influence recurrence patterns and warrant further investigation."
+   },
+   {
+    "pmid": "39762950",
+    "year": "2025",
+    "sentence": "Future research should utilize longitudinal designs and comprehensive clinical trials to assess variables that could affect these relationships and determine whether emotional reactivity and PRL are risk factors for suicidal ideation."
+   },
+   {
+    "pmid": "39773190",
+    "year": "2025",
+    "sentence": "This could be due to the favorable sedative effect, but it also suggests that the amount of esketamine employed in this experiment might not be the ideal dose for epidural labor analgesia, and future prospective studies are needed."
+   },
+   {
+    "pmid": "39773691",
+    "year": "2025",
+    "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+   },
+   {
+    "pmid": "39774242",
+    "year": "2025",
+    "sentence": "First, the sample size was limited, and expanding the sample size in future studies could enhance the robustness of the results."
+   },
+   {
+    "pmid": "39789071",
+    "year": "2025",
+    "sentence": "Future studies should address the long-term efficacy, potential tolerance, and safety of Sugemule-7 to better understand its clinical application, especially in patients requiring prolonged treatment."
+   },
+   {
+    "pmid": "39789491",
+    "year": "2025",
+    "sentence": "Therefore, future research could explore the factors that influence suicide patterns and explore ways to prevent them."
+   },
+   {
+    "pmid": "39797543",
+    "year": "2025",
+    "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+   },
+   {
+    "pmid": "39799114",
+    "year": "2025",
+    "sentence": "Future work could investigate patients’ responses to a standardised treatment regimen when feasible."
+   },
+   {
+    "pmid": "39802190",
+    "year": "2025",
+    "sentence": "We reason that the scarcity of diagnoses can be attributed to a lack of research into co-occurrence of signs."
+   },
+   {
+    "pmid": "39806393",
+    "year": "2025",
+    "sentence": "Addressing these limitations in future work will enhance the clinical utility of NLP models in psychiatry, enabling even more accurate and timely extraction of critical clinical features."
+   },
+   {
+    "pmid": "39810438",
+    "year": "2025",
+    "sentence": "Fifth, as this study focuses solely on data available on the All of Us research programme, future studies should reassess SDOH and mental health using other SDOH instruments (Moen et al., 2020)."
+   }
+  ]
+ },
+ "best_available": {
+  "papers": 1470,
+  "with_gap": 452,
+  "share": 0.307
+ },
+ "best_available_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 169,
+   "with_gap": 70,
+   "share": 0.414,
+   "vs_disease": 1.35,
+   "fulltext_share": 0.361,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "38969878",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Few studies examined preference heterogeneity with latent subgroups."
+    },
+    {
+     "pmid": "39303889",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to draw more conclusive insights and improve our understanding of interoception in mood disorders."
+    },
+    {
+     "pmid": "39424151",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should evaluate the gut microbiome profiles between depressive disorder diagnoses that may reveal potential differences and predictors of AD response, as well as new combinatorial therapeutics with agents (e.g., specific-strain probiotic adjunctive treatment) that can ameliorate micro"
+    },
+    {
+     "pmid": "39739535",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, we suggest that future research should use both blank control and pharmacological interventions in the control group."
+    }
+   ]
+  },
+  {
+   "facet": "x:Nerve Net",
+   "papers": 50,
+   "with_gap": 20,
+   "share": 0.4,
+   "vs_disease": 1.3,
+   "fulltext_share": 0.58,
+   "examples": [
+    {
+     "pmid": "39613493",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, future studies should include a wide range of MDD subtypes to improve the identification of more reliable biomarkers."
+    },
+    {
+     "pmid": "39864168",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Whether the WM signals are involved in the construction of the brain's reward circuitry requires further investigation."
+    },
+    {
+     "pmid": "40321221",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies could aim to clarify the causal direction of MFC changes, investigate the temporal dynamics of MFC in MDD, and explore potential therapeutic interventions that target specific alterations in cortical morphology–function relationships."
+    },
+    {
+     "pmid": "40328096",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future work should integrate structural, functional, and molecular data to identify clinically actionable biomarkers."
+    },
+    {
+     "pmid": "40636273",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should investigate the relationship between brain stimulation-induced functional reorganization and GSCORR alterations to provide novel insights into the mechanisms of MDD and its treatment."
+    },
+    {
+     "pmid": "40645040",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Additionally, recent work by Jennifer Felger has demonstrated ventral striatal imaging findings related to anhedonia and inflammation in MDD (Bekhbat et al., 2024, Bekhbat et al., 2022, Lucido et al., 2021), which were not explored in the present study."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 211,
+   "with_gap": 82,
+   "share": 0.389,
+   "vs_disease": 1.26,
+   "fulltext_share": 0.502,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39748788",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Although the accumulating research on the impacts of environmental change on depression and anxiety is filling important knowledge gaps, important questions remain, for example concerning the risk factors for the development of mental health disorders caused by ecological crises, tailored preventive"
+    },
+    {
+     "pmid": "39773190",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "This could be due to the favorable sedative effect, but it also suggests that the amount of esketamine employed in this experiment might not be the ideal dose for epidural labor analgesia, and future prospective studies are needed."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although limited evidence suggests that the microbiome may contribute to PDS via a potential relationship with antibiotics, this is an important area for future research."
+    },
+    {
+     "pmid": "39815363",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is required to confirm these phenotypic differences and their relevance to delayed sleep-wake phase disorder aetiology and treatment."
+    }
+   ]
+  },
+  {
+   "facet": "x:Mothers",
+   "papers": 65,
+   "with_gap": 25,
+   "share": 0.385,
+   "vs_disease": 1.25,
+   "fulltext_share": 0.4,
+   "examples": [
+    {
+     "pmid": "39864324",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should explore the nuances of participation in decision-making and how it impacts women's mental health."
+    },
+    {
+     "pmid": "39873833",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Our findings of a strong association between physical disability and PPD support the need for more research."
+    },
+    {
+     "pmid": "39885595",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should examine whether and how different types of support (independently and collectively) reduce PPD for adolescent mothers."
+    },
+    {
+     "pmid": "40100954",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Finally, future research may include other variables (e.g., breastfeeding practices, traditional or alternative practices during the postpartum period, social support from family members and friends, and financial and household characteristics) that could impact PBB and PPD."
+    },
+    {
+     "pmid": "40106445",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Furthermore, since the lack of data affected all participants in this wave, rather than a specific subset, we opted not to impute the missing values in order to prevent potential bias."
+    },
+    {
+     "pmid": "40162952",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although this study provides valuable insights into the risk factors for PPD in Kosovo, it has several limitations that warrant further research."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 307,
+   "with_gap": 114,
+   "share": 0.371,
+   "vs_disease": 1.21,
+   "fulltext_share": 0.44,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38603522",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    },
+    {
+     "pmid": "39307923",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Furthermore, we did not differentiate between dementia types due to data limitations stemming from a lack of information on imaging findings, laboratory data, and symptoms/signs, which constrained a more detailed interpretation of the study results."
+    },
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    }
+   ]
+  },
+  {
+   "facet": "x:Depression",
+   "papers": 228,
+   "with_gap": 83,
+   "share": 0.364,
+   "vs_disease": 1.18,
+   "fulltext_share": 0.474,
+   "examples": [
+    {
+     "pmid": "39318215",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Hence, future research should focus on uncovering the molecular mechanisms that drive this interaction to better understand these conditions and identify potential therapeutic targets."
+    },
+    {
+     "pmid": "39521033",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the mechanism of miRNAs' involvement in the pathological process of depression is not well understood."
+    },
+    {
+     "pmid": "39713871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "While progress has been made in understanding the gut-brain axis, more research is needed to clarify causative relationships and develop new treatments."
+    },
+    {
+     "pmid": "39797543",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+    },
+    {
+     "pmid": "39802190",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "We reason that the scarcity of diagnoses can be attributed to a lack of research into co-occurrence of signs."
+    },
+    {
+     "pmid": "39805502",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should incorporate a longer-term evaluation of its effects on infant behavioral and temperament outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 56,
+   "with_gap": 20,
+   "share": 0.357,
+   "vs_disease": 1.16,
+   "fulltext_share": 0.482,
+   "examples": [
+    {
+     "pmid": "39825246",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Hence, the scope of future studies should be expanded, and increase the diversity of the age and socio-economic background of the sample to improve our results’ applicability."
+    },
+    {
+     "pmid": "39873833",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Our findings of a strong association between physical disability and PPD support the need for more research."
+    },
+    {
+     "pmid": "39913542",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Pharmacotherapy may have influenced the results, and future studies should control for medication use or include it as a covariate to better isolate the effects of the MBBT intervention."
+    },
+    {
+     "pmid": "40315217",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore what proportion of people living with depression would meet the diagnostic criteria for PMD, and hence benefit from a different treatment approach."
+    },
+    {
+     "pmid": "41385534",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Similarly, in the present analysis, we only considered self-criticism as assessed by the TDEQ-SC, whereas future studies could also use the Forms of Self-criticizing/Attacking and Self-Reassuring Scale (FSCRS) [20]."
+    },
+    {
+     "pmid": "41417808",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Given the potential implications of maternal mental health difficulties for children [56,57], further research is needed on the parents’ perspectives on the interactions between parent mental health, parent-infant relationship and children’s development."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 231,
+   "with_gap": 79,
+   "share": 0.342,
+   "vs_disease": 1.11,
+   "fulltext_share": 0.403,
+   "examples": [
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39307923",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Furthermore, we did not differentiate between dementia types due to data limitations stemming from a lack of information on imaging findings, laboratory data, and symptoms/signs, which constrained a more detailed interpretation of the study results."
+    },
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is warranted to establish a definitive link between different mood episodes, severity of symptoms and neuroprogression, alongside exploring the impact of genetic predisposition and environmental factors on the development of neurobiological susceptibility to PD."
+    },
+    {
+     "pmid": "39589015",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "It has been argued that such interpretations require further strong assumptions,42 which may not be satisfied in the context of our study."
+    },
+    {
+     "pmid": "39725000",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There was a -2.44 point difference, favoring BL-rTMS (one-tailed lower 95 % CI = -4.19, p = 0.091 for non-inferiority), and non-inferiority of BL-TBS was not established."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 97,
+   "with_gap": 33,
+   "share": 0.34,
+   "vs_disease": 1.11,
+   "fulltext_share": 0.515,
+   "examples": [
+    {
+     "pmid": "39378915",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "We use GMV and fALFF for multimodal fusion shows promise, but requires further validation with other datasets and exploration of additional multimodal features."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These results suggest that future research may benefit from using machine learning algorithms incorporating multimodal data to predict pharmacotherapeutic treatment response in individuals with MDD."
+    },
+    {
+     "pmid": "39799114",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future work could investigate patients’ responses to a standardised treatment regimen when feasible."
+    },
+    {
+     "pmid": "39818338",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Lacking external validation, generalizability to other samples remains uncertain."
+    },
+    {
+     "pmid": "39855566",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "These insights underscore the need for further research into the links between oral health, mental health, and cognitive functions."
+    },
+    {
+     "pmid": "40014805",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Given the exploratory nature of this analysis and the aforementioned limitations, further research is needed to more definitively assess the impact of tDCS on sleep."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 198,
+   "with_gap": 65,
+   "share": 0.328,
+   "vs_disease": 1.07,
+   "fulltext_share": 0.394,
+   "examples": [
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    },
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39789491",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, future research could explore the factors that influence suicide patterns and explore ways to prevent them."
+    },
+    {
+     "pmid": "39810438",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Fifth, as this study focuses solely on data available on the All of Us research programme, future studies should reassess SDOH and mental health using other SDOH instruments (Moen et al., 2020)."
+    },
+    {
+     "pmid": "39820199",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should replicate our findings with multiple HC groups to clarify this issue."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    }
+   ]
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 171,
+   "with_gap": 56,
+   "share": 0.327,
+   "vs_disease": 1.07,
+   "fulltext_share": 0.468,
+   "examples": [
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    },
+    {
+     "pmid": "39773190",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "This could be due to the favorable sedative effect, but it also suggests that the amount of esketamine employed in this experiment might not be the ideal dose for epidural labor analgesia, and future prospective studies are needed."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although limited evidence suggests that the microbiome may contribute to PDS via a potential relationship with antibiotics, this is an important area for future research."
+    },
+    {
+     "pmid": "39805502",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should incorporate a longer-term evaluation of its effects on infant behavioral and temperament outcomes."
+    },
+    {
+     "pmid": "39819591",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore the cross-culture measurement invariance of EPDS via include women from different countries."
+    },
+    {
+     "pmid": "39837281",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More research is needed to confirm relationship between gut microbes and PPD and to gain the mechanistic understanding required to realize the therapeutic potential of microbiota-gut-brain axis in this mood disorder."
+    }
+   ]
+  },
+  {
+   "facet": "all",
+   "papers": 1470,
+   "with_gap": 452,
+   "share": 0.307,
+   "vs_disease": 1.0,
+   "fulltext_share": 0.382,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38277263",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The literature mainly discusses dissociation during esketamine treatment sessions, with limited data on differed spontaneous episodes."
+    },
+    {
+     "pmid": "38346242",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More research is necessary to recommend relaxation training as a primary and long-term treatment and to understand how it should be included in a comprehensive treatment plan."
+    },
+    {
+     "pmid": "38603522",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+    },
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 255,
+   "with_gap": 77,
+   "share": 0.302,
+   "vs_disease": 0.98,
+   "fulltext_share": 0.376,
+   "examples": [
+    {
+     "pmid": "39277032",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should elucidate the definitive genetic etiology of this familial coaggregation."
+    },
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39733498",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed with a larger sample size and longer follow-ups."
+    },
+    {
+     "pmid": "39756801",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These factors may influence recurrence patterns and warrant further investigation."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    }
+   ]
+  },
+  {
+   "facet": "x:Suicidal Ideation",
+   "papers": 53,
+   "with_gap": 16,
+   "share": 0.302,
+   "vs_disease": 0.98,
+   "fulltext_share": 0.377,
+   "examples": [
+    {
+     "pmid": "39762950",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should utilize longitudinal designs and comprehensive clinical trials to assess variables that could affect these relationships and determine whether emotional reactivity and PRL are risk factors for suicidal ideation."
+    },
+    {
+     "pmid": "39774242",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "First, the sample size was limited, and expanding the sample size in future studies could enhance the robustness of the results."
+    },
+    {
+     "pmid": "39806393",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Addressing these limitations in future work will enhance the clinical utility of NLP models in psychiatry, enabling even more accurate and timely extraction of critical clinical features."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    },
+    {
+     "pmid": "40168392",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should consider the utilization of more comprehensive diagnostic instruments and the inclusion of a broader spectrum of psychiatric conditions."
+    },
+    {
+     "pmid": "40636274",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future longitudinal and multimodal studies are warranted to clarify the mechanisms underlying these sex-specific pathways related to risk and expression of MDD and SI."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 176,
+   "with_gap": 53,
+   "share": 0.301,
+   "vs_disease": 0.98,
+   "fulltext_share": 0.324,
+   "examples": [
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39521033",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the mechanism of miRNAs' involvement in the pathological process of depression is not well understood."
+    },
+    {
+     "pmid": "39725000",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There was a -2.44 point difference, favoring BL-rTMS (one-tailed lower 95 % CI = -4.19, p = 0.091 for non-inferiority), and non-inferiority of BL-TBS was not established."
+    }
+   ]
+  },
+  {
+   "facet": "x:Major Depressive Disorder",
+   "papers": 864,
+   "with_gap": 253,
+   "share": 0.293,
+   "vs_disease": 0.95,
+   "fulltext_share": 0.354,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38603522",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+    },
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "38969878",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Few studies examined preference heterogeneity with latent subgroups."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39271063",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the need for further research hinders the ability to draw definitive conclusions."
+    }
+   ]
+  },
+  {
+   "facet": "x:Transcranial Magnetic Stimulation",
+   "papers": 55,
+   "with_gap": 16,
+   "share": 0.291,
+   "vs_disease": 0.95,
+   "fulltext_share": 0.309,
+   "examples": [
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39725000",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There was a -2.44 point difference, favoring BL-rTMS (one-tailed lower 95 % CI = -4.19, p = 0.091 for non-inferiority), and non-inferiority of BL-TBS was not established."
+    },
+    {
+     "pmid": "39772341",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Larger, double-blind sham-controlled trials are needed to confirm the response and remission rates observed in this study."
+    },
+    {
+     "pmid": "39793617",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should focus on elucidating the underlying mechanisms of rTMS efficacy and optimizing stimulation protocols, including the precise targeting of stimulation sites, as well as refining frequency, intensity, and duration parameters to better address cognitive impairment."
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    },
+    {
+     "pmid": "41248589",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should incorporate a sham-controlled condition to more rigorously assess rTMS effects and to distinguish genuine neural target engagement from placebo responses."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 214,
+   "with_gap": 62,
+   "share": 0.29,
+   "vs_disease": 0.94,
+   "fulltext_share": 0.383,
+   "examples": [
+    {
+     "pmid": "38346242",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More research is necessary to recommend relaxation training as a primary and long-term treatment and to understand how it should be included in a comprehensive treatment plan."
+    },
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39271063",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the need for further research hinders the ability to draw definitive conclusions."
+    },
+    {
+     "pmid": "39433921",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "An effect of sex or gender on clinical efficacy was not expected, although this warrants further investigation."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 232,
+   "with_gap": 67,
+   "share": 0.289,
+   "vs_disease": 0.94,
+   "fulltext_share": 0.319,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although limited evidence suggests that the microbiome may contribute to PDS via a potential relationship with antibiotics, this is an important area for future research."
+    },
+    {
+     "pmid": "39797543",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+    },
+    {
+     "pmid": "39805502",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should incorporate a longer-term evaluation of its effects on infant behavioral and temperament outcomes."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Bipolar Disorder",
+   "papers": 97,
+   "with_gap": 28,
+   "share": 0.289,
+   "vs_disease": 0.94,
+   "fulltext_share": 0.32,
+   "examples": [
+    {
+     "pmid": "39303889",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to draw more conclusive insights and improve our understanding of interoception in mood disorders."
+    },
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is warranted to establish a definitive link between different mood episodes, severity of symptoms and neuroprogression, alongside exploring the impact of genetic predisposition and environmental factors on the development of neurobiological susceptibility to PD."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    },
+    {
+     "pmid": "39809352",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should focus on whether a sustained decrease in Lp(a) levels could cause the development of mental disorders, and which target value is suitable for clinical practice."
+    },
+    {
+     "pmid": "39828023",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further experimental validation required to confirm the computational predictions."
+    },
+    {
+     "pmid": "39885092",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future work should include several measures of anhedonia to further disentangle the neural correlates of its anticipatory and consummatory facets."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 143,
+   "with_gap": 41,
+   "share": 0.287,
+   "vs_disease": 0.93,
+   "fulltext_share": 0.385,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39303889",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to draw more conclusive insights and improve our understanding of interoception in mood disorders."
+    },
+    {
+     "pmid": "39378915",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "We use GMV and fALFF for multimodal fusion shows promise, but requires further validation with other datasets and exploration of additional multimodal features."
+    },
+    {
+     "pmid": "39616866",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Our findings suggest an association between 5-HT4R signalling and changes in hippocampal volume in females with MDD during antidepressant treatment, highlighting the need for further investigation into the role of serotonergic mechanisms in hippocampal plasticity."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These results suggest that future research may benefit from using machine learning algorithms incorporating multimodal data to predict pharmacotherapeutic treatment response in individuals with MDD."
+    }
+   ]
+  },
+  {
+   "facet": "x:Brain",
+   "papers": 124,
+   "with_gap": 35,
+   "share": 0.282,
+   "vs_disease": 0.92,
+   "fulltext_share": 0.427,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "39713871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "While progress has been made in understanding the gut-brain axis, more research is needed to clarify causative relationships and develop new treatments."
+    },
+    {
+     "pmid": "39828676",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research is still needed for developing more effective, personalized treatment strategies for this devastating disorder."
+    },
+    {
+     "pmid": "39837281",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More research is needed to confirm relationship between gut microbes and PPD and to gain the mechanistic understanding required to realize the therapeutic potential of microbiota-gut-brain axis in this mood disorder."
+    },
+    {
+     "pmid": "40048476",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future work will explore the effect network simulation parameters on feature selection performance."
+    },
+    {
+     "pmid": "40328096",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future work should integrate structural, functional, and molecular data to identify clinically actionable biomarkers."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 111,
+   "with_gap": 30,
+   "share": 0.27,
+   "vs_disease": 0.88,
+   "fulltext_share": 0.315,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39819591",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore the cross-culture measurement invariance of EPDS via include women from different countries."
+    },
+    {
+     "pmid": "40225731",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Given the current lack of data from other medical centers (particularly, laboratory test data and treatment prescription data were difficult to obtain), this study is unable to verify the external validity of our model."
+    },
+    {
+     "pmid": "40384808",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research could employ a systematic stratified sampling method to broaden the sample coverage, ensuring the inclusion of adolescents from various age groups and backgrounds."
+    },
+    {
+     "pmid": "40421470",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "This limitation suggests that future research should further test the methodology on clinically verified individuals to assess its applicability in clinical settings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Anxiety",
+   "papers": 67,
+   "with_gap": 18,
+   "share": 0.269,
+   "vs_disease": 0.87,
+   "fulltext_share": 0.373,
+   "examples": [
+    {
+     "pmid": "39853314",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "-Patients with treatment-resistant depression (TRD) referred for ECT may experience anxiety.- Little is known about anxiety symptom changes during an ECT course.- Retrospective data was analyzed for 117 TRD patients during an acute ECT course.- Anxiety symptoms improved but not as robustly as depres"
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    },
+    {
+     "pmid": "39913542",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Pharmacotherapy may have influenced the results, and future studies should control for medication use or include it as a covariate to better isolate the effects of the MBBT intervention."
+    },
+    {
+     "pmid": "39923273",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "As behavioral measures are resource-intensive to collect, research is needed to establish whether the SPRS predicts anxious behavior and functional impairment in real-world settings, over and above easier-to-obtain self-report measures."
+    },
+    {
+     "pmid": "40168392",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should consider the utilization of more comprehensive diagnostic instruments and the inclusion of a broader spectrum of psychiatric conditions."
+    },
+    {
+     "pmid": "40384809",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should include multicenter cohorts with diverse ethnic and clinical backgrounds to validate and expand upon these results."
+    }
+   ]
+  },
+  {
+   "facet": "x:Antidepressive Agents",
+   "papers": 178,
+   "with_gap": 44,
+   "share": 0.247,
+   "vs_disease": 0.8,
+   "fulltext_share": 0.354,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39293608",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further considerations of the potential impact on trial design and analysis should be explored."
+    }
+   ]
+  },
+  {
+   "facet": "x:Anxiety Disorders",
+   "papers": 106,
+   "with_gap": 26,
+   "share": 0.245,
+   "vs_disease": 0.8,
+   "fulltext_share": 0.368,
+   "examples": [
+    {
+     "pmid": "39277032",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should elucidate the definitive genetic etiology of this familial coaggregation."
+    },
+    {
+     "pmid": "39748788",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Although the accumulating research on the impacts of environmental change on depression and anxiety is filling important knowledge gaps, important questions remain, for example concerning the risk factors for the development of mental health disorders caused by ecological crises, tailored preventive"
+    },
+    {
+     "pmid": "39789491",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, future research could explore the factors that influence suicide patterns and explore ways to prevent them."
+    },
+    {
+     "pmid": "39810438",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Fifth, as this study focuses solely on data available on the All of Us research programme, future studies should reassess SDOH and mental health using other SDOH instruments (Moen et al., 2020)."
+    },
+    {
+     "pmid": "39828235",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Exploratory analyses restricted to studies containing medicated MDD patients were inconclusive, and for medicated ADs patients, analyses were not possible due to insufficient data."
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 128,
+   "with_gap": 30,
+   "share": 0.234,
+   "vs_disease": 0.76,
+   "fulltext_share": 0.297,
+   "examples": [
+    {
+     "pmid": "38277263",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The literature mainly discusses dissociation during esketamine treatment sessions, with limited data on differed spontaneous episodes."
+    },
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39341294",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "It highlights the need for further research to improve and expand our knowledge of this innovative, more accessible, and cost-effective therapeutic approach."
+    },
+    {
+     "pmid": "39789071",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should address the long-term efficacy, potential tolerance, and safety of Sugemule-7 to better understand its clinical application, especially in patients requiring prolonged treatment."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Ketamine",
+   "papers": 61,
+   "with_gap": 14,
+   "share": 0.23,
+   "vs_disease": 0.75,
+   "fulltext_share": 0.262,
+   "examples": [
+    {
+     "pmid": "38277263",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The literature mainly discusses dissociation during esketamine treatment sessions, with limited data on differed spontaneous episodes."
+    },
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39341294",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "It highlights the need for further research to improve and expand our knowledge of this innovative, more accessible, and cost-effective therapeutic approach."
+    },
+    {
+     "pmid": "39773190",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "This could be due to the favorable sedative effect, but it also suggests that the amount of esketamine employed in this experiment might not be the ideal dose for epidural labor analgesia, and future prospective studies are needed."
+    },
+    {
+     "pmid": "39876682",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "These findings need to be considered in light of esketamine's abuse potential and the fact that long-term effects are still not fully known."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 76,
+   "with_gap": 16,
+   "share": 0.211,
+   "vs_disease": 0.68,
+   "fulltext_share": 0.211,
+   "examples": [
+    {
+     "pmid": "39318215",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Hence, future research should focus on uncovering the molecular mechanisms that drive this interaction to better understand these conditions and identify potential therapeutic targets."
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39521033",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the mechanism of miRNAs' involvement in the pathological process of depression is not well understood."
+    },
+    {
+     "pmid": "39756509",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the specific intervention targets and mechanisms of microglial activation pathways in neuroinflammation are still unclear."
+    },
+    {
+     "pmid": "39802190",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "We reason that the scarcity of diagnoses can be attributed to a lack of research into co-occurrence of signs."
+    },
+    {
+     "pmid": "39828676",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research is still needed for developing more effective, personalized treatment strategies for this devastating disorder."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cognitive Behavioral Therapy",
+   "papers": 54,
+   "with_gap": 9,
+   "share": 0.167,
+   "vs_disease": 0.54,
+   "fulltext_share": 0.296,
+   "examples": [
+    {
+     "pmid": "39303878",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further intentionally designed research is warranted to improve understanding of predictors, moderators, and mediators of patient outcomes based on treatment time of day and circadian phase and amplitude."
+    },
+    {
+     "pmid": "39862380",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Few studies examine the prospective relationships between depression and P300, especially in young children."
+    },
+    {
+     "pmid": "40458292",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "While our study expands on prior research by using a more diverse sample, further research is needed to assess dCBT-I's effectiveness in routine clinical settings."
+    },
+    {
+     "pmid": "40556954",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should aim for a more comprehensive and diversified sample selection, standardization of intervention protocols, and enhanced consistency in data sourcing."
+    },
+    {
+     "pmid": "40861245",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "More studies are warranted to further examine the effectiveness of CBT on adults with subclinical depression, particularly on young and middle-aged adults, to investigate the effectiveness of CBT on different stages of adulthood."
+    },
+    {
+     "pmid": "39557303",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, further studies are needed for deeper our comprehension of the efficacy of MCT in depression."
+    }
+   ]
+  }
+ ],
+ "citations_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 169,
+   "median_cites_per_year": 6.0
+  },
+  {
+   "facet": "x:Ketamine",
+   "papers": 61,
+   "median_cites_per_year": 5.0
+  },
+  {
+   "facet": "x:Suicidal Ideation",
+   "papers": 53,
+   "median_cites_per_year": 5.0
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 76,
+   "median_cites_per_year": 5.0
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 128,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "m:rct",
+   "papers": 214,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "x:Antidepressive Agents",
+   "papers": 178,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 143,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "x:Nerve Net",
+   "papers": 50,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "x:Bipolar Disorder",
+   "papers": 97,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "x:Transcranial Magnetic Stimulation",
+   "papers": 55,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "all",
+   "papers": 1471,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 307,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Depression",
+   "papers": 228,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "p:older",
+   "papers": 231,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 171,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Major Depressive Disorder",
+   "papers": 864,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Brain",
+   "papers": 124,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 97,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 211,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 232,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 198,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 177,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "p:child",
+   "papers": 255,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Anxiety Disorders",
+   "papers": 106,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Cognitive Behavioral Therapy",
+   "papers": 54,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Anxiety",
+   "papers": 67,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 111,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 56,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "x:Mothers",
+   "papers": 65,
+   "median_cites_per_year": 1.0
+  }
+ ],
+ "fulltext_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 61,
+   "with_gap": 42,
+   "share": 0.689,
+   "vs_disease": 1.24,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "39739535",
+     "year": "2025",
+     "sentence": "Therefore, we suggest that future research should use both blank control and pharmacological interventions in the control group."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    },
+    {
+     "pmid": "40017460",
+     "year": "2025",
+     "sentence": "Additionally, factors that play a moderating role (i.e., mitigating or exacerbating effect) in the association between maternal birth complications and PPD warrant additional investigation."
+    },
+    {
+     "pmid": "40089991",
+     "year": "2025",
+     "sentence": "However, high methodological variability remains across studies, underscoring the need for further research to refine its potential benefits and limitations."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 74,
+   "with_gap": 47,
+   "share": 0.635,
+   "vs_disease": 1.14,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although limited evidence suggests that the microbiome may contribute to PDS via a potential relationship with antibiotics, this is an important area for future research."
+    },
+    {
+     "pmid": "39797543",
+     "year": "2025",
+     "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+    },
+    {
+     "pmid": "39825246",
+     "year": "2025",
+     "sentence": "Hence, the scope of future studies should be expanded, and increase the diversity of the age and socio-economic background of the sample to improve our results’ applicability."
+    },
+    {
+     "pmid": "39855655",
+     "year": "2025",
+     "sentence": "Future research could address these limitations by conducting multicentre studies that incorporate a wide range of cultural and socioeconomic backgrounds."
+    },
+    {
+     "pmid": "39856085",
+     "year": "2025",
+     "sentence": "Future research should focus on personalized medicine, considering genetic, environmental, and lifestyle factors that influence both conditions."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 106,
+   "with_gap": 66,
+   "share": 0.623,
+   "vs_disease": 1.12,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39773190",
+     "year": "2025",
+     "sentence": "This could be due to the favorable sedative effect, but it also suggests that the amount of esketamine employed in this experiment might not be the ideal dose for epidural labor analgesia, and future prospective studies are needed."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although limited evidence suggests that the microbiome may contribute to PDS via a potential relationship with antibiotics, this is an important area for future research."
+    },
+    {
+     "pmid": "39838355",
+     "year": "2025",
+     "sentence": "When comparing the baseline characteristics of participants included and excluded in the final analyses, we found that women being excluded from the study, due to either the lack of information on PPD or other reasons, were more like to be younger, non-white, higher educated, unemployed, with higher"
+    },
+    {
+     "pmid": "39855655",
+     "year": "2025",
+     "sentence": "Future research could address these limitations by conducting multicentre studies that incorporate a wide range of cultural and socioeconomic backgrounds."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 78,
+   "with_gap": 47,
+   "share": 0.603,
+   "vs_disease": 1.08,
+   "examples": [
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    },
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39789491",
+     "year": "2025",
+     "sentence": "Therefore, future research could explore the factors that influence suicide patterns and explore ways to prevent them."
+    },
+    {
+     "pmid": "39810438",
+     "year": "2025",
+     "sentence": "Fifth, as this study focuses solely on data available on the All of Us research programme, future studies should reassess SDOH and mental health using other SDOH instruments (Moen et al., 2020)."
+    },
+    {
+     "pmid": "39820199",
+     "year": "2025",
+     "sentence": "Future research should replicate our findings with multiple HC groups to clarify this issue."
+    },
+    {
+     "pmid": "39855655",
+     "year": "2025",
+     "sentence": "Future research could address these limitations by conducting multicentre studies that incorporate a wide range of cultural and socioeconomic backgrounds."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 35,
+   "with_gap": 21,
+   "share": 0.6,
+   "vs_disease": 1.08,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39819591",
+     "year": "2025",
+     "sentence": "Future research should explore the cross-culture measurement invariance of EPDS via include women from different countries."
+    },
+    {
+     "pmid": "40225731",
+     "year": "2025",
+     "sentence": "Given the current lack of data from other medical centers (particularly, laboratory test data and treatment prescription data were difficult to obtain), this study is unable to verify the external validity of our model."
+    },
+    {
+     "pmid": "40384808",
+     "year": "2025",
+     "sentence": "Future research could employ a systematic stratified sampling method to broaden the sample coverage, ensuring the inclusion of adolescents from various age groups and backgrounds."
+    },
+    {
+     "pmid": "40421470",
+     "year": "2025",
+     "sentence": "This limitation suggests that future research should further test the methodology on clinically verified individuals to assess its applicability in clinical settings."
+    },
+    {
+     "pmid": "40444180",
+     "year": "2025",
+     "sentence": "The central aim of this work was to demonstrate that a carefully planned and targeted protocol can yield meaningful results even with limited data."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 55,
+   "with_gap": 33,
+   "share": 0.6,
+   "vs_disease": 1.08,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "These results suggest that future research may benefit from using machine learning algorithms incorporating multimodal data to predict pharmacotherapeutic treatment response in individuals with MDD."
+    },
+    {
+     "pmid": "39820199",
+     "year": "2025",
+     "sentence": "Future research should replicate our findings with multiple HC groups to clarify this issue."
+    },
+    {
+     "pmid": "39864168",
+     "year": "2025",
+     "sentence": "Whether the WM signals are involved in the construction of the brain's reward circuitry requires further investigation."
+    },
+    {
+     "pmid": "39885092",
+     "year": "2025",
+     "sentence": "Future work should include several measures of anhedonia to further disentangle the neural correlates of its anticipatory and consummatory facets."
+    },
+    {
+     "pmid": "40048476",
+     "year": "2025",
+     "sentence": "Future work will explore the effect network simulation parameters on feature selection performance."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 135,
+   "with_gap": 78,
+   "share": 0.578,
+   "vs_disease": 1.04,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38603522",
+     "year": "2025",
+     "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+    },
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    },
+    {
+     "pmid": "39307923",
+     "year": "2025",
+     "sentence": "Furthermore, we did not differentiate between dementia types due to data limitations stemming from a lack of information on imaging findings, laboratory data, and symptoms/signs, which constrained a more detailed interpretation of the study results."
+    },
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    },
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    }
+   ]
+  },
+  {
+   "facet": "x:Major Depressive Disorder",
+   "papers": 306,
+   "with_gap": 172,
+   "share": 0.562,
+   "vs_disease": 1.01,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38603522",
+     "year": "2025",
+     "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+    },
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "39307923",
+     "year": "2025",
+     "sentence": "Furthermore, we did not differentiate between dementia types due to data limitations stemming from a lack of information on imaging findings, laboratory data, and symptoms/signs, which constrained a more detailed interpretation of the study results."
+    },
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    },
+    {
+     "pmid": "39433921",
+     "year": "2025",
+     "sentence": "An effect of sex or gender on clinical efficacy was not expected, although this warrants further investigation."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 50,
+   "with_gap": 28,
+   "share": 0.56,
+   "vs_disease": 1.01,
+   "examples": [
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "These results suggest that future research may benefit from using machine learning algorithms incorporating multimodal data to predict pharmacotherapeutic treatment response in individuals with MDD."
+    },
+    {
+     "pmid": "39799114",
+     "year": "2025",
+     "sentence": "Future work could investigate patients’ responses to a standardised treatment regimen when feasible."
+    },
+    {
+     "pmid": "40014805",
+     "year": "2025",
+     "sentence": "Given the exploratory nature of this analysis and the aforementioned limitations, further research is needed to more definitively assess the impact of tDCS on sleep."
+    },
+    {
+     "pmid": "40048476",
+     "year": "2025",
+     "sentence": "Future work will explore the effect network simulation parameters on feature selection performance."
+    },
+    {
+     "pmid": "40225731",
+     "year": "2025",
+     "sentence": "Given the current lack of data from other medical centers (particularly, laboratory test data and treatment prescription data were difficult to obtain), this study is unable to verify the external validity of our model."
+    },
+    {
+     "pmid": "40367215",
+     "year": "2025",
+     "sentence": "While this study provides promising preliminary evidence, further research is needed to fully elucidate the complex interplay between mitochondrial peptides, clinical factors, and depression."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 93,
+   "with_gap": 52,
+   "share": 0.559,
+   "vs_disease": 1.01,
+   "examples": [
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    },
+    {
+     "pmid": "39307923",
+     "year": "2025",
+     "sentence": "Furthermore, we did not differentiate between dementia types due to data limitations stemming from a lack of information on imaging findings, laboratory data, and symptoms/signs, which constrained a more detailed interpretation of the study results."
+    },
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "sentence": "Further research is warranted to establish a definitive link between different mood episodes, severity of symptoms and neuroprogression, alongside exploring the impact of genetic predisposition and environmental factors on the development of neurobiological susceptibility to PD."
+    },
+    {
+     "pmid": "39589015",
+     "year": "2025",
+     "sentence": "It has been argued that such interpretations require further strong assumptions,42 which may not be satisfied in the context of our study."
+    },
+    {
+     "pmid": "39797543",
+     "year": "2025",
+     "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+    },
+    {
+     "pmid": "39810438",
+     "year": "2025",
+     "sentence": "Fifth, as this study focuses solely on data available on the All of Us research programme, future studies should reassess SDOH and mental health using other SDOH instruments (Moen et al., 2020)."
+    }
+   ]
+  },
+  {
+   "facet": "all",
+   "papers": 561,
+   "with_gap": 312,
+   "share": 0.556,
+   "vs_disease": 1.0,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38603522",
+     "year": "2025",
+     "sentence": "The complexities of these relationships and how they interact to shape resilience in high-risk circumstances warrant further investigation."
+    },
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 96,
+   "with_gap": 53,
+   "share": 0.552,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "39469979",
+     "year": "2025",
+     "sentence": "When analyses required independent subjects, however, we were forced to identify the “primary caregiver.” Parenting for many of these families is a joint venture and may be impossible to truly define the “primary caregiver.” As 75% of caregivers were female, we used mothers as the “primary caregiver"
+    },
+    {
+     "pmid": "39756801",
+     "year": "2025",
+     "sentence": "These factors may influence recurrence patterns and warrant further investigation."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    },
+    {
+     "pmid": "39885092",
+     "year": "2025",
+     "sentence": "Future work should include several measures of anhedonia to further disentangle the neural correlates of its anticipatory and consummatory facets."
+    },
+    {
+     "pmid": "39885595",
+     "year": "2025",
+     "sentence": "Future research should examine whether and how different types of support (independently and collectively) reduce PPD for adolescent mothers."
+    },
+    {
+     "pmid": "39965009",
+     "year": "2025",
+     "sentence": "Therefore, alteration of the M1 could be state-independent, but more studies are warranted to examine this hypothesis."
+    }
+   ]
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 80,
+   "with_gap": 44,
+   "share": 0.55,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "39432746",
+     "year": "2025",
+     "sentence": "Our study had some limitations, including the small sample size, the lack of information about previous use of vitamin D or calcium, diet composition, skin tone, or the amount of sun exposure that could alter vitamin D levels."
+    },
+    {
+     "pmid": "39773190",
+     "year": "2025",
+     "sentence": "This could be due to the favorable sedative effect, but it also suggests that the amount of esketamine employed in this experiment might not be the ideal dose for epidural labor analgesia, and future prospective studies are needed."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although limited evidence suggests that the microbiome may contribute to PDS via a potential relationship with antibiotics, this is an important area for future research."
+    },
+    {
+     "pmid": "39819591",
+     "year": "2025",
+     "sentence": "Future research should explore the cross-culture measurement invariance of EPDS via include women from different countries."
+    },
+    {
+     "pmid": "39869891",
+     "year": "2025",
+     "sentence": "Future studies will be necessary to further refine the app’s features and evaluate its long-term impact on maternal mental health outcomes."
+    },
+    {
+     "pmid": "39885595",
+     "year": "2025",
+     "sentence": "Future research should examine whether and how different types of support (independently and collectively) reduce PPD for adolescent mothers."
+    }
+   ]
+  },
+  {
+   "facet": "x:Brain",
+   "papers": 53,
+   "with_gap": 29,
+   "share": 0.547,
+   "vs_disease": 0.98,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "Future studies may want to consider that MDD symptomatology and their neurobiological underpinnings can differ strongly between individuals [91–93]."
+    },
+    {
+     "pmid": "39828676",
+     "year": "2025",
+     "sentence": "Future research is still needed for developing more effective, personalized treatment strategies for this devastating disorder."
+    },
+    {
+     "pmid": "40048476",
+     "year": "2025",
+     "sentence": "Future work will explore the effect network simulation parameters on feature selection performance."
+    },
+    {
+     "pmid": "40328096",
+     "year": "2025",
+     "sentence": "Future work should integrate structural, functional, and molecular data to identify clinically actionable biomarkers."
+    },
+    {
+     "pmid": "40556954",
+     "year": "2025",
+     "sentence": "Future studies should aim for a more comprehensive and diversified sample selection, standardization of intervention protocols, and enhanced consistency in data sourcing."
+    },
+    {
+     "pmid": "40636273",
+     "year": "2025",
+     "sentence": "Future studies should investigate the relationship between brain stimulation-induced functional reorganization and GSCORR alterations to provide novel insights into the mechanisms of MDD and its treatment."
+    }
+   ]
+  },
+  {
+   "facet": "x:Depression",
+   "papers": 108,
+   "with_gap": 59,
+   "share": 0.546,
+   "vs_disease": 0.98,
+   "examples": [
+    {
+     "pmid": "39318215",
+     "year": "2025",
+     "sentence": "Hence, future research should focus on uncovering the molecular mechanisms that drive this interaction to better understand these conditions and identify potential therapeutic targets."
+    },
+    {
+     "pmid": "39797543",
+     "year": "2025",
+     "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+    },
+    {
+     "pmid": "39802190",
+     "year": "2025",
+     "sentence": "We reason that the scarcity of diagnoses can be attributed to a lack of research into co-occurrence of signs."
+    },
+    {
+     "pmid": "39825246",
+     "year": "2025",
+     "sentence": "Hence, the scope of future studies should be expanded, and increase the diversity of the age and socio-economic background of the sample to improve our results’ applicability."
+    },
+    {
+     "pmid": "39831784",
+     "year": "2025",
+     "sentence": "Further validation is warranted by large-scale and international prospective studies."
+    },
+    {
+     "pmid": "39856085",
+     "year": "2025",
+     "sentence": "Future research should focus on personalized medicine, considering genetic, environmental, and lifestyle factors that influence both conditions."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 57,
+   "with_gap": 30,
+   "share": 0.526,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "39248306",
+     "year": "2025",
+     "sentence": "Future research should employ longitudinal studies with larger, more diverse cohorts to validate and expand upon our findings."
+    },
+    {
+     "pmid": "39797543",
+     "year": "2025",
+     "sentence": "Although it would lack the ability to make causal inferences, future research could compare the extent to which clients perceive their therapists engage in disclosure during real therapy sessions and assess the relationships between this and key therapy outcomes."
+    },
+    {
+     "pmid": "39825246",
+     "year": "2025",
+     "sentence": "Hence, the scope of future studies should be expanded, and increase the diversity of the age and socio-economic background of the sample to improve our results’ applicability."
+    },
+    {
+     "pmid": "39856085",
+     "year": "2025",
+     "sentence": "Future research should focus on personalized medicine, considering genetic, environmental, and lifestyle factors that influence both conditions."
+    },
+    {
+     "pmid": "40089989",
+     "year": "2025",
+     "sentence": "This study, a pioneer in examining BDNF levels in MST, indicates the need for further research to understand the neurotrophic underpinnings of convulsive therapies."
+    }
+   ]
+  },
+  {
+   "facet": "x:Bipolar Disorder",
+   "papers": 31,
+   "with_gap": 15,
+   "share": 0.484,
+   "vs_disease": 0.87,
+   "examples": [
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "sentence": "Further research is warranted to establish a definitive link between different mood episodes, severity of symptoms and neuroprogression, alongside exploring the impact of genetic predisposition and environmental factors on the development of neurobiological susceptibility to PD."
+    },
+    {
+     "pmid": "39773691",
+     "year": "2025",
+     "sentence": "Future research should focus on addressing these limitations by conducting large-scale prospective studies with standardized methodologies and rigorous assessment tools."
+    },
+    {
+     "pmid": "39885092",
+     "year": "2025",
+     "sentence": "Future work should include several measures of anhedonia to further disentangle the neural correlates of its anticipatory and consummatory facets."
+    },
+    {
+     "pmid": "39890755",
+     "year": "2025",
+     "sentence": "Future studies should aim to account for hospital variables such as location, size, or type."
+    },
+    {
+     "pmid": "39965009",
+     "year": "2025",
+     "sentence": "Therefore, alteration of the M1 could be state-independent, but more studies are warranted to examine this hypothesis."
+    },
+    {
+     "pmid": "40225731",
+     "year": "2025",
+     "sentence": "Given the current lack of data from other medical centers (particularly, laboratory test data and treatment prescription data were difficult to obtain), this study is unable to verify the external validity of our model."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 82,
+   "with_gap": 37,
+   "share": 0.451,
+   "vs_disease": 0.81,
+   "examples": [
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39433921",
+     "year": "2025",
+     "sentence": "An effect of sex or gender on clinical efficacy was not expected, although this warrants further investigation."
+    },
+    {
+     "pmid": "39701054",
+     "year": "2025",
+     "sentence": "If effective, the treatment could offer a new management approach, with further research needed to evaluate ketogenic therapies in routine clinical practice."
+    },
+    {
+     "pmid": "39739535",
+     "year": "2025",
+     "sentence": "Therefore, we suggest that future research should use both blank control and pharmacological interventions in the control group."
+    },
+    {
+     "pmid": "39809704",
+     "year": "2025",
+     "sentence": "Future studies should consider alternative sham protocols or additional measures to enhance blinding integrity over longer treatment durations."
+    },
+    {
+     "pmid": "39869891",
+     "year": "2025",
+     "sentence": "Future studies will be necessary to further refine the app’s features and evaluate its long-term impact on maternal mental health outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 38,
+   "with_gap": 17,
+   "share": 0.447,
+   "vs_disease": 0.8,
+   "examples": [
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39789071",
+     "year": "2025",
+     "sentence": "Future studies should address the long-term efficacy, potential tolerance, and safety of Sugemule-7 to better understand its clinical application, especially in patients requiring prolonged treatment."
+    },
+    {
+     "pmid": "40197184",
+     "year": "2025",
+     "sentence": "A major limitation of the study was the lack of information on genetic variants of CYP450 involved in esketamine metabolism, and the presence of additional drugs, such as valproate, atorvastatine, oxcarbazepine, or prednisone, which might have influenced esketamine metabolism and/or elimination, con"
+    },
+    {
+     "pmid": "40305443",
+     "year": "2025",
+     "sentence": "Future research should evaluate the causal effect of USPSTF and American College of Obstetrics and Gynecology depression screening guidelines on depression and treatment trends in perinatal populations within the US, particularly whether such guidelines led to meaningful change in mental health serv"
+    },
+    {
+     "pmid": "41064358",
+     "year": "2025",
+     "sentence": "Our findings raise questions regarding the use of TH in TRD across Europe and highlight the need for further studies investigating TH as an augmentation agent in TRD, as well as a consensus position from both endocrinology and psychiatry bodies regarding the use of TH in TRD."
+    },
+    {
+     "pmid": "38874288",
+     "year": "2025",
+     "sentence": "Considering the results of this study, factors predicting hypnotics use in depression should be further investigated."
+    }
+   ]
+  },
+  {
+   "facet": "x:Anxiety Disorders",
+   "papers": 39,
+   "with_gap": 17,
+   "share": 0.436,
+   "vs_disease": 0.78,
+   "examples": [
+    {
+     "pmid": "39789491",
+     "year": "2025",
+     "sentence": "Therefore, future research could explore the factors that influence suicide patterns and explore ways to prevent them."
+    },
+    {
+     "pmid": "39810438",
+     "year": "2025",
+     "sentence": "Fifth, as this study focuses solely on data available on the All of Us research programme, future studies should reassess SDOH and mental health using other SDOH instruments (Moen et al., 2020)."
+    },
+    {
+     "pmid": "39890755",
+     "year": "2025",
+     "sentence": "Future studies should aim to account for hospital variables such as location, size, or type."
+    },
+    {
+     "pmid": "39913542",
+     "year": "2025",
+     "sentence": "Pharmacotherapy may have influenced the results, and future studies should control for medication use or include it as a covariate to better isolate the effects of the MBBT intervention."
+    },
+    {
+     "pmid": "40384809",
+     "year": "2025",
+     "sentence": "Future studies should include multicenter cohorts with diverse ethnic and clinical backgrounds to validate and expand upon these results."
+    },
+    {
+     "pmid": "40421470",
+     "year": "2025",
+     "sentence": "This limitation suggests that future research should further test the methodology on clinically verified individuals to assess its applicability in clinical settings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Antidepressive Agents",
+   "papers": 63,
+   "with_gap": 26,
+   "share": 0.413,
+   "vs_disease": 0.74,
+   "examples": [
+    {
+     "pmid": "38194498",
+     "year": "2025",
+     "sentence": "To be able to detect more accurately the prevalence of non-adherence in subjects with depression, future research should focus on standardizing methods to evaluate adherence to medication in order identify and understand the factors associated with non-adherence and, based on this, apply case-specif"
+    },
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Focusing on concomitant anxiety levels/comorbidity, we found contrasting results, so further studies are needed."
+    },
+    {
+     "pmid": "38971895",
+     "year": "2025",
+     "sentence": "Further studies are necessary to improve the generalizability of our findings regarding the sustained antidepressant and antisuicidal effects of repeated ketamine infusions."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "These results suggest that future research may benefit from using machine learning algorithms incorporating multimodal data to predict pharmacotherapeutic treatment response in individuals with MDD."
+    },
+    {
+     "pmid": "39799114",
+     "year": "2025",
+     "sentence": "Future work could investigate patients’ responses to a standardised treatment regimen when feasible."
+    },
+    {
+     "pmid": "39911446",
+     "year": "2025",
+     "sentence": "Although the mechanism of BDNF alteration remains unclear, the BDNF-mediated signaling pathway is clearly involved in the structural effects of stress induction."
+    }
+   ]
+  }
+ ]
+}

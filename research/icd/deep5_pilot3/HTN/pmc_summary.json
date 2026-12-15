@@ -1,0 +1,3665 @@
+{
+ "version": "deep5-pmc-v3",
+ "disease": "HTN",
+ "papers": 2284,
+ "with_meta": 2284,
+ "open_access": 1119,
+ "with_fulltext_sections": 1096,
+ "fulltext_gap_share": 0.479,
+ "abstract_vs_fulltext": {
+  "papers": 1096,
+  "gap_in_abstract": 125,
+  "gap_in_fulltext": 525,
+  "gap_in_either": 581,
+  "fulltext_only_examples": [
+   {
+    "pmid": "38321706",
+    "year": "2025",
+    "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+   },
+   {
+    "pmid": "39092653",
+    "year": "2025",
+    "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+   },
+   {
+    "pmid": "39151099",
+    "year": "2025",
+    "sentence": "However, the function of CBX5 in PH remains unclear."
+   },
+   {
+    "pmid": "39249125",
+    "year": "2025",
+    "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+   },
+   {
+    "pmid": "39269593",
+    "year": "2025",
+    "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+   },
+   {
+    "pmid": "39351689",
+    "year": "2025",
+    "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+   },
+   {
+    "pmid": "39406205",
+    "year": "2025",
+    "sentence": "However, further studies are required to validate these findings in humans."
+   },
+   {
+    "pmid": "39415465",
+    "year": "2025",
+    "sentence": "Future studies should examine the effects of higher intensity interventions, possibly through combined virtual and in‐person activities that are adapted to the preferences and autonomy level of each participant, to further improve health among PWID."
+   },
+   {
+    "pmid": "39428710",
+    "year": "2025",
+    "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+   },
+   {
+    "pmid": "39463432",
+    "year": "2025",
+    "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+   },
+   {
+    "pmid": "39468693",
+    "year": "2025",
+    "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+   },
+   {
+    "pmid": "39480141",
+    "year": "2025",
+    "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+   },
+   {
+    "pmid": "39484785",
+    "year": "2025",
+    "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+   },
+   {
+    "pmid": "39499035",
+    "year": "2025",
+    "sentence": "Future studies should obtain contextual information regarding these patient‐ and physician‐level characteristics from progress notes or other sources to further define reasons for TI in older adults."
+   },
+   {
+    "pmid": "39516368",
+    "year": "2025",
+    "sentence": "It remains unclear whether the present findings can be applied to elderly people, women, or individuals of other ethnicities, although we observed no interaction by gender or age in the stratified analyses."
+   },
+   {
+    "pmid": "39545797",
+    "year": "2025",
+    "sentence": "However, the primary objective of this study was to ask key questions and explore important relationships that warrant further investigation and open the door to more comprehensive, prospective studies aimed at deepening our understanding of these associations."
+   },
+   {
+    "pmid": "39549243",
+    "year": "2025",
+    "sentence": "Further studies are required to examine the quantitative and qualitative outcomes of nurse‐managed care compared to non‐nurse managed care, as well as outcomes of lifestyle counseling interventions."
+   },
+   {
+    "pmid": "39549245",
+    "year": "2025",
+    "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+   },
+   {
+    "pmid": "39552179",
+    "year": "2025",
+    "sentence": "Further research is needed to explore these dynamics and understand the complex interaction between lifestyle factors and sarcopenia risk."
+   },
+   {
+    "pmid": "39557031",
+    "year": "2025",
+    "sentence": "Future research should also include these factors."
+   },
+   {
+    "pmid": "39589759",
+    "year": "2025",
+    "sentence": "Combined with our relatively small sample size, this clinical heterogeneity may have presented bias that could obscure true signals in the miRNA data and reinforces the need for additional studies to corroborate our findings."
+   },
+   {
+    "pmid": "39602891",
+    "year": "2025",
+    "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+   },
+   {
+    "pmid": "39604202",
+    "year": "2025",
+    "sentence": "Future research should further explore the role of the MD across different weight categories to better understand its broader implications."
+   },
+   {
+    "pmid": "39624998",
+    "year": "2025",
+    "sentence": "Both the European and AHA guidelines on FMD state that catheter angiography with hemodynamic evaluation is warranted to determine the need for angioplasty and to assess postangioplasty gradient effacement."
+   },
+   {
+    "pmid": "39632586",
+    "year": "2025",
+    "sentence": "For effective implementation in clinical settings, further studies are warranted—preferably those employing larger sample sizes and longitudinal methodologies—to validate these initial observations."
+   }
+  ]
+ },
+ "best_available": {
+  "papers": 2279,
+  "with_gap": 653,
+  "share": 0.287
+ },
+ "best_available_gap_by_facet": [
+  {
+   "facet": "x:Diabetes Mellitus",
+   "papers": 68,
+   "with_gap": 30,
+   "share": 0.441,
+   "vs_disease": 1.54,
+   "fulltext_share": 0.721,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    },
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Our work underscores the need for more inclusive and comprehensive research efforts to address hypertension in populations with type 2 diabetes, particularly in Southeast Asian countries."
+    },
+    {
+     "pmid": "39671511",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "There is a need for future studies to define various screen-based behaviors in a more granular manner that is also universally acceptable and measurable."
+    },
+    {
+     "pmid": "40130162",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should validate these results in more diverse populations."
+    },
+    {
+     "pmid": "40135157",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies will address this gap by incorporating patients’ perspectives on these critical concerns into the assessment tool, refining its scope to better capture this essential aspect of health care."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "papers": 197,
+   "with_gap": 79,
+   "share": 0.401,
+   "vs_disease": 1.4,
+   "fulltext_share": 0.569,
+   "examples": [
+    {
+     "pmid": "39528733",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, further longitudinal and experimental studies are necessary to confirm this finding."
+    },
+    {
+     "pmid": "39549245",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+    },
+    {
+     "pmid": "39632586",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "For effective implementation in clinical settings, further studies are warranted—preferably those employing larger sample sizes and longitudinal methodologies—to validate these initial observations."
+    },
+    {
+     "pmid": "39775363",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is warranted for pentadecanoic acid (15:0), heptadecanoic acid (17:0), stearic acid (18:0), alpha-linolenic acid (18:3n3), docosapentaenoic acid (22:5n3), linoleic acid (18:2n6), dihomo-gamma-linolenic acid (20:3n6), arachidonic acid (20:4n6), palmitoleic acid (16:1n7), and ruminant"
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39821529",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although our findings indicate a strong correlation, further prospective studies are needed to determine whether changes in RDW can predict changes in cfPWV over time."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "papers": 60,
+   "with_gap": 24,
+   "share": 0.4,
+   "vs_disease": 1.4,
+   "fulltext_share": 0.633,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39533035",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to establish precise CT cutoff values for clinical use in detecting and monitoring hypertension-related ocular changes."
+    },
+    {
+     "pmid": "39549245",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+    },
+    {
+     "pmid": "39755783",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Fourth, we were unable to include systemic conditions such as smoking, dyslipidemia, and body mass index, which could potentially affect pRNFL thickness, in the analysis due to insufficient data."
+    },
+    {
+     "pmid": "39821516",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore the relationship between protein levels of ATP‐sensitive inward rectifier potassium channel 11 and solute carrier family 12 member 2 with the risk of T2DM and its complications."
+    },
+    {
+     "pmid": "39940380",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should delve deeper into key biomarkers, including HIF-1α, VEGF, EPO, iron deficiency markers, and hepcidin levels."
+    }
+   ]
+  },
+  {
+   "facet": "m:meta_analysis",
+   "papers": 158,
+   "with_gap": 62,
+   "share": 0.392,
+   "vs_disease": 1.37,
+   "fulltext_share": 0.443,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Our work underscores the need for more inclusive and comprehensive research efforts to address hypertension in populations with type 2 diabetes, particularly in Southeast Asian countries."
+    },
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should also include these factors."
+    },
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39670377",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should aim to expand GWAS for these groups, particularly given the disparities in HTN and UFs burdens."
+    },
+    {
+     "pmid": "39765439",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Prospective trials are necessary to validate the findings and determine if early intervention improves clinical outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "q:mortality",
+   "papers": 136,
+   "with_gap": 53,
+   "share": 0.39,
+   "vs_disease": 1.36,
+   "fulltext_share": 0.5,
+   "examples": [
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should also include these factors."
+    },
+    {
+     "pmid": "39663894",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, the exact antihypertensive medication status and whether the observed low blood pressure resulted from the antihypertensive drugs used or was low by nature remains unknown."
+    },
+    {
+     "pmid": "39724685",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further multicenter research is needed to explore confounders and deepen our understanding of the long-term outcomes in this high-risk population."
+    },
+    {
+     "pmid": "39757185",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The reasons why elevated AG was more frequently observed in ICU PH patients remain unclear."
+    },
+    {
+     "pmid": "39765439",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Prospective trials are necessary to validate the findings and determine if early intervention improves clinical outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 55,
+   "with_gap": 21,
+   "share": 0.382,
+   "vs_disease": 1.33,
+   "fulltext_share": 0.6,
+   "examples": [
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39762680",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should examine the impact of different clinic staffing models, including multidisciplinary care teams, telemedicine, and remote BP monitoring, on BP outcomes in diverse primary care settings."
+    },
+    {
+     "pmid": "40206168",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "But, future studies should consider this issue."
+    },
+    {
+     "pmid": "40273161",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is warranted within the primary care healthcare sector in Qatar to investigate the efficacy of NCD clinics on the management of chronic diseases."
+    },
+    {
+     "pmid": "40458096",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should address these limitations to obtain more generalizable findings by including female populations and measuring blood pressure in line with WHO recommendations, incorporating various forms of aerobic physical activities."
+    },
+    {
+     "pmid": "40926604",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Nonadherence patterns vary across settings and contexts, reinforcing the need for more longitudinal studies and context-specific targeted interventions."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 436,
+   "with_gap": 161,
+   "share": 0.369,
+   "vs_disease": 1.29,
+   "fulltext_share": 0.67,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39428710",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 574,
+   "with_gap": 204,
+   "share": 0.355,
+   "vs_disease": 1.24,
+   "fulltext_share": 0.53,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39320299",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research will build on these findings with a larger, more comprehensive study."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39395716",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are required to determine optimal therapies and strategies for prevention and treatment of PH in this population."
+    }
+   ]
+  },
+  {
+   "facet": "q:complications",
+   "papers": 394,
+   "with_gap": 139,
+   "share": 0.353,
+   "vs_disease": 1.23,
+   "fulltext_share": 0.477,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39533035",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to establish precise CT cutoff values for clinical use in detecting and monitoring hypertension-related ocular changes."
+    },
+    {
+     "pmid": "39549245",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 771,
+   "with_gap": 269,
+   "share": 0.349,
+   "vs_disease": 1.22,
+   "fulltext_share": 0.608,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39428710",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 101,
+   "with_gap": 35,
+   "share": 0.347,
+   "vs_disease": 1.21,
+   "fulltext_share": 0.554,
+   "examples": [
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39789433",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should consider longitudinal designs and include a more diverse patient population to confirm and extend these findings."
+    },
+    {
+     "pmid": "39834484",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is required to understand the complex factors influencing self-care adherence and develop effective interventions such as targeted educational programs, especially for those with inadequate knowledge."
+    },
+    {
+     "pmid": "39838338",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "While longitudinal studies are essential to examine the long-term effects of hypertension and comorbid CKD on HRQoL in LMICs, we must acknowledge the challenge posed by high mortality rates in these populations."
+    },
+    {
+     "pmid": "39839421",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Finally, owing to the research conditions, we conducted a cross-sectional survey; future studies should include longitudinal studies to more comprehensively understand the influence of SS on self-management."
+    },
+    {
+     "pmid": "39872100",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Firstly, we assessed the knowledge gap among hypertensive patients in a unique sociocultural setting."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cardiovascular Diseases",
+   "papers": 110,
+   "with_gap": 38,
+   "share": 0.345,
+   "vs_disease": 1.21,
+   "fulltext_share": 0.573,
+   "examples": [
+    {
+     "pmid": "39545797",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the primary objective of this study was to ask key questions and explore important relationships that warrant further investigation and open the door to more comprehensive, prospective studies aimed at deepening our understanding of these associations."
+    },
+    {
+     "pmid": "39662518",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, further studies are required to confirm the generalizability of our findings."
+    },
+    {
+     "pmid": "39663894",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, the exact antihypertensive medication status and whether the observed low blood pressure resulted from the antihypertensive drugs used or was low by nature remains unknown."
+    },
+    {
+     "pmid": "39748021",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Our study sample provides insufficient evidence to support an association between controlled hypertension and a lower risk of incident ASCVD or all-cause mortality, contrary to finding from previous literature35."
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39799282",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore the causal relationships and additional dimensions of PA."
+    }
+   ]
+  },
+  {
+   "facet": "x:Obesity",
+   "papers": 62,
+   "with_gap": 21,
+   "share": 0.339,
+   "vs_disease": 1.18,
+   "fulltext_share": 0.645,
+   "examples": [
+    {
+     "pmid": "39604202",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should further explore the role of the MD across different weight categories to better understand its broader implications."
+    },
+    {
+     "pmid": "39654491",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies will explore how to further refine ICG measurements by taking BMI into account, so as to enhance diagnostic precision through this approach."
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Accepting the limitation of using rodents to model human disease, we believe this model, used in conjunction with others previously developed, will allow for critical investigation into a complex and poorly understood form of heart disease."
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39828736",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "This relationship provides valuable insights into the potential role of these markers in the early identification and stratification of individuals at risk for developing hypertension.Future research should focus on longitudinal studies to confirm the causal relationship between the TyG index, obesi"
+    },
+    {
+     "pmid": "39833748",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future cohort studies are warranted to elucidate the relationship between obesity and uncontrolled HTN while trying to control recall bias."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 1014,
+   "with_gap": 332,
+   "share": 0.327,
+   "vs_disease": 1.14,
+   "fulltext_share": 0.567,
+   "examples": [
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39320299",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research will build on these findings with a larger, more comprehensive study."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39406312",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further prospective studies are warranted to establish the prognostic value of the TAPSE/PASP ratio and ability to guide treatment decisions."
+    },
+    {
+     "pmid": "39428710",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+    }
+   ]
+  },
+  {
+   "facet": "m:digital_health",
+   "papers": 68,
+   "with_gap": 22,
+   "share": 0.324,
+   "vs_disease": 1.13,
+   "fulltext_share": 0.529,
+   "examples": [
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39662518",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, further studies are required to confirm the generalizability of our findings."
+    },
+    {
+     "pmid": "39762680",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies should examine the impact of different clinic staffing models, including multidisciplinary care teams, telemedicine, and remote BP monitoring, on BP outcomes in diverse primary care settings."
+    },
+    {
+     "pmid": "40248449",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should evaluate implementation of LHW hypertension and cardiovascular risk screening at scale, assessing population impact on cardiovascular morbidity and mortality, as well as test approaches involving LHWs in hypertension management as well as screening and diagnosis."
+    },
+    {
+     "pmid": "40878435",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to determine whether these results are directly attributable to telemedicine or reflect differences in patient characteristics."
+    },
+    {
+     "pmid": "41248137",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should include variations in ethnicity to ensure the research is inclusive and considerate."
+    }
+   ]
+  },
+  {
+   "facet": "m:transcriptomics",
+   "papers": 50,
+   "with_gap": 16,
+   "share": 0.32,
+   "vs_disease": 1.12,
+   "fulltext_share": 0.5,
+   "examples": [
+    {
+     "pmid": "39484785",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+    },
+    {
+     "pmid": "39589759",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Combined with our relatively small sample size, this clinical heterogeneity may have presented bias that could obscure true signals in the miRNA data and reinforces the need for additional studies to corroborate our findings."
+    },
+    {
+     "pmid": "39719419",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "We recommend that future studies should address this aspect to determine sex‐dependent differences in the hypertensive response and pericyte behavior."
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Accepting the limitation of using rodents to model human disease, we believe this model, used in conjunction with others previously developed, will allow for critical investigation into a complex and poorly understood form of heart disease."
+    },
+    {
+     "pmid": "39856640",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research could verify these active ingredients through pharmacokinetic experiments."
+    },
+    {
+     "pmid": "39859307",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should explore the therapeutic inhibition of miR-21-5p, particularly within the TGF-β1 signalling axis, as a means of attenuating renal fibrosis, so knockdown and overexpression experiments should be performed."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 69,
+   "with_gap": 22,
+   "share": 0.319,
+   "vs_disease": 1.11,
+   "fulltext_share": 0.565,
+   "examples": [
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "39774965",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Building upon the findings of this study, future research could confirm these results in the different ischemic stroke subtypes, particularly lacunar infarcts with hypertension and diabetes as the main risk factors43."
+    },
+    {
+     "pmid": "39805606",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, future research should prioritize broader validation of the model among different populations and environments to improve its universality and generalizability."
+    },
+    {
+     "pmid": "39821957",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies could address this issue."
+    },
+    {
+     "pmid": "39859065",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should also focus on expanding AI applications in treatment and patient care, such as drug discovery or repurposing and remote patient monitoring (Figure 2)."
+    },
+    {
+     "pmid": "39881352",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should focus on validating these findings in other hypertensive cohorts and integrating these indices into clinical practice to enhance the early detection and management of high-risk hypertensive patients."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 206,
+   "with_gap": 63,
+   "share": 0.306,
+   "vs_disease": 1.07,
+   "fulltext_share": 0.447,
+   "examples": [
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    },
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39642010",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should continue to contribute to the evidentiary base that will hopefully persuade health policymakers to adopt cost-saving and cost-effective interventions, especially for vulnerable populations such as individuals with IDD."
+    },
+    {
+     "pmid": "39681098",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, we have to recognize the importance of blood flow reperfusion in BP management after mechanical thrombolysis and the need for further studies to clarify the goals of BP management in patients with successful blood flow reperfusion."
+    },
+    {
+     "pmid": "39777672",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to explore long-term benefits and cost-effectiveness."
+    }
+   ]
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 198,
+   "with_gap": 58,
+   "share": 0.293,
+   "vs_disease": 1.02,
+   "fulltext_share": 0.46,
+   "examples": [
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39543417",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "It remains unclear whether maternal exercise during pregnancy can improve vascular function in hypertensive offspring by regulating FGF21 and its underlying mechanisms."
+    },
+    {
+     "pmid": "39656847",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The factors contributing to infertility were largely unknown in our data and may also have influenced our results."
+    },
+    {
+     "pmid": "39662518",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, further studies are required to confirm the generalizability of our findings."
+    },
+    {
+     "pmid": "39686846",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The Joint Commission, a non‐profit organization that aims to improve the safety and quality of health care, issued new requirements to address health disparities, therefore further studies are needed to elucidate causes of differences in health outcomes and identify strategies and interventions to r"
+    },
+    {
+     "pmid": "39749753",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Other potential covariates of interest (geographic and cultural factors) were not well defined in our data source and could not be assessed, but should be quantified using other sources of data in future to expanding on findings and improve the broader applicability of the results."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 111,
+   "with_gap": 32,
+   "share": 0.288,
+   "vs_disease": 1.01,
+   "fulltext_share": 0.486,
+   "examples": [
+    {
+     "pmid": "39624998",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Both the European and AHA guidelines on FMD state that catheter angiography with hemodynamic evaluation is warranted to determine the need for angioplasty and to assess postangioplasty gradient effacement."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    },
+    {
+     "pmid": "39813230",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the need for further research, particularly through rigorous RCTs, remains critical."
+    },
+    {
+     "pmid": "39849049",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further, the potential impact of anti-hypertensive medication duration on our results was not investigated as we do not have access to information on the length of time participants have been taking these medications."
+    },
+    {
+     "pmid": "39859065",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should also focus on expanding AI applications in treatment and patient care, such as drug discovery or repurposing and remote patient monitoring (Figure 2)."
+    },
+    {
+     "pmid": "39937766",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although the results of this study were consistent with previous research, there is a need for future studies with larger sample sizes to improve reliability."
+    }
+   ]
+  },
+  {
+   "facet": "all",
+   "papers": 2279,
+   "with_gap": 653,
+   "share": 0.287,
+   "vs_disease": 1.0,
+   "fulltext_share": 0.481,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnostic imaging",
+   "papers": 70,
+   "with_gap": 19,
+   "share": 0.271,
+   "vs_disease": 0.95,
+   "fulltext_share": 0.386,
+   "examples": [
+    {
+     "pmid": "39406312",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further prospective studies are warranted to establish the prognostic value of the TAPSE/PASP ratio and ability to guide treatment decisions."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    },
+    {
+     "pmid": "39823265",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to explore the prognostic potential of LA strain in this population."
+    },
+    {
+     "pmid": "39846767",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Regarding MPA/AO, Visser et al. yielded slightly higher intraobserver CV (6.2% vs 3.6% in our study) and interobserver CV (8.4% vs 4.1% in our study). 8 No previous studies reported the intra and interobserver measurement variability of RPAmin and RPAmax size."
+    },
+    {
+     "pmid": "39849049",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further, the potential impact of anti-hypertensive medication duration on our results was not investigated as we do not have access to information on the length of time participants have been taking these medications."
+    },
+    {
+     "pmid": "39937766",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although the results of this study were consistent with previous research, there is a need for future studies with larger sample sizes to improve reliability."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 197,
+   "with_gap": 53,
+   "share": 0.269,
+   "vs_disease": 0.94,
+   "fulltext_share": 0.543,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39410754",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is needed to determine the optimal combination, sequence, dosing, and disease-specific indications for combination therapy."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, nifedipine use in pediatric populations warrants further clinical investigation."
+    }
+   ]
+  },
+  {
+   "facet": "x:Pulmonary Artery",
+   "papers": 52,
+   "with_gap": 14,
+   "share": 0.269,
+   "vs_disease": 0.94,
+   "fulltext_share": 0.404,
+   "examples": [
+    {
+     "pmid": "39406312",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further prospective studies are warranted to establish the prognostic value of the TAPSE/PASP ratio and ability to guide treatment decisions."
+    },
+    {
+     "pmid": "39652215",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is warranted to explore the long-term cardiovascular benefits of LSG in diverse populations."
+    },
+    {
+     "pmid": "39765439",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Prospective trials are necessary to validate the findings and determine if early intervention improves clinical outcomes."
+    },
+    {
+     "pmid": "39788963",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Targeting (ie, the necessary volume leading to the desired effect, motion compensation), optimal dosing, and long-term efficacy and safety require further investigation before clinical translation."
+    },
+    {
+     "pmid": "39846767",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Regarding MPA/AO, Visser et al. yielded slightly higher intraobserver CV (6.2% vs 3.6% in our study) and interobserver CV (8.4% vs 4.1% in our study). 8 No previous studies reported the intra and interobserver measurement variability of RPAmin and RPAmax size."
+    },
+    {
+     "pmid": "39946434",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is essential to elucidate the prevalence and associated factors of elevated ePASP in SCD patients."
+    }
+   ]
+  },
+  {
+   "facet": "x:Blood Pressure",
+   "papers": 435,
+   "with_gap": 114,
+   "share": 0.262,
+   "vs_disease": 0.91,
+   "fulltext_share": 0.386,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    }
+   ]
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 115,
+   "with_gap": 30,
+   "share": 0.261,
+   "vs_disease": 0.91,
+   "fulltext_share": 0.383,
+   "examples": [
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39534957",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The complex interplay between GPCR (G-protein coupled receptor) signaling, ion channel activation, and redox injury pathways underscores the need for additional research aimed at identifying targeted therapies to protect podocytes and preserve glomerular function."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    },
+    {
+     "pmid": "39752925",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The role that hypertension plays in mediating these pathological changes is uncertain."
+    },
+    {
+     "pmid": "39755783",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Fourth, we were unable to include systemic conditions such as smoking, dyslipidemia, and body mass index, which could potentially affect pRNFL thickness, in the analysis due to insufficient data."
+    }
+   ]
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 828,
+   "with_gap": 215,
+   "share": 0.26,
+   "vs_disease": 0.91,
+   "fulltext_share": 0.396,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39363020",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies are needed to translate this knowledge into novel therapies for the treatment of hypertension and other cardiorenal diseases."
+    }
+   ]
+  },
+  {
+   "facet": "q:prevention & control",
+   "papers": 70,
+   "with_gap": 18,
+   "share": 0.257,
+   "vs_disease": 0.9,
+   "fulltext_share": 0.514,
+   "examples": [
+    {
+     "pmid": "39604202",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should further explore the role of the MD across different weight categories to better understand its broader implications."
+    },
+    {
+     "pmid": "39670456",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies are needed to better define approaches to hypertension control in the community and high-risk groups."
+    },
+    {
+     "pmid": "39774589",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should expand to rural areas in Tanzania and address potential confounders to offer a more comprehensive understanding of factors influencing CKD knowledge and preventive practices among hypertensive patients."
+    },
+    {
+     "pmid": "39777893",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Lung disease-modifying agents need to be explored to help slow down or prevent the occurrence of pulmonary function abnormalities."
+    },
+    {
+     "pmid": "39800456",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the scarcity and heterogeneity of evidence makes inference difficult and highlights the need for further research and economic evaluations of applied interventions."
+    },
+    {
+     "pmid": "39980928",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In general, further research is needed to explore the broader applicability of these findings across different populations and settings."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 300,
+   "with_gap": 76,
+   "share": 0.253,
+   "vs_disease": 0.88,
+   "fulltext_share": 0.443,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39395716",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are required to determine optimal therapies and strategies for prevention and treatment of PH in this population."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, nifedipine use in pediatric populations warrants further clinical investigation."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 494,
+   "with_gap": 124,
+   "share": 0.251,
+   "vs_disease": 0.88,
+   "fulltext_share": 0.435,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39369773",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is necessary to substantiate these aspects and explore the operative implications of CBP in clinical settings."
+    },
+    {
+     "pmid": "39395716",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are required to determine optimal therapies and strategies for prevention and treatment of PH in this population."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 315,
+   "with_gap": 79,
+   "share": 0.251,
+   "vs_disease": 0.88,
+   "fulltext_share": 0.457,
+   "examples": [
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39415465",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should examine the effects of higher intensity interventions, possibly through combined virtual and in‐person activities that are adapted to the preferences and autonomy level of each participant, to further improve health among PWID."
+    },
+    {
+     "pmid": "39484785",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+    },
+    {
+     "pmid": "39549243",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are required to examine the quantitative and qualitative outcomes of nurse‐managed care compared to non‐nurse managed care, as well as outcomes of lifestyle counseling interventions."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 640,
+   "with_gap": 159,
+   "share": 0.248,
+   "vs_disease": 0.87,
+   "fulltext_share": 0.436,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "q:ethnology",
+   "papers": 53,
+   "with_gap": 13,
+   "share": 0.245,
+   "vs_disease": 0.86,
+   "fulltext_share": 0.453,
+   "examples": [
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39791424",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research could measure the extent of racial and ethnic disparities in these areas and characterize the drivers behind these differences beyond age, sex, access to care, and area‐level SES."
+    },
+    {
+     "pmid": "39819893",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies are needed that include a comprehensive measure of social support and community and cultural engagement to better assess whether social support may mitigate the risk of symptoms consistent with depression on incident hypertension."
+    },
+    {
+     "pmid": "39835349",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The limitations of this study are as follows: First, it should be noted that the results of this study may have been confounded according to its retrospective design, and further prospective studies are needed to investigate the generalizability of our findings."
+    },
+    {
+     "pmid": "39843675",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should evaluate the specific contribution of patient-provider communication to PACIC scores in racially concordant and discordant pairings as well as how communication in these pairings contributes to trust in one’s provider, a precursor for changing behaviors, in additional populatio"
+    },
+    {
+     "pmid": "40130162",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should validate these results in more diverse populations."
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 239,
+   "with_gap": 58,
+   "share": 0.243,
+   "vs_disease": 0.85,
+   "fulltext_share": 0.385,
+   "examples": [
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39534957",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The complex interplay between GPCR (G-protein coupled receptor) signaling, ion channel activation, and redox injury pathways underscores the need for additional research aimed at identifying targeted therapies to protect podocytes and preserve glomerular function."
+    },
+    {
+     "pmid": "39543417",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "It remains unclear whether maternal exercise during pregnancy can improve vascular function in hypertensive offspring by regulating FGF21 and its underlying mechanisms."
+    },
+    {
+     "pmid": "39602891",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+    },
+    {
+     "pmid": "39719419",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "We recommend that future studies should address this aspect to determine sex‐dependent differences in the hypertensive response and pericyte behavior."
+    }
+   ]
+  },
+  {
+   "facet": "x:Antihypertensive Agents",
+   "papers": 333,
+   "with_gap": 80,
+   "share": 0.24,
+   "vs_disease": 0.84,
+   "fulltext_share": 0.408,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39406205",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, further studies are required to validate these findings in humans."
+    }
+   ]
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 178,
+   "with_gap": 41,
+   "share": 0.23,
+   "vs_disease": 0.8,
+   "fulltext_share": 0.421,
+   "examples": [
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    },
+    {
+     "pmid": "39589759",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Combined with our relatively small sample size, this clinical heterogeneity may have presented bias that could obscure true signals in the miRNA data and reinforces the need for additional studies to corroborate our findings."
+    },
+    {
+     "pmid": "39602891",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 187,
+   "with_gap": 41,
+   "share": 0.219,
+   "vs_disease": 0.77,
+   "fulltext_share": 0.267,
+   "examples": [
+    {
+     "pmid": "39369773",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Further research is necessary to substantiate these aspects and explore the operative implications of CBP in clinical settings."
+    },
+    {
+     "pmid": "39466552",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, more studies are needed to evaluate the reduction in mortality."
+    },
+    {
+     "pmid": "39513976",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "BP target at different periods posttransplant is uncertain, but likely higher than that in nontransplant patients given factors related to long-standing uremic milieu and kidney transplantation such as vascular calcification altering transplant renal hemodynamic and allograft perfusion and immunosup"
+    },
+    {
+     "pmid": "39534957",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "The complex interplay between GPCR (G-protein coupled receptor) signaling, ion channel activation, and redox injury pathways underscores the need for additional research aimed at identifying targeted therapies to protect podocytes and preserve glomerular function."
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    },
+    {
+     "pmid": "39745852",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Despite the paucity of evidence to support PAH therapy use in this patient population, widespread off-label use of PAH therapies arose as a result of a historical lack of PH-ILD-approved treatment."
+    }
+   ]
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 286,
+   "with_gap": 61,
+   "share": 0.213,
+   "vs_disease": 0.74,
+   "fulltext_share": 0.381,
+   "examples": [
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39363020",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Future studies are needed to translate this knowledge into novel therapies for the treatment of hypertension and other cardiorenal diseases."
+    },
+    {
+     "pmid": "39406205",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, further studies are required to validate these findings in humans."
+    },
+    {
+     "pmid": "39484785",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+    },
+    {
+     "pmid": "39543417",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "It remains unclear whether maternal exercise during pregnancy can improve vascular function in hypertensive offspring by regulating FGF21 and its underlying mechanisms."
+    },
+    {
+     "pmid": "39602891",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+    }
+   ]
+  },
+  {
+   "facet": "x:Pulmonary Arterial Hypertension",
+   "papers": 76,
+   "with_gap": 15,
+   "share": 0.197,
+   "vs_disease": 0.69,
+   "fulltext_share": 0.329,
+   "examples": [
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39466552",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, more studies are needed to evaluate the reduction in mortality."
+    },
+    {
+     "pmid": "39806384",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further investigation is needed on IL-13’s other impacts on hPASMCs and the role of endothelial cells in PH formation."
+    },
+    {
+     "pmid": "39884744",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Though long-term outcomes in patients with SLE-related PAH (SLE-PAH) remain unclear, this case highlights the importance of immunosuppression in the treatment of this cohort, with the potential for weaning pulmonary vasodilator therapy, provided that adequate control of the underlying autoimmune pro"
+    },
+    {
+     "pmid": "40510578",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In conclusion, the gender disparity in the disease burden associated with PAH remains unclear, and the underlying mechanisms have yet to be fully elucidated (26)."
+    },
+    {
+     "pmid": "40720495",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The exact molecular mechanism leading to these effects is unclear and requires further investigation."
+    }
+   ]
+  },
+  {
+   "facet": "m:in_vitro",
+   "papers": 54,
+   "with_gap": 9,
+   "share": 0.167,
+   "vs_disease": 0.58,
+   "fulltext_share": 0.389,
+   "examples": [
+    {
+     "pmid": "39796195",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Additionally, while our findings suggest that AR is a potential therapeutic target for managing metabolic disorders linked to hypoxia, further studies are required to validate this hypothesis in clinical settings."
+    },
+    {
+     "pmid": "39859307",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should explore the therapeutic inhibition of miR-21-5p, particularly within the TGF-β1 signalling axis, as a means of attenuating renal fibrosis, so knockdown and overexpression experiments should be performed."
+    },
+    {
+     "pmid": "39875989",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Last, the mechanism by which VEGFR3 disorder domain interact with HSPA1L to enhanced the crotonylation levels of K130 was not investigated in the current study, further research is required."
+    },
+    {
+     "pmid": "39959581",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research is needed to comprehensively investigate these processes and their role in the pathogenesis of WPS-related thrombotic and vascular toxicity in hypertension."
+    },
+    {
+     "pmid": "40720495",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The exact molecular mechanism leading to these effects is unclear and requires further investigation."
+    },
+    {
+     "pmid": "41084506",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should focus on elucidating the precise mechanisms of QU within these pathways to provide a deeper theoretical basis for its clinical application."
+    }
+   ]
+  },
+  {
+   "facet": "q:chemically induced",
+   "papers": 86,
+   "with_gap": 14,
+   "share": 0.163,
+   "vs_disease": 0.57,
+   "fulltext_share": 0.395,
+   "examples": [
+    {
+     "pmid": "39702745",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further research is needed to clarify the mechanisms by which acute quercetin administration exerts its effects in the setting of L‐NAME‐induce hypertension."
+    },
+    {
+     "pmid": "39817553",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "The signaling pathway mechanism through which the Ang II/AT1R pathway regulates COX2 expression in neurons remains unclear, and this constitutes our further research objective."
+    },
+    {
+     "pmid": "39959581",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research is needed to comprehensively investigate these processes and their role in the pathogenesis of WPS-related thrombotic and vascular toxicity in hypertension."
+    },
+    {
+     "pmid": "41209551",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In addition, only male rats were studied; future work will enroll matched female cohorts and prespecified sex‑stratified analyses to assess potential sex differences in antioxidant and antihypertensive responses."
+    },
+    {
+     "pmid": "41438109",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further studies are needed to establish a clearer link between dietary fructose intake and hypertension risk in both animal and human models."
+    },
+    {
+     "pmid": "41450520",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should focus on sensitive populations such as children, pregnant women, and older adults, and carry out multi-center, long-term follow-up prospective cohort studies, combined with dynamic monitoring of blood lead and individualized intervention to verify the findings of this study and"
+    }
+   ]
+  },
+  {
+   "facet": "x:Blood Pressure Monitoring, Ambulatory",
+   "papers": 65,
+   "with_gap": 10,
+   "share": 0.154,
+   "vs_disease": 0.54,
+   "fulltext_share": 0.292,
+   "examples": [
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39826056",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Compared with office blood pressure, ambulatory blood pressure monitoring and home blood pressure monitoring provide superior accuracy, reproducibility, and stronger associations with target organ damage although future work is needed to determine the utility of home blood pressure monitoring to pre"
+    },
+    {
+     "pmid": "39937109",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Thus, at present, the clinical utility of kiosk BP measurements is uncertain."
+    },
+    {
+     "pmid": "41248137",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should include variations in ethnicity to ensure the research is inclusive and considerate."
+    },
+    {
+     "pmid": "41406142",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should examine these associations in large populations of people with hypertension and consider further evaluation of how social determinants of health alter HBPM adherence."
+    },
+    {
+     "pmid": "39387134",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Fifth, the clinical importance of attended vs. unattended BP measurements is an ongoing debate; it is unclear whether our results might differ when attended.28–30 Sixth, our study looked at both BP measurement and the classification of BP ≥140/≥90 mm Hg."
+    }
+   ]
+  }
+ ],
+ "citations_by_facet": [
+  {
+   "facet": "q:pathology",
+   "papers": 115,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "m:transcriptomics",
+   "papers": 50,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "x:Obesity",
+   "papers": 62,
+   "median_cites_per_year": 3.25
+  },
+  {
+   "facet": "m:rct",
+   "papers": 206,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:meta_analysis",
+   "papers": 158,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "q:mortality",
+   "papers": 136,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 239,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 69,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 188,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Cardiovascular Diseases",
+   "papers": 111,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 286,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:digital_health",
+   "papers": 68,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:in_vitro",
+   "papers": 54,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "x:Pulmonary Artery",
+   "papers": 52,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "all",
+   "papers": 2284,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 640,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Antihypertensive Agents",
+   "papers": 333,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:surgery",
+   "papers": 50,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:complications",
+   "papers": 394,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 574,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "p:older",
+   "papers": 1014,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Blood Pressure",
+   "papers": 435,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 771,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 436,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Diabetes Mellitus",
+   "papers": 68,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "p:child",
+   "papers": 197,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 828,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 495,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 178,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 318,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 302,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:blood",
+   "papers": 197,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 199,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Blood Pressure Monitoring, Ambulatory",
+   "papers": 65,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 101,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:diagnostic imaging",
+   "papers": 70,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "papers": 60,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:chemically induced",
+   "papers": 86,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Pulmonary Arterial Hypertension",
+   "papers": 76,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:prevention & control",
+   "papers": 71,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 111,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "q:ethnology",
+   "papers": 53,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 55,
+   "median_cites_per_year": 1.0
+  }
+ ],
+ "fulltext_gap_by_facet": [
+  {
+   "facet": "q:mortality",
+   "papers": 68,
+   "with_gap": 44,
+   "share": 0.647,
+   "vs_disease": 1.35,
+   "examples": [
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "sentence": "Future research should also include these factors."
+    },
+    {
+     "pmid": "39663894",
+     "year": "2025",
+     "sentence": "Third, the exact antihypertensive medication status and whether the observed low blood pressure resulted from the antihypertensive drugs used or was low by nature remains unknown."
+    },
+    {
+     "pmid": "39757185",
+     "year": "2025",
+     "sentence": "The reasons why elevated AG was more frequently observed in ICU PH patients remain unclear."
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39799282",
+     "year": "2025",
+     "sentence": "Future research should explore the causal relationships and additional dimensions of PA."
+    },
+    {
+     "pmid": "39825259",
+     "year": "2025",
+     "sentence": "Because of the small sample size, multicenter studies are needed to validate our results."
+    }
+   ]
+  },
+  {
+   "facet": "m:meta_analysis",
+   "papers": 70,
+   "with_gap": 45,
+   "share": 0.643,
+   "vs_disease": 1.34,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "sentence": "Our work underscores the need for more inclusive and comprehensive research efforts to address hypertension in populations with type 2 diabetes, particularly in Southeast Asian countries."
+    },
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "sentence": "Future research should also include these factors."
+    },
+    {
+     "pmid": "39670377",
+     "year": "2025",
+     "sentence": "Future studies should aim to expand GWAS for these groups, particularly given the disparities in HTN and UFs burdens."
+    },
+    {
+     "pmid": "39800456",
+     "year": "2025",
+     "sentence": "However, the scarcity and heterogeneity of evidence makes inference difficult and highlights the need for further research and economic evaluations of applied interventions."
+    },
+    {
+     "pmid": "39813230",
+     "year": "2025",
+     "sentence": "However, the need for further research, particularly through rigorous RCTs, remains critical."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "papers": 112,
+   "with_gap": 69,
+   "share": 0.616,
+   "vs_disease": 1.29,
+   "examples": [
+    {
+     "pmid": "39549245",
+     "year": "2025",
+     "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+    },
+    {
+     "pmid": "39632586",
+     "year": "2025",
+     "sentence": "For effective implementation in clinical settings, further studies are warranted—preferably those employing larger sample sizes and longitudinal methodologies—to validate these initial observations."
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39821529",
+     "year": "2025",
+     "sentence": "Although our findings indicate a strong correlation, further prospective studies are needed to determine whether changes in RDW can predict changes in cfPWV over time."
+    },
+    {
+     "pmid": "39828736",
+     "year": "2025",
+     "sentence": "This relationship provides valuable insights into the potential role of these markers in the early identification and stratification of individuals at risk for developing hypertension.Future research should focus on longitudinal studies to confirm the causal relationship between the TyG index, obesi"
+    },
+    {
+     "pmid": "39833646",
+     "year": "2025",
+     "sentence": "Future research should take this into account, particularly within the framework of longitudinal follow-up, to further evaluate the dynamic changes in NHHR and their relationship with cardiovascular events."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "papers": 38,
+   "with_gap": 23,
+   "share": 0.605,
+   "vs_disease": 1.26,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39549245",
+     "year": "2025",
+     "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+    },
+    {
+     "pmid": "39755783",
+     "year": "2025",
+     "sentence": "Fourth, we were unable to include systemic conditions such as smoking, dyslipidemia, and body mass index, which could potentially affect pRNFL thickness, in the analysis due to insufficient data."
+    },
+    {
+     "pmid": "39821516",
+     "year": "2025",
+     "sentence": "Future research should explore the relationship between protein levels of ATP‐sensitive inward rectifier potassium channel 11 and solute carrier family 12 member 2 with the risk of T2DM and its complications."
+    },
+    {
+     "pmid": "39940380",
+     "year": "2025",
+     "sentence": "Future research should delve deeper into key biomarkers, including HIF-1α, VEGF, EPO, iron deficiency markers, and hepcidin levels."
+    },
+    {
+     "pmid": "40078930",
+     "year": "2025",
+     "sentence": "However, further studies are required to validate the mechanism and test whether interventions to control hypertension or diabetes may reduce the COPD risk."
+    }
+   ]
+  },
+  {
+   "facet": "q:complications",
+   "papers": 188,
+   "with_gap": 113,
+   "share": 0.601,
+   "vs_disease": 1.25,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39549245",
+     "year": "2025",
+     "sentence": "The precise mechanism underlying the association between nontraditional lipid profiles and T2DM remains unclear."
+    },
+    {
+     "pmid": "39552179",
+     "year": "2025",
+     "sentence": "Further research is needed to explore these dynamics and understand the complex interaction between lifestyle factors and sarcopenia risk."
+    }
+   ]
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 44,
+   "with_gap": 25,
+   "share": 0.568,
+   "vs_disease": 1.19,
+   "examples": [
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    },
+    {
+     "pmid": "39755783",
+     "year": "2025",
+     "sentence": "Fourth, we were unable to include systemic conditions such as smoking, dyslipidemia, and body mass index, which could potentially affect pRNFL thickness, in the analysis due to insufficient data."
+    },
+    {
+     "pmid": "39791741",
+     "year": "2025",
+     "sentence": "Further research is needed to assess the efficacy of MSCs obtained after a longer disease period."
+    },
+    {
+     "pmid": "39846767",
+     "year": "2025",
+     "sentence": "Regarding MPA/AO, Visser et al. yielded slightly higher intraobserver CV (6.2% vs 3.6% in our study) and interobserver CV (8.4% vs 4.1% in our study). 8 No previous studies reported the intra and interobserver measurement variability of RPAmin and RPAmax size."
+    },
+    {
+     "pmid": "39849049",
+     "year": "2025",
+     "sentence": "Further, the potential impact of anti-hypertensive medication duration on our results was not investigated as we do not have access to information on the length of time participants have been taking these medications."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus",
+   "papers": 49,
+   "with_gap": 27,
+   "share": 0.551,
+   "vs_disease": 1.15,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    },
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "sentence": "Our work underscores the need for more inclusive and comprehensive research efforts to address hypertension in populations with type 2 diabetes, particularly in Southeast Asian countries."
+    },
+    {
+     "pmid": "39671511",
+     "year": "2025",
+     "sentence": "There is a need for future studies to define various screen-based behaviors in a more granular manner that is also universally acceptable and measurable."
+    },
+    {
+     "pmid": "40130162",
+     "year": "2025",
+     "sentence": "Future research should validate these results in more diverse populations."
+    },
+    {
+     "pmid": "40135157",
+     "year": "2025",
+     "sentence": "Future studies will address this gap by incorporating patients’ perspectives on these critical concerns into the assessment tool, refining its scope to better capture this essential aspect of health care."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 304,
+   "with_gap": 166,
+   "share": 0.546,
+   "vs_disease": 1.14,
+   "examples": [
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Therefore, nifedipine use in pediatric populations warrants further clinical investigation."
+    },
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "sentence": "Future research should also include these factors."
+    },
+    {
+     "pmid": "39604202",
+     "year": "2025",
+     "sentence": "Future research should further explore the role of the MD across different weight categories to better understand its broader implications."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 54,
+   "with_gap": 29,
+   "share": 0.537,
+   "vs_disease": 1.12,
+   "examples": [
+    {
+     "pmid": "39624998",
+     "year": "2025",
+     "sentence": "Both the European and AHA guidelines on FMD state that catheter angiography with hemodynamic evaluation is warranted to determine the need for angioplasty and to assess postangioplasty gradient effacement."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    },
+    {
+     "pmid": "39813230",
+     "year": "2025",
+     "sentence": "However, the need for further research, particularly through rigorous RCTs, remains critical."
+    },
+    {
+     "pmid": "39849049",
+     "year": "2025",
+     "sentence": "Further, the potential impact of anti-hypertensive medication duration on our results was not investigated as we do not have access to information on the length of time participants have been taking these medications."
+    },
+    {
+     "pmid": "39859065",
+     "year": "2025",
+     "sentence": "Future research should also focus on expanding AI applications in treatment and patient care, such as drug discovery or repurposing and remote patient monitoring (Figure 2)."
+    },
+    {
+     "pmid": "39937766",
+     "year": "2025",
+     "sentence": "Although the results of this study were consistent with previous research, there is a need for future studies with larger sample sizes to improve reliability."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 56,
+   "with_gap": 29,
+   "share": 0.518,
+   "vs_disease": 1.08,
+   "examples": [
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39789433",
+     "year": "2025",
+     "sentence": "Future research should consider longitudinal designs and include a more diverse patient population to confirm and extend these findings."
+    },
+    {
+     "pmid": "39834484",
+     "year": "2025",
+     "sentence": "Further research is required to understand the complex factors influencing self-care adherence and develop effective interventions such as targeted educational programs, especially for those with inadequate knowledge."
+    },
+    {
+     "pmid": "39838338",
+     "year": "2025",
+     "sentence": "While longitudinal studies are essential to examine the long-term effects of hypertension and comorbid CKD on HRQoL in LMICs, we must acknowledge the challenge posed by high mortality rates in these populations."
+    },
+    {
+     "pmid": "39839421",
+     "year": "2024",
+     "sentence": "Finally, owing to the research conditions, we conducted a cross-sectional survey; future studies should include longitudinal studies to more comprehensively understand the influence of SS on self-management."
+    },
+    {
+     "pmid": "39872100",
+     "year": "2024",
+     "sentence": "Firstly, we assessed the knowledge gap among hypertensive patients in a unique sociocultural setting."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 575,
+   "with_gap": 296,
+   "share": 0.515,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39428710",
+     "year": "2025",
+     "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39499035",
+     "year": "2025",
+     "sentence": "Future studies should obtain contextual information regarding these patient‐ and physician‐level characteristics from progress notes or other sources to further define reasons for TI in older adults."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 39,
+   "with_gap": 20,
+   "share": 0.513,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39774965",
+     "year": "2025",
+     "sentence": "Building upon the findings of this study, future research could confirm these results in the different ischemic stroke subtypes, particularly lacunar infarcts with hypertension and diabetes as the main risk factors43."
+    },
+    {
+     "pmid": "39805606",
+     "year": "2025",
+     "sentence": "Therefore, future research should prioritize broader validation of the model among different populations and environments to improve its universality and generalizability."
+    },
+    {
+     "pmid": "39821957",
+     "year": "2025",
+     "sentence": "Future studies could address this issue."
+    },
+    {
+     "pmid": "39859065",
+     "year": "2025",
+     "sentence": "Future research should also focus on expanding AI applications in treatment and patient care, such as drug discovery or repurposing and remote patient monitoring (Figure 2)."
+    },
+    {
+     "pmid": "39881352",
+     "year": "2025",
+     "sentence": "Future research should focus on validating these findings in other hypertensive cohorts and integrating these indices into clinical practice to enhance the early detection and management of high-risk hypertensive patients."
+    },
+    {
+     "pmid": "40255373",
+     "year": "2025",
+     "sentence": "Second, we were unable to differentiate between subtypes of arthritis, which warrants further validation in clinically confirmed cohorts."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 92,
+   "with_gap": 47,
+   "share": 0.511,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    },
+    {
+     "pmid": "39642010",
+     "year": "2025",
+     "sentence": "Future research should continue to contribute to the evidentiary base that will hopefully persuade health policymakers to adopt cost-saving and cost-effective interventions, especially for vulnerable populations such as individuals with IDD."
+    },
+    {
+     "pmid": "39681098",
+     "year": "2025",
+     "sentence": "However, we have to recognize the importance of blood flow reperfusion in BP management after mechanical thrombolysis and the need for further studies to clarify the goals of BP management in patients with successful blood flow reperfusion."
+    },
+    {
+     "pmid": "39821945",
+     "year": "2025",
+     "sentence": "Given that elderly hypertensive patients often face challenges such as reduced medication adherence and suboptimal BP control, this population warrants further attention."
+    },
+    {
+     "pmid": "39821957",
+     "year": "2025",
+     "sentence": "Future studies could address this issue."
+    },
+    {
+     "pmid": "39843675",
+     "year": "2025",
+     "sentence": "Future studies should evaluate the specific contribution of patient-provider communication to PACIC scores in racially concordant and discordant pairings as well as how communication in these pairings contributes to trust in one’s provider, a precursor for changing behaviors, in additional populatio"
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 292,
+   "with_gap": 148,
+   "share": 0.507,
+   "vs_disease": 1.06,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39428710",
+     "year": "2025",
+     "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    }
+   ]
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 75,
+   "with_gap": 38,
+   "share": 0.507,
+   "vs_disease": 1.06,
+   "examples": [
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    },
+    {
+     "pmid": "39589759",
+     "year": "2025",
+     "sentence": "Combined with our relatively small sample size, this clinical heterogeneity may have presented bias that could obscure true signals in the miRNA data and reinforces the need for additional studies to corroborate our findings."
+    },
+    {
+     "pmid": "39602891",
+     "year": "2025",
+     "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+    },
+    {
+     "pmid": "39663699",
+     "year": "2025",
+     "sentence": "Thus, whether brainstem structure influences blood pressure or vice versa remains to be clarified."
+    },
+    {
+     "pmid": "39670377",
+     "year": "2025",
+     "sentence": "Future studies should aim to expand GWAS for these groups, particularly given the disparities in HTN and UFs burdens."
+    }
+   ]
+  },
+  {
+   "facet": "x:Blood Pressure",
+   "papers": 168,
+   "with_gap": 85,
+   "share": 0.506,
+   "vs_disease": 1.06,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39545797",
+     "year": "2025",
+     "sentence": "However, the primary objective of this study was to ask key questions and explore important relationships that warrant further investigation and open the door to more comprehensive, prospective studies aimed at deepening our understanding of these associations."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 469,
+   "with_gap": 236,
+   "share": 0.503,
+   "vs_disease": 1.05,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39428710",
+     "year": "2025",
+     "sentence": "Future studies should compare rural and urban residents selecting larger samples with regard to increasing cumulative awareness and contributing to hypertension management activities."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    }
+   ]
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 91,
+   "with_gap": 45,
+   "share": 0.495,
+   "vs_disease": 1.03,
+   "examples": [
+    {
+     "pmid": "39656847",
+     "year": "2025",
+     "sentence": "The factors contributing to infertility were largely unknown in our data and may also have influenced our results."
+    },
+    {
+     "pmid": "39662518",
+     "year": "2025",
+     "sentence": "Thus, further studies are required to confirm the generalizability of our findings."
+    },
+    {
+     "pmid": "39686846",
+     "year": "2025",
+     "sentence": "The Joint Commission, a non‐profit organization that aims to improve the safety and quality of health care, issued new requirements to address health disparities, therefore further studies are needed to elucidate causes of differences in health outcomes and identify strategies and interventions to r"
+    },
+    {
+     "pmid": "39749753",
+     "year": "2025",
+     "sentence": "Other potential covariates of interest (geographic and cultural factors) were not well defined in our data source and could not be assessed, but should be quantified using other sources of data in future to expanding on findings and improve the broader applicability of the results."
+    },
+    {
+     "pmid": "39763146",
+     "year": "2025",
+     "sentence": "Future studies may benefit from integrating these potential confounders into statistical models instead of omitting them from the study population."
+    },
+    {
+     "pmid": "39780489",
+     "year": "2025",
+     "sentence": "Future studies will require a larger, more diverse sample and should consider recruiting individuals achieving <7000 steps per day."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cardiovascular Diseases",
+   "papers": 63,
+   "with_gap": 31,
+   "share": 0.492,
+   "vs_disease": 1.03,
+   "examples": [
+    {
+     "pmid": "39545797",
+     "year": "2025",
+     "sentence": "However, the primary objective of this study was to ask key questions and explore important relationships that warrant further investigation and open the door to more comprehensive, prospective studies aimed at deepening our understanding of these associations."
+    },
+    {
+     "pmid": "39662518",
+     "year": "2025",
+     "sentence": "Thus, further studies are required to confirm the generalizability of our findings."
+    },
+    {
+     "pmid": "39663894",
+     "year": "2025",
+     "sentence": "Third, the exact antihypertensive medication status and whether the observed low blood pressure resulted from the antihypertensive drugs used or was low by nature remains unknown."
+    },
+    {
+     "pmid": "39748021",
+     "year": "2025",
+     "sentence": "Our study sample provides insufficient evidence to support an association between controlled hypertension and a lower risk of incident ASCVD or all-cause mortality, contrary to finding from previous literature35."
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39799282",
+     "year": "2025",
+     "sentence": "Future research should explore the causal relationships and additional dimensions of PA."
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 92,
+   "with_gap": 45,
+   "share": 0.489,
+   "vs_disease": 1.02,
+   "examples": [
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39602891",
+     "year": "2025",
+     "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+    },
+    {
+     "pmid": "39719419",
+     "year": "2025",
+     "sentence": "We recommend that future studies should address this aspect to determine sex‐dependent differences in the hypertensive response and pericyte behavior."
+    },
+    {
+     "pmid": "39739369",
+     "year": "2025",
+     "sentence": "As summarized in Figure 7g, this study uncovered the diversity of gut microbiota and its metabolism as key determinants for the heterogeneous adaptation to PH circumstances and orally pioglitazone intervention, demonstrating that: (1) the reorganization of gut microbiota composition may drive either"
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Accepting the limitation of using rodents to model human disease, we believe this model, used in conjunction with others previously developed, will allow for critical investigation into a complex and poorly understood form of heart disease."
+    },
+    {
+     "pmid": "39796195",
+     "year": "2025",
+     "sentence": "Additionally, while our findings suggest that AR is a potential therapeutic target for managing metabolic disorders linked to hypoxia, further studies are required to validate this hypothesis in clinical settings."
+    }
+   ]
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 328,
+   "with_gap": 159,
+   "share": 0.485,
+   "vs_disease": 1.01,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    },
+    {
+     "pmid": "39406205",
+     "year": "2025",
+     "sentence": "However, further studies are required to validate these findings in humans."
+    },
+    {
+     "pmid": "39415465",
+     "year": "2025",
+     "sentence": "Future studies should examine the effects of higher intensity interventions, possibly through combined virtual and in‐person activities that are adapted to the preferences and autonomy level of each participant, to further improve health among PWID."
+    },
+    {
+     "pmid": "39468693",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the protective role of Parabacteroides and its mechanisms in regulating blood pressure."
+    },
+    {
+     "pmid": "39484785",
+     "year": "2025",
+     "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 33,
+   "with_gap": 16,
+   "share": 0.485,
+   "vs_disease": 1.01,
+   "examples": [
+    {
+     "pmid": "40206168",
+     "year": "2025",
+     "sentence": "But, future studies should consider this issue."
+    },
+    {
+     "pmid": "40273161",
+     "year": "2025",
+     "sentence": "Further research is warranted within the primary care healthcare sector in Qatar to investigate the efficacy of NCD clinics on the management of chronic diseases."
+    },
+    {
+     "pmid": "40458096",
+     "year": "2025",
+     "sentence": "Future studies should address these limitations to obtain more generalizable findings by including female populations and measuring blood pressure in line with WHO recommendations, incorporating various forms of aerobic physical activities."
+    },
+    {
+     "pmid": "40963788",
+     "year": "2025",
+     "sentence": "Third, while feasibility and acceptability were assessed, long-term clinical outcomes remain unknown."
+    },
+    {
+     "pmid": "41063664",
+     "year": "2025",
+     "sentence": "Future research should build on these findings through longitudinal or mixed methods approaches across diverse settings to confirm and expand the transferability of the insights."
+    },
+    {
+     "pmid": "41248137",
+     "year": "2025",
+     "sentence": "Future studies should include variations in ethnicity to ensure the research is inclusive and considerate."
+    }
+   ]
+  },
+  {
+   "facet": "all",
+   "papers": 1096,
+   "with_gap": 525,
+   "share": 0.479,
+   "vs_disease": 1.0,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39351689",
+     "year": "2025",
+     "sentence": "Enhanced control to below 130 mmHg might offer additional benefits, but further research is needed to confirm this and to assess other cardiovascular outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "x:Obesity",
+   "papers": 40,
+   "with_gap": 19,
+   "share": 0.475,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "39604202",
+     "year": "2025",
+     "sentence": "Future research should further explore the role of the MD across different weight categories to better understand its broader implications."
+    },
+    {
+     "pmid": "39654491",
+     "year": "2025",
+     "sentence": "Future studies will explore how to further refine ICG measurements by taking BMI into account, so as to enhance diagnostic precision through this approach."
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Accepting the limitation of using rodents to model human disease, we believe this model, used in conjunction with others previously developed, will allow for critical investigation into a complex and poorly understood form of heart disease."
+    },
+    {
+     "pmid": "39780176",
+     "year": "2025",
+     "sentence": "Secondly, we explored the relationship between five insulin resistance-related indices and CVD/mortality in a hypertensive population, addressing a significant gap in the literature."
+    },
+    {
+     "pmid": "39828736",
+     "year": "2025",
+     "sentence": "This relationship provides valuable insights into the potential role of these markers in the early identification and stratification of individuals at risk for developing hypertension.Future research should focus on longitudinal studies to confirm the causal relationship between the TyG index, obesi"
+    },
+    {
+     "pmid": "39833748",
+     "year": "2025",
+     "sentence": "Future cohort studies are warranted to elucidate the relationship between obesity and uncontrolled HTN while trying to control recall bias."
+    }
+   ]
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 109,
+   "with_gap": 51,
+   "share": 0.468,
+   "vs_disease": 0.98,
+   "examples": [
+    {
+     "pmid": "39151099",
+     "year": "2025",
+     "sentence": "However, the function of CBX5 in PH remains unclear."
+    },
+    {
+     "pmid": "39406205",
+     "year": "2025",
+     "sentence": "However, further studies are required to validate these findings in humans."
+    },
+    {
+     "pmid": "39484785",
+     "year": "2025",
+     "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+    },
+    {
+     "pmid": "39602891",
+     "year": "2025",
+     "sentence": "In particular, due to the ubiquitous expression of Na+-K+-ATPase along the nephron, additional studies are necessary to confirm the upregulation of Na+-K+-ATPase specific to TAL."
+    },
+    {
+     "pmid": "39702745",
+     "year": "2025",
+     "sentence": "Further research is needed to clarify the mechanisms by which acute quercetin administration exerts its effects in the setting of L‐NAME‐induce hypertension."
+    },
+    {
+     "pmid": "39719419",
+     "year": "2025",
+     "sentence": "We recommend that future studies should address this aspect to determine sex‐dependent differences in the hypertensive response and pericyte behavior."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 279,
+   "with_gap": 123,
+   "share": 0.441,
+   "vs_disease": 0.92,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39406205",
+     "year": "2025",
+     "sentence": "However, further studies are required to validate these findings in humans."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    }
+   ]
+  },
+  {
+   "facet": "x:Antihypertensive Agents",
+   "papers": 136,
+   "with_gap": 58,
+   "share": 0.426,
+   "vs_disease": 0.89,
+   "examples": [
+    {
+     "pmid": "39092653",
+     "year": "2025",
+     "sentence": "They suggest that future studies should focus on hemodynamic changes that occur with MedDiet and other plant-based diets, considering these confounders to isolate the true effects of the diet on BP [39]."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39269593",
+     "year": "2025",
+     "sentence": "Further research is needed to understand barriers to the provision of friendly, client-centered care, with testing of interventions and their impact on both providers and clinical outcomes for HIV and NCDs."
+    },
+    {
+     "pmid": "39406205",
+     "year": "2025",
+     "sentence": "However, further studies are required to validate these findings in humans."
+    },
+    {
+     "pmid": "39463432",
+     "year": "2025",
+     "sentence": "Third, pre-treatment BP was unknown for most patients in the present study."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 215,
+   "with_gap": 89,
+   "share": 0.414,
+   "vs_disease": 0.86,
+   "examples": [
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Therefore, nifedipine use in pediatric populations warrants further clinical investigation."
+    },
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "sentence": "Future research should also include these factors."
+    },
+    {
+     "pmid": "39632586",
+     "year": "2025",
+     "sentence": "For effective implementation in clinical settings, further studies are warranted—preferably those employing larger sample sizes and longitudinal methodologies—to validate these initial observations."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 133,
+   "with_gap": 54,
+   "share": 0.406,
+   "vs_disease": 0.85,
+   "examples": [
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Therefore, nifedipine use in pediatric populations warrants further clinical investigation."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Accepting the limitation of using rodents to model human disease, we believe this model, used in conjunction with others previously developed, will allow for critical investigation into a complex and poorly understood form of heart disease."
+    },
+    {
+     "pmid": "39806384",
+     "year": "2025",
+     "sentence": "Further investigation is needed on IL-13’s other impacts on hPASMCs and the role of endothelial cells in PH formation."
+    },
+    {
+     "pmid": "39817427",
+     "year": "2025",
+     "sentence": "Another key limitation of this study was the absence of data on physical activity."
+    },
+    {
+     "pmid": "39817721",
+     "year": "2025",
+     "sentence": "Although it is currently unclear whether AABA is involved in the improvement of hypertension, existing research results are enough to provide some hints for future research: vascular remodeling is a classic change in the pathophysiological process of hypertension and early vascular remodeling allows"
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 144,
+   "with_gap": 56,
+   "share": 0.389,
+   "vs_disease": 0.81,
+   "examples": [
+    {
+     "pmid": "39415465",
+     "year": "2025",
+     "sentence": "Future studies should examine the effects of higher intensity interventions, possibly through combined virtual and in‐person activities that are adapted to the preferences and autonomy level of each participant, to further improve health among PWID."
+    },
+    {
+     "pmid": "39484785",
+     "year": "2025",
+     "sentence": "Future research could continue investigating how exercise regulates blood pressure via specific microbial strains, such as Akkermansia and Desulfovibrio."
+    },
+    {
+     "pmid": "39549243",
+     "year": "2025",
+     "sentence": "Further studies are required to examine the quantitative and qualitative outcomes of nurse‐managed care compared to non‐nurse managed care, as well as outcomes of lifestyle counseling interventions."
+    },
+    {
+     "pmid": "39774308",
+     "year": "2025",
+     "sentence": "To address these limitations, future studies should include objective data on income, medical care utilization, and blood pressure levels, and evaluate the impact of refraining from regular medical visits on blood pressure."
+    },
+    {
+     "pmid": "39780489",
+     "year": "2025",
+     "sentence": "Future studies will require a larger, more diverse sample and should consider recruiting individuals achieving <7000 steps per day."
+    },
+    {
+     "pmid": "39791741",
+     "year": "2025",
+     "sentence": "Further research is needed to assess the efficacy of MSCs obtained after a longer disease period."
+    }
+   ]
+  },
+  {
+   "facet": "m:digital_health",
+   "papers": 36,
+   "with_gap": 14,
+   "share": 0.389,
+   "vs_disease": 0.81,
+   "examples": [
+    {
+     "pmid": "39662518",
+     "year": "2025",
+     "sentence": "Thus, further studies are required to confirm the generalizability of our findings."
+    },
+    {
+     "pmid": "40248449",
+     "year": "2025",
+     "sentence": "Future studies should evaluate implementation of LHW hypertension and cardiovascular risk screening at scale, assessing population impact on cardiovascular morbidity and mortality, as well as test approaches involving LHWs in hypertension management as well as screening and diagnosis."
+    },
+    {
+     "pmid": "40878435",
+     "year": "2025",
+     "sentence": "Further research is needed to determine whether these results are directly attributable to telemedicine or reflect differences in patient characteristics."
+    },
+    {
+     "pmid": "41248137",
+     "year": "2025",
+     "sentence": "Future studies should include variations in ethnicity to ensure the research is inclusive and considerate."
+    },
+    {
+     "pmid": "41404512",
+     "year": "2025",
+     "sentence": "Future research should focus on long-term effectiveness of digital interventions, cost-effectiveness analyses, and implementation strategies in low-resource settings."
+    },
+    {
+     "pmid": "41602029",
+     "year": "2025",
+     "sentence": "By expanding the sample size, prolonging the intervention period, and using a more exacting randomized design, future research may be able to get beyond these restrictions."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 107,
+   "with_gap": 40,
+   "share": 0.374,
+   "vs_disease": 0.78,
+   "examples": [
+    {
+     "pmid": "38321706",
+     "year": "2025",
+     "sentence": "Thus future studies could benefit from objective measures such as medical records or clinical assessments."
+    },
+    {
+     "pmid": "39249125",
+     "year": "2025",
+     "sentence": "These limitations underline the need for further research and the cautious interpretation of the study's outcomes."
+    },
+    {
+     "pmid": "39480141",
+     "year": "2025",
+     "sentence": "Further studies are recommended to confirm whether measurement of WC at the umbilicus provides higher sensitivity in the Lao population than measuring at the iliac crest, as recommended by WHO."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Therefore, nifedipine use in pediatric populations warrants further clinical investigation."
+    },
+    {
+     "pmid": "39589759",
+     "year": "2025",
+     "sentence": "Combined with our relatively small sample size, this clinical heterogeneity may have presented bias that could obscure true signals in the miRNA data and reinforces the need for additional studies to corroborate our findings."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Thus, future research should focus on standardizing management protocols (e.g., whether the control group should not receive any preoperative antihypertensive drug), selecting appropriate study endpoints (e.g., defining the parameter and threshold for hemodynamic instability), ensuring adequate samp"
+    }
+   ]
+  },
+  {
+   "facet": "q:prevention & control",
+   "papers": 36,
+   "with_gap": 13,
+   "share": 0.361,
+   "vs_disease": 0.75,
+   "examples": [
+    {
+     "pmid": "39604202",
+     "year": "2025",
+     "sentence": "Future research should further explore the role of the MD across different weight categories to better understand its broader implications."
+    },
+    {
+     "pmid": "39774589",
+     "year": "2025",
+     "sentence": "Future research should expand to rural areas in Tanzania and address potential confounders to offer a more comprehensive understanding of factors influencing CKD knowledge and preventive practices among hypertensive patients."
+    },
+    {
+     "pmid": "39800456",
+     "year": "2025",
+     "sentence": "However, the scarcity and heterogeneity of evidence makes inference difficult and highlights the need for further research and economic evaluations of applied interventions."
+    },
+    {
+     "pmid": "39980928",
+     "year": "2025",
+     "sentence": "In general, further research is needed to explore the broader applicability of these findings across different populations and settings."
+    },
+    {
+     "pmid": "40661694",
+     "year": "2025",
+     "sentence": "Rahman et al (2024) and Irwan et al (2022) emphasized that improving hypertension management requires broader access to affordable information and easy pathways.10,62 Future research should explore integrating modern technologies, such as artificial intelligence chatbots, into mobile applications to"
+    },
+    {
+     "pmid": "41404512",
+     "year": "2025",
+     "sentence": "Future research should focus on long-term effectiveness of digital interventions, cost-effectiveness analyses, and implementation strategies in low-resource settings."
+    }
+   ]
+  },
+  {
+   "facet": "q:chemically induced",
+   "papers": 34,
+   "with_gap": 11,
+   "share": 0.324,
+   "vs_disease": 0.68,
+   "examples": [
+    {
+     "pmid": "39702745",
+     "year": "2025",
+     "sentence": "Further research is needed to clarify the mechanisms by which acute quercetin administration exerts its effects in the setting of L‐NAME‐induce hypertension."
+    },
+    {
+     "pmid": "39817553",
+     "year": "2025",
+     "sentence": "The signaling pathway mechanism through which the Ang II/AT1R pathway regulates COX2 expression in neurons remains unclear, and this constitutes our further research objective."
+    },
+    {
+     "pmid": "39959581",
+     "year": "2025",
+     "sentence": "Future research is needed to comprehensively investigate these processes and their role in the pathogenesis of WPS-related thrombotic and vascular toxicity in hypertension."
+    },
+    {
+     "pmid": "41209551",
+     "year": "2025",
+     "sentence": "In addition, only male rats were studied; future work will enroll matched female cohorts and prespecified sex‑stratified analyses to assess potential sex differences in antioxidant and antihypertensive responses."
+    },
+    {
+     "pmid": "41438109",
+     "year": "2025",
+     "sentence": "Further studies are needed to establish a clearer link between dietary fructose intake and hypertension risk in both animal and human models."
+    },
+    {
+     "pmid": "41450520",
+     "year": "2025",
+     "sentence": "Future studies should focus on sensitive populations such as children, pregnant women, and older adults, and carry out multi-center, long-term follow-up prospective cohort studies, combined with dynamic monitoring of blood lead and individualized intervention to verify the findings of this study and"
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 50,
+   "with_gap": 14,
+   "share": 0.28,
+   "vs_disease": 0.58,
+   "examples": [
+    {
+     "pmid": "39838338",
+     "year": "2025",
+     "sentence": "While longitudinal studies are essential to examine the long-term effects of hypertension and comorbid CKD on HRQoL in LMICs, we must acknowledge the challenge posed by high mortality rates in these populations."
+    },
+    {
+     "pmid": "39940892",
+     "year": "2025",
+     "sentence": "Also, the ability of lipoproteins to transport lipophilic bioactive compounds merits future studies."
+    },
+    {
+     "pmid": "40079010",
+     "year": "2025",
+     "sentence": "To address these challenges, future research should focus on developing more refined animal models that better simulate human immune dynamics, with particular emphasis on T cell regulation."
+    },
+    {
+     "pmid": "40225856",
+     "year": "2025",
+     "sentence": "We suggest that future studies should focus on identifying RBP-specific targets for individualized therapy in COPD and PH."
+    },
+    {
+     "pmid": "40767741",
+     "year": "2025",
+     "sentence": "Further studies will require more rigorous and standardized clinical assessments of ICHP in hypertension."
+    },
+    {
+     "pmid": "40837110",
+     "year": "2025",
+     "sentence": "Prospective studies are needed to validate these biomarkers in large, diverse cohorts and to define their roles in predicting treatment response."
+    }
+   ]
+  }
+ ]
+}
