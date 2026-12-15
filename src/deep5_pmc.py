@@ -155,10 +155,59 @@ def fulltext(key):
             if i % 1000 == 0: print(key, "fulltext", i, "/", len(todo), flush=True)
 
 
-def fulltext_gaps(row, year):
-    rec = {"pmid": row["pmid"], "year": year,
-           "abstract": [{"label": "CONCLUSIONS", "text": s["text"]} for s in row["sections"]]}
-    return [s for s in statements(rec) if remaining(s)]
+STRICT = re.compile(r"limitation|strength|future|unanswered|gap|research agenda|implications for research|further research", re.I)
+BROAD = re.compile(r"discussion|conclusion", re.I)
+OWN_OR_FUTURE = re.compile(r"\b(our|this|the present|the current) (study|analysis|findings|results|trial|work|cohort|data)\b|\bwe\b|"
+                          r"\b(future|further|larger|longer|prospective|additional) (studies|research|work|trials|investigation)|"
+                          r"\bremains? (unclear|unknown|to be)|\bwarrant", re.I)
+
+
+def _title(sec):
+    t = sec.find("title")
+    return "".join(t.itertext()).strip() if t is not None else ""
+
+
+def _paras(sec):
+    return [" ".join("".join(p.itertext()).split()) for p in sec.iter("p")]
+
+
+def gap_passages(xml):
+    """Strict version of jats_sections for gap statements: whole limitation/future sections at any
+    depth; for a discussion or conclusion with no such subsection, only its last three paragraphs
+    (where limitations and next steps usually sit)."""
+    body = ET.fromstring(xml).find(".//body")
+    if body is None: return []
+    out = []
+    for sec in body.iter("sec"):
+        if STRICT.search(_title(sec)): out += _paras(sec)
+    for sec in body.findall("sec"):
+        if BROAD.search(_title(sec)) and not any(STRICT.search(_title(x)) for x in sec.iter("sec")):
+            out += _paras(sec)[-3:]
+    return out
+
+
+def fulltext_gaps(row, year, key=None, xml=None):
+    """Author-stated remaining gaps from full text. With the raw XML, uses the strict passages and keeps
+    only sentences about the authors' own study or a call for further work, and drops sentences
+    naming conditions the disease definition excludes (e.g. pulmonary hypertension)."""
+    texts = gap_passages(xml) if xml else [x["text"] for x in row["sections"]]
+    rec = {"pmid": row["pmid"], "year": year, "abstract": [{"label": "CONCLUSIONS", "text": t} for t in texts]}
+    found = [s for s in statements(rec) if remaining(s)]
+    if xml:
+        found = [s for s in found if OWN_OR_FUTURE.search(s["sentence"])]
+    excl = deep5.DISEASES.get(key, {}).get("title_not", []) if key else []
+    if excl:
+        rx = re.compile(r"\b(%s)\b" % "|".join(map(re.escape, excl)), re.I)
+        found = [s for s in found if not rx.search(s["sentence"])]
+    return found
+
+
+def raw_xml(key, pmcid):
+    f = pmc_dir() / "xml" / key / ("%s.xml.gz" % pmcid)
+    if not f.exists(): return None
+    try:
+        with gzip.open(f, "rb") as g: return g.read()
+    except (OSError, EOFError): return None
 
 
 def analyze(key):
@@ -179,7 +228,10 @@ def analyze(key):
         s = secs.get(pmid)
         if not s or not s["sections"]: continue
         n_ft += 1
-        g = fulltext_gaps(s, r["year"]); n_ft_gap += bool(g)
+        xml = raw_xml(key, s.get("pmcid", ""))
+        try: g = fulltext_gaps(s, r["year"], key, xml)
+        except ET.ParseError: g = fulltext_gaps(s, r["year"], key)
+        n_ft_gap += bool(g)
         ab = [st for st in statements(r) if remaining(st)] if r["abstract"] else []
         n_ab_gap += bool(ab); n_either += bool(g or ab)
         if g and not ab and len(found_only_in_fulltext) < 25:
@@ -198,7 +250,7 @@ def analyze(key):
             gap_rows.append({"facet": k, "papers": e["papers"], "with_gap": e["with_gap"], "share": round(sh, 3),
                              "vs_disease": round(sh / base, 2) if base else None, "examples": e["examples"]})
     gap_rows.sort(key=lambda z: -z["share"])
-    res = {"version": "deep5-pmc-v1", "disease": key, "papers": len(recs), "with_meta": len(metas),
+    res = {"version": "deep5-pmc-v2", "disease": key, "papers": len(recs), "with_meta": len(metas),
            "open_access": sum(1 for r in metas.values() if r.get("oa")), "with_fulltext_sections": n_ft,
            "fulltext_gap_share": round(base, 3),
            # same open-access papers, abstract only vs discussion/limitations sections

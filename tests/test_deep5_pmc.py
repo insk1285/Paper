@@ -13,6 +13,14 @@ class PMCTests(unittest.TestCase):
         self.assertEqual([t for t, _ in secs], ["Discussion"])
         self.assertIn("Further prospective", secs[0][1])
 
+    def test_strict_fulltext_gaps(self):
+        xml = b"""<article><body><sec><title>Discussion</title><p>Previous reports suggest that more research is needed on salt.</p>
+<p>Further studies are needed to clarify pulmonary hypertension outcomes.</p>
+<p>Future studies are needed to confirm whether our findings apply to older adults.</p></sec></body></article>"""
+        g = deep5_pmc.fulltext_gaps({"pmid": "1", "sections": []}, "2022", "HTN", xml)
+        self.assertEqual(len(g), 1)
+        self.assertIn("our findings", g[0]["sentence"])
+
     def test_pipeline_offline(self):
         with tempfile.TemporaryDirectory() as d:
             deep5.DATA, deep5.OUT = Path(d) / "data", Path(d) / "out"
