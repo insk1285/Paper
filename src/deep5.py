@@ -10,7 +10,7 @@ unless --now is given. Set NCBI_API_KEY (optional, 10 req/s) and NCBI_EMAIL.
 Raw records stay in data/deep5/*.jsonl (not committed). analyze writes small summary
 files to research/icd/deep5/ that can be committed.
 """
-import argparse, collections as C, datetime as dt, json, os, re, sys, time
+import argparse, collections as C, datetime as dt, gzip, json, os, re, sys, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -23,7 +23,7 @@ except Exception:  # Windows without the tzdata package
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from icd_archive_gap_statements import statements, remaining  # noqa: E402
 
-VERSION = "deep5-v2"
+VERSION = "deep5-v3"
 DISEASES = {
     "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"]},
     "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"]},
@@ -117,7 +117,7 @@ def call(endpoint, data):
 
 
 def query(key):
-    return " OR ".join('"%s"[majr]' % m for m in DISEASES[key]["mesh"])
+    return " OR ".join('"%s"[mh]' % m for m in DISEASES[key]["mesh"])
 
 
 def month_ids(key, y, m):
@@ -137,6 +137,7 @@ def parse(xml):
     out = []
     for art in ET.fromstring(xml).iter("PubmedArticle"):
         mesh = []
+        auths = art.findall(".//AuthorList/Author")
         for h in art.findall(".//MeshHeadingList/MeshHeading"):
             d = h.find("DescriptorName")
             quals = [(q.text, q.get("MajorTopicYN") == "Y") for q in h.findall("QualifierName")]
@@ -151,6 +152,16 @@ def parse(xml):
             "publication_types": [p.text for p in art.findall(".//PublicationTypeList/PublicationType") if p.text],
             "mesh": mesh,
             "keywords": [k.text for k in art.findall(".//KeywordList/Keyword") if k.text],
+            # kept so later questions (which countries, which drugs, who funds) need no second download
+            "doi": art.findtext(".//PubmedData/ArticleIdList/ArticleId[@IdType='doi']") or "",
+            "pmcid": art.findtext(".//PubmedData/ArticleIdList/ArticleId[@IdType='pmc']") or "",
+            "language": [l.text for l in art.findall(".//Article/Language") if l.text],
+            "journal_country": art.findtext(".//MedlineJournalInfo/Country") or "",
+            "n_authors": len(auths),
+            "affiliations": [text(a.find("AffiliationInfo/Affiliation"))[:300] for a in (auths[:1] + auths[-1:] if len(auths) > 1 else auths)],
+            "chemicals": [c.text for c in art.findall(".//ChemicalList/Chemical/NameOfSubstance") if c.text],
+            "grants": [{"agency": g.findtext("Agency") or "", "country": g.findtext("Country") or ""}
+                       for g in art.findall(".//GrantList/Grant")][:20],
         })
     return out
 
@@ -186,7 +197,10 @@ def collect(key, now=False):
         f.write("\n")  # close any line cut off by an interrupted run
         for i in range(0, len(todo), BATCH):
             if not now: wait_for_window()
-            for r in parse(call("efetch.fcgi", {"db": "pubmed", "id": ",".join(todo[i:i + BATCH]), "retmode": "xml"})):
+            xml = call("efetch.fcgi", {"db": "pubmed", "id": ",".join(todo[i:i + BATCH]), "retmode": "xml"})
+            raw = DATA / "raw" / key; raw.mkdir(parents=True, exist_ok=True)  # full XML: any later field without re-download
+            with gzip.open(raw / ("%s.xml.gz" % todo[i]), "wb") as g: g.write(xml if isinstance(xml, bytes) else xml.encode("utf-8"))
+            for r in parse(xml):
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
             f.flush()
             if (i // BATCH) % 25 == 0: print(key, "fetched", min(i + BATCH, len(todo)), "/", len(todo), flush=True)

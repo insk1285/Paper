@@ -7,12 +7,14 @@ XML = b"""<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID><Artic
 <PublicationTypeList><PublicationType>Journal Article</PublicationType></PublicationTypeList></Article>
 <MeshHeadingList><MeshHeading><DescriptorName MajorTopicYN="N">Hypertension</DescriptorName><QualifierName MajorTopicYN="Y">genetics</QualifierName></MeshHeading>
 <MeshHeading><DescriptorName MajorTopicYN="Y">Obesity</DescriptorName></MeshHeading><MeshHeading><DescriptorName MajorTopicYN="N">Aged</DescriptorName></MeshHeading></MeshHeadingList>
-</MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+<ChemicalList><Chemical><NameOfSubstance>Losartan</NameOfSubstance></Chemical></ChemicalList>
+</MedlineCitation><PubmedData><ArticleIdList><ArticleId IdType="doi">10.1/x</ArticleId></ArticleIdList></PubmedData></PubmedArticle></PubmedArticleSet>"""
 
 
 class Deep5Tests(unittest.TestCase):
     def test_parse_and_facets(self):
         r = parse(XML)[0]
+        self.assertEqual((r["doi"], r["chemicals"], r["n_authors"]), ("10.1/x", ["Losartan"], 0))
         self.assertEqual(r["pmid"], "1"); self.assertEqual(r["year"], "2022")
         self.assertTrue(r["mesh"][0]["major"])
         q, x, p = facets(r, "HTN")
@@ -65,3 +67,4 @@ class Deep5PipelineTests(unittest.TestCase):
             self.assertEqual(res["papers"], 1)
             self.assertEqual(res["papers_with_remaining_gap"], 1)
             self.assertTrue((deep5.OUT / "HTN" / "summary.json").exists())
+            self.assertEqual(len(list((deep5.DATA / "raw" / "HTN").glob("*.xml.gz"))), 1)
