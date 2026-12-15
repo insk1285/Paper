@@ -37,10 +37,10 @@ def read_pqtl(blob):
         if r and sum(1 for c in r if c and re.search(r"^(BETA|SE|rsID|CHROM|A1FREQ)", str(c), re.I)) >= 3:
             header = [str(c) if c is not None else "" for c in r]; break
     if header is None: raise SystemExit("ST10 header not found")
-    c = {"rsid": find(header, r"^rsID"), "a0": find(header, r"^ALLELE0"), "a1": find(header, r"^ALLELE1"),
+    c = {"rsid": find(header, r"^rsID"), "vid": find(header, r"^Variant ID"),
          "freq": find(header, r"^A1FREQ"), "beta": find(header, r"^BETA"), "se": find(header, r"^SE$", r"^SE\b"),
          "cis": find(header, r"cis/trans", r"cis.?trans"), "prot": find(header, r"Assay Target", r"^Assay"),
-         "gene": find(header, r"HGNC", r"Gene symbol", r"^Gene", required=False)}
+         "gene": find(header, r"^cis gene", r"HGNC", required=False)}
     lead = {}
     for r in rows:
         if not r or r[c["cis"]] is None or str(r[c["cis"]]).strip().lower() != "cis": continue
@@ -48,11 +48,14 @@ def read_pqtl(blob):
         except (TypeError, ValueError): continue
         rs = str(r[c["rsid"]] or "")
         if not rs.startswith("rs") or s <= 0: continue
+        vp = str(r[c["vid"]]).split(":")
+        if len(vp) < 4: continue
+        a0, a1 = vp[2].upper(), vp[3].upper()
         prot = str(r[c["prot"]])
         z = abs(b / s)
         if prot not in lead or z > lead[prot]["z"]:
-            lead[prot] = {"protein": prot, "gene": str(r[c["gene"]]) if c["gene"] is not None else prot, "rsid": rs,
-                          "ea": str(r[c["a1"]]).upper(), "oa": str(r[c["a0"]]).upper(), "eaf": f, "beta": b, "se": s, "z": z}
+            lead[prot] = {"protein": prot, "gene": str(r[c["gene"]] or prot) if c["gene"] is not None else prot, "rsid": rs,
+                          "ea": a1, "oa": a0, "eaf": f, "beta": b, "se": s, "z": z}
     return header, lead
 
 
