@@ -33,6 +33,7 @@ DISEASES = {
             "family": ["Depression, Postpartum", "Dysthymic Disorder", "Seasonal Affective Disorder"]},
 }
 YEARS = range(2016, 2026)
+MONTHS = list(range(1, 13))
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 DATA = Path("data/deep5")
 OUT = Path("research/icd/deep5")
@@ -169,13 +170,13 @@ def collect(key, now=False):
     idf, absf = DATA / ("%s_ids.json" % key), DATA / ("%s_abstracts.jsonl" % key)
     ids = json.loads(idf.read_text(encoding="utf-8")) if idf.exists() else {}
     for y in YEARS:
-        for m in range(1, 13):
+        for m in MONTHS:
             tag = "%d-%02d" % (y, m)
             if tag in ids: continue
             if not now: wait_for_window()
             ids[tag] = month_ids(key, y, m)
             idf.write_text(json.dumps(ids), encoding="utf-8")
-        print(key, y, sum(len(ids["%d-%02d" % (y, m)]) for m in range(1, 13)), "ids", flush=True)
+        print(key, y, sum(len(ids["%d-%02d" % (y, m)]) for m in MONTHS), "ids", flush=True)
     allids = sorted({p for v in ids.values() for p in v}, key=int)
     done = {r["pmid"] for r in read_records(absf)}
     todo = [p for p in allids if p not in done]
@@ -214,7 +215,8 @@ def facets(r, key):
     return quals, context, pops
 
 
-def cell_gaps(rows, cols, n, min_expected=10.0, max_ratio=0.25):
+def cell_gaps(rows, cols, n, min_expected=None, max_ratio=0.25):
+    if min_expected is None: min_expected = 10.0 if n >= 5000 else 3.0
     out = []
     rt = C.Counter(); ct = C.Counter(); obs = C.Counter()
     for rr, cc in zip(rows, cols):
@@ -291,7 +293,12 @@ def main():
     ap.add_argument("step", choices=["collect", "analyze", "all"])
     ap.add_argument("--only", choices=list(DISEASES))
     ap.add_argument("--now", action="store_true", help="do not wait for the NCBI off-peak window")
+    ap.add_argument("--pilot", action="store_true",
+                    help="one month (2025-01) per disease into data/deep5_pilot and research/icd/deep5_pilot; ~30 requests, runs at once")
     a = ap.parse_args()
+    global DATA, OUT, YEARS, MONTHS
+    if a.pilot:
+        DATA, OUT, YEARS, MONTHS, a.now = Path("data/deep5_pilot"), Path("research/icd/deep5_pilot"), range(2025, 2026), [1], True
     keys = [a.only] if a.only else list(DISEASES)
     for k in keys:
         if a.step in ("collect", "all"): collect(k, a.now)
