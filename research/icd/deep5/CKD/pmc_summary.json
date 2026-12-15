@@ -1,5 +1,5 @@
 {
- "version": "deep5-pmc-v4",
+ "version": "deep5-pmc-v5",
  "disease": "CKD",
  "papers": 21623,
  "with_meta": 0,
@@ -7046,6 +7046,392 @@
    ]
   }
  ],
+ "entity_demand_vs_supply": [
+  {
+   "entity": "topic:Diabetic Nephropathies",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 8,
+   "asks_per_existing": 0.62,
+   "examples": [
+    {
+     "pmid": "36742307",
+     "year": "2023",
+     "sentence": "However, further studies involving human trials are needed to investigate the beneficial role of prebiotics, probiotics, synbiotics or FMT in DKD management by regulating gut microbiota."
+    },
+    {
+     "pmid": "37375705",
+     "year": "2023",
+     "sentence": "Future studies should determine whether the intestinal microbiota of DN mice are altered by probiotic intervention."
+    },
+    {
+     "pmid": "38267025",
+     "year": "2024",
+     "sentence": "Nevertheless, research examining the link between TMAO, alterations in gut microbiota, and their specific effects on adverse kidney outcomes in T2D patients is limited, so further studies are required to clarify these potential associations (37)."
+    }
+   ]
+  },
+  {
+   "entity": "topic:DNA Methylation",
+   "method": "epigenetics",
+   "asking": 5,
+   "existing": 14,
+   "asks_per_existing": 0.36,
+   "examples": [
+    {
+     "pmid": "37510393",
+     "year": "2023",
+     "sentence": "Further investigations are warranted to address these limitations and explore the cell type-specific DNA methylation patterns associated with kidney disease in future studies."
+    },
+    {
+     "pmid": "38287030",
+     "year": "2024",
+     "sentence": "Future studies should include experimental validation and functional studies to confirm these associations and elucidate the precise mechanisms by which DNA methylation and open chromatin changes contribute to kidney disease."
+    },
+    {
+     "pmid": "38773208",
+     "year": "2024",
+     "sentence": "Further studies are needed to evaluate the association of DNA DSBs in urinary shedding cells and the DNA methylation clock with eGFR and worsening renal function, which would require a longer observation period in a larger population."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Adenine",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 15,
+   "asks_per_existing": 0.33,
+   "examples": [
+    {
+     "pmid": "36771342",
+     "year": "2023",
+     "sentence": "As the gut microbiota may affect host metabolic phenotypes through the production of metabolites, additional studies are required to evaluate microbial metabolites and microbial function in order to identify specific bacterial strains or metabolites that can support the causal role of the gut microb"
+    },
+    {
+     "pmid": "38546116",
+     "year": "2024",
+     "sentence": "The relationship between amino acid metabolism and the gut microbiota composition in CKD remains unclear."
+    },
+    {
+     "pmid": "38999878",
+     "year": "2024",
+     "sentence": "However, further exploration is required to establish the causal relationship, with additional studies needed to assess microbial function and identify specific bacterial strains targeting SCFAs to substantiate the causal role of the gut microbiota."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Probiotics",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 22,
+   "asks_per_existing": 0.32,
+   "examples": [
+    {
+     "pmid": "37375705",
+     "year": "2023",
+     "sentence": "Future studies should determine whether the intestinal microbiota of DN mice are altered by probiotic intervention."
+    },
+    {
+     "pmid": "37632511",
+     "year": "2023",
+     "sentence": "However, positive data from animal studies will require further investigations in humans because of the large intraindividual and interindividual variations in responses.101,102 Comprehensive documentation of the dietary intake of individuals is essential as diet is one of the key confounders to the"
+    },
+    {
+     "pmid": "37870148",
+     "year": "2023",
+     "sentence": "Compared to certain strains of prebiotics, it is uncertain whether a different strain of prebiotics improves eGFR at 12 weeks (1 study, 50 participants: MD 0.00 mL/min, 95% CI -1.73 to 1.73), indoxyl sulfate at six weeks (2 studies, 64 participants: MD -0.20 μg/mL, 95% CI -1.01 to 0.61; I² = 0%) or "
+    }
+   ]
+  },
+  {
+   "entity": "chem:Fatty Acids, Volatile",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 16,
+   "asks_per_existing": 0.31,
+   "examples": [
+    {
+     "pmid": "38931207",
+     "year": "2024",
+     "sentence": "Despite the favorable results of this symbiotic meal consumption, further studies are necessary to evaluate the long-term effect of symbiotic meal consumption on the biochemical (creatinine, urea, and uric acid) and intestinal health (gut microbiota composition, intestinal permeability, feces pH, an"
+    },
+    {
+     "pmid": "38999878",
+     "year": "2024",
+     "sentence": "However, further exploration is required to establish the causal relationship, with additional studies needed to assess microbial function and identify specific bacterial strains targeting SCFAs to substantiate the causal role of the gut microbiota."
+    },
+    {
+     "pmid": "39203744",
+     "year": "2024",
+     "sentence": "Understanding whether LF treatment during gestation and lactation can influence gut microbiota-derived SCFAs, which may contribute to BP regulation in offspring later in life, requires further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Prebiotics",
+   "method": "microbiome",
+   "asking": 6,
+   "existing": 21,
+   "asks_per_existing": 0.29,
+   "examples": [
+    {
+     "pmid": "37632511",
+     "year": "2023",
+     "sentence": "However, positive data from animal studies will require further investigations in humans because of the large intraindividual and interindividual variations in responses.101,102 Comprehensive documentation of the dietary intake of individuals is essential as diet is one of the key confounders to the"
+    },
+    {
+     "pmid": "37870148",
+     "year": "2023",
+     "sentence": "Compared to certain strains of prebiotics, it is uncertain whether a different strain of prebiotics improves eGFR at 12 weeks (1 study, 50 participants: MD 0.00 mL/min, 95% CI -1.73 to 1.73), indoxyl sulfate at six weeks (2 studies, 64 participants: MD -0.20 μg/mL, 95% CI -1.01 to 0.61; I² = 0%) or "
+    },
+    {
+     "pmid": "39338992",
+     "year": "2024",
+     "sentence": "Future research should prioritise longitudinal studies that monitor gut microbiota changes over time in dialysis patients, aiming to identify specific microbial markers associated with improved or worsened clinical outcomes."
+    }
+   ]
+  },
+  {
+   "entity": "chem:RNA, Ribosomal, 16S",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 28,
+   "asks_per_existing": 0.25,
+   "examples": [
+    {
+     "pmid": "39732948",
+     "year": "2024",
+     "sentence": "Although our findings added new evidence for the clinical application of probiotics to remodel the disturbed gut microbiota, and to alleviate the GI complications, more studies are required to further explore the underlying mechanisms and verify the effectiveness and safety of probiotics."
+    },
+    {
+     "pmid": "39833942",
+     "year": "2025",
+     "sentence": "By employed microbial correlation network analysis, we found the reduced complexity of the tongue coating microbiota in nonDM_HD and DM_HD, which has rarely been reported before."
+    },
+    {
+     "pmid": "40001029",
+     "year": "2025",
+     "sentence": "The change of tryptophan metabolism in the gut microbiota of MHD deserves further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Microbiota",
+   "method": "microbiome",
+   "asking": 6,
+   "existing": 25,
+   "asks_per_existing": 0.24,
+   "examples": [
+    {
+     "pmid": "37630693",
+     "year": "2023",
+     "sentence": "Future studies are warranted to investigate the role of protein-restricted diets supplemented with KAs/EAAS on the gut microbiome, generation of uremic toxins, and markers of carbamylation in predialytic CKD patients."
+    },
+    {
+     "pmid": "37828586",
+     "year": "2023",
+     "sentence": "While the precise identification of the most influential species or functions in ESRD remains elusive, the results of our study provide guidance for subsequent cultivation of the identified species and their use in model animal studies, which will likely enhance our understanding and interpretation "
+    },
+    {
+     "pmid": "39224583",
+     "year": "2024",
+     "sentence": "Consequently, further studies are required to analyze the oral metatranscriptome (genes expressed by the entire microbial community) and metabolome (all metabolites associated with the microbiome)."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Renal Dialysis",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 21,
+   "asks_per_existing": 0.24,
+   "examples": [
+    {
+     "pmid": "39338992",
+     "year": "2024",
+     "sentence": "Future research should prioritise longitudinal studies that monitor gut microbiota changes over time in dialysis patients, aiming to identify specific microbial markers associated with improved or worsened clinical outcomes."
+    },
+    {
+     "pmid": "39833942",
+     "year": "2025",
+     "sentence": "By employed microbial correlation network analysis, we found the reduced complexity of the tongue coating microbiota in nonDM_HD and DM_HD, which has rarely been reported before."
+    },
+    {
+     "pmid": "40001029",
+     "year": "2025",
+     "sentence": "The change of tryptophan metabolism in the gut microbiota of MHD deserves further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Uremic Toxins",
+   "method": "microbiome",
+   "asking": 8,
+   "existing": 46,
+   "asks_per_existing": 0.17,
+   "examples": [
+    {
+     "pmid": "37630693",
+     "year": "2023",
+     "sentence": "Future studies are warranted to investigate the role of protein-restricted diets supplemented with KAs/EAAS on the gut microbiome, generation of uremic toxins, and markers of carbamylation in predialytic CKD patients."
+    },
+    {
+     "pmid": "37870148",
+     "year": "2023",
+     "sentence": "Compared to certain strains of prebiotics, it is uncertain whether a different strain of prebiotics improves eGFR at 12 weeks (1 study, 50 participants: MD 0.00 mL/min, 95% CI -1.73 to 1.73), indoxyl sulfate at six weeks (2 studies, 64 participants: MD -0.20 μg/mL, 95% CI -1.01 to 0.61; I² = 0%) or "
+    },
+    {
+     "pmid": "39195755",
+     "year": "2024",
+     "sentence": "Additionally, future research should evaluate the potential of gut microbiota-targeted therapies."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Inflammation",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 30,
+   "asks_per_existing": 0.17,
+   "examples": [
+    {
+     "pmid": "39561718",
+     "year": "2024",
+     "sentence": "Therefore, prospective studies, cellular models, and animal model studies will be necessary to prove the value of MLR in inflammation in patients with CKD."
+    },
+    {
+     "pmid": "39761974",
+     "year": "2025",
+     "sentence": "Together, these data revealed that arterial stiffness precedes vascular inflammatory responses in CKD mice and that the Runx2-NLRP3 axis orchestrates matrix stiffness and the VSMC inflammatory phenotype, which may contribute to the pathogenic role in arterial stiffness-related vascular inflammation "
+    },
+    {
+     "pmid": "39910908",
+     "year": "2025",
+     "sentence": "Further studies will be required to clarify this mechanism, because, in HIV-Tg26 mice, the LTR promoter is primarily bound to the active p50/p65 heterodimer (Bruggeman et al., 2001)."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "microbiome",
+   "asking": 31,
+   "existing": 199,
+   "asks_per_existing": 0.16,
+   "examples": [
+    {
+     "pmid": "36184305",
+     "year": "2023",
+     "sentence": "Finally, we collected no data on diet, an important mediator of the microbiome."
+    },
+    {
+     "pmid": "36742307",
+     "year": "2023",
+     "sentence": "However, further studies involving human trials are needed to investigate the beneficial role of prebiotics, probiotics, synbiotics or FMT in DKD management by regulating gut microbiota."
+    },
+    {
+     "pmid": "36882941",
+     "year": "2023",
+     "sentence": "Additional studies are needed to validate gut microbiome and kidney relationships in people with and without diabetes."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Renal Dialysis",
+   "method": "economic",
+   "asking": 6,
+   "existing": 51,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "38588450",
+     "year": "2024",
+     "sentence": "It is uncertain whether HHD is more cost-effective than ICHD, both in the first (SMD -1.25, 95% CI -2.13 to -0.37; 4 NRSIs, 13,809 participants; very low certainty evidence) and second year of dialysis (SMD -1.47, 95% CI -2.72 to -0.21; 4 NRSIs, 13,809 participants; very low certainty evidence)."
+    },
+    {
+     "pmid": "39977120",
+     "year": "2025",
+     "sentence": "However, routine administration may not be cost-effective in hemodialysis units with low infection rates, and targeted use among patients with established CVC dysfunction has not been studied."
+    },
+    {
+     "pmid": "40027197",
+     "year": "2025",
+     "sentence": "Further investigations are warranted to evaluate the clinical benefits and cost-effectiveness of routine surveillance, including an analysis of potential long-term benefits, such as reduced hospitalizations and complication rates."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cardiovascular Diseases",
+   "method": "rct",
+   "asking": 8,
+   "existing": 87,
+   "asks_per_existing": 0.09,
+   "examples": [
+    {
+     "pmid": "37427760",
+     "year": "2023",
+     "sentence": "However, due to the limitations of this study, further large-scale long-term multi-ethnic and multi-center cohort studies or randomized controlled trials are needed to verify the conclusions."
+    },
+    {
+     "pmid": "37864783",
+     "year": "2023",
+     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
+    },
+    {
+     "pmid": "38865287",
+     "year": "2024",
+     "sentence": "Additional randomized controlled trials are needed to validate our results."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Renal Dialysis",
+   "method": "rct",
+   "asking": 12,
+   "existing": 232,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "38656312",
+     "year": "2024",
+     "sentence": "However, a prior randomized controlled trial of conventional versus lower dialysate sodium (140 versus 135 mmol/L) reported no differences in cardiac MRI-assessed LVMI over 12 months, highlighting the need for further research in this area.33"
+    },
+    {
+     "pmid": "38716649",
+     "year": "2024",
+     "sentence": "Dialysis did not increase the risk of flap failure following microsurgical head and neck reconstruction in this study; however, prospective, randomized controlled trials are needed."
+    },
+    {
+     "pmid": "39627496",
+     "year": "2025",
+     "sentence": "Future trials may be able to assess which components were critical for change by assessing the response to treatment components more frequently or performing a trial with a Sequential Multiple Assignment Randomized Trial (SMART) design."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Acute Kidney Injury",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 164,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "37762322",
+     "year": "2023",
+     "sentence": "Considering that most of these pathways were studied in vitro or on animal models, and it is unclear if they can be applied to humans, our work presents an updated overview of the mechanisms involved in AKI transition to CKD, highlighting that renal fibrosis can be prevented and, consequently, decre"
+    },
+    {
+     "pmid": "38031732",
+     "year": "2024",
+     "sentence": "Collectively, the results reported in this study implicate PAR4 as contributing to the pathology in mouse models of acute and chronic kidney injury.NEW & NOTEWORTHY The contribution of the thrombin receptor protease-activated receptor 4 (PAR4) to acute kidney injury (AKI) and chronic kidney disease "
+    },
+    {
+     "pmid": "38353663",
+     "year": "2024",
+     "sentence": "However, AA is not known to induce immune cell defects, and we did not appreciate that AKD or CKD mice had significantly different leukocyte populations versus controls at baseline."
+    }
+   ]
+  }
+ ],
  "author_demand": [
   {
    "facet": "p:older",
@@ -9373,37 +9759,6 @@
    ]
   },
   {
-   "facet": "q:blood",
-   "method": "rct",
-   "papers": 9,
-   "examples": [
-    {
-     "pmid": "38262381",
-     "year": "2024",
-     "source": "abstract",
-     "sentence": "There is a need for further large-scale randomized clinical trials in order to have a better understanding of the significance of angiopoietin-2 and for the determination of its potential clinical implications."
-    },
-    {
-     "pmid": "39390059",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further research is needed to evaluate these findings in randomized clinical trials."
-    },
-    {
-     "pmid": "40139524",
-     "year": "2026",
-     "source": "fulltext",
-     "sentence": "Future research should focus on conducting randomized controlled trials of probiotic formulations or metabolite supplements in high-risk populations for VC, such as patients with CKD."
-    },
-    {
-     "pmid": "40277036",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "To address these limitations, future research should include multicenter studies with larger sample sizes and randomized controlled trials to establish causal relationships and evaluate the long‐term effects of Lp(a) reduction and PCSK‐9 inhibitor therapy in this patient population."
-    }
-   ]
-  },
-  {
    "facet": "q:diagnosis",
    "method": "rct",
    "papers": 9,
@@ -9425,6 +9780,37 @@
      "year": "2025",
      "source": "abstract",
      "sentence": "Randomized clinical trials are required to confirm our findings."
+    },
+    {
+     "pmid": "40277036",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "To address these limitations, future research should include multicenter studies with larger sample sizes and randomized controlled trials to establish causal relationships and evaluate the long‐term effects of Lp(a) reduction and PCSK‐9 inhibitor therapy in this patient population."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "method": "rct",
+   "papers": 9,
+   "examples": [
+    {
+     "pmid": "38262381",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "There is a need for further large-scale randomized clinical trials in order to have a better understanding of the significance of angiopoietin-2 and for the determination of its potential clinical implications."
+    },
+    {
+     "pmid": "39390059",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Further research is needed to evaluate these findings in randomized clinical trials."
+    },
+    {
+     "pmid": "40139524",
+     "year": "2026",
+     "source": "fulltext",
+     "sentence": "Future research should focus on conducting randomized controlled trials of probiotic formulations or metabolite supplements in high-risk populations for VC, such as patients with CKD."
     },
     {
      "pmid": "40277036",
@@ -12039,37 +12425,6 @@
    ]
   },
   {
-   "facet": "x:Diabetes Mellitus, Type 2",
-   "method": "rct",
-   "papers": 4,
-   "examples": [
-    {
-     "pmid": "37814592",
-     "year": "2024",
-     "source": "abstract",
-     "sentence": "While a randomized clinical trial has been conducted to evaluate changes in skeletal muscle mass and function as well as those in cognitive function with SGLT2i use in older Japanese individuals with type 2 diabetes who are otherwise healthy, the safety of SGLT2is remains to be established among old"
-    },
-    {
-     "pmid": "37864783",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
-    },
-    {
-     "pmid": "40806543",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "These findings warrant further investigation through prospective, randomized controlled trials designed to evaluate long-term renal and cardiovascular outcomes across treatment modalities."
-    },
-    {
-     "pmid": "41122715",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "In addition, future research should include randomized trials testing fruit intake interventions in high-risk populations and longitudinal studies examining the impact of dietary shifts on CKD progression, to provide more definitive evidence for prevention and management strategies."
-    }
-   ]
-  },
-  {
    "facet": "x:Sodium-Glucose Transporter 2 Inhibitors",
    "method": "rct",
    "papers": 4,
@@ -12097,6 +12452,37 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "These findings warrant further investigation through prospective, randomized controlled trials designed to evaluate long-term renal and cardiovascular outcomes across treatment modalities."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "method": "rct",
+   "papers": 4,
+   "examples": [
+    {
+     "pmid": "37814592",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "While a randomized clinical trial has been conducted to evaluate changes in skeletal muscle mass and function as well as those in cognitive function with SGLT2i use in older Japanese individuals with type 2 diabetes who are otherwise healthy, the safety of SGLT2is remains to be established among old"
+    },
+    {
+     "pmid": "37864783",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
+    },
+    {
+     "pmid": "40806543",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "These findings warrant further investigation through prospective, randomized controlled trials designed to evaluate long-term renal and cardiovascular outcomes across treatment modalities."
+    },
+    {
+     "pmid": "41122715",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In addition, future research should include randomized trials testing fruit intake interventions in high-risk populations and longitudinal studies examining the impact of dietary shifts on CKD progression, to provide more definitive evidence for prevention and management strategies."
     }
    ]
   },
@@ -12226,37 +12612,6 @@
   },
   {
    "facet": "x:Kidney",
-   "method": "animal_model",
-   "papers": 4,
-   "examples": [
-    {
-     "pmid": "38575340",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future research may involve integrating omics technologies, such as transcriptomics, proteomics and metabolomics to harness this preclinical animal model for revealing the complex pathogenesis and pathophysiological alterations of CKD."
-    },
-    {
-     "pmid": "39688907",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "While additional investigation is needed to understand the mechanism of FGF23 reduction in VillinCreERT2Cyp24fl/fl mice with kidney damage, these results support inhibition of intestinal CYP24A1 as an approach to mitigate secondary hyperparathyroidism and FGF23 excess in patients with CKD."
-    },
-    {
-     "pmid": "40703671",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future studies should include antibiotics-treated or germ-free rats to investigate the role of GM in JPYSF treatment."
-    },
-    {
-     "pmid": "41071709",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Although the underlying mechanisms remain unclear, this notion aligns with recent in vivo studies from our group, which demonstrated that HIF-PHI-treated rats exhibited less efficient tubular Na+ reabsorption, which was accompanied by a relative increase in whole-kidney O₂ consumption (38)."
-    }
-   ]
-  },
-  {
-   "facet": "x:Kidney",
    "method": "proteomics",
    "papers": 4,
    "examples": [
@@ -12283,6 +12638,37 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Finally, as the proteomic analysis was an exploratory endpoint, the lack of significance after correcting for multiplicity testing should be noted, and our findings require further validation."
+    }
+   ]
+  },
+  {
+   "facet": "x:Kidney",
+   "method": "animal_model",
+   "papers": 4,
+   "examples": [
+    {
+     "pmid": "38575340",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future research may involve integrating omics technologies, such as transcriptomics, proteomics and metabolomics to harness this preclinical animal model for revealing the complex pathogenesis and pathophysiological alterations of CKD."
+    },
+    {
+     "pmid": "39688907",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "While additional investigation is needed to understand the mechanism of FGF23 reduction in VillinCreERT2Cyp24fl/fl mice with kidney damage, these results support inhibition of intestinal CYP24A1 as an approach to mitigate secondary hyperparathyroidism and FGF23 excess in patients with CKD."
+    },
+    {
+     "pmid": "40703671",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should include antibiotics-treated or germ-free rats to investigate the role of GM in JPYSF treatment."
+    },
+    {
+     "pmid": "41071709",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although the underlying mechanisms remain unclear, this notion aligns with recent in vivo studies from our group, which demonstrated that HIF-PHI-treated rats exhibited less efficient tubular Na+ reabsorption, which was accompanied by a relative increase in whole-kidney O₂ consumption (38)."
     }
    ]
   },
@@ -12411,37 +12797,6 @@
    ]
   },
   {
-   "facet": "q:blood",
-   "method": "animal_model",
-   "papers": 4,
-   "examples": [
-    {
-     "pmid": "38835156",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future studies should elucidate the molecular mechanisms underlying the role of Lp(a) in vascular stiffening by using cell lines and animal models."
-    },
-    {
-     "pmid": "39561718",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Therefore, prospective studies, cellular models, and animal model studies will be necessary to prove the value of MLR in inflammation in patients with CKD."
-    },
-    {
-     "pmid": "40887458",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Finally, future studies should be validated in a wider range of patient samples, and the role of T cells, B cells, and innate immune cells should be clarified through in-depth functional studies, applying in vitro or animal models to explore the biological pathways between T cell dysfunction and CKD"
-    },
-    {
-     "pmid": "41145461",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future studies should directly measure LTL in kidney cells using animal models or human kidney biopsy samples to confirm the association between LTL and renal cellular senescence."
-    }
-   ]
-  },
-  {
    "facet": "q:physiopathology",
    "method": "animal_model",
    "papers": 4,
@@ -12469,6 +12824,37 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Future studies should examine how pirfenidone impacts muscle pathologies in female mice."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "method": "animal_model",
+   "papers": 4,
+   "examples": [
+    {
+     "pmid": "38835156",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future studies should elucidate the molecular mechanisms underlying the role of Lp(a) in vascular stiffening by using cell lines and animal models."
+    },
+    {
+     "pmid": "39561718",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Therefore, prospective studies, cellular models, and animal model studies will be necessary to prove the value of MLR in inflammation in patients with CKD."
+    },
+    {
+     "pmid": "40887458",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Finally, future studies should be validated in a wider range of patient samples, and the role of T cells, B cells, and innate immune cells should be clarified through in-depth functional studies, applying in vitro or animal models to explore the biological pathways between T cell dysfunction and CKD"
+    },
+    {
+     "pmid": "41145461",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should directly measure LTL in kidney cells using animal models or human kidney biopsy samples to confirm the association between LTL and renal cellular senescence."
     }
    ]
   },
@@ -13556,31 +13942,6 @@
    ]
   },
   {
-   "facet": "x:Diabetes Mellitus, Type 1",
-   "method": "cohort",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "37301008",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Prospective studies are needed in future to evaluate the risk indicators of hypoglycaemia and hyperglycaemia among fasting people with CKD, especially in the context of different stages of kidney disease."
-    },
-    {
-     "pmid": "37770895",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future large-scale prospective studies are required to further clarify the predictive power of the TyG index on kidney disease risk among patients with LADA."
-    },
-    {
-     "pmid": "41536839",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future research should prospectively evaluate diabetic complications and patient-reported outcomes post-transplantation, areas insufficiently captured by registry-based studies."
-    }
-   ]
-  },
-  {
    "facet": "x:Hyperglycemia",
    "method": "cohort",
    "papers": 3,
@@ -13602,6 +13963,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Thus, additional prospective studies are warranted to validate our findings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 1",
+   "method": "cohort",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "37301008",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Prospective studies are needed in future to evaluate the risk indicators of hypoglycaemia and hyperglycaemia among fasting people with CKD, especially in the context of different stages of kidney disease."
+    },
+    {
+     "pmid": "37770895",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future large-scale prospective studies are required to further clarify the predictive power of the TyG index on kidney disease risk among patients with LADA."
+    },
+    {
+     "pmid": "41536839",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should prospectively evaluate diabetic complications and patient-reported outcomes post-transplantation, areas insufficiently captured by registry-based studies."
     }
    ]
   },
@@ -13981,31 +14367,6 @@
    ]
   },
   {
-   "facet": "q:epidemiology",
-   "method": "imaging",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "38390843",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Second, this study employed ultrasound for the diagnosis of hepatic steatosis, which had limited sensitivity compared with liver biopsy and magnetic resonance imaging; however, the simplicity and affordability of ultrasound testing and its ability to diagnose accurately and reliably made it the diag"
-    },
-    {
-     "pmid": "40871720",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "However, since DXA is not as effective in distinguishing intramuscular fat infiltration as computed tomography or magnetic resonance imaging, further studies are needed to confirm these findings."
-    },
-    {
-     "pmid": "41188187",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Third, although AVAI showed good predictive performance in this study population, it has not been externally validated against imaging-based gold standards such as computed tomography (CT) or magnetic resonance imaging (MRI), and its accuracy in reflecting visceral adiposity across different demogra"
-    }
-   ]
-  },
-  {
    "facet": "q:diagnosis",
    "method": "imaging",
    "papers": 3,
@@ -14021,6 +14382,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "However, as the malignancy evaluation was limited to ultrasonography without detailed assessments, such as a biopsy, malignancy could not be definitively ruled out, and the cause of evocalcet resistance remains unclear."
+    },
+    {
+     "pmid": "41188187",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, although AVAI showed good predictive performance in this study population, it has not been externally validated against imaging-based gold standards such as computed tomography (CT) or magnetic resonance imaging (MRI), and its accuracy in reflecting visceral adiposity across different demogra"
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "method": "imaging",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "38390843",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Second, this study employed ultrasound for the diagnosis of hepatic steatosis, which had limited sensitivity compared with liver biopsy and magnetic resonance imaging; however, the simplicity and affordability of ultrasound testing and its ability to diagnose accurately and reliably made it the diag"
+    },
+    {
+     "pmid": "40871720",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, since DXA is not as effective in distinguishing intramuscular fat infiltration as computed tomography or magnetic resonance imaging, further studies are needed to confirm these findings."
     },
     {
      "pmid": "41188187",
@@ -14206,31 +14592,6 @@
    ]
   },
   {
-   "facet": "x:Glucuronidase",
-   "method": "cohort",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "38583756",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "While these findings suggest against a prominent role for soluble Klotho in clinical outcomes in CKD, further studies which evaluate longitudinal changes in Klotho or Klotho levels in other cohorts are needed."
-    },
-    {
-     "pmid": "39695774",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Consequently, future large-scale prospective studies are essential to explore the longitudinal association between Klotho levels and the severity and mortality risk of CKM syndrome."
-    },
-    {
-     "pmid": "40436995",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Despite the large sample size, the statistical power for certain subgroups after stratified analysis may be inadequate, and larger prospective studies are needed for further validation in the future."
-    }
-   ]
-  },
-  {
    "facet": "x:Klotho Proteins",
    "method": "cohort",
    "papers": 3,
@@ -14256,27 +14617,27 @@
    ]
   },
   {
-   "facet": "q:mortality",
-   "method": "meta_analysis",
+   "facet": "x:Glucuronidase",
+   "method": "cohort",
    "papers": 3,
    "examples": [
     {
-     "pmid": "38588450",
+     "pmid": "38583756",
      "year": "2024",
-     "source": "abstract",
-     "sentence": "Few studies reported the same measures, which limited the ability to perform meta-analysis or compare outcomes."
+     "source": "fulltext",
+     "sentence": "While these findings suggest against a prominent role for soluble Klotho in clinical outcomes in CKD, further studies which evaluate longitudinal changes in Klotho or Klotho levels in other cohorts are needed."
     },
     {
-     "pmid": "39394056",
-     "year": "2025",
+     "pmid": "39695774",
+     "year": "2024",
      "source": "fulltext",
-     "sentence": "Further meta-analyses based on individual patient data are warranted to determine the prognostic role of PD in patients with CKD."
+     "sentence": "Consequently, future large-scale prospective studies are essential to explore the longitudinal association between Klotho levels and the severity and mortality risk of CKM syndrome."
     },
     {
-     "pmid": "39915738",
+     "pmid": "40436995",
      "year": "2025",
      "source": "fulltext",
-     "sentence": "However, more prospective studies are still needed to verify above findings due to the limitations in this meta-analysis."
+     "sentence": "Despite the large sample size, the statistical power for certain subgroups after stratified analysis may be inadequate, and larger prospective studies are needed for further validation in the future."
     }
    ]
   },
@@ -14302,6 +14663,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Future research should focus on refining dose-response relationships between lead exposure and CKD progression, exploring spatiotemporal variations in lead sources, and evaluating the cost-effectiveness of interventions tailored to SDI levels."
+    }
+   ]
+  },
+  {
+   "facet": "q:mortality",
+   "method": "meta_analysis",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "38588450",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "Few studies reported the same measures, which limited the ability to perform meta-analysis or compare outcomes."
+    },
+    {
+     "pmid": "39394056",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Further meta-analyses based on individual patient data are warranted to determine the prognostic role of PD in patients with CKD."
+    },
+    {
+     "pmid": "39915738",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, more prospective studies are still needed to verify above findings due to the limitations in this meta-analysis."
     }
    ]
   },
@@ -14806,31 +15192,6 @@
    ]
   },
   {
-   "facet": "q:etiology",
-   "method": "microbiome",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "39203744",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Understanding whether LF treatment during gestation and lactation can influence gut microbiota-derived SCFAs, which may contribute to BP regulation in offspring later in life, requires further investigation."
-    },
-    {
-     "pmid": "39428978",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "BAs and microbiota signatures could serve as non-invasive diagnostic biomarkers [27,68,78] and potential therapeutic targets for MLKD [133,134], but further research is needed."
-    },
-    {
-     "pmid": "40077627",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "However, it remains unclear whether the functional and structural alterations in the kidney are directly attributed to the kidney’s uptake and transport of AGEs or if they are indirectly mediated by AGEs’ effects on blood vessels, the gastrointestinal tract, the intestinal endocrine system, and the "
-    }
-   ]
-  },
-  {
    "facet": "q:chemically induced",
    "method": "microbiome",
    "papers": 3,
@@ -14852,6 +15213,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Further studies are required to examine the effects of orally administrated HY7718 on intestinal barrier integrity, gut microbial balance, and regulation of microbiota-derived metabolites."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "method": "microbiome",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "39203744",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Understanding whether LF treatment during gestation and lactation can influence gut microbiota-derived SCFAs, which may contribute to BP regulation in offspring later in life, requires further investigation."
+    },
+    {
+     "pmid": "39428978",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "BAs and microbiota signatures could serve as non-invasive diagnostic biomarkers [27,68,78] and potential therapeutic targets for MLKD [133,134], but further research is needed."
+    },
+    {
+     "pmid": "40077627",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "However, it remains unclear whether the functional and structural alterations in the kidney are directly attributed to the kidney’s uptake and transport of AGEs or if they are indirectly mediated by AGEs’ effects on blood vessels, the gastrointestinal tract, the intestinal endocrine system, and the "
     }
    ]
   },
@@ -15182,31 +15568,6 @@
   },
   {
    "facet": "x:Mineralocorticoid Receptor Antagonists",
-   "method": "rct",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "39665433",
-     "year": "2025",
-     "source": "abstract",
-     "sentence": "Although current evidence leans toward MRA usage, prospective randomized controlled trials involving a broader patient cohort are essential to establish robust guidance for MRA application in this subset of patients."
-    },
-    {
-     "pmid": "40597854",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future research should prioritize prospective randomized trials to establish generalizability and refine clinical implementation strategies."
-    },
-    {
-     "pmid": "40753244",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Additional limitations of this study include its retrospective design, small sample size, and lack of randomised controlled trial conditions, all of which may introduce potential biases."
-    }
-   ]
-  },
-  {
-   "facet": "x:Mineralocorticoid Receptor Antagonists",
    "method": "cohort",
    "papers": 3,
    "examples": [
@@ -15227,6 +15588,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Nonetheless, due to the limited sample size, further large-scale prospective studies and real-world research are needed to validate these findings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Mineralocorticoid Receptor Antagonists",
+   "method": "rct",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "39665433",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Although current evidence leans toward MRA usage, prospective randomized controlled trials involving a broader patient cohort are essential to establish robust guidance for MRA application in this subset of patients."
+    },
+    {
+     "pmid": "40597854",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should prioritize prospective randomized trials to establish generalizability and refine clinical implementation strategies."
+    },
+    {
+     "pmid": "40753244",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Additional limitations of this study include its retrospective design, small sample size, and lack of randomised controlled trial conditions, all of which may introduce potential biases."
     }
    ]
   },

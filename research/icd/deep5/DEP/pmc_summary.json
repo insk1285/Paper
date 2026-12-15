@@ -1,5 +1,5 @@
 {
- "version": "deep5-pmc-v4",
+ "version": "deep5-pmc-v5",
  "disease": "DEP",
  "papers": 13944,
  "with_meta": 0,
@@ -6172,6 +6172,512 @@
    ]
   }
  ],
+ "entity_demand_vs_supply": [
+  {
+   "entity": "topic:Nerve Net",
+   "method": "machine_learning",
+   "asking": 5,
+   "existing": 18,
+   "asks_per_existing": 0.28,
+   "examples": [
+    {
+     "pmid": "39180979",
+     "year": "2024",
+     "sentence": "This limitation underscores the need for future research endeavors to delve deeper into the dynamic nature of DMN connectivity and its interaction with other neural networks, shedding light on the potential for trait-specific markers and, consequently, more personalized and timely treatment strategi"
+    },
+    {
+     "pmid": "40197372",
+     "year": "2025",
+     "sentence": "Future research could also consider combine deep learning approaches with the technique of explainable artificial intelligence, as such a combination appeared to be effective in identify FC patterns that are most predictive of treatment outcome [88]."
+    },
+    {
+     "pmid": "40702439",
+     "year": "2025",
+     "sentence": "Future work could integrate AI techniques such as graph neural networks or reinforcement learning, to automate connectivity estimation and stimulation parameter selection, contingent on the availability of sufficiently large datasets."
+    }
+   ]
+  },
+  {
+   "entity": "chem:RNA, Ribosomal, 16S",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 29,
+   "asks_per_existing": 0.24,
+   "examples": [
+    {
+     "pmid": "36991468",
+     "year": "2023",
+     "sentence": "Our results suggest a potential link between 5-HTT deficiency-induced changes in gut microbiota, brain neuronal activation, and behavior, although further research is needed to elucidate the causal relationship between the gut-brain-behavior."
+    },
+    {
+     "pmid": "39299780",
+     "year": "2024",
+     "sentence": "However, lack of control groups in many studies leaves the extent of alterations in brain connectivity after antidepressant treatment unclear.58 We found differences in FC between patients with LLD and healthy controls, which may reflect fundamental pathophysiology; yet the effect of antidepressants"
+    },
+    {
+     "pmid": "39695082",
+     "year": "2024",
+     "sentence": "Future studies should adopt a longitudinal design, conducting timely follow-up on enrolled patients to observe the potential relationship between their disease status and gut microbiota, while considering more potential confounding factors."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Depression",
+   "method": "microbiome",
+   "asking": 8,
+   "existing": 38,
+   "asks_per_existing": 0.21,
+   "examples": [
+    {
+     "pmid": "40169555",
+     "year": "2025",
+     "sentence": "Future research will aim to validate key bacteria and metabolites, clarifying the role of gut microbiota in the onset and progression of depression; (v) In our single center clinical cohort, no significant correlation was found between fecal valeric acid abundance and HAMD scores, possibly due to li"
+    },
+    {
+     "pmid": "40312666",
+     "year": "2025",
+     "sentence": "However, due to the limited number of anxiety-related studies, the evidence of microbiota characteristics in anxiety disorders was insufficient, and future research is required to focused on this field."
+    },
+    {
+     "pmid": "40390033",
+     "year": "2025",
+     "sentence": "Thirdly, further studies are needed to elucidate the causal relationship between alterations in the specific gut microbiota and amino acid deficiency in the development of depression."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "microbiome",
+   "asking": 30,
+   "existing": 161,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "36986088",
+     "year": "2023",
+     "sentence": "Future studies could also consider alternative approaches to study gut microbiota, e.g., metagenomics and RNA sequencing, which may be more sensitive, have greater resolution and provide a more comprehensive picture regarding the structure and function of host microbial communities."
+    },
+    {
+     "pmid": "36991468",
+     "year": "2023",
+     "sentence": "Our results suggest a potential link between 5-HTT deficiency-induced changes in gut microbiota, brain neuronal activation, and behavior, although further research is needed to elucidate the causal relationship between the gut-brain-behavior."
+    },
+    {
+     "pmid": "37049591",
+     "year": "2023",
+     "sentence": "The roles of the gut microbiota in regulating Trp catabolism and the Kyn pathway remain unclear."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "microbiome",
+   "asking": 28,
+   "existing": 147,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "36604186",
+     "year": "2023",
+     "sentence": "Honestly, further studies are required to obtain cause‐effect mechanism between the microbiota and overweight/obesity in BD patients."
+    },
+    {
+     "pmid": "36986088",
+     "year": "2023",
+     "sentence": "Future studies could also consider alternative approaches to study gut microbiota, e.g., metagenomics and RNA sequencing, which may be more sensitive, have greater resolution and provide a more comprehensive picture regarding the structure and function of host microbial communities."
+    },
+    {
+     "pmid": "36991468",
+     "year": "2023",
+     "sentence": "Our results suggest a potential link between 5-HTT deficiency-induced changes in gut microbiota, brain neuronal activation, and behavior, although further research is needed to elucidate the causal relationship between the gut-brain-behavior."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Depression",
+   "method": "digital_health",
+   "asking": 7,
+   "existing": 42,
+   "asks_per_existing": 0.17,
+   "examples": [
+    {
+     "pmid": "37365535",
+     "year": "2023",
+     "sentence": "Future studies should explore the effective components of mHealth consultation and detailed mechanisms for preventing PPD and evaluate whether these services reduce the disparity in PPD onset across socioeconomic statuses [34, 63]."
+    },
+    {
+     "pmid": "38254285",
+     "year": "2025",
+     "sentence": "More research is needed on the efficacy of telehealth treatments for depression and anxiety."
+    },
+    {
+     "pmid": "38688243",
+     "year": "2024",
+     "sentence": "Future studies should investigate the processes and mechanisms of digital interventions and their optimization and integration into a stepped model for mental health prevention and treatment."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Telemedicine",
+   "method": "digital_health",
+   "asking": 6,
+   "existing": 44,
+   "asks_per_existing": 0.14,
+   "examples": [
+    {
+     "pmid": "37832145",
+     "year": "2023",
+     "sentence": "This review revealed a dearth of data-based studies on the outcomes of telehealth care for perinatal depression among immigrant and refugee women."
+    },
+    {
+     "pmid": "38254285",
+     "year": "2025",
+     "sentence": "More research is needed on the efficacy of telehealth treatments for depression and anxiety."
+    },
+    {
+     "pmid": "38306092",
+     "year": "2024",
+     "sentence": "Future work should evaluate whether availability of telehealth appointments varies according to the quality of broadband internet service available at the facility location."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "proteomics",
+   "asking": 5,
+   "existing": 40,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "36266933",
+     "year": "2023",
+     "sentence": "Here, we used proteomics to analyze the brain protein alterations underlying the long-term behavioral effects of fluoxetine exposure in childhood, for which only limited data are currently available (Wang et al., 2019)."
+    },
+    {
+     "pmid": "38589409",
+     "year": "2024",
+     "sentence": "We speculate that alterations to rRNA pseudouridylation will influence binding to tRNA and mRNA, ultimately having implications on translation and proteomic profiles in MDD; however further studies are needed to confirm this62,63."
+    },
+    {
+     "pmid": "40608474",
+     "year": "2025",
+     "sentence": "Future research should focus on longitudinal studies to monitor these biomarkers over time and explore new biomarkers from genomics and proteomics to advance precision medicine in psychiatry."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "metabolomics",
+   "asking": 8,
+   "existing": 72,
+   "asks_per_existing": 0.11,
+   "examples": [
+    {
+     "pmid": "38097555",
+     "year": "2023",
+     "sentence": "Future studies will be needed to compare the relative clinical value of cerebrospinal fluid and peripheral blood metabolomics in the management of patients in whom first-line treatments have failed."
+    },
+    {
+     "pmid": "38776887",
+     "year": "2024",
+     "sentence": "Nevertheless, further research is necessary to investigate the interplay between probiotics, microbiome, metabolome, and the molecular clock in MDD with new techniques and trials."
+    },
+    {
+     "pmid": "40141364",
+     "year": "2025",
+     "sentence": "Moreover, understanding why lipidomic profiles differ across depression models and how lipid changes vary among brain regions remains crucial and warrants further research."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Depression",
+   "method": "machine_learning",
+   "asking": 7,
+   "existing": 73,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "39251228",
+     "year": "2025",
+     "sentence": "However, no previous study has used the deep learning (DL) approach and EEG signals for detecting treatment resistance."
+    },
+    {
+     "pmid": "39432354",
+     "year": "2025",
+     "sentence": "Future research should investigate whether sleep and appetite difficulties can be detected with actigraphy and machine learning with other measures of MDD symptoms to better understand the relationships between activity and the somatic/vegetative domain of MDD."
+    },
+    {
+     "pmid": "39681629",
+     "year": "2025",
+     "sentence": "Given that the centromedial amygdala is considered a key region in affective and behavioral processes [30, 35], future research should focus on identifying the centromedial amygdala using ultra-high-resolution MRI images or deep learning-based automated segmentation [53, 82]."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "in_vitro",
+   "asking": 5,
+   "existing": 59,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "35732695",
+     "year": "2024",
+     "sentence": "How this altered activity in iPS-neurons in vitro relates to interregional network activity and functional connectivity dynamics in vivo [59, 60], is not known, but an interesting and important objective for future investigations."
+    },
+    {
+     "pmid": "37098514",
+     "year": "2023",
+     "sentence": "To improve our results, these data should be validated in vitro and in vivo."
+    },
+    {
+     "pmid": "37528429",
+     "year": "2023",
+     "sentence": "To strengthen our understanding of the in vitro-to-clinic translation, further studies are essential that measure aripiprazole concentrations in the human brain (particularly in those patients experiencing debilitating EPS) and it will be of great interest to monitor the incidence of EPS if novel pa"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "digital_health",
+   "asking": 8,
+   "existing": 115,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "37841742",
+     "year": "2023",
+     "sentence": "Further research is needed to determine whether the approach of continuously monitoring step counts via wearable devices can be sufficiently refined to improve the rates of MDD diagnosis and to optimize subsequent interventions."
+    },
+    {
+     "pmid": "38306092",
+     "year": "2024",
+     "sentence": "Future work should evaluate whether availability of telehealth appointments varies according to the quality of broadband internet service available at the facility location."
+    },
+    {
+     "pmid": "38622243",
+     "year": "2024",
+     "sentence": "Future studies should employ more natural conditions, possibly by using wearable eye-tracking devices64."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Machine Learning",
+   "method": "machine_learning",
+   "asking": 8,
+   "existing": 126,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "38531676",
+     "year": "2024",
+     "sentence": "Future work will continue to monitor the model to ensure patient outcomes and adhere to best practices in the field of machine learning."
+    },
+    {
+     "pmid": "39701465",
+     "year": "2025",
+     "sentence": "As we advance our understanding, our work suggests the need for future studies with larger and enriched samples to strengthen the predictive capabilities of machine learning in mental health, fostering a more nuanced and effective approach to diagnosis, intervention, and prevention strategies."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "These results suggest that future research may benefit from using machine learning algorithms incorporating multimodal data to predict pharmacotherapeutic treatment response in individuals with MDD."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "animal_model",
+   "asking": 17,
+   "existing": 370,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36757814",
+     "year": "2023",
+     "sentence": "In our study, we adopted male mice for the depression models; therefore, the influence of Ogt in females requires additional investigation."
+    },
+    {
+     "pmid": "37277225",
+     "year": "2023",
+     "sentence": "One limitation to using the DIO model is that only male mice can be used, as only males develop significant weight-associated comorbidities, such as diabetic disease.35 To assess the broader potential of FPZ to treat pre-diabetes, T2D, gestational diabetes, and even type 1 diabetes, further trials w"
+    },
+    {
+     "pmid": "37578355",
+     "year": "2023",
+     "sentence": "Overall, acute effects of (S)-ketamine on delta frequency band during NREM sleep might have a role in its rapid and sustained antidepressant effects, but further studies are needed with depressed patients or animal models of depression."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "machine_learning",
+   "asking": 18,
+   "existing": 469,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "37704053",
+     "year": "2023",
+     "sentence": "Although there exists more sophisticated neural network based models for forecasting (Kapoor et al., 2020) that can and should be tested in future research, it is unclear how these models would perform given that a fundamental challenge in this dataset is the small number of observations on which to"
+    },
+    {
+     "pmid": "37844568",
+     "year": "2023",
+     "sentence": "Although recent studies have developed some deep learning models based on multi-modal magnetic resonance imaging (MRI) for MDD diagnosis, the latent associations between deep features derived from different modalities were largely unexplored by previous studies, which we hypothesized may have potent"
+    },
+    {
+     "pmid": "38212349",
+     "year": "2024",
+     "sentence": "Additional work is required to examine if more sophisticated algorithms also known as deep learning can achieve higher predictive power or if other MRI modalities such as task-based or resting state fMRI can provide more discriminative information for successful MDD classification."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "gwas",
+   "asking": 10,
+   "existing": 281,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "35852181",
+     "year": "2023",
+     "sentence": "Third, because this study relies on aggregated GWAS data from people of European descent, the promotion of this result should be validated in other races."
+    },
+    {
+     "pmid": "36860142",
+     "year": "2023",
+     "sentence": "Future studies are necessary whenever valid SNPs associated with epilepsy are available from any newly published GWAS."
+    },
+    {
+     "pmid": "37656762",
+     "year": "2023",
+     "sentence": "Third, because this study relied on pooled data from GWAS of European ancestry, the generalization of this result should be validated in other ethnic groups."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "transcriptomics",
+   "asking": 9,
+   "existing": 217,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "36986088",
+     "year": "2023",
+     "sentence": "Future studies could also consider alternative approaches to study gut microbiota, e.g., metagenomics and RNA sequencing, which may be more sensitive, have greater resolution and provide a more comprehensive picture regarding the structure and function of host microbial communities."
+    },
+    {
+     "pmid": "38128260",
+     "year": "2024",
+     "sentence": "Further research is needed in how estrogen plays a role, which neuronal subpopulations are important for the formation of mood disorders, and how chronic stress alter the neurophysiology and transcriptome of neurons in the BNST."
+    },
+    {
+     "pmid": "38909414",
+     "year": "2024",
+     "sentence": "Future studies should seek to incorporate both variables to obtain a fulsome characterization of transcriptomically mediated neurodevelopmental risk pathways of depression risk."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "qualitative",
+   "asking": 5,
+   "existing": 116,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "36258639",
+     "year": "2023",
+     "sentence": "Future studies could use a mixed methods approach to collect qualitative evidence related to the response processes developed by participants to respond the questionnaire."
+    },
+    {
+     "pmid": "36694215",
+     "year": "2023",
+     "sentence": "Moreover, future research should concentrate on different instruments, utilize more qualitative designs, and employ longitudinal surveillance or long-term follow-ups."
+    },
+    {
+     "pmid": "36868594",
+     "year": "2023",
+     "sentence": "One limitation of our study was the lack of a more in-depth qualitative evaluation of user perspectives on the decision support system as well as the mobile app and future trials could embed this into further optimisation of their design."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "rct",
+   "asking": 20,
+   "existing": 943,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "35492018",
+     "year": "2023",
+     "sentence": "Randomized controlled trials are needed to adequately test the use of ketamine in this specific group."
+    },
+    {
+     "pmid": "36209780",
+     "year": "2023",
+     "sentence": "This suggests the need for more randomised clinical trials of psychedelic therapy, with larger and more diverse samples."
+    },
+    {
+     "pmid": "37121279",
+     "year": "2023",
+     "sentence": "Additional prospective, randomized controlled trials are needed to definitively test the efficacy of brief IPT and CBT delivered via TH versus IP, but this study provides preliminary and reassuring data supporting both brief IPT and brief CBT, delivered either by TH or IP, as treatments for depressi"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "imaging",
+   "asking": 19,
+   "existing": 832,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "36179972",
+     "year": "2023",
+     "sentence": "While structural MRI scans are commonly conducted, the feasibility of conducing high-quality neuroimaging scans to estimate brain age in clinical practice remains unclear."
+    },
+    {
+     "pmid": "36627288",
+     "year": "2023",
+     "sentence": "Future studies should use high-field MRI to specifically investigate hippocampal subregions."
+    },
+    {
+     "pmid": "36780803",
+     "year": "2023",
+     "sentence": "Future work should examine the links between clinically or MRI-defined VasDep, functional disability, and frailty in PLWH."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Major Depressive Disorder",
+   "method": "meta_analysis",
+   "asking": 11,
+   "existing": 656,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "36963517",
+     "year": "2023",
+     "sentence": "Heterogeneity in weight related variables, follow-ups, and regression models; scarcity of follow-up data; and limited studies eligible for meta-analysis."
+    },
+    {
+     "pmid": "38113944",
+     "year": "2024",
+     "sentence": "Future subgroup meta-analysis incorporating a sufficient number of studies should be warranted."
+    },
+    {
+     "pmid": "38272009",
+     "year": "2024",
+     "sentence": "However, we did not detect any publication bias in our meta-analysis, and methodological quality assessment of individual studies was considered “good.” Second, while we attempted to control for and/or identify potential moderators in our meta-regression analyses (online suppl. eTable 3), it was not"
+    }
+   ]
+  }
+ ],
  "author_demand": [
   {
    "facet": "x:Major Depressive Disorder",
@@ -8840,37 +9346,6 @@
    ]
   },
   {
-   "facet": "x:Gyrus Cinguli",
-   "method": "cohort",
-   "papers": 5,
-   "examples": [
-    {
-     "pmid": "39180979",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further longitudinal investigations are warranted to explore the temporal stability of these connectivity patterns and their potential utility as predictive markers for early intervention in depression treatment."
-    },
-    {
-     "pmid": "40329828",
-     "year": "2026",
-     "source": "fulltext",
-     "sentence": "Additional large-sample longitudinal studies are needed to validate our findings, especially given that pη 2 can overestimate effect size in small samples."
-    },
-    {
-     "pmid": "41129720",
-     "year": "2026",
-     "source": "fulltext",
-     "sentence": "Validation of our results in larger, prospective cohorts is required to confirm their reliability and clinical applicability."
-    },
-    {
-     "pmid": "41332348",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Therefore, future studies may consider adopting a larger sample of MDD-SI with SB or a longitudinal study design, to further confirm the dysfunction of ACC underlying the transition from SI to SB."
-    }
-   ]
-  },
-  {
    "facet": "x:Nerve Net",
    "method": "machine_learning",
    "papers": 5,
@@ -8898,6 +9373,37 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Our future work will focus on automated machine learning methods for subtype identification."
+    }
+   ]
+  },
+  {
+   "facet": "x:Gyrus Cinguli",
+   "method": "cohort",
+   "papers": 5,
+   "examples": [
+    {
+     "pmid": "39180979",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Further longitudinal investigations are warranted to explore the temporal stability of these connectivity patterns and their potential utility as predictive markers for early intervention in depression treatment."
+    },
+    {
+     "pmid": "40329828",
+     "year": "2026",
+     "source": "fulltext",
+     "sentence": "Additional large-sample longitudinal studies are needed to validate our findings, especially given that pη 2 can overestimate effect size in small samples."
+    },
+    {
+     "pmid": "41129720",
+     "year": "2026",
+     "source": "fulltext",
+     "sentence": "Validation of our results in larger, prospective cohorts is required to confirm their reliability and clinical applicability."
+    },
+    {
+     "pmid": "41332348",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Therefore, future studies may consider adopting a larger sample of MDD-SI with SB or a longitudinal study design, to further confirm the dysfunction of ACC underlying the transition from SI to SB."
     }
    ]
   },
@@ -11387,7 +11893,7 @@
    ]
   },
   {
-   "facet": "x:Major Depressive Disorder",
+   "facet": "x:Gastrointestinal Microbiome",
    "method": "multiomics",
    "papers": 3,
    "examples": [
@@ -11412,7 +11918,7 @@
    ]
   },
   {
-   "facet": "x:Gastrointestinal Microbiome",
+   "facet": "x:Major Depressive Disorder",
    "method": "multiomics",
    "papers": 3,
    "examples": [

@@ -1,5 +1,5 @@
 {
- "version": "deep5-pmc-v4",
+ "version": "deep5-pmc-v5",
  "disease": "T2D",
  "papers": 39730,
  "with_meta": 0,
@@ -7046,6 +7046,2192 @@
    ]
   }
  ],
+ "entity_demand_vs_supply": [
+  {
+   "entity": "topic:Patient Education as Topic",
+   "method": "economic",
+   "asking": 5,
+   "existing": 10,
+   "asks_per_existing": 0.5,
+   "examples": [
+    {
+     "pmid": "39639901",
+     "year": "2024",
+     "sentence": "Third, the cost-effectiveness of structured education for patients with T1DM appears suboptimal, highlighting the need for further research to develop a more cost-effective educational program."
+    },
+    {
+     "pmid": "40362883",
+     "year": "2025",
+     "sentence": "Future research should explore broader application scenarios, including diverse nudging tools and integration with other diabetes management interventions, conduct economic evaluations to inform real-world implementation, and further advance the theoretical investigation of the dual-process model fo"
+    },
+    {
+     "pmid": "40604789",
+     "year": "2025",
+     "sentence": "Crucially, future studies should also include cost-effectiveness analyses to evaluate the economic value of such educational interventions."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Fecal Microbiota Transplantation",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 11,
+   "asks_per_existing": 0.45,
+   "examples": [
+    {
+     "pmid": "35675471",
+     "year": "2024",
+     "sentence": "However, there are few studies on organ damage from faecal microbiota transplantation (FMT)."
+    },
+    {
+     "pmid": "38931292",
+     "year": "2024",
+     "sentence": "In addition to customized interventions, future research may concentrate on the development of microbiota-targeted pharmacotherapies."
+    },
+    {
+     "pmid": "39827989",
+     "year": "2025",
+     "sentence": "For instance, whether exercised microbiota activates the gut-brain axis and alleviates IBD requires future investigation."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "economic",
+   "asking": 5,
+   "existing": 13,
+   "asks_per_existing": 0.38,
+   "examples": [
+    {
+     "pmid": "37744474",
+     "year": "2023",
+     "sentence": "Finally, under the current circumstances, conducting a subgroup-based cost-effectiveness analysis is challenging, and we did not study the availability and affordability of GLP-1RAs, implying that further research is required."
+    },
+    {
+     "pmid": "40163884",
+     "year": "2025",
+     "sentence": "Future studies should include a longer follow-up to evaluate whether CSII systems reduce hospitalizations, decrease diabetes-related complications (such as, retinopathy, neuropathy, gastroparesis, foot ulcers), improve patient satisfaction and quality of life, and are cost-effective."
+    },
+    {
+     "pmid": "40245017",
+     "year": "2025",
+     "sentence": "Future research should focus on conducting real-world studies in LMICs to assess the cost-effectiveness of GLP-1 receptor agonists and SGLT-2 inhibitors in these settings; we have applied our models to theoretical cost-effectiveness analyses of these medicines previously [17]."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Glucose Self-Monitoring",
+   "method": "economic",
+   "asking": 6,
+   "existing": 18,
+   "asks_per_existing": 0.33,
+   "examples": [
+    {
+     "pmid": "38919262",
+     "year": "2024",
+     "sentence": "Additional research is necessary to determine the efficacy and cost-effectiveness of this intervention on biological and behavioral outcomes."
+    },
+    {
+     "pmid": "40118193",
+     "year": "2025",
+     "sentence": "Although further research is needed to fully understand the cost-effectiveness of this intervention in people at-risk or with early dysglycemia, the proposition for use of CGM technology is clear."
+    },
+    {
+     "pmid": "40693396",
+     "year": "2025",
+     "sentence": "Future research should prioritise long-term outcomes, cost-effectiveness, and patient-reported outcomes to support the integration of these technologies into routine care for this high-risk group."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Metformin",
+   "method": "economic",
+   "asking": 7,
+   "existing": 23,
+   "asks_per_existing": 0.3,
+   "examples": [
+    {
+     "pmid": "34476668",
+     "year": "2023",
+     "sentence": "Considering the importance of addressing hyperglycemia as a means of preventing diabetic complications and significant knowledge gaps, particularly regarding the cost-effectiveness of SGLT2i in drug-naïve populations with T2D, the position of metformin in the management of people with diabetes at lo"
+    },
+    {
+     "pmid": "37744474",
+     "year": "2023",
+     "sentence": "Finally, under the current circumstances, conducting a subgroup-based cost-effectiveness analysis is challenging, and we did not study the availability and affordability of GLP-1RAs, implying that further research is required."
+    },
+    {
+     "pmid": "38939954",
+     "year": "2024",
+     "sentence": "We present here compelling real-world evidence in support of the clinical efficacy and cost-effectiveness of metformin across different patient populations, highlighting areas where more population-based studies are needed to further incorporate and consolidate its use in the pharmacological managem"
+    }
+   ]
+  },
+  {
+   "entity": "chem:Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "economic",
+   "asking": 7,
+   "existing": 23,
+   "asks_per_existing": 0.3,
+   "examples": [
+    {
+     "pmid": "37744474",
+     "year": "2023",
+     "sentence": "Finally, under the current circumstances, conducting a subgroup-based cost-effectiveness analysis is challenging, and we did not study the availability and affordability of GLP-1RAs, implying that further research is required."
+    },
+    {
+     "pmid": "40163884",
+     "year": "2025",
+     "sentence": "Future studies should include a longer follow-up to evaluate whether CSII systems reduce hospitalizations, decrease diabetes-related complications (such as, retinopathy, neuropathy, gastroparesis, foot ulcers), improve patient satisfaction and quality of life, and are cost-effective."
+    },
+    {
+     "pmid": "40245017",
+     "year": "2025",
+     "sentence": "Future research should focus on conducting real-world studies in LMICs to assess the cost-effectiveness of GLP-1 receptor agonists and SGLT-2 inhibitors in these settings; we have applied our models to theoretical cost-effectiveness analyses of these medicines previously [17]."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Bacteria",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 25,
+   "asks_per_existing": 0.28,
+   "examples": [
+    {
+     "pmid": "39886920",
+     "year": "2025",
+     "sentence": "While these findings highlight the potential functional relevance of gut microbiota in T2DM pathogenesis, addressing limitations such as participant matching for confounding factors in future studies could uncover additional significant differences in microbiota composition."
+    },
+    {
+     "pmid": "39932930",
+     "year": "2025",
+     "sentence": "Future research should focus on elucidating the functional significance of miRNA-mediated regulation of bacteria and exploring potential therapeutic applications in microbiome-related conditions."
+    },
+    {
+     "pmid": "40232948",
+     "year": "2025",
+     "sentence": "However, what this means for the impact of the oral microbiome on T2DM risk is not clear, and further research is needed to establish the existence of a causal relationship between the oral microbiome and health."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Fatty Acids, Volatile",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 18,
+   "asks_per_existing": 0.28,
+   "examples": [
+    {
+     "pmid": "37049552",
+     "year": "2023",
+     "sentence": "Further research is needed to explore the interactions among SCFAs in the serum or feces, microbiota, and the severity of NAFLD in T2D subjects."
+    },
+    {
+     "pmid": "40386047",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the interactions among SCFAs in serum, feces and microbiota with body composition in T2D patients."
+    },
+    {
+     "pmid": "40481510",
+     "year": "2025",
+     "sentence": "Future research should incorporate gut microbiota profiling alongside targeted SCFA analyses to further unravel these complex relationships and facilitate the development of personalized dietary interventions for T2D prevention."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Dementia",
+   "method": "rct",
+   "asking": 6,
+   "existing": 22,
+   "asks_per_existing": 0.27,
+   "examples": [
+    {
+     "pmid": "39349097",
+     "year": "2024",
+     "sentence": "Further randomized controlled trials are required to confirm our findings."
+    },
+    {
+     "pmid": "39952607",
+     "year": "2025",
+     "sentence": "These findings support the preferential use of SGLT2 inhibitors in mitigating dementia risk in this population, though randomized controlled trials are warranted for confirmation."
+    },
+    {
+     "pmid": "40268162",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to confirm these results."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Metformin",
+   "method": "economic",
+   "asking": 5,
+   "existing": 19,
+   "asks_per_existing": 0.26,
+   "examples": [
+    {
+     "pmid": "34476668",
+     "year": "2023",
+     "sentence": "Considering the importance of addressing hyperglycemia as a means of preventing diabetic complications and significant knowledge gaps, particularly regarding the cost-effectiveness of SGLT2i in drug-naïve populations with T2D, the position of metformin in the management of people with diabetes at lo"
+    },
+    {
+     "pmid": "37744474",
+     "year": "2023",
+     "sentence": "Finally, under the current circumstances, conducting a subgroup-based cost-effectiveness analysis is challenging, and we did not study the availability and affordability of GLP-1RAs, implying that further research is required."
+    },
+    {
+     "pmid": "38939954",
+     "year": "2024",
+     "sentence": "We present here compelling real-world evidence in support of the clinical efficacy and cost-effectiveness of metformin across different patient populations, highlighting areas where more population-based studies are needed to further incorporate and consolidate its use in the pharmacological managem"
+    }
+   ]
+  },
+  {
+   "entity": "chem:hemoglobin A1c protein, human",
+   "method": "economic",
+   "asking": 5,
+   "existing": 20,
+   "asks_per_existing": 0.25,
+   "examples": [
+    {
+     "pmid": "40362883",
+     "year": "2025",
+     "sentence": "Future research should explore broader application scenarios, including diverse nudging tools and integration with other diabetes management interventions, conduct economic evaluations to inform real-world implementation, and further advance the theoretical investigation of the dual-process model fo"
+    },
+    {
+     "pmid": "41050568",
+     "year": "2025",
+     "sentence": "Additionally, future research should assess the cost-effectiveness of pharmacogenetic screening in the context of MetS and T2DM care in Kazakhstan."
+    },
+    {
+     "pmid": "41083931",
+     "year": "2025",
+     "sentence": "Future studies should focus on exploring the perspectives of the healthcare team and other stakeholders in PTEC HAT programme, in terms of the factors associated with non-adoption and the cost-effectiveness of PTEC HAT in diabetes management."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus",
+   "method": "digital_health",
+   "asking": 5,
+   "existing": 21,
+   "asks_per_existing": 0.24,
+   "examples": [
+    {
+     "pmid": "35581452",
+     "year": "2023",
+     "sentence": "However, the lack of improvement for the hybrid arm relative to the usual-care and digital health arms in either SMBG adherence or HbA1c, as well as the high attrition rate we observed in the hybrid arm, indicate that more research is needed to identify optimal combinations of these strategies."
+    },
+    {
+     "pmid": "39979923",
+     "year": "2025",
+     "sentence": "Additionally, future research should investigate other factors that could influence the effectiveness of telehealth, including socioeconomic status, technological literacy, and patient engagement, as understanding these elements will improve the design and implementation of telehealth interventions."
+    },
+    {
+     "pmid": "40527504",
+     "year": "2025",
+     "sentence": "Future research should incorporate longitudinal points of contact with participants to assess whether the effects are sustained over time, explore mHealth abandonment, and investigate other behaviors that are more suited to the chronic nature of these health conditions."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Obesity",
+   "method": "economic",
+   "asking": 5,
+   "existing": 21,
+   "asks_per_existing": 0.24,
+   "examples": [
+    {
+     "pmid": "36733796",
+     "year": "2022",
+     "sentence": "Further research is required to evaluate the health economics and cost-effectiveness of the 3 different models."
+    },
+    {
+     "pmid": "40118193",
+     "year": "2025",
+     "sentence": "Although further research is needed to fully understand the cost-effectiveness of this intervention in people at-risk or with early dysglycemia, the proposition for use of CGM technology is clear."
+    },
+    {
+     "pmid": "40362883",
+     "year": "2025",
+     "sentence": "Future research should explore broader application scenarios, including diverse nudging tools and integration with other diabetes management interventions, conduct economic evaluations to inform real-world implementation, and further advance the theoretical investigation of the dual-process model fo"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "economic",
+   "asking": 16,
+   "existing": 72,
+   "asks_per_existing": 0.22,
+   "examples": [
+    {
+     "pmid": "37744474",
+     "year": "2023",
+     "sentence": "Finally, under the current circumstances, conducting a subgroup-based cost-effectiveness analysis is challenging, and we did not study the availability and affordability of GLP-1RAs, implying that further research is required."
+    },
+    {
+     "pmid": "38939954",
+     "year": "2024",
+     "sentence": "We present here compelling real-world evidence in support of the clinical efficacy and cost-effectiveness of metformin across different patient populations, highlighting areas where more population-based studies are needed to further incorporate and consolidate its use in the pharmacological managem"
+    },
+    {
+     "pmid": "40245017",
+     "year": "2025",
+     "sentence": "Future research should focus on conducting real-world studies in LMICs to assess the cost-effectiveness of GLP-1 receptor agonists and SGLT-2 inhibitors in these settings; we have applied our models to theoretical cost-effectiveness analyses of these medicines previously [17]."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Glucose",
+   "method": "economic",
+   "asking": 7,
+   "existing": 32,
+   "asks_per_existing": 0.22,
+   "examples": [
+    {
+     "pmid": "38919262",
+     "year": "2024",
+     "sentence": "Additional research is necessary to determine the efficacy and cost-effectiveness of this intervention on biological and behavioral outcomes."
+    },
+    {
+     "pmid": "40118193",
+     "year": "2025",
+     "sentence": "Although further research is needed to fully understand the cost-effectiveness of this intervention in people at-risk or with early dysglycemia, the proposition for use of CGM technology is clear."
+    },
+    {
+     "pmid": "40604789",
+     "year": "2025",
+     "sentence": "Crucially, future studies should also include cost-effectiveness analyses to evaluate the economic value of such educational interventions."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Drugs, Chinese Herbal",
+   "method": "microbiome",
+   "asking": 6,
+   "existing": 27,
+   "asks_per_existing": 0.22,
+   "examples": [
+    {
+     "pmid": "38930814",
+     "year": "2024",
+     "sentence": "Therefore, we speculate that the gut microbiota shaped by a healthy diet will enhance the efficacy of TCMs, but this hypothesis warrants further investigation."
+    },
+    {
+     "pmid": "39027133",
+     "year": "2024",
+     "sentence": "Therefore, future studies should focus on analyzing the impact of the gut microbiota on the metabolism of TCM as a whole."
+    },
+    {
+     "pmid": "39599721",
+     "year": "2024",
+     "sentence": "Hence, future research could further investigate the specific impacts of these interventions on gut microbiota regulation and T2DM treatment."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diet",
+   "method": "rct",
+   "asking": 6,
+   "existing": 27,
+   "asks_per_existing": 0.22,
+   "examples": [
+    {
+     "pmid": "39796481",
+     "year": "2024",
+     "sentence": "Therefore, further prospective studies or randomized controlled trials are needed for more in-depth analyses."
+    },
+    {
+     "pmid": "40246938",
+     "year": "2025",
+     "sentence": "Future research should focus on longitudinal cohort studies or randomized controlled trials to investigate the causal relationships between specific dietary factors and T2D incidence."
+    },
+    {
+     "pmid": "40414858",
+     "year": "2025",
+     "sentence": "However, further randomized controlled trials are required in the future to confirm the veracity of our findings."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cardiovascular Diseases",
+   "method": "economic",
+   "asking": 8,
+   "existing": 38,
+   "asks_per_existing": 0.21,
+   "examples": [
+    {
+     "pmid": "34476668",
+     "year": "2023",
+     "sentence": "Considering the importance of addressing hyperglycemia as a means of preventing diabetic complications and significant knowledge gaps, particularly regarding the cost-effectiveness of SGLT2i in drug-naïve populations with T2D, the position of metformin in the management of people with diabetes at lo"
+    },
+    {
+     "pmid": "35579209",
+     "year": "2023",
+     "sentence": "Future research should evaluate smoking cessation in reducing CVD risk and investigate the cost-effectiveness of pharmacist intervention in hospital settings for T2D patients."
+    },
+    {
+     "pmid": "37127663",
+     "year": "2023",
+     "sentence": "Further studies are needed to determine whether treatment to reduce albuminuria is cost-effective in this population."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Prediabetic State",
+   "method": "microbiome",
+   "asking": 6,
+   "existing": 28,
+   "asks_per_existing": 0.21,
+   "examples": [
+    {
+     "pmid": "37605183",
+     "year": "2023",
+     "sentence": "To strengthen the foundation for developing bacterial signatures for Type 2 diabetes, future studies should be larger, international, multi-site studies, to account for variation in inter-individual microbiota."
+    },
+    {
+     "pmid": "37624823",
+     "year": "2023",
+     "sentence": "We found limited evidence for associations between oral microbiome composition and the entero-endocrine response."
+    },
+    {
+     "pmid": "38398840",
+     "year": "2024",
+     "sentence": "Moreover, future research should make use of metagenomic sequencing technology to access the effects of BJ on gut microbial species, thus enhancing the data robustness regarding the functional diversity of the bacterial community."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Prediabetic State",
+   "method": "economic",
+   "asking": 6,
+   "existing": 29,
+   "asks_per_existing": 0.21,
+   "examples": [
+    {
+     "pmid": "40230484",
+     "year": "2025",
+     "sentence": "Further research is needed to assess the intervention’s long-term sustainability, scalability, and potential cost-effectiveness."
+    },
+    {
+     "pmid": "40676018",
+     "year": "2025",
+     "sentence": "Whether these interventions are beneficial in individuals with impaired fasting glucose and those of normal body weight is unclear, as is the cost-effectiveness and sustainability of pharmacotherapy for treating prediabetes."
+    },
+    {
+     "pmid": "41045424",
+     "year": "2025",
+     "sentence": "Firstly, there was a notable gap in the assessment of cost-effectiveness analyses for T2D screening interventions, with few studies exploring their economic implications; future research should focus on evaluating the financial viability and sustainability of these programs to guide resource allocat"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Dysbiosis",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 35,
+   "asks_per_existing": 0.2,
+   "examples": [
+    {
+     "pmid": "38931292",
+     "year": "2024",
+     "sentence": "In addition to customized interventions, future research may concentrate on the development of microbiota-targeted pharmacotherapies."
+    },
+    {
+     "pmid": "39446808",
+     "year": "2025",
+     "sentence": "Our search was confined to taxonomy only; furthermore, larger studies are required in metagenomics, metabolomics, and functional gut microbiome."
+    },
+    {
+     "pmid": "39897957",
+     "year": "2024",
+     "sentence": "Future research should assess the functional potential of the gut microbiome in individuals with T2DM."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Microbiota",
+   "method": "microbiome",
+   "asking": 16,
+   "existing": 85,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "36768140",
+     "year": "2023",
+     "sentence": "Future studies should focus on the effect of nutrition to regain and retain a qualitative healthy gut microbiome composition from a general point of view."
+    },
+    {
+     "pmid": "37025407",
+     "year": "2023",
+     "sentence": "Hence, applying the metagenomic analysis in future studies will provide a more helpful basis for diagnosing and treating T2DM with microbiota."
+    },
+    {
+     "pmid": "37217529",
+     "year": "2023",
+     "sentence": "Future studies will focus on deeper researches related to the connections between high salt diet and obesity, and more other related disorders from the prospective of microbiota alteration in the small intestine."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Drugs, Chinese Herbal",
+   "method": "microbiome",
+   "asking": 6,
+   "existing": 31,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "38930814",
+     "year": "2024",
+     "sentence": "Therefore, we speculate that the gut microbiota shaped by a healthy diet will enhance the efficacy of TCMs, but this hypothesis warrants further investigation."
+    },
+    {
+     "pmid": "39027133",
+     "year": "2024",
+     "sentence": "Therefore, future studies should focus on analyzing the impact of the gut microbiota on the metabolism of TCM as a whole."
+    },
+    {
+     "pmid": "39599721",
+     "year": "2024",
+     "sentence": "Hence, future research could further investigate the specific impacts of these interventions on gut microbiota regulation and T2DM treatment."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Feces",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 27,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "38674796",
+     "year": "2024",
+     "sentence": "Future studies should aim to understand the relationship of the gut microbiota and glycemic control in Asian populations."
+    },
+    {
+     "pmid": "39932930",
+     "year": "2025",
+     "sentence": "Future research should focus on elucidating the functional significance of miRNA-mediated regulation of bacteria and exploring potential therapeutic applications in microbiome-related conditions."
+    },
+    {
+     "pmid": "40520642",
+     "year": "2025",
+     "sentence": "Such discrepancies highlight the need for further investigation into the complex, bidirectional relationships between the gut microbiome and metabolic disease."
+    }
+   ]
+  },
+  {
+   "entity": "chem:RNA, Ribosomal, 16S",
+   "method": "microbiome",
+   "asking": 19,
+   "existing": 115,
+   "asks_per_existing": 0.17,
+   "examples": [
+    {
+     "pmid": "36927522",
+     "year": "2023",
+     "sentence": "Finally, we observed considerable variability in gut microbiome composition between cages, so future studies should carefully consider the appropriate experimental unit for such studies."
+    },
+    {
+     "pmid": "37025407",
+     "year": "2023",
+     "sentence": "Hence, applying the metagenomic analysis in future studies will provide a more helpful basis for diagnosing and treating T2DM with microbiota."
+    },
+    {
+     "pmid": "37454261",
+     "year": "2023",
+     "sentence": "However, further studies are required for exploring the deeper mechanism of TCM on gut microbiota."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cardiovascular Diseases",
+   "method": "microbiome",
+   "asking": 8,
+   "existing": 46,
+   "asks_per_existing": 0.17,
+   "examples": [
+    {
+     "pmid": "36674452",
+     "year": "2023",
+     "sentence": "Further research is needed to clarify the intricate link between vitamin D, microbiota, and cardiometabolic diseases."
+    },
+    {
+     "pmid": "37049451",
+     "year": "2023",
+     "sentence": "Few studies have investigated the effect of dried fruits on gut microbiota, and further research is needed to understand the health implications of dried fruit related gut microbiota modulation [28]."
+    },
+    {
+     "pmid": "37149926",
+     "year": "2023",
+     "sentence": "Future studies should consider matching for available carbohydrates between the RS and control groups to understand the gut microbiome's role."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Metformin",
+   "method": "microbiome",
+   "asking": 11,
+   "existing": 68,
+   "asks_per_existing": 0.16,
+   "examples": [
+    {
+     "pmid": "36927522",
+     "year": "2023",
+     "sentence": "Finally, we observed considerable variability in gut microbiome composition between cages, so future studies should carefully consider the appropriate experimental unit for such studies."
+    },
+    {
+     "pmid": "37196542",
+     "year": "2023",
+     "sentence": "Future studies should explore the mechanisms by which metformin affects the gut microbiome and its potential role in the management of T2D patients with COVID-19."
+    },
+    {
+     "pmid": "37696355",
+     "year": "2023",
+     "sentence": "The complex interplay between gut microbiota, metformin treatment, and human health requires further investigation to understand the functional consequences of these alterations.6.Temporal considerations: Most of the included studies were published in recent years, and the duration of metformin trea"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Metformin",
+   "method": "microbiome",
+   "asking": 10,
+   "existing": 62,
+   "asks_per_existing": 0.16,
+   "examples": [
+    {
+     "pmid": "36927522",
+     "year": "2023",
+     "sentence": "Finally, we observed considerable variability in gut microbiome composition between cages, so future studies should carefully consider the appropriate experimental unit for such studies."
+    },
+    {
+     "pmid": "37196542",
+     "year": "2023",
+     "sentence": "Future studies should explore the mechanisms by which metformin affects the gut microbiome and its potential role in the management of T2D patients with COVID-19."
+    },
+    {
+     "pmid": "37696355",
+     "year": "2023",
+     "sentence": "The complex interplay between gut microbiota, metformin treatment, and human health requires further investigation to understand the functional consequences of these alterations.6.Temporal considerations: Most of the included studies were published in recent years, and the duration of metformin trea"
+    }
+   ]
+  },
+  {
+   "entity": "chem:Prebiotics",
+   "method": "microbiome",
+   "asking": 8,
+   "existing": 49,
+   "asks_per_existing": 0.16,
+   "examples": [
+    {
+     "pmid": "36411560",
+     "year": "2023",
+     "sentence": "Few studies have been done to assess the impact of gut microbiota on human."
+    },
+    {
+     "pmid": "38931292",
+     "year": "2024",
+     "sentence": "In addition to customized interventions, future research may concentrate on the development of microbiota-targeted pharmacotherapies."
+    },
+    {
+     "pmid": "40395507",
+     "year": "2025",
+     "sentence": "To this end, further research and clinical trials are needed to unveil how the gut microbiome participates in health and disease."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "economic",
+   "asking": 5,
+   "existing": 34,
+   "asks_per_existing": 0.15,
+   "examples": [
+    {
+     "pmid": "34476668",
+     "year": "2023",
+     "sentence": "Considering the importance of addressing hyperglycemia as a means of preventing diabetic complications and significant knowledge gaps, particularly regarding the cost-effectiveness of SGLT2i in drug-naïve populations with T2D, the position of metformin in the management of people with diabetes at lo"
+    },
+    {
+     "pmid": "39344831",
+     "year": "2024",
+     "sentence": "For older patients (≥70 years old), the cost-effectiveness was less clear and may require further evaluation."
+    },
+    {
+     "pmid": "40245017",
+     "year": "2025",
+     "sentence": "Future research should focus on conducting real-world studies in LMICs to assess the cost-effectiveness of GLP-1 receptor agonists and SGLT-2 inhibitors in these settings; we have applied our models to theoretical cost-effectiveness analyses of these medicines previously [17]."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Physical Conditioning, Animal",
+   "method": "animal_model",
+   "asking": 7,
+   "existing": 54,
+   "asks_per_existing": 0.13,
+   "examples": [
+    {
+     "pmid": "38724553",
+     "year": "2024",
+     "sentence": "Primarily, while this study provides in vivo evidence of the effects of exercise on mitochondrial dysfunction and IR in diabetic rats, including the role of the irisin/AMPK pathway, further in vitro studies are necessary to clarify how irisin influences the molecular mechanisms involved, potentially"
+    },
+    {
+     "pmid": "38858657",
+     "year": "2024",
+     "sentence": "Obviously, future investigations are required to precisely investigate the mechanism underlying the impact of each exercise on the muscular energy metabolism specifically altered in the different T2DM mouse populations."
+    },
+    {
+     "pmid": "39017682",
+     "year": "2024",
+     "sentence": "Additional research is necessary to clarify the exact mechanisms connecting SPX, EX activity, and thyroid function.NEW & NOTEWORTHY This study proves, for the first time, the beneficial effects of SPX on thyroid dysfunction in obese diabetic rats and suggests that SPX mediates the EX effect on thyro"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Obesity, Morbid",
+   "method": "rct",
+   "asking": 6,
+   "existing": 47,
+   "asks_per_existing": 0.13,
+   "examples": [
+    {
+     "pmid": "36480102",
+     "year": "2023",
+     "sentence": "Prospective randomized clinical trials are recommended for further elucidation of long-term outcomes."
+    },
+    {
+     "pmid": "36564618",
+     "year": "2023",
+     "sentence": "Our findings suggest that there is no obvious advantage or disadvantage in terms of weight loss effect between the two; however; more large-sample and long-term randomized controlled trials are needed to verify this."
+    },
+    {
+     "pmid": "37924061",
+     "year": "2023",
+     "sentence": "A prospective randomized trial is warranted to further investigate techniques or pharmacological strategies to improve gastric transit times in patients receiving premedication before bariatric surgery."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Vitamin D",
+   "method": "rct",
+   "asking": 5,
+   "existing": 39,
+   "asks_per_existing": 0.13,
+   "examples": [
+    {
+     "pmid": "38171815",
+     "year": "2023",
+     "sentence": "More randomized controlled trials are needed to provide more evidence of such a finding."
+    },
+    {
+     "pmid": "38992391",
+     "year": "2024",
+     "sentence": "However, in any case, the quality of evidence is still low, and more randomized clinical trials are essential to clarify these relationships."
+    },
+    {
+     "pmid": "40806075",
+     "year": "2025",
+     "sentence": "Future research should prioritize long-term randomized controlled trials (exceeding six months), stratification of study populations based on baseline vitamin D status, HbA1c, and BMI, and the standardization of dosing regimens."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Obesity",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 38,
+   "asks_per_existing": 0.13,
+   "examples": [
+    {
+     "pmid": "39179750",
+     "year": "2024",
+     "sentence": "Future studies will collect gastrointestinal microbiome and clinical data from healthy participants with and without H. pylori infection to investigate the effective and active improvement of obesity compared to the gastric microbiome after bariatric surgery in in people with obesity."
+    },
+    {
+     "pmid": "39845886",
+     "year": "2024",
+     "sentence": "In addition, this study only explored the effects of proximal intestinal structural rearrangements on gut microbiota and metabolism, and further studies are needed to explore the underlying mechanisms."
+    },
+    {
+     "pmid": "39982433",
+     "year": "2025",
+     "sentence": "Few studies have investigated the relationships among metabolic disease, inflammation, and the gut microbiota in youth, in whom these connections likely originate."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "microbiome",
+   "asking": 76,
+   "existing": 652,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "35107058",
+     "year": "2023",
+     "sentence": "Exercise intensity had a distinct effect on gut microbiome abundance and metabolic function, without impacting short-chain fatty acid output.HighlightsEvidence of exercise effect on gut microbiome outcomes is limited to healthy and athletic populationsIn low active people with type 2 diabetes, diffe"
+    },
+    {
+     "pmid": "36008102",
+     "year": "2023",
+     "sentence": "Gut-derived serotonin secretion is a microbiota-influenced trait49 that has been shown to impact glucose regulation50 and gut morphology.51 In addition, while we showed that the human microbiota from women could transmit changes in blood glucose in female mice, any sex-dependent effect in males is n"
+    },
+    {
+     "pmid": "36411560",
+     "year": "2023",
+     "sentence": "Few studies have been done to assess the impact of gut microbiota on human."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Dipeptidyl-Peptidase IV Inhibitors",
+   "method": "rct",
+   "asking": 15,
+   "existing": 125,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "35581701",
+     "year": "2023",
+     "sentence": "Further randomized clinical trials are needed to confirm these benefits especially among patients without DM."
+    },
+    {
+     "pmid": "36314281",
+     "year": "2023",
+     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
+    },
+    {
+     "pmid": "36508692",
+     "year": "2023",
+     "sentence": "Randomized controlled trials are warranted."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Fatty Acids, Volatile",
+   "method": "microbiome",
+   "asking": 8,
+   "existing": 67,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "37049552",
+     "year": "2023",
+     "sentence": "Further research is needed to explore the interactions among SCFAs in the serum or feces, microbiota, and the severity of NAFLD in T2D subjects."
+    },
+    {
+     "pmid": "40343088",
+     "year": "2025",
+     "sentence": "Future research should focus on validating the feasibility and effectiveness of SNP interventions targeting gut microbiota in T2DM; (2) The microbial composition was detected by 16s rRNA sequencing, which is an extensive and cost-effective technique for measuring microbial diversity, but it can only"
+    },
+    {
+     "pmid": "40386047",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the interactions among SCFAs in serum, feces and microbiota with body composition in T2D patients."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Dipeptidyl-Peptidase IV Inhibitors",
+   "method": "rct",
+   "asking": 10,
+   "existing": 95,
+   "asks_per_existing": 0.11,
+   "examples": [
+    {
+     "pmid": "35581701",
+     "year": "2023",
+     "sentence": "Further randomized clinical trials are needed to confirm these benefits especially among patients without DM."
+    },
+    {
+     "pmid": "36314281",
+     "year": "2023",
+     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
+    },
+    {
+     "pmid": "36508692",
+     "year": "2023",
+     "sentence": "Randomized controlled trials are warranted."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Telemedicine",
+   "method": "digital_health",
+   "asking": 14,
+   "existing": 134,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "37340211",
+     "year": "2023",
+     "sentence": "Future studies should explore strategies to improve access to telehealth services and reduce related disparities for the low-income population."
+    },
+    {
+     "pmid": "37674681",
+     "year": "2023",
+     "sentence": "Future research should investigate the evolution of telehealth use by race/ethnicity and health insurance coverage after more in-person activities resumed starting in 2021 to inform the future funding and service model of telehealth services."
+    },
+    {
+     "pmid": "37937072",
+     "year": "2023",
+     "sentence": "To enhance the precision of results, future studies could incorporate objective tools for assessing smartphone proficiency."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Insulin Resistance",
+   "method": "microbiome",
+   "asking": 8,
+   "existing": 81,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "36008102",
+     "year": "2023",
+     "sentence": "Gut-derived serotonin secretion is a microbiota-influenced trait49 that has been shown to impact glucose regulation50 and gut morphology.51 In addition, while we showed that the human microbiota from women could transmit changes in blood glucose in female mice, any sex-dependent effect in males is n"
+    },
+    {
+     "pmid": "36979367",
+     "year": "2023",
+     "sentence": "Therefore, this metagenome deserves further investigation in terms of the cardinal molecular pathological defects/pathways underlying both IR and diabetes."
+    },
+    {
+     "pmid": "37454261",
+     "year": "2023",
+     "sentence": "However, further studies are required for exploring the deeper mechanism of TCM on gut microbiota."
+    }
+   ]
+  },
+  {
+   "entity": "chem:C-Reactive Protein",
+   "method": "rct",
+   "asking": 5,
+   "existing": 51,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "37052293",
+     "year": "2023",
+     "sentence": "Finally, causality cannot be determined because of the observational nature of this study, and randomized clinical trials are needed to verify our findings."
+    },
+    {
+     "pmid": "37081535",
+     "year": "2023",
+     "sentence": "Nonetheless, well-designed and randomized controlled trials are warranted to verify the relationship between hs-CRP and cardiovascular outcomes in this patient population."
+    },
+    {
+     "pmid": "40806075",
+     "year": "2025",
+     "sentence": "Future research should prioritize long-term randomized controlled trials (exceeding six months), stratification of study populations based on baseline vitamin D status, HbA1c, and BMI, and the standardization of dosing regimens."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "rct",
+   "asking": 19,
+   "existing": 203,
+   "asks_per_existing": 0.09,
+   "examples": [
+    {
+     "pmid": "37258065",
+     "year": "2023",
+     "sentence": "Future randomised trials are required to validate our findings as this study did not draw any confirmatory conclusions regarding the efficacy of GLP-1RA therapy for KOA."
+    },
+    {
+     "pmid": "38846063",
+     "year": "2024",
+     "sentence": "Future randomised controlled trials are warranted, focusing on high-risk populations and investigating the optimal treatment algorithm and drug sequencing, with a focus on rapid intensification and targeting physiological defects."
+    },
+    {
+     "pmid": "39551761",
+     "year": "2024",
+     "sentence": "Future research should focus on long-term randomized controlled trials to establish causal relationships and confirm the protective effects of GLP-1 RAs against HCC."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "rct",
+   "asking": 27,
+   "existing": 335,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "37258065",
+     "year": "2023",
+     "sentence": "Future randomised trials are required to validate our findings as this study did not draw any confirmatory conclusions regarding the efficacy of GLP-1RA therapy for KOA."
+    },
+    {
+     "pmid": "37864783",
+     "year": "2023",
+     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
+    },
+    {
+     "pmid": "38172833",
+     "year": "2024",
+     "sentence": "Finally, a cohort study is usually subject to unknown or unobserved confounding factors; therefore, randomized controlled trials are recommended to confirm our results."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "metabolomics",
+   "asking": 9,
+   "existing": 119,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "37867512",
+     "year": "2023",
+     "sentence": "However, this hypothesis warrants further corroboration through metabolomic studies."
+    },
+    {
+     "pmid": "39000356",
+     "year": "2024",
+     "sentence": "However, our study did not examine the long-term effects of metformin on the gut microbiome and metabolome, which are critical for understanding its potential in chronic disease management and require further exploration and research in the future."
+    },
+    {
+     "pmid": "39446808",
+     "year": "2025",
+     "sentence": "Our search was confined to taxonomy only; furthermore, larger studies are required in metagenomics, metabolomics, and functional gut microbiome."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Insulin Resistance",
+   "method": "metabolomics",
+   "asking": 5,
+   "existing": 62,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "37005925",
+     "year": "2023",
+     "sentence": "Our findings also extend the scientific literature on the role of these metabolites in the etiology of insulin resistance and impaired insulin secretion and highlight the need for additional comprehensive metabolomic studies in well-characterized multiethnic cohorts."
+    },
+    {
+     "pmid": "37867511",
+     "year": "2023",
+     "sentence": "The ability of changes in sphingolipids and sphingolipid metabolism enzymes to predict and diagnose occasional diseases of the nervous system remains to be explored, and it is recommended to combine with lipidomics or exosome diagnostic strategies."
+    },
+    {
+     "pmid": "38772919",
+     "year": "2024",
+     "sentence": "Associations between metabolomic scores and diabetes-related risk factors are meant to be hypothesis generating; thus, future studies should explore how individual metabolites and metabolic pathways change in concordance with these diabetes-related risk factors."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Polysaccharides",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 60,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "37894615",
+     "year": "2023",
+     "sentence": "The beneficial effects of SH-P were achieved, at least in part, by regulating the composition and metabolic functions of the gut microbiota, although future studies are required to identify the molecular and metabolic mechanisms underlying the role of SH-P in improving diabetes."
+    },
+    {
+     "pmid": "40343088",
+     "year": "2025",
+     "sentence": "Future research should focus on validating the feasibility and effectiveness of SNP interventions targeting gut microbiota in T2DM; (2) The microbial composition was detected by 16s rRNA sequencing, which is an extensive and cost-effective technique for measuring microbial diversity, but it can only"
+    },
+    {
+     "pmid": "41149577",
+     "year": "2025",
+     "sentence": "The relationship between the anti-diabetic activity of SGC and the gut microbiota requires further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Sulfonylurea Compounds",
+   "method": "rct",
+   "asking": 5,
+   "existing": 64,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "38117497",
+     "year": "2023",
+     "sentence": "Randomized clinical trials are warranted to confirm these results."
+    },
+    {
+     "pmid": "38846063",
+     "year": "2024",
+     "sentence": "Future randomised controlled trials are warranted, focusing on high-risk populations and investigating the optimal treatment algorithm and drug sequencing, with a focus on rapid intensification and targeting physiological defects."
+    },
+    {
+     "pmid": "40274278",
+     "year": "2025",
+     "sentence": "These findings warrant further validation in a randomized controlled trial."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "metabolomics",
+   "asking": 5,
+   "existing": 59,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "38867314",
+     "year": "2024",
+     "sentence": "Our non-targeted metabolomics analysis utilized 716 metabolites but faced limitations due to the inclusion of unknown metabolites like X-10460, whose role in SGLT2i + MET therapy remains to be elucidated."
+    },
+    {
+     "pmid": "40162751",
+     "year": "2025",
+     "sentence": "Building upon these findings, future research should focus on leveraging advanced methodologies, such as metagenomics, metabolomics, and host transcriptomics, to uncover the molecular pathways and microbial–host interactions mediating CCM’s effects."
+    },
+    {
+     "pmid": "40630104",
+     "year": "2025",
+     "sentence": "Future research should integrate metabolomics, imaging, and molecular biology techniques to further elucidate the underlying mechanisms of SGLT2is in organ protection."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cost-Benefit Analysis",
+   "method": "economic",
+   "asking": 5,
+   "existing": 64,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "38939954",
+     "year": "2024",
+     "sentence": "We present here compelling real-world evidence in support of the clinical efficacy and cost-effectiveness of metformin across different patient populations, highlighting areas where more population-based studies are needed to further incorporate and consolidate its use in the pharmacological managem"
+    },
+    {
+     "pmid": "39344831",
+     "year": "2024",
+     "sentence": "For older patients (≥70 years old), the cost-effectiveness was less clear and may require further evaluation."
+    },
+    {
+     "pmid": "39639901",
+     "year": "2024",
+     "sentence": "Third, the cost-effectiveness of structured education for patients with T1DM appears suboptimal, highlighting the need for further research to develop a more cost-effective educational program."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "rct",
+   "asking": 40,
+   "existing": 578,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "36427372",
+     "year": "2023",
+     "sentence": "Further long-term randomized controlled trials are needed to evaluate the effect of SGLT2 inhibitors on clinically important outcomes, including mortality reduction, in solid organ transplant recipients."
+    },
+    {
+     "pmid": "36502891",
+     "year": "2023",
+     "sentence": "More randomized clinical trials are still needed to confirm the results of our study."
+    },
+    {
+     "pmid": "36508692",
+     "year": "2023",
+     "sentence": "Randomized controlled trials are warranted."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "rct",
+   "asking": 38,
+   "existing": 515,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "36427372",
+     "year": "2023",
+     "sentence": "Further long-term randomized controlled trials are needed to evaluate the effect of SGLT2 inhibitors on clinically important outcomes, including mortality reduction, in solid organ transplant recipients."
+    },
+    {
+     "pmid": "36502891",
+     "year": "2023",
+     "sentence": "More randomized clinical trials are still needed to confirm the results of our study."
+    },
+    {
+     "pmid": "36508692",
+     "year": "2023",
+     "sentence": "Randomized controlled trials are warranted."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Glucagon-Like Peptide 1",
+   "method": "rct",
+   "asking": 12,
+   "existing": 179,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "37615353",
+     "year": "2024",
+     "sentence": "Randomized clinical trials are needed to provide evidence supporting the use of GLP-1RAs for treating ED in T2D."
+    },
+    {
+     "pmid": "37864783",
+     "year": "2023",
+     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
+    },
+    {
+     "pmid": "38172833",
+     "year": "2024",
+     "sentence": "Finally, a cohort study is usually subject to unknown or unobserved confounding factors; therefore, randomized controlled trials are recommended to confirm our results."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus, Experimental",
+   "method": "microbiome",
+   "asking": 9,
+   "existing": 129,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "35675471",
+     "year": "2024",
+     "sentence": "However, there are few studies on organ damage from faecal microbiota transplantation (FMT)."
+    },
+    {
+     "pmid": "37894615",
+     "year": "2023",
+     "sentence": "The beneficial effects of SH-P were achieved, at least in part, by regulating the composition and metabolic functions of the gut microbiota, although future studies are required to identify the molecular and metabolic mechanisms underlying the role of SH-P in improving diabetes."
+    },
+    {
+     "pmid": "39845886",
+     "year": "2024",
+     "sentence": "In addition, this study only explored the effects of proximal intestinal structural rearrangements on gut microbiota and metabolism, and further studies are needed to explore the underlying mechanisms."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Obesity",
+   "method": "animal_model",
+   "asking": 8,
+   "existing": 112,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "39017682",
+     "year": "2024",
+     "sentence": "Additional research is necessary to clarify the exact mechanisms connecting SPX, EX activity, and thyroid function.NEW & NOTEWORTHY This study proves, for the first time, the beneficial effects of SPX on thyroid dysfunction in obese diabetic rats and suggests that SPX mediates the EX effect on thyro"
+    },
+    {
+     "pmid": "39037913",
+     "year": "2024",
+     "sentence": "Our acute hepatic miR-182–5 p overexpression study in mice strongly corroborates this miR-182–5 p-Lrp6 link, and warrants additional, long-term studies on whole body glucose tolerance and hepatic metabolism in miR-182–5 p overexpressing mice."
+    },
+    {
+     "pmid": "39494878",
+     "year": "2024",
+     "sentence": "However, its weight-independent metabolic benefits are not fully understood due to limited animal models."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus, Type 1",
+   "method": "rct",
+   "asking": 7,
+   "existing": 99,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "35331118",
+     "year": "2023",
+     "sentence": "Large randomized controlled trials are required to compare the efficacy of different available treatment options."
+    },
+    {
+     "pmid": "37293502",
+     "year": "2023",
+     "sentence": "Larger prospective, randomized, placebo-controlled clinical trials are warranted in order to assess the efficacy of adding GABA, a DPP-4i and a PPI to insulin therapy as adjunct treatment for improved glycemic control, together with reduction of insulin requirements in patients with recent onset T1D"
+    },
+    {
+     "pmid": "37864783",
+     "year": "2023",
+     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Non-alcoholic Fatty Liver Disease",
+   "method": "animal_model",
+   "asking": 7,
+   "existing": 106,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "36625462",
+     "year": "2023",
+     "sentence": "Aside from liver lipid metabolism, adipose tissue dysfunction is crucial in the pathogenesis of NAFLD (Cimini et al., 2017, Duval et al., 2010), and additional studies are required to determine the compensatory mechanism that may be involved in the protective phenotype observed in our SerpinA3N HKO "
+    },
+    {
+     "pmid": "37165006",
+     "year": "2023",
+     "sentence": "They also highlight the need for future studies to determine the mechanism by which WD and high-fat diet feeding reduce mitophagy in liver and to understand why female mice are less reliant on hepatic mitophagy to maintain mitochondrial homeostasis compared with male mice."
+    },
+    {
+     "pmid": "37734594",
+     "year": "2024",
+     "sentence": "The precise mechanism for the spontaneous HCC development in Ncoa5ΔM/+ male mice remains unclear."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 106,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "39227192",
+     "year": "2025",
+     "sentence": "However, the exact mechanisms of how metformin interacts with the gut microbiota and its contributions to its therapeutic or adverse effects are still not fully understood and require further investigation."
+    },
+    {
+     "pmid": "39257903",
+     "year": "2024",
+     "sentence": "First, the small sample size of this study cannot represent the relevant changes of microbiota and metabolites in T2DM patients at different BMI, so further large-scale longitudinal, interventional and multicenter studies are needed in the future."
+    },
+    {
+     "pmid": "40162751",
+     "year": "2025",
+     "sentence": "Building upon these findings, future research should focus on leveraging advanced methodologies, such as metagenomics, metabolomics, and host transcriptomics, to uncover the molecular pathways and microbial–host interactions mediating CCM’s effects."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Semaglutide",
+   "method": "rct",
+   "asking": 10,
+   "existing": 160,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "38486046",
+     "year": "2024",
+     "sentence": "While these findings provide preliminary evidence of the potential benefit of semaglutide in CUD in real-world populations further preclinical studies are warranted to understand the underlying mechanism and randomized clinical trials are needed to support its use clinically for CUD."
+    },
+    {
+     "pmid": "39320894",
+     "year": "2024",
+     "sentence": "Further research is warranted to investigate the underlying mechanisms and randomized clinical trials are necessary to corroborate the clinical effects on OUD."
+    },
+    {
+     "pmid": "39429118",
+     "year": "2024",
+     "sentence": "However, those interesting findings should be confirmed through dedicated, large-scale randomized controlled trials."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Glucagon-Like Peptides",
+   "method": "rct",
+   "asking": 10,
+   "existing": 179,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "38486046",
+     "year": "2024",
+     "sentence": "While these findings provide preliminary evidence of the potential benefit of semaglutide in CUD in real-world populations further preclinical studies are warranted to understand the underlying mechanism and randomized clinical trials are needed to support its use clinically for CUD."
+    },
+    {
+     "pmid": "39320894",
+     "year": "2024",
+     "sentence": "Further research is warranted to investigate the underlying mechanisms and randomized clinical trials are necessary to corroborate the clinical effects on OUD."
+    },
+    {
+     "pmid": "39429118",
+     "year": "2024",
+     "sentence": "However, those interesting findings should be confirmed through dedicated, large-scale randomized controlled trials."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Glucagon-Like Peptides",
+   "method": "rct",
+   "asking": 7,
+   "existing": 121,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "38486046",
+     "year": "2024",
+     "sentence": "While these findings provide preliminary evidence of the potential benefit of semaglutide in CUD in real-world populations further preclinical studies are warranted to understand the underlying mechanism and randomized clinical trials are needed to support its use clinically for CUD."
+    },
+    {
+     "pmid": "39320894",
+     "year": "2024",
+     "sentence": "Further research is warranted to investigate the underlying mechanisms and randomized clinical trials are necessary to corroborate the clinical effects on OUD."
+    },
+    {
+     "pmid": "39429118",
+     "year": "2024",
+     "sentence": "However, those interesting findings should be confirmed through dedicated, large-scale randomized controlled trials."
+    }
+   ]
+  },
+  {
+   "entity": "topic:MicroRNAs",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 100,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "38070468",
+     "year": "2024",
+     "sentence": "Although further clinical research is necessary, this study highlights the potential of DPG in preventing liver damage in a rat model of hepatotoxicity induced by ATO."
+    },
+    {
+     "pmid": "38528189",
+     "year": "2024",
+     "sentence": "However, the underlying mechanisms require further investigation using cell and animal model experiments."
+    },
+    {
+     "pmid": "39037913",
+     "year": "2024",
+     "sentence": "Our acute hepatic miR-182–5 p overexpression study in mice strongly corroborates this miR-182–5 p-Lrp6 link, and warrants additional, long-term studies on whole body glucose tolerance and hepatic metabolism in miR-182–5 p overexpressing mice."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetic Nephropathies",
+   "method": "rct",
+   "asking": 6,
+   "existing": 94,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "38503411",
+     "year": "2024",
+     "sentence": "Further large, prospective, randomised trials are needed to confirm the findings of our study."
+    },
+    {
+     "pmid": "39410663",
+     "year": "2024",
+     "sentence": "Dedicated randomized controlled trials are needed to test whether combination with other agents could extend the use of SGLT2is and identify people in whom a combination of drugs may be most effective."
+    },
+    {
+     "pmid": "40216906",
+     "year": "2025",
+     "sentence": "Lastly, it is important to note that this study is a single-center investigation, highlighting the need for further multi-center, prospective randomized controlled trials with larger sample sizes."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Glucose",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 106,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "39603504",
+     "year": "2025",
+     "sentence": "First, although we demonstrated the effect of LPXN on hepatic gluconeogenesis through AAV-mediated knockdown, the therapeutic effects of liver-specific Lpxn knockout in mice require further investigation."
+    },
+    {
+     "pmid": "39721589",
+     "year": "2025",
+     "sentence": "Further research is warranted to clarify the specific roles of GLUT1 and GLUT2 in renal CCKBR-deficient mice."
+    },
+    {
+     "pmid": "39937764",
+     "year": "2025",
+     "sentence": "However, further research is necessary to investigate the potential changes in the liver and muscle of Mig-6AdKI mice."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Probiotics",
+   "method": "microbiome",
+   "asking": 5,
+   "existing": 89,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "35675471",
+     "year": "2024",
+     "sentence": "However, there are few studies on organ damage from faecal microbiota transplantation (FMT)."
+    },
+    {
+     "pmid": "36411560",
+     "year": "2023",
+     "sentence": "Few studies have been done to assess the impact of gut microbiota on human."
+    },
+    {
+     "pmid": "38931292",
+     "year": "2024",
+     "sentence": "In addition to customized interventions, future research may concentrate on the development of microbiota-targeted pharmacotherapies."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "transcriptomics",
+   "asking": 5,
+   "existing": 77,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "39184139",
+     "year": "2024",
+     "sentence": "Future research should validate these findings across diverse populations and employ advanced techniques like single-cell RNA sequencing to further explore the biological mechanisms involved."
+    },
+    {
+     "pmid": "40162751",
+     "year": "2025",
+     "sentence": "Building upon these findings, future research should focus on leveraging advanced methodologies, such as metagenomics, metabolomics, and host transcriptomics, to uncover the molecular pathways and microbial–host interactions mediating CCM’s effects."
+    },
+    {
+     "pmid": "40343088",
+     "year": "2025",
+     "sentence": "Future research should focus on validating the feasibility and effectiveness of SNP interventions targeting gut microbiota in T2DM; (2) The microbial composition was detected by 16s rRNA sequencing, which is an extensive and cost-effective technique for measuring microbial diversity, but it can only"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "rct",
+   "asking": 32,
+   "existing": 630,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "38536446",
+     "year": "2024",
+     "sentence": "Further research is needed to verify the protective impact of metformin treatment against OP, as well as to carry out extensive randomized controlled trials to affirm our Mendelian randomization conclusions."
+    },
+    {
+     "pmid": "38846063",
+     "year": "2024",
+     "sentence": "Future randomised controlled trials are warranted, focusing on high-risk populations and investigating the optimal treatment algorithm and drug sequencing, with a focus on rapid intensification and targeting physiological defects."
+    },
+    {
+     "pmid": "39280016",
+     "year": "2024",
+     "sentence": "In order to study a causal relationship, a well-designed and randomized trial is warranted."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Insulin Resistance",
+   "method": "animal_model",
+   "asking": 22,
+   "existing": 409,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36008102",
+     "year": "2023",
+     "sentence": "Gut-derived serotonin secretion is a microbiota-influenced trait49 that has been shown to impact glucose regulation50 and gut morphology.51 In addition, while we showed that the human microbiota from women could transmit changes in blood glucose in female mice, any sex-dependent effect in males is n"
+    },
+    {
+     "pmid": "36625462",
+     "year": "2023",
+     "sentence": "Aside from liver lipid metabolism, adipose tissue dysfunction is crucial in the pathogenesis of NAFLD (Cimini et al., 2017, Duval et al., 2010), and additional studies are required to determine the compensatory mechanism that may be involved in the protective phenotype observed in our SerpinA3N HKO "
+    },
+    {
+     "pmid": "36672202",
+     "year": "2023",
+     "sentence": "Limitations of this study include the following aspects: (i) TMNB was administered for a short period of time, (ii) GLUT4 expression was assessed using immunoblotting reflective of its total amount; however, immunohistochemistry may be a better technique to assess its activity and translocation to t"
+    }
+   ]
+  },
+  {
+   "entity": "chem:Metformin",
+   "method": "rct",
+   "asking": 16,
+   "existing": 306,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36314281",
+     "year": "2023",
+     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
+    },
+    {
+     "pmid": "37307806",
+     "year": "2023",
+     "sentence": "While substantial preclinical and clinical evidence suggests metformin as a potential cardiovascular protectant, large-scale randomized controlled trials are warranted to establish its clinical efficacy in treating patients with atherosclerotic cardiovascular disease and heart failure."
+    },
+    {
+     "pmid": "37615353",
+     "year": "2024",
+     "sentence": "Randomized clinical trials are needed to provide evidence supporting the use of GLP-1RAs for treating ED in T2D."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Metformin",
+   "method": "rct",
+   "asking": 13,
+   "existing": 238,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36314281",
+     "year": "2023",
+     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
+    },
+    {
+     "pmid": "37307806",
+     "year": "2023",
+     "sentence": "While substantial preclinical and clinical evidence suggests metformin as a potential cardiovascular protectant, large-scale randomized controlled trials are warranted to establish its clinical efficacy in treating patients with atherosclerotic cardiovascular disease and heart failure."
+    },
+    {
+     "pmid": "37615353",
+     "year": "2024",
+     "sentence": "Randomized clinical trials are needed to provide evidence supporting the use of GLP-1RAs for treating ED in T2D."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Metformin",
+   "method": "animal_model",
+   "asking": 9,
+   "existing": 180,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36645914",
+     "year": "2023",
+     "sentence": "It remains to be determined whether increased MAT and changes in bone mineral density increase fracture risks in diabetic mouse despite metformin increasing osteogenic-related gene expression."
+    },
+    {
+     "pmid": "36672202",
+     "year": "2023",
+     "sentence": "Limitations of this study include the following aspects: (i) TMNB was administered for a short period of time, (ii) GLUT4 expression was assessed using immunoblotting reflective of its total amount; however, immunohistochemistry may be a better technique to assess its activity and translocation to t"
+    },
+    {
+     "pmid": "37254162",
+     "year": "2023",
+     "sentence": "Future investigations are warranted to determine whether cognitive function in germ-free mice is associated with microbial transplantation."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Metformin",
+   "method": "animal_model",
+   "asking": 8,
+   "existing": 157,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36645914",
+     "year": "2023",
+     "sentence": "It remains to be determined whether increased MAT and changes in bone mineral density increase fracture risks in diabetic mouse despite metformin increasing osteogenic-related gene expression."
+    },
+    {
+     "pmid": "36672202",
+     "year": "2023",
+     "sentence": "Limitations of this study include the following aspects: (i) TMNB was administered for a short period of time, (ii) GLUT4 expression was assessed using immunoblotting reflective of its total amount; however, immunohistochemistry may be a better technique to assess its activity and translocation to t"
+    },
+    {
+     "pmid": "37254162",
+     "year": "2023",
+     "sentence": "Future investigations are warranted to determine whether cognitive function in germ-free mice is associated with microbial transplantation."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Insulin Resistance",
+   "method": "in_vitro",
+   "asking": 6,
+   "existing": 115,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36672202",
+     "year": "2023",
+     "sentence": "Limitations of this study include the following aspects: (i) TMNB was administered for a short period of time, (ii) GLUT4 expression was assessed using immunoblotting reflective of its total amount; however, immunohistochemistry may be a better technique to assess its activity and translocation to t"
+    },
+    {
+     "pmid": "37042841",
+     "year": "2023",
+     "sentence": "Thus, further health hazard assessments through epidemiological studies or in vivo and in vitro experiments are warranted."
+    },
+    {
+     "pmid": "37735474",
+     "year": "2023",
+     "sentence": "Although we have shown relationships of T-cell senescence and exhaustion with NASH and liver fibrosis, further studies are necessary to determine how senescent or exhausted T cells affect HSC activation in vitro and in vivo as part of the progression of metabolic liver disease."
+    }
+   ]
+  },
+  {
+   "entity": "chem:MicroRNAs",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 116,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "38070468",
+     "year": "2024",
+     "sentence": "Although further clinical research is necessary, this study highlights the potential of DPG in preventing liver damage in a rat model of hepatotoxicity induced by ATO."
+    },
+    {
+     "pmid": "38528189",
+     "year": "2024",
+     "sentence": "However, the underlying mechanisms require further investigation using cell and animal model experiments."
+    },
+    {
+     "pmid": "39037913",
+     "year": "2024",
+     "sentence": "Our acute hepatic miR-182–5 p overexpression study in mice strongly corroborates this miR-182–5 p-Lrp6 link, and warrants additional, long-term studies on whole body glucose tolerance and hepatic metabolism in miR-182–5 p overexpressing mice."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Islets of Langerhans",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 96,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "37257886",
+     "year": "2023",
+     "sentence": "Also, these results show that short exposure to palmitate increases the expression of ribosomal proteins and proteins involved in insulin secretion, and it remains to be determined if these effects are responsible or linked to the harmful effect of palmitate on β cells.NEW & NOTEWORTHY These results"
+    },
+    {
+     "pmid": "37606041",
+     "year": "2023",
+     "sentence": "Interactions between the MafA, MAFB, and nuclear sex hormone receptors (i.e., estrogen receptor β and androgen receptor) warrant further study, especially given the results described here and the sex-dependent differences in β cell gene expression found in normoglycemic mice (59) and by production o"
+    },
+    {
+     "pmid": "37712417",
+     "year": "2023",
+     "sentence": "Limitations of this study include the use of murine models and not human samples; future studies will be needed to demonstrate relevance to human β cells."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus, Experimental",
+   "method": "transcriptomics",
+   "asking": 5,
+   "existing": 110,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "38673735",
+     "year": "2024",
+     "sentence": "Despite some phenotypic differences observed in the models being explainable by transcriptomic results, further studies are needed to corroborate these findings."
+    },
+    {
+     "pmid": "40761087",
+     "year": "2026",
+     "sentence": "Future studies should prioritize transcriptomic analyses in metabolically relevant tissues such as adipose and liver tissues."
+    },
+    {
+     "pmid": "41122717",
+     "year": "2025",
+     "sentence": "Future research should focus on conducting large-scale RCTs, applying multi-omics approaches (transcriptomics, metabolomics, microbiomics), investigating individual variability to advance precision acupuncture strategies, and integrating neuroimaging and neuromodulation techniques to further elucida"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cardiovascular Diseases",
+   "method": "rct",
+   "asking": 11,
+   "existing": 304,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "37307806",
+     "year": "2023",
+     "sentence": "While substantial preclinical and clinical evidence suggests metformin as a potential cardiovascular protectant, large-scale randomized controlled trials are warranted to establish its clinical efficacy in treating patients with atherosclerotic cardiovascular disease and heart failure."
+    },
+    {
+     "pmid": "37655510",
+     "year": "2023",
+     "sentence": "We analyzed data using 2 types of propensity score methods to reduce the effect of confounding factors; however, a randomized controlled trial is warranted to confirm our findings."
+    },
+    {
+     "pmid": "37864783",
+     "year": "2023",
+     "sentence": "However, the benefits and risks, especially the risk of DKA, should be further examined in dedicated large-scale randomized controlled trials."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetic Nephropathies",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 168,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "37791586",
+     "year": "2023",
+     "sentence": "Future studies should focus on elucidating the role of genetic background, particularly by using mouse models that better reflect the heterogeneity of human genetics to improve translation significance."
+    },
+    {
+     "pmid": "39723798",
+     "year": "2025",
+     "sentence": "Third, since U‐FABP4 was not measured in the immunohistological study, the direct relationship between U‐FABP4 and G‐FABP4‐Area in patients with DKD and diabetic mice remains unclear."
+    },
+    {
+     "pmid": "39968673",
+     "year": "2025",
+     "sentence": "Further research is needed to establish animal models that mimic diabetes accompanied by IDA, enabling the assessment of changes in renal iron levels."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "in_vitro",
+   "asking": 5,
+   "existing": 142,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "36036965",
+     "year": "2024",
+     "sentence": "Moreover, the current understanding of the role of NSPs in T2DM treatment is mainly based on in vitro and in vivo data, and more human clinical trials are required to verify the actual efficacy in treating T2DM."
+    },
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "41156502",
+     "year": "2025",
+     "sentence": "The in vitro simulated digestion cannot fully replicate the in vivo environment, the mice microbiota may differ from that of humans, and the sample size of mice was small; thus, the above results still require further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus, Experimental",
+   "method": "animal_model",
+   "asking": 29,
+   "existing": 1077,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36645914",
+     "year": "2023",
+     "sentence": "It remains to be determined whether increased MAT and changes in bone mineral density increase fracture risks in diabetic mouse despite metformin increasing osteogenic-related gene expression."
+    },
+    {
+     "pmid": "36672202",
+     "year": "2023",
+     "sentence": "Limitations of this study include the following aspects: (i) TMNB was administered for a short period of time, (ii) GLUT4 expression was assessed using immunoblotting reflective of its total amount; however, immunohistochemistry may be a better technique to assess its activity and translocation to t"
+    },
+    {
+     "pmid": "36689578",
+     "year": "2023",
+     "sentence": "It remains to be determined whether postmenopausal female mice, at an age that coincides with the peak inset of stroke in women, are still protected from the microcirculatory and cellular damage that affects DM2 males."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "animal_model",
+   "asking": 11,
+   "existing": 318,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "38791227",
+     "year": "2024",
+     "sentence": "Limited research has also explored its potential in preventing cancer in non-diabetic animal models, highlighting the need for additional studies to understand its chemopreventive effects in non-diabetics."
+    },
+    {
+     "pmid": "39129180",
+     "year": "2024",
+     "sentence": "However, its mechanism in ameliorating multiorgan damage in db/db mice is unclear."
+    },
+    {
+     "pmid": "39885962",
+     "year": "2024",
+     "sentence": "The significant limitations of this study are that it did not assess glycated hemoglobin or advanced glycation end-products in diabetic model rats, and the toxicity effect of these herbs was not studied."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "animal_model",
+   "asking": 9,
+   "existing": 284,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36008102",
+     "year": "2023",
+     "sentence": "Gut-derived serotonin secretion is a microbiota-influenced trait49 that has been shown to impact glucose regulation50 and gut morphology.51 In addition, while we showed that the human microbiota from women could transmit changes in blood glucose in female mice, any sex-dependent effect in males is n"
+    },
+    {
+     "pmid": "37254162",
+     "year": "2023",
+     "sentence": "Future investigations are warranted to determine whether cognitive function in germ-free mice is associated with microbial transplantation."
+    },
+    {
+     "pmid": "38391178",
+     "year": "2024",
+     "sentence": "Therefore, the further researches on the impact of CKD1 treatment on IL-22 activation in healthy wild-type mice should be investigated."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Glucose",
+   "method": "rct",
+   "asking": 8,
+   "existing": 315,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36416098",
+     "year": "2024",
+     "sentence": "Larger randomized controlled trials are needed to assess the effects on glycemic control and healthy lifestyle changes."
+    },
+    {
+     "pmid": "39792745",
+     "year": "2025",
+     "sentence": "Larger sample sizes and longer duration randomized controlled trials are warranted to explore further the effects of these 2 drugs on β-cell function and the incidence of adverse reactions."
+    },
+    {
+     "pmid": "40053775",
+     "year": "2025",
+     "sentence": "Future studies should use multicenter, large-sample, randomized controlled trials for reliable results."
+    }
+   ]
+  },
+  {
+   "entity": "chem:hemoglobin A1c protein, human",
+   "method": "rct",
+   "asking": 7,
+   "existing": 273,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36416098",
+     "year": "2024",
+     "sentence": "Larger randomized controlled trials are needed to assess the effects on glycemic control and healthy lifestyle changes."
+    },
+    {
+     "pmid": "40221292",
+     "year": "2025",
+     "sentence": "However, further long-term randomized controlled trials are warranted to reveal long-term efficacy and safety outcomes, particularly in diverse patient populations."
+    },
+    {
+     "pmid": "40274234",
+     "year": "2025",
+     "sentence": "Therefore, we perceived a randomized trial as premature for our research that should be investigated in future study."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus, Experimental",
+   "method": "in_vitro",
+   "asking": 6,
+   "existing": 196,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36672202",
+     "year": "2023",
+     "sentence": "Limitations of this study include the following aspects: (i) TMNB was administered for a short period of time, (ii) GLUT4 expression was assessed using immunoblotting reflective of its total amount; however, immunohistochemistry may be a better technique to assess its activity and translocation to t"
+    },
+    {
+     "pmid": "37626210",
+     "year": "2023",
+     "sentence": "Although we previously showed that O304 stimulated insulin independent glucose uptake in vitro in differentiated myotubes in an AMPK dependent manner10, a role for AMPK in O304 stimulation of glucose uptake/utilization and preservation of β-cell function in vivo remains to be explored."
+    },
+    {
+     "pmid": "38724553",
+     "year": "2024",
+     "sentence": "Primarily, while this study provides in vivo evidence of the effects of exercise on mitochondrial dysfunction and IR in diabetic rats, including the role of the irisin/AMPK pathway, further in vitro studies are necessary to clarify how irisin influences the molecular mechanisms involved, potentially"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Obesity",
+   "method": "rct",
+   "asking": 6,
+   "existing": 182,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "38992391",
+     "year": "2024",
+     "sentence": "However, in any case, the quality of evidence is still low, and more randomized clinical trials are essential to clarify these relationships."
+    },
+    {
+     "pmid": "40221292",
+     "year": "2025",
+     "sentence": "However, further long-term randomized controlled trials are warranted to reveal long-term efficacy and safety outcomes, particularly in diverse patient populations."
+    },
+    {
+     "pmid": "40739263",
+     "year": "2025",
+     "sentence": "Future research should focus on validating the ANSWER score through prospective cohort studies or randomized controlled trials to determine its predictive value in optimizing NPWT outcomes for microangiopathy patients."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Heart Failure",
+   "method": "rct",
+   "asking": 5,
+   "existing": 191,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "37307806",
+     "year": "2023",
+     "sentence": "While substantial preclinical and clinical evidence suggests metformin as a potential cardiovascular protectant, large-scale randomized controlled trials are warranted to establish its clinical efficacy in treating patients with atherosclerotic cardiovascular disease and heart failure."
+    },
+    {
+     "pmid": "37605637",
+     "year": "2023",
+     "sentence": "These findings warrant further validation in well-designed randomized controlled trials."
+    },
+    {
+     "pmid": "37814592",
+     "year": "2024",
+     "sentence": "While a randomized clinical trial has been conducted to evaluate changes in skeletal muscle mass and function as well as those in cognitive function with SGLT2i use in older Japanese individuals with type 2 diabetes who are otherwise healthy, the safety of SGLT2is remains to be established among old"
+    }
+   ]
+  },
+  {
+   "entity": "chem:Proto-Oncogene Proteins c-akt",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 153,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "38070468",
+     "year": "2024",
+     "sentence": "Although further clinical research is necessary, this study highlights the potential of DPG in preventing liver damage in a rat model of hepatotoxicity induced by ATO."
+    },
+    {
+     "pmid": "38279215",
+     "year": "2024",
+     "sentence": "Although extrapolation from a murine surrogate model to clinical research must be justified by means of a variety of theoretical and experimental considerations, it is interesting to consider that these findings have a potential translational significance for a possible therapeutic tool to treat dia"
+    },
+    {
+     "pmid": "39129180",
+     "year": "2024",
+     "sentence": "However, its mechanism in ameliorating multiorgan damage in db/db mice is unclear."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Hypoglycemic Agents",
+   "method": "meta_analysis",
+   "asking": 7,
+   "existing": 398,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "38360604",
+     "year": "2024",
+     "sentence": "Therefore, updating current meta-analyses will be warranted to consider the benefits and harms of GLP-1 RA in this context."
+    },
+    {
+     "pmid": "38511418",
+     "year": "2024",
+     "sentence": "There is a lack of evidence from meta-analyses regarding the increased risk of acute pancreatitis and various forms of cancer with GLP-1RAs."
+    },
+    {
+     "pmid": "39082085",
+     "year": "2024",
+     "sentence": "Specifically, housing and food insecurity and adverse SDOH collectively were associated with worse engagement to medication in a recent meta-analysis.2 There is evidence that incorporating individual-level SDOH into the EHR can aid in improving medication engagement.47 Future studies should focus on"
+    }
+   ]
+  },
+  {
+   "entity": "chem:Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "meta_analysis",
+   "asking": 7,
+   "existing": 285,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "38360604",
+     "year": "2024",
+     "sentence": "Therefore, updating current meta-analyses will be warranted to consider the benefits and harms of GLP-1 RA in this context."
+    },
+    {
+     "pmid": "38511418",
+     "year": "2024",
+     "sentence": "There is a lack of evidence from meta-analyses regarding the increased risk of acute pancreatitis and various forms of cancer with GLP-1RAs."
+    },
+    {
+     "pmid": "38529046",
+     "year": "2024",
+     "sentence": "The paucity of high-quality randomized clinical trials in this systematic review is one of the major limitations of the current study."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "meta_analysis",
+   "asking": 6,
+   "existing": 394,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "38360604",
+     "year": "2024",
+     "sentence": "Therefore, updating current meta-analyses will be warranted to consider the benefits and harms of GLP-1 RA in this context."
+    },
+    {
+     "pmid": "38529046",
+     "year": "2024",
+     "sentence": "The paucity of high-quality randomized clinical trials in this systematic review is one of the major limitations of the current study."
+    },
+    {
+     "pmid": "39742027",
+     "year": "2024",
+     "sentence": "It is a study-level meta-analysis, and we did not have access to individual patient data needed to estimate their possible interaction on the outcomes."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "meta_analysis",
+   "asking": 6,
+   "existing": 356,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "38360604",
+     "year": "2024",
+     "sentence": "Therefore, updating current meta-analyses will be warranted to consider the benefits and harms of GLP-1 RA in this context."
+    },
+    {
+     "pmid": "38529046",
+     "year": "2024",
+     "sentence": "The paucity of high-quality randomized clinical trials in this systematic review is one of the major limitations of the current study."
+    },
+    {
+     "pmid": "39742027",
+     "year": "2024",
+     "sentence": "It is a study-level meta-analysis, and we did not have access to individual patient data needed to estimate their possible interaction on the outcomes."
+    }
+   ]
+  }
+ ],
  "author_demand": [
   {
    "facet": "p:older",
@@ -10676,37 +12862,6 @@
   },
   {
    "facet": "p:older",
-   "method": "in_vitro",
-   "papers": 11,
-   "examples": [
-    {
-     "pmid": "37042841",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Thus, further health hazard assessments through epidemiological studies or in vivo and in vitro experiments are warranted."
-    },
-    {
-     "pmid": "37735474",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Although we have shown relationships of T-cell senescence and exhaustion with NASH and liver fibrosis, further studies are necessary to determine how senescent or exhausted T cells affect HSC activation in vitro and in vivo as part of the progression of metabolic liver disease."
-    },
-    {
-     "pmid": "39349773",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Furthermore, in vitro and in vivo experiments are warranted to further characterize the potential functions of the identified proteins in T2D development."
-    },
-    {
-     "pmid": "39747109",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future studies should also explore the functional consequences of the identified mutation in vitro and its prevalence in diverse populations."
-    }
-   ]
-  },
-  {
-   "facet": "p:older",
    "method": "animal_model",
    "papers": 11,
    "examples": [
@@ -10733,6 +12888,37 @@
      "year": "2024",
      "source": "fulltext",
      "sentence": "In murine models of atherosclerosis, administration of ANXA1-derived peptide Ac2-26 demonstrated a protective effect.52 Although ANXA1 expression has been recognized in various cell types, such as the vascular endothelial cells, adipocytes, and myeloid cells, it remains unclear which of these cell t"
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "method": "in_vitro",
+   "papers": 11,
+   "examples": [
+    {
+     "pmid": "37042841",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Thus, further health hazard assessments through epidemiological studies or in vivo and in vitro experiments are warranted."
+    },
+    {
+     "pmid": "37735474",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Although we have shown relationships of T-cell senescence and exhaustion with NASH and liver fibrosis, further studies are necessary to determine how senescent or exhausted T cells affect HSC activation in vitro and in vivo as part of the progression of metabolic liver disease."
+    },
+    {
+     "pmid": "39349773",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Furthermore, in vitro and in vivo experiments are warranted to further characterize the potential functions of the identified proteins in T2D development."
+    },
+    {
+     "pmid": "39747109",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should also explore the functional consequences of the identified mutation in vitro and its prevalence in diverse populations."
     }
    ]
   },
@@ -11047,37 +13233,6 @@
    ]
   },
   {
-   "facet": "q:therapy",
-   "method": "qualitative",
-   "papers": 10,
-   "examples": [
-    {
-     "pmid": "36154985",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Staff focus groups discussed screening as a feasible tool, but also acknowledged barriers and knowledge gaps that preclude DD screening integration in routine clinical practice."
-    },
-    {
-     "pmid": "37267406",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "We however believe that our study, using a qualitative method adapted to an in-depth exploration of participants’ disease experience, brings an important insight to a topic insufficiently studied in France, which also may be transposable in other countries."
-    },
-    {
-     "pmid": "38570742",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future work should continue to examine DD in different pregnancy populations from both a qualitative and quantitative lens, including examining how DD is measured in pregnancy, the impacts of distress on neonatal and delivery outcomes, and clinical support and management strategies that can mitigate"
-    },
-    {
-     "pmid": "38669421",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future studies may benefit from employing validated assessment tools and qualitative research methods to capture a more nuanced understanding of the patient experience."
-    }
-   ]
-  },
-  {
    "facet": "q:epidemiology",
    "method": "qualitative",
    "papers": 10,
@@ -11105,6 +13260,37 @@
      "year": "2024",
      "source": "fulltext",
      "sentence": "Therefore, future research could further employ qualitative methodologies to intricately explore the lived experiences and personal challenges associated with SB among community-dwelling older adults with T2DM."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "method": "qualitative",
+   "papers": 10,
+   "examples": [
+    {
+     "pmid": "36154985",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Staff focus groups discussed screening as a feasible tool, but also acknowledged barriers and knowledge gaps that preclude DD screening integration in routine clinical practice."
+    },
+    {
+     "pmid": "37267406",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "We however believe that our study, using a qualitative method adapted to an in-depth exploration of participants’ disease experience, brings an important insight to a topic insufficiently studied in France, which also may be transposable in other countries."
+    },
+    {
+     "pmid": "38570742",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future work should continue to examine DD in different pregnancy populations from both a qualitative and quantitative lens, including examining how DD is measured in pregnancy, the impacts of distress on neonatal and delivery outcomes, and clinical support and management strategies that can mitigate"
+    },
+    {
+     "pmid": "38669421",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future studies may benefit from employing validated assessment tools and qualitative research methods to capture a more nuanced understanding of the patient experience."
     }
    ]
   },
@@ -12814,37 +15000,6 @@
    ]
   },
   {
-   "facet": "x:Atrial Fibrillation",
-   "method": "cohort",
-   "papers": 7,
-   "examples": [
-    {
-     "pmid": "36464326",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Finally, this cohort is recruited from a single region such that external validation is needed to take account of the geographical heterogeneity."
-    },
-    {
-     "pmid": "36717853",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Seventh, we only included type 2 DM thus the benefit of ERC, LSM, and their synergistic effect in type 1 DM should be evaluated in a more comprehensive cohort."
-    },
-    {
-     "pmid": "37335632",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are necessary to examine our observation so that firm recommendations can be made."
-    },
-    {
-     "pmid": "38365602",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Nevertheless, further evidence from extensive prospective studies is essential to validate these findings and determine the optimal HbA1c target for diabetic patients."
-    }
-   ]
-  },
-  {
    "facet": "x:Ischemic Stroke",
    "method": "cohort",
    "papers": 7,
@@ -12872,6 +15027,37 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Third, as neither liver biopsy nor ultrasound was performed in this cohort, it is difficult to ascertain whether the relationship between the De Ritis ratio and PIS is specifically liver related or due to other pathogenesis, and further studies are required to elucidate the exact mechanisms."
+    }
+   ]
+  },
+  {
+   "facet": "x:Atrial Fibrillation",
+   "method": "cohort",
+   "papers": 7,
+   "examples": [
+    {
+     "pmid": "36464326",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Finally, this cohort is recruited from a single region such that external validation is needed to take account of the geographical heterogeneity."
+    },
+    {
+     "pmid": "36717853",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Seventh, we only included type 2 DM thus the benefit of ERC, LSM, and their synergistic effect in type 1 DM should be evaluated in a more comprehensive cohort."
+    },
+    {
+     "pmid": "37335632",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further prospective studies are necessary to examine our observation so that firm recommendations can be made."
+    },
+    {
+     "pmid": "38365602",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Nevertheless, further evidence from extensive prospective studies is essential to validate these findings and determine the optimal HbA1c target for diabetic patients."
     }
    ]
   },
@@ -18952,37 +21138,6 @@
    ]
   },
   {
-   "facet": "x:Diet, Healthy",
-   "method": "cohort",
-   "papers": 4,
-   "examples": [
-    {
-     "pmid": "39344796",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "While this study contributes to the limited evidence of weight self‐stigma among adults with type 2 diabetes and higher weight, further longitudinal research in this field is needed."
-    },
-    {
-     "pmid": "39940390",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Given that current evidence is based on cohort studies in the United States [13,14], further research is needed to quantify the preventive impact of brown rice on T2D more accurately."
-    },
-    {
-     "pmid": "40589359",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Third, as our study is cross-sectional, longitudinal cohort studies or randomized controlled trials are needed to confirm whether chronic disease diagnoses directly affect dietary behavior."
-    },
-    {
-     "pmid": "41201804",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Third, the generalizability of our findings may be limited, as most participants were White; other racial and ethnic groups may have different dietary patterns or may not have consumed certain foods in the PHDI.58 Further prospective cohort studies are needed to validate our findings in other racial"
-    }
-   ]
-  },
-  {
    "facet": "x:Self Efficacy",
    "method": "cohort",
    "papers": 4,
@@ -19010,6 +21165,37 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Future research should explore the longitudinal stability of these clusters and evaluate the effectiveness of cluster-specific interventions and consider incorporating theory-driven approaches such as Directed Acyclic Graphs to improve model specification and causal interpretation."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diet, Healthy",
+   "method": "cohort",
+   "papers": 4,
+   "examples": [
+    {
+     "pmid": "39344796",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "While this study contributes to the limited evidence of weight self‐stigma among adults with type 2 diabetes and higher weight, further longitudinal research in this field is needed."
+    },
+    {
+     "pmid": "39940390",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Given that current evidence is based on cohort studies in the United States [13,14], further research is needed to quantify the preventive impact of brown rice on T2D more accurately."
+    },
+    {
+     "pmid": "40589359",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, as our study is cross-sectional, longitudinal cohort studies or randomized controlled trials are needed to confirm whether chronic disease diagnoses directly affect dietary behavior."
+    },
+    {
+     "pmid": "41201804",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Third, the generalizability of our findings may be limited, as most participants were White; other racial and ethnic groups may have different dietary patterns or may not have consumed certain foods in the PHDI.58 Further prospective cohort studies are needed to validate our findings in other racial"
     }
    ]
   },

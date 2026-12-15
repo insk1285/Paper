@@ -1,9 +1,9 @@
 {
- "version": "deep5-pmc-v4",
+ "version": "deep5-pmc-v5",
  "disease": "HTN",
  "papers": 34144,
- "with_meta": 18200,
- "open_access": 8078,
+ "with_meta": 23700,
+ "open_access": 10794,
  "with_fulltext_sections": 17040,
  "fulltext_gap_share": 0.406,
  "abstract_vs_fulltext": {
@@ -7042,6 +7042,824 @@
      "year": "2023",
      "source": "abstract",
      "sentence": "It is unclear how this should be done, but in this paper, we offer some possible approaches that merit consideration."
+    }
+   ]
+  }
+ ],
+ "entity_demand_vs_supply": [
+  {
+   "entity": "topic:Diet",
+   "method": "rct",
+   "asking": 6,
+   "existing": 8,
+   "asks_per_existing": 0.75,
+   "examples": [
+    {
+     "pmid": "39856716",
+     "year": "2025",
+     "sentence": "Further randomized controlled trials are required to confirm our findings."
+    },
+    {
+     "pmid": "40065332",
+     "year": "2025",
+     "sentence": "Future research should focus on conducting randomized controlled trials (RCTs) to establish causality and clarify the long-term effects of dietary copper on cardiovascular health [6]."
+    },
+    {
+     "pmid": "40589359",
+     "year": "2025",
+     "sentence": "Third, as our study is cross-sectional, longitudinal cohort studies or randomized controlled trials are needed to confirm whether chronic disease diagnoses directly affect dietary behavior."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Pressure Monitoring, Ambulatory",
+   "method": "economic",
+   "asking": 5,
+   "existing": 10,
+   "asks_per_existing": 0.5,
+   "examples": [
+    {
+     "pmid": "37988078",
+     "year": "2023",
+     "sentence": "Future work is needed to compare these alternatives directly from a cost-effectiveness standpoint and to provide clinicians, stakeholders, and patients with more evidence to prioritize specific home-based BP programs."
+    },
+    {
+     "pmid": "38842799",
+     "year": "2024",
+     "sentence": "Additional studies are needed to understand the long-term clinical outcomes, cost-effectiveness, and generalizability of NCM-enhanced telehealth programs among low-income Black and Hispanic stroke survivors with significant comorbidity."
+    },
+    {
+     "pmid": "40142246",
+     "year": "2025",
+     "sentence": "Nevertheless, further research is necessary to refine the role of these BP measurements in high-risk populations (such as MetS patients), addressing limitations such as patient adherence and cost-effectiveness."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Antihypertensive Agents",
+   "method": "digital_health",
+   "asking": 9,
+   "existing": 25,
+   "asks_per_existing": 0.36,
+   "examples": [
+    {
+     "pmid": "38342123",
+     "year": "2024",
+     "sentence": "Future studies could adopt alternative ways of measuring physical functioning, including with wearables."
+    },
+    {
+     "pmid": "39069895",
+     "year": "2024",
+     "sentence": "Future studies could assess the associations of state telehealth laws for public payers and uninsured groups, as well as how licensure requirements are associated with hypertension management."
+    },
+    {
+     "pmid": "39621938",
+     "year": "2024",
+     "sentence": "Therefore, the effect of the mHealth app on initiating antihypertensive medications through prospective trials warrants further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Probiotics",
+   "method": "microbiome",
+   "asking": 6,
+   "existing": 19,
+   "asks_per_existing": 0.32,
+   "examples": [
+    {
+     "pmid": "36771313",
+     "year": "2023",
+     "sentence": "However, the complex composition of the gut microbiota and the characteristic of each kind of microbiota remain unknown."
+    },
+    {
+     "pmid": "37375705",
+     "year": "2023",
+     "sentence": "Future studies should determine whether the intestinal microbiota of DN mice are altered by probiotic intervention."
+    },
+    {
+     "pmid": "38732578",
+     "year": "2024",
+     "sentence": "The individual variability in response to the intervention also warrants further investigation, considering the influence of factors such as the gut microbiota composition."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Metabolome",
+   "method": "metabolomics",
+   "asking": 5,
+   "existing": 18,
+   "asks_per_existing": 0.28,
+   "examples": [
+    {
+     "pmid": "39536968",
+     "year": "2025",
+     "sentence": "Additional observational and metabolomic studies are needed to validate our findings and to elucidate the mechanisms underlying the health benefits of fruit and vegetables."
+    },
+    {
+     "pmid": "40087692",
+     "year": "2025",
+     "sentence": "Future research should include more comprehensive metabolomic analyses and standardized methodologies to better understand the gut microbiota interactions in H-type hypertension patients."
+    },
+    {
+     "pmid": "40552387",
+     "year": "2025",
+     "sentence": "Further studies are needed to evaluate the possible effects of gut microbiome on the nondipping BP profile via gut-brain axis, the influence of high salt intake on gut microbiome and the role of stool microbiome/metabolome in cardiovascular consequences of BP variability."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Self-Management",
+   "method": "digital_health",
+   "asking": 7,
+   "existing": 28,
+   "asks_per_existing": 0.25,
+   "examples": [
+    {
+     "pmid": "39369232",
+     "year": "2024",
+     "sentence": "Recent studies have shown that telemedicine and m-medicine may be potentially effective solutions [32, 33], but the acceptability and accessibility of this approach require further research."
+    },
+    {
+     "pmid": "39437388",
+     "year": "2024",
+     "sentence": "Future research could further explore other BCTs and combinations of BCTs to provide references for the development of relevant mHealth interventions and apps."
+    },
+    {
+     "pmid": "40186109",
+     "year": "2025",
+     "sentence": "Future research should prioritize more detailed baseline reporting for transparency, cross-study comparisons, and to further explore the role of comorbidities in digital health interventions."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "metabolomics",
+   "asking": 5,
+   "existing": 24,
+   "asks_per_existing": 0.21,
+   "examples": [
+    {
+     "pmid": "37853925",
+     "year": "2023",
+     "sentence": "In future work, a large sample size and high‐quality research will be necessary to further verify the role of GM in HTN development with the help of metagenomics and metabolomics techniques."
+    },
+    {
+     "pmid": "38514894",
+     "year": "2024",
+     "sentence": "Future studies will include comprehensive dietary recall assessment, blood biomarkers, sleep quality data, social determinants of health (e.g., psychological/perceived stress load, perceived racism, housing, access to food, etc.), and whole genome shotgun sequencing of gut microbial samples to ident"
+    },
+    {
+     "pmid": "40013588",
+     "year": "2025",
+     "sentence": "Future research should focus on metagenomic analysis to identify specific infant gut microbes, particularly Bifidobacterium species, and metabolomics to identify microbial metabolites associated with cardiovascular health in childhood."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Pressure",
+   "method": "microbiome",
+   "asking": 9,
+   "existing": 44,
+   "asks_per_existing": 0.2,
+   "examples": [
+    {
+     "pmid": "38732578",
+     "year": "2024",
+     "sentence": "The individual variability in response to the intervention also warrants further investigation, considering the influence of factors such as the gut microbiota composition."
+    },
+    {
+     "pmid": "38999878",
+     "year": "2024",
+     "sentence": "However, further exploration is required to establish the causal relationship, with additional studies needed to assess microbial function and identify specific bacterial strains targeting SCFAs to substantiate the causal role of the gut microbiota."
+    },
+    {
+     "pmid": "39300301",
+     "year": "2024",
+     "sentence": "Seventh, the relationship between gut microbiota and prognosis in patients undergoing HD is still poorly understood; thus, further studies are needed to determine the changes associated with long-term FGR consumption and the incidence of CVDs."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "microbiome",
+   "asking": 34,
+   "existing": 177,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "36462977",
+     "year": "2023",
+     "sentence": "On the other hand, the poorly characterized peptides detected with the ELISA kit branded as \"zonulin\" were inversely associated with cardiometabolic dysfunctions and gut microbiota."
+    },
+    {
+     "pmid": "36475759",
+     "year": "2023",
+     "sentence": "For a deeper understanding of the roles of the fungal microbiome in the development of HTN, future studies are warranted to verify the function and mechanism of the disrupted fungal composition and ecology."
+    },
+    {
+     "pmid": "36771313",
+     "year": "2023",
+     "sentence": "However, the complex composition of the gut microbiota and the characteristic of each kind of microbiota remain unknown."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Antihypertensive Agents",
+   "method": "economic",
+   "asking": 6,
+   "existing": 32,
+   "asks_per_existing": 0.19,
+   "examples": [
+    {
+     "pmid": "38971775",
+     "year": "2024",
+     "sentence": "Second, owing to the lack of data on quality of life, we could not measure endpoints such as quality-adjusted life-years, consequently the cost-utility profile."
+    },
+    {
+     "pmid": "39237286",
+     "year": "2024",
+     "sentence": "The cost-effectiveness of comprehensive interventions, including policy-level actions, health promotion activities, pharmaceutical treatment and advanced health technology, should be investigated in future studies to assess the feasibility of introducing CVD programmes in sub-Saharan Africa, includi"
+    },
+    {
+     "pmid": "39777672",
+     "year": "2025",
+     "sentence": "Further research is needed to explore long-term benefits and cost-effectiveness."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Telemedicine",
+   "method": "digital_health",
+   "asking": 21,
+   "existing": 144,
+   "asks_per_existing": 0.15,
+   "examples": [
+    {
+     "pmid": "36490386",
+     "year": "2023",
+     "sentence": "Few studies had objectively measured clinical outcomes or included a comparator group, and none compared telemedicine consult modalities against one another."
+    },
+    {
+     "pmid": "36905441",
+     "year": "2023",
+     "sentence": "Moreover, future studies may also extend the evaluation of telemedicine services to other stakeholders, such as patient caregivers and policymakers."
+    },
+    {
+     "pmid": "37038140",
+     "year": "2023",
+     "sentence": "The different mHealth apps operation characteristics and their relationship with patient evaluation are still require further investigation."
+    }
+   ]
+  },
+  {
+   "entity": "chem:RNA, Ribosomal, 16S",
+   "method": "microbiome",
+   "asking": 7,
+   "existing": 47,
+   "asks_per_existing": 0.15,
+   "examples": [
+    {
+     "pmid": "36913464",
+     "year": "2023",
+     "sentence": "Future studies should examine the sex-specific tea-gut microbiome associations and how certain bacteria may mediate the health benefits of tea."
+    },
+    {
+     "pmid": "38292856",
+     "year": "2023",
+     "sentence": "Further research is needed to fully understand the mechanisms underlying this association and to explore potential therapeutic interventions targeting the gut microbiota to mitigate inflammation and its detrimental effects in overweight individuals."
+    },
+    {
+     "pmid": "38521427",
+     "year": "2024",
+     "sentence": "When translating animal microbiota findings to humans, validation studies are essential to confirm reliability and applicability, particularly through empirical human research."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Angiotensin Receptor Antagonists",
+   "method": "rct",
+   "asking": 7,
+   "existing": 59,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "37432701",
+     "year": "2023",
+     "sentence": "Readers should interpret the results with caution, and future studies will need to be supplemented with more large and high‐quality randomized controlled trials."
+    },
+    {
+     "pmid": "37656994",
+     "year": "2023",
+     "sentence": "Further prospective randomized trials are needed for confirmation of our results."
+    },
+    {
+     "pmid": "39189618",
+     "year": "2024",
+     "sentence": "Future prospective randomized controlled trials are warranted to further analyze the impact of these factors on the reduction of PSE risk in patients with ischemic stroke using RAS antagonists."
+    }
+   ]
+  },
+  {
+   "entity": "topic:COVID-19",
+   "method": "digital_health",
+   "asking": 6,
+   "existing": 49,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "37271196",
+     "year": "2023",
+     "sentence": "Our results suggest the need for further study of the effect of telehealth on pregnancy outcomes."
+    },
+    {
+     "pmid": "37772661",
+     "year": "2024",
+     "sentence": "Further, future research can explore the role of policy in the digital divide, namely reimbursement, equitable access to digital infrastructure, and increasing digital literacy.14 Future research could also examine the strategies and policies that drive the adoption of telehealth in rural settings, "
+    },
+    {
+     "pmid": "38606605",
+     "year": "2024",
+     "sentence": "Future research could enhance validity by utilising medical records and more rigorous lifestyle assessments, such as wearable technology or 24-hour recall, to corroborate our findings."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Ischemic Stroke",
+   "method": "rct",
+   "asking": 5,
+   "existing": 40,
+   "asks_per_existing": 0.12,
+   "examples": [
+    {
+     "pmid": "36931806",
+     "year": "2023",
+     "sentence": "This finding suggests that admission SBP should not form the basis for decisions to withhold or delay endovascular thrombectomy for ischaemic stroke, but randomised trials are needed to further investigate this possibility."
+    },
+    {
+     "pmid": "38533955",
+     "year": "2024",
+     "sentence": "Further prospective, randomized controlled trials are warranted to examine the feasibility and safety of targeting a personalized MAPOPT guided by TCD‐ or near‐infrared spectroscopy–based CA monitoring, taking treatment strategies including pharmacologic BP augmentation and lowering in a neurocritic"
+    },
+    {
+     "pmid": "38763149",
+     "year": "2024",
+     "sentence": "Randomised controlled trials are needed to inform the use of an active blood-pressure-lowering strategy."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Pressure",
+   "method": "digital_health",
+   "asking": 11,
+   "existing": 102,
+   "asks_per_existing": 0.11,
+   "examples": [
+    {
+     "pmid": "39711367",
+     "year": "2025",
+     "sentence": "Although we did not detect differences in intervention effect across baseline blood pressure control, future research should evaluate which populations would benefit most from a digital health intervention for DASH."
+    },
+    {
+     "pmid": "39792534",
+     "year": "2025",
+     "sentence": "Although digital health literacy may not be directly related to improved clinical outcomes, future research should explore how digital health tools can be optimized to enhance patient engagement and address complex challenges in diverse populations managing chronic conditions."
+    },
+    {
+     "pmid": "39966649",
+     "year": "2025",
+     "sentence": "However, further research is needed to improve the reliability of wearable BP sensors, including their ability to accurately infer BP and cardiovascular indicators from waveform signals and ensure effective system integration for reliable data measurement and transmission when attached in wearable f"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Pre-Eclampsia",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 46,
+   "asks_per_existing": 0.11,
+   "examples": [
+    {
+     "pmid": "36835587",
+     "year": "2023",
+     "sentence": "Using animal models and human studies, future research should aim to: (1) identify specific aspects of mitochondrial dysfunction that are common across PE and should be the focus of therapies moving forward; (2) determine the critical window when mitochondrial dysfunction occurs during PE pathogenes"
+    },
+    {
+     "pmid": "36961378",
+     "year": "2023",
+     "sentence": "Poly‐ubiquitination and clathrin‐mediated endocytosis of cell surface CD81 have been reported recently. 52 The mechanism for the higher abundance of renal CD81 also remains to be explored since there are no changes in either CD81 ubiquitinations or Cd81 mRNA levels with the rat‐PE model."
+    },
+    {
+     "pmid": "37303020",
+     "year": "2023",
+     "sentence": "To make ART pregnancies safer, additional clinical and animal model studies are needed to elucidate the underpinnings of this risk association."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Renal Insufficiency, Chronic",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 46,
+   "asks_per_existing": 0.11,
+   "examples": [
+    {
+     "pmid": "37375705",
+     "year": "2023",
+     "sentence": "Future studies should determine whether the intestinal microbiota of DN mice are altered by probiotic intervention."
+    },
+    {
+     "pmid": "37643020",
+     "year": "2023",
+     "sentence": "The factors that initiate the rise in renal MMP2 levels after the onset of hypertension or diabetes in SS rats remain to be determined."
+    },
+    {
+     "pmid": "37987885",
+     "year": "2024",
+     "sentence": "To mirror the clinical context more authentically, future studies could incorporate animal models of both sexes, encompassing relevant comorbidities and advanced aging."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Diabetes Mellitus",
+   "method": "rct",
+   "asking": 5,
+   "existing": 47,
+   "asks_per_existing": 0.11,
+   "examples": [
+    {
+     "pmid": "38129837",
+     "year": "2023",
+     "sentence": "Therefore, further research in the form of randomized controlled clinical trials is needed to evaluate the potential benefits derived from antihypertensive treatment among this specific patient population."
+    },
+    {
+     "pmid": "38600575",
+     "year": "2024",
+     "sentence": "Further exploration and validation of the observed additive interactions require additional research employing rigorous study designs, such as prospective cohort studies or randomized controlled trials."
+    },
+    {
+     "pmid": "38816664",
+     "year": "2024",
+     "sentence": "Hence, further large prospective studies and randomized controlled trials are needed to confirm our findings across different regions and populations."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Mobile Applications",
+   "method": "digital_health",
+   "asking": 6,
+   "existing": 63,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "36627556",
+     "year": "2023",
+     "sentence": "Future work should apply applications of mobile Health for the control of other chronic diseases in community settings."
+    },
+    {
+     "pmid": "38965318",
+     "year": "2024",
+     "sentence": "Future research is needed to bring the smartphone PP app to practice."
+    },
+    {
+     "pmid": "39437388",
+     "year": "2024",
+     "sentence": "Future research could further explore other BCTs and combinations of BCTs to provide references for the development of relevant mHealth interventions and apps."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Angiotensin-Converting Enzyme Inhibitors",
+   "method": "rct",
+   "asking": 6,
+   "existing": 60,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "36748999",
+     "year": "2023",
+     "sentence": "Randomized trials are warranted to confirm our findings."
+    },
+    {
+     "pmid": "36761172",
+     "year": "2022",
+     "sentence": "Hence, in future work, large-scale, randomized, controlled clinical trials are necessary to evaluate the therapeutic efficiency of RAS compounds in emotional disorders."
+    },
+    {
+     "pmid": "37432701",
+     "year": "2023",
+     "sentence": "Readers should interpret the results with caution, and future studies will need to be supplemented with more large and high‐quality randomized controlled trials."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Pre-Eclampsia",
+   "method": "rct",
+   "asking": 5,
+   "existing": 49,
+   "asks_per_existing": 0.1,
+   "examples": [
+    {
+     "pmid": "36347504",
+     "year": "2024",
+     "sentence": "While a recent double-blind randomized controlled trial did observe a reduction in preterm birth with use of LDA in nulliparous pregnancies,19 the benefit remains unclear and LDA is not yet recommended solely for the prevention of preterm birth.9 Further studies are warranted to validate our observa"
+    },
+    {
+     "pmid": "36408672",
+     "year": "2023",
+     "sentence": "Thus, this review emphasises the need for further well-designed randomised controlled trials that may provide blunt evidence regarding the benefits of Se supplementation during pregnancy."
+    },
+    {
+     "pmid": "38350640",
+     "year": "2024",
+     "sentence": "Although the evidence might not be conclusive, given the lack of large randomized trials, maternal hemodynamics might have great importance in helping clinicians in understanding the pathophysiology and chose a rational treatment of patients with or at risk for pregnancy complications."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Sodium Chloride, Dietary",
+   "method": "animal_model",
+   "asking": 13,
+   "existing": 168,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "36264884",
+     "year": "2023",
+     "sentence": "Further studies are needed to investigate the role of the TMEM27 locus on blood pressure and salt sensitivity in humans.NEW & NOTEWORTHY The findings of our study are significant in several ways: 1) loss of an amino acid chaperone in the proximal tubule is sufficient to cause hypertension, 2) the re"
+    },
+    {
+     "pmid": "36738979",
+     "year": "2023",
+     "sentence": "Thus, future studies are warranted to include similar assessments in female mice. 2) Second, given the duration of our study (13 months) and the limited warranty on the probes, our BP measurements were performed by tail-cuff rather than telemetry."
+    },
+    {
+     "pmid": "37423509",
+     "year": "2023",
+     "sentence": "Future studies are also required to determine whether other cellular sources participate, such as macrophages that infiltrate around the vascular wall during the remodeling process.18 Although these findings explain hypertension-induced nephropathy in SS rats, a renovascular role of Mmp9 in other an"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cardiovascular Diseases",
+   "method": "rct",
+   "asking": 12,
+   "existing": 154,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "36904184",
+     "year": "2023",
+     "sentence": "Furthermore, (3) to provide more robust evidence on the association between flavonoids and hypertension risk, further studies are needed using new emerging data analysis methods, including counterfactual models for causal inference and accumulating evidence from large-scale cohorts and randomized tr"
+    },
+    {
+     "pmid": "36975094",
+     "year": "2023",
+     "sentence": "Further randomized controlled trials are warranted to identify the ideal level of BP control for patients with stage 1 hypertension."
+    },
+    {
+     "pmid": "37930066",
+     "year": "2023",
+     "sentence": "Furthermore, our results suggest that excessively low achieved DBP levels of <70 mm Hg could paradoxically enhance CVD risk, albeit further evaluation in randomized controlled trials is required to rule out reverse causality."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Sodium Chloride",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 61,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "37423509",
+     "year": "2023",
+     "sentence": "Future studies are also required to determine whether other cellular sources participate, such as macrophages that infiltrate around the vascular wall during the remodeling process.18 Although these findings explain hypertension-induced nephropathy in SS rats, a renovascular role of Mmp9 in other an"
+    },
+    {
+     "pmid": "37609445",
+     "year": "2023",
+     "sentence": "Future studies will address whether conditional ablation of PRR in cholinergic neurons, catecholaminergic C1 neurons, non-C1 neurons, or glial cells recapitulates the phenotype of PRRRVLM-Null mice."
+    },
+    {
+     "pmid": "37924964",
+     "year": "2024",
+     "sentence": "Further research is necessary to determine the mechanism behind these changes in intake in EB-treated rats, which may ultimately be clinically relevant for both pre- and postmenopausal women on the low salt diet."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Wearable Electronic Devices",
+   "method": "digital_health",
+   "asking": 5,
+   "existing": 64,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "37806179",
+     "year": "2023",
+     "sentence": "The impact of wearables on cardiometabolic indicators varied across the studies, indicating the need for further research."
+    },
+    {
+     "pmid": "39966649",
+     "year": "2025",
+     "sentence": "However, further research is needed to improve the reliability of wearable BP sensors, including their ability to accurately infer BP and cardiovascular indicators from waveform signals and ensure effective system integration for reliable data measurement and transmission when attached in wearable f"
+    },
+    {
+     "pmid": "40663315",
+     "year": "2025",
+     "sentence": "Further research is needed to explore whether combining teach-back with additional strategies, such as gamification, telemedicine, remote monitoring, or peer support, can help sustain long-term patient engagement with digital health technologies."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Pressure",
+   "method": "rct",
+   "asking": 24,
+   "existing": 665,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "38697334",
+     "year": "2025",
+     "sentence": "Women who are underweight or parous with no prior history of preeclampsia may be better identified by lower thresholds; however, a randomized trial would be necessary to determine any benefits of such an approach if antihypertensive therapy were also administered at this threshold."
+    },
+    {
+     "pmid": "38934858",
+     "year": "2024",
+     "sentence": "Further randomized controlled trials or Mendelian randomization studies are needed to confirm our results and determine whether reducing BPV can prevent or delay cognitive decline."
+    },
+    {
+     "pmid": "39218965",
+     "year": "2024",
+     "sentence": "To address these limitations, future randomized controlled trials are necessary to confirm our findings and establish definitive causal relationships."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Antihypertensive Agents",
+   "method": "rct",
+   "asking": 16,
+   "existing": 439,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "36891888",
+     "year": "2023",
+     "sentence": "There is limited information on SGRD in antihypertensive drug efficacy because of the underrepresentation of women in randomized clinical trials and, more important, because few trials reported results stratified by sex or performed sex-specific analyses."
+    },
+    {
+     "pmid": "37432701",
+     "year": "2023",
+     "sentence": "Readers should interpret the results with caution, and future studies will need to be supplemented with more large and high‐quality randomized controlled trials."
+    },
+    {
+     "pmid": "38416633",
+     "year": "2024",
+     "sentence": "Randomized clinical trials are warranted to identify the most effective treatment strategies in a personalized approach."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Angiotensin II",
+   "method": "animal_model",
+   "asking": 11,
+   "existing": 313,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "36454195",
+     "year": "2023",
+     "sentence": "Further studies are necessary to examine the effects of exogenously administered Ang (1–7) on the renal functional parameters in female 2K1C and DOCA‐salt hypertensive rats."
+    },
+    {
+     "pmid": "37308550",
+     "year": "2023",
+     "sentence": "However, whether bainiku-ekisu has any effect on an animal model of hypertension remains unknown."
+    },
+    {
+     "pmid": "39340212",
+     "year": "2024",
+     "sentence": "As limitations, we acknowledge the mice sample size per experiment, the use of exclusively male C57BL/6J mice, and the lack of robust methodologies to predict phages lifecycles and to discriminate low abundance temperate phages from bacterial contamination in VLP metagenomes."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Pressure",
+   "method": "animal_model",
+   "asking": 10,
+   "existing": 275,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "36264884",
+     "year": "2023",
+     "sentence": "Further studies are needed to investigate the role of the TMEM27 locus on blood pressure and salt sensitivity in humans.NEW & NOTEWORTHY The findings of our study are significant in several ways: 1) loss of an amino acid chaperone in the proximal tubule is sufficient to cause hypertension, 2) the re"
+    },
+    {
+     "pmid": "38602583",
+     "year": "2024",
+     "sentence": "Additional research is needed to clarify the mechanisms through which UPR pathways contribute to hypertension, particularly when translating these findings from animal models to human conditions."
+    },
+    {
+     "pmid": "38618734",
+     "year": "2024",
+     "sentence": "It remains unknown whether reversibility typical for high fat induced hypertension in Dahl rats, DOCA-salt or high fructose+salt model in Sprague-Dawley rats."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Blood Pressure",
+   "method": "imaging",
+   "asking": 5,
+   "existing": 115,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "38054262",
+     "year": "2024",
+     "sentence": "Future work could assess the merits of utilising BP prospectively, calculating BPV at each antenatal care contact, and whether it could function as an additional variable in multivariable prediction models that use combinations of maternal history, biomarkers and ultrasonography to predict the occur"
+    },
+    {
+     "pmid": "40444388",
+     "year": "2025",
+     "sentence": "Future studies could address this by employing more accurate methods, such as deuterium dilution or magnetic resonance imaging, to improve volume measurements and enhance the reliability of findings."
+    },
+    {
+     "pmid": "40636963",
+     "year": "2025",
+     "sentence": "Future work could investigate tract-specific estimates of PSMD or other derived diffusion metrics, such as microstructural complexity,78 and more conventional white matter hyperintensities that are routine in clinical magnetic resonance imaging,79,80 and their relation to measures of cerebrovascular"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Kidney",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 133,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "38471134",
+     "year": "2024",
+     "sentence": "However, the effect of exercise training on angiotensin II type 1 receptors (AT1R) and endothelin subtype B receptors (ETBR)-mediated diuresis and natriuresis in obese Zucker rats is unclear."
+    },
+    {
+     "pmid": "38976131",
+     "year": "2024",
+     "sentence": "It is also a limitation that the female rat phenotype used in these studies does not reproduce the hypertensive phenotype of women—in which there is greater salt sensitivity of BP versus men regardless of age, BP, or menopause status.[63] Additionally, as these studies were conducted in animals purc"
+    },
+    {
+     "pmid": "39101921",
+     "year": "2024",
+     "sentence": "Future studies should investigate specific mechanisms underlying how podocyte-specific Npr1-disrupted female mice are protected under basal and HS conditions compared with males."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Nitric Oxide",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 114,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "39203744",
+     "year": "2024",
+     "sentence": "Whether these differences are related to direct versus reprogramming effects or variations between humans and animal models deserves further research to fully explore LF’s prebiotic abilities."
+    },
+    {
+     "pmid": "39339732",
+     "year": "2024",
+     "sentence": "Therefore, further research is needed to explore the protective effects of ED2/ED4 in various animal models of hypertension with developmental origins to support future clinical applications."
+    },
+    {
+     "pmid": "39683469",
+     "year": "2024",
+     "sentence": "Although we previously found that low-dose RBE (25 mg/L) and resveratrol (50 mg/L) similarly protected adenine-fed rats against hypertension and kidney damage [25], it remains unclear whether these protective effects are dose-dependent or may arise in a dose-independent manner, which warrants furthe"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Pulmonary Arterial Hypertension",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 177,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36768713",
+     "year": "2023",
+     "sentence": "Future studies are warranted to determine if long-term ambrisentan treatment can markedly improve the survival of Egln1Tie2Cre mice."
+    },
+    {
+     "pmid": "36927008",
+     "year": "2023",
+     "sentence": "In addition, given that immunoregulation by Hresistin/RELMα leads to fibrosis in lungs, 70 and that we observed Hresistin‐induced heart fibrosis in the humanized mice (Figure 3), future studies are warranted to explore the proinflammation‐to‐profibrotic phenotype switch in RELM‐DAMP‐activated immune"
+    },
+    {
+     "pmid": "38495631",
+     "year": "2024",
+     "sentence": "Still, there have some limitations: 1) only adult male SD rats were tested in this study, thus the impact of gender on the beneficial effect of FTS•B remains unknown; 2) genetic tools were not applied to explore the underlying mechanisms; 3) the curative effects of FTS•B were only partially surveyed"
     }
    ]
   }
@@ -14860,37 +15678,6 @@
    ]
   },
   {
-   "facet": "x:Sodium Chloride, Dietary",
-   "method": "animal_model",
-   "papers": 4,
-   "examples": [
-    {
-     "pmid": "38618734",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "It remains unknown whether reversibility typical for high fat induced hypertension in Dahl rats, DOCA-salt or high fructose+salt model in Sprague-Dawley rats."
-    },
-    {
-     "pmid": "38673987",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Male mice were used in this study; thus, based on our results, future studies will be dedicated to understanding sex differences in salt-sensitive hypertension."
-    },
-    {
-     "pmid": "39429024",
-     "year": "2025",
-     "source": "abstract",
-     "sentence": "Although animal models have advanced our understanding of the cellular and molecular mechanisms, additional studies are needed to further elucidate the effects of salt on brain function."
-    },
-    {
-     "pmid": "41069005",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "First, whether the upregulation of renal sodium transporters, such as NHE3 and NKCC2, and the enhanced natriuretic capacity observed in MSEW mice fed a LFHS diet is a mechanism contributing to preserving the circadian HR rhythm and maintaining normal blood pressure remains to be elucidated."
-    }
-   ]
-  },
-  {
    "facet": "x:Disease Models, Animal",
    "method": "animal_model",
    "papers": 4,
@@ -14918,6 +15705,37 @@
      "year": "2024",
      "source": "fulltext",
      "sentence": "Although we previously found that low-dose RBE (25 mg/L) and resveratrol (50 mg/L) similarly protected adenine-fed rats against hypertension and kidney damage [25], it remains unclear whether these protective effects are dose-dependent or may arise in a dose-independent manner, which warrants furthe"
+    }
+   ]
+  },
+  {
+   "facet": "x:Sodium Chloride, Dietary",
+   "method": "animal_model",
+   "papers": 4,
+   "examples": [
+    {
+     "pmid": "38618734",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "It remains unknown whether reversibility typical for high fat induced hypertension in Dahl rats, DOCA-salt or high fructose+salt model in Sprague-Dawley rats."
+    },
+    {
+     "pmid": "38673987",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Male mice were used in this study; thus, based on our results, future studies will be dedicated to understanding sex differences in salt-sensitive hypertension."
+    },
+    {
+     "pmid": "39429024",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Although animal models have advanced our understanding of the cellular and molecular mechanisms, additional studies are needed to further elucidate the effects of salt on brain function."
+    },
+    {
+     "pmid": "41069005",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "First, whether the upregulation of renal sodium transporters, such as NHE3 and NKCC2, and the enhanced natriuretic capacity observed in MSEW mice fed a LFHS diet is a mechanism contributing to preserving the circadian HR rhythm and maintaining normal blood pressure remains to be elucidated."
     }
    ]
   },
@@ -15108,6 +15926,37 @@
    ]
   },
   {
+   "facet": "x:Mendelian Randomization Analysis",
+   "method": "gwas",
+   "papers": 4,
+   "examples": [
+    {
+     "pmid": "38800482",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Given that GWAS data for African populations are limited, and the sample size and case numbers of GWAS data for Asian populations are relatively small, future studies could pay more attention to expanding GWAS databases for Asians and Africans to further investigate the relationship between uterine "
+    },
+    {
+     "pmid": "39355245",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Thirdly, given that all of the GWAS summary data were from populations in Europe, more investigation is needed to determine whether our findings apply to other racial or ethnic groups."
+    },
+    {
+     "pmid": "39548401",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Finally, considering all the GWAS summary data were from European populations, further research is required to ascertain whether our conclusions extend to other racial or ethnic groups."
+    },
+    {
+     "pmid": "39670377",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should aim to expand GWAS for these groups, particularly given the disparities in HTN and UFs burdens."
+    }
+   ]
+  },
+  {
    "facet": "x:Blood Pressure",
    "method": "gwas",
    "papers": 4,
@@ -15140,37 +15989,6 @@
   },
   {
    "facet": "x:Genome-Wide Association Study",
-   "method": "gwas",
-   "papers": 4,
-   "examples": [
-    {
-     "pmid": "38800482",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Given that GWAS data for African populations are limited, and the sample size and case numbers of GWAS data for Asian populations are relatively small, future studies could pay more attention to expanding GWAS databases for Asians and Africans to further investigate the relationship between uterine "
-    },
-    {
-     "pmid": "39355245",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Thirdly, given that all of the GWAS summary data were from populations in Europe, more investigation is needed to determine whether our findings apply to other racial or ethnic groups."
-    },
-    {
-     "pmid": "39548401",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Finally, considering all the GWAS summary data were from European populations, further research is required to ascertain whether our conclusions extend to other racial or ethnic groups."
-    },
-    {
-     "pmid": "39670377",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future studies should aim to expand GWAS for these groups, particularly given the disparities in HTN and UFs burdens."
-    }
-   ]
-  },
-  {
-   "facet": "x:Mendelian Randomization Analysis",
    "method": "gwas",
    "papers": 4,
    "examples": [
@@ -16516,31 +17334,6 @@
    ]
   },
   {
-   "facet": "x:Hypercholesterolemia",
-   "method": "cohort",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "36662845",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further investigations especially longitudinal studies are needed to get deep insights into the prevalence and risk factors of dyslipidemia among the Bangladeshi population."
-    },
-    {
-     "pmid": "38254067",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "While we have explored several regression methods, future work could study a larger matched cohort of participants receiving their first NHS Health Check at the same time, to remove potential confounding associated with time differences."
-    },
-    {
-     "pmid": "39557031",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future research should focus on extensively reporting the time variance of vascular risk factors and their additive influence on different outcomes, including cognitive decline in large prospective cohorts of patients."
-    }
-   ]
-  },
-  {
    "facet": "x:Hypertriglyceridemia",
    "method": "cohort",
    "papers": 3,
@@ -16562,6 +17355,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "In future research, longitudinal and/or intervention studies are recommended to explore the causal combined associations of EBW, HTN, and HTG with hyperglycemia among older adults and other age groups in China and globally."
+    }
+   ]
+  },
+  {
+   "facet": "x:Hypercholesterolemia",
+   "method": "cohort",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "36662845",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further investigations especially longitudinal studies are needed to get deep insights into the prevalence and risk factors of dyslipidemia among the Bangladeshi population."
+    },
+    {
+     "pmid": "38254067",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "While we have explored several regression methods, future work could study a larger matched cohort of participants receiving their first NHS Health Check at the same time, to remove potential confounding associated with time differences."
+    },
+    {
+     "pmid": "39557031",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should focus on extensively reporting the time variance of vascular risk factors and their additive influence on different outcomes, including cognitive decline in large prospective cohorts of patients."
     }
    ]
   },
@@ -16691,31 +17509,6 @@
    ]
   },
   {
-   "facet": "q:etiology",
-   "method": "meta_analysis",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "36780863",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "The summary of results in the current umbrella review can be a helpful tool for nutritionists, dietitians, and researchers to establish new studies and identify research gaps in related issues."
-    },
-    {
-     "pmid": "40332058",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Overall, we found little evidence in the present systematic review to suggest a relationship between sedentary behavior and pre‐eclampsia."
-    },
-    {
-     "pmid": "40592949",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "In the current meta-analysis, some further reduction in risk was observed with higher intakes up to 400 g/day, however, only one of the included studies reported such a high whole grain intake22, thus further studies are needed to clarify the association at very high intakes."
-    }
-   ]
-  },
-  {
    "facet": "q:prevention & control",
    "method": "meta_analysis",
    "papers": 3,
@@ -16731,6 +17524,31 @@
      "year": "2024",
      "source": "fulltext",
      "sentence": "Future work should address whether planned early term birth in women with chronic or gestational hypertension reduces cesarean; an individual participant data meta-analysis is planned (CRD42024498376), as it would be difficult to justify mounting another randomised trial given our low adverse event "
+    },
+    {
+     "pmid": "40592949",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "In the current meta-analysis, some further reduction in risk was observed with higher intakes up to 400 g/day, however, only one of the included studies reported such a high whole grain intake22, thus further studies are needed to clarify the association at very high intakes."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "method": "meta_analysis",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "36780863",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "The summary of results in the current umbrella review can be a helpful tool for nutritionists, dietitians, and researchers to establish new studies and identify research gaps in related issues."
+    },
+    {
+     "pmid": "40332058",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Overall, we found little evidence in the present systematic review to suggest a relationship between sedentary behavior and pre‐eclampsia."
     },
     {
      "pmid": "40592949",
@@ -16966,31 +17784,6 @@
    ]
   },
   {
-   "facet": "q:chemically induced",
-   "method": "microbiome",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "37049522",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Despite our study providing evidence for SCFAs and TMAO in this model of programming hypertension, the impact of other gut microbiota-derived metabolites is still unclear."
-    },
-    {
-     "pmid": "39203744",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Understanding whether LF treatment during gestation and lactation can influence gut microbiota-derived SCFAs, which may contribute to BP regulation in offspring later in life, requires further investigation."
-    },
-    {
-     "pmid": "40576032",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Oral health status was not examined, which may affect the oral microbiome and the nitrate–nitrite–NO pathway. 38 Finally, because the WHI‐OS was designed to study older menopausal women, additional investigation is needed to confirm our results in younger women and men."
-    }
-   ]
-  },
-  {
    "facet": "q:prevention & control",
    "method": "microbiome",
    "papers": 3,
@@ -17012,6 +17805,31 @@
      "year": "2024",
      "source": "fulltext",
      "sentence": "Next, further research is needed to identify specific bacterial strains that interact with SCFAs and TMAO and to evaluate microbial function in order to clarify the contributory role of the gut microbiota."
+    }
+   ]
+  },
+  {
+   "facet": "q:chemically induced",
+   "method": "microbiome",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "37049522",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Despite our study providing evidence for SCFAs and TMAO in this model of programming hypertension, the impact of other gut microbiota-derived metabolites is still unclear."
+    },
+    {
+     "pmid": "39203744",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Understanding whether LF treatment during gestation and lactation can influence gut microbiota-derived SCFAs, which may contribute to BP regulation in offspring later in life, requires further investigation."
+    },
+    {
+     "pmid": "40576032",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Oral health status was not examined, which may affect the oral microbiome and the nitrate–nitrite–NO pathway. 38 Finally, because the WHI‐OS was designed to study older menopausal women, additional investigation is needed to confirm our results in younger women and men."
     }
    ]
   },
@@ -17866,31 +18684,6 @@
    ]
   },
   {
-   "facet": "q:metabolism",
-   "method": "proteomics",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "38866991",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future studies could benefit from integrating proteomic approaches with transcriptomic analyses to obtain a comprehensive understanding of the molecular mechanisms through which miR-143/145 influence PASMC phenotype."
-    },
-    {
-     "pmid": "39282930",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further studies are warranted to explore the utility of phosphoproteomic signatures in smooth muscle cells to identify antihypertensives that could reverse VEGFRi-induced vascular toxicity."
-    },
-    {
-     "pmid": "40615581",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Although we have confirmed the regulation of some genes at the protein level, not all RNA changes can be translated into changes in protein expression, so a proteomic study of this valuable human cohort is warranted."
-    }
-   ]
-  },
-  {
    "facet": "q:pathology",
    "method": "transcriptomics",
    "papers": 3,
@@ -17912,6 +18705,31 @@
      "year": "2026",
      "source": "fulltext",
      "sentence": "Future work should: (i) validate findings in both sexes; (ii) expand transcriptomic profiling; (iii) optimize sympathetic activity assays; (iv) characterize the Pld5+ astrocyte subtype and Nmnat1+/Pbx3+ oligodendrocyte subtypes; (v) compare the gene expression profiles of neuronal subtypes between S"
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "method": "proteomics",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "38866991",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future studies could benefit from integrating proteomic approaches with transcriptomic analyses to obtain a comprehensive understanding of the molecular mechanisms through which miR-143/145 influence PASMC phenotype."
+    },
+    {
+     "pmid": "39282930",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Further studies are warranted to explore the utility of phosphoproteomic signatures in smooth muscle cells to identify antihypertensives that could reverse VEGFRi-induced vascular toxicity."
+    },
+    {
+     "pmid": "40615581",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Although we have confirmed the regulation of some genes at the protein level, not all RNA changes can be translated into changes in protein expression, so a proteomic study of this valuable human cohort is warranted."
     }
    ]
   },
@@ -18868,183 +19686,218 @@
  ],
  "citations_by_facet": [
   {
+   "facet": "m:single_cell",
+   "papers": 61,
+   "median_cites_per_year": 6.0
+  },
+  {
    "facet": "x:Gastrointestinal Microbiome",
-   "papers": 85,
+   "papers": 114,
    "median_cites_per_year": 5.33
   },
   {
    "facet": "x:Alzheimer Disease",
-   "papers": 80,
+   "papers": 91,
    "median_cites_per_year": 4.5
   },
   {
-   "facet": "m:single_cell",
-   "papers": 51,
-   "median_cites_per_year": 4.5
-  },
-  {
-   "facet": "m:epigenetics",
-   "papers": 62,
-   "median_cites_per_year": 4.33
-  },
-  {
-   "facet": "x:Sodium-Glucose Transporter 2 Inhibitors",
-   "papers": 50,
+   "facet": "x:Cerebral Small Vessel Diseases",
+   "papers": 52,
    "median_cites_per_year": 4.0
   },
   {
    "facet": "m:microbiome",
-   "papers": 191,
+   "papers": 253,
    "median_cites_per_year": 4.0
   },
   {
-   "facet": "m:gwas",
-   "papers": 182,
+   "facet": "x:Myocytes, Smooth Muscle",
+   "papers": 59,
+   "median_cites_per_year": 4.0
+  },
+  {
+   "facet": "x:Vascular Remodeling",
+   "papers": 72,
+   "median_cites_per_year": 3.75
+  },
+  {
+   "facet": "m:epigenetics",
+   "papers": 83,
    "median_cites_per_year": 3.67
   },
   {
-   "facet": "x:Angiotensin II",
-   "papers": 52,
-   "median_cites_per_year": 3.58
+   "facet": "x:Insulin Resistance",
+   "papers": 124,
+   "median_cites_per_year": 3.5
+  },
+  {
+   "facet": "x:Signal Transduction",
+   "papers": 75,
+   "median_cites_per_year": 3.5
   },
   {
    "facet": "x:Dietary Approaches To Stop Hypertension",
-   "papers": 68,
-   "median_cites_per_year": 3.58
-  },
-  {
-   "facet": "x:Insulin Resistance",
-   "papers": 111,
+   "papers": 85,
    "median_cites_per_year": 3.5
   },
   {
-   "facet": "q:pathology",
-   "papers": 209,
+   "facet": "x:Sodium-Glucose Transporter 2 Inhibitors",
+   "papers": 59,
    "median_cites_per_year": 3.5
-  },
-  {
-   "facet": "m:transcriptomics",
-   "papers": 222,
-   "median_cites_per_year": 3.5
-  },
-  {
-   "facet": "q:metabolism",
-   "papers": 636,
-   "median_cites_per_year": 3.5
-  },
-  {
-   "facet": "m:mendelian_randomization",
-   "papers": 196,
-   "median_cites_per_year": 3.5
-  },
-  {
-   "facet": "m:meta_analysis",
-   "papers": 1134,
-   "median_cites_per_year": 3.33
-  },
-  {
-   "facet": "m:narrative_review",
-   "papers": 1309,
-   "median_cites_per_year": 3.33
   },
   {
    "facet": "m:in_vitro",
-   "papers": 311,
+   "papers": 419,
    "median_cites_per_year": 3.33
   },
   {
-   "facet": "x:Non-alcoholic Fatty Liver Disease",
-   "papers": 69,
+   "facet": "m:transcriptomics",
+   "papers": 301,
    "median_cites_per_year": 3.33
   },
   {
-   "facet": "x:Metabolic Syndrome",
-   "papers": 190,
+   "facet": "q:metabolism",
+   "papers": 984,
+   "median_cites_per_year": 3.33
+  },
+  {
+   "facet": "x:Muscle, Smooth, Vascular",
+   "papers": 51,
+   "median_cites_per_year": 3.33
+  },
+  {
+   "facet": "x:Inflammation",
+   "papers": 54,
+   "median_cites_per_year": 3.25
+  },
+  {
+   "facet": "x:Depression",
+   "papers": 58,
    "median_cites_per_year": 3.17
   },
   {
-   "facet": "x:Diabetes, Gestational",
-   "papers": 150,
-   "median_cites_per_year": 3.17
+   "facet": "m:meta_analysis",
+   "papers": 1484,
+   "median_cites_per_year": 3.0
   },
   {
    "facet": "x:Cognitive Dysfunction",
-   "papers": 131,
+   "papers": 167,
    "median_cites_per_year": 3.0
   },
   {
-   "facet": "x:Atherosclerosis",
-   "papers": 152,
+   "facet": "x:Metabolic Syndrome",
+   "papers": 239,
    "median_cites_per_year": 3.0
   },
   {
-   "facet": "x:Air Pollution",
+   "facet": "m:narrative_review",
+   "papers": 1665,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Angiotensin II",
    "papers": 87,
    "median_cites_per_year": 3.0
   },
   {
-   "facet": "x:Air Pollutants",
-   "papers": 85,
+   "facet": "x:Diabetes, Gestational",
+   "papers": 178,
    "median_cites_per_year": 3.0
   },
   {
-   "facet": "x:Dementia",
-   "papers": 99,
+   "facet": "x:Air Pollution",
+   "papers": 91,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Air Pollutants",
+   "papers": 95,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Frailty",
+   "papers": 73,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 351,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Non-alcoholic Fatty Liver Disease",
+   "papers": 78,
    "median_cites_per_year": 3.0
   },
   {
    "facet": "x:Hypercholesterolemia",
-   "papers": 52,
+   "papers": 57,
    "median_cites_per_year": 3.0
   },
   {
-   "facet": "m:metabolomics",
-   "papers": 153,
+   "facet": "x:Hernias, Diaphragmatic, Congenital",
+   "papers": 50,
    "median_cites_per_year": 3.0
   },
   {
-   "facet": "x:Ventricular Dysfunction, Right",
-   "papers": 106,
-   "median_cites_per_year": 2.75
+   "facet": "m:mendelian_randomization",
+   "papers": 277,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "m:gwas",
+   "papers": 253,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Machine Learning",
+   "papers": 56,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Renin-Angiotensin System",
+   "papers": 62,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "q:immunology",
+   "papers": 83,
+   "median_cites_per_year": 3.0
+  },
+  {
+   "facet": "x:Nutrition Surveys",
+   "papers": 102,
+   "median_cites_per_year": 3.0
   },
   {
    "facet": "x:Coronary Disease",
-   "papers": 72,
+   "papers": 75,
    "median_cites_per_year": 2.67
   },
   {
    "facet": "x:MicroRNAs",
-   "papers": 98,
+   "papers": 118,
    "median_cites_per_year": 2.67
   },
   {
    "facet": "x:Cardiovascular Diseases",
-   "papers": 1367,
+   "papers": 1577,
    "median_cites_per_year": 2.67
   },
   {
-   "facet": "m:digital_health",
-   "papers": 355,
+   "facet": "x:Atherosclerosis",
+   "papers": 173,
    "median_cites_per_year": 2.67
   },
   {
    "facet": "m:machine_learning",
-   "papers": 403,
+   "papers": 533,
    "median_cites_per_year": 2.67
   },
   {
-   "facet": "m:proteomics",
-   "papers": 98,
-   "median_cites_per_year": 2.67
-  },
-  {
-   "facet": "x:Prediabetic State",
-   "papers": 53,
-   "median_cites_per_year": 2.67
-  },
-  {
-   "facet": "x:Frailty",
-   "papers": 63,
+   "facet": "x:Aldosterone",
+   "papers": 58,
    "median_cites_per_year": 2.67
   },
   {
@@ -19053,453 +19906,688 @@
    "median_cites_per_year": 2.67
   },
   {
-   "facet": "x:Diabetes Mellitus, Type 2",
-   "papers": 604,
-   "median_cites_per_year": 2.5
+   "facet": "x:Dementia",
+   "papers": 132,
+   "median_cites_per_year": 2.67
   },
   {
-   "facet": "x:Hyperuricemia",
-   "papers": 66,
-   "median_cites_per_year": 2.5
-  },
-  {
-   "facet": "m:rct",
-   "papers": 1339,
-   "median_cites_per_year": 2.5
+   "facet": "m:metabolomics",
+   "papers": 198,
+   "median_cites_per_year": 2.67
   },
   {
    "facet": "x:Scleroderma, Systemic",
-   "papers": 74,
-   "median_cites_per_year": 2.5
-  },
-  {
-   "facet": "q:chemically induced",
-   "papers": 399,
-   "median_cites_per_year": 2.5
-  },
-  {
-   "facet": "x:Neoplasms",
    "papers": 93,
    "median_cites_per_year": 2.5
   },
   {
+   "facet": "q:chemically induced",
+   "papers": 504,
+   "median_cites_per_year": 2.5
+  },
+  {
    "facet": "x:Bronchopulmonary Dysplasia",
-   "papers": 56,
+   "papers": 72,
    "median_cites_per_year": 2.5
   },
   {
    "facet": "x:Premature Birth",
-   "papers": 189,
+   "papers": 201,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "m:proteomics",
+   "papers": 133,
    "median_cites_per_year": 2.5
   },
   {
    "facet": "x:Hyperlipidemias",
-   "papers": 82,
+   "papers": 93,
    "median_cites_per_year": 2.5
   },
   {
-   "facet": "x:Biomarkers",
-   "papers": 62,
+   "facet": "x:Ventricular Dysfunction, Right",
+   "papers": 121,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "x:Circadian Rhythm",
+   "papers": 79,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "x:Blood Glucose",
+   "papers": 69,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "x:Mice, Inbred C57BL",
+   "papers": 54,
+   "median_cites_per_year": 2.5
+  },
+  {
+   "facet": "x:Rats, Sprague-Dawley",
+   "papers": 79,
    "median_cites_per_year": 2.5
   },
   {
    "facet": "x:Diabetic Nephropathies",
-   "papers": 57,
+   "papers": 60,
+   "median_cites_per_year": 2.42
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "papers": 713,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Pre-Eclampsia",
-   "papers": 584,
+   "papers": 633,
+   "median_cites_per_year": 2.33
+  },
+  {
+   "facet": "x:Hyperuricemia",
+   "papers": 82,
+   "median_cites_per_year": 2.33
+  },
+  {
+   "facet": "m:rct",
+   "papers": 1787,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Pulmonary Arterial Hypertension",
-   "papers": 474,
+   "papers": 555,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "q:genetics",
-   "papers": 604,
+   "papers": 880,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Renal Insufficiency, Chronic",
-   "papers": 462,
+   "papers": 547,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "m:animal_model",
-   "papers": 1788,
+   "papers": 2371,
+   "median_cites_per_year": 2.33
+  },
+  {
+   "facet": "m:digital_health",
+   "papers": 508,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Heart Failure",
-   "papers": 661,
+   "papers": 736,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Telemedicine",
-   "papers": 84,
+   "papers": 117,
    "median_cites_per_year": 2.33
   },
   {
-   "facet": "x:Stroke",
-   "papers": 526,
-   "median_cites_per_year": 2.33
-  },
-  {
-   "facet": "x:Hypotension",
-   "papers": 241,
-   "median_cites_per_year": 2.33
-  },
-  {
-   "facet": "x:HIV Infections",
-   "papers": 132,
+   "facet": "x:Neoplasms",
+   "papers": 107,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Vascular Stiffness",
-   "papers": 160,
+   "papers": 194,
+   "median_cites_per_year": 2.33
+  },
+  {
+   "facet": "x:Myocardial Ischemia",
+   "papers": 65,
+   "median_cites_per_year": 2.33
+  },
+  {
+   "facet": "x:Heart Disease Risk Factors",
+   "papers": 51,
    "median_cites_per_year": 2.33
   },
   {
    "facet": "x:Myocardial Infarction",
-   "papers": 180,
+   "papers": 188,
    "median_cites_per_year": 2.17
   },
   {
-   "facet": "x:Dyslipidemias",
-   "papers": 182,
+   "facet": "x:Endovascular Procedures",
+   "papers": 62,
    "median_cites_per_year": 2.17
-  },
-  {
-   "facet": "m:cross_sectional",
-   "papers": 2691,
-   "median_cites_per_year": 2.0
   },
   {
    "facet": "p:pregnancy",
-   "papers": 1486,
+   "papers": 1832,
    "median_cites_per_year": 2.0
   },
   {
    "facet": "q:epidemiology",
-   "papers": 3827,
+   "papers": 5089,
    "median_cites_per_year": 2.0
   },
   {
    "facet": "p:older",
-   "papers": 2722,
+   "papers": 4502,
    "median_cites_per_year": 2.0
   },
   {
    "facet": "q:drug therapy",
-   "papers": 2783,
+   "papers": 3769,
    "median_cites_per_year": 2.0
   },
   {
-   "facet": "x:Blood Pressure",
-   "papers": 732,
+   "facet": "x:Mobile Applications",
+   "papers": 56,
    "median_cites_per_year": 2.0
   },
   {
-   "facet": "x:Diabetes Mellitus",
-   "papers": 874,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "m:cohort",
-   "papers": 3958,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "q:prevention & control",
-   "papers": 297,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Antihypertensive Agents",
-   "papers": 605,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Pulmonary Artery",
-   "papers": 77,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "m:economic",
-   "papers": 150,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "q:therapy",
-   "papers": 971,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Cardiomyopathies",
-   "papers": 53,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Prehypertension",
-   "papers": 68,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Coronary Artery Disease",
-   "papers": 158,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Noncommunicable Diseases",
-   "papers": 110,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "m:qualitative",
-   "papers": 289,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Heart Diseases",
-   "papers": 129,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Sleep Apnea, Obstructive",
-   "papers": 203,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Pulmonary Disease, Chronic Obstructive",
-   "papers": 104,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Brain Ischemia",
-   "papers": 91,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "q:blood",
-   "papers": 148,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Myocardial Ischemia",
-   "papers": 61,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Ischemic Stroke",
-   "papers": 172,
-   "median_cites_per_year": 2.0
-  },
-  {
-   "facet": "x:Hyperglycemia",
+   "facet": "x:Overweight",
    "papers": 52,
    "median_cites_per_year": 2.0
   },
   {
-   "facet": "x:Obesity",
-   "papers": 105,
+   "facet": "q:ethnology",
+   "papers": 157,
    "median_cites_per_year": 2.0
   },
   {
-   "facet": "x:Sodium, Dietary",
-   "papers": 55,
+   "facet": "x:Blood Pressure",
+   "papers": 1660,
    "median_cites_per_year": 2.0
   },
   {
-   "facet": "x:Kidney",
-   "papers": 91,
+   "facet": "x:Diabetes Mellitus",
+   "papers": 955,
    "median_cites_per_year": 2.0
   },
   {
-   "facet": "x:Hypotension, Orthostatic",
-   "papers": 57,
+   "facet": "x:Dyslipidemias",
+   "papers": 194,
    "median_cites_per_year": 2.0
   },
   {
    "facet": "q:physiopathology",
-   "papers": 1006,
-   "median_cites_per_year": 1.83
+   "papers": 2189,
+   "median_cites_per_year": 2.0
   },
   {
-   "facet": "m:case_control",
-   "papers": 311,
-   "median_cites_per_year": 1.75
+   "facet": "m:cohort",
+   "papers": 5097,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:prevention & control",
+   "papers": 401,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Pulmonary Artery",
+   "papers": 167,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:economic",
+   "papers": 211,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Cardiology",
+   "papers": 52,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 1414,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Exercise",
+   "papers": 188,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Stroke",
+   "papers": 596,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Cardiomyopathies",
+   "papers": 57,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Hypotension",
+   "papers": 254,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Prehypertension",
+   "papers": 75,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Noncommunicable Diseases",
+   "papers": 119,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Masked Hypertension",
+   "papers": 54,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 401,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:HIV Infections",
+   "papers": 158,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Heart Diseases",
+   "papers": 136,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Pulse Wave Analysis",
+   "papers": 59,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Sleep Apnea, Obstructive",
+   "papers": 236,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Pulmonary Disease, Chronic Obstructive",
+   "papers": 122,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Brain Ischemia",
+   "papers": 95,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Prediabetic State",
+   "papers": 57,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Altitude Sickness",
+   "papers": 59,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Pregnancy Outcome",
+   "papers": 82,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:blood",
+   "papers": 370,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Ischemic Stroke",
+   "papers": 213,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Hyperglycemia",
+   "papers": 55,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Lung Diseases, Interstitial",
+   "papers": 60,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Obesity",
+   "papers": 194,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Sodium, Dietary",
+   "papers": 61,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Arterial Pressure",
+   "papers": 103,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Kidney",
+   "papers": 196,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "q:diet therapy",
+   "papers": 57,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Genome-Wide Association Study",
+   "papers": 91,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Medication Adherence",
+   "papers": 54,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Hypoxia",
+   "papers": 74,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Mendelian Randomization Analysis",
+   "papers": 79,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Oxidative Stress",
+   "papers": 72,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Disease Models, Animal",
+   "papers": 97,
+   "median_cites_per_year": 2.0
   },
   {
    "facet": "q:mortality",
-   "papers": 94,
+   "papers": 241,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Biomarkers",
+   "papers": 133,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Health Knowledge, Attitudes, Practice",
+   "papers": 60,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Rats, Inbred SHR",
+   "papers": 115,
+   "median_cites_per_year": 2.0
+  },
+  {
+   "facet": "x:Coronary Artery Disease",
+   "papers": 184,
+   "median_cites_per_year": 1.83
+  },
+  {
+   "facet": "x:Hypotension, Orthostatic",
+   "papers": 64,
+   "median_cites_per_year": 1.83
+  },
+  {
+   "facet": "x:Hemodynamics",
+   "papers": 68,
+   "median_cites_per_year": 1.75
+  },
+  {
+   "facet": "x:Obesity, Morbid",
+   "papers": 56,
    "median_cites_per_year": 1.75
   },
   {
    "facet": "all",
-   "papers": 18106,
+   "papers": 23576,
+   "median_cites_per_year": 1.67
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 3596,
    "median_cites_per_year": 1.67
   },
   {
    "facet": "q:complications",
-   "papers": 2346,
-   "median_cites_per_year": 1.67
-  },
-  {
-   "facet": "m:imaging",
-   "papers": 974,
+   "papers": 2818,
    "median_cites_per_year": 1.67
   },
   {
    "facet": "q:etiology",
-   "papers": 1183,
+   "papers": 1544,
    "median_cites_per_year": 1.67
   },
   {
-   "facet": "q:diagnosis",
-   "papers": 2236,
+   "facet": "x:Blood Pressure Monitoring, Ambulatory",
+   "papers": 324,
+   "median_cites_per_year": 1.67
+  },
+  {
+   "facet": "x:Antihypertensive Agents",
+   "papers": 1099,
    "median_cites_per_year": 1.67
   },
   {
    "facet": "x:Hyperaldosteronism",
-   "papers": 240,
+   "papers": 288,
+   "median_cites_per_year": 1.67
+  },
+  {
+   "facet": "m:case_control",
+   "papers": 396,
    "median_cites_per_year": 1.67
   },
   {
    "facet": "x:Atrial Fibrillation",
-   "papers": 235,
+   "papers": 263,
+   "median_cites_per_year": 1.67
+  },
+  {
+   "facet": "x:Acute Kidney Injury",
+   "papers": 80,
    "median_cites_per_year": 1.67
   },
   {
    "facet": "x:Lupus Erythematosus, Systemic",
-   "papers": 51,
-   "median_cites_per_year": 1.67
-  },
-  {
-   "facet": "x:Kidney Diseases",
-   "papers": 84,
-   "median_cites_per_year": 1.67
-  },
-  {
-   "facet": "x:Asthma",
    "papers": 57,
    "median_cites_per_year": 1.67
   },
   {
-   "facet": "x:Pregnancy Complications",
-   "papers": 72,
+   "facet": "x:Kidney Diseases",
+   "papers": 89,
    "median_cites_per_year": 1.67
   },
   {
+   "facet": "x:Pregnancy Complications",
+   "papers": 86,
+   "median_cites_per_year": 1.67
+  },
+  {
+   "facet": "x:Diet",
+   "papers": 50,
+   "median_cites_per_year": 1.58
+  },
+  {
    "facet": "p:child",
-   "papers": 1379,
+   "papers": 1739,
    "median_cites_per_year": 1.5
   },
   {
-   "facet": "q:ethnology",
-   "papers": 88,
+   "facet": "m:imaging",
+   "papers": 1213,
    "median_cites_per_year": 1.5
   },
   {
-   "facet": "x:Blood Pressure Monitoring, Ambulatory",
-   "papers": 205,
+   "facet": "x:Black or African American",
+   "papers": 78,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 2899,
    "median_cites_per_year": 1.5
   },
   {
    "facet": "x:Ventricular Dysfunction, Left",
-   "papers": 82,
+   "papers": 95,
    "median_cites_per_year": 1.5
   },
   {
    "facet": "x:Kidney Failure, Chronic",
-   "papers": 119,
+   "papers": 128,
    "median_cites_per_year": 1.5
   },
   {
-   "facet": "x:Exercise",
-   "papers": 88,
+   "facet": "x:Essential Hypertension",
+   "papers": 62,
    "median_cites_per_year": 1.5
   },
   {
    "facet": "q:diagnostic imaging",
-   "papers": 297,
+   "papers": 381,
    "median_cites_per_year": 1.5
   },
   {
    "facet": "x:Sodium Chloride, Dietary",
-   "papers": 78,
+   "papers": 112,
    "median_cites_per_year": 1.5
   },
   {
    "facet": "q:psychology",
-   "papers": 78,
+   "papers": 162,
    "median_cites_per_year": 1.5
   },
   {
-   "facet": "x:Arterial Pressure",
-   "papers": 71,
+   "facet": "x:Asthma",
+   "papers": 62,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Quality of Life",
+   "papers": 65,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Angiotensin Receptor Antagonists",
+   "papers": 50,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Body Mass Index",
+   "papers": 97,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Sympathectomy",
+   "papers": 67,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Angiotensin-Converting Enzyme Inhibitors",
+   "papers": 87,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Echocardiography",
+   "papers": 81,
+   "median_cites_per_year": 1.5
+  },
+  {
+   "facet": "x:Primary Health Care",
+   "papers": 90,
    "median_cites_per_year": 1.5
   },
   {
    "facet": "x:COVID-19",
-   "papers": 443,
+   "papers": 512,
    "median_cites_per_year": 1.33
   },
   {
-   "facet": "x:Acute Kidney Injury",
-   "papers": 65,
+   "facet": "x:Pulmonary Embolism",
+   "papers": 303,
    "median_cites_per_year": 1.33
   },
   {
    "facet": "x:Hypertrophy, Left Ventricular",
-   "papers": 63,
+   "papers": 92,
    "median_cites_per_year": 1.33
   },
   {
+   "facet": "x:Heart Rate",
+   "papers": 88,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "x:Kidney Transplantation",
+   "papers": 78,
+   "median_cites_per_year": 1.0
+  },
+  {
    "facet": "q:surgery",
-   "papers": 244,
+   "papers": 337,
    "median_cites_per_year": 1.0
   },
   {
    "facet": "x:Blood Pressure Determination",
-   "papers": 175,
+   "papers": 272,
    "median_cites_per_year": 1.0
   },
   {
-   "facet": "x:Pulmonary Embolism",
-   "papers": 243,
+   "facet": "x:Angioplasty, Balloon",
+   "papers": 96,
    "median_cites_per_year": 1.0
   },
   {
-   "facet": "x:Heart Defects, Congenital",
-   "papers": 76,
+   "facet": "q:veterinary",
+   "papers": 59,
    "median_cites_per_year": 1.0
   },
   {
-   "facet": "x:Pediatric Obesity",
-   "papers": 58,
+   "facet": "x:Pheochromocytoma",
+   "papers": 67,
    "median_cites_per_year": 1.0
   },
   {
    "facet": "x:Adrenal Gland Neoplasms",
+   "papers": 89,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "x:Heart Defects, Congenital",
+   "papers": 89,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "x:Pediatric Obesity",
+   "papers": 69,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "x:Renal Dialysis",
+   "papers": 54,
+   "median_cites_per_year": 1.0
+  },
+  {
+   "facet": "x:Comorbidity",
    "papers": 70,
-   "median_cites_per_year": 0.83
+   "median_cites_per_year": 1.0
   },
   {
-   "facet": "x:Kidney Transplantation",
-   "papers": 61,
-   "median_cites_per_year": 0.67
+   "facet": "x:Polymorphism, Single Nucleotide",
+   "papers": 63,
+   "median_cites_per_year": 1.0
   },
   {
-   "facet": "x:Angioplasty, Balloon",
-   "papers": 82,
-   "median_cites_per_year": 0.67
-  },
-  {
-   "facet": "x:Pheochromocytoma",
-   "papers": 50,
+   "facet": "x:Hypokalemia",
+   "papers": 51,
    "median_cites_per_year": 0.67
   }
  ],

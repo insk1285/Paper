@@ -1,5 +1,5 @@
 {
- "version": "deep5-pmc-v4",
+ "version": "deep5-pmc-v5",
  "disease": "OA",
  "papers": 17599,
  "with_meta": 0,
@@ -7046,6 +7046,416 @@
    ]
   }
  ],
+ "entity_demand_vs_supply": [
+  {
+   "entity": "topic:Osteophyte",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 17,
+   "asks_per_existing": 0.35,
+   "examples": [
+    {
+     "pmid": "37550003",
+     "year": "2023",
+     "sentence": "Future studies would be needed to examine for differences in female mice."
+    },
+    {
+     "pmid": "37562858",
+     "year": "2023",
+     "sentence": "A previous study in rats found cartilage proteoglycan content was not affected until 16 weeks post-5/6Nx with increased cartilage degradation measured at 44 weeks.39 These data suggest the duration of comorbid disease interaction may modify effects, and future studies will examine longer time points"
+    },
+    {
+     "pmid": "37651283",
+     "year": "2024",
+     "sentence": "Future studies should also include an investigation into ovariectomized-female and orchiectomized-male mouse microbiota and the inclusion of host and microbial metabolomic/proteomic studies and pain/behavioral analyses."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Arthroplasty, Replacement, Knee",
+   "method": "economic",
+   "asking": 8,
+   "existing": 39,
+   "asks_per_existing": 0.21,
+   "examples": [
+    {
+     "pmid": "37364255",
+     "year": "2023",
+     "sentence": "PFA seems to be a cost-effective alternative to TKA in appropriately selected patients with 5-, 10-PFA survivorships of 91.7% and 83.3%, respectively, and an annual revision rate of 2.18%; however, more long-term clinical studies are needed to determine how new designs and technologies affect patien"
+    },
+    {
+     "pmid": "40338890",
+     "year": "2025",
+     "sentence": "Future research should also evaluate new cost-effective ways of further shifting surgery willingness, such as through use of tools like decision aids [50] or predictive tools (which provide personalised information about the likelihood in improvement after surgery, based on the participant’s age, se"
+    },
+    {
+     "pmid": "40760057",
+     "year": "2025",
+     "sentence": "Future research should focus on developing clear guidelines for osteoporosis management in the perioperative TKA setting, evaluate the cost-effectiveness and patient-centered outcomes of interventions, and establish a consensus on the timeline and strategy for postoperative osteoporosis care continu"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Gastrointestinal Microbiome",
+   "method": "microbiome",
+   "asking": 11,
+   "existing": 62,
+   "asks_per_existing": 0.18,
+   "examples": [
+    {
+     "pmid": "36515546",
+     "year": "2023",
+     "sentence": "Although no pathogenic association has been established between gut phages and disease, given the ability of phages to regulate host bacteria, further research is needed to determine whether gut phage-mediated microbiota changes lead to development of or result from the disease (49)."
+    },
+    {
+     "pmid": "37388748",
+     "year": "2023",
+     "sentence": "Due to the enormous development of metabolomics, transcriptomics and next-generation sequencing, future studies should include more novel interventions on immune cell modifications and gene regulation on specific gut microbiota related to OA, and it is likely that more studies will uncover the relat"
+    },
+    {
+     "pmid": "37651283",
+     "year": "2024",
+     "sentence": "Future studies should also include an investigation into ovariectomized-female and orchiectomized-male mouse microbiota and the inclusion of host and microbial metabolomic/proteomic studies and pain/behavioral analyses."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Inflammation",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 60,
+   "asks_per_existing": 0.08,
+   "examples": [
+    {
+     "pmid": "38844896",
+     "year": "2024",
+     "sentence": "Although this study initially explored the role of VB6 in regulating osteoarthritis progression through alleviating apoptosis in mice, further mechanisms remain to be elucidated."
+    },
+    {
+     "pmid": "39809361",
+     "year": "2025",
+     "sentence": "Future studies could use tissue-specific CDK8 knockout mouse models (e.g., cartilage-specific or synovium-specific knockout models) to address these questions."
+    },
+    {
+     "pmid": "40139646",
+     "year": "2025",
+     "sentence": "Additionally, our data are limited to males, and further studies are needed to determine if MaR1-LGR6 function similarly in PTOA in females.34 Lastly, strain background may affect PTOA outcomes, as seen with lower average OARSI score in wildtype FVB/NJ compared to C57BL/6J mice (Figure 2H,4F), thus "
+    }
+   ]
+  },
+  {
+   "entity": "topic:Knee Joint",
+   "method": "imaging",
+   "asking": 11,
+   "existing": 166,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "39322823",
+     "year": "2025",
+     "sentence": "Finally, the causal relationship between ultrasonographic findings and the KOOS subscales is unknown because we only observed correlations."
+    },
+    {
+     "pmid": "39460605",
+     "year": "2025",
+     "sentence": "Despite the research efforts to develop non-enhanced MRI-based evaluation methods to directly depict synovitis,35-37 they typically underestimate the severity of synovitis compared to contrast-enhanced MRI, and thus, more research is needed before we can rely only on non-enhanced MRI."
+    },
+    {
+     "pmid": "39740037",
+     "year": "2025",
+     "sentence": "Future studies should implement this method on a larger cohort imaged using different quantitative MRI sequences and on different scanners."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Anti-Inflammatory Agents",
+   "method": "animal_model",
+   "asking": 5,
+   "existing": 75,
+   "asks_per_existing": 0.07,
+   "examples": [
+    {
+     "pmid": "39354427",
+     "year": "2024",
+     "sentence": "Future studies should aim to validate these findings in animal models or clinical trials to ensure the translatability of OC’s effects to human OA pathology."
+    },
+    {
+     "pmid": "40076528",
+     "year": "2025",
+     "sentence": "Future research should integrate a comparative analysis with commonly employed anti-inflammatory medications to evaluate the relative therapeutic efficacy of AWE, while also expanding the investigation to animal models, such as the osteoarthritis mouse model, to validate its effects under more physi"
+    },
+    {
+     "pmid": "40426157",
+     "year": "2025",
+     "sentence": "Future research will focus on three primary objectives: first, evaluating XLGB’s in vivo efficacy in OA using animal models; second, exploring XLGB’s impact on immune cell subsets within the joint microenvironment using single-cell sequencing technology; and third, conducting multi-center clinical t"
+    }
+   ]
+  },
+  {
+   "entity": "topic:Magnetic Resonance Imaging",
+   "method": "imaging",
+   "asking": 12,
+   "existing": 202,
+   "asks_per_existing": 0.06,
+   "examples": [
+    {
+     "pmid": "39089818",
+     "year": "2024",
+     "sentence": "Additional studies using prospective primary data collection from patients rather than administrative data are required to determine a more precise estimate of the rates of MRI and hip arthroscopy before THA."
+    },
+    {
+     "pmid": "39136786",
+     "year": "2024",
+     "sentence": "Further studies are warranted to uncover the role of hip MRI abnormalities in hip pain."
+    },
+    {
+     "pmid": "39177856",
+     "year": "2025",
+     "sentence": "The clinical significance of common ligamentum teres lesions (LTL) on MRI is not well understood."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Chondrocytes",
+   "method": "animal_model",
+   "asking": 21,
+   "existing": 437,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "38641979",
+     "year": "2026",
+     "sentence": "Our previous data revealed that primary chondrocyte from mice expresses NOX3, which is decreased by IL-1β treatment and OA articular cartilage. 20 Under ER stress condition examined in this study, NOX3 showed an increasing trend, which contrasts with catabolic situations such as OA or IL-1β treatmen"
+    },
+    {
+     "pmid": "38831316",
+     "year": "2024",
+     "sentence": "Future studies could benefit from the use of knockout mice and the inclusion of cartilage samples from normal individuals and OA patients."
+    },
+    {
+     "pmid": "38844896",
+     "year": "2024",
+     "sentence": "Although this study initially explored the role of VB6 in regulating osteoarthritis progression through alleviating apoptosis in mice, further mechanisms remain to be elucidated."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cartilage, Articular",
+   "method": "imaging",
+   "asking": 14,
+   "existing": 267,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36380243",
+     "year": "2023",
+     "sentence": "Future studies should also aim for directly predicting MRI-based cartilage loss instead of worsening of radiographic outcomes."
+    },
+    {
+     "pmid": "36481451",
+     "year": "2023",
+     "sentence": "Future studies should explore the application of ultrasound on human OA chondrocytes cultures to potentiate the applicability of ultrasound towards cartilage regeneration of knee with OA."
+    },
+    {
+     "pmid": "36693143",
+     "year": "2023",
+     "sentence": "While this definition requires further validation, we recommend its use in future MRI studies of OA."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Chondrocytes",
+   "method": "in_vitro",
+   "asking": 13,
+   "existing": 268,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36752205",
+     "year": "2023",
+     "sentence": "Although the precise mechanism by which PPM1A expression is increased in response to OA initiation is not fully elucidated in this study, our in vitro results revealed that an inflammatory factor, such as IL-1β, is perhaps a potent inducer of PPM1A production in chondrocytes."
+    },
+    {
+     "pmid": "38842136",
+     "year": "2024",
+     "sentence": "Further research is required to determine the role of MST1 in OA both in vivo and in vitro."
+    },
+    {
+     "pmid": "39485774",
+     "year": "2024",
+     "sentence": "Given that the CDK1-specific inhibitor RO-3306 demonstrated potent inhibition of OA signaling that mediates chondrocyte MMP-13 production and synovial fibroblasts IL-6 production in vitro, we believe CDK1 should be further investigated as a potential target for OA therapeutics."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Mesenchymal Stem Cells",
+   "method": "animal_model",
+   "asking": 7,
+   "existing": 141,
+   "asks_per_existing": 0.05,
+   "examples": [
+    {
+     "pmid": "36495056",
+     "year": "2023",
+     "sentence": "In addition, because this study was a preliminary investigative study at the cellular level and in an animal model of OA, clinical trials are still needed to further verify the preventive and therapeutic effects of AS on OA."
+    },
+    {
+     "pmid": "37770821",
+     "year": "2023",
+     "sentence": "Future studies should explore the utilization of large animal models to better mimic OA conditions and clinical dosing regimens."
+    },
+    {
+     "pmid": "39354427",
+     "year": "2024",
+     "sentence": "Future studies should aim to validate these findings in animal models or clinical trials to ensure the translatability of OC’s effects to human OA pathology."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Anti-Inflammatory Agents",
+   "method": "animal_model",
+   "asking": 7,
+   "existing": 163,
+   "asks_per_existing": 0.04,
+   "examples": [
+    {
+     "pmid": "38844896",
+     "year": "2024",
+     "sentence": "Although this study initially explored the role of VB6 in regulating osteoarthritis progression through alleviating apoptosis in mice, further mechanisms remain to be elucidated."
+    },
+    {
+     "pmid": "38931240",
+     "year": "2024",
+     "sentence": "First, this study utilized an animal model, and further research is necessary to translate these findings to the human context."
+    },
+    {
+     "pmid": "39354427",
+     "year": "2024",
+     "sentence": "Future studies should aim to validate these findings in animal models or clinical trials to ensure the translatability of OC’s effects to human OA pathology."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Cartilage, Articular",
+   "method": "animal_model",
+   "asking": 18,
+   "existing": 522,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "36594090",
+     "year": "2023",
+     "sentence": "It should be noted that we have not been able to conduct in vivo experiments using experimental animal models because, unfortunately, LINC02035, which we discovered through this study, has not been found to have interspecies locus conservation in available experimental animal models (https://lnciped"
+    },
+    {
+     "pmid": "36635774",
+     "year": "2023",
+     "sentence": "For these reasons, future studies should consider an induction of hypertension, such as the deoxycorticosterone acetate (DOCA)—salt model [51], within the same rat strain rather than rely on genetic models of hypertension."
+    },
+    {
+     "pmid": "36765372",
+     "year": "2023",
+     "sentence": "The exact mechanisms behind this decreased threshold for exercise in persons with or at risk of OA remain to be elucidated; however, in vivo studies of mice which have undergone surgical destabilization of the medial meniscus (DMM) showed that joint loading and especially shear stress induced OA [33"
+    }
+   ]
+  },
+  {
+   "entity": "chem:NF-kappa B",
+   "method": "animal_model",
+   "asking": 7,
+   "existing": 217,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "37393232",
+     "year": "2023",
+     "sentence": "Our work only observed the potential role of circTBX5/miR-558/MyD88 axis in cell models of OA, and its role in vivo should be further studied in animal models to start translational research."
+    },
+    {
+     "pmid": "39505144",
+     "year": "2025",
+     "sentence": "This represents an initial step toward clinical application, and future studies should assess the efficacy and safety of BAPTA-AM in larger animal models."
+    },
+    {
+     "pmid": "39809361",
+     "year": "2025",
+     "sentence": "Future studies could use tissue-specific CDK8 knockout mouse models (e.g., cartilage-specific or synovium-specific knockout models) to address these questions."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Interleukin-1beta",
+   "method": "in_vitro",
+   "asking": 7,
+   "existing": 206,
+   "asks_per_existing": 0.03,
+   "examples": [
+    {
+     "pmid": "38520211",
+     "year": "2024",
+     "sentence": "Although this study demonstrated that TRIM52 knockdown played a role in inhibiting cell proliferation, inflammation, and oxidative stress in TMJOA in vivo and in vitro through the TLR4/NF‐κB signalling pathway, its effects on signalling pathways remain unclear."
+    },
+    {
+     "pmid": "38673854",
+     "year": "2024",
+     "sentence": "Although MV is known to have the highest pharmacological activity, its mechanism of action in OA is unknown, warranting further in vitro and in vivo studies."
+    },
+    {
+     "pmid": "39562596",
+     "year": "2024",
+     "sentence": "In our study, we assumed that resident joint cellular concentrations in our simulations would correspond to widely use in vitro cell density values due to limited data availability on specific cellular concentrations within the human synovium77."
+    }
+   ]
+  },
+  {
+   "entity": "topic:Arthroplasty, Replacement, Knee",
+   "method": "rct",
+   "asking": 6,
+   "existing": 303,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "38622645",
+     "year": "2024",
+     "sentence": "To verify the advantages and disadvantages of the new dressing system compared with traditional gauze dressings, future studies incorporating larger sample sizes of clinical randomized controlled trials are needed."
+    },
+    {
+     "pmid": "39516759",
+     "year": "2024",
+     "sentence": "To address this, future research should consider prospective, randomized controlled trials to provide more robust evidence."
+    },
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    }
+   ]
+  },
+  {
+   "entity": "chem:Interleukin-1beta",
+   "method": "animal_model",
+   "asking": 6,
+   "existing": 279,
+   "asks_per_existing": 0.02,
+   "examples": [
+    {
+     "pmid": "38831316",
+     "year": "2024",
+     "sentence": "Future studies could benefit from the use of knockout mice and the inclusion of cartilage samples from normal individuals and OA patients."
+    },
+    {
+     "pmid": "39505144",
+     "year": "2025",
+     "sentence": "This represents an initial step toward clinical application, and future studies should assess the efficacy and safety of BAPTA-AM in larger animal models."
+    },
+    {
+     "pmid": "39819383",
+     "year": "2025",
+     "sentence": "Future studies will focus on selecting appropriate animal models of OA to further explore and validate the mechanisms underlying MOP’s effects in a more comprehensive and detailed manner."
+    }
+   ]
+  }
+ ],
  "author_demand": [
   {
    "facet": "p:older",
@@ -11656,31 +12066,6 @@
    ]
   },
   {
-   "facet": "q:surgery",
-   "method": "machine_learning",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "36732785",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "A machine learning approach presents a promising alternative in the mapping literature that warrants further exploration."
-    },
-    {
-     "pmid": "39143616",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "While this approach may need to be applied on other databases to validate these phenotypes in TKA candidates, future work could also aim at exploring the potential of established machine learning techniques for the classification of the two clusters generated and to implement deep learning algorithm"
-    },
-    {
-     "pmid": "41020545",
-     "year": "2026",
-     "source": "fulltext",
-     "sentence": "Future work should focus on automation and accelerating overall processing, possibly through improved image acquisition and deep learning‐based segmentation trained on artefact‐rich postoperative data."
-    }
-   ]
-  },
-  {
    "facet": "q:diagnosis",
    "method": "machine_learning",
    "papers": 3,
@@ -11702,6 +12087,31 @@
      "year": "2025",
      "source": "fulltext",
      "sentence": "Therefore, future work will involve training and comparing deep learning models that operate directly on joint angle sequences or full-body kinematic trajectories."
+    }
+   ]
+  },
+  {
+   "facet": "q:surgery",
+   "method": "machine_learning",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "36732785",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "A machine learning approach presents a promising alternative in the mapping literature that warrants further exploration."
+    },
+    {
+     "pmid": "39143616",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "While this approach may need to be applied on other databases to validate these phenotypes in TKA candidates, future work could also aim at exploring the potential of established machine learning techniques for the classification of the two clusters generated and to implement deep learning algorithm"
+    },
+    {
+     "pmid": "41020545",
+     "year": "2026",
+     "source": "fulltext",
+     "sentence": "Future work should focus on automation and accelerating overall processing, possibly through improved image acquisition and deep learning‐based segmentation trained on artefact‐rich postoperative data."
     }
    ]
   },
@@ -12331,31 +12741,6 @@
    ]
   },
   {
-   "facet": "q:therapy",
-   "method": "qualitative",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "38696250",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future research will integrate both qualitative and quantitative analyses to provide a more thorough evaluation."
-    },
-    {
-     "pmid": "38969380",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future research should also investigate similar beliefs using qualitative approach to allow for more context to these answers."
-    },
-    {
-     "pmid": "40338890",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future research should also evaluate new cost-effective ways of further shifting surgery willingness, such as through use of tools like decision aids [50] or predictive tools (which provide personalised information about the likelihood in improvement after surgery, based on the participant’s age, se"
-    }
-   ]
-  },
-  {
    "facet": "q:psychology",
    "method": "qualitative",
    "papers": 3,
@@ -12371,6 +12756,31 @@
      "year": "2024",
      "source": "fulltext",
      "sentence": "Last, the validity of topic modeling methods, compared to usual qualitative content analysis methods, should be examined in future research."
+    },
+    {
+     "pmid": "40338890",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should also evaluate new cost-effective ways of further shifting surgery willingness, such as through use of tools like decision aids [50] or predictive tools (which provide personalised information about the likelihood in improvement after surgery, based on the participant’s age, se"
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "method": "qualitative",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "38696250",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future research will integrate both qualitative and quantitative analyses to provide a more thorough evaluation."
+    },
+    {
+     "pmid": "38969380",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future research should also investigate similar beliefs using qualitative approach to allow for more context to these answers."
     },
     {
      "pmid": "40338890",
@@ -12431,31 +12841,6 @@
    ]
   },
   {
-   "facet": "x:Arthroscopy",
-   "method": "cohort",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "39005181",
-     "year": "2024",
-     "source": "abstract",
-     "sentence": "Although the limited evidence suggests that there may be some therapeutic benefit, further large-scale prospective studies need to be performed before making conclusive recommendations."
-    },
-    {
-     "pmid": "39089818",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Additional studies using prospective primary data collection from patients rather than administrative data are required to determine a more precise estimate of the rates of MRI and hip arthroscopy before THA."
-    },
-    {
-     "pmid": "40192784",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future research should further validate these findings through multi-center, large-sample, prospective randomized controlled trials."
-    }
-   ]
-  },
-  {
    "facet": "x:Carpometacarpal Joints",
    "method": "cohort",
    "papers": 3,
@@ -12477,6 +12862,31 @@
      "year": "2025",
      "source": "abstract",
      "sentence": "This study identifies and justifies the requirement for novel automation techniques in SSM to facilitate longitudinal studies required to investigate clinical applications."
+    }
+   ]
+  },
+  {
+   "facet": "x:Arthroscopy",
+   "method": "cohort",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "39005181",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "Although the limited evidence suggests that there may be some therapeutic benefit, further large-scale prospective studies need to be performed before making conclusive recommendations."
+    },
+    {
+     "pmid": "39089818",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Additional studies using prospective primary data collection from patients rather than administrative data are required to determine a more precise estimate of the rates of MRI and hip arthroscopy before THA."
+    },
+    {
+     "pmid": "40192784",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future research should further validate these findings through multi-center, large-sample, prospective randomized controlled trials."
     }
    ]
   },
@@ -13356,31 +13766,6 @@
    ]
   },
   {
-   "facet": "q:immunology",
-   "method": "cohort",
-   "papers": 3,
-   "examples": [
-    {
-     "pmid": "40287984",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future studies should aim to validate these findings using prospectively collected, well-characterized cohorts."
-    },
-    {
-     "pmid": "40442764",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future studies should incorporate longitudinal designs and functional assessments to further elucidate the relationships between systemic inflammation, OA progression, and patient-reported outcomes. and the diagnosis of OA was based on self-reports, which may be subject to recall bias."
-    },
-    {
-     "pmid": "41009701",
-     "year": "2025",
-     "source": "fulltext",
-     "sentence": "Future Directions: Further research involving larger, prospective cohorts is warranted to confirm and expand upon these findings."
-    }
-   ]
-  },
-  {
    "facet": "q:genetics",
    "method": "machine_learning",
    "papers": 3,
@@ -13402,6 +13787,31 @@
      "year": "2025",
      "source": "abstract",
      "sentence": "Future work will need to leverage artificial intelligence, single-cell, and spatial omics within longitudinal cohort studies."
+    }
+   ]
+  },
+  {
+   "facet": "q:immunology",
+   "method": "cohort",
+   "papers": 3,
+   "examples": [
+    {
+     "pmid": "40287984",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should aim to validate these findings using prospectively collected, well-characterized cohorts."
+    },
+    {
+     "pmid": "40442764",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future studies should incorporate longitudinal designs and functional assessments to further elucidate the relationships between systemic inflammation, OA progression, and patient-reported outcomes. and the diagnosis of OA was based on self-reports, which may be subject to recall bias."
+    },
+    {
+     "pmid": "41009701",
+     "year": "2025",
+     "source": "fulltext",
+     "sentence": "Future Directions: Further research involving larger, prospective cohorts is warranted to confirm and expand upon these findings."
     }
    ]
   },
@@ -13481,7 +13891,7 @@
    ]
   },
   {
-   "facet": "q:metabolism",
+   "facet": "q:pathology",
    "method": "spatial",
    "papers": 3,
    "examples": [
@@ -13506,7 +13916,7 @@
    ]
   },
   {
-   "facet": "q:pathology",
+   "facet": "q:metabolism",
    "method": "spatial",
    "papers": 3,
    "examples": [
