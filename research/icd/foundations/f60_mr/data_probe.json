@@ -1,0 +1,547 @@
+{
+ "version": "f60-data-probe-v1",
+ "bpd_figshare": {
+  "title": "bpd2025",
+  "license": null,
+  "files": [
+   {
+    "name": "bpd12_2025_male_24.xlsx",
+    "size": 15746,
+    "url": "https://ndownloader.figshare.com/files/60077534"
+   },
+   {
+    "name": "bpd14_2025_exBIP.SCZ_24b.xlsx",
+    "size": 15900,
+    "url": "https://ndownloader.figshare.com/files/60077537"
+   },
+   {
+    "name": "bpd15_2025_all_24b.xlsx",
+    "size": 15906,
+    "url": "https://ndownloader.figshare.com/files/60077540"
+   },
+   {
+    "name": "bpd15_2025_female_24.xlsx",
+    "size": 15897,
+    "url": "https://ndownloader.figshare.com/files/60077543"
+   },
+   {
+    "name": "bpd15_2025_noUKBB_24b.xlsx",
+    "size": 15867,
+    "url": "https://ndownloader.figshare.com/files/60077546"
+   },
+   {
+    "name": "daner_bpd15_2025_noUKBB_24b.gz",
+    "size": 216922378,
+    "url": "https://ndownloader.figshare.com/files/60077552"
+   },
+   {
+    "name": "daner_bpd15_2025_female_24b.gz",
+    "size": 219307930,
+    "url": "https://ndownloader.figshare.com/files/60077555"
+   },
+   {
+    "name": "daner_bpd15_2025_all_24b.gz",
+    "size": 219098859,
+    "url": "https://ndownloader.figshare.com/files/60077558"
+   },
+   {
+    "name": "daner_bpd14_2025_exBIP.SCZ_24b.gz",
+    "size": 218015444,
+    "url": "https://ndownloader.figshare.com/files/60077561"
+   },
+   {
+    "name": "daner_bpd12_2025_male_24b.gz",
+    "size": 218803522,
+    "url": "https://ndownloader.figshare.com/files/60077564"
+   },
+   {
+    "name": "README.bpd2025_GWAS",
+    "size": 1490,
+    "url": "https://ndownloader.figshare.com/files/60077549"
+   },
+   {
+    "name": "PGS_prsCS_bpd15_2024_all_autos_24b.gz",
+    "size": 23097586,
+    "url": "https://ndownloader.figshare.com/files/60244865"
+   },
+   {
+    "name": "README.PGS_prsCS_bor15",
+    "size": 619,
+    "url": "https://ndownloader.figshare.com/files/60244868"
+   }
+  ]
+ },
+ "ukbppp_supplement": {
+  "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06592-6/MediaObjects/41586_2023_6592_MOESM1_ESM.pdf": {
+   "skipped": "not xlsx"
+  },
+  "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06592-6/MediaObjects/41586_2023_6592_MOESM2_ESM.pdf": {
+   "skipped": "not xlsx"
+  },
+  "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06592-6/MediaObjects/41586_2023_6592_MOESM3_ESM.xlsx": {
+   "Contents": {
+    "first_rows": [
+     [
+      "List of Supplementary Tables. "
+     ],
+     [],
+     [
+      "='ST1'!$A$1"
+     ]
+    ],
+    "max_row": 56
+   },
+   "ST1": {
+    "first_rows": [
+     [
+      "ST1. UKB and UKB-PPP baseline demographics"
+     ],
+     [
+      "*Baseline measures used"
+     ],
+     [
+      "Note: due to sample identifiability risk (n<25): 1. Particip"
+     ]
+    ],
+    "max_row": 149
+   },
+   "ST2": {
+    "first_rows": [
+     [
+      "ST2. Disease frequencies and enrichment between UKB and UKB-"
+     ],
+     [
+      "Statistical tests (Fisher's exact, unadjusted) were two-side"
+     ],
+     []
+    ],
+    "max_row": 750
+   },
+   "ST3": {
+    "first_rows": [
+     [
+      "ST3. Details of proteins on the Olink Explore 3k platform."
+     ],
+     [],
+     [
+      "UKBPPP ProteinID",
+      "Olink ID",
+      "Assay Target",
+      "Protein panel",
+      "Gene symbol",
+      "UniProt",
+      "Gene CHROM",
+      "Gene start",
+      "Gene end",
+      "Dilution factor",
+      "% of samples below LOD",
+      "Coefficient of variation (median %)",
+      "% of data failing QC",
+      "ICC (interclass correlation) of sample age "
+     ]
+    ],
+    "max_row": 2944
+   },
+   "ST4": {
+    "first_rows": [
+     [
+      "ST4. Correlation between Olink assay and UKB biochemistry as"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from Spearma"
+     ],
+     []
+    ],
+    "max_row": 18
+   },
+   "ST5": {
+    "first_rows": [
+     [
+      "ST5. Significant (p<1.7x10-5) proteomic associations with ag"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from multiva"
+     ],
+     []
+    ],
+    "max_row": 2999
+   },
+   "ST6": {
+    "first_rows": [
+     [
+      "ST6. Significant (p<1.7x10-5) proteomic interactions between"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from multiva"
+     ],
+     []
+    ],
+    "max_row": 2496
+   },
+   "ST7": {
+    "first_rows": [
+     [
+      "ST7. Proteomic associations with smoking, medication use, li"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from multiva"
+     ],
+     []
+    ],
+    "max_row": 2946
+   },
+   "ST8": {
+    "first_rows": [
+     [
+      "ST8. Performance of trained proteomic proteomic prediction m"
+     ],
+     [
+      "R=Pearson corrleation; MAE=Mean absolute error, U=Units"
+     ],
+     []
+    ],
+    "max_row": 20
+   },
+   "ST9": {
+    "first_rows": [
+     [
+      "ST9. List of significant (p<1.7e-11) pQTLs in discovery coho"
+     ],
+     [
+      "For analytes measured on multiple panels, we kept the most s"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from REGENIE"
+     ]
+    ],
+    "max_row": 30748
+   },
+   "ST10": {
+    "first_rows": [
+     [
+      "ST10. List of significant (p<1.7e-11) pQTLs in combined coho"
+     ],
+     [
+      "For analytes measured on multiple panels, we kept the most s"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from REGENIE"
+     ]
+    ],
+    "max_row": 30748
+   },
+   "ST11": {
+    "first_rows": [
+     [
+      "ST11. List of significant (p<1.7e-11) pQTLs in non-European "
+     ],
+     [
+      "CSA = Central/South Asian; AFR = African; EAS = East Asian; "
+     ],
+     [
+      "For analytes measured on multiple panels, we kept the most s"
+     ]
+    ],
+    "max_row": 30749
+   },
+   "ST12": {
+    "first_rows": [
+     [
+      "ST12. High impact coding and splicing variants in pQTLs."
+     ],
+     [],
+     [
+      "Variant ID",
+      "CHROM",
+      "POS (hg38)",
+      "A0",
+      "A1",
+      "A1 Freq",
+      "Gene",
+      "Ensembl ID",
+      "Consequence",
+      "IMPACT",
+      "BIOTYPE",
+      "Amino acids",
+      "Codons",
+      "cDNA_position",
+      "CDS_position",
+      "Protein_position",
+      "HGVSc_VEP",
+      "HGVSp_VEP",
+      "SIFT_pred",
+      "SIFT_score",
+      "integrated_fitCons_rankscore",
+      "integrated_fitCons_score"
+     ]
+    ],
+    "max_row": 58
+   },
+   "ST13": {
+    "first_rows": [
+     [
+      "ST13. Non-coding variant (located at regulatory region) impa"
+     ],
+     [],
+     [
+      "Variant ID",
+      "CHROM",
+      "POS (hg38)",
+      "A0",
+      "A1",
+      "A1 Freq",
+      "BIOTYPE",
+      "Ensembl ID",
+      "MOTIF_NAME",
+      "MOTIF_POS",
+      "HIGH_INF_POS",
+      "MOTIF_SCORE_CHANGE",
+      "TRANSCRIPTION_FACTORS"
+     ]
+    ],
+    "max_row": 520
+   },
+   "ST14": {
+    "first_rows": [
+     [
+      "ST14. pQTLs in LD with protein altering variants (PAVs)"
+     ],
+     [],
+     [
+      "UKBPPP ProteinID",
+      "rsID (lead variant)",
+      "rsID (PAV)",
+      "Lead variant is PAV",
+      "R2 with lead variant",
+      "PAV consequence",
+      "PAV impact"
+     ]
+    ],
+    "max_row": 566
+   },
+   "ST15": {
+    "first_rows": [
+     [
+      "ST15. List of significant (p<1.7e-11) pQTLs in discovery coh"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from REGENIE"
+     ],
+     []
+    ],
+    "max_row": 14291
+   },
+   "ST16": {
+    "first_rows": [
+     [
+      "ST16. Independent pQTL signals and credible sets from the di"
+     ],
+     [
+      "Test statistics (BETA, SE, P; two-sided, unadjusted) derived"
+     ],
+     []
+    ],
+    "max_row": 29425
+   },
+   "ST17": {
+    "first_rows": [
+     [
+      "ST17. pQTL credible sets containing protein altering variant"
+     ],
+     [],
+     [
+      "pQTL signal",
+      "Protein altering variants (PAV)"
+     ]
+    ],
+    "max_row": 7840
+   },
+   "ST18": {
+    "first_rows": [
+     [
+      "ST18. Colocalization between cis pQTL and other pQTL signals"
+     ],
+     [],
+     [
+      "Cis pQTL signal",
+      "Other pQTL signals"
+     ]
+    ],
+    "max_row": 1279
+   },
+   "ST19": {
+    "first_rows": [
+     [
+      "ST19. SNP-based protein heritability estimates for proteins "
+     ],
+     [],
+     [
+      "UKBPPP ProteinID",
+      "pQTL component",
+      "Polygenic component",
+      "Total heritability (TH)",
+      "Proportion of TH explained by primary cis pQTL component",
+      "Proportion of TH explained by primary trans pQTL component"
+     ]
+    ],
+    "max_row": 2434
+   },
+   "ST20": {
+    "first_rows": [
+     [
+      "ST20. Proteins interacting with target at trans loci."
+     ],
+     [],
+     [
+      "UKBPPP ProteinID",
+      "UniProt name",
+      "ID",
+      "rsid",
+      "CHROM",
+      "GENPOS",
+      "Interacting protein at trans locus",
+      "Interaction details"
+     ]
+    ],
+    "max_row": 2571
+   },
+   "ST21": {
+    "first_rows": [
+     [
+      "ST21. Reciprocal proteins interactions."
+     ],
+     [
+      "Protein interacts with gene encoding protein at trans locus "
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from REGENIE"
+     ]
+    ],
+    "max_row": 59
+   },
+   "ST22": {
+    "first_rows": [
+     [
+      "ST22. Enrichment of genes in trans loci of each protein for "
+     ],
+     [
+      "Test statistics derived from unadjusted one-sided hypergeome"
+     ],
+     []
+    ],
+    "max_row": 2785
+   },
+   "ST23": {
+    "first_rows": [
+     [
+      "ST23. Receptor-ligand interactions for cytokines and TNF sup"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from REGENIE"
+     ],
+     []
+    ],
+    "max_row": 59
+   },
+   "ST24": {
+    "first_rows": [
+     [
+      "ST24. Effect of blood cell composition, BMI, season and fast"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from regress"
+     ],
+     []
+    ],
+    "max_row": 20500
+   },
+   "ST25": {
+    "first_rows": [
+     [
+      "ST25. Protein variances explained by various a priori define"
+     ],
+     [],
+     [
+      "UKBPPP ProteinID:Protein panel",
+      "Demographics (base) model alone",
+      "Blood + base model",
+      "Blood cells addition",
+      "Season + base model",
+      "Season addition",
+      "BMI + base model",
+      "BMI addition",
+      "Fasting + base model",
+      "Fasting addition"
+     ]
+    ],
+    "max_row": 2943
+   },
+   "ST26": {
+    "first_rows": [
+     [
+      "ST26. Colocalization between cis pQTL and tissue eQTL signal"
+     ],
+     [],
+     [
+      "cis pQTL signal (UKBPPP)",
+      "eQTL signal (GTEx)"
+     ]
+    ],
+    "max_row": 1960
+   },
+   "ST27": {
+    "first_rows": [
+     [
+      "ST27. Significant (p<1.7x10-5) proteomic associations with A"
+     ],
+     [
+      "O blood group and non-secretor were reference groups. *repre"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from multiva"
+     ]
+    ],
+    "max_row": 1571
+   },
+   "ST28": {
+    "first_rows": [
+     [
+      "ST28. Multi-trait colocalization between COVID-19 loci and p"
+     ],
+     [
+      "PIP, regional posterior probabiloity of colocalization, post"
+     ],
+     []
+    ],
+    "max_row": 35
+   },
+   "ST29": {
+    "first_rows": [
+     [
+      "ST29. Roles of trans associations involving inflammasome eff"
+     ],
+     [
+      "Test statistics (two-sided, unadjusted) derived from REGENIE"
+     ],
+     []
+    ],
+    "max_row": 18
+   },
+   "ST30": {
+    "first_rows": [
+     [
+      "ST30. Mendelian randomisation and colocalization with cis PC"
+     ],
+     [
+      "MR estimates dervied from two-sample MR analysis (two-sided,"
+     ],
+     []
+    ],
+    "max_row": 20
+   }
+  },
+  "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06592-6/MediaObjects/41586_2023_6592_MOESM4_ESM.pdf": {
+   "skipped": "not xlsx"
+  }
+ }
+}
