@@ -2,6 +2,7 @@
 
   python src/deep5_pmc.py meta              # citation counts and open-access flags, all papers
   python src/deep5_pmc.py fulltext          # open-access full text: discussion/limitations/future sections
+                                            # (without meta: every PubMed PMCID, AWS dataset only, 8 parallel)
   python src/deep5_pmc.py analyze           # citations and full-text author gaps by facet
   python src/deep5_pmc.py all [--only HTN] [--data data/deep5_pilot --out research/icd/deep5_pilot]
 
@@ -14,6 +15,7 @@ Raw files stay in data/deep5/pmc/ (not committed); analyze writes research/icd/d
 import argparse, collections as C, gzip, json, re, statistics, sys, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -132,27 +134,42 @@ def jats_sections(xml):
     return out
 
 
-def fulltext(key):
+def _fetch_one(r, raw, aws_only):
+    if aws_only:
+        xml = aws_fulltext(r["pmcid"]); source = "pmc_aws" if xml else None
+    else:
+        xml, source = fetch_fulltext(r["pmcid"])
+    secs = []
+    if xml:
+        with gzip.open(raw / ("%s.xml.gz" % r["pmcid"]), "wb") as g: g.write(xml)
+        try: secs = jats_sections(xml)
+        except ET.ParseError: secs = []
+    return {"pmid": r["pmid"], "pmcid": r["pmcid"], "got": bool(xml), "source": source,
+            "sections": [{"title": t, "text": x[:20000]} for t, x in secs]}
+
+
+def fulltext(key, workers=8, aws_only=False):
+    """Open-access full text. Uses Europe PMC's open-access flags when `meta` has run for this disease;
+    otherwise every PubMed record with a PMCID is tried against the AWS PMC dataset, which holds only
+    articles licensed for text mining (absent ones are skipped, no Europe PMC fallback)."""
     metaf = pmc_dir() / ("%s_meta.jsonl" % key)
-    rows = [r for r in deep5.read_records(metaf) if r.get("oa") and r.get("pmcid")]
+    if metaf.exists() and not aws_only:
+        rows, aws_only = [r for r in deep5.read_records(metaf) if r.get("oa") and r.get("pmcid")], False
+    else:
+        rows, aws_only = [{"pmid": r["pmid"], "pmcid": r["pmcid"]} for r in corpus(key).values() if r.get("pmcid")], True
     secf = pmc_dir() / ("%s_sections.jsonl" % key)
     have = done_pmids(secf)
     raw = pmc_dir() / "xml" / key; raw.mkdir(parents=True, exist_ok=True)
     todo = [r for r in rows if r["pmid"] not in have]
-    print(key, "fulltext: open access", len(rows), "to fetch", len(todo), flush=True)
-    with open(secf, "a", encoding="utf-8") as f:
+    print(key, "fulltext:", "PMCIDs from PubMed (AWS only)" if aws_only else "open access per Europe PMC",
+          len(rows), "to fetch", len(todo), "workers", workers, flush=True)
+    with open(secf, "a", encoding="utf-8") as f, ThreadPoolExecutor(workers) as pool:
         f.write("\n")
-        for i, r in enumerate(todo):
-            xml, source = fetch_fulltext(r["pmcid"])
-            secs = []
-            if xml:
-                with gzip.open(raw / ("%s.xml.gz" % r["pmcid"]), "wb") as g: g.write(xml)
-                try: secs = jats_sections(xml)
-                except ET.ParseError: secs = []
-            f.write(json.dumps({"pmid": r["pmid"], "pmcid": r["pmcid"], "got": bool(xml), "source": source,
-                                "sections": [{"title": t, "text": x[:20000]} for t, x in secs]}, ensure_ascii=False) + "\n")
-            if i % 50 == 0: f.flush()
-            if i % 1000 == 0: print(key, "fulltext", i, "/", len(todo), flush=True)
+        for i0 in range(0, len(todo), 200):
+            for i, row in enumerate(pool.map(lambda r: _fetch_one(r, raw, aws_only), todo[i0:i0 + 200]), i0):
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            f.flush()
+            if (i0 // 200) % 10 == 0: print(key, "fulltext", min(i0 + 200, len(todo)), "/", len(todo), flush=True)
 
 
 STRICT = re.compile(r"limitation|strength|future|unanswered|gap|research agenda|implications for research|further research", re.I)
@@ -294,6 +311,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["meta", "fulltext", "analyze", "all"])
     ap.add_argument("--only", choices=list(deep5.DISEASES))
+    ap.add_argument("--aws-only", action="store_true",
+                    help="full text for every PubMed PMCID from the AWS dataset, ignoring meta (lets meta and fulltext run side by side)")
+    ap.add_argument("--workers", type=int, default=8, help="parallel full-text downloads (AWS S3)")
     ap.add_argument("--data", help="PubMed corpus folder (default data/deep5), e.g. a pilot folder")
     ap.add_argument("--out", help="summary folder (default research/icd/deep5)")
     a = ap.parse_args()
@@ -303,7 +323,7 @@ def main():
         if not (deep5.DATA / ("%s_abstracts.jsonl" % k)).exists():
             print(k, "no PubMed corpus yet; skipped", flush=True); continue
         if a.step in ("meta", "all"): meta(k)
-        if a.step in ("fulltext", "all"): fulltext(k)
+        if a.step in ("fulltext", "all"): fulltext(k, a.workers, a.aws_only)
         if a.step in ("analyze", "all"): analyze(k)
 
 
