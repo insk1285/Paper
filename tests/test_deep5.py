@@ -1,0 +1,35 @@
+import datetime as dt, unittest
+from zoneinfo import ZoneInfo
+from deep5 import cell_gaps, facets, in_window, methods_of, parse
+
+XML = b"""<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID><Article><Journal><JournalIssue><PubDate><Year>2022</Year></PubDate></JournalIssue><ISOAbbreviation>J</ISOAbbreviation></Journal>
+<ArticleTitle>A Mendelian randomization study of hypertension</ArticleTitle><Abstract><AbstractText Label="CONCLUSIONS">Further studies are needed to clarify this.</AbstractText></Abstract>
+<PublicationTypeList><PublicationType>Journal Article</PublicationType></PublicationTypeList></Article>
+<MeshHeadingList><MeshHeading><DescriptorName MajorTopicYN="N">Hypertension</DescriptorName><QualifierName MajorTopicYN="Y">genetics</QualifierName></MeshHeading>
+<MeshHeading><DescriptorName MajorTopicYN="Y">Obesity</DescriptorName></MeshHeading><MeshHeading><DescriptorName MajorTopicYN="N">Aged</DescriptorName></MeshHeading></MeshHeadingList>
+</MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+
+
+class Deep5Tests(unittest.TestCase):
+    def test_parse_and_facets(self):
+        r = parse(XML)[0]
+        self.assertEqual(r["pmid"], "1"); self.assertEqual(r["year"], "2022")
+        self.assertTrue(r["mesh"][0]["major"])
+        q, x, p = facets(r, "HTN")
+        self.assertEqual(q, {"genetics"}); self.assertEqual(x, {"Obesity"}); self.assertEqual(p, {"older"})
+        self.assertIn("mendelian_randomization", methods_of(r))
+
+    def test_cell_gaps(self):
+        rows = [{"a"}] * 50 + [{"b"}] * 50
+        cols = [{"x"}] * 50 + [{"y"}] * 50
+        holes, rt, ct = cell_gaps(rows, cols, 100)
+        self.assertEqual({(h["row"], h["method"]) for h in holes}, {("a", "y"), ("b", "x")})
+
+    def test_window(self):
+        ny = ZoneInfo("America/New_York")
+        self.assertTrue(in_window(dt.datetime(2026, 12, 15, 22, tzinfo=ny)))
+        self.assertFalse(in_window(dt.datetime(2026, 12, 15, 12, tzinfo=ny)))
+
+
+if __name__ == "__main__":
+    unittest.main()

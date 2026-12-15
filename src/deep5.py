@@ -1,0 +1,281 @@
+"""15: whole-literature review of five common diseases, run on a local PC.
+
+  python src/deep5.py collect            # PubMed 2016-2025, all abstracts, resumable
+  python src/deep5.py analyze            # topic x method maps, author-stated gaps
+  python src/deep5.py collect --only T2D # one disease
+
+Collection waits for NCBI's off-peak window (weekends, or 21:00-05:00 US Eastern)
+unless --now is given. Set NCBI_API_KEY (optional, 10 req/s) and NCBI_EMAIL.
+Raw abstracts stay in data/deep5/ (not committed). analyze writes small summary
+files to research/icd/deep5/ that can be committed.
+"""
+import argparse, collections as C, datetime as dt, gzip, json, os, re, sys, time
+import urllib.error, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from icd_archive_gap_statements import statements, remaining  # noqa: E402
+
+VERSION = "deep5-v1"
+DISEASES = {
+    "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"]},
+    "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"]},
+    "CKD": {"label": "Chronic kidney disease", "icd": "N18", "mesh": ["Renal Insufficiency, Chronic"]},
+    "OA": {"label": "Osteoarthritis", "icd": "M15-M19", "mesh": ["Osteoarthritis"]},
+    "DEP": {"label": "Depressive disorder", "icd": "F32-F33", "mesh": ["Depressive Disorder"]},
+}
+YEARS = range(2016, 2026)
+EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+DATA = Path("data/deep5")
+OUT = Path("research/icd/deep5")
+BATCH = 200
+
+METHODS = {
+    "meta_analysis": r"meta-analys|systematic review|umbrella review",
+    "rct": r"randomi[sz]ed (controlled )?trial|randomi[sz]ed",
+    "cohort": r"\bcohort\b|prospective|longitudinal",
+    "case_control": r"case-control|case control",
+    "cross_sectional": r"cross-sectional|survey",
+    "gwas": r"genome-wide association|\bGWAS\b",
+    "mendelian_randomization": r"mendelian randomi",
+    "transcriptomics": r"transcriptom|RNA-seq|RNA sequencing|microarray|gene expression profil",
+    "proteomics": r"proteom",
+    "metabolomics": r"metabolom|lipidom",
+    "single_cell": r"single[- ]cell|scRNA|snRNA|single[- ]nucleus",
+    "spatial": r"spatial transcriptom|spatial omic|spatially resolved",
+    "microbiome": r"microbiom|microbiota|16S rRNA|metagenom",
+    "epigenetics": r"DNA methylation|epigenom|EWAS|methylome",
+    "multiomics": r"multi-?omic|integrative omic",
+    "machine_learning": r"machine learning|deep learning|artificial intelligence|neural network|random forest",
+    "imaging": r"\bMRI\b|magnetic resonance|computed tomography|\bPET\b|ultraso",
+    "animal_model": r"\bmice\b|\bmouse\b|\brats?\b|murine|animal model",
+    "in_vitro": r"in vitro|cell line|cultured cells",
+    "qualitative": r"qualitative|semi-structured interview|focus group",
+    "economic": r"cost-effective|economic evaluation|cost-utility",
+    "digital_health": r"mHealth|mobile health|telemedicine|telehealth|smartphone|wearable|digital",
+    "pharmacoepi": r"target trial emulation|new-user|active comparator|pharmacoepidemiolog",
+}
+METHOD_RX = {k: re.compile(v, re.I) for k, v in METHODS.items()}
+PTYPE_METHOD = {"Meta-Analysis": "meta_analysis", "Systematic Review": "meta_analysis",
+                "Randomized Controlled Trial": "rct"}
+POPULATION = {"child": {"Child", "Child, Preschool", "Infant", "Adolescent"}, "older": {"Aged", "Aged, 80 and over"},
+              "pregnancy": {"Pregnancy"}}
+
+
+# ---------------- collection ----------------
+
+def in_window(now=None):
+    n = (now or dt.datetime.now(ZoneInfo("America/New_York"))).astimezone(ZoneInfo("America/New_York"))
+    return n.weekday() >= 5 or n.hour >= 21 or n.hour < 5
+
+
+def wait_for_window():
+    while not in_window():
+        print(time.strftime("%H:%M"), "outside NCBI off-peak window (21:00-05:00 US Eastern); waiting 10 min", flush=True)
+        time.sleep(600)
+
+
+def call(endpoint, data):
+    data = dict(data, tool="deep5_review")
+    if os.environ.get("NCBI_API_KEY"): data["api_key"] = os.environ["NCBI_API_KEY"]
+    if os.environ.get("NCBI_EMAIL"): data["email"] = os.environ["NCBI_EMAIL"]
+    body = urllib.parse.urlencode(data).encode()
+    delay = 0.12 if os.environ.get("NCBI_API_KEY") else 0.4
+    last = None
+    for wait in (delay, 5, 20, 60, 120):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(EUTILS + endpoint, data=body, headers={"User-Agent": "deep5-review/1.0"})
+            with urllib.request.urlopen(req, timeout=180) as f:
+                return f.read()
+        except (urllib.error.URLError, OSError) as e:
+            last = e
+    raise RuntimeError("NCBI request failed: %s" % last)
+
+
+def query(key):
+    return " OR ".join('"%s"[majr]' % m for m in DISEASES[key]["mesh"])
+
+
+def month_ids(key, y, m):
+    end = (dt.date(y + (m == 12), m % 12 + 1, 1) - dt.timedelta(days=1)).day
+    d = json.loads(call("esearch.fcgi", {"db": "pubmed", "term": query(key), "retmode": "json", "retmax": 10000,
+                                          "datetype": "pdat", "mindate": "%d/%02d/01" % (y, m), "maxdate": "%d/%02d/%02d" % (y, m, end)}))
+    r = d["esearchresult"]
+    if int(r["count"]) > 10000: raise RuntimeError("month over 10k: %s %d-%d" % (key, y, m))
+    return r["idlist"]
+
+
+def text(el):
+    return "".join(el.itertext()).strip() if el is not None else ""
+
+
+def parse(xml):
+    out = []
+    for art in ET.fromstring(xml).iter("PubmedArticle"):
+        mesh = []
+        for h in art.findall(".//MeshHeadingList/MeshHeading"):
+            d = h.find("DescriptorName")
+            quals = [(q.text, q.get("MajorTopicYN") == "Y") for q in h.findall("QualifierName")]
+            mesh.append({"d": d.text, "major": d.get("MajorTopicYN") == "Y" or any(m for _, m in quals), "q": [q for q, _ in quals]})
+        out.append({
+            "pmid": art.findtext(".//MedlineCitation/PMID"),
+            "year": art.findtext(".//JournalIssue/PubDate/Year") or (art.findtext(".//JournalIssue/PubDate/MedlineDate") or "")[:4],
+            "journal": art.findtext(".//Journal/ISOAbbreviation") or "",
+            "title": text(art.find(".//ArticleTitle")),
+            "abstract": [{"label": (a.get("NlmCategory") or a.get("Label") or "").upper(), "text": text(a)}
+                         for a in art.findall(".//Abstract/AbstractText")],
+            "publication_types": [p.text for p in art.findall(".//PublicationTypeList/PublicationType") if p.text],
+            "mesh": mesh,
+            "keywords": [k.text for k in art.findall(".//KeywordList/Keyword") if k.text],
+        })
+    return out
+
+
+def collect(key, now=False):
+    DATA.mkdir(parents=True, exist_ok=True)
+    idf, absf = DATA / ("%s_ids.json" % key), DATA / ("%s_abstracts.jsonl.gz" % key)
+    ids = json.loads(idf.read_text()) if idf.exists() else {}
+    for y in YEARS:
+        for m in range(1, 13):
+            tag = "%d-%02d" % (y, m)
+            if tag in ids: continue
+            if not now: wait_for_window()
+            ids[tag] = month_ids(key, y, m)
+            idf.write_text(json.dumps(ids))
+        print(key, y, sum(len(ids["%d-%02d" % (y, m)]) for m in range(1, 13)), "ids", flush=True)
+    allids = sorted({p for v in ids.values() for p in v}, key=int)
+    done = set()
+    if absf.exists():
+        with gzip.open(absf, "rt", encoding="utf-8") as f:
+            for line in f:
+                try: done.add(json.loads(line)["pmid"])
+                except json.JSONDecodeError: pass
+    todo = [p for p in allids if p not in done]
+    print(key, "ids", len(allids), "already", len(done), "to fetch", len(todo), flush=True)
+    with gzip.open(absf, "at", encoding="utf-8") as f:
+        for i in range(0, len(todo), BATCH):
+            if not now: wait_for_window()
+            for r in parse(call("efetch.fcgi", {"db": "pubmed", "id": ",".join(todo[i:i + BATCH]), "retmode": "xml"})):
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+            f.flush()
+            if (i // BATCH) % 25 == 0: print(key, "fetched", min(i + BATCH, len(todo)), "/", len(todo), flush=True)
+    return len(allids)
+
+
+# ---------------- analysis ----------------
+
+def methods_of(r):
+    blob = r["title"] + " " + " ".join(p["text"] for p in r["abstract"]) + " " + " ".join(r.get("keywords", []))
+    ms = {k for k, rx in METHOD_RX.items() if rx.search(blob)}
+    ms |= {PTYPE_METHOD[p] for p in r["publication_types"] if p in PTYPE_METHOD}
+    heads = {h["d"] for h in r["mesh"]}
+    if "Animals" in heads and "Humans" not in heads: ms.add("animal_model")
+    if "Review" in r["publication_types"] and not ms: ms.add("narrative_review")
+    return ms
+
+
+def facets(r, key):
+    dmesh = set(DISEASES[key]["mesh"])
+    quals, context = set(), set()
+    for h in r["mesh"]:
+        if h["d"] in dmesh: quals.update(h["q"])
+        elif h["major"] and h["d"] not in ("Humans", "Animals"): context.add(h["d"])
+    heads = {h["d"] for h in r["mesh"]}
+    pops = {p for p, s in POPULATION.items() if heads & s}
+    return quals, context, pops
+
+
+def cell_gaps(rows, cols, n, min_expected=10.0, max_ratio=0.25):
+    out = []
+    rt = C.Counter(); ct = C.Counter(); obs = C.Counter()
+    for rr, cc in zip(rows, cols):
+        for a in rr: rt[a] += 1
+        for b in cc: ct[b] += 1
+        for a in rr:
+            for b in cc: obs[(a, b)] += 1
+    for a in rt:
+        for b in ct:
+            e = rt[a] * ct[b] / n
+            if e >= min_expected:
+                o = obs[(a, b)]
+                out.append({"row": a, "method": b, "observed": o, "expected": round(e, 1), "ratio": round(o / e, 3)})
+    holes = sorted([x for x in out if x["ratio"] <= max_ratio], key=lambda x: (x["ratio"], -x["expected"]))
+    return holes, rt, ct
+
+
+def analyze(key):
+    absf = DATA / ("%s_abstracts.jsonl.gz" % key)
+    recs = []
+    with gzip.open(absf, "rt", encoding="utf-8") as f:
+        for line in f:
+            try: recs.append(json.loads(line))
+            except json.JSONDecodeError: pass
+    recs = list({r["pmid"]: r for r in recs}.values())
+    n = len(recs)
+    Q, X, P, M, early = [], [], [], [], []
+    gap_by = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "examples": []})
+    meth_year = C.Counter()
+    with_abs = with_gap = 0
+    for r in recs:
+        q, x, p = facets(r, key); m = methods_of(r)
+        Q.append(q); X.append(x); P.append(p); M.append(m)
+        yr = int(r["year"]) if r["year"].isdigit() else 0
+        for k in m: meth_year[(k, "2016_2020" if yr <= 2020 else "2021_2025")] += 1
+        if not r["abstract"]: continue
+        with_abs += 1
+        rem = [s for s in statements(r) if remaining(s)]
+        with_gap += bool(rem)
+        for lab in ["q:" + a for a in q] + ["x:" + a for a in x] + ["m:" + a for a in m] + ["p:" + a for a in p]:
+            g = gap_by[lab]; g["papers"] += 1; g["with_gap"] += bool(rem)
+            if rem and len(g["examples"]) < 6:
+                g["examples"].append({"pmid": r["pmid"], "year": r["year"], "sentence": rem[0]["sentence"][:300]})
+    top_ctx = {a for a, _ in C.Counter(a for x in X for a in x).most_common(60)}
+    Xf = [x & top_ctx for x in X]
+    hq, rq, cm = cell_gaps(Q, M, n)
+    hx, rx, _ = cell_gaps(Xf, M, n)
+    hp, rp, _ = cell_gaps(P, M, n)
+    base = with_gap / with_abs if with_abs else 0
+    gaps = []
+    for lab, g in gap_by.items():
+        if g["papers"] >= 50:
+            share = g["with_gap"] / g["papers"]
+            gaps.append({"facet": lab, "papers": g["papers"], "with_gap": g["with_gap"], "share": round(share, 3),
+                         "vs_disease": round(share / base, 2) if base else None, "examples": g["examples"]})
+    gaps.sort(key=lambda g: -g["share"])
+    growth = []
+    for k in METHODS:
+        a, b = meth_year[(k, "2016_2020")], meth_year[(k, "2021_2025")]
+        growth.append({"method": k, "2016_2020": a, "2021_2025": b, "fold": round(b / a, 2) if a else None})
+    res = {"version": VERSION, "disease": key, **DISEASES[key], "papers": n, "with_abstract": with_abs,
+           "papers_with_remaining_gap": with_gap, "remaining_gap_share": round(base, 3),
+           "methods": dict(cm.most_common()), "subheadings": dict(rq.most_common()), "contexts": dict(rx.most_common()),
+           "populations": dict(rp.most_common()), "method_growth": growth,
+           "holes_subheading_x_method": hq[:80], "holes_context_x_method": hx[:80], "holes_population_x_method": hp,
+           "author_gap_by_facet": gaps[:120]}
+    d = OUT / key; d.mkdir(parents=True, exist_ok=True)
+    (d / "summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n")
+    print(key, "papers", n, "abstract", with_abs, "gap share", round(base, 3),
+          "holes", len(hq), len(hx), len(hp), flush=True)
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("step", choices=["collect", "analyze", "all"])
+    ap.add_argument("--only", choices=list(DISEASES))
+    ap.add_argument("--now", action="store_true", help="do not wait for the NCBI off-peak window")
+    a = ap.parse_args()
+    keys = [a.only] if a.only else list(DISEASES)
+    for k in keys:
+        if a.step in ("collect", "all"): collect(k, a.now)
+        if a.step in ("analyze", "all"): analyze(k)
+    if a.step in ("analyze", "all"):
+        idx = {k: json.loads((OUT / k / "summary.json").read_text())["papers"] for k in DISEASES if (OUT / k / "summary.json").exists()}
+        (OUT / "index.json").write_text(json.dumps({"version": VERSION, "papers": idx}, indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main()
