@@ -6,6 +6,8 @@
   python src/deep5_pmc.py all [--only HTN] [--data data/deep5_pilot --out research/icd/deep5_pilot]
 
 Only articles Europe PMC marks open access (licensed for text mining) are downloaded in full.
+Full-text JATS comes from the NIH NLM PMC Article Datasets on AWS (https://registry.opendata.aws/ncbi-pmc,
+public S3, about 1 s per article); Europe PMC fullTextXML is the fallback when an article is not there.
 Europe PMC has no off-peak window; requests are paced at about 5 per second.
 Raw files stay in data/deep5/pmc/ (not committed); analyze writes research/icd/deep5/<KEY>/pmc_summary.json.
 """
@@ -40,6 +42,45 @@ def get(url, params=None, as_json=True):
         except (urllib.error.URLError, OSError, ValueError) as e:
             last = e
     raise RuntimeError("Europe PMC failed: %s" % last)
+
+
+AWS = "https://pmc-oa-opendata.s3.amazonaws.com/"  # NIH NLM PMC Article Datasets on AWS (public, no key)
+
+
+def s3_get(url):
+    """One public S3 GET; None when the object is absent."""
+    last = None
+    for wait in (0, 3, 15, 60):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "deep5-research/1.0"})
+            with urllib.request.urlopen(req, timeout=60) as f:
+                return f.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404): return None
+            last = e
+        except (urllib.error.URLError, OSError) as e:
+            last = e
+    raise RuntimeError("PMC AWS failed: %s" % last)
+
+
+def aws_fulltext(pmcid):
+    """Latest-version JATS of a PMC article from the AWS dataset (Open Access Subset and
+    text-mining author manuscripts only), or None when the article is not in the dataset."""
+    if not re.fullmatch(r"PMC\d+", pmcid or ""): return None
+    listing = s3_get(AWS + "?" + urllib.parse.urlencode({"list-type": "2", "delimiter": "/", "prefix": pmcid + "."}))
+    vers = [int(v) for v in re.findall(rb"<Prefix>" + pmcid.encode() + rb"\.(\d+)/</Prefix>", listing or b"")]
+    if not vers: return None
+    p = "%s.%d" % (pmcid, max(vers))
+    return s3_get(AWS + p + "/" + p + ".xml")
+
+
+def fetch_fulltext(pmcid):
+    """(xml, source): AWS first (fast); Europe PMC fullTextXML as fallback."""
+    xml = aws_fulltext(pmcid)
+    if xml: return xml, "pmc_aws"
+    xml = get(REST + "%s/fullTextXML" % pmcid, as_json=False)
+    return (xml, "europepmc") if xml else (None, None)
 
 
 def pmc_dir():
@@ -102,13 +143,13 @@ def fulltext(key):
     with open(secf, "a", encoding="utf-8") as f:
         f.write("\n")
         for i, r in enumerate(todo):
-            xml = get(REST + "%s/fullTextXML" % r["pmcid"], as_json=False)
+            xml, source = fetch_fulltext(r["pmcid"])
             secs = []
             if xml:
                 with gzip.open(raw / ("%s.xml.gz" % r["pmcid"]), "wb") as g: g.write(xml)
                 try: secs = jats_sections(xml)
                 except ET.ParseError: secs = []
-            f.write(json.dumps({"pmid": r["pmid"], "pmcid": r["pmcid"], "got": bool(xml),
+            f.write(json.dumps({"pmid": r["pmid"], "pmcid": r["pmcid"], "got": bool(xml), "source": source,
                                 "sections": [{"title": t, "text": x[:20000]} for t, x in secs]}, ensure_ascii=False) + "\n")
             if i % 50 == 0: f.flush()
             if i % 1000 == 0: print(key, "fulltext", i, "/", len(todo), flush=True)

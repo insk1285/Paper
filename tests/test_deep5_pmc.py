@@ -23,7 +23,7 @@ class PMCTests(unittest.TestCase):
             def fake_get(url, params=None, as_json=True):
                 if as_json: return {"resultList": {"result": [{"pmid": "1", "pmcid": "PMC9", "citedByCount": "8", "isOpenAccess": "Y", "inEPMC": "Y"}]}}
                 return JATS
-            with mock.patch.object(deep5_pmc, "get", fake_get):
+            with mock.patch.object(deep5_pmc, "get", fake_get), mock.patch.object(deep5_pmc, "aws_fulltext", lambda p: None):
                 deep5_pmc.meta("HTN"); deep5_pmc.meta("HTN")  # second run resumes, queries nothing
                 deep5_pmc.fulltext("HTN")
                 res = deep5_pmc.analyze("HTN")
@@ -31,6 +31,28 @@ class PMCTests(unittest.TestCase):
             self.assertEqual((res["open_access"], res["with_fulltext_sections"]), (1, 1))
             self.assertEqual(res["abstract_vs_fulltext"]["gap_in_abstract"], 0)
             self.assertEqual(res["abstract_vs_fulltext"]["gap_in_fulltext"], 1)
+
+    def test_aws_fulltext_latest_version(self):
+        listing = (b'<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">'
+                   b"<CommonPrefixes><Prefix>PMC9.1/</Prefix></CommonPrefixes>"
+                   b"<CommonPrefixes><Prefix>PMC9.2/</Prefix></CommonPrefixes></ListBucketResult>")
+        seen = []
+        def fake_s3(url):
+            seen.append(url)
+            return listing if "list-type" in url else JATS
+        with mock.patch.object(deep5_pmc, "s3_get", fake_s3):
+            self.assertEqual(deep5_pmc.aws_fulltext("PMC9"), JATS)
+        self.assertTrue(seen[-1].endswith("/PMC9.2/PMC9.2.xml"))
+        with mock.patch.object(deep5_pmc, "s3_get", lambda url: None):
+            self.assertIsNone(deep5_pmc.aws_fulltext("PMC9"))
+        self.assertIsNone(deep5_pmc.aws_fulltext("not-a-pmcid"))
+
+    def test_fetch_fulltext_falls_back_to_europepmc(self):
+        with mock.patch.object(deep5_pmc, "aws_fulltext", lambda p: JATS):
+            self.assertEqual(deep5_pmc.fetch_fulltext("PMC9"), (JATS, "pmc_aws"))
+        with mock.patch.object(deep5_pmc, "aws_fulltext", lambda p: None), \
+             mock.patch.object(deep5_pmc, "get", lambda url, params=None, as_json=True: JATS if url.endswith("PMC9/fullTextXML") else None):
+            self.assertEqual(deep5_pmc.fetch_fulltext("PMC9"), (JATS, "europepmc"))
 
 
 if __name__ == "__main__":
