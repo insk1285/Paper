@@ -1,0 +1,2653 @@
+{
+ "version": "deep5-v1",
+ "disease": "T2D",
+ "label": "Type 2 diabetes",
+ "icd": "E11",
+ "mesh": [
+  "Diabetes Mellitus, Type 2"
+ ],
+ "papers": 2054,
+ "with_abstract": 2054,
+ "papers_with_remaining_gap": 217,
+ "remaining_gap_share": 0.106,
+ "methods": {
+  "cohort": 509,
+  "cross_sectional": 341,
+  "rct": 211,
+  "animal_model": 196,
+  "meta_analysis": 181,
+  "narrative_review": 162,
+  "machine_learning": 83,
+  "imaging": 82,
+  "microbiome": 75,
+  "transcriptomics": 60,
+  "in_vitro": 56,
+  "qualitative": 56,
+  "case_control": 53,
+  "economic": 49,
+  "metabolomics": 46,
+  "digital_health": 39,
+  "mendelian_randomization": 33,
+  "gwas": 28,
+  "proteomics": 23,
+  "single_cell": 18,
+  "pharmacoepi": 14,
+  "multiomics": 13,
+  "epigenetics": 7,
+  "spatial": 1
+ },
+ "subheadings": {
+  "complications": 875,
+  "drug therapy": 620,
+  "blood": 539,
+  "epidemiology": 482,
+  "metabolism": 352,
+  "therapy": 270,
+  "genetics": 215,
+  "physiopathology": 172,
+  "psychology": 166,
+  "diagnosis": 147,
+  "pathology": 104,
+  "mortality": 71,
+  "etiology": 57,
+  "immunology": 56,
+  "prevention & control": 45,
+  "diet therapy": 43,
+  "ethnology": 43,
+  "microbiology": 43,
+  "economics": 38,
+  "diagnostic imaging": 28,
+  "surgery": 19,
+  "urine": 13,
+  "chemically induced": 12,
+  "enzymology": 11,
+  "nursing": 4,
+  "classification": 3,
+  "virology": 2,
+  "veterinary": 1,
+  "rehabilitation": 1
+ },
+ "contexts": {
+  "Hypoglycemic Agents": 303,
+  "Blood Glucose": 139,
+  "Cardiovascular Diseases": 120,
+  "Sodium-Glucose Transporter 2 Inhibitors": 111,
+  "Diabetic Nephropathies": 100,
+  "Obesity": 99,
+  "Diabetes Mellitus, Experimental": 92,
+  "Diabetes Mellitus, Type 1": 83,
+  "Diabetes Mellitus": 68,
+  "Glycemic Control": 65,
+  "Glucagon-Like Peptide-1 Receptor Agonists": 64,
+  "Glycated Hemoglobin": 61,
+  "Insulin Resistance": 61,
+  "Diabetic Retinopathy": 60,
+  "Exercise": 51,
+  "Cognitive Dysfunction": 50,
+  "Prediabetic State": 47,
+  "Biomarkers": 46,
+  "Insulin": 46,
+  "Diabetic Neuropathies": 45,
+  "Inflammation": 45,
+  "Gastrointestinal Microbiome": 44,
+  "Renal Insufficiency, Chronic": 42,
+  "Metformin": 41,
+  "Glucosides": 38,
+  "Self-Management": 38,
+  "Triglycerides": 37,
+  "Machine Learning": 36,
+  "Benzhydryl Compounds": 36,
+  "Glucagon-Like Peptides": 36,
+  "Non-alcoholic Fatty Liver Disease": 32,
+  "Fatty Liver": 32,
+  "Hypertension": 30,
+  "Heart Failure": 28,
+  "Diabetes Complications": 28,
+  "Self Care": 28,
+  "Dipeptidyl-Peptidase IV Inhibitors": 27,
+  "Diabetic Foot": 26,
+  "Insulin-Secreting Cells": 26,
+  "Drugs, Chinese Herbal": 26,
+  "Depression": 25,
+  "Genetic Predisposition to Disease": 25,
+  "Blood Glucose Self-Monitoring": 25,
+  "Liver": 25,
+  "Global Burden of Disease": 25,
+  "Metabolic Syndrome": 25,
+  "MicroRNAs": 24,
+  "Hypoglycemia": 23,
+  "Polymorphism, Single Nucleotide": 23,
+  "Diet": 23,
+  "Osteoporosis": 23,
+  "Patient Education as Topic": 22,
+  "Health Knowledge, Attitudes, Practice": 22,
+  "Atherosclerosis": 22,
+  "Primary Health Care": 21,
+  "Kidney": 20,
+  "Hyperglycemia": 20,
+  "COVID-19": 20,
+  "Lipids": 20,
+  "Nomograms": 20
+ },
+ "populations": {
+  "older": 1162,
+  "child": 81,
+  "pregnancy": 30
+ },
+ "method_growth": [
+  {
+   "method": "meta_analysis",
+   "2016_2020": 0,
+   "2021_2025": 181,
+   "fold": null
+  },
+  {
+   "method": "rct",
+   "2016_2020": 0,
+   "2021_2025": 211,
+   "fold": null
+  },
+  {
+   "method": "cohort",
+   "2016_2020": 0,
+   "2021_2025": 509,
+   "fold": null
+  },
+  {
+   "method": "case_control",
+   "2016_2020": 0,
+   "2021_2025": 53,
+   "fold": null
+  },
+  {
+   "method": "cross_sectional",
+   "2016_2020": 0,
+   "2021_2025": 341,
+   "fold": null
+  },
+  {
+   "method": "gwas",
+   "2016_2020": 0,
+   "2021_2025": 28,
+   "fold": null
+  },
+  {
+   "method": "mendelian_randomization",
+   "2016_2020": 0,
+   "2021_2025": 33,
+   "fold": null
+  },
+  {
+   "method": "transcriptomics",
+   "2016_2020": 0,
+   "2021_2025": 60,
+   "fold": null
+  },
+  {
+   "method": "proteomics",
+   "2016_2020": 0,
+   "2021_2025": 23,
+   "fold": null
+  },
+  {
+   "method": "metabolomics",
+   "2016_2020": 0,
+   "2021_2025": 46,
+   "fold": null
+  },
+  {
+   "method": "single_cell",
+   "2016_2020": 0,
+   "2021_2025": 18,
+   "fold": null
+  },
+  {
+   "method": "spatial",
+   "2016_2020": 0,
+   "2021_2025": 1,
+   "fold": null
+  },
+  {
+   "method": "microbiome",
+   "2016_2020": 0,
+   "2021_2025": 75,
+   "fold": null
+  },
+  {
+   "method": "epigenetics",
+   "2016_2020": 0,
+   "2021_2025": 7,
+   "fold": null
+  },
+  {
+   "method": "multiomics",
+   "2016_2020": 0,
+   "2021_2025": 13,
+   "fold": null
+  },
+  {
+   "method": "machine_learning",
+   "2016_2020": 0,
+   "2021_2025": 83,
+   "fold": null
+  },
+  {
+   "method": "imaging",
+   "2016_2020": 0,
+   "2021_2025": 82,
+   "fold": null
+  },
+  {
+   "method": "animal_model",
+   "2016_2020": 0,
+   "2021_2025": 196,
+   "fold": null
+  },
+  {
+   "method": "in_vitro",
+   "2016_2020": 0,
+   "2021_2025": 56,
+   "fold": null
+  },
+  {
+   "method": "qualitative",
+   "2016_2020": 0,
+   "2021_2025": 56,
+   "fold": null
+  },
+  {
+   "method": "economic",
+   "2016_2020": 0,
+   "2021_2025": 49,
+   "fold": null
+  },
+  {
+   "method": "digital_health",
+   "2016_2020": 0,
+   "2021_2025": 39,
+   "fold": null
+  },
+  {
+   "method": "pharmacoepi",
+   "2016_2020": 0,
+   "2021_2025": 14,
+   "fold": null
+  }
+ ],
+ "holes_subheading_x_method": [
+  {
+   "row": "epidemiology",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 13.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 10.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 6.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "microbiome",
+   "observed": 0,
+   "expected": 6.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 6.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "etiology",
+   "method": "rct",
+   "observed": 0,
+   "expected": 5.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "immunology",
+   "method": "rct",
+   "observed": 0,
+   "expected": 5.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 4.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "physiopathology",
+   "method": "case_control",
+   "observed": 0,
+   "expected": 4.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "prevention & control",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 4.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "ethnology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "physiopathology",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "economics",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "ethnology",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "microbiology",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "proteomics",
+   "observed": 0,
+   "expected": 3.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "animal_model",
+   "observed": 2,
+   "expected": 46.0,
+   "ratio": 0.043
+  },
+  {
+   "row": "psychology",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 15.8,
+   "ratio": 0.063
+  },
+  {
+   "row": "epidemiology",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 14.1,
+   "ratio": 0.071
+  },
+  {
+   "row": "diagnosis",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 14.0,
+   "ratio": 0.071
+  },
+  {
+   "row": "pathology",
+   "method": "rct",
+   "observed": 1,
+   "expected": 10.7,
+   "ratio": 0.094
+  },
+  {
+   "row": "pathology",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 9.2,
+   "ratio": 0.109
+  },
+  {
+   "row": "metabolism",
+   "method": "economic",
+   "observed": 1,
+   "expected": 8.4,
+   "ratio": 0.119
+  },
+  {
+   "row": "complications",
+   "method": "digital_health",
+   "observed": 2,
+   "expected": 16.6,
+   "ratio": 0.12
+  },
+  {
+   "row": "therapy",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 7.9,
+   "ratio": 0.127
+  },
+  {
+   "row": "blood",
+   "method": "qualitative",
+   "observed": 2,
+   "expected": 14.7,
+   "ratio": 0.136
+  },
+  {
+   "row": "therapy",
+   "method": "in_vitro",
+   "observed": 1,
+   "expected": 7.4,
+   "ratio": 0.136
+  },
+  {
+   "row": "epidemiology",
+   "method": "rct",
+   "observed": 7,
+   "expected": 49.5,
+   "ratio": 0.141
+  },
+  {
+   "row": "therapy",
+   "method": "case_control",
+   "observed": 1,
+   "expected": 7.0,
+   "ratio": 0.144
+  },
+  {
+   "row": "metabolism",
+   "method": "digital_health",
+   "observed": 1,
+   "expected": 6.7,
+   "ratio": 0.15
+  },
+  {
+   "row": "psychology",
+   "method": "narrative_review",
+   "observed": 2,
+   "expected": 13.1,
+   "ratio": 0.153
+  },
+  {
+   "row": "genetics",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 5.9,
+   "ratio": 0.171
+  },
+  {
+   "row": "mortality",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 5.6,
+   "ratio": 0.179
+  },
+  {
+   "row": "immunology",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.203
+  },
+  {
+   "row": "metabolism",
+   "method": "qualitative",
+   "observed": 2,
+   "expected": 9.6,
+   "ratio": 0.208
+  },
+  {
+   "row": "physiopathology",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.213
+  },
+  {
+   "row": "immunology",
+   "method": "cohort",
+   "observed": 3,
+   "expected": 13.9,
+   "ratio": 0.216
+  },
+  {
+   "row": "genetics",
+   "method": "rct",
+   "observed": 5,
+   "expected": 22.1,
+   "ratio": 0.226
+  },
+  {
+   "row": "microbiology",
+   "method": "rct",
+   "observed": 1,
+   "expected": 4.4,
+   "ratio": 0.226
+  },
+  {
+   "row": "diagnosis",
+   "method": "in_vitro",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.25
+  }
+ ],
+ "holes_context_x_method": [
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 11.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus, Experimental",
+   "method": "rct",
+   "observed": 0,
+   "expected": 9.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus, Experimental",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 7.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Gastrointestinal Microbiome",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 7.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Drugs, Chinese Herbal",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 6.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetic Retinopathy",
+   "method": "rct",
+   "observed": 0,
+   "expected": 6.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Glucagon-Like Peptides",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 6.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Glycated Hemoglobin",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 5.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cognitive Dysfunction",
+   "method": "rct",
+   "observed": 0,
+   "expected": 5.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Glycated Hemoglobin",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 4.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "machine_learning",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Prediabetic State",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Dipeptidyl-Peptidase IV Inhibitors",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Drugs, Chinese Herbal",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Global Burden of Disease",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "microbiome",
+   "observed": 0,
+   "expected": 4.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Renal Insufficiency, Chronic",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Blood Glucose",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Self-Management",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Triglycerides",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Gastrointestinal Microbiome",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus, Type 1",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Hyperglycemia",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus, Experimental",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 15.3,
+   "ratio": 0.065
+  },
+  {
+   "row": "Diabetes Mellitus, Experimental",
+   "method": "cohort",
+   "observed": 2,
+   "expected": 22.8,
+   "ratio": 0.088
+  },
+  {
+   "row": "Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 10.6,
+   "ratio": 0.094
+  },
+  {
+   "row": "Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "cross_sectional",
+   "observed": 2,
+   "expected": 18.4,
+   "ratio": 0.109
+  },
+  {
+   "row": "Diabetes Mellitus, Experimental",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 8.1,
+   "ratio": 0.123
+  },
+  {
+   "row": "Diabetes Mellitus",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 6.5,
+   "ratio": 0.154
+  },
+  {
+   "row": "Glucosides",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 6.3,
+   "ratio": 0.159
+  },
+  {
+   "row": "Glycemic Control",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 6.2,
+   "ratio": 0.161
+  },
+  {
+   "row": "Glucagon-Like Peptide-1 Receptor Agonists",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 6.1,
+   "ratio": 0.164
+  },
+  {
+   "row": "Benzhydryl Compounds",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 6.0,
+   "ratio": 0.167
+  },
+  {
+   "row": "Exercise",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.205
+  },
+  {
+   "row": "Diabetic Retinopathy",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.211
+  },
+  {
+   "row": "Biomarkers",
+   "method": "rct",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.212
+  },
+  {
+   "row": "Heart Failure",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.215
+  },
+  {
+   "row": "Diabetes Complications",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.215
+  },
+  {
+   "row": "Sodium-Glucose Transporter 2 Inhibitors",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 4.4,
+   "ratio": 0.226
+  },
+  {
+   "row": "Biomarkers",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 4.4,
+   "ratio": 0.228
+  },
+  {
+   "row": "Liver",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.2,
+   "ratio": 0.241
+  },
+  {
+   "row": "Hypoglycemic Agents",
+   "method": "gwas",
+   "observed": 1,
+   "expected": 4.1,
+   "ratio": 0.242
+  },
+  {
+   "row": "Blood Glucose",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 4.1,
+   "ratio": 0.246
+  },
+  {
+   "row": "Exercise",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.249
+  },
+  {
+   "row": "Obesity",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.25
+  }
+ ],
+ "holes_population_x_method": [
+  {
+   "row": "child",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 7.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "older",
+   "method": "narrative_review",
+   "observed": 3,
+   "expected": 91.6,
+   "ratio": 0.033
+  },
+  {
+   "row": "older",
+   "method": "animal_model",
+   "observed": 11,
+   "expected": 110.9,
+   "ratio": 0.099
+  },
+  {
+   "row": "older",
+   "method": "meta_analysis",
+   "observed": 16,
+   "expected": 102.4,
+   "ratio": 0.156
+  },
+  {
+   "row": "older",
+   "method": "single_cell",
+   "observed": 2,
+   "expected": 10.2,
+   "ratio": 0.196
+  }
+ ],
+ "author_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 181,
+   "with_gap": 38,
+   "share": 0.21,
+   "vs_disease": 1.99,
+   "examples": [
+    {
+     "pmid": "39313371",
+     "year": "2025",
+     "sentence": "Large prospective cohort studies are needed to validate these findings, and further studies are required in order to elucidate the underlying pathophysiologic mechanisms underlying the association between non-HDL and T2D."
+    },
+    {
+     "pmid": "39322970",
+     "year": "2025",
+     "sentence": "Additional long-term follow-up studies are necessary to further validate these findings."
+    },
+    {
+     "pmid": "39327045",
+     "year": "2025",
+     "sentence": "The increased risk of DR requiring treatment and associated complications in the GLP-1RA group compared to OAD may be due to the transient progression of DR associated with a rapid decrease in HbA1c - a phenomenon not specific to GLP-1RA and warrants further investigation."
+    },
+    {
+     "pmid": "39760787",
+     "year": "2025",
+     "sentence": "However, T2DM risks are multifactorial, with various contributing factors, further large-scale studies are needed to validate these findings."
+    },
+    {
+     "pmid": "39792250",
+     "year": "2025",
+     "sentence": "DM and AGEs negatively influence the physical and mechanical properties of dentine however, there remains a paucity of evidence and further studies are needed."
+    },
+    {
+     "pmid": "39794008",
+     "year": "2025",
+     "sentence": "Further studies are essential to investigate more conclusively the extent of these beneficial effects."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus",
+   "papers": 68,
+   "with_gap": 13,
+   "share": 0.191,
+   "vs_disease": 1.81,
+   "examples": [
+    {
+     "pmid": "39812281",
+     "year": "2025",
+     "sentence": "The place of the dual GLP-1/GIP agonist is not defined yet."
+    },
+    {
+     "pmid": "39847352",
+     "year": "2025",
+     "sentence": "Further work is needed to validate this risk categorization tool for different populations."
+    },
+    {
+     "pmid": "39849148",
+     "year": "2025",
+     "sentence": "Additional research is needed to better quantify the measures of associations between emerging key contextual factors and diabetes outcomes."
+    },
+    {
+     "pmid": "39856531",
+     "year": "2025",
+     "sentence": "Further investigation is needed to explore the impact of these interventions among individuals with type 1 diabetes, gestational diabetes and those living across various global regions."
+    },
+    {
+     "pmid": "39859337",
+     "year": "2025",
+     "sentence": "Future research should prioritize clinical trials leveraging CGM technology to explore how glycemic index, glycemic load, and carbohydrate quality interact with newer diabetes medications."
+    },
+    {
+     "pmid": "40433409",
+     "year": "2025",
+     "sentence": "Further research is needed to elucidate the underlying mechanisms and implications for targeted interventions."
+    }
+   ]
+  },
+  {
+   "facet": "x:Glucagon-Like Peptide-1 Receptor Agonists",
+   "papers": 64,
+   "with_gap": 11,
+   "share": 0.172,
+   "vs_disease": 1.63,
+   "examples": [
+    {
+     "pmid": "39181497",
+     "year": "2025",
+     "sentence": "However, there are currently little data for clinicians to use in counseling patients in cases of accidental periconceptional exposure."
+    },
+    {
+     "pmid": "39322970",
+     "year": "2025",
+     "sentence": "Additional long-term follow-up studies are necessary to further validate these findings."
+    },
+    {
+     "pmid": "39327045",
+     "year": "2025",
+     "sentence": "The increased risk of DR requiring treatment and associated complications in the GLP-1RA group compared to OAD may be due to the transient progression of DR associated with a rapid decrease in HbA1c - a phenomenon not specific to GLP-1RA and warrants further investigation."
+    },
+    {
+     "pmid": "39778759",
+     "year": "2025",
+     "sentence": "Future studies are needed to identify better strategies to overcome provider, patient, and system-level barriers to the uptake and dissemination of guideline-concordant T2D therapies."
+    },
+    {
+     "pmid": "39806559",
+     "year": "2025",
+     "sentence": "These findings suggest that there may be risks associated with the combined use of these treatments and highlight the need for further research into this possible complication with regard to treatment."
+    },
+    {
+     "pmid": "39862040",
+     "year": "2025",
+     "sentence": "While definitive association is uncertain, it is essential to be prudent and manage these patients as per the current evidence and recommendations."
+    }
+   ]
+  },
+  {
+   "facet": "x:Sodium-Glucose Transporter 2 Inhibitors",
+   "papers": 111,
+   "with_gap": 19,
+   "share": 0.171,
+   "vs_disease": 1.62,
+   "examples": [
+    {
+     "pmid": "39762665",
+     "year": "2025",
+     "sentence": "While their impact on LDL-C remains controversial and varies across studies, the reduction of small, dense LDL particles may mitigate negative effects."
+    },
+    {
+     "pmid": "39778759",
+     "year": "2025",
+     "sentence": "Future studies are needed to identify better strategies to overcome provider, patient, and system-level barriers to the uptake and dissemination of guideline-concordant T2D therapies."
+    },
+    {
+     "pmid": "39788347",
+     "year": "2025",
+     "sentence": "Future studies should ascertain the potential protective effect of SGLT2is against pancreatic cancer."
+    },
+    {
+     "pmid": "39794008",
+     "year": "2025",
+     "sentence": "Further studies are essential to investigate more conclusively the extent of these beneficial effects."
+    },
+    {
+     "pmid": "39812053",
+     "year": "2025",
+     "sentence": "Further larger studies are needed to evaluate the role of these medications in older adults."
+    },
+    {
+     "pmid": "39835962",
+     "year": "2025",
+     "sentence": "Further research is needed to explore their effects on hyperuricemic patients, and monitoring serum uric acid levels is recommended."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 162,
+   "with_gap": 24,
+   "share": 0.148,
+   "vs_disease": 1.4,
+   "examples": [
+    {
+     "pmid": "39254745",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm effectiveness and safety."
+    },
+    {
+     "pmid": "39478285",
+     "year": "2025",
+     "sentence": "However, the role of GRB2 in diabetes and associated complications is largely unknown."
+    },
+    {
+     "pmid": "39485003",
+     "year": "2025",
+     "sentence": "It is the long-term data in the offspring that remains unknown with some areas of concerns (SGA, altered anthropometrics) requiring continued research."
+    },
+    {
+     "pmid": "39751188",
+     "year": "2025",
+     "sentence": "Whether cardiovascular benefits will be found with dual GLP-1/GIP receptor agonists remains uncertain, and the contribution of GIP receptor activation to cardiovascular risk has not been established."
+    },
+    {
+     "pmid": "39762665",
+     "year": "2025",
+     "sentence": "While their impact on LDL-C remains controversial and varies across studies, the reduction of small, dense LDL particles may mitigate negative effects."
+    },
+    {
+     "pmid": "39773723",
+     "year": "2025",
+     "sentence": "Future research should investigate the pathways linking fatty acid metabolism to vascular insulin resistance, with a focus on how exercise and dietary modifications can be personalized to enhance vascular insulin sensitivity, optimize vascular health, and reduce the risks of type 2 diabetes and asso"
+    }
+   ]
+  },
+  {
+   "facet": "x:Obesity",
+   "papers": 99,
+   "with_gap": 14,
+   "share": 0.141,
+   "vs_disease": 1.34,
+   "examples": [
+    {
+     "pmid": "39181497",
+     "year": "2025",
+     "sentence": "However, there are currently little data for clinicians to use in counseling patients in cases of accidental periconceptional exposure."
+    },
+    {
+     "pmid": "39434432",
+     "year": "2025",
+     "sentence": "Future studies should confirm these findings."
+    },
+    {
+     "pmid": "39644489",
+     "year": "2025",
+     "sentence": "As for NAFLD, although preclinical studies indicate that postbiotic administration improves different liver markers, no data obtained in humans have been published so far since all the studies are ongoing clinical trials."
+    },
+    {
+     "pmid": "39747770",
+     "year": "2025",
+     "sentence": "However, these findings may not extend to individuals with the lowest income and educational attainment who are not typically represented in clinical trials and for whom more research is needed."
+    },
+    {
+     "pmid": "39806559",
+     "year": "2025",
+     "sentence": "These findings suggest that there may be risks associated with the combined use of these treatments and highlight the need for further research into this possible complication with regard to treatment."
+    },
+    {
+     "pmid": "39862040",
+     "year": "2025",
+     "sentence": "While definitive association is uncertain, it is essential to be prudent and manage these patients as per the current evidence and recommendations."
+    }
+   ]
+  },
+  {
+   "facet": "x:Hypoglycemic Agents",
+   "papers": 303,
+   "with_gap": 42,
+   "share": 0.139,
+   "vs_disease": 1.31,
+   "examples": [
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "38910079",
+     "year": "2025",
+     "sentence": "Future research is necessary to explain the causes of these differences in cardiometabolic control."
+    },
+    {
+     "pmid": "39190051",
+     "year": "2025",
+     "sentence": "However, further research is needed to validate these findings and elucidate the underlying mechanisms controlling the effects of metformin on mortality outcomes in individuals with T2DM."
+    },
+    {
+     "pmid": "39254745",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm effectiveness and safety."
+    },
+    {
+     "pmid": "39300905",
+     "year": "2025",
+     "sentence": "In conclusion, our work enhances the understanding of the antidiabetic activity of Resveratrol, which future studies should experimentally corroborate."
+    },
+    {
+     "pmid": "39322970",
+     "year": "2025",
+     "sentence": "Additional long-term follow-up studies are necessary to further validate these findings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Glycemic Control",
+   "papers": 65,
+   "with_gap": 9,
+   "share": 0.138,
+   "vs_disease": 1.31,
+   "examples": [
+    {
+     "pmid": "39390799",
+     "year": "2025",
+     "sentence": "The findings extend the knowledge on the relationship between ADHD and diabetes and highlight the need for further research to improve treatment."
+    },
+    {
+     "pmid": "39825477",
+     "year": "2025",
+     "sentence": "Further research is warranted to evaluate long-term outcomes of similar interventions."
+    },
+    {
+     "pmid": "39884508",
+     "year": "2025",
+     "sentence": "Prospective studies are needed to validate and build upon these retrospective findings."
+    },
+    {
+     "pmid": "40435133",
+     "year": "2025",
+     "sentence": "Future studies should investigate whether oral vitamin D supplements consumption can improve glycemic control and reduce microvascular complications in these patients."
+    },
+    {
+     "pmid": "40496570",
+     "year": "2025",
+     "sentence": "Further studies are needed to assess the effects of this drugs on long term complications, such as renal impairment, cardiovascular events and all-cause mortality."
+    },
+    {
+     "pmid": "40568559",
+     "year": "2025",
+     "sentence": "Further investigation is needed to corroborate its precise therapeutic effectiveness and identify potential influencing factors."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 1",
+   "papers": 83,
+   "with_gap": 11,
+   "share": 0.133,
+   "vs_disease": 1.25,
+   "examples": [
+    {
+     "pmid": "39809006",
+     "year": "2025",
+     "sentence": "Prospectively conducted studies are still warranted to better estimate the size of the effect of maternal diabetes on autism risk."
+    },
+    {
+     "pmid": "39856531",
+     "year": "2025",
+     "sentence": "Further investigation is needed to explore the impact of these interventions among individuals with type 1 diabetes, gestational diabetes and those living across various global regions."
+    },
+    {
+     "pmid": "39889175",
+     "year": "2025",
+     "sentence": "Future research should further explore the intricate relationships among diabetes, sensory functions, and other factors, as well as the potential effects of diabetes management on sensory health."
+    },
+    {
+     "pmid": "39906747",
+     "year": "2024",
+     "sentence": "While each approach addresses specific challenges in islet transplantation, further research is needed to optimize scalability, immune compatibility, and long-term functionality."
+    },
+    {
+     "pmid": "40225016",
+     "year": "2025",
+     "sentence": "Additional research is warranted to verify the presence of an association between Ps and DM in diverse populations."
+    },
+    {
+     "pmid": "40370441",
+     "year": "2025",
+     "sentence": "Future research should explore Breg heterogeneity, novel markers, and personalized therapies to unlock their full potential."
+    }
+   ]
+  },
+  {
+   "facet": "x:Insulin Resistance",
+   "papers": 61,
+   "with_gap": 8,
+   "share": 0.131,
+   "vs_disease": 1.24,
+   "examples": [
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "39552174",
+     "year": "2025",
+     "sentence": "The impact of reductions in regional and organ fat deposition on T2D risk factors warrants further examination."
+    },
+    {
+     "pmid": "39644489",
+     "year": "2025",
+     "sentence": "As for NAFLD, although preclinical studies indicate that postbiotic administration improves different liver markers, no data obtained in humans have been published so far since all the studies are ongoing clinical trials."
+    },
+    {
+     "pmid": "39773723",
+     "year": "2025",
+     "sentence": "Future research should investigate the pathways linking fatty acid metabolism to vascular insulin resistance, with a focus on how exercise and dietary modifications can be personalized to enhance vascular insulin sensitivity, optimize vascular health, and reduce the risks of type 2 diabetes and asso"
+    },
+    {
+     "pmid": "39824443",
+     "year": "2025",
+     "sentence": "No prior studies have evaluated the effect of lanifibranor on insulin sensitivity at the level of muscle, liver and adipose tissue and its relationship to changes in intrahepatic triglyceride (IHTG) content in insulin-resistant individuals with metabolic dysfunction-associated steatotic liver diseas"
+    },
+    {
+     "pmid": "39855603",
+     "year": "2025",
+     "sentence": "In conclusion, the results of this study indicate that there is limited evidence supporting the effectiveness of silymarin in improving HOMA-IR and FI levels in metabolic diseases, and it generally does not appear to significantly improve these parameters."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 211,
+   "with_gap": 27,
+   "share": 0.128,
+   "vs_disease": 1.21,
+   "examples": [
+    {
+     "pmid": "39552174",
+     "year": "2025",
+     "sentence": "The impact of reductions in regional and organ fat deposition on T2D risk factors warrants further examination."
+    },
+    {
+     "pmid": "39747770",
+     "year": "2025",
+     "sentence": "However, these findings may not extend to individuals with the lowest income and educational attainment who are not typically represented in clinical trials and for whom more research is needed."
+    },
+    {
+     "pmid": "39794008",
+     "year": "2025",
+     "sentence": "Further studies are essential to investigate more conclusively the extent of these beneficial effects."
+    },
+    {
+     "pmid": "39824443",
+     "year": "2025",
+     "sentence": "No prior studies have evaluated the effect of lanifibranor on insulin sensitivity at the level of muscle, liver and adipose tissue and its relationship to changes in intrahepatic triglyceride (IHTG) content in insulin-resistant individuals with metabolic dysfunction-associated steatotic liver diseas"
+    },
+    {
+     "pmid": "39835962",
+     "year": "2025",
+     "sentence": "Further research is needed to explore their effects on hyperuricemic patients, and monitoring serum uric acid levels is recommended."
+    },
+    {
+     "pmid": "39841995",
+     "year": "2025",
+     "sentence": "Although larger studies are warranted, these results suggest that mHealth apps can be a promising tool for improving T2D self-management."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 509,
+   "with_gap": 65,
+   "share": 0.128,
+   "vs_disease": 1.21,
+   "examples": [
+    {
+     "pmid": "39021174",
+     "year": "2025",
+     "sentence": "Despite these insights, the underlying pathophysiological mechanisms remain unclear, highlighting the critical need for further research to validate and expand upon these findings."
+    },
+    {
+     "pmid": "39181497",
+     "year": "2025",
+     "sentence": "However, there are currently little data for clinicians to use in counseling patients in cases of accidental periconceptional exposure."
+    },
+    {
+     "pmid": "39190051",
+     "year": "2025",
+     "sentence": "However, further research is needed to validate these findings and elucidate the underlying mechanisms controlling the effects of metformin on mortality outcomes in individuals with T2DM."
+    },
+    {
+     "pmid": "39313371",
+     "year": "2025",
+     "sentence": "Large prospective cohort studies are needed to validate these findings, and further studies are required in order to elucidate the underlying pathophysiologic mechanisms underlying the association between non-HDL and T2D."
+    },
+    {
+     "pmid": "39322970",
+     "year": "2025",
+     "sentence": "Additional long-term follow-up studies are necessary to further validate these findings."
+    },
+    {
+     "pmid": "39359008",
+     "year": "2025",
+     "sentence": "Future research should focus on the underlying mechanisms that can explain the possible association between ID and T2DM as it allows a more targeted prevention strategy."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 620,
+   "with_gap": 79,
+   "share": 0.127,
+   "vs_disease": 1.21,
+   "examples": [
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "38910079",
+     "year": "2025",
+     "sentence": "Future research is necessary to explain the causes of these differences in cardiometabolic control."
+    },
+    {
+     "pmid": "39181497",
+     "year": "2025",
+     "sentence": "However, there are currently little data for clinicians to use in counseling patients in cases of accidental periconceptional exposure."
+    },
+    {
+     "pmid": "39190051",
+     "year": "2025",
+     "sentence": "However, further research is needed to validate these findings and elucidate the underlying mechanisms controlling the effects of metformin on mortality outcomes in individuals with T2DM."
+    },
+    {
+     "pmid": "39254745",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm effectiveness and safety."
+    },
+    {
+     "pmid": "39300905",
+     "year": "2025",
+     "sentence": "In conclusion, our work enhances the understanding of the antidiabetic activity of Resveratrol, which future studies should experimentally corroborate."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 81,
+   "with_gap": 10,
+   "share": 0.123,
+   "vs_disease": 1.17,
+   "examples": [
+    {
+     "pmid": "38806007",
+     "year": "2025",
+     "sentence": "Further studies are warranted to identify the optimal time and frequency for such analyses."
+    },
+    {
+     "pmid": "39359008",
+     "year": "2025",
+     "sentence": "Future research should focus on the underlying mechanisms that can explain the possible association between ID and T2DM as it allows a more targeted prevention strategy."
+    },
+    {
+     "pmid": "39366019",
+     "year": "2025",
+     "sentence": "Kaplan-Meier plots and log-rank testing further confirmed a statistically significant divergent probability in the need for additional surgery within 1 year between the cohorts (log-rank, p < 0.001)."
+    },
+    {
+     "pmid": "39552174",
+     "year": "2025",
+     "sentence": "The impact of reductions in regional and organ fat deposition on T2D risk factors warrants further examination."
+    },
+    {
+     "pmid": "39803793",
+     "year": "2025",
+     "sentence": "This review highlights the urgent need for more research to address T2DM among Indigenous youth."
+    },
+    {
+     "pmid": "40607228",
+     "year": "2025",
+     "sentence": "Future research should examine underlying mechanisms and evaluate the impact of targeted interventions."
+    }
+   ]
+  },
+  {
+   "facet": "m:microbiome",
+   "papers": 75,
+   "with_gap": 9,
+   "share": 0.12,
+   "vs_disease": 1.14,
+   "examples": [
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "39644489",
+     "year": "2025",
+     "sentence": "As for NAFLD, although preclinical studies indicate that postbiotic administration improves different liver markers, no data obtained in humans have been published so far since all the studies are ongoing clinical trials."
+    },
+    {
+     "pmid": "39861406",
+     "year": "2025",
+     "sentence": "Therefore, additional research is required to clarify mutual interactions in order to use the knowledge in clinical applications."
+    },
+    {
+     "pmid": "39875017",
+     "year": "2025",
+     "sentence": "Although existing studies have suggested that these interventions may delay or even halt the progression of T2DM, most research remained limited to animal models and observational clinical studies, with a lack of high-quality clinical data."
+    },
+    {
+     "pmid": "39886920",
+     "year": "2025",
+     "sentence": "While these findings highlight the potential functional relevance of gut microbiota in T2DM pathogenesis, addressing limitations such as participant matching for confounding factors in future studies could uncover additional significant differences in microbiota composition."
+    },
+    {
+     "pmid": "39897957",
+     "year": "2024",
+     "sentence": "Future research should incorporate age, diet and medication-matched controls, and include functional analysis of these gut microbes."
+    }
+   ]
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 172,
+   "with_gap": 20,
+   "share": 0.116,
+   "vs_disease": 1.1,
+   "examples": [
+    {
+     "pmid": "38910079",
+     "year": "2025",
+     "sentence": "Future research is necessary to explain the causes of these differences in cardiometabolic control."
+    },
+    {
+     "pmid": "39533035",
+     "year": "2025",
+     "sentence": "Further research is needed to establish precise CT cutoff values for clinical use in detecting and monitoring hypertension-related ocular changes."
+    },
+    {
+     "pmid": "39611817",
+     "year": "2025",
+     "sentence": "Yet, whether these mechanisms are implicated in endothelial stiffening in T2D remains unknown."
+    },
+    {
+     "pmid": "39622216",
+     "year": "2025",
+     "sentence": "Further studies are needed to investigate the diagnostic and therapeutic implications of glymphatic dysfunction in T2DM patients with cognitive impairment."
+    },
+    {
+     "pmid": "39760787",
+     "year": "2025",
+     "sentence": "However, T2DM risks are multifactorial, with various contributing factors, further large-scale studies are needed to validate these findings."
+    },
+    {
+     "pmid": "39773723",
+     "year": "2025",
+     "sentence": "Future research should investigate the pathways linking fatty acid metabolism to vascular insulin resistance, with a focus on how exercise and dietary modifications can be personalized to enhance vascular insulin sensitivity, optimize vascular health, and reduce the risks of type 2 diabetes and asso"
+    }
+   ]
+  },
+  {
+   "facet": "m:case_control",
+   "papers": 53,
+   "with_gap": 6,
+   "share": 0.113,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39021174",
+     "year": "2025",
+     "sentence": "Despite these insights, the underlying pathophysiological mechanisms remain unclear, highlighting the critical need for further research to validate and expand upon these findings."
+    },
+    {
+     "pmid": "39467872",
+     "year": "2025",
+     "sentence": "There was little evidence of an increased risk of type 2 diabetes associated with antibiotic exposure 1-10 years prior to diagnosis."
+    },
+    {
+     "pmid": "39809006",
+     "year": "2025",
+     "sentence": "Prospectively conducted studies are still warranted to better estimate the size of the effect of maternal diabetes on autism risk."
+    },
+    {
+     "pmid": "39886920",
+     "year": "2025",
+     "sentence": "While these findings highlight the potential functional relevance of gut microbiota in T2DM pathogenesis, addressing limitations such as participant matching for confounding factors in future studies could uncover additional significant differences in microbiota composition."
+    },
+    {
+     "pmid": "39996348",
+     "year": "2025",
+     "sentence": "Further research is needed to explore these associations in greater depth."
+    },
+    {
+     "pmid": "41121477",
+     "year": "2025",
+     "sentence": "The findings highlight the need for further investigation into the factors influencing vitamin A metabolism in these populations."
+    }
+   ]
+  },
+  {
+   "facet": "q:mortality",
+   "papers": 71,
+   "with_gap": 8,
+   "share": 0.113,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39190051",
+     "year": "2025",
+     "sentence": "However, further research is needed to validate these findings and elucidate the underlying mechanisms controlling the effects of metformin on mortality outcomes in individuals with T2DM."
+    },
+    {
+     "pmid": "39434432",
+     "year": "2025",
+     "sentence": "Future studies should confirm these findings."
+    },
+    {
+     "pmid": "39757744",
+     "year": "2025",
+     "sentence": "The underlying mechanisms warrant further investigation."
+    },
+    {
+     "pmid": "39787148",
+     "year": "2025",
+     "sentence": "Future studies should conduct more detailed subgroup analyses to identify the specific indications for MVPA."
+    },
+    {
+     "pmid": "39798669",
+     "year": "2025",
+     "sentence": "Minority groups may particularly benefit from lignan intake, although further studies are warranted to substantiate this observation."
+    },
+    {
+     "pmid": "39812053",
+     "year": "2025",
+     "sentence": "Further larger studies are needed to evaluate the role of these medications in older adults."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 341,
+   "with_gap": 37,
+   "share": 0.109,
+   "vs_disease": 1.03,
+   "examples": [
+    {
+     "pmid": "38910079",
+     "year": "2025",
+     "sentence": "Future research is necessary to explain the causes of these differences in cardiometabolic control."
+    },
+    {
+     "pmid": "39190051",
+     "year": "2025",
+     "sentence": "However, further research is needed to validate these findings and elucidate the underlying mechanisms controlling the effects of metformin on mortality outcomes in individuals with T2DM."
+    },
+    {
+     "pmid": "39390799",
+     "year": "2025",
+     "sentence": "The findings extend the knowledge on the relationship between ADHD and diabetes and highlight the need for further research to improve treatment."
+    },
+    {
+     "pmid": "39420458",
+     "year": "2025",
+     "sentence": "Further research is warranted to elucidate the underlying mechanisms and develop tailored therapeutic strategies for managing comorbidities in persons with heart failure, particularly in minoritized communities."
+    },
+    {
+     "pmid": "39454546",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these findings."
+    },
+    {
+     "pmid": "39754172",
+     "year": "2025",
+     "sentence": "Further longitudinal and intervention studies are needed to confirm these associations."
+    }
+   ]
+  },
+  {
+   "facet": "m:in_vitro",
+   "papers": 56,
+   "with_gap": 6,
+   "share": 0.107,
+   "vs_disease": 1.01,
+   "examples": [
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "39611817",
+     "year": "2025",
+     "sentence": "Yet, whether these mechanisms are implicated in endothelial stiffening in T2D remains unknown."
+    },
+    {
+     "pmid": "39792250",
+     "year": "2025",
+     "sentence": "DM and AGEs negatively influence the physical and mechanical properties of dentine however, there remains a paucity of evidence and further studies are needed."
+    },
+    {
+     "pmid": "39861406",
+     "year": "2025",
+     "sentence": "Therefore, additional research is required to clarify mutual interactions in order to use the knowledge in clinical applications."
+    },
+    {
+     "pmid": "40862112",
+     "year": "2025",
+     "sentence": "Correlative data suggest that targeting ROS and the CXCL8/CXCR2 pathway may represent potential therapeutic directions, though preclinical validation is warranted."
+    },
+    {
+     "pmid": "41171838",
+     "year": "2025",
+     "sentence": "Randomized controlled trials are needed to confirm these findings."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 482,
+   "with_gap": 50,
+   "share": 0.104,
+   "vs_disease": 0.98,
+   "examples": [
+    {
+     "pmid": "39313371",
+     "year": "2025",
+     "sentence": "Large prospective cohort studies are needed to validate these findings, and further studies are required in order to elucidate the underlying pathophysiologic mechanisms underlying the association between non-HDL and T2D."
+    },
+    {
+     "pmid": "39359008",
+     "year": "2025",
+     "sentence": "Future research should focus on the underlying mechanisms that can explain the possible association between ID and T2DM as it allows a more targeted prevention strategy."
+    },
+    {
+     "pmid": "39390799",
+     "year": "2025",
+     "sentence": "The findings extend the knowledge on the relationship between ADHD and diabetes and highlight the need for further research to improve treatment."
+    },
+    {
+     "pmid": "39420458",
+     "year": "2025",
+     "sentence": "Further research is warranted to elucidate the underlying mechanisms and develop tailored therapeutic strategies for managing comorbidities in persons with heart failure, particularly in minoritized communities."
+    },
+    {
+     "pmid": "39467872",
+     "year": "2025",
+     "sentence": "There was little evidence of an increased risk of type 2 diabetes associated with antibiotic exposure 1-10 years prior to diagnosis."
+    },
+    {
+     "pmid": "39552174",
+     "year": "2025",
+     "sentence": "The impact of reductions in regional and organ fat deposition on T2D risk factors warrants further examination."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 270,
+   "with_gap": 28,
+   "share": 0.104,
+   "vs_disease": 0.98,
+   "examples": [
+    {
+     "pmid": "37395212",
+     "year": "2025",
+     "sentence": "Heterogeneity makes it difficult to compare study outcomes, and the failure to report on key items leaves insufficient information for decision-makers to consider."
+    },
+    {
+     "pmid": "39454546",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these findings."
+    },
+    {
+     "pmid": "39603793",
+     "year": "2025",
+     "sentence": "While exercise can be moderately efficacious under the optimal circumstances of short-term exercise interventions (≤1 year), there is little evidence of its long-term effectiveness, primarily due to poor adherence."
+    },
+    {
+     "pmid": "39644489",
+     "year": "2025",
+     "sentence": "As for NAFLD, although preclinical studies indicate that postbiotic administration improves different liver markers, no data obtained in humans have been published so far since all the studies are ongoing clinical trials."
+    },
+    {
+     "pmid": "39747770",
+     "year": "2025",
+     "sentence": "However, these findings may not extend to individuals with the lowest income and educational attainment who are not typically represented in clinical trials and for whom more research is needed."
+    },
+    {
+     "pmid": "39761916",
+     "year": "2025",
+     "sentence": "Over one-third of recommendations made by the pharmacist to the patients' primary care provider were accepted, which is encouraging in showing the value of this program but suggests further work is needed to act upon them or understand why they are not implemented."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetic Nephropathies",
+   "papers": 100,
+   "with_gap": 10,
+   "share": 0.1,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "39133462",
+     "year": "2025",
+     "sentence": "Future research should address the challenges associated with AI and machine learning in DKD and focus on developing AI-driven tools for clinical practice."
+    },
+    {
+     "pmid": "39991732",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these results and explore the underlying mechanisms."
+    },
+    {
+     "pmid": "40099258",
+     "year": "2025",
+     "sentence": "Future research should focus on enhancing data transparency and standardization, as well as validating these models' generalizability through multicenter studies."
+    },
+    {
+     "pmid": "40123891",
+     "year": "2025",
+     "sentence": "However, further prospective clinical trials are needed to provide more clarity on the prognosis and outcomes of diabetic patients."
+    },
+    {
+     "pmid": "40496556",
+     "year": "2025",
+     "sentence": "These findings raise the possibility that GLP-1RAs may exert renoprotective effects through modulation of CD36-related pathways, although direct mechanistic validation was not performed in this study.sCD36 may serve as a useful biomarker for monitoring DKD progression and therapeutic response, thoug"
+    },
+    {
+     "pmid": "40766296",
+     "year": "2025",
+     "sentence": "Due to the limitations of existing studies, further studies are required to verify the findings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cognitive Dysfunction",
+   "papers": 50,
+   "with_gap": 5,
+   "share": 0.1,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "39622216",
+     "year": "2025",
+     "sentence": "Further studies are needed to investigate the diagnostic and therapeutic implications of glymphatic dysfunction in T2DM patients with cognitive impairment."
+    },
+    {
+     "pmid": "40794775",
+     "year": "2025",
+     "sentence": "Constrained by the quantity and quality of the studies, more high-quality research is still required in the future to further validate this conclusion."
+    },
+    {
+     "pmid": "40831951",
+     "year": "2025",
+     "sentence": "Clinical studies suggest that strict glycemic control combined with behavioral and lifestyle interventions may delay cognitive decline, though their long-term efficacy requires further evidence-based validation."
+    },
+    {
+     "pmid": "40979705",
+     "year": "2025",
+     "sentence": "Whereas, the underlying mechanisms of kidney-brain interaction and effective treatments for DKD-related cognitive decline remain incompletely understood."
+    },
+    {
+     "pmid": "41169480",
+     "year": "2025",
+     "sentence": "While current therapies focus on metabolic and vascular risk reduction, future research should prioritize biomarker discovery, mechanism-driven treatments, and long-term clinical trials to optimize outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 352,
+   "with_gap": 33,
+   "share": 0.094,
+   "vs_disease": 0.89,
+   "examples": [
+    {
+     "pmid": "38421444",
+     "year": "2025",
+     "sentence": "There is still a need for further clinical studies to confirm the in vitro and rodent data, allowing recommendations for EC, particularly in prediabetic and T2D patients."
+    },
+    {
+     "pmid": "39300905",
+     "year": "2025",
+     "sentence": "In conclusion, our work enhances the understanding of the antidiabetic activity of Resveratrol, which future studies should experimentally corroborate."
+    },
+    {
+     "pmid": "39476437",
+     "year": "2025",
+     "sentence": "Limited research has systematically elucidated the beneficial effects of panaxynol from the oxylipins perspective."
+    },
+    {
+     "pmid": "39478285",
+     "year": "2025",
+     "sentence": "However, the role of GRB2 in diabetes and associated complications is largely unknown."
+    },
+    {
+     "pmid": "39611817",
+     "year": "2025",
+     "sentence": "Yet, whether these mechanisms are implicated in endothelial stiffening in T2D remains unknown."
+    },
+    {
+     "pmid": "39773723",
+     "year": "2025",
+     "sentence": "Future research should investigate the pathways linking fatty acid metabolism to vascular insulin resistance, with a focus on how exercise and dietary modifications can be personalized to enhance vascular insulin sensitivity, optimize vascular health, and reduce the risks of type 2 diabetes and asso"
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 1162,
+   "with_gap": 104,
+   "share": 0.09,
+   "vs_disease": 0.85,
+   "examples": [
+    {
+     "pmid": "38910079",
+     "year": "2025",
+     "sentence": "Future research is necessary to explain the causes of these differences in cardiometabolic control."
+    },
+    {
+     "pmid": "39021174",
+     "year": "2025",
+     "sentence": "Despite these insights, the underlying pathophysiological mechanisms remain unclear, highlighting the critical need for further research to validate and expand upon these findings."
+    },
+    {
+     "pmid": "39190051",
+     "year": "2025",
+     "sentence": "However, further research is needed to validate these findings and elucidate the underlying mechanisms controlling the effects of metformin on mortality outcomes in individuals with T2DM."
+    },
+    {
+     "pmid": "39359008",
+     "year": "2025",
+     "sentence": "Future research should focus on the underlying mechanisms that can explain the possible association between ID and T2DM as it allows a more targeted prevention strategy."
+    },
+    {
+     "pmid": "39366019",
+     "year": "2025",
+     "sentence": "Kaplan-Meier plots and log-rank testing further confirmed a statistically significant divergent probability in the need for additional surgery within 1 year between the cohorts (log-rank, p < 0.001)."
+    },
+    {
+     "pmid": "39390799",
+     "year": "2025",
+     "sentence": "The findings extend the knowledge on the relationship between ADHD and diabetes and highlight the need for further research to improve treatment."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 166,
+   "with_gap": 15,
+   "share": 0.09,
+   "vs_disease": 0.86,
+   "examples": [
+    {
+     "pmid": "39454546",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these findings."
+    },
+    {
+     "pmid": "39622216",
+     "year": "2025",
+     "sentence": "Further studies are needed to investigate the diagnostic and therapeutic implications of glymphatic dysfunction in T2DM patients with cognitive impairment."
+    },
+    {
+     "pmid": "39779825",
+     "year": "2025",
+     "sentence": "Future studies are needed to confirm these findings and to identify the mechanism of action."
+    },
+    {
+     "pmid": "40029895",
+     "year": "2025",
+     "sentence": "Future work should include health care personnel to explore their needs and preferences, and ways such an e-health program may enhance patient interaction without increasing workload and resource use."
+    },
+    {
+     "pmid": "40100791",
+     "year": "2025",
+     "sentence": "The patient similarity-based digital tool requires further work to support PCPs in risk communication to patients with T2DM."
+    },
+    {
+     "pmid": "40190409",
+     "year": "2025",
+     "sentence": "Further longitudinal research is needed to confirm these findings and develop effective interventions."
+    }
+   ]
+  },
+  {
+   "facet": "q:complications",
+   "papers": 875,
+   "with_gap": 78,
+   "share": 0.089,
+   "vs_disease": 0.84,
+   "examples": [
+    {
+     "pmid": "39133462",
+     "year": "2025",
+     "sentence": "Future research should address the challenges associated with AI and machine learning in DKD and focus on developing AI-driven tools for clinical practice."
+    },
+    {
+     "pmid": "39254745",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm effectiveness and safety."
+    },
+    {
+     "pmid": "39322970",
+     "year": "2025",
+     "sentence": "Additional long-term follow-up studies are necessary to further validate these findings."
+    },
+    {
+     "pmid": "39327045",
+     "year": "2025",
+     "sentence": "The increased risk of DR requiring treatment and associated complications in the GLP-1RA group compared to OAD may be due to the transient progression of DR associated with a rapid decrease in HbA1c - a phenomenon not specific to GLP-1RA and warrants further investigation."
+    },
+    {
+     "pmid": "39420458",
+     "year": "2025",
+     "sentence": "Further research is warranted to elucidate the underlying mechanisms and develop tailored therapeutic strategies for managing comorbidities in persons with heart failure, particularly in minoritized communities."
+    },
+    {
+     "pmid": "39434432",
+     "year": "2025",
+     "sentence": "Future studies should confirm these findings."
+    }
+   ]
+  },
+  {
+   "facet": "q:immunology",
+   "papers": 56,
+   "with_gap": 5,
+   "share": 0.089,
+   "vs_disease": 0.85,
+   "examples": [
+    {
+     "pmid": "40370441",
+     "year": "2025",
+     "sentence": "Future research should explore Breg heterogeneity, novel markers, and personalized therapies to unlock their full potential."
+    },
+    {
+     "pmid": "40862112",
+     "year": "2025",
+     "sentence": "Correlative data suggest that targeting ROS and the CXCL8/CXCR2 pathway may represent potential therapeutic directions, though preclinical validation is warranted."
+    },
+    {
+     "pmid": "40933372",
+     "year": "2025",
+     "sentence": "Further research in larger cohorts is needed to confirm these pioneering observations."
+    },
+    {
+     "pmid": "41066365",
+     "year": "2025",
+     "sentence": "The role of PBMC-associated microbiota requires further validation."
+    },
+    {
+     "pmid": "41341586",
+     "year": "2025",
+     "sentence": "We discuss emerging therapeutic strategies targeting γδ T cells or their effector pathways and highlight key knowledge gaps regarding subset-specific functions, dynamic changes during disease progression, and tissue-resident γδ T cell roles."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 147,
+   "with_gap": 13,
+   "share": 0.088,
+   "vs_disease": 0.84,
+   "examples": [
+    {
+     "pmid": "38806007",
+     "year": "2025",
+     "sentence": "Further studies are warranted to identify the optimal time and frequency for such analyses."
+    },
+    {
+     "pmid": "39533035",
+     "year": "2025",
+     "sentence": "Further research is needed to establish precise CT cutoff values for clinical use in detecting and monitoring hypertension-related ocular changes."
+    },
+    {
+     "pmid": "39797595",
+     "year": "2025",
+     "sentence": "In this review, we hoped to clarify the value of C-peptide testing in understanding and managing T2D and to highlight areas where further research is needed."
+    },
+    {
+     "pmid": "39875820",
+     "year": "2025",
+     "sentence": "This hypothesis should be confirmed in future larger studies."
+    },
+    {
+     "pmid": "40123891",
+     "year": "2025",
+     "sentence": "However, further prospective clinical trials are needed to provide more clarity on the prognosis and outcomes of diabetic patients."
+    },
+    {
+     "pmid": "40198175",
+     "year": "2025",
+     "sentence": "Transforming these knowledge gaps into intervention opportunities allows for the development of strategies aimed at optimizing the diagnosis, management and prevention of CV complications in patients with T2D."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "papers": 539,
+   "with_gap": 46,
+   "share": 0.085,
+   "vs_disease": 0.81,
+   "examples": [
+    {
+     "pmid": "39021174",
+     "year": "2025",
+     "sentence": "Despite these insights, the underlying pathophysiological mechanisms remain unclear, highlighting the critical need for further research to validate and expand upon these findings."
+    },
+    {
+     "pmid": "39313371",
+     "year": "2025",
+     "sentence": "Large prospective cohort studies are needed to validate these findings, and further studies are required in order to elucidate the underlying pathophysiologic mechanisms underlying the association between non-HDL and T2D."
+    },
+    {
+     "pmid": "39390799",
+     "year": "2025",
+     "sentence": "The findings extend the knowledge on the relationship between ADHD and diabetes and highlight the need for further research to improve treatment."
+    },
+    {
+     "pmid": "39420458",
+     "year": "2025",
+     "sentence": "Further research is warranted to elucidate the underlying mechanisms and develop tailored therapeutic strategies for managing comorbidities in persons with heart failure, particularly in minoritized communities."
+    },
+    {
+     "pmid": "39476437",
+     "year": "2025",
+     "sentence": "Limited research has systematically elucidated the beneficial effects of panaxynol from the oxylipins perspective."
+    },
+    {
+     "pmid": "39740918",
+     "year": "2025",
+     "sentence": "Major adverse cardiovascular events occurred in three patients (14%), although a clear association with imeglimin remains uncertain."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 82,
+   "with_gap": 7,
+   "share": 0.085,
+   "vs_disease": 0.81,
+   "examples": [
+    {
+     "pmid": "39552174",
+     "year": "2025",
+     "sentence": "The impact of reductions in regional and organ fat deposition on T2D risk factors warrants further examination."
+    },
+    {
+     "pmid": "39859119",
+     "year": "2025",
+     "sentence": "The most important finding of the present study is that circulating 5-HT levels are markedly influenced by T2DM. 5-HT receptor-targeted therapy might be of interest in patients undergoing CABG, but further studies are needed to confirm this hypothesis."
+    },
+    {
+     "pmid": "40162789",
+     "year": "2025",
+     "sentence": "Additional research is needed to establish a standardized protocol for treating this condition."
+    },
+    {
+     "pmid": "40453587",
+     "year": "2025",
+     "sentence": "The determinants of elevated pancreatic activity on SSTR-PET remain unclear, prompting investigation into the association between pancreatic radioligand uptake and diabetic status."
+    },
+    {
+     "pmid": "41064888",
+     "year": "2025",
+     "sentence": "This review aimed to evaluate the main evidence that associates myosteatosis with T2DM, compiling the epidemiological data already available on the subject and the main gaps in the literature."
+    },
+    {
+     "pmid": "41113717",
+     "year": "2025",
+     "sentence": "Future research should focus on the link between abdominal fat accumulation and CVD in this population."
+    }
+   ]
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 215,
+   "with_gap": 18,
+   "share": 0.084,
+   "vs_disease": 0.79,
+   "examples": [
+    {
+     "pmid": "38806007",
+     "year": "2025",
+     "sentence": "Further studies are warranted to identify the optimal time and frequency for such analyses."
+    },
+    {
+     "pmid": "39300905",
+     "year": "2025",
+     "sentence": "In conclusion, our work enhances the understanding of the antidiabetic activity of Resveratrol, which future studies should experimentally corroborate."
+    },
+    {
+     "pmid": "39889175",
+     "year": "2025",
+     "sentence": "Future research should further explore the intricate relationships among diabetes, sensory functions, and other factors, as well as the potential effects of diabetes management on sensory health."
+    },
+    {
+     "pmid": "39897963",
+     "year": "2024",
+     "sentence": "Future research should explore these associations in greater detail to develop more effective prevention and treatment strategies."
+    },
+    {
+     "pmid": "39928707",
+     "year": "2025",
+     "sentence": "Additional genetic and functional studies are necessary to elucidate the variants' impact in metformin's pharmacological mechanisms."
+    },
+    {
+     "pmid": "40004467",
+     "year": "2025",
+     "sentence": "Larger studies are needed to confirm these associations."
+    }
+   ]
+  },
+  {
+   "facet": "m:transcriptomics",
+   "papers": 60,
+   "with_gap": 5,
+   "share": 0.083,
+   "vs_disease": 0.79,
+   "examples": [
+    {
+     "pmid": "39886920",
+     "year": "2025",
+     "sentence": "While these findings highlight the potential functional relevance of gut microbiota in T2DM pathogenesis, addressing limitations such as participant matching for confounding factors in future studies could uncover additional significant differences in microbiota composition."
+    },
+    {
+     "pmid": "40662549",
+     "year": "2025",
+     "sentence": "Nonetheless, further in-depth biological validation is required to confirm these findings."
+    },
+    {
+     "pmid": "41066365",
+     "year": "2025",
+     "sentence": "The role of PBMC-associated microbiota requires further validation."
+    },
+    {
+     "pmid": "41081092",
+     "year": "2025",
+     "sentence": "These findings underscore the complexity of autophagy-related crosstalk in AD-T2DM comorbidity and highlight the need for further research to clarify their diagnostic and therapeutic potential."
+    },
+    {
+     "pmid": "41306436",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm these findings and explore the molecular mechanisms of SHTX therapy."
+    }
+   ]
+  },
+  {
+   "facet": "x:Glycated Hemoglobin",
+   "papers": 61,
+   "with_gap": 5,
+   "share": 0.082,
+   "vs_disease": 0.78,
+   "examples": [
+    {
+     "pmid": "39390799",
+     "year": "2025",
+     "sentence": "The findings extend the knowledge on the relationship between ADHD and diabetes and highlight the need for further research to improve treatment."
+    },
+    {
+     "pmid": "39740918",
+     "year": "2025",
+     "sentence": "Major adverse cardiovascular events occurred in three patients (14%), although a clear association with imeglimin remains uncertain."
+    },
+    {
+     "pmid": "40386055",
+     "year": "2025",
+     "sentence": "These findings emphasize the importance of individualized treatment strategies and suggest that future research should incorporate additional covariates, such as variations in glycemic response dynamics, to further refine dose optimization and personalized diabetes management."
+    },
+    {
+     "pmid": "40630102",
+     "year": "2025",
+     "sentence": "While the impact of HGI on osteoblast function remains unclear, its significant influence on bone resorption highlights its potential role in the pathogenesis of osteoporosis in T2DM patients."
+    },
+    {
+     "pmid": "40895070",
+     "year": "2025",
+     "sentence": "These findings support incorporating peer support into diabetes care and underscore the need for further research with larger samples and standardized protocols."
+    }
+   ]
+  },
+  {
+   "facet": "x:Exercise",
+   "papers": 51,
+   "with_gap": 4,
+   "share": 0.078,
+   "vs_disease": 0.74,
+   "examples": [
+    {
+     "pmid": "39773723",
+     "year": "2025",
+     "sentence": "Future research should investigate the pathways linking fatty acid metabolism to vascular insulin resistance, with a focus on how exercise and dietary modifications can be personalized to enhance vascular insulin sensitivity, optimize vascular health, and reduce the risks of type 2 diabetes and asso"
+    },
+    {
+     "pmid": "39787148",
+     "year": "2025",
+     "sentence": "Future studies should conduct more detailed subgroup analyses to identify the specific indications for MVPA."
+    },
+    {
+     "pmid": "39797630",
+     "year": "2025",
+     "sentence": "There is a need for further studies to support our preliminary findings."
+    },
+    {
+     "pmid": "40792010",
+     "year": "2025",
+     "sentence": "Future studies should focus on long-term outcomes and personalized exercise strategies."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 57,
+   "with_gap": 4,
+   "share": 0.07,
+   "vs_disease": 0.66,
+   "examples": [
+    {
+     "pmid": "39753739",
+     "year": "2025",
+     "sentence": "Further studies are warranted for validation and gender-specific insights."
+    },
+    {
+     "pmid": "40786169",
+     "year": "2025",
+     "sentence": "Research has shown that the act of working overnight is linked to an increased likelihood of developing type 2 diabetes mellitus (T2DM), despite the fact that the exact reasons for this connection remain unclear."
+    },
+    {
+     "pmid": "40895616",
+     "year": "2025",
+     "sentence": "While the model demonstrated good performance, external validation is still required to confirm its generalizability."
+    },
+    {
+     "pmid": "41669242",
+     "year": "2025",
+     "sentence": "This mini-review discusses current research gaps and provides insights into potential interventions for the widespread epidemic of Type 1 and Type 2 diabetes."
+    }
+   ]
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 104,
+   "with_gap": 7,
+   "share": 0.067,
+   "vs_disease": 0.64,
+   "examples": [
+    {
+     "pmid": "40070107",
+     "year": "2025",
+     "sentence": "However, the cellular basis underlying sensory loss in DPN remains unclear."
+    },
+    {
+     "pmid": "40123891",
+     "year": "2025",
+     "sentence": "However, further prospective clinical trials are needed to provide more clarity on the prognosis and outcomes of diabetic patients."
+    },
+    {
+     "pmid": "40469436",
+     "year": "2025",
+     "sentence": "The results of this review emphasise the paucity of research investigating gestational and type 1 diabetes mellitus intestinal metabolic perturbations."
+    },
+    {
+     "pmid": "40933372",
+     "year": "2025",
+     "sentence": "Further research in larger cohorts is needed to confirm these pioneering observations."
+    },
+    {
+     "pmid": "41004015",
+     "year": "2025",
+     "sentence": "Future research should focus on elucidating crowding mechanisms, developing in vivo models, and exploring therapeutic interventions targeting macromolecular crowding."
+    },
+    {
+     "pmid": "41212880",
+     "year": "2025",
+     "sentence": "As the impact of cemtirestat on the skeletal system in an animal model of type 2 diabetes mellitus (T2DM) is still unknown, our study first investigated its effect on impaired bone health in Zucker diabetic fatty (ZDF) rats."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Experimental",
+   "papers": 92,
+   "with_gap": 6,
+   "share": 0.065,
+   "vs_disease": 0.62,
+   "examples": [
+    {
+     "pmid": "39856432",
+     "year": "2025",
+     "sentence": "However, the cardioprotective mechanism of semaglutide, especially its direct effects on cardiomyocytes (CMs), is not fully understood."
+    },
+    {
+     "pmid": "40070107",
+     "year": "2025",
+     "sentence": "However, the cellular basis underlying sensory loss in DPN remains unclear."
+    },
+    {
+     "pmid": "40331141",
+     "year": "2025",
+     "sentence": "Further prospective clinical studies are needed to show how bariatric surgery affects infertility in patients with TIIDM."
+    },
+    {
+     "pmid": "41172483",
+     "year": "2025",
+     "sentence": "Future studies should explore sustained delivery approaches to enhance long-term outcomes."
+    },
+    {
+     "pmid": "41212880",
+     "year": "2025",
+     "sentence": "As the impact of cemtirestat on the skeletal system in an animal model of type 2 diabetes mellitus (T2DM) is still unknown, our study first investigated its effect on impaired bone health in Zucker diabetic fatty (ZDF) rats."
+    },
+    {
+     "pmid": "41306436",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm these findings and explore the molecular mechanisms of SHTX therapy."
+    }
+   ]
+  },
+  {
+   "facet": "x:Blood Glucose",
+   "papers": 139,
+   "with_gap": 8,
+   "share": 0.058,
+   "vs_disease": 0.54,
+   "examples": [
+    {
+     "pmid": "39825477",
+     "year": "2025",
+     "sentence": "Further research is warranted to evaluate long-term outcomes of similar interventions."
+    },
+    {
+     "pmid": "39847352",
+     "year": "2025",
+     "sentence": "Further work is needed to validate this risk categorization tool for different populations."
+    },
+    {
+     "pmid": "40496369",
+     "year": "2025",
+     "sentence": "Further research is required to explore how febuxostat enhances insulin sensitivity."
+    },
+    {
+     "pmid": "40496570",
+     "year": "2025",
+     "sentence": "Further studies are needed to assess the effects of this drugs on long term complications, such as renal impairment, cardiovascular events and all-cause mortality."
+    },
+    {
+     "pmid": "40568559",
+     "year": "2025",
+     "sentence": "Further investigation is needed to corroborate its precise therapeutic effectiveness and identify potential influencing factors."
+    },
+    {
+     "pmid": "41458543",
+     "year": "2025",
+     "sentence": "These findings suggest potential clinical utility for risk stratification, although the overall predictive gain was moderate and requires further validation."
+    }
+   ]
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 196,
+   "with_gap": 11,
+   "share": 0.056,
+   "vs_disease": 0.53,
+   "examples": [
+    {
+     "pmid": "39476437",
+     "year": "2025",
+     "sentence": "Limited research has systematically elucidated the beneficial effects of panaxynol from the oxylipins perspective."
+    },
+    {
+     "pmid": "39611817",
+     "year": "2025",
+     "sentence": "Yet, whether these mechanisms are implicated in endothelial stiffening in T2D remains unknown."
+    },
+    {
+     "pmid": "39856432",
+     "year": "2025",
+     "sentence": "However, the cardioprotective mechanism of semaglutide, especially its direct effects on cardiomyocytes (CMs), is not fully understood."
+    },
+    {
+     "pmid": "39861406",
+     "year": "2025",
+     "sentence": "Therefore, additional research is required to clarify mutual interactions in order to use the knowledge in clinical applications."
+    },
+    {
+     "pmid": "39875017",
+     "year": "2025",
+     "sentence": "Although existing studies have suggested that these interventions may delay or even halt the progression of T2DM, most research remained limited to animal models and observational clinical studies, with a lack of high-quality clinical data."
+    },
+    {
+     "pmid": "40070107",
+     "year": "2025",
+     "sentence": "However, the cellular basis underlying sensory loss in DPN remains unclear."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 56,
+   "with_gap": 3,
+   "share": 0.054,
+   "vs_disease": 0.51,
+   "examples": [
+    {
+     "pmid": "40029895",
+     "year": "2025",
+     "sentence": "Future work should include health care personnel to explore their needs and preferences, and ways such an e-health program may enhance patient interaction without increasing workload and resource use."
+    },
+    {
+     "pmid": "40100791",
+     "year": "2025",
+     "sentence": "The patient similarity-based digital tool requires further work to support PCPs in risk communication to patients with T2DM."
+    },
+    {
+     "pmid": "41140367",
+     "year": "2025",
+     "sentence": "Given the high burden of infection in this population, these associations deserve further research."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cardiovascular Diseases",
+   "papers": 120,
+   "with_gap": 6,
+   "share": 0.05,
+   "vs_disease": 0.47,
+   "examples": [
+    {
+     "pmid": "39751188",
+     "year": "2025",
+     "sentence": "Whether cardiovascular benefits will be found with dual GLP-1/GIP receptor agonists remains uncertain, and the contribution of GIP receptor activation to cardiovascular risk has not been established."
+    },
+    {
+     "pmid": "39806559",
+     "year": "2025",
+     "sentence": "These findings suggest that there may be risks associated with the combined use of these treatments and highlight the need for further research into this possible complication with regard to treatment."
+    },
+    {
+     "pmid": "40198175",
+     "year": "2025",
+     "sentence": "Transforming these knowledge gaps into intervention opportunities allows for the development of strategies aimed at optimizing the diagnosis, management and prevention of CV complications in patients with T2D."
+    },
+    {
+     "pmid": "40798974",
+     "year": "2025",
+     "sentence": "While the findings suggest improved accessibility and real-world applicability, further comparative trials with injectables, extended follow-up, and cost-effectiveness studies are essential."
+    },
+    {
+     "pmid": "41113717",
+     "year": "2025",
+     "sentence": "Future research should focus on the link between abdominal fat accumulation and CVD in this population."
+    },
+    {
+     "pmid": "41195203",
+     "year": "2025",
+     "sentence": "Further research is warranted to assess its value in the detection of early-stage CAN."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetic Retinopathy",
+   "papers": 60,
+   "with_gap": 3,
+   "share": 0.05,
+   "vs_disease": 0.47,
+   "examples": [
+    {
+     "pmid": "39327045",
+     "year": "2025",
+     "sentence": "The increased risk of DR requiring treatment and associated complications in the GLP-1RA group compared to OAD may be due to the transient progression of DR associated with a rapid decrease in HbA1c - a phenomenon not specific to GLP-1RA and warrants further investigation."
+    },
+    {
+     "pmid": "40862120",
+     "year": "2025",
+     "sentence": "Further validation in prospective cohorts is needed to refine this framework before considering clinical applications."
+    },
+    {
+     "pmid": "41518160",
+     "year": "2025",
+     "sentence": "External validation, preanalytical standardization, and prospective outcome studies are needed."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 83,
+   "with_gap": 4,
+   "share": 0.048,
+   "vs_disease": 0.46,
+   "examples": [
+    {
+     "pmid": "39133462",
+     "year": "2025",
+     "sentence": "Future research should address the challenges associated with AI and machine learning in DKD and focus on developing AI-driven tools for clinical practice."
+    },
+    {
+     "pmid": "39841995",
+     "year": "2025",
+     "sentence": "Although larger studies are warranted, these results suggest that mHealth apps can be a promising tool for improving T2D self-management."
+    },
+    {
+     "pmid": "40099258",
+     "year": "2025",
+     "sentence": "Future research should focus on enhancing data transparency and standardization, as well as validating these models' generalizability through multicenter studies."
+    },
+    {
+     "pmid": "41334441",
+     "year": "2025",
+     "sentence": "Risk scores showed great performance in predicting T2D and CHD, but longitudinal data are required to provide evidence for disease risk."
+    }
+   ]
+  }
+ ]
+}
