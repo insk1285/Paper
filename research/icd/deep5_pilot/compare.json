@@ -1,0 +1,266 @@
+{
+ "version": "deep5-v2",
+ "diseases": [
+  "CKD",
+  "DEP",
+  "HTN",
+  "OA",
+  "T2D"
+ ],
+ "holes_subheading_vs_others": {
+  "HTN": [
+   {
+    "row": "diagnosis",
+    "method": "transcriptomics",
+    "observed": 1,
+    "expected": 6.9,
+    "ratio": 0.146,
+    "papers_in_row": 239,
+    "other_rate": 0.029
+   },
+   {
+    "row": "metabolism",
+    "method": "machine_learning",
+    "observed": 1,
+    "expected": 5.6,
+    "ratio": 0.18,
+    "papers_in_row": 115,
+    "other_rate": 0.048
+   },
+   {
+    "row": "drug therapy",
+    "method": "economic",
+    "observed": 2,
+    "expected": 9.3,
+    "ratio": 0.214,
+    "papers_in_row": 355,
+    "other_rate": 0.026
+   }
+  ],
+  "T2D": [
+   {
+    "row": "therapy",
+    "method": "imaging",
+    "observed": 0,
+    "expected": 13.4,
+    "ratio": 0.0,
+    "papers_in_row": 270,
+    "other_rate": 0.05
+   },
+   {
+    "row": "prevention & control",
+    "method": "animal_model",
+    "observed": 0,
+    "expected": 10.7,
+    "ratio": 0.0,
+    "papers_in_row": 45,
+    "other_rate": 0.238
+   },
+   {
+    "row": "therapy",
+    "method": "in_vitro",
+    "observed": 1,
+    "expected": 7.8,
+    "ratio": 0.129,
+    "papers_in_row": 270,
+    "other_rate": 0.029
+   },
+   {
+    "row": "genetics",
+    "method": "in_vitro",
+    "observed": 6,
+    "expected": 34.9,
+    "ratio": 0.172,
+    "papers_in_row": 215,
+    "other_rate": 0.162
+   }
+  ],
+  "CKD": [
+   {
+    "row": "therapy",
+    "method": "animal_model",
+    "observed": 2,
+    "expected": 26.0,
+    "ratio": 0.077,
+    "papers_in_row": 354,
+    "other_rate": 0.073
+   },
+   {
+    "row": "therapy",
+    "method": "in_vitro",
+    "observed": 1,
+    "expected": 11.4,
+    "ratio": 0.088,
+    "papers_in_row": 354,
+    "other_rate": 0.032
+   },
+   {
+    "row": "complications",
+    "method": "case_control",
+    "observed": 1,
+    "expected": 8.2,
+    "ratio": 0.122,
+    "papers_in_row": 313,
+    "other_rate": 0.026
+   },
+   {
+    "row": "etiology",
+    "method": "imaging",
+    "observed": 1,
+    "expected": 7.0,
+    "ratio": 0.142,
+    "papers_in_row": 101,
+    "other_rate": 0.069
+   },
+   {
+    "row": "therapy",
+    "method": "transcriptomics",
+    "observed": 1,
+    "expected": 5.7,
+    "ratio": 0.175,
+    "papers_in_row": 354,
+    "other_rate": 0.016
+   },
+   {
+    "row": "complications",
+    "method": "machine_learning",
+    "observed": 3,
+    "expected": 12.3,
+    "ratio": 0.244,
+    "papers_in_row": 313,
+    "other_rate": 0.039
+   }
+  ],
+  "OA": [
+   {
+    "row": "genetics",
+    "method": "case_control",
+    "observed": 0,
+    "expected": 5.7,
+    "ratio": 0.0,
+    "papers_in_row": 92,
+    "other_rate": 0.062
+   },
+   {
+    "row": "drug therapy",
+    "method": "microbiome",
+    "observed": 0,
+    "expected": 5.2,
+    "ratio": 0.0,
+    "papers_in_row": 140,
+    "other_rate": 0.037
+   },
+   {
+    "row": "metabolism",
+    "method": "microbiome",
+    "observed": 1,
+    "expected": 15.7,
+    "ratio": 0.064,
+    "papers_in_row": 165,
+    "other_rate": 0.095
+   },
+   {
+    "row": "drug therapy",
+    "method": "cohort",
+    "observed": 5,
+    "expected": 31.2,
+    "ratio": 0.161,
+    "papers_in_row": 140,
+    "other_rate": 0.223
+   },
+   {
+    "row": "physiopathology",
+    "method": "animal_model",
+    "observed": 2,
+    "expected": 12.2,
+    "ratio": 0.164,
+    "papers_in_row": 123,
+    "other_rate": 0.099
+   },
+   {
+    "row": "drug therapy",
+    "method": "cross_sectional",
+    "observed": 2,
+    "expected": 11.7,
+    "ratio": 0.171,
+    "papers_in_row": 140,
+    "other_rate": 0.083
+   }
+  ],
+  "DEP": [
+   {
+    "row": "drug therapy",
+    "method": "animal_model",
+    "observed": 2,
+    "expected": 12.3,
+    "ratio": 0.163,
+    "papers_in_row": 59,
+    "other_rate": 0.208
+   },
+   {
+    "row": "therapy",
+    "method": "cross_sectional",
+    "observed": 2,
+    "expected": 11.0,
+    "ratio": 0.182,
+    "papers_in_row": 75,
+    "other_rate": 0.147
+   }
+  ]
+ },
+ "holes_context_vs_others": {
+  "HTN": [
+   {
+    "row": "Kidney",
+    "method": "cohort",
+    "observed": 1,
+    "expected": 8.2,
+    "ratio": 0.122,
+    "papers_in_row": 26,
+    "other_rate": 0.315
+   },
+   {
+    "row": "Obesity",
+    "method": "rct",
+    "observed": 1,
+    "expected": 6.3,
+    "ratio": 0.159,
+    "papers_in_row": 34,
+    "other_rate": 0.185
+   }
+  ],
+  "T2D": [
+   {
+    "row": "Cognitive Dysfunction",
+    "method": "rct",
+    "observed": 0,
+    "expected": 9.4,
+    "ratio": 0.0,
+    "papers_in_row": 50,
+    "other_rate": 0.188
+   }
+  ],
+  "CKD": [],
+  "OA": [],
+  "DEP": [
+   {
+    "row": "Magnetic Resonance Imaging",
+    "method": "cohort",
+    "observed": 1,
+    "expected": 9.7,
+    "ratio": 0.103,
+    "papers_in_row": 25,
+    "other_rate": 0.389
+   },
+   {
+    "row": "Gastrointestinal Microbiome",
+    "method": "animal_model",
+    "observed": 1,
+    "expected": 5.6,
+    "ratio": 0.179,
+    "papers_in_row": 11,
+    "other_rate": 0.507
+   }
+  ]
+ }
+}

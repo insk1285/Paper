@@ -1,5 +1,5 @@
 {
- "version": "deep5-v1",
+ "version": "deep5-v2",
  "disease": "DEP",
  "label": "Depressive disorder",
  "icd": "F32-F33",
@@ -492,20 +492,6 @@
    "observed": 1,
    "expected": 8.1,
    "ratio": 0.124
-  },
-  {
-   "row": "child",
-   "method": "narrative_review",
-   "observed": 1,
-   "expected": 6.7,
-   "ratio": 0.15
-  },
-  {
-   "row": "child",
-   "method": "animal_model",
-   "observed": 1,
-   "expected": 4.1,
-   "ratio": 0.243
   }
  ],
  "author_gap_by_facet": [
@@ -1196,5 +1182,794 @@
     }
    ]
   }
- ]
+ ],
+ "matrix_subheading_x_method": {
+  "epidemiology": {
+   "_n": 101,
+   "cohort": 43,
+   "cross_sectional": 33,
+   "machine_learning": 3,
+   "meta_analysis": 14,
+   "microbiome": 1,
+   "in_vitro": 1,
+   "digital_health": 1,
+   "qualitative": 2,
+   "narrative_review": 2,
+   "mendelian_randomization": 1,
+   "rct": 2,
+   "imaging": 1
+  },
+  "etiology": {
+   "_n": 17,
+   "cohort": 9,
+   "animal_model": 1,
+   "narrative_review": 1,
+   "meta_analysis": 5,
+   "microbiome": 1,
+   "rct": 2
+  },
+  "psychology": {
+   "_n": 115,
+   "cross_sectional": 33,
+   "case_control": 2,
+   "rct": 10,
+   "cohort": 27,
+   "meta_analysis": 14,
+   "qualitative": 14,
+   "narrative_review": 8,
+   "microbiome": 1,
+   "in_vitro": 1,
+   "digital_health": 2,
+   "imaging": 1
+  },
+  "therapy": {
+   "_n": 75,
+   "qualitative": 8,
+   "rct": 27,
+   "meta_analysis": 17,
+   "economic": 1,
+   "cohort": 7,
+   "animal_model": 2,
+   "machine_learning": 1,
+   "narrative_review": 7,
+   "cross_sectional": 2,
+   "microbiome": 1,
+   "imaging": 1,
+   "digital_health": 2
+  },
+  "drug therapy": {
+   "_n": 59,
+   "rct": 14,
+   "meta_analysis": 5,
+   "narrative_review": 7,
+   "cohort": 10,
+   "economic": 1,
+   "cross_sectional": 5,
+   "animal_model": 2,
+   "transcriptomics": 1,
+   "pharmacoepi": 1,
+   "gwas": 1,
+   "imaging": 1,
+   "qualitative": 1
+  },
+  "diagnosis": {
+   "_n": 50,
+   "cohort": 17,
+   "case_control": 1,
+   "machine_learning": 11,
+   "meta_analysis": 2,
+   "imaging": 1,
+   "qualitative": 4,
+   "cross_sectional": 11,
+   "narrative_review": 5,
+   "proteomics": 1
+  },
+  "physiopathology": {
+   "_n": 21,
+   "rct": 3,
+   "narrative_review": 3,
+   "cohort": 2,
+   "imaging": 4,
+   "meta_analysis": 3,
+   "animal_model": 1,
+   "cross_sectional": 2,
+   "machine_learning": 1
+  },
+  "ethnology": {
+   "_n": 6,
+   "cross_sectional": 2,
+   "cohort": 1
+  },
+  "mortality": {
+   "_n": 1,
+   "cohort": 1
+  },
+  "blood": {
+   "_n": 20,
+   "cohort": 4,
+   "cross_sectional": 3,
+   "mendelian_randomization": 2,
+   "gwas": 2,
+   "microbiome": 1,
+   "proteomics": 1,
+   "machine_learning": 1,
+   "case_control": 1,
+   "imaging": 1,
+   "meta_analysis": 1,
+   "qualitative": 1
+  },
+  "microbiology": {
+   "_n": 6,
+   "cohort": 1,
+   "microbiome": 6,
+   "epigenetics": 1,
+   "mendelian_randomization": 1,
+   "gwas": 1,
+   "rct": 1,
+   "meta_analysis": 1,
+   "cross_sectional": 1
+  },
+  "metabolism": {
+   "_n": 21,
+   "narrative_review": 5,
+   "meta_analysis": 1,
+   "cross_sectional": 4,
+   "animal_model": 4,
+   "epigenetics": 1,
+   "microbiome": 2,
+   "transcriptomics": 1,
+   "cohort": 1,
+   "rct": 1
+  },
+  "prevention & control": {
+   "_n": 11,
+   "rct": 5,
+   "meta_analysis": 2,
+   "qualitative": 1,
+   "cross_sectional": 1,
+   "narrative_review": 1,
+   "digital_health": 2,
+   "cohort": 1
+  },
+  "diagnostic imaging": {
+   "_n": 5,
+   "imaging": 3,
+   "rct": 1,
+   "cohort": 1,
+   "cross_sectional": 1
+  },
+  "genetics": {
+   "_n": 12,
+   "imaging": 1,
+   "narrative_review": 1,
+   "mendelian_randomization": 5,
+   "gwas": 4,
+   "microbiome": 1,
+   "machine_learning": 1,
+   "transcriptomics": 1,
+   "meta_analysis": 1,
+   "cohort": 1
+  },
+  "pathology": {
+   "_n": 2,
+   "imaging": 1
+  },
+  "immunology": {
+   "_n": 6,
+   "cohort": 1,
+   "microbiome": 1,
+   "case_control": 1,
+   "machine_learning": 1,
+   "qualitative": 1
+  },
+  "nursing": {
+   "_n": 3,
+   "qualitative": 1
+  },
+  "complications": {
+   "_n": 12,
+   "cohort": 3,
+   "meta_analysis": 3,
+   "rct": 2,
+   "narrative_review": 2,
+   "qualitative": 1
+  },
+  "chemically induced": {
+   "_n": 2,
+   "cohort": 2,
+   "microbiome": 1
+  },
+  "economics": {
+   "_n": 1,
+   "cohort": 1,
+   "rct": 1
+  },
+  "diet therapy": {
+   "_n": 1,
+   "rct": 1,
+   "meta_analysis": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Depression": {
+   "_n": 111,
+   "cohort": 22,
+   "meta_analysis": 12,
+   "narrative_review": 10,
+   "microbiome": 5,
+   "machine_learning": 5,
+   "cross_sectional": 25,
+   "rct": 13,
+   "epigenetics": 1,
+   "qualitative": 8,
+   "digital_health": 2,
+   "animal_model": 3,
+   "mendelian_randomization": 2,
+   "gwas": 2,
+   "imaging": 3,
+   "transcriptomics": 1
+  },
+  "Social Support": {
+   "_n": 14,
+   "cross_sectional": 7,
+   "cohort": 2,
+   "narrative_review": 1,
+   "imaging": 1
+  },
+  "COVID-19": {
+   "_n": 10,
+   "cross_sectional": 3,
+   "machine_learning": 1,
+   "cohort": 5,
+   "qualitative": 1,
+   "imaging": 1
+  },
+  "Antidepressive Agents": {
+   "_n": 88,
+   "rct": 16,
+   "cohort": 13,
+   "meta_analysis": 12,
+   "microbiome": 3,
+   "narrative_review": 10,
+   "economic": 2,
+   "machine_learning": 5,
+   "imaging": 8,
+   "epigenetics": 2,
+   "mendelian_randomization": 1,
+   "gwas": 2,
+   "animal_model": 7,
+   "cross_sectional": 1,
+   "transcriptomics": 2,
+   "in_vitro": 2,
+   "proteomics": 1,
+   "pharmacoepi": 1
+  },
+  "Ketamine": {
+   "_n": 31,
+   "rct": 9,
+   "machine_learning": 1,
+   "economic": 1,
+   "cohort": 7,
+   "meta_analysis": 3,
+   "proteomics": 1,
+   "imaging": 1,
+   "narrative_review": 1
+  },
+  "Major Depressive Disorder": {
+   "_n": 399,
+   "meta_analysis": 35,
+   "cohort": 78,
+   "microbiome": 13,
+   "rct": 47,
+   "narrative_review": 20,
+   "imaging": 59,
+   "case_control": 14,
+   "gwas": 16,
+   "cross_sectional": 44,
+   "machine_learning": 38,
+   "metabolomics": 5,
+   "economic": 3,
+   "mendelian_randomization": 16,
+   "transcriptomics": 19,
+   "epigenetics": 3,
+   "animal_model": 18,
+   "proteomics": 4,
+   "qualitative": 6,
+   "single_cell": 4,
+   "in_vitro": 3,
+   "digital_health": 4,
+   "multiomics": 3
+  },
+  "Cognitive Behavioral Therapy": {
+   "_n": 21,
+   "rct": 14,
+   "qualitative": 4,
+   "cross_sectional": 1,
+   "metabolomics": 1,
+   "digital_health": 1,
+   "economic": 1,
+   "cohort": 1,
+   "meta_analysis": 3
+  },
+  "Anxiety Disorders": {
+   "_n": 46,
+   "rct": 8,
+   "qualitative": 2,
+   "meta_analysis": 9,
+   "cross_sectional": 8,
+   "cohort": 9,
+   "mendelian_randomization": 1,
+   "gwas": 1,
+   "metabolomics": 1,
+   "imaging": 4,
+   "machine_learning": 2,
+   "digital_health": 1
+  },
+  "Suicidal Ideation": {
+   "_n": 28,
+   "cross_sectional": 6,
+   "machine_learning": 2,
+   "imaging": 4,
+   "cohort": 5,
+   "rct": 3,
+   "transcriptomics": 2,
+   "meta_analysis": 2
+  },
+  "Suicide": {
+   "_n": 6,
+   "cross_sectional": 1,
+   "case_control": 2,
+   "cohort": 1,
+   "machine_learning": 1,
+   "meta_analysis": 1
+  },
+  "Premenstrual Dysphoric Disorder": {
+   "_n": 12,
+   "cross_sectional": 6,
+   "rct": 3,
+   "cohort": 2,
+   "economic": 1,
+   "narrative_review": 3
+  },
+  "Mobile Applications": {
+   "_n": 9,
+   "rct": 4,
+   "qualitative": 2,
+   "meta_analysis": 1,
+   "digital_health": 6,
+   "cross_sectional": 2,
+   "cohort": 2
+  },
+  "Internet-Based Intervention": {
+   "_n": 6,
+   "rct": 6,
+   "qualitative": 1,
+   "meta_analysis": 1,
+   "economic": 1
+  },
+  "Pregnancy Complications": {
+   "_n": 22,
+   "meta_analysis": 5,
+   "cohort": 10,
+   "microbiome": 1,
+   "cross_sectional": 5,
+   "rct": 4,
+   "in_vitro": 1,
+   "pharmacoepi": 1
+  },
+  "Anxiety": {
+   "_n": 29,
+   "meta_analysis": 3,
+   "cohort": 12,
+   "rct": 4,
+   "cross_sectional": 5,
+   "narrative_review": 1,
+   "qualitative": 1,
+   "imaging": 1,
+   "machine_learning": 1,
+   "case_control": 1
+  },
+  "Resilience, Psychological": {
+   "_n": 6,
+   "cohort": 1,
+   "digital_health": 1,
+   "rct": 1,
+   "cross_sectional": 1
+  },
+  "Schizophrenia": {
+   "_n": 20,
+   "mendelian_randomization": 1,
+   "gwas": 2,
+   "meta_analysis": 1,
+   "case_control": 1,
+   "microbiome": 1,
+   "machine_learning": 5,
+   "cohort": 5,
+   "imaging": 3,
+   "transcriptomics": 1,
+   "single_cell": 1,
+   "narrative_review": 1
+  },
+  "Psychiatric Status Rating Scales": {
+   "_n": 9,
+   "cohort": 2,
+   "qualitative": 1,
+   "cross_sectional": 2
+  },
+  "Magnetic Resonance Imaging": {
+   "_n": 25,
+   "imaging": 17,
+   "rct": 3,
+   "meta_analysis": 2,
+   "machine_learning": 6,
+   "mendelian_randomization": 1,
+   "gwas": 2,
+   "cross_sectional": 1,
+   "transcriptomics": 1,
+   "single_cell": 1,
+   "cohort": 1
+  },
+  "Brain": {
+   "_n": 57,
+   "imaging": 31,
+   "cohort": 6,
+   "cross_sectional": 4,
+   "epigenetics": 1,
+   "microbiome": 2,
+   "rct": 3,
+   "gwas": 1,
+   "transcriptomics": 4,
+   "single_cell": 1,
+   "case_control": 1,
+   "narrative_review": 3,
+   "mendelian_randomization": 1,
+   "machine_learning": 6,
+   "metabolomics": 1,
+   "meta_analysis": 2
+  },
+  "Nerve Net": {
+   "_n": 24,
+   "imaging": 13,
+   "rct": 3,
+   "meta_analysis": 1,
+   "cross_sectional": 1,
+   "cohort": 2,
+   "transcriptomics": 2,
+   "machine_learning": 3
+  },
+  "Stress, Psychological": {
+   "_n": 18,
+   "machine_learning": 2,
+   "rct": 3,
+   "cross_sectional": 4,
+   "cohort": 2,
+   "in_vitro": 1,
+   "transcriptomics": 1,
+   "animal_model": 2,
+   "narrative_review": 1,
+   "case_control": 1,
+   "digital_health": 1
+  },
+  "Mental Health": {
+   "_n": 14,
+   "cohort": 4,
+   "in_vitro": 1,
+   "cross_sectional": 6,
+   "rct": 1,
+   "meta_analysis": 2,
+   "qualitative": 1
+  },
+  "Reward": {
+   "_n": 6,
+   "animal_model": 1,
+   "imaging": 3,
+   "cohort": 1
+  },
+  "Electroencephalography": {
+   "_n": 14,
+   "meta_analysis": 1,
+   "cohort": 2,
+   "imaging": 1,
+   "machine_learning": 5,
+   "economic": 1
+  },
+  "Anhedonia": {
+   "_n": 14,
+   "cohort": 1,
+   "imaging": 5,
+   "animal_model": 1,
+   "cross_sectional": 3
+  },
+  "Adverse Childhood Experiences": {
+   "_n": 10,
+   "cohort": 2,
+   "rct": 1,
+   "case_control": 1,
+   "cross_sectional": 1,
+   "imaging": 1
+  },
+  "Stress Disorders, Post-Traumatic": {
+   "_n": 11,
+   "rct": 2,
+   "cross_sectional": 5,
+   "imaging": 1,
+   "cohort": 2,
+   "qualitative": 1
+  },
+  "Biomarkers": {
+   "_n": 7,
+   "cohort": 3,
+   "rct": 1,
+   "imaging": 1,
+   "machine_learning": 1,
+   "proteomics": 1,
+   "meta_analysis": 1,
+   "narrative_review": 1
+  },
+  "Sleep Wake Disorders": {
+   "_n": 6,
+   "cohort": 2,
+   "animal_model": 1,
+   "cross_sectional": 2,
+   "transcriptomics": 1,
+   "microbiome": 1
+  },
+  "Multifactorial Inheritance": {
+   "_n": 6,
+   "gwas": 3,
+   "imaging": 2,
+   "cohort": 1,
+   "cross_sectional": 1
+  },
+  "Genetic Predisposition to Disease": {
+   "_n": 7,
+   "gwas": 3,
+   "imaging": 1,
+   "cross_sectional": 1,
+   "mendelian_randomization": 2,
+   "meta_analysis": 1,
+   "case_control": 1,
+   "cohort": 1,
+   "transcriptomics": 1
+  },
+  "Default Mode Network": {
+   "_n": 6,
+   "meta_analysis": 1,
+   "imaging": 4,
+   "rct": 3
+  },
+  "Bipolar Disorder": {
+   "_n": 36,
+   "meta_analysis": 5,
+   "imaging": 6,
+   "cross_sectional": 2,
+   "machine_learning": 5,
+   "proteomics": 1,
+   "cohort": 11,
+   "gwas": 4,
+   "narrative_review": 3,
+   "transcriptomics": 1,
+   "single_cell": 1,
+   "case_control": 3,
+   "mendelian_randomization": 1,
+   "rct": 1
+  },
+  "Cerebral Cortex": {
+   "_n": 14,
+   "imaging": 12,
+   "machine_learning": 2,
+   "gwas": 1,
+   "cross_sectional": 3,
+   "cohort": 4,
+   "mendelian_randomization": 1,
+   "meta_analysis": 1
+  },
+  "Electroconvulsive Therapy": {
+   "_n": 17,
+   "rct": 2,
+   "cohort": 8,
+   "imaging": 3,
+   "meta_analysis": 1,
+   "narrative_review": 1
+  },
+  "Transcranial Magnetic Stimulation": {
+   "_n": 22,
+   "imaging": 3,
+   "rct": 6,
+   "qualitative": 2,
+   "cross_sectional": 1,
+   "meta_analysis": 2,
+   "animal_model": 1,
+   "cohort": 1
+  },
+  "Mental Disorders": {
+   "_n": 10,
+   "mendelian_randomization": 3,
+   "gwas": 4,
+   "meta_analysis": 2,
+   "narrative_review": 1,
+   "imaging": 1,
+   "transcriptomics": 1,
+   "single_cell": 1,
+   "metabolomics": 1,
+   "case_control": 1,
+   "cohort": 3,
+   "cross_sectional": 1
+  },
+  "Attention Deficit Disorder with Hyperactivity": {
+   "_n": 6,
+   "mendelian_randomization": 1,
+   "gwas": 1,
+   "meta_analysis": 3,
+   "narrative_review": 1,
+   "machine_learning": 1,
+   "cross_sectional": 1
+  },
+  "Mendelian Randomization Analysis": {
+   "_n": 7,
+   "mendelian_randomization": 7,
+   "gwas": 4,
+   "meta_analysis": 1,
+   "microbiome": 1,
+   "proteomics": 1,
+   "cohort": 2
+  },
+  "Machine Learning": {
+   "_n": 17,
+   "transcriptomics": 1,
+   "machine_learning": 17,
+   "imaging": 2,
+   "cohort": 5,
+   "proteomics": 1,
+   "rct": 1,
+   "economic": 1,
+   "cross_sectional": 1,
+   "case_control": 1
+  },
+  "Selective Serotonin Reuptake Inhibitors": {
+   "_n": 10,
+   "meta_analysis": 3,
+   "cohort": 2,
+   "imaging": 1,
+   "rct": 4,
+   "metabolomics": 1
+  },
+  "Exercise Therapy": {
+   "_n": 8,
+   "rct": 6,
+   "narrative_review": 1,
+   "meta_analysis": 4,
+   "digital_health": 1
+  },
+  "Gastrointestinal Microbiome": {
+   "_n": 11,
+   "cohort": 2,
+   "microbiome": 10,
+   "animal_model": 1,
+   "meta_analysis": 2,
+   "case_control": 1,
+   "machine_learning": 2,
+   "narrative_review": 1,
+   "rct": 2,
+   "epigenetics": 1,
+   "mendelian_randomization": 1,
+   "gwas": 1,
+   "cross_sectional": 1
+  },
+  "Mothers": {
+   "_n": 33,
+   "rct": 1,
+   "cohort": 11,
+   "digital_health": 1,
+   "cross_sectional": 13,
+   "qualitative": 2,
+   "meta_analysis": 3,
+   "machine_learning": 1
+  },
+  "Gray Matter": {
+   "_n": 7,
+   "imaging": 3,
+   "cohort": 2
+  },
+  "Suicide, Attempted": {
+   "_n": 11,
+   "imaging": 4,
+   "cross_sectional": 4,
+   "machine_learning": 1,
+   "cohort": 2,
+   "metabolomics": 1
+  },
+  "Cognitive Dysfunction": {
+   "_n": 10,
+   "cross_sectional": 2,
+   "rct": 3,
+   "meta_analysis": 2,
+   "cohort": 1,
+   "digital_health": 1,
+   "machine_learning": 1
+  },
+  "Cognition": {
+   "_n": 11,
+   "cross_sectional": 1,
+   "imaging": 3,
+   "cohort": 2,
+   "rct": 1,
+   "meta_analysis": 1
+  },
+  "Sleep Initiation and Maintenance Disorders": {
+   "_n": 8,
+   "cohort": 2,
+   "cross_sectional": 1,
+   "rct": 3,
+   "meta_analysis": 2,
+   "digital_health": 1,
+   "imaging": 1
+  },
+  "Prefrontal Cortex": {
+   "_n": 8,
+   "imaging": 3,
+   "machine_learning": 1,
+   "animal_model": 1,
+   "meta_analysis": 1,
+   "rct": 1
+  },
+  "Global Health": {
+   "_n": 6,
+   "cohort": 2
+  },
+  "Global Burden of Disease": {
+   "_n": 7,
+   "cohort": 3
+  },
+  "Exercise": {
+   "_n": 9,
+   "cross_sectional": 1,
+   "rct": 5,
+   "meta_analysis": 4,
+   "digital_health": 1
+  },
+  "Transcranial Direct Current Stimulation": {
+   "_n": 10,
+   "rct": 8,
+   "meta_analysis": 2,
+   "cohort": 1,
+   "machine_learning": 1
+  },
+  "White Matter": {
+   "_n": 7,
+   "cohort": 4,
+   "rct": 1,
+   "cross_sectional": 3,
+   "imaging": 4
+  },
+  "Postpartum Period": {
+   "_n": 18,
+   "animal_model": 2,
+   "cohort": 2,
+   "cross_sectional": 7,
+   "narrative_review": 1,
+   "meta_analysis": 2,
+   "qualitative": 1,
+   "case_control": 1
+  },
+  "Psychotic Disorders": {
+   "_n": 8,
+   "gwas": 1,
+   "cohort": 2,
+   "qualitative": 2
+  },
+  "Outcome Assessment, Health Care": {
+   "_n": 10,
+   "rct": 4,
+   "cohort": 2
+  },
+  "Connectome": {
+   "_n": 8,
+   "imaging": 5,
+   "meta_analysis": 1,
+   "cross_sectional": 1,
+   "cohort": 1,
+   "machine_learning": 1
+  }
+ }
 }

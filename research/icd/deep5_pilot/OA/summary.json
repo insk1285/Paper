@@ -1,5 +1,5 @@
 {
- "version": "deep5-v1",
+ "version": "deep5-v2",
  "disease": "OA",
  "label": "Osteoarthritis",
  "icd": "M15-M19",
@@ -746,27 +746,6 @@
   }
  ],
  "holes_population_x_method": [
-  {
-   "row": "older",
-   "method": "narrative_review",
-   "observed": 0,
-   "expected": 26.4,
-   "ratio": 0.0
-  },
-  {
-   "row": "older",
-   "method": "animal_model",
-   "observed": 2,
-   "expected": 64.7,
-   "ratio": 0.031
-  },
-  {
-   "row": "older",
-   "method": "in_vitro",
-   "observed": 4,
-   "expected": 42.5,
-   "ratio": 0.094
-  },
   {
    "row": "older",
    "method": "mendelian_randomization",
@@ -1687,5 +1666,940 @@
     }
    ]
   }
- ]
+ ],
+ "matrix_subheading_x_method": {
+  "diagnostic imaging": {
+   "_n": 99,
+   "cross_sectional": 12,
+   "cohort": 26,
+   "imaging": 51,
+   "economic": 1,
+   "machine_learning": 19,
+   "animal_model": 4,
+   "meta_analysis": 2,
+   "rct": 6,
+   "narrative_review": 1,
+   "case_control": 1
+  },
+  "epidemiology": {
+   "_n": 68,
+   "cross_sectional": 31,
+   "cohort": 28,
+   "mendelian_randomization": 6,
+   "gwas": 4,
+   "meta_analysis": 5,
+   "imaging": 3,
+   "rct": 1,
+   "machine_learning": 2,
+   "epigenetics": 1,
+   "narrative_review": 1,
+   "microbiome": 1
+  },
+  "physiopathology": {
+   "_n": 123,
+   "cross_sectional": 18,
+   "digital_health": 5,
+   "meta_analysis": 16,
+   "imaging": 14,
+   "rct": 28,
+   "qualitative": 4,
+   "transcriptomics": 1,
+   "single_cell": 1,
+   "animal_model": 2,
+   "case_control": 2,
+   "cohort": 21,
+   "in_vitro": 1,
+   "machine_learning": 5,
+   "narrative_review": 3,
+   "economic": 2
+  },
+  "complications": {
+   "_n": 63,
+   "cross_sectional": 11,
+   "narrative_review": 1,
+   "meta_analysis": 7,
+   "rct": 15,
+   "cohort": 14,
+   "case_control": 3,
+   "animal_model": 4,
+   "transcriptomics": 1,
+   "proteomics": 1,
+   "single_cell": 1,
+   "spatial": 1,
+   "in_vitro": 2,
+   "imaging": 10,
+   "microbiome": 1,
+   "mendelian_randomization": 1,
+   "machine_learning": 2
+  },
+  "surgery": {
+   "_n": 163,
+   "meta_analysis": 16,
+   "cross_sectional": 12,
+   "rct": 23,
+   "economic": 2,
+   "imaging": 19,
+   "cohort": 52,
+   "animal_model": 2,
+   "qualitative": 1,
+   "narrative_review": 6,
+   "case_control": 1,
+   "machine_learning": 4,
+   "in_vitro": 1,
+   "mendelian_randomization": 1
+  },
+  "therapy": {
+   "_n": 167,
+   "digital_health": 7,
+   "qualitative": 10,
+   "narrative_review": 29,
+   "rct": 50,
+   "economic": 6,
+   "cohort": 10,
+   "meta_analysis": 37,
+   "animal_model": 28,
+   "transcriptomics": 8,
+   "in_vitro": 21,
+   "imaging": 15,
+   "multiomics": 1,
+   "machine_learning": 2,
+   "microbiome": 4,
+   "cross_sectional": 8,
+   "proteomics": 1,
+   "single_cell": 2
+  },
+  "etiology": {
+   "_n": 48,
+   "cohort": 9,
+   "cross_sectional": 3,
+   "imaging": 7,
+   "animal_model": 14,
+   "narrative_review": 7,
+   "metabolomics": 2,
+   "transcriptomics": 2,
+   "in_vitro": 5,
+   "mendelian_randomization": 3,
+   "gwas": 3,
+   "case_control": 1,
+   "rct": 2,
+   "meta_analysis": 2,
+   "microbiome": 1,
+   "machine_learning": 1
+  },
+  "economics": {
+   "_n": 6,
+   "imaging": 1,
+   "economic": 4,
+   "rct": 3,
+   "meta_analysis": 1
+  },
+  "drug therapy": {
+   "_n": 140,
+   "imaging": 8,
+   "economic": 2,
+   "animal_model": 66,
+   "narrative_review": 15,
+   "in_vitro": 45,
+   "cohort": 5,
+   "meta_analysis": 7,
+   "transcriptomics": 10,
+   "rct": 14,
+   "cross_sectional": 2,
+   "single_cell": 2,
+   "metabolomics": 4,
+   "proteomics": 3,
+   "machine_learning": 2,
+   "mendelian_randomization": 3,
+   "case_control": 1,
+   "multiomics": 1
+  },
+  "metabolism": {
+   "_n": 165,
+   "animal_model": 83,
+   "proteomics": 9,
+   "cross_sectional": 4,
+   "in_vitro": 54,
+   "transcriptomics": 32,
+   "cohort": 4,
+   "single_cell": 18,
+   "narrative_review": 20,
+   "metabolomics": 7,
+   "imaging": 5,
+   "machine_learning": 9,
+   "gwas": 5,
+   "microbiome": 1,
+   "rct": 2,
+   "meta_analysis": 2,
+   "economic": 1,
+   "case_control": 2,
+   "spatial": 3,
+   "multiomics": 7,
+   "mendelian_randomization": 3
+  },
+  "pathology": {
+   "_n": 195,
+   "animal_model": 96,
+   "proteomics": 7,
+   "imaging": 25,
+   "transcriptomics": 30,
+   "in_vitro": 57,
+   "meta_analysis": 1,
+   "single_cell": 14,
+   "narrative_review": 18,
+   "spatial": 4,
+   "machine_learning": 10,
+   "cohort": 11,
+   "metabolomics": 3,
+   "gwas": 2,
+   "rct": 2,
+   "economic": 1,
+   "cross_sectional": 6,
+   "multiomics": 6,
+   "microbiome": 1,
+   "case_control": 1,
+   "mendelian_randomization": 1
+  },
+  "genetics": {
+   "_n": 92,
+   "proteomics": 2,
+   "cross_sectional": 3,
+   "mendelian_randomization": 19,
+   "gwas": 15,
+   "meta_analysis": 4,
+   "transcriptomics": 32,
+   "animal_model": 25,
+   "epigenetics": 3,
+   "in_vitro": 25,
+   "narrative_review": 4,
+   "cohort": 5,
+   "single_cell": 19,
+   "machine_learning": 11,
+   "metabolomics": 1,
+   "spatial": 2,
+   "multiomics": 6,
+   "imaging": 1
+  },
+  "blood": {
+   "_n": 23,
+   "proteomics": 2,
+   "cohort": 5,
+   "cross_sectional": 7,
+   "transcriptomics": 1,
+   "epigenetics": 1,
+   "metabolomics": 2,
+   "animal_model": 2,
+   "mendelian_randomization": 3,
+   "imaging": 1,
+   "gwas": 2,
+   "case_control": 1,
+   "machine_learning": 1
+  },
+  "rehabilitation": {
+   "_n": 30,
+   "cohort": 5,
+   "meta_analysis": 10,
+   "rct": 14,
+   "qualitative": 6,
+   "digital_health": 4,
+   "cross_sectional": 2,
+   "narrative_review": 1,
+   "imaging": 1
+  },
+  "veterinary": {
+   "_n": 4,
+   "imaging": 1,
+   "animal_model": 4,
+   "in_vitro": 1,
+   "transcriptomics": 1,
+   "cohort": 1
+  },
+  "psychology": {
+   "_n": 25,
+   "cohort": 8,
+   "cross_sectional": 8,
+   "qualitative": 2,
+   "digital_health": 2,
+   "rct": 5,
+   "machine_learning": 1,
+   "meta_analysis": 1,
+   "imaging": 1
+  },
+  "ethnology": {
+   "_n": 4,
+   "narrative_review": 1,
+   "cross_sectional": 2
+  },
+  "classification": {
+   "_n": 7,
+   "machine_learning": 3,
+   "meta_analysis": 1,
+   "imaging": 2,
+   "cross_sectional": 2,
+   "cohort": 1,
+   "economic": 1
+  },
+  "diagnosis": {
+   "_n": 58,
+   "imaging": 5,
+   "cohort": 8,
+   "rct": 9,
+   "meta_analysis": 4,
+   "narrative_review": 8,
+   "cross_sectional": 10,
+   "transcriptomics": 5,
+   "machine_learning": 12,
+   "digital_health": 1,
+   "mendelian_randomization": 3,
+   "in_vitro": 4,
+   "gwas": 1,
+   "economic": 2,
+   "case_control": 1,
+   "single_cell": 4,
+   "animal_model": 1
+  },
+  "chemically induced": {
+   "_n": 13,
+   "animal_model": 8,
+   "in_vitro": 5,
+   "cross_sectional": 3,
+   "gwas": 1,
+   "cohort": 3,
+   "epigenetics": 1
+  },
+  "immunology": {
+   "_n": 34,
+   "transcriptomics": 11,
+   "narrative_review": 5,
+   "in_vitro": 4,
+   "animal_model": 11,
+   "proteomics": 2,
+   "single_cell": 7,
+   "spatial": 2,
+   "mendelian_randomization": 1,
+   "meta_analysis": 2,
+   "cross_sectional": 2,
+   "imaging": 1,
+   "machine_learning": 6,
+   "multiomics": 3,
+   "gwas": 1
+  },
+  "mortality": {
+   "_n": 4,
+   "cohort": 3,
+   "cross_sectional": 2,
+   "gwas": 1,
+   "epigenetics": 1
+  },
+  "enzymology": {
+   "_n": 3,
+   "proteomics": 1,
+   "cohort": 1,
+   "animal_model": 1,
+   "in_vitro": 1,
+   "narrative_review": 1
+  },
+  "diet therapy": {
+   "_n": 1,
+   "cross_sectional": 1
+  },
+  "radiotherapy": {
+   "_n": 6,
+   "narrative_review": 3,
+   "animal_model": 1,
+   "cohort": 1,
+   "rct": 1
+  },
+  "prevention & control": {
+   "_n": 5,
+   "animal_model": 4,
+   "in_vitro": 3,
+   "cohort": 1,
+   "narrative_review": 1
+  },
+  "microbiology": {
+   "_n": 7,
+   "microbiome": 6,
+   "rct": 1,
+   "meta_analysis": 1
+  },
+  "virology": {
+   "_n": 1,
+   "mendelian_randomization": 1,
+   "gwas": 1
+  },
+  "urine": {
+   "_n": 1,
+   "mendelian_randomization": 1,
+   "gwas": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Temporomandibular Joint Disorders": {
+   "_n": 12,
+   "cohort": 3,
+   "cross_sectional": 1,
+   "meta_analysis": 2,
+   "imaging": 3,
+   "machine_learning": 1,
+   "animal_model": 5,
+   "in_vitro": 2,
+   "transcriptomics": 1,
+   "rct": 1
+  },
+  "Osteotomy": {
+   "_n": 16,
+   "imaging": 4,
+   "rct": 1,
+   "cohort": 4,
+   "machine_learning": 1,
+   "narrative_review": 1
+  },
+  "Tibia": {
+   "_n": 19,
+   "cohort": 6,
+   "rct": 2,
+   "meta_analysis": 1,
+   "imaging": 4,
+   "machine_learning": 1,
+   "narrative_review": 1
+  },
+  "Quality of Life": {
+   "_n": 17,
+   "digital_health": 2,
+   "qualitative": 1,
+   "animal_model": 1,
+   "in_vitro": 1,
+   "rct": 4,
+   "cross_sectional": 9,
+   "cohort": 3,
+   "machine_learning": 1
+  },
+  "Wrist Joint": {
+   "_n": 8,
+   "cross_sectional": 2,
+   "imaging": 2,
+   "cohort": 2,
+   "rct": 1
+  },
+  "Postoperative Complications": {
+   "_n": 12,
+   "cross_sectional": 1,
+   "cohort": 6,
+   "imaging": 4,
+   "rct": 2
+  },
+  "Chondrocytes": {
+   "_n": 53,
+   "animal_model": 30,
+   "in_vitro": 23,
+   "transcriptomics": 12,
+   "single_cell": 3,
+   "metabolomics": 1,
+   "gwas": 1,
+   "imaging": 2,
+   "narrative_review": 3,
+   "machine_learning": 1,
+   "proteomics": 1,
+   "mendelian_randomization": 1,
+   "multiomics": 1
+  },
+  "Ferroptosis": {
+   "_n": 14,
+   "animal_model": 11,
+   "metabolomics": 2,
+   "transcriptomics": 5,
+   "in_vitro": 5,
+   "narrative_review": 2,
+   "multiomics": 1,
+   "single_cell": 1
+  },
+  "Biomarkers": {
+   "_n": 7,
+   "proteomics": 1,
+   "transcriptomics": 2,
+   "epigenetics": 1,
+   "narrative_review": 1,
+   "cohort": 1,
+   "machine_learning": 2,
+   "single_cell": 1
+  },
+  "Hand Joints": {
+   "_n": 7,
+   "cross_sectional": 1,
+   "cohort": 2,
+   "digital_health": 1,
+   "rct": 1,
+   "economic": 1,
+   "case_control": 1,
+   "qualitative": 1
+  },
+  "Chronic Pain": {
+   "_n": 7,
+   "rct": 3,
+   "economic": 1,
+   "narrative_review": 1,
+   "cohort": 2,
+   "cross_sectional": 1,
+   "imaging": 3
+  },
+  "Arthroplasty, Replacement, Shoulder": {
+   "_n": 12,
+   "imaging": 2,
+   "meta_analysis": 2,
+   "rct": 1,
+   "cohort": 3
+  },
+  "Pain Measurement": {
+   "_n": 12,
+   "cohort": 4,
+   "meta_analysis": 2,
+   "cross_sectional": 3,
+   "case_control": 1,
+   "rct": 1
+  },
+  "Pain Management": {
+   "_n": 16,
+   "cohort": 4,
+   "rct": 11,
+   "in_vitro": 1,
+   "meta_analysis": 4,
+   "imaging": 1,
+   "narrative_review": 1,
+   "cross_sectional": 1
+  },
+  "Magnetic Resonance Imaging": {
+   "_n": 18,
+   "cohort": 7,
+   "machine_learning": 6,
+   "imaging": 17,
+   "rct": 1
+  },
+  "Shoulder Joint": {
+   "_n": 12,
+   "imaging": 3,
+   "meta_analysis": 2,
+   "cohort": 3
+  },
+  "Cartilage, Articular": {
+   "_n": 32,
+   "imaging": 8,
+   "animal_model": 12,
+   "transcriptomics": 2,
+   "proteomics": 1,
+   "cohort": 5,
+   "narrative_review": 4,
+   "in_vitro": 5,
+   "qualitative": 1,
+   "meta_analysis": 1,
+   "cross_sectional": 1,
+   "machine_learning": 1,
+   "single_cell": 1
+  },
+  "Arthroplasty, Replacement, Knee": {
+   "_n": 75,
+   "cohort": 28,
+   "imaging": 4,
+   "rct": 12,
+   "meta_analysis": 7,
+   "qualitative": 1,
+   "cross_sectional": 6,
+   "case_control": 1,
+   "machine_learning": 1,
+   "narrative_review": 1
+  },
+  "Patient Reported Outcome Measures": {
+   "_n": 20,
+   "cohort": 9,
+   "meta_analysis": 1,
+   "rct": 1,
+   "cross_sectional": 2
+  },
+  "Robotic Surgical Procedures": {
+   "_n": 7,
+   "rct": 1,
+   "cohort": 3
+  },
+  "Anti-Inflammatory Agents": {
+   "_n": 17,
+   "narrative_review": 3,
+   "animal_model": 9,
+   "in_vitro": 7,
+   "rct": 1
+  },
+  "Obesity": {
+   "_n": 12,
+   "cohort": 5,
+   "rct": 3,
+   "meta_analysis": 1,
+   "cross_sectional": 3,
+   "case_control": 1,
+   "animal_model": 1
+  },
+  "Arthroplasty, Replacement, Hip": {
+   "_n": 23,
+   "cohort": 11,
+   "animal_model": 1,
+   "rct": 3,
+   "qualitative": 1,
+   "imaging": 3,
+   "machine_learning": 1,
+   "narrative_review": 1,
+   "cross_sectional": 3
+  },
+  "Inflammation": {
+   "_n": 14,
+   "animal_model": 6,
+   "in_vitro": 3,
+   "cohort": 1,
+   "cross_sectional": 2,
+   "narrative_review": 2
+  },
+  "Drugs, Chinese Herbal": {
+   "_n": 15,
+   "animal_model": 13,
+   "in_vitro": 8,
+   "single_cell": 1,
+   "metabolomics": 2,
+   "transcriptomics": 2,
+   "proteomics": 2,
+   "case_control": 1
+  },
+  "Knee Prosthesis": {
+   "_n": 16,
+   "imaging": 4,
+   "cohort": 7,
+   "rct": 5,
+   "meta_analysis": 1
+  },
+  "Knee Joint": {
+   "_n": 58,
+   "imaging": 17,
+   "cohort": 14,
+   "rct": 9,
+   "meta_analysis": 5,
+   "cross_sectional": 10,
+   "case_control": 1,
+   "machine_learning": 5,
+   "proteomics": 1,
+   "animal_model": 1,
+   "microbiome": 1
+  },
+  "Range of Motion, Articular": {
+   "_n": 8,
+   "imaging": 1,
+   "cohort": 4,
+   "rct": 2,
+   "cross_sectional": 1
+  },
+  "Apoptosis": {
+   "_n": 7,
+   "animal_model": 3,
+   "transcriptomics": 2,
+   "in_vitro": 3,
+   "single_cell": 1,
+   "machine_learning": 1,
+   "multiomics": 1
+  },
+  "Mesenchymal Stem Cell Transplantation": {
+   "_n": 18,
+   "animal_model": 8,
+   "meta_analysis": 3,
+   "in_vitro": 7,
+   "multiomics": 1,
+   "imaging": 3,
+   "rct": 3,
+   "transcriptomics": 4,
+   "single_cell": 1,
+   "qualitative": 1,
+   "microbiome": 1,
+   "narrative_review": 1
+  },
+  "Mesenchymal Stem Cells": {
+   "_n": 24,
+   "animal_model": 12,
+   "narrative_review": 3,
+   "in_vitro": 11,
+   "multiomics": 1,
+   "transcriptomics": 4,
+   "proteomics": 2,
+   "single_cell": 1,
+   "qualitative": 1,
+   "meta_analysis": 1,
+   "imaging": 2,
+   "rct": 1,
+   "microbiome": 1
+  },
+  "Nanoparticles": {
+   "_n": 15,
+   "animal_model": 10,
+   "in_vitro": 7,
+   "transcriptomics": 3,
+   "single_cell": 2,
+   "metabolomics": 1,
+   "meta_analysis": 1
+  },
+  "Exosomes": {
+   "_n": 7,
+   "transcriptomics": 1,
+   "animal_model": 2,
+   "in_vitro": 2,
+   "narrative_review": 5
+  },
+  "Arthralgia": {
+   "_n": 12,
+   "cohort": 5,
+   "cross_sectional": 3,
+   "transcriptomics": 1,
+   "proteomics": 1,
+   "single_cell": 1,
+   "spatial": 1,
+   "animal_model": 1,
+   "in_vitro": 1,
+   "meta_analysis": 1,
+   "imaging": 3,
+   "machine_learning": 1,
+   "rct": 1
+  },
+  "Synovial Fluid": {
+   "_n": 8,
+   "proteomics": 3,
+   "cohort": 3,
+   "animal_model": 3,
+   "in_vitro": 1,
+   "transcriptomics": 1,
+   "case_control": 1,
+   "rct": 1,
+   "meta_analysis": 1,
+   "microbiome": 1
+  },
+  "Arthritis, Rheumatoid": {
+   "_n": 8,
+   "cross_sectional": 3,
+   "mendelian_randomization": 2,
+   "meta_analysis": 1,
+   "gwas": 1,
+   "in_vitro": 1,
+   "narrative_review": 1,
+   "transcriptomics": 1
+  },
+  "Macrophages": {
+   "_n": 13,
+   "transcriptomics": 4,
+   "animal_model": 5,
+   "in_vitro": 5,
+   "single_cell": 2,
+   "metabolomics": 1,
+   "narrative_review": 3,
+   "multiomics": 1,
+   "meta_analysis": 1
+  },
+  "Tibial Meniscus Injuries": {
+   "_n": 7,
+   "rct": 2,
+   "imaging": 2,
+   "cohort": 2,
+   "animal_model": 2,
+   "in_vitro": 1,
+   "case_control": 1,
+   "meta_analysis": 1
+  },
+  "Exercise Therapy": {
+   "_n": 24,
+   "rct": 15,
+   "imaging": 1,
+   "cohort": 6,
+   "economic": 2,
+   "meta_analysis": 9,
+   "digital_health": 2,
+   "qualitative": 1,
+   "cross_sectional": 1
+  },
+  "Cellular Senescence": {
+   "_n": 7,
+   "animal_model": 6,
+   "in_vitro": 2,
+   "imaging": 1,
+   "narrative_review": 1
+  },
+  "Machine Learning": {
+   "_n": 14,
+   "cohort": 3,
+   "machine_learning": 14,
+   "cross_sectional": 2,
+   "imaging": 2,
+   "transcriptomics": 3,
+   "in_vitro": 2,
+   "single_cell": 3,
+   "economic": 1,
+   "gwas": 1,
+   "multiomics": 2,
+   "animal_model": 1
+  },
+  "MicroRNAs": {
+   "_n": 10,
+   "animal_model": 5,
+   "in_vitro": 4,
+   "transcriptomics": 3,
+   "cohort": 1
+  },
+  "Synovial Membrane": {
+   "_n": 15,
+   "transcriptomics": 6,
+   "single_cell": 5,
+   "animal_model": 4,
+   "proteomics": 2,
+   "spatial": 2,
+   "narrative_review": 2,
+   "machine_learning": 2,
+   "imaging": 1,
+   "multiomics": 1,
+   "in_vitro": 1
+  },
+  "Signal Transduction": {
+   "_n": 14,
+   "single_cell": 2,
+   "animal_model": 9,
+   "in_vitro": 8,
+   "imaging": 1,
+   "transcriptomics": 1,
+   "spatial": 1,
+   "machine_learning": 1
+  },
+  "Pain": {
+   "_n": 12,
+   "cohort": 1,
+   "animal_model": 2,
+   "in_vitro": 1,
+   "imaging": 2,
+   "rct": 3,
+   "microbiome": 1,
+   "meta_analysis": 1,
+   "machine_learning": 1,
+   "cross_sectional": 1
+  },
+  "Exercise": {
+   "_n": 13,
+   "mendelian_randomization": 2,
+   "gwas": 1,
+   "cohort": 3,
+   "economic": 1,
+   "meta_analysis": 2,
+   "digital_health": 2,
+   "rct": 3,
+   "cross_sectional": 4,
+   "qualitative": 1
+  },
+  "Gait": {
+   "_n": 13,
+   "digital_health": 1,
+   "rct": 1,
+   "cross_sectional": 4
+  },
+  "Extracellular Matrix": {
+   "_n": 8,
+   "animal_model": 5,
+   "in_vitro": 2,
+   "transcriptomics": 1,
+   "narrative_review": 1,
+   "proteomics": 1
+  },
+  "Interleukin-1beta": {
+   "_n": 7,
+   "transcriptomics": 1,
+   "animal_model": 2,
+   "in_vitro": 3
+  },
+  "Autophagy": {
+   "_n": 7,
+   "animal_model": 5,
+   "in_vitro": 1,
+   "machine_learning": 1
+  },
+  "Hydrogels": {
+   "_n": 11,
+   "machine_learning": 1,
+   "animal_model": 5,
+   "in_vitro": 2,
+   "imaging": 2,
+   "narrative_review": 1,
+   "transcriptomics": 1
+  },
+  "Hyaluronic Acid": {
+   "_n": 9,
+   "narrative_review": 1,
+   "animal_model": 2,
+   "meta_analysis": 3,
+   "rct": 2,
+   "imaging": 1
+  },
+  "Computational Biology": {
+   "_n": 7,
+   "in_vitro": 2,
+   "mendelian_randomization": 2,
+   "transcriptomics": 2,
+   "single_cell": 2,
+   "animal_model": 1,
+   "machine_learning": 4
+  },
+  "Adipose Tissue": {
+   "_n": 11,
+   "animal_model": 2,
+   "in_vitro": 2,
+   "meta_analysis": 1,
+   "imaging": 5,
+   "transcriptomics": 2,
+   "rct": 1,
+   "single_cell": 1,
+   "metabolomics": 1,
+   "spatial": 1,
+   "multiomics": 1
+  },
+  "Muscle, Skeletal": {
+   "_n": 8,
+   "cross_sectional": 2,
+   "imaging": 4,
+   "machine_learning": 1,
+   "cohort": 1,
+   "rct": 1,
+   "narrative_review": 1,
+   "animal_model": 1
+  },
+  "Body Mass Index": {
+   "_n": 7,
+   "cohort": 4,
+   "imaging": 1,
+   "cross_sectional": 1
+  },
+  "Extracellular Vesicles": {
+   "_n": 11,
+   "transcriptomics": 3,
+   "animal_model": 7,
+   "in_vitro": 5,
+   "proteomics": 2,
+   "qualitative": 1,
+   "meta_analysis": 1,
+   "narrative_review": 2
+  },
+  "Menisci, Tibial": {
+   "_n": 8,
+   "imaging": 5,
+   "cohort": 1,
+   "meta_analysis": 1,
+   "animal_model": 1,
+   "cross_sectional": 1
+  },
+  "NF-kappa B": {
+   "_n": 8,
+   "animal_model": 7,
+   "in_vitro": 5
+  },
+  "Platelet-Rich Plasma": {
+   "_n": 11,
+   "rct": 4,
+   "meta_analysis": 7,
+   "imaging": 2,
+   "cohort": 1,
+   "narrative_review": 1
+  }
+ }
 }

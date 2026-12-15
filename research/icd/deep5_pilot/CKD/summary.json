@@ -1,5 +1,5 @@
 {
- "version": "deep5-v1",
+ "version": "deep5-v2",
  "disease": "CKD",
  "label": "Chronic kidney disease",
  "icd": "N18",
@@ -563,13 +563,6 @@
  ],
  "holes_population_x_method": [
   {
-   "row": "child",
-   "method": "animal_model",
-   "observed": 0,
-   "expected": 7.1,
-   "ratio": 0.0
-  },
-  {
    "row": "older",
    "method": "single_cell",
    "observed": 0,
@@ -585,31 +578,10 @@
   },
   {
    "row": "older",
-   "method": "narrative_review",
-   "observed": 1,
-   "expected": 45.1,
-   "ratio": 0.022
-  },
-  {
-   "row": "older",
    "method": "meta_analysis",
    "observed": 2,
    "expected": 25.9,
    "ratio": 0.077
-  },
-  {
-   "row": "older",
-   "method": "animal_model",
-   "observed": 4,
-   "expected": 45.6,
-   "ratio": 0.088
-  },
-  {
-   "row": "older",
-   "method": "in_vitro",
-   "observed": 2,
-   "expected": 15.2,
-   "ratio": 0.132
   },
   {
    "row": "child",
@@ -1525,5 +1497,961 @@
     }
    ]
   }
- ]
+ ],
+ "matrix_subheading_x_method": {
+  "therapy": {
+   "_n": 354,
+   "economic": 18,
+   "machine_learning": 7,
+   "narrative_review": 40,
+   "cohort": 96,
+   "rct": 32,
+   "meta_analysis": 18,
+   "digital_health": 8,
+   "cross_sectional": 47,
+   "qualitative": 19,
+   "imaging": 14,
+   "pharmacoepi": 2,
+   "multiomics": 3,
+   "microbiome": 8,
+   "animal_model": 2,
+   "single_cell": 1,
+   "transcriptomics": 1,
+   "in_vitro": 1,
+   "case_control": 1
+  },
+  "diagnosis": {
+   "_n": 128,
+   "cohort": 35,
+   "narrative_review": 19,
+   "cross_sectional": 18,
+   "mendelian_randomization": 2,
+   "microbiome": 3,
+   "machine_learning": 11,
+   "rct": 7,
+   "economic": 4,
+   "qualitative": 2,
+   "meta_analysis": 9,
+   "imaging": 9,
+   "pharmacoepi": 1,
+   "multiomics": 2,
+   "case_control": 2,
+   "gwas": 1,
+   "animal_model": 2,
+   "transcriptomics": 2,
+   "digital_health": 3,
+   "single_cell": 1
+  },
+  "physiopathology": {
+   "_n": 186,
+   "cohort": 82,
+   "qualitative": 2,
+   "cross_sectional": 27,
+   "imaging": 15,
+   "machine_learning": 5,
+   "animal_model": 6,
+   "narrative_review": 15,
+   "rct": 16,
+   "gwas": 3,
+   "meta_analysis": 8,
+   "case_control": 2,
+   "transcriptomics": 2,
+   "microbiome": 3,
+   "pharmacoepi": 1,
+   "digital_health": 1,
+   "mendelian_randomization": 1,
+   "proteomics": 1,
+   "economic": 1,
+   "in_vitro": 1,
+   "multiomics": 1
+  },
+  "mortality": {
+   "_n": 135,
+   "cohort": 73,
+   "cross_sectional": 15,
+   "rct": 7,
+   "meta_analysis": 5,
+   "imaging": 4,
+   "narrative_review": 1,
+   "machine_learning": 4,
+   "economic": 1,
+   "digital_health": 1
+  },
+  "pathology": {
+   "_n": 85,
+   "imaging": 6,
+   "single_cell": 7,
+   "machine_learning": 5,
+   "cohort": 11,
+   "narrative_review": 9,
+   "in_vitro": 15,
+   "animal_model": 44,
+   "transcriptomics": 14,
+   "proteomics": 1,
+   "metabolomics": 2,
+   "microbiome": 4,
+   "cross_sectional": 1,
+   "meta_analysis": 1,
+   "rct": 1,
+   "epigenetics": 1
+  },
+  "blood": {
+   "_n": 151,
+   "cross_sectional": 41,
+   "cohort": 62,
+   "imaging": 4,
+   "animal_model": 6,
+   "rct": 10,
+   "meta_analysis": 5,
+   "pharmacoepi": 2,
+   "narrative_review": 4,
+   "case_control": 4,
+   "transcriptomics": 1,
+   "microbiome": 4,
+   "metabolomics": 1,
+   "machine_learning": 1,
+   "economic": 3,
+   "mendelian_randomization": 2,
+   "gwas": 2,
+   "in_vitro": 3,
+   "proteomics": 1,
+   "digital_health": 1
+  },
+  "complications": {
+   "_n": 313,
+   "cohort": 113,
+   "narrative_review": 25,
+   "imaging": 29,
+   "cross_sectional": 49,
+   "meta_analysis": 16,
+   "animal_model": 17,
+   "rct": 15,
+   "economic": 6,
+   "microbiome": 13,
+   "pharmacoepi": 2,
+   "mendelian_randomization": 1,
+   "case_control": 1,
+   "qualitative": 3,
+   "transcriptomics": 2,
+   "digital_health": 3,
+   "in_vitro": 6,
+   "multiomics": 1,
+   "machine_learning": 3,
+   "proteomics": 1
+  },
+  "genetics": {
+   "_n": 44,
+   "animal_model": 16,
+   "in_vitro": 6,
+   "mendelian_randomization": 6,
+   "microbiome": 1,
+   "narrative_review": 2,
+   "gwas": 7,
+   "case_control": 2,
+   "transcriptomics": 9,
+   "cohort": 4,
+   "cross_sectional": 2,
+   "meta_analysis": 2,
+   "single_cell": 3,
+   "epigenetics": 1,
+   "machine_learning": 3
+  },
+  "metabolism": {
+   "_n": 102,
+   "animal_model": 48,
+   "in_vitro": 16,
+   "narrative_review": 18,
+   "imaging": 4,
+   "cross_sectional": 6,
+   "meta_analysis": 2,
+   "microbiome": 8,
+   "gwas": 1,
+   "transcriptomics": 15,
+   "cohort": 5,
+   "proteomics": 3,
+   "metabolomics": 4,
+   "machine_learning": 6,
+   "economic": 1,
+   "multiomics": 3,
+   "rct": 1,
+   "mendelian_randomization": 2,
+   "single_cell": 2,
+   "epigenetics": 1
+  },
+  "chemically induced": {
+   "_n": 27,
+   "animal_model": 16,
+   "in_vitro": 6,
+   "cohort": 4,
+   "transcriptomics": 3,
+   "mendelian_randomization": 2,
+   "gwas": 1,
+   "proteomics": 1,
+   "multiomics": 1,
+   "meta_analysis": 1,
+   "narrative_review": 1,
+   "cross_sectional": 1
+  },
+  "epidemiology": {
+   "_n": 218,
+   "metabolomics": 2,
+   "cohort": 86,
+   "cross_sectional": 63,
+   "qualitative": 3,
+   "rct": 4,
+   "meta_analysis": 8,
+   "mendelian_randomization": 3,
+   "microbiome": 3,
+   "case_control": 4,
+   "narrative_review": 15,
+   "gwas": 1,
+   "machine_learning": 4,
+   "pharmacoepi": 1,
+   "imaging": 6,
+   "proteomics": 1,
+   "economic": 1
+  },
+  "etiology": {
+   "_n": 101,
+   "metabolomics": 1,
+   "cohort": 39,
+   "qualitative": 1,
+   "cross_sectional": 9,
+   "meta_analysis": 5,
+   "narrative_review": 10,
+   "microbiome": 3,
+   "imaging": 1,
+   "animal_model": 7,
+   "in_vitro": 3,
+   "mendelian_randomization": 1,
+   "transcriptomics": 3,
+   "proteomics": 1,
+   "economic": 1,
+   "rct": 1,
+   "single_cell": 2,
+   "epigenetics": 1,
+   "machine_learning": 2
+  },
+  "urine": {
+   "_n": 25,
+   "metabolomics": 2,
+   "cohort": 7,
+   "imaging": 1,
+   "animal_model": 2,
+   "cross_sectional": 5,
+   "gwas": 1,
+   "rct": 1,
+   "meta_analysis": 1,
+   "economic": 1,
+   "machine_learning": 2,
+   "case_control": 1,
+   "proteomics": 1,
+   "transcriptomics": 1,
+   "digital_health": 1
+  },
+  "drug therapy": {
+   "_n": 94,
+   "narrative_review": 14,
+   "cross_sectional": 5,
+   "animal_model": 23,
+   "in_vitro": 11,
+   "rct": 16,
+   "meta_analysis": 6,
+   "economic": 3,
+   "cohort": 17,
+   "transcriptomics": 7,
+   "imaging": 2,
+   "metabolomics": 1,
+   "microbiome": 4,
+   "machine_learning": 1,
+   "qualitative": 1,
+   "proteomics": 2,
+   "multiomics": 1,
+   "mendelian_randomization": 2,
+   "gwas": 1,
+   "single_cell": 1
+  },
+  "diet therapy": {
+   "_n": 15,
+   "cross_sectional": 4,
+   "narrative_review": 5,
+   "cohort": 3,
+   "meta_analysis": 2,
+   "machine_learning": 1,
+   "rct": 2,
+   "microbiome": 1
+  },
+  "surgery": {
+   "_n": 46,
+   "cohort": 18,
+   "narrative_review": 4,
+   "cross_sectional": 5,
+   "meta_analysis": 2,
+   "imaging": 2,
+   "case_control": 1,
+   "rct": 2,
+   "machine_learning": 1
+  },
+  "immunology": {
+   "_n": 23,
+   "single_cell": 1,
+   "case_control": 1,
+   "cross_sectional": 2,
+   "animal_model": 4,
+   "in_vitro": 3,
+   "cohort": 3,
+   "microbiome": 1,
+   "narrative_review": 3,
+   "transcriptomics": 3,
+   "proteomics": 1,
+   "multiomics": 1,
+   "rct": 1,
+   "meta_analysis": 2,
+   "mendelian_randomization": 1,
+   "machine_learning": 1
+  },
+  "psychology": {
+   "_n": 54,
+   "cross_sectional": 22,
+   "qualitative": 14,
+   "rct": 7,
+   "meta_analysis": 4,
+   "economic": 5,
+   "narrative_review": 3,
+   "digital_health": 1,
+   "cohort": 6,
+   "case_control": 1
+  },
+  "diagnostic imaging": {
+   "_n": 12,
+   "imaging": 10,
+   "cohort": 6,
+   "metabolomics": 1,
+   "cross_sectional": 2,
+   "animal_model": 1
+  },
+  "prevention & control": {
+   "_n": 18,
+   "animal_model": 6,
+   "in_vitro": 1,
+   "cross_sectional": 2,
+   "rct": 1,
+   "narrative_review": 2,
+   "cohort": 1,
+   "microbiome": 1
+  },
+  "economics": {
+   "_n": 17,
+   "economic": 9,
+   "cohort": 5,
+   "rct": 3,
+   "multiomics": 1,
+   "machine_learning": 1,
+   "narrative_review": 2,
+   "qualitative": 1
+  },
+  "ethnology": {
+   "_n": 12,
+   "case_control": 1,
+   "cohort": 5,
+   "narrative_review": 1,
+   "meta_analysis": 2,
+   "cross_sectional": 2
+  },
+  "veterinary": {
+   "_n": 7,
+   "cohort": 2,
+   "animal_model": 7,
+   "case_control": 1,
+   "metabolomics": 2,
+   "microbiome": 2,
+   "transcriptomics": 1
+  },
+  "enzymology": {
+   "_n": 3,
+   "animal_model": 3,
+   "transcriptomics": 1,
+   "in_vitro": 1
+  },
+  "microbiology": {
+   "_n": 14,
+   "metabolomics": 2,
+   "transcriptomics": 2,
+   "microbiome": 12,
+   "animal_model": 5,
+   "cohort": 4,
+   "in_vitro": 1,
+   "rct": 1,
+   "cross_sectional": 1,
+   "multiomics": 1,
+   "machine_learning": 1
+  },
+  "congenital": {
+   "_n": 1
+  },
+  "classification": {
+   "_n": 1,
+   "multiomics": 1
+  },
+  "rehabilitation": {
+   "_n": 1,
+   "rct": 1
+  },
+  "virology": {
+   "_n": 1,
+   "microbiome": 1
+  },
+  "nursing": {
+   "_n": 3,
+   "cohort": 1,
+   "cross_sectional": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Renal Dialysis": {
+   "_n": 182,
+   "economic": 11,
+   "machine_learning": 3,
+   "narrative_review": 9,
+   "cohort": 70,
+   "digital_health": 2,
+   "rct": 13,
+   "imaging": 11,
+   "meta_analysis": 8,
+   "cross_sectional": 25,
+   "qualitative": 5,
+   "microbiome": 1,
+   "transcriptomics": 1,
+   "case_control": 1
+  },
+  "Arteriovenous Shunt, Surgical": {
+   "_n": 18,
+   "machine_learning": 1,
+   "cohort": 5,
+   "narrative_review": 1,
+   "imaging": 4,
+   "rct": 1,
+   "meta_analysis": 1,
+   "economic": 1
+  },
+  "Dialysis Solutions": {
+   "_n": 9,
+   "narrative_review": 1,
+   "rct": 3,
+   "meta_analysis": 1,
+   "imaging": 1,
+   "cohort": 3,
+   "machine_learning": 1
+  },
+  "Kidney": {
+   "_n": 69,
+   "imaging": 8,
+   "in_vitro": 4,
+   "cohort": 21,
+   "narrative_review": 6,
+   "transcriptomics": 5,
+   "animal_model": 15,
+   "meta_analysis": 4,
+   "machine_learning": 2,
+   "rct": 4,
+   "mendelian_randomization": 1,
+   "gwas": 2,
+   "cross_sectional": 8,
+   "microbiome": 2,
+   "economic": 1,
+   "single_cell": 3
+  },
+  "Glomerular Filtration Rate": {
+   "_n": 34,
+   "imaging": 3,
+   "cohort": 20,
+   "qualitative": 1,
+   "cross_sectional": 5,
+   "machine_learning": 3,
+   "microbiome": 1,
+   "in_vitro": 1,
+   "meta_analysis": 2,
+   "rct": 1,
+   "mendelian_randomization": 1,
+   "gwas": 1,
+   "proteomics": 1,
+   "economic": 1,
+   "animal_model": 1
+  },
+  "Peritoneal Dialysis": {
+   "_n": 41,
+   "rct": 5,
+   "meta_analysis": 2,
+   "cohort": 10,
+   "economic": 4,
+   "qualitative": 1,
+   "cross_sectional": 3,
+   "narrative_review": 1,
+   "imaging": 2,
+   "machine_learning": 1,
+   "microbiome": 2
+  },
+  "Indican": {
+   "_n": 7,
+   "cross_sectional": 2,
+   "animal_model": 4,
+   "case_control": 1,
+   "metabolomics": 1,
+   "microbiome": 1,
+   "in_vitro": 2,
+   "cohort": 1
+  },
+  "Diabetic Nephropathies": {
+   "_n": 23,
+   "metabolomics": 1,
+   "cohort": 8,
+   "single_cell": 1,
+   "machine_learning": 2,
+   "economic": 2,
+   "rct": 2,
+   "narrative_review": 1,
+   "microbiome": 1,
+   "meta_analysis": 1,
+   "cross_sectional": 2
+  },
+  "Diabetes Mellitus, Type 2": {
+   "_n": 44,
+   "metabolomics": 1,
+   "cohort": 16,
+   "cross_sectional": 6,
+   "rct": 8,
+   "economic": 5,
+   "meta_analysis": 3,
+   "narrative_review": 2,
+   "machine_learning": 1,
+   "microbiome": 1
+  },
+  "Peritoneal Dialysis, Continuous Ambulatory": {
+   "_n": 8,
+   "cohort": 3,
+   "economic": 2,
+   "rct": 2,
+   "qualitative": 1,
+   "imaging": 1
+  },
+  "Hypertension": {
+   "_n": 28,
+   "cohort": 9,
+   "cross_sectional": 5,
+   "narrative_review": 3,
+   "animal_model": 1,
+   "meta_analysis": 1,
+   "imaging": 1,
+   "rct": 1
+  },
+  "Blood Pressure": {
+   "_n": 9,
+   "cohort": 6,
+   "cross_sectional": 2,
+   "rct": 1
+  },
+  "Disease Progression": {
+   "_n": 11,
+   "cohort": 7,
+   "narrative_review": 2,
+   "rct": 2,
+   "imaging": 1,
+   "pharmacoepi": 1,
+   "machine_learning": 1
+  },
+  "Anemia": {
+   "_n": 13,
+   "narrative_review": 1,
+   "cohort": 6,
+   "cross_sectional": 4,
+   "microbiome": 1
+  },
+  "Sodium-Glucose Transporter 2 Inhibitors": {
+   "_n": 17,
+   "cross_sectional": 2,
+   "narrative_review": 3,
+   "cohort": 3,
+   "rct": 5,
+   "meta_analysis": 1,
+   "animal_model": 1,
+   "economic": 1
+  },
+  "Health Knowledge, Attitudes, Practice": {
+   "_n": 9,
+   "cross_sectional": 5,
+   "qualitative": 2,
+   "meta_analysis": 1,
+   "cohort": 1
+  },
+  "Diet": {
+   "_n": 17,
+   "cross_sectional": 10,
+   "cohort": 8,
+   "qualitative": 1,
+   "meta_analysis": 2,
+   "machine_learning": 1,
+   "narrative_review": 1,
+   "microbiome": 1
+  },
+  "Nutritional Status": {
+   "_n": 11,
+   "cross_sectional": 1,
+   "cohort": 3,
+   "narrative_review": 1
+  },
+  "Malnutrition": {
+   "_n": 8,
+   "narrative_review": 1,
+   "cross_sectional": 3,
+   "cohort": 1
+  },
+  "Nutrition Assessment": {
+   "_n": 8,
+   "cohort": 2
+  },
+  "Kidney Transplantation": {
+   "_n": 58,
+   "cohort": 20,
+   "narrative_review": 7,
+   "cross_sectional": 7,
+   "meta_analysis": 2,
+   "imaging": 2,
+   "case_control": 1,
+   "rct": 2,
+   "machine_learning": 1
+  },
+  "Acute Kidney Injury": {
+   "_n": 31,
+   "single_cell": 3,
+   "cohort": 7,
+   "cross_sectional": 1,
+   "gwas": 2,
+   "transcriptomics": 4,
+   "animal_model": 7,
+   "in_vitro": 2,
+   "narrative_review": 6,
+   "qualitative": 1,
+   "rct": 1,
+   "mendelian_randomization": 1,
+   "imaging": 1,
+   "epigenetics": 1,
+   "machine_learning": 1
+  },
+  "Quality of Life": {
+   "_n": 21,
+   "cross_sectional": 9,
+   "qualitative": 4,
+   "rct": 3,
+   "economic": 3,
+   "narrative_review": 1,
+   "cohort": 2,
+   "case_control": 1
+  },
+  "Inflammation": {
+   "_n": 20,
+   "cohort": 4,
+   "cross_sectional": 6,
+   "meta_analysis": 2,
+   "narrative_review": 2,
+   "imaging": 2,
+   "transcriptomics": 2,
+   "animal_model": 4,
+   "microbiome": 1,
+   "rct": 3,
+   "in_vitro": 3
+  },
+  "Coronary Artery Disease": {
+   "_n": 9,
+   "cohort": 2,
+   "imaging": 3,
+   "cross_sectional": 2,
+   "narrative_review": 1,
+   "rct": 1
+  },
+  "Vascular Calcification": {
+   "_n": 14,
+   "cohort": 4,
+   "narrative_review": 1,
+   "imaging": 3,
+   "animal_model": 2,
+   "cross_sectional": 1,
+   "transcriptomics": 1,
+   "machine_learning": 1,
+   "proteomics": 1
+  },
+  "Renal Replacement Therapy": {
+   "_n": 9,
+   "meta_analysis": 2,
+   "rct": 1,
+   "narrative_review": 2,
+   "qualitative": 1,
+   "economic": 1
+  },
+  "Cardiovascular Diseases": {
+   "_n": 63,
+   "cohort": 31,
+   "cross_sectional": 17,
+   "mendelian_randomization": 1,
+   "microbiome": 2,
+   "imaging": 4,
+   "narrative_review": 4,
+   "rct": 3,
+   "meta_analysis": 2
+  },
+  "Uric Acid": {
+   "_n": 7,
+   "pharmacoepi": 2,
+   "cohort": 5,
+   "rct": 1,
+   "cross_sectional": 3,
+   "economic": 1
+  },
+  "Drugs, Chinese Herbal": {
+   "_n": 10,
+   "imaging": 2,
+   "cohort": 1,
+   "in_vitro": 5,
+   "transcriptomics": 3,
+   "proteomics": 1,
+   "animal_model": 5,
+   "multiomics": 1,
+   "cross_sectional": 1,
+   "microbiome": 1,
+   "rct": 1
+  },
+  "Machine Learning": {
+   "_n": 9,
+   "machine_learning": 9,
+   "economic": 1,
+   "multiomics": 1,
+   "imaging": 1,
+   "cohort": 3,
+   "cross_sectional": 1,
+   "transcriptomics": 1,
+   "single_cell": 1
+  },
+  "Nephrology": {
+   "_n": 9,
+   "qualitative": 2,
+   "cross_sectional": 4,
+   "narrative_review": 1,
+   "meta_analysis": 1
+  },
+  "Heart Failure": {
+   "_n": 18,
+   "meta_analysis": 1,
+   "narrative_review": 3,
+   "rct": 2,
+   "cohort": 4,
+   "animal_model": 1,
+   "qualitative": 1
+  },
+  "Hyperparathyroidism, Secondary": {
+   "_n": 8,
+   "cohort": 1,
+   "microbiome": 1,
+   "animal_model": 2,
+   "in_vitro": 1,
+   "rct": 1
+  },
+  "Creatinine": {
+   "_n": 11,
+   "cohort": 4,
+   "cross_sectional": 2,
+   "economic": 1,
+   "narrative_review": 2,
+   "animal_model": 1,
+   "machine_learning": 1
+  },
+  "Albuminuria": {
+   "_n": 9,
+   "cohort": 4,
+   "economic": 1,
+   "cross_sectional": 2,
+   "animal_model": 1,
+   "machine_learning": 1
+  },
+  "Naphthyridines": {
+   "_n": 8,
+   "economic": 2,
+   "rct": 2,
+   "narrative_review": 2,
+   "cohort": 1
+  },
+  "Fibrosis": {
+   "_n": 7,
+   "animal_model": 5,
+   "transcriptomics": 3,
+   "in_vitro": 2,
+   "metabolomics": 1,
+   "microbiome": 1,
+   "mendelian_randomization": 1,
+   "gwas": 1
+  },
+  "Disease Models, Animal": {
+   "_n": 7,
+   "animal_model": 7
+  },
+  "Kidney Diseases": {
+   "_n": 9,
+   "narrative_review": 4,
+   "imaging": 1,
+   "cohort": 2,
+   "microbiome": 1,
+   "mendelian_randomization": 1,
+   "animal_model": 1,
+   "in_vitro": 1
+  },
+  "Obesity": {
+   "_n": 13,
+   "narrative_review": 3,
+   "rct": 1,
+   "animal_model": 1,
+   "cross_sectional": 2,
+   "cohort": 5
+  },
+  "Cognitive Dysfunction": {
+   "_n": 7,
+   "cross_sectional": 3,
+   "cohort": 2,
+   "animal_model": 1,
+   "in_vitro": 1,
+   "machine_learning": 1
+  },
+  "Diabetes Mellitus, Type 1": {
+   "_n": 11,
+   "cohort": 4,
+   "narrative_review": 2,
+   "economic": 1
+  },
+  "Hemodiafiltration": {
+   "_n": 8,
+   "imaging": 1,
+   "cohort": 8,
+   "rct": 1,
+   "economic": 1
+  },
+  "Blood Glucose": {
+   "_n": 11,
+   "narrative_review": 1,
+   "cohort": 6,
+   "cross_sectional": 5
+  },
+  "Diabetes Mellitus": {
+   "_n": 9,
+   "cohort": 4,
+   "narrative_review": 1,
+   "microbiome": 1,
+   "machine_learning": 1,
+   "meta_analysis": 1,
+   "cross_sectional": 1
+  },
+  "Graft Rejection": {
+   "_n": 8,
+   "cohort": 2,
+   "imaging": 1,
+   "machine_learning": 1,
+   "narrative_review": 1
+  },
+  "Gastrointestinal Microbiome": {
+   "_n": 9,
+   "cohort": 4,
+   "microbiome": 9,
+   "metabolomics": 2,
+   "transcriptomics": 2,
+   "animal_model": 3,
+   "rct": 1,
+   "cross_sectional": 1,
+   "multiomics": 1,
+   "machine_learning": 1
+  },
+  "COVID-19": {
+   "_n": 16,
+   "imaging": 1,
+   "cohort": 9,
+   "transcriptomics": 1,
+   "machine_learning": 1,
+   "rct": 1,
+   "digital_health": 1,
+   "meta_analysis": 1
+  },
+  "Environmental Exposure": {
+   "_n": 8,
+   "cohort": 1,
+   "cross_sectional": 3
+  },
+  "Sarcopenia": {
+   "_n": 11,
+   "imaging": 2,
+   "cross_sectional": 4,
+   "economic": 1,
+   "narrative_review": 1,
+   "cohort": 3,
+   "multiomics": 1,
+   "microbiome": 1
+  },
+  "Health Services Accessibility": {
+   "_n": 11,
+   "narrative_review": 6,
+   "imaging": 1,
+   "cross_sectional": 2,
+   "digital_health": 1
+  },
+  "Healthcare Disparities": {
+   "_n": 8,
+   "narrative_review": 3,
+   "cohort": 2,
+   "meta_analysis": 1,
+   "imaging": 1,
+   "cross_sectional": 1
+  },
+  "Triglycerides": {
+   "_n": 10,
+   "cohort": 6,
+   "cross_sectional": 3,
+   "proteomics": 1
+  },
+  "Frailty": {
+   "_n": 9,
+   "cohort": 5,
+   "cross_sectional": 3,
+   "meta_analysis": 1,
+   "rct": 1
+  },
+  "Postoperative Complications": {
+   "_n": 11,
+   "cohort": 5,
+   "meta_analysis": 1,
+   "case_control": 1,
+   "rct": 1,
+   "cross_sectional": 2,
+   "imaging": 1,
+   "machine_learning": 1
+  },
+  "Parathyroid Hormone": {
+   "_n": 8,
+   "cross_sectional": 2,
+   "narrative_review": 1,
+   "cohort": 2,
+   "animal_model": 1
+  },
+  "Exercise": {
+   "_n": 9,
+   "cohort": 3,
+   "cross_sectional": 3,
+   "rct": 1,
+   "digital_health": 1
+  },
+  "Hospitalization": {
+   "_n": 8,
+   "qualitative": 1,
+   "cohort": 4,
+   "rct": 1
+  },
+  "Global Burden of Disease": {
+   "_n": 14,
+   "economic": 1,
+   "cohort": 4
+  }
+ }
 }
