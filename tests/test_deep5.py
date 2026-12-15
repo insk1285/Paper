@@ -33,3 +33,25 @@ class Deep5Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Deep5PipelineTests(unittest.TestCase):
+    def test_collect_and_analyze_offline(self):
+        import json, tempfile, deep5
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            deep5.DATA, deep5.OUT = Path(d) / "data", Path(d) / "out"
+            def fake(endpoint, data):
+                if endpoint.startswith("esearch"):
+                    return json.dumps({"esearchresult": {"count": "1", "idlist": ["1"]}}).encode()
+                return XML
+            with mock.patch.object(deep5, "call", fake), mock.patch.object(deep5, "YEARS", range(2022, 2023)):
+                self.assertEqual(deep5.collect("HTN", now=True), 1)
+                # an interrupted run leaves a half line; a rerun must still work
+                with open(deep5.DATA / "HTN_abstracts.jsonl", "a", encoding="utf-8") as f: f.write('{"pmid": "2", "ti')
+                self.assertEqual(deep5.collect("HTN", now=True), 1)
+                res = deep5.analyze("HTN")
+            self.assertEqual(res["papers"], 1)
+            self.assertEqual(res["papers_with_remaining_gap"], 1)
+            self.assertTrue((deep5.OUT / "HTN" / "summary.json").exists())

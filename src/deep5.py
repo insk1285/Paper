@@ -6,14 +6,18 @@
 
 Collection waits for NCBI's off-peak window (weekends, or 21:00-05:00 US Eastern)
 unless --now is given. Set NCBI_API_KEY (optional, 10 req/s) and NCBI_EMAIL.
-Raw abstracts stay in data/deep5/ (not committed). analyze writes small summary
+Raw records stay in data/deep5/*.jsonl (not committed). analyze writes small summary
 files to research/icd/deep5/ that can be committed.
 """
-import argparse, collections as C, datetime as dt, gzip, json, os, re, sys, time
+import argparse, collections as C, datetime as dt, json, os, re, sys, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from zoneinfo import ZoneInfo
+try:
+    from zoneinfo import ZoneInfo
+    ZoneInfo("America/New_York")
+except Exception:  # Windows without the tzdata package
+    ZoneInfo = None
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from icd_archive_gap_statements import statements, remaining  # noqa: E402
@@ -22,9 +26,11 @@ VERSION = "deep5-v1"
 DISEASES = {
     "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"]},
     "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"]},
-    "CKD": {"label": "Chronic kidney disease", "icd": "N18", "mesh": ["Renal Insufficiency, Chronic"]},
+    "CKD": {"label": "Chronic kidney disease", "icd": "N18", "mesh": ["Renal Insufficiency, Chronic"],
+            "family": ["Kidney Failure, Chronic"]},
     "OA": {"label": "Osteoarthritis", "icd": "M15-M19", "mesh": ["Osteoarthritis"]},
-    "DEP": {"label": "Depressive disorder", "icd": "F32-F33", "mesh": ["Depressive Disorder"]},
+    "DEP": {"label": "Depressive disorder", "icd": "F32-F33", "mesh": ["Depressive Disorder"],
+            "family": ["Depression, Postpartum", "Dysthymic Disorder", "Seasonal Affective Disorder"]},
 }
 YEARS = range(2016, 2026)
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
@@ -34,7 +40,7 @@ BATCH = 200
 
 METHODS = {
     "meta_analysis": r"meta-analys|systematic review|umbrella review",
-    "rct": r"randomi[sz]ed (controlled )?trial|randomi[sz]ed",
+    "rct": r"randomi[sz]ed,? (double-blind,? |placebo-controlled,? |controlled |clinical )*trial",
     "cohort": r"\bcohort\b|prospective|longitudinal",
     "case_control": r"case-control|case control",
     "cross_sectional": r"cross-sectional|survey",
@@ -54,7 +60,7 @@ METHODS = {
     "in_vitro": r"in vitro|cell line|cultured cells",
     "qualitative": r"qualitative|semi-structured interview|focus group",
     "economic": r"cost-effective|economic evaluation|cost-utility",
-    "digital_health": r"mHealth|mobile health|telemedicine|telehealth|smartphone|wearable|digital",
+    "digital_health": r"mHealth|mobile health|telemedicine|telehealth|smartphone|wearable|digital (health|intervention|therapeutic)",
     "pharmacoepi": r"target trial emulation|new-user|active comparator|pharmacoepidemiolog",
 }
 METHOD_RX = {k: re.compile(v, re.I) for k, v in METHODS.items()}
@@ -66,14 +72,27 @@ POPULATION = {"child": {"Child", "Child, Preschool", "Infant", "Adolescent"}, "o
 
 # ---------------- collection ----------------
 
+def eastern(now=None):
+    """Current US Eastern time; falls back to the US DST rule if no tz database."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if ZoneInfo is not None:
+        return now.astimezone(ZoneInfo("America/New_York"))
+    u = now.astimezone(dt.timezone.utc).replace(tzinfo=None)
+    y = u.year
+    mar = dt.datetime(y, 3, 8) + dt.timedelta(days=(6 - dt.datetime(y, 3, 8).weekday()) % 7)  # 2nd Sunday of March
+    nov = dt.datetime(y, 11, 1) + dt.timedelta(days=(6 - dt.datetime(y, 11, 1).weekday()) % 7)  # 1st Sunday of November
+    dst = mar + dt.timedelta(hours=7) <= u < nov + dt.timedelta(hours=6)
+    return u - dt.timedelta(hours=4 if dst else 5)
+
+
 def in_window(now=None):
-    n = (now or dt.datetime.now(ZoneInfo("America/New_York"))).astimezone(ZoneInfo("America/New_York"))
+    n = eastern(now)
     return n.weekday() >= 5 or n.hour >= 21 or n.hour < 5
 
 
 def wait_for_window():
     while not in_window():
-        print(time.strftime("%H:%M"), "outside NCBI off-peak window (21:00-05:00 US Eastern); waiting 10 min", flush=True)
+        print(time.strftime("%H:%M"), "waiting for NCBI off-peak window (21:00-05:00 US Eastern = 11:00-19:00 KST); next check in 10 min", flush=True)
         time.sleep(600)
 
 
@@ -134,28 +153,35 @@ def parse(xml):
     return out
 
 
+def read_records(path):
+    """Yield parsed lines; skips blank or half-written lines from interrupted runs."""
+    if not Path(path).exists(): return
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line: continue
+            try: yield json.loads(line)
+            except json.JSONDecodeError: continue
+
+
 def collect(key, now=False):
     DATA.mkdir(parents=True, exist_ok=True)
-    idf, absf = DATA / ("%s_ids.json" % key), DATA / ("%s_abstracts.jsonl.gz" % key)
-    ids = json.loads(idf.read_text()) if idf.exists() else {}
+    idf, absf = DATA / ("%s_ids.json" % key), DATA / ("%s_abstracts.jsonl" % key)
+    ids = json.loads(idf.read_text(encoding="utf-8")) if idf.exists() else {}
     for y in YEARS:
         for m in range(1, 13):
             tag = "%d-%02d" % (y, m)
             if tag in ids: continue
             if not now: wait_for_window()
             ids[tag] = month_ids(key, y, m)
-            idf.write_text(json.dumps(ids))
+            idf.write_text(json.dumps(ids), encoding="utf-8")
         print(key, y, sum(len(ids["%d-%02d" % (y, m)]) for m in range(1, 13)), "ids", flush=True)
     allids = sorted({p for v in ids.values() for p in v}, key=int)
-    done = set()
-    if absf.exists():
-        with gzip.open(absf, "rt", encoding="utf-8") as f:
-            for line in f:
-                try: done.add(json.loads(line)["pmid"])
-                except json.JSONDecodeError: pass
+    done = {r["pmid"] for r in read_records(absf)}
     todo = [p for p in allids if p not in done]
     print(key, "ids", len(allids), "already", len(done), "to fetch", len(todo), flush=True)
-    with gzip.open(absf, "at", encoding="utf-8") as f:
+    with open(absf, "a", encoding="utf-8") as f:
+        f.write("\n")  # close any line cut off by an interrupted run
         for i in range(0, len(todo), BATCH):
             if not now: wait_for_window()
             for r in parse(call("efetch.fcgi", {"db": "pubmed", "id": ",".join(todo[i:i + BATCH]), "retmode": "xml"})):
@@ -178,10 +204,10 @@ def methods_of(r):
 
 
 def facets(r, key):
-    dmesh = set(DISEASES[key]["mesh"])
+    roots = DISEASES[key]["mesh"]; fam = set(DISEASES[key].get("family", []))
     quals, context = set(), set()
     for h in r["mesh"]:
-        if h["d"] in dmesh: quals.update(h["q"])
+        if h["d"] in fam or any(h["d"] == m or h["d"].startswith(m + ",") for m in roots): quals.update(h["q"])
         elif h["major"] and h["d"] not in ("Humans", "Animals"): context.add(h["d"])
     heads = {h["d"] for h in r["mesh"]}
     pops = {p for p, s in POPULATION.items() if heads & s}
@@ -207,19 +233,15 @@ def cell_gaps(rows, cols, n, min_expected=10.0, max_ratio=0.25):
 
 
 def analyze(key):
-    absf = DATA / ("%s_abstracts.jsonl.gz" % key)
-    recs = []
-    with gzip.open(absf, "rt", encoding="utf-8") as f:
-        for line in f:
-            try: recs.append(json.loads(line))
-            except json.JSONDecodeError: pass
-    recs = list({r["pmid"]: r for r in recs}.values())
-    n = len(recs)
-    Q, X, P, M, early = [], [], [], [], []
+    absf = DATA / ("%s_abstracts.jsonl" % key)
+    seen = set()
+    Q, X, P, M = [], [], [], []
     gap_by = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "examples": []})
     meth_year = C.Counter()
     with_abs = with_gap = 0
-    for r in recs:
+    for r in read_records(absf):  # streamed: the full corpus never sits in memory
+        if r["pmid"] in seen: continue
+        seen.add(r["pmid"])
         q, x, p = facets(r, key); m = methods_of(r)
         Q.append(q); X.append(x); P.append(p); M.append(m)
         yr = int(r["year"]) if r["year"].isdigit() else 0
@@ -232,6 +254,8 @@ def analyze(key):
             g = gap_by[lab]; g["papers"] += 1; g["with_gap"] += bool(rem)
             if rem and len(g["examples"]) < 6:
                 g["examples"].append({"pmid": r["pmid"], "year": r["year"], "sentence": rem[0]["sentence"][:300]})
+    n = len(seen)
+    if not n: raise SystemExit("no records for %s; run collect first" % key)
     top_ctx = {a for a, _ in C.Counter(a for x in X for a in x).most_common(60)}
     Xf = [x & top_ctx for x in X]
     hq, rq, cm = cell_gaps(Q, M, n)
@@ -256,7 +280,7 @@ def analyze(key):
            "holes_subheading_x_method": hq[:80], "holes_context_x_method": hx[:80], "holes_population_x_method": hp,
            "author_gap_by_facet": gaps[:120]}
     d = OUT / key; d.mkdir(parents=True, exist_ok=True)
-    (d / "summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n")
+    (d / "summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(key, "papers", n, "abstract", with_abs, "gap share", round(base, 3),
           "holes", len(hq), len(hx), len(hp), flush=True)
     return res
@@ -273,8 +297,8 @@ def main():
         if a.step in ("collect", "all"): collect(k, a.now)
         if a.step in ("analyze", "all"): analyze(k)
     if a.step in ("analyze", "all"):
-        idx = {k: json.loads((OUT / k / "summary.json").read_text())["papers"] for k in DISEASES if (OUT / k / "summary.json").exists()}
-        (OUT / "index.json").write_text(json.dumps({"version": VERSION, "papers": idx}, indent=1) + "\n")
+        idx = {k: json.loads((OUT / k / "summary.json").read_text(encoding="utf-8"))["papers"] for k in DISEASES if (OUT / k / "summary.json").exists()}
+        (OUT / "index.json").write_text(json.dumps({"version": VERSION, "papers": idx}, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
