@@ -1,0 +1,1411 @@
+{
+ "version": "deep5-v4",
+ "diseases": [
+  "CKD",
+  "DEP",
+  "HTN",
+  "OA",
+  "T2D"
+ ],
+ "holes_subheading_vs_others": {
+  "HTN": [
+   {
+    "row": "blood",
+    "method": "digital_health",
+    "observed": 0,
+    "expected": 17.9,
+    "ratio": 0.0,
+    "papers_in_row": 906,
+    "other_rate": 0.02
+   },
+   {
+    "row": "pathology",
+    "method": "rct",
+    "observed": 0,
+    "expected": 8.3,
+    "ratio": 0.0,
+    "papers_in_row": 677,
+    "other_rate": 0.012
+   },
+   {
+    "row": "complications",
+    "method": "pharmacoepi",
+    "observed": 3,
+    "expected": 41.7,
+    "ratio": 0.072,
+    "papers_in_row": 3891,
+    "other_rate": 0.011
+   },
+   {
+    "row": "chemically induced",
+    "method": "mendelian_randomization",
+    "observed": 1,
+    "expected": 9.3,
+    "ratio": 0.108,
+    "papers_in_row": 757,
+    "other_rate": 0.012
+   },
+   {
+    "row": "chemically induced",
+    "method": "gwas",
+    "observed": 1,
+    "expected": 7.6,
+    "ratio": 0.132,
+    "papers_in_row": 757,
+    "other_rate": 0.01
+   },
+   {
+    "row": "diagnosis",
+    "method": "single_cell",
+    "observed": 2,
+    "expected": 14.1,
+    "ratio": 0.142,
+    "papers_in_row": 4259,
+    "other_rate": 0.003
+   },
+   {
+    "row": "diagnosis",
+    "method": "in_vitro",
+    "observed": 5,
+    "expected": 29.4,
+    "ratio": 0.17,
+    "papers_in_row": 4259,
+    "other_rate": 0.007
+   },
+   {
+    "row": "chemically induced",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 11.0,
+    "ratio": 0.183,
+    "papers_in_row": 757,
+    "other_rate": 0.014
+   },
+   {
+    "row": "epidemiology",
+    "method": "proteomics",
+    "observed": 6,
+    "expected": 32.7,
+    "ratio": 0.184,
+    "papers_in_row": 7442,
+    "other_rate": 0.004
+   },
+   {
+    "row": "microbiology",
+    "method": "multiomics",
+    "observed": 1,
+    "expected": 5.2,
+    "ratio": 0.194,
+    "papers_in_row": 96,
+    "other_rate": 0.054
+   },
+   {
+    "row": "ethnology",
+    "method": "meta_analysis",
+    "observed": 5,
+    "expected": 25.5,
+    "ratio": 0.196,
+    "papers_in_row": 333,
+    "other_rate": 0.077
+   },
+   {
+    "row": "therapy",
+    "method": "in_vitro",
+    "observed": 8,
+    "expected": 40.3,
+    "ratio": 0.198,
+    "papers_in_row": 2243,
+    "other_rate": 0.018
+   },
+   {
+    "row": "metabolism",
+    "method": "rct",
+    "observed": 9,
+    "expected": 43.7,
+    "ratio": 0.206,
+    "papers_in_row": 1652,
+    "other_rate": 0.026
+   },
+   {
+    "row": "immunology",
+    "method": "machine_learning",
+    "observed": 2,
+    "expected": 9.2,
+    "ratio": 0.217,
+    "papers_in_row": 166,
+    "other_rate": 0.056
+   },
+   {
+    "row": "epidemiology",
+    "method": "pharmacoepi",
+    "observed": 19,
+    "expected": 86.3,
+    "ratio": 0.22,
+    "papers_in_row": 7442,
+    "other_rate": 0.012
+   },
+   {
+    "row": "surgery",
+    "method": "case_control",
+    "observed": 2,
+    "expected": 9.0,
+    "ratio": 0.221,
+    "papers_in_row": 487,
+    "other_rate": 0.019
+   },
+   {
+    "row": "mortality",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 8.8,
+    "ratio": 0.227,
+    "papers_in_row": 544,
+    "other_rate": 0.016
+   },
+   {
+    "row": "diagnosis",
+    "method": "transcriptomics",
+    "observed": 13,
+    "expected": 56.9,
+    "ratio": 0.229,
+    "papers_in_row": 4259,
+    "other_rate": 0.013
+   },
+   {
+    "row": "ethnology",
+    "method": "economic",
+    "observed": 2,
+    "expected": 8.2,
+    "ratio": 0.245,
+    "papers_in_row": 333,
+    "other_rate": 0.025
+   },
+   {
+    "row": "pathology",
+    "method": "microbiome",
+    "observed": 3,
+    "expected": 12.0,
+    "ratio": 0.25,
+    "papers_in_row": 677,
+    "other_rate": 0.018
+   }
+  ],
+  "T2D": [
+   {
+    "row": "enzymology",
+    "method": "transcriptomics",
+    "observed": 0,
+    "expected": 5.7,
+    "ratio": 0.0,
+    "papers_in_row": 56,
+    "other_rate": 0.102
+   },
+   {
+    "row": "surgery",
+    "method": "machine_learning",
+    "observed": 1,
+    "expected": 8.9,
+    "ratio": 0.112,
+    "papers_in_row": 447,
+    "other_rate": 0.02
+   },
+   {
+    "row": "etiology",
+    "method": "imaging",
+    "observed": 6,
+    "expected": 48.7,
+    "ratio": 0.123,
+    "papers_in_row": 608,
+    "other_rate": 0.08
+   },
+   {
+    "row": "prevention & control",
+    "method": "transcriptomics",
+    "observed": 2,
+    "expected": 13.7,
+    "ratio": 0.146,
+    "papers_in_row": 957,
+    "other_rate": 0.014
+   },
+   {
+    "row": "prevention & control",
+    "method": "animal_model",
+    "observed": 27,
+    "expected": 151.1,
+    "ratio": 0.179,
+    "papers_in_row": 957,
+    "other_rate": 0.158
+   },
+   {
+    "row": "prevention & control",
+    "method": "imaging",
+    "observed": 2,
+    "expected": 11.2,
+    "ratio": 0.179,
+    "papers_in_row": 957,
+    "other_rate": 0.012
+   },
+   {
+    "row": "prevention & control",
+    "method": "pharmacoepi",
+    "observed": 1,
+    "expected": 5.1,
+    "ratio": 0.194,
+    "papers_in_row": 957,
+    "other_rate": 0.005
+   },
+   {
+    "row": "therapy",
+    "method": "imaging",
+    "observed": 27,
+    "expected": 137.3,
+    "ratio": 0.197,
+    "papers_in_row": 2827,
+    "other_rate": 0.049
+   },
+   {
+    "row": "chemically induced",
+    "method": "transcriptomics",
+    "observed": 4,
+    "expected": 18.5,
+    "ratio": 0.216,
+    "papers_in_row": 338,
+    "other_rate": 0.055
+   }
+  ],
+  "CKD": [
+   {
+    "row": "prevention & control",
+    "method": "digital_health",
+    "observed": 0,
+    "expected": 11.7,
+    "ratio": 0.0,
+    "papers_in_row": 211,
+    "other_rate": 0.055
+   },
+   {
+    "row": "nursing",
+    "method": "digital_health",
+    "observed": 0,
+    "expected": 5.7,
+    "ratio": 0.0,
+    "papers_in_row": 47,
+    "other_rate": 0.122
+   },
+   {
+    "row": "diet therapy",
+    "method": "digital_health",
+    "observed": 0,
+    "expected": 5.5,
+    "ratio": 0.0,
+    "papers_in_row": 144,
+    "other_rate": 0.038
+   },
+   {
+    "row": "therapy",
+    "method": "single_cell",
+    "observed": 1,
+    "expected": 17.1,
+    "ratio": 0.058,
+    "papers_in_row": 5639,
+    "other_rate": 0.003
+   },
+   {
+    "row": "immunology",
+    "method": "machine_learning",
+    "observed": 1,
+    "expected": 10.5,
+    "ratio": 0.095,
+    "papers_in_row": 180,
+    "other_rate": 0.058
+   },
+   {
+    "row": "prevention & control",
+    "method": "qualitative",
+    "observed": 2,
+    "expected": 18.7,
+    "ratio": 0.107,
+    "papers_in_row": 211,
+    "other_rate": 0.089
+   },
+   {
+    "row": "prevention & control",
+    "method": "economic",
+    "observed": 1,
+    "expected": 9.3,
+    "ratio": 0.108,
+    "papers_in_row": 211,
+    "other_rate": 0.044
+   },
+   {
+    "row": "mortality",
+    "method": "gwas",
+    "observed": 1,
+    "expected": 7.7,
+    "ratio": 0.13,
+    "papers_in_row": 1174,
+    "other_rate": 0.007
+   },
+   {
+    "row": "physiopathology",
+    "method": "single_cell",
+    "observed": 1,
+    "expected": 7.2,
+    "ratio": 0.139,
+    "papers_in_row": 1665,
+    "other_rate": 0.004
+   },
+   {
+    "row": "mortality",
+    "method": "mendelian_randomization",
+    "observed": 2,
+    "expected": 12.5,
+    "ratio": 0.16,
+    "papers_in_row": 1174,
+    "other_rate": 0.011
+   },
+   {
+    "row": "complications",
+    "method": "gwas",
+    "observed": 10,
+    "expected": 54.4,
+    "ratio": 0.184,
+    "papers_in_row": 5536,
+    "other_rate": 0.01
+   },
+   {
+    "row": "therapy",
+    "method": "animal_model",
+    "observed": 82,
+    "expected": 401.9,
+    "ratio": 0.204,
+    "papers_in_row": 5639,
+    "other_rate": 0.071
+   },
+   {
+    "row": "therapy",
+    "method": "transcriptomics",
+    "observed": 14,
+    "expected": 64.5,
+    "ratio": 0.217,
+    "papers_in_row": 5639,
+    "other_rate": 0.011
+   },
+   {
+    "row": "surgery",
+    "method": "case_control",
+    "observed": 5,
+    "expected": 21.2,
+    "ratio": 0.236,
+    "papers_in_row": 1057,
+    "other_rate": 0.02
+   },
+   {
+    "row": "physiopathology",
+    "method": "digital_health",
+    "observed": 9,
+    "expected": 38.0,
+    "ratio": 0.237,
+    "papers_in_row": 1665,
+    "other_rate": 0.023
+   }
+  ],
+  "OA": [
+   {
+    "row": "surgery",
+    "method": "microbiome",
+    "observed": 0,
+    "expected": 38.8,
+    "ratio": 0.0,
+    "papers_in_row": 4306,
+    "other_rate": 0.009
+   },
+   {
+    "row": "chemically induced",
+    "method": "meta_analysis",
+    "observed": 0,
+    "expected": 16.1,
+    "ratio": 0.0,
+    "papers_in_row": 185,
+    "other_rate": 0.087
+   },
+   {
+    "row": "physiopathology",
+    "method": "mendelian_randomization",
+    "observed": 0,
+    "expected": 13.0,
+    "ratio": 0.0,
+    "papers_in_row": 1320,
+    "other_rate": 0.01
+   },
+   {
+    "row": "surgery",
+    "method": "single_cell",
+    "observed": 0,
+    "expected": 10.8,
+    "ratio": 0.0,
+    "papers_in_row": 4306,
+    "other_rate": 0.003
+   },
+   {
+    "row": "physiopathology",
+    "method": "epigenetics",
+    "observed": 0,
+    "expected": 5.3,
+    "ratio": 0.0,
+    "papers_in_row": 1320,
+    "other_rate": 0.004
+   },
+   {
+    "row": "surgery",
+    "method": "proteomics",
+    "observed": 1,
+    "expected": 12.9,
+    "ratio": 0.077,
+    "papers_in_row": 4306,
+    "other_rate": 0.003
+   },
+   {
+    "row": "physiopathology",
+    "method": "gwas",
+    "observed": 1,
+    "expected": 10.2,
+    "ratio": 0.098,
+    "papers_in_row": 1320,
+    "other_rate": 0.008
+   },
+   {
+    "row": "physiopathology",
+    "method": "proteomics",
+    "observed": 1,
+    "expected": 8.8,
+    "ratio": 0.114,
+    "papers_in_row": 1320,
+    "other_rate": 0.007
+   },
+   {
+    "row": "chemically induced",
+    "method": "rct",
+    "observed": 2,
+    "expected": 16.1,
+    "ratio": 0.124,
+    "papers_in_row": 185,
+    "other_rate": 0.087
+   },
+   {
+    "row": "surgery",
+    "method": "transcriptomics",
+    "observed": 7,
+    "expected": 51.8,
+    "ratio": 0.135,
+    "papers_in_row": 4306,
+    "other_rate": 0.012
+   },
+   {
+    "row": "drug therapy",
+    "method": "digital_health",
+    "observed": 3,
+    "expected": 22.1,
+    "ratio": 0.136,
+    "papers_in_row": 2014,
+    "other_rate": 0.011
+   },
+   {
+    "row": "immunology",
+    "method": "cohort",
+    "observed": 5,
+    "expected": 31.9,
+    "ratio": 0.157,
+    "papers_in_row": 205,
+    "other_rate": 0.156
+   },
+   {
+    "row": "physiopathology",
+    "method": "microbiome",
+    "observed": 3,
+    "expected": 18.7,
+    "ratio": 0.161,
+    "papers_in_row": 1320,
+    "other_rate": 0.014
+   },
+   {
+    "row": "metabolism",
+    "method": "microbiome",
+    "observed": 29,
+    "expected": 173.5,
+    "ratio": 0.167,
+    "papers_in_row": 2382,
+    "other_rate": 0.073
+   },
+   {
+    "row": "veterinary",
+    "method": "microbiome",
+    "observed": 1,
+    "expected": 5.4,
+    "ratio": 0.186,
+    "papers_in_row": 146,
+    "other_rate": 0.037
+   },
+   {
+    "row": "prevention & control",
+    "method": "rct",
+    "observed": 4,
+    "expected": 21.1,
+    "ratio": 0.189,
+    "papers_in_row": 93,
+    "other_rate": 0.227
+   },
+   {
+    "row": "metabolism",
+    "method": "rct",
+    "observed": 13,
+    "expected": 67.6,
+    "ratio": 0.192,
+    "papers_in_row": 2382,
+    "other_rate": 0.028
+   },
+   {
+    "row": "complications",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 8.9,
+    "ratio": 0.225,
+    "papers_in_row": 962,
+    "other_rate": 0.009
+   },
+   {
+    "row": "surgery",
+    "method": "metabolomics",
+    "observed": 5,
+    "expected": 21.6,
+    "ratio": 0.232,
+    "papers_in_row": 4306,
+    "other_rate": 0.005
+   },
+   {
+    "row": "surgery",
+    "method": "animal_model",
+    "observed": 28,
+    "expected": 114.3,
+    "ratio": 0.245,
+    "papers_in_row": 4306,
+    "other_rate": 0.027
+   }
+  ],
+  "DEP": [
+   {
+    "row": "therapy",
+    "method": "in_vitro",
+    "observed": 0,
+    "expected": 18.2,
+    "ratio": 0.0,
+    "papers_in_row": 1074,
+    "other_rate": 0.017
+   },
+   {
+    "row": "etiology",
+    "method": "imaging",
+    "observed": 0,
+    "expected": 13.0,
+    "ratio": 0.0,
+    "papers_in_row": 175,
+    "other_rate": 0.074
+   },
+   {
+    "row": "microbiology",
+    "method": "animal_model",
+    "observed": 0,
+    "expected": 7.7,
+    "ratio": 0.0,
+    "papers_in_row": 25,
+    "other_rate": 0.309
+   },
+   {
+    "row": "prevention & control",
+    "method": "in_vitro",
+    "observed": 0,
+    "expected": 5.4,
+    "ratio": 0.0,
+    "papers_in_row": 207,
+    "other_rate": 0.026
+   },
+   {
+    "row": "diagnostic imaging",
+    "method": "animal_model",
+    "observed": 0,
+    "expected": 5.4,
+    "ratio": 0.0,
+    "papers_in_row": 93,
+    "other_rate": 0.058
+   },
+   {
+    "row": "diagnosis",
+    "method": "imaging",
+    "observed": 3,
+    "expected": 44.6,
+    "ratio": 0.067,
+    "papers_in_row": 851,
+    "other_rate": 0.052
+   },
+   {
+    "row": "epidemiology",
+    "method": "economic",
+    "observed": 1,
+    "expected": 11.7,
+    "ratio": 0.086,
+    "papers_in_row": 1349,
+    "other_rate": 0.009
+   },
+   {
+    "row": "diagnosis",
+    "method": "animal_model",
+    "observed": 1,
+    "expected": 10.7,
+    "ratio": 0.093,
+    "papers_in_row": 851,
+    "other_rate": 0.013
+   },
+   {
+    "row": "epidemiology",
+    "method": "metabolomics",
+    "observed": 1,
+    "expected": 9.1,
+    "ratio": 0.11,
+    "papers_in_row": 1349,
+    "other_rate": 0.007
+   },
+   {
+    "row": "diagnosis",
+    "method": "mendelian_randomization",
+    "observed": 1,
+    "expected": 8.7,
+    "ratio": 0.115,
+    "papers_in_row": 851,
+    "other_rate": 0.01
+   },
+   {
+    "row": "diagnosis",
+    "method": "transcriptomics",
+    "observed": 1,
+    "expected": 8.4,
+    "ratio": 0.118,
+    "papers_in_row": 851,
+    "other_rate": 0.01
+   },
+   {
+    "row": "epidemiology",
+    "method": "imaging",
+    "observed": 5,
+    "expected": 33.0,
+    "ratio": 0.152,
+    "papers_in_row": 1349,
+    "other_rate": 0.024
+   },
+   {
+    "row": "economics",
+    "method": "cross_sectional",
+    "observed": 1,
+    "expected": 5.8,
+    "ratio": 0.171,
+    "papers_in_row": 39,
+    "other_rate": 0.15
+   },
+   {
+    "row": "pathology",
+    "method": "animal_model",
+    "observed": 3,
+    "expected": 17.3,
+    "ratio": 0.173,
+    "papers_in_row": 34,
+    "other_rate": 0.509
+   },
+   {
+    "row": "physiopathology",
+    "method": "digital_health",
+    "observed": 1,
+    "expected": 5.1,
+    "ratio": 0.198,
+    "papers_in_row": 253,
+    "other_rate": 0.02
+   },
+   {
+    "row": "therapy",
+    "method": "animal_model",
+    "observed": 11,
+    "expected": 55.2,
+    "ratio": 0.199,
+    "papers_in_row": 1074,
+    "other_rate": 0.051
+   },
+   {
+    "row": "genetics",
+    "method": "animal_model",
+    "observed": 10,
+    "expected": 44.4,
+    "ratio": 0.225,
+    "papers_in_row": 169,
+    "other_rate": 0.263
+   },
+   {
+    "row": "genetics",
+    "method": "single_cell",
+    "observed": 2,
+    "expected": 8.9,
+    "ratio": 0.226,
+    "papers_in_row": 169,
+    "other_rate": 0.052
+   },
+   {
+    "row": "prevention & control",
+    "method": "animal_model",
+    "observed": 5,
+    "expected": 22.0,
+    "ratio": 0.228,
+    "papers_in_row": 207,
+    "other_rate": 0.106
+   },
+   {
+    "row": "complications",
+    "method": "imaging",
+    "observed": 2,
+    "expected": 8.6,
+    "ratio": 0.233,
+    "papers_in_row": 120,
+    "other_rate": 0.072
+   },
+   {
+    "row": "genetics",
+    "method": "in_vitro",
+    "observed": 4,
+    "expected": 16.5,
+    "ratio": 0.242,
+    "papers_in_row": 169,
+    "other_rate": 0.098
+   },
+   {
+    "row": "prevention & control",
+    "method": "microbiome",
+    "observed": 2,
+    "expected": 8.2,
+    "ratio": 0.244,
+    "papers_in_row": 207,
+    "other_rate": 0.04
+   }
+  ]
+ },
+ "holes_context_vs_others": {
+  "HTN": [
+   {
+    "row": "Metabolic Syndrome",
+    "method": "microbiome",
+    "observed": 0,
+    "expected": 18.9,
+    "ratio": 0.0,
+    "papers_in_row": 314,
+    "other_rate": 0.06
+   },
+   {
+    "row": "Renal Insufficiency, Chronic",
+    "method": "pharmacoepi",
+    "observed": 0,
+    "expected": 12.8,
+    "ratio": 0.0,
+    "papers_in_row": 711,
+    "other_rate": 0.018
+   },
+   {
+    "row": "Kidney",
+    "method": "machine_learning",
+    "observed": 0,
+    "expected": 12.0,
+    "ratio": 0.0,
+    "papers_in_row": 362,
+    "other_rate": 0.033
+   },
+   {
+    "row": "Insulin Resistance",
+    "method": "in_vitro",
+    "observed": 0,
+    "expected": 11.1,
+    "ratio": 0.0,
+    "papers_in_row": 150,
+    "other_rate": 0.074
+   },
+   {
+    "row": "Cognitive Dysfunction",
+    "method": "microbiome",
+    "observed": 0,
+    "expected": 10.1,
+    "ratio": 0.0,
+    "papers_in_row": 236,
+    "other_rate": 0.043
+   },
+   {
+    "row": "Cognitive Dysfunction",
+    "method": "in_vitro",
+    "observed": 0,
+    "expected": 7.5,
+    "ratio": 0.0,
+    "papers_in_row": 236,
+    "other_rate": 0.032
+   },
+   {
+    "row": "Diabetes Mellitus",
+    "method": "epigenetics",
+    "observed": 0,
+    "expected": 7.5,
+    "ratio": 0.0,
+    "papers_in_row": 1174,
+    "other_rate": 0.006
+   },
+   {
+    "row": "Diabetes, Gestational",
+    "method": "gwas",
+    "observed": 0,
+    "expected": 7.0,
+    "ratio": 0.0,
+    "papers_in_row": 217,
+    "other_rate": 0.032
+   },
+   {
+    "row": "COVID-19",
+    "method": "microbiome",
+    "observed": 0,
+    "expected": 5.8,
+    "ratio": 0.0,
+    "papers_in_row": 594,
+    "other_rate": 0.01
+   },
+   {
+    "row": "Insulin Resistance",
+    "method": "transcriptomics",
+    "observed": 0,
+    "expected": 5.8,
+    "ratio": 0.0,
+    "papers_in_row": 150,
+    "other_rate": 0.039
+   },
+   {
+    "row": "Exercise",
+    "method": "metabolomics",
+    "observed": 0,
+    "expected": 5.5,
+    "ratio": 0.0,
+    "papers_in_row": 338,
+    "other_rate": 0.016
+   },
+   {
+    "row": "Machine Learning",
+    "method": "single_cell",
+    "observed": 0,
+    "expected": 5.3,
+    "ratio": 0.0,
+    "papers_in_row": 136,
+    "other_rate": 0.039
+   },
+   {
+    "row": "Diabetes Mellitus, Type 2",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 21.7,
+    "ratio": 0.092,
+    "papers_in_row": 919,
+    "other_rate": 0.024
+   },
+   {
+    "row": "Blood Glucose",
+    "method": "animal_model",
+    "observed": 1,
+    "expected": 10.9,
+    "ratio": 0.092,
+    "papers_in_row": 151,
+    "other_rate": 0.072
+   },
+   {
+    "row": "Cardiovascular Diseases",
+    "method": "pharmacoepi",
+    "observed": 4,
+    "expected": 39.0,
+    "ratio": 0.103,
+    "papers_in_row": 2049,
+    "other_rate": 0.019
+   },
+   {
+    "row": "Diabetes Mellitus",
+    "method": "microbiome",
+    "observed": 2,
+    "expected": 17.4,
+    "ratio": 0.115,
+    "papers_in_row": 1174,
+    "other_rate": 0.015
+   },
+   {
+    "row": "Stroke",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 17.3,
+    "ratio": 0.116,
+    "papers_in_row": 714,
+    "other_rate": 0.024
+   },
+   {
+    "row": "Heart Failure",
+    "method": "economic",
+    "observed": 2,
+    "expected": 16.5,
+    "ratio": 0.121,
+    "papers_in_row": 877,
+    "other_rate": 0.019
+   },
+   {
+    "row": "Insulin Resistance",
+    "method": "microbiome",
+    "observed": 1,
+    "expected": 7.8,
+    "ratio": 0.128,
+    "papers_in_row": 150,
+    "other_rate": 0.052
+   },
+   {
+    "row": "Kidney",
+    "method": "in_vitro",
+    "observed": 5,
+    "expected": 31.3,
+    "ratio": 0.16,
+    "papers_in_row": 362,
+    "other_rate": 0.086
+   },
+   {
+    "row": "Diabetes Mellitus",
+    "method": "multiomics",
+    "observed": 1,
+    "expected": 6.2,
+    "ratio": 0.161,
+    "papers_in_row": 1174,
+    "other_rate": 0.005
+   },
+   {
+    "row": "Exercise",
+    "method": "animal_model",
+    "observed": 1,
+    "expected": 6.2,
+    "ratio": 0.161,
+    "papers_in_row": 338,
+    "other_rate": 0.018
+   },
+   {
+    "row": "Cardiovascular Diseases",
+    "method": "multiomics",
+    "observed": 1,
+    "expected": 5.8,
+    "ratio": 0.171,
+    "papers_in_row": 2049,
+    "other_rate": 0.003
+   },
+   {
+    "row": "Coronary Artery Disease",
+    "method": "transcriptomics",
+    "observed": 1,
+    "expected": 5.8,
+    "ratio": 0.172,
+    "papers_in_row": 240,
+    "other_rate": 0.024
+   },
+   {
+    "row": "Renal Insufficiency, Chronic",
+    "method": "transcriptomics",
+    "observed": 1,
+    "expected": 5.3,
+    "ratio": 0.19,
+    "papers_in_row": 711,
+    "other_rate": 0.007
+   },
+   {
+    "row": "Machine Learning",
+    "method": "transcriptomics",
+    "observed": 2,
+    "expected": 10.1,
+    "ratio": 0.197,
+    "papers_in_row": 136,
+    "other_rate": 0.075
+   },
+   {
+    "row": "Diabetes Mellitus",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 9.9,
+    "ratio": 0.201,
+    "papers_in_row": 1174,
+    "other_rate": 0.008
+   },
+   {
+    "row": "Heart Failure",
+    "method": "pharmacoepi",
+    "observed": 2,
+    "expected": 9.2,
+    "ratio": 0.218,
+    "papers_in_row": 877,
+    "other_rate": 0.01
+   },
+   {
+    "row": "Cardiovascular Diseases",
+    "method": "proteomics",
+    "observed": 5,
+    "expected": 20.8,
+    "ratio": 0.241,
+    "papers_in_row": 2049,
+    "other_rate": 0.01
+   },
+   {
+    "row": "Renal Insufficiency, Chronic",
+    "method": "gwas",
+    "observed": 2,
+    "expected": 8.3,
+    "ratio": 0.242,
+    "papers_in_row": 711,
+    "other_rate": 0.012
+   }
+  ],
+  "T2D": [
+   {
+    "row": "Benzhydryl Compounds",
+    "method": "economic",
+    "observed": 2,
+    "expected": 35.0,
+    "ratio": 0.057,
+    "papers_in_row": 360,
+    "other_rate": 0.097
+   },
+   {
+    "row": "Glucosides",
+    "method": "economic",
+    "observed": 3,
+    "expected": 36.7,
+    "ratio": 0.082,
+    "papers_in_row": 396,
+    "other_rate": 0.093
+   },
+   {
+    "row": "COVID-19",
+    "method": "transcriptomics",
+    "observed": 1,
+    "expected": 5.6,
+    "ratio": 0.18,
+    "papers_in_row": 547,
+    "other_rate": 0.01
+   },
+   {
+    "row": "Heart Failure",
+    "method": "transcriptomics",
+    "observed": 3,
+    "expected": 15.4,
+    "ratio": 0.194,
+    "papers_in_row": 904,
+    "other_rate": 0.017
+   },
+   {
+    "row": "Myocardial Infarction",
+    "method": "cross_sectional",
+    "observed": 5,
+    "expected": 22.7,
+    "ratio": 0.22,
+    "papers_in_row": 237,
+    "other_rate": 0.096
+   },
+   {
+    "row": "Renal Insufficiency, Chronic",
+    "method": "animal_model",
+    "observed": 14,
+    "expected": 61.3,
+    "ratio": 0.229,
+    "papers_in_row": 947,
+    "other_rate": 0.065
+   },
+   {
+    "row": "Diabetic Nephropathies",
+    "method": "epigenetics",
+    "observed": 7,
+    "expected": 30.0,
+    "ratio": 0.233,
+    "papers_in_row": 1248,
+    "other_rate": 0.024
+   }
+  ],
+  "CKD": [
+   {
+    "row": "Blood Glucose",
+    "method": "animal_model",
+    "observed": 0,
+    "expected": 6.8,
+    "ratio": 0.0,
+    "papers_in_row": 96,
+    "other_rate": 0.07
+   },
+   {
+    "row": "Cognitive Dysfunction",
+    "method": "transcriptomics",
+    "observed": 0,
+    "expected": 6.0,
+    "ratio": 0.0,
+    "papers_in_row": 148,
+    "other_rate": 0.04
+   },
+   {
+    "row": "Stroke",
+    "method": "case_control",
+    "observed": 0,
+    "expected": 5.1,
+    "ratio": 0.0,
+    "papers_in_row": 159,
+    "other_rate": 0.032
+   },
+   {
+    "row": "Coronary Artery Disease",
+    "method": "mendelian_randomization",
+    "observed": 1,
+    "expected": 12.9,
+    "ratio": 0.077,
+    "papers_in_row": 161,
+    "other_rate": 0.08
+   },
+   {
+    "row": "Neoplasms",
+    "method": "rct",
+    "observed": 1,
+    "expected": 11.0,
+    "ratio": 0.091,
+    "papers_in_row": 117,
+    "other_rate": 0.094
+   },
+   {
+    "row": "Cardiovascular Diseases",
+    "method": "gwas",
+    "observed": 2,
+    "expected": 21.0,
+    "ratio": 0.095,
+    "papers_in_row": 994,
+    "other_rate": 0.021
+   },
+   {
+    "row": "Coronary Artery Disease",
+    "method": "gwas",
+    "observed": 1,
+    "expected": 9.0,
+    "ratio": 0.111,
+    "papers_in_row": 161,
+    "other_rate": 0.056
+   },
+   {
+    "row": "Atrial Fibrillation",
+    "method": "imaging",
+    "observed": 1,
+    "expected": 8.9,
+    "ratio": 0.112,
+    "papers_in_row": 166,
+    "other_rate": 0.054
+   },
+   {
+    "row": "Diabetes Mellitus",
+    "method": "qualitative",
+    "observed": 2,
+    "expected": 16.4,
+    "ratio": 0.122,
+    "papers_in_row": 417,
+    "other_rate": 0.039
+   },
+   {
+    "row": "Hypertension",
+    "method": "gwas",
+    "observed": 3,
+    "expected": 17.1,
+    "ratio": 0.175,
+    "papers_in_row": 662,
+    "other_rate": 0.026
+   },
+   {
+    "row": "Postoperative Complications",
+    "method": "case_control",
+    "observed": 2,
+    "expected": 10.9,
+    "ratio": 0.183,
+    "papers_in_row": 193,
+    "other_rate": 0.057
+   },
+   {
+    "row": "Blood Glucose",
+    "method": "rct",
+    "observed": 4,
+    "expected": 21.7,
+    "ratio": 0.185,
+    "papers_in_row": 96,
+    "other_rate": 0.226
+   },
+   {
+    "row": "Hypertension",
+    "method": "qualitative",
+    "observed": 3,
+    "expected": 15.3,
+    "ratio": 0.196,
+    "papers_in_row": 662,
+    "other_rate": 0.023
+   },
+   {
+    "row": "Blood Pressure",
+    "method": "animal_model",
+    "observed": 2,
+    "expected": 10.0,
+    "ratio": 0.2,
+    "papers_in_row": 124,
+    "other_rate": 0.081
+   },
+   {
+    "row": "Hypoglycemic Agents",
+    "method": "animal_model",
+    "observed": 2,
+    "expected": 9.9,
+    "ratio": 0.202,
+    "papers_in_row": 98,
+    "other_rate": 0.101
+   },
+   {
+    "row": "Diabetic Nephropathies",
+    "method": "case_control",
+    "observed": 4,
+    "expected": 19.6,
+    "ratio": 0.204,
+    "papers_in_row": 499,
+    "other_rate": 0.039
+   },
+   {
+    "row": "Cardiovascular Diseases",
+    "method": "mendelian_randomization",
+    "observed": 6,
+    "expected": 28.3,
+    "ratio": 0.212,
+    "papers_in_row": 994,
+    "other_rate": 0.028
+   },
+   {
+    "row": "Heart Failure",
+    "method": "gwas",
+    "observed": 2,
+    "expected": 9.2,
+    "ratio": 0.217,
+    "papers_in_row": 529,
+    "other_rate": 0.017
+   },
+   {
+    "row": "Hypertension",
+    "method": "digital_health",
+    "observed": 3,
+    "expected": 13.5,
+    "ratio": 0.222,
+    "papers_in_row": 662,
+    "other_rate": 0.02
+   },
+   {
+    "row": "Diet",
+    "method": "rct",
+    "observed": 3,
+    "expected": 13.4,
+    "ratio": 0.224,
+    "papers_in_row": 100,
+    "other_rate": 0.134
+   },
+   {
+    "row": "Hypertension",
+    "method": "mendelian_randomization",
+    "observed": 5,
+    "expected": 21.6,
+    "ratio": 0.231,
+    "papers_in_row": 662,
+    "other_rate": 0.033
+   },
+   {
+    "row": "Diabetes Mellitus, Type 2",
+    "method": "digital_health",
+    "observed": 5,
+    "expected": 20.4,
+    "ratio": 0.245,
+    "papers_in_row": 1101,
+    "other_rate": 0.018
+   }
+  ],
+  "OA": [
+   {
+    "row": "Magnetic Resonance Imaging",
+    "method": "transcriptomics",
+    "observed": 0,
+    "expected": 6.0,
+    "ratio": 0.0,
+    "papers_in_row": 213,
+    "other_rate": 0.028
+   },
+   {
+    "row": "MicroRNAs",
+    "method": "case_control",
+    "observed": 1,
+    "expected": 8.2,
+    "ratio": 0.122,
+    "papers_in_row": 283,
+    "other_rate": 0.029
+   },
+   {
+    "row": "MicroRNAs",
+    "method": "rct",
+    "observed": 1,
+    "expected": 6.4,
+    "ratio": 0.156,
+    "papers_in_row": 283,
+    "other_rate": 0.023
+   }
+  ],
+  "DEP": [
+   {
+    "row": "Inflammation",
+    "method": "in_vitro",
+    "observed": 0,
+    "expected": 8.4,
+    "ratio": 0.0,
+    "papers_in_row": 115,
+    "other_rate": 0.073
+   },
+   {
+    "row": "Cognitive Dysfunction",
+    "method": "in_vitro",
+    "observed": 0,
+    "expected": 5.8,
+    "ratio": 0.0,
+    "papers_in_row": 193,
+    "other_rate": 0.03
+   },
+   {
+    "row": "Gastrointestinal Microbiome",
+    "method": "in_vitro",
+    "observed": 1,
+    "expected": 7.7,
+    "ratio": 0.13,
+    "papers_in_row": 149,
+    "other_rate": 0.052
+   },
+   {
+    "row": "Inflammation",
+    "method": "animal_model",
+    "observed": 5,
+    "expected": 25.5,
+    "ratio": 0.196,
+    "papers_in_row": 115,
+    "other_rate": 0.222
+   },
+   {
+    "row": "Cognitive Dysfunction",
+    "method": "animal_model",
+    "observed": 9,
+    "expected": 39.1,
+    "ratio": 0.23,
+    "papers_in_row": 193,
+    "other_rate": 0.203
+   }
+  ]
+ }
+}
