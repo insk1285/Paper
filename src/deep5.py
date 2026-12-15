@@ -350,11 +350,13 @@ def main():
     ap.add_argument("--only", choices=list(DISEASES))
     ap.add_argument("--now", action="store_true", help="do not wait for the NCBI off-peak window")
     ap.add_argument("--pilot", action="store_true",
-                    help="one month (2025-01) per disease into data/deep5_pilot and research/icd/deep5_pilot; ~30 requests, runs at once")
+                    help="2025 sample per disease into data/deep5_pilot and research/icd/deep5_pilot; runs at once")
+    ap.add_argument("--pilot-months", type=int, default=1, choices=range(1, 13),
+                    help="with --pilot: months 1..N of 2025 (default 1; 12 = the whole year, about 250 requests)")
     a = ap.parse_args()
     global DATA, OUT, YEARS, MONTHS
     if a.pilot:
-        DATA, OUT, YEARS, MONTHS, a.now = Path("data/deep5_pilot"), Path("research/icd/deep5_pilot"), range(2025, 2026), [1], True
+        DATA, OUT, YEARS, MONTHS, a.now = Path("data/deep5_pilot"), Path("research/icd/deep5_pilot"), range(2025, 2026), list(range(1, a.pilot_months + 1)), True
     keys = [a.only] if a.only else list(DISEASES)
     for k in keys:
         if a.step in ("collect", "all"): collect(k, a.now)
