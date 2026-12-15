@@ -379,6 +379,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["collect", "analyze", "compare", "all"])
     ap.add_argument("--only", choices=list(DISEASES))
+    ap.add_argument("--years", help="e.g. 2023-2025: collect only these years (same data folder; later runs skip what is done)")
     ap.add_argument("--now", action="store_true", help="do not wait for the NCBI off-peak window")
     ap.add_argument("--pilot", action="store_true",
                     help="2025 sample per disease into data/deep5_pilot and research/icd/deep5_pilot; runs at once")
@@ -388,6 +389,8 @@ def main():
     global DATA, OUT, YEARS, MONTHS
     if a.pilot:
         DATA, OUT, YEARS, MONTHS, a.now = Path("data/deep5_pilot"), Path("research/icd/deep5_pilot"), range(2025, 2026), list(range(1, a.pilot_months + 1)), True
+    if a.years:
+        y0, _, y1 = a.years.partition("-"); YEARS = range(int(y0), int(y1 or y0) + 1)
     keys = [a.only] if a.only else list(DISEASES)
     for k in keys:
         if a.step in ("collect", "all"): collect(k, a.now)
