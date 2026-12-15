@@ -23,15 +23,21 @@ except Exception:  # Windows without the tzdata package
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from icd_archive_gap_statements import statements, remaining  # noqa: E402
 
-VERSION = "deep5-v3"
+VERSION = "deep5-v4"
 DISEASES = {
-    "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"]},
-    "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"]},
+    "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"],
+            "title": ["hypertension", "hypertensive", "blood pressure"],
+            "title_not": ["pulmonary", "portal", "intracranial", "ocular", "intraocular"]},
+    "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"],
+            "title": ["type 2 diabetes", "type 2 diabetic", "T2DM", "T2D"]},
     "CKD": {"label": "Chronic kidney disease", "icd": "N18", "mesh": ["Renal Insufficiency, Chronic"],
-            "family": ["Kidney Failure, Chronic"]},
-    "OA": {"label": "Osteoarthritis", "icd": "M15-M19", "mesh": ["Osteoarthritis"]},
+            "family": ["Kidney Failure, Chronic"],
+            "title": ["chronic kidney disease", "CKD", "end-stage kidney disease", "end-stage renal disease", "ESKD", "ESRD"]},
+    "OA": {"label": "Osteoarthritis", "icd": "M15-M19", "mesh": ["Osteoarthritis"], "title": ["osteoarthritis"]},
     "DEP": {"label": "Depressive disorder", "icd": "F32-F33", "mesh": ["Depressive Disorder"],
-            "family": ["Depression, Postpartum", "Dysthymic Disorder", "Seasonal Affective Disorder"]},
+            "family": ["Depression, Postpartum", "Dysthymic Disorder", "Seasonal Affective Disorder"],
+            "title": ["major depressive disorder", "major depression", "depressive disorder", "postpartum depression",
+                      "treatment-resistant depression", "dysthymia"]},
 }
 YEARS = range(2016, 2026)
 MONTHS = list(range(1, 13))
@@ -117,7 +123,15 @@ def call(endpoint, data):
 
 
 def query(key):
-    return " OR ".join('"%s"[mh]' % m for m in DISEASES[key]["mesh"])
+    """All MeSH-indexed papers, plus papers naming the disease in the title that MeSH misses
+    (mostly not yet indexed or outside MEDLINE)."""
+    d = DISEASES[key]
+    q = " OR ".join('"%s"[mh]' % m for m in d["mesh"])
+    if d.get("title"):
+        t = "(%s)" % " OR ".join('"%s"[ti]' % w for w in d["title"])
+        if d.get("title_not"): t = "(%s NOT (%s))" % (t, " OR ".join('"%s"[ti]' % w for w in d["title_not"]))
+        q = "(%s) OR %s" % (q, t)
+    return q
 
 
 def month_ids(key, y, m):
@@ -309,10 +323,12 @@ def analyze(key):
     Q, X, P, M = [], [], [], []
     gap_by = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "examples": []})
     meth_year = C.Counter()
-    with_abs = with_gap = 0
+    with_abs = with_gap = mesh_hit = 0
+    roots = DISEASES[key]["mesh"]; fam = set(DISEASES[key].get("family", []))
     for r in read_records(absf):  # streamed: the full corpus never sits in memory
         if r["pmid"] in seen: continue
         seen.add(r["pmid"])
+        mesh_hit += any(h["d"] in fam or any(h["d"] == m or h["d"].startswith(m + ",") for m in roots) for h in r["mesh"])
         q, x, p = facets(r, key); m = methods_of(r)
         Q.append(q); X.append(x); P.append(p); M.append(m)
         yr = int(r["year"]) if r["year"].isdigit() else 0
@@ -344,7 +360,8 @@ def analyze(key):
     for k in METHODS:
         a, b = meth_year[(k, "2016_2020")], meth_year[(k, "2021_2025")]
         growth.append({"method": k, "2016_2020": a, "2021_2025": b, "fold": round(b / a, 2) if a else None})
-    res = {"version": VERSION, "disease": key, **DISEASES[key], "papers": n, "with_abstract": with_abs,
+    res = {"version": VERSION, "disease": key, **DISEASES[key], "papers": n, "papers_by_disease_mesh": mesh_hit,
+           "papers_by_title_only": n - mesh_hit, "with_abstract": with_abs,
            "papers_with_remaining_gap": with_gap, "remaining_gap_share": round(base, 3),
            "methods": dict(cm.most_common()), "subheadings": dict(rq.most_common()), "contexts": dict(rx.most_common()),
            "populations": dict(rp.most_common()), "method_growth": growth,
