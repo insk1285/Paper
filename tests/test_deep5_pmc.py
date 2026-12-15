@@ -16,7 +16,8 @@ class PMCTests(unittest.TestCase):
     def test_strict_fulltext_gaps(self):
         xml = b"""<article><body><sec><title>Discussion</title><p>Previous reports suggest that more research is needed on salt.</p>
 <p>Further studies are needed to clarify pulmonary hypertension outcomes.</p>
-<p>Future studies are needed to confirm whether our findings apply to older adults.</p></sec></body></article>"""
+<p>Future studies are needed to confirm whether our findings apply to older adults.</p>
+<p>The function of CBX5 in PH remains unclear and warrants further studies.</p></sec></body></article>"""
         g = deep5_pmc.fulltext_gaps({"pmid": "1", "sections": []}, "2022", "HTN", xml)
         self.assertEqual(len(g), 1)
         self.assertIn("our findings", g[0]["sentence"])

@@ -27,7 +27,8 @@ VERSION = "deep5-v4"
 DISEASES = {
     "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"],
             "title": ["hypertension", "hypertensive", "blood pressure"],
-            "title_not": ["pulmonary", "portal", "intracranial", "ocular", "intraocular"]},
+            "title_not": ["pulmonary", "portal", "intracranial", "ocular", "intraocular"],
+            "abbr_not": ["PH", "PAH", "CTEPH", "IIH", "IOP", "ICP"]},  # case-sensitive, full-text filter only
     "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"],
             "title": ["type 2 diabetes", "type 2 diabetic", "T2DM", "T2D"]},
     "CKD": {"label": "Chronic kidney disease", "icd": "N18", "mesh": ["Renal Insufficiency, Chronic"],

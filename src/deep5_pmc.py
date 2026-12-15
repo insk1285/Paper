@@ -216,6 +216,10 @@ def fulltext_gaps(row, year, key=None, xml=None):
     if excl:
         rx = re.compile(r"\b(%s)\b" % "|".join(map(re.escape, excl)), re.I)
         found = [s for s in found if not rx.search(s["sentence"])]
+    abbr = deep5.DISEASES.get(key, {}).get("abbr_not", []) if key else []
+    if abbr:
+        rx = re.compile(r"\b(%s)\b" % "|".join(map(re.escape, abbr)))
+        found = [s for s in found if not rx.search(s["sentence"])]
     return found
 
 
