@@ -1,0 +1,32 @@
+name: 14 F60 proteome-wide cis-MR on borderline personality disorder
+on:
+  pull_request:
+    paths: ['src/icd_f60_mr.py','tests/test_icd_f60_mr.py','.github/workflows/icd-f60-mr.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: icd-f60-mr-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  mr:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: pip install openpyxl
+      - run: PYTHONPATH=src python -m unittest tests/test_icd_f60_mr.py
+      - run: PYTHONPATH=src python src/icd_f60_mr.py
+      - name: Commit results
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/icd/foundations/f60_mr
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "F60 cis-MR: record results from run ${GITHUB_RUN_ID}"
+          git pull --no-rebase --no-edit origin "${{ github.head_ref || github.ref_name }}" || true
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"
