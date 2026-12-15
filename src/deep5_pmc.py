@@ -231,6 +231,13 @@ def raw_xml(key, pmcid):
     except (OSError, EOFError): return None
 
 
+GENERIC_CHEM = {"Biomarkers", "Blood Glucose", "Glycated Hemoglobin", "Insulin", "Creatinine", "Cholesterol", "Lipids",
+                "Antihypertensive Agents", "Hypoglycemic Agents", "Antidepressive Agents", "RNA, Messenger", "Reactive Oxygen Species",
+                "Cytokines", "Inflammation Mediators", "Water", "Sodium", "Potassium", "Glucose", "Triglycerides", "Albumins",
+                "Hemoglobins", "Plant Extracts", "Proteins", "Biomarkers, Tumor", "Cholesterol, LDL", "Cholesterol, HDL"}
+GENERIC_ASK = {"cohort", "cross_sectional", "narrative_review"}  # "larger prospective studies needed" says little
+
+
 def analyze(key):
     recs = corpus(key)
     metas = {r["pmid"]: r for r in deep5.read_records(pmc_dir() / ("%s_meta.jsonl" % key))}
@@ -244,10 +251,24 @@ def analyze(key):
     n_best = n_best_gap = 0
     demand = C.defaultdict(lambda: {"papers": 0, "examples": []})  # (facet, method authors ask for) -> papers
 
-    def add_demand(labels, gaps, pmid, year, source):
+    # entity level: drugs/chemicals and major co-topics of the paper x method its authors ask for,
+    # against how many papers in this disease already pair that entity with that method
+    ent_demand = C.defaultdict(lambda: {"papers": 0, "examples": []})
+    ent_supply = C.Counter()
+
+    def entities_of(r, x):
+        return {"chem:" + c for c in r.get("chemicals", []) if c not in GENERIC_CHEM} | {"topic:" + a for a in x}
+
+    def add_demand(labels, gaps, pmid, year, source, ents=()):
         asked = set()
         for st in gaps:
             asked |= {m for m, rx in deep5.METHOD_RX.items() if rx.search(st["sentence"])}
+        for e in ents:
+            for m in asked:
+                d = ent_demand[(e, m)]; d["papers"] += 1
+                if len(d["examples"]) < 3:
+                    sent = next(st["sentence"] for st in gaps if deep5.METHOD_RX[m].search(st["sentence"]))
+                    d["examples"].append({"pmid": pmid, "year": year, "sentence": sent[:300]})
         for lab in labels:
             if lab == "all" or lab.startswith("m:"): continue
             for m in asked:
@@ -258,6 +279,9 @@ def analyze(key):
     for pmid, r in recs.items():
         q, x, p = deep5.facets(r, key); m = deep5.methods_of(r)
         labels = ["all"] + ["q:" + a for a in q] + ["m:" + a for a in m] + ["x:" + a for a in x] + ["p:" + a for a in p]
+        ents = entities_of(r, x)
+        for e in ents:
+            for k2 in m: ent_supply[(e, k2)] += 1
         c = metas.get(pmid, {}).get("cited")
         yr = int(r["year"]) if r["year"].isdigit() else 0
         if c is not None and yr:
@@ -267,7 +291,7 @@ def analyze(key):
             if r["abstract"]:
                 ab = [st for st in statements(r) if remaining(st)]
                 n_best += 1; n_best_gap += bool(ab)
-                if ab: add_demand(labels, ab, pmid, r["year"], "abstract")
+                if ab: add_demand(labels, ab, pmid, r["year"], "abstract", ents)
                 for lab in labels:
                     e = best[lab]; e["papers"] += 1; e["with_gap"] += bool(ab)
                     if ab and len(e["examples"]) < 6:
@@ -283,7 +307,7 @@ def analyze(key):
         if g and not ab and len(found_only_in_fulltext) < 25:
             found_only_in_fulltext.append({"pmid": pmid, "year": r["year"], "sentence": g[0]["sentence"][:300]})
         n_best += 1; n_best_gap += bool(g)
-        if g: add_demand(labels, g, pmid, r["year"], "fulltext")
+        if g: add_demand(labels, g, pmid, r["year"], "fulltext", ents)
         for lab in labels:
             e = best[lab]; e["papers"] += 1; e["with_gap"] += bool(g); e["from_fulltext"] += 1
             if g and len(e["examples"]) < 6:
@@ -312,7 +336,7 @@ def analyze(key):
                               # full text finds more gaps, so a facet with more open access reads higher
                               "fulltext_share": round(e["from_fulltext"] / e["papers"], 3), "examples": e["examples"]})
     best_rows.sort(key=lambda z: -z["share"])
-    res = {"version": "deep5-pmc-v4", "disease": key, "papers": len(recs), "with_meta": len(metas),
+    res = {"version": "deep5-pmc-v5", "disease": key, "papers": len(recs), "with_meta": len(metas),
            "open_access": sum(1 for r in metas.values() if r.get("oa")), "with_fulltext_sections": n_ft,
            "fulltext_gap_share": round(base, 3),
            # same open-access papers, abstract only vs discussion/limitations sections
@@ -321,6 +345,12 @@ def analyze(key):
            "best_available": {"papers": n_best, "with_gap": n_best_gap, "share": round(bbase, 3)},
            "best_available_gap_by_facet": best_rows[:150],
            # what authors say should be done next: facet x method named in their gap sentences
+           # asked for by >= 5 papers, ranked by asks per existing paper with that entity x method
+           "entity_demand_vs_supply": sorted(({"entity": e, "method": m2, "asking": d["papers"], "existing": ent_supply[(e, m2)],
+                                               "asks_per_existing": round(d["papers"] / max(1, ent_supply[(e, m2)]), 2),
+                                               "examples": d["examples"]}
+                                              for (e, m2), d in ent_demand.items() if d["papers"] >= 5 and m2 not in GENERIC_ASK),
+                                             key=lambda z: (-z["asks_per_existing"], -z["asking"]))[:200],
            "author_demand": sorted(({"facet": f, "method": m, "papers": e["papers"], "examples": e["examples"]}
                                     for (f, m), e in demand.items() if e["papers"] >= 3), key=lambda z: -z["papers"])[:400], "citations_by_facet": cite_rows[:200], "fulltext_gap_by_facet": gap_rows[:150]}
     d = deep5.OUT / key; d.mkdir(parents=True, exist_ok=True)
