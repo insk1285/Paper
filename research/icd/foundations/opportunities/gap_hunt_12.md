@@ -46,3 +46,17 @@
 | 11 | K35 충수염 단일세포 | wet-lab | 없음 | 조건부 |
 
 신규성은 아직 검증되지 않았어요 (Embase/Scopus 미확인, 프리프린트 서버는 PubMed에 올라온 것만 확인).
+
+## 4단계: 유력 후보 웹·프리프린트 재검증 (2026-12-15 19:30 KST)
+
+PubMed 초록 밖(프리프린트, 학회 초록, 본문)까지 넓혀 확인했어요.
+
+| 후보 | 새로 찾은 것 | 판정 |
+|---|---|---|
+| M40 과후만 GWAS | UKB DXA 33,413명 GWAS, 후만 8개·전만 6개 좌위, 유전율 0.34 ([medRxiv](https://www.medrxiv.org/content/10.1101/2024.02.27.24303450v1.full), [Commun Med 2025](https://www.nature.com/articles/s43856-025-01003-5)) | **탈락** |
+| I36 삼첨판 역류 GWAS·MR | 동아시아 판막질환 GWAS가 삼첨판 역류를 하위유형으로 포함 (학회 초록, 하위유형별 결과는 본문 미확인) ([EHJ 2025 초록](https://academic.oup.com/eurheartj/article/46/Supplement_1/ehaf784.4789/8310452)) | 유지, 단 경쟁 있음. 유럽계 TR 전용 GWAS·MR은 못 찾음 |
+| F60 성격장애 혈장 단백체 | 경계성 성격장애 GWAS 11개 좌위 2026 ([Nat Genet](https://link.springer.com/article/10.1038/s41588-026-02654-3)). 단백체 MR·관찰 연구는 못 찾음. UKB 단백체는 우울·불안까지만 ([Front Genet 2026](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1780445/full)) | **유지, 오히려 강화**. 새 GWAS로 단백체 MR이 바로 가능. 단 경쟁이 곧 생길 것 |
+| J93 기흉 bleb 단일세포 | 관련 연구 못 찾음 | 유지 |
+| F50 섭식장애 종단 단백체 | Olink 염증 패널 92개, 횡단·급성 vs 회복 비교만 있음 ([bioRxiv](https://www.biorxiv.org/content/10.1101/2023.06.30.547289v2.full.pdf), [PubMed](https://pubmed.ncbi.nlm.nih.gov/32389698/)) | 유지. 대규모 패널 종단 연구는 여전히 공백 |
+
+현재 유력: G6 방법론, F60, J93, F50, I36(경쟁 주의). 탈락 추가: M40.
