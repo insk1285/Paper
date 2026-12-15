@@ -1,7 +1,8 @@
 """15: whole-literature review of five common diseases, run on a local PC.
 
   python src/deep5.py collect            # PubMed 2016-2025, all abstracts, resumable
-  python src/deep5.py analyze            # topic x method maps, author-stated gaps
+  python src/deep5.py analyze            # topic x method maps, author-stated gaps, then compare
+  python src/deep5.py compare            # holes against the other four diseases only
   python src/deep5.py collect --only T2D # one disease
 
 Collection waits for NCBI's off-peak window (weekends, or 21:00-05:00 US Eastern)
@@ -22,7 +23,7 @@ except Exception:  # Windows without the tzdata package
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from icd_archive_gap_statements import statements, remaining  # noqa: E402
 
-VERSION = "deep5-v1"
+VERSION = "deep5-v2"
 DISEASES = {
     "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"]},
     "T2D": {"label": "Type 2 diabetes", "icd": "E11", "mesh": ["Diabetes Mellitus, Type 2"]},
@@ -234,6 +235,60 @@ def cell_gaps(rows, cols, n, min_expected=None, max_ratio=0.25):
     return holes, rt, ct
 
 
+NONHUMAN = {"animal_model", "in_vitro", "narrative_review"}
+
+
+def matrix(rows, cols):
+    """{row: {"_n": papers in row, method: papers}} for committing and cross-disease comparison."""
+    out = C.defaultdict(C.Counter)
+    for rr, cc in zip(rows, cols):
+        for a in rr:
+            out[a]["_n"] += 1
+            for b in cc: out[a][b] += 1
+    return {a: dict(c) for a, c in out.items()}
+
+
+def compare_matrices(mats, min_expected=5.0, max_ratio=0.25, min_other=5):
+    """Holes against the other diseases: row r x method m is thin in disease d when the other
+    diseases, pooled, use m for r far more often. Pairs that are rare everywhere (e.g. epidemiology
+    x animal model) drop out, which the within-disease test cannot do."""
+    out = {}
+    for d, M in mats.items():
+        holes = []
+        for r, cnt in M.items():
+            on = sum(mats[o].get(r, {}).get("_n", 0) for o in mats if o != d)
+            if not on: continue
+            for m in METHODS:
+                om = sum(mats[o].get(r, {}).get(m, 0) for o in mats if o != d)
+                if om < min_other: continue
+                e = cnt["_n"] * om / on
+                if e < min_expected: continue
+                o = cnt.get(m, 0)
+                if o / e <= max_ratio:
+                    holes.append({"row": r, "method": m, "observed": o, "expected": round(e, 1), "ratio": round(o / e, 3),
+                                  "papers_in_row": cnt["_n"], "other_rate": round(om / on, 3)})
+        out[d] = sorted(holes, key=lambda x: (x["ratio"], -x["expected"]))
+    return out
+
+
+def compare():
+    mats = {"subheading": {}, "context": {}}
+    for k in DISEASES:
+        f = OUT / k / "summary.json"
+        if not f.exists(): continue
+        s = json.loads(f.read_text(encoding="utf-8"))
+        if "matrix_subheading_x_method" not in s: raise SystemExit("%s summary predates v2; rerun analyze" % k)
+        mats["subheading"][k] = s["matrix_subheading_x_method"]; mats["context"][k] = s["matrix_context_x_method"]
+    if len(mats["subheading"]) < 2: raise SystemExit("need at least two analyzed diseases")
+    res = {"version": VERSION, "diseases": sorted(mats["subheading"]),
+           "holes_subheading_vs_others": compare_matrices(mats["subheading"]),
+           "holes_context_vs_others": compare_matrices(mats["context"])}
+    (OUT / "compare.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for k in res["diseases"]:
+        print(k, "cross-disease holes", len(res["holes_subheading_vs_others"][k]), len(res["holes_context_vs_others"][k]), flush=True)
+    return res
+
+
 def analyze(key):
     absf = DATA / ("%s_abstracts.jsonl" % key)
     seen = set()
@@ -262,7 +317,7 @@ def analyze(key):
     Xf = [x & top_ctx for x in X]
     hq, rq, cm = cell_gaps(Q, M, n)
     hx, rx, _ = cell_gaps(Xf, M, n)
-    hp, rp, _ = cell_gaps(P, M, n)
+    hp, rp, _ = cell_gaps(P, [m - NONHUMAN for m in M], n)  # age/pregnancy tags only mean something for human studies
     base = with_gap / with_abs if with_abs else 0
     gaps = []
     for lab, g in gap_by.items():
@@ -280,7 +335,8 @@ def analyze(key):
            "methods": dict(cm.most_common()), "subheadings": dict(rq.most_common()), "contexts": dict(rx.most_common()),
            "populations": dict(rp.most_common()), "method_growth": growth,
            "holes_subheading_x_method": hq[:80], "holes_context_x_method": hx[:80], "holes_population_x_method": hp,
-           "author_gap_by_facet": gaps[:120]}
+           "author_gap_by_facet": gaps[:120],
+           "matrix_subheading_x_method": matrix(Q, M), "matrix_context_x_method": matrix(Xf, M)}
     d = OUT / key; d.mkdir(parents=True, exist_ok=True)
     (d / "summary.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(key, "papers", n, "abstract", with_abs, "gap share", round(base, 3),
@@ -290,7 +346,7 @@ def analyze(key):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["collect", "analyze", "all"])
+    ap.add_argument("step", choices=["collect", "analyze", "compare", "all"])
     ap.add_argument("--only", choices=list(DISEASES))
     ap.add_argument("--now", action="store_true", help="do not wait for the NCBI off-peak window")
     ap.add_argument("--pilot", action="store_true",
@@ -306,6 +362,8 @@ def main():
     if a.step in ("analyze", "all"):
         idx = {k: json.loads((OUT / k / "summary.json").read_text(encoding="utf-8"))["papers"] for k in DISEASES if (OUT / k / "summary.json").exists()}
         (OUT / "index.json").write_text(json.dumps({"version": VERSION, "papers": idx}, indent=1) + "\n", encoding="utf-8")
+        if not a.only and len(idx) >= 2: compare()
+    if a.step == "compare": compare()
 
 
 if __name__ == "__main__":

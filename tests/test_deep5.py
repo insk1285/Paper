@@ -25,6 +25,16 @@ class Deep5Tests(unittest.TestCase):
         holes, rt, ct = cell_gaps(rows, cols, 100)
         self.assertEqual({(h["row"], h["method"]) for h in holes}, {("a", "y"), ("b", "x")})
 
+    def test_compare_matrices(self):
+        from deep5 import compare_matrices
+        # epidemiology x animal_model is rare everywhere: not a hole; therapy x rct is thin only in B
+        a = {"epidemiology": {"_n": 100, "cohort": 60}, "therapy": {"_n": 100, "rct": 40}}
+        b = {"epidemiology": {"_n": 100, "cohort": 55}, "therapy": {"_n": 100, "rct": 1}}
+        c = {"epidemiology": {"_n": 100, "cohort": 50, "animal_model": 1}, "therapy": {"_n": 100, "rct": 35}}
+        h = compare_matrices({"A": a, "B": b, "C": c})
+        self.assertEqual([(x["row"], x["method"]) for x in h["B"]], [("therapy", "rct")])
+        self.assertEqual(h["A"], []); self.assertEqual(h["C"], [])
+
     def test_window(self):
         ny = ZoneInfo("America/New_York")
         self.assertTrue(in_window(dt.datetime(2026, 12, 15, 22, tzinfo=ny)))
