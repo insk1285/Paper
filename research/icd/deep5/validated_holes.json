@@ -2,40 +2,97 @@
  "version": "deep5-validate-v2",
  "years": [
   2016,
-  2025
+  2026
  ],
- "checked": 114,
- "kept": 18,
+ "checked": 111,
+ "kept": 30,
  "holes": [
   {
-   "disease": "OA",
+   "disease": "HTN",
    "kind": "subheading",
-   "row": "veterinary",
-   "method": "microbiome",
+   "row": "drug therapy",
+   "method": "spatial",
    "tagger": {
     "observed": 1,
-    "expected": 5.4
+    "expected": 9.8
    },
    "pubmed": {
     "HTN": {
-     "row": 268,
-     "row_and_method": 3
+     "row": 19472,
+     "row_and_method": 0
     },
     "T2D": {
-     "row": 74,
-     "row_and_method": 3
+     "row": 30670,
+     "row_and_method": 8
     },
     "CKD": {
-     "row": 405,
-     "row_and_method": 10
+     "row": 4747,
+     "row_and_method": 4
     },
     "OA": {
-     "row": 501,
-     "row_and_method": 0
+     "row": 5871,
+     "row_and_method": 6
     },
     "DEP": {
-     "row": 0,
+     "row": 8761,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 0.0,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 102123,
+     "row_and_method": 17
+    },
+    "T2D": {
+     "row": 69686,
+     "row_and_method": 20
+    },
+    "CKD": {
+     "row": 40860,
+     "row_and_method": 23
+    },
+    "OA": {
+     "row": 30779,
+     "row_and_method": 28
+    },
+    "DEP": {
+     "row": 27817,
+     "row_and_method": 10
+    }
+   },
+   "broad_ratio_vs_others": 0.348,
+   "kept": true
+  },
+  {
+   "disease": "T2D",
+   "kind": "subheading",
+   "row": "chemically induced",
+   "method": "single_cell",
+   "tagger": {
+    "observed": 0,
+    "expected": 6.2
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2891,
+     "row_and_method": 13
+    },
+    "T2D": {
+     "row": 1066,
      "row_and_method": 0
+    },
+    "CKD": {
+     "row": 1042,
+     "row_and_method": 5
+    },
+    "OA": {
+     "row": 560,
+     "row_and_method": 7
+    },
+    "DEP": {
+     "row": 208,
+     "row_and_method": 3
     }
    },
    "pubmed_ratio_vs_others": 0.0,
@@ -44,60 +101,60 @@
    "kept": true
   },
   {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Machine Learning",
-   "method": "single_cell",
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "nursing",
+   "method": "digital_health",
    "tagger": {
     "observed": 0,
-    "expected": 5.3
+    "expected": 5.2
    },
    "pubmed": {
     "HTN": {
-     "row": 587,
-     "row_and_method": 0
+     "row": 144,
+     "row_and_method": 15
     },
     "T2D": {
-     "row": 651,
-     "row_and_method": 13
+     "row": 239,
+     "row_and_method": 32
     },
     "CKD": {
-     "row": 364,
+     "row": 207,
      "row_and_method": 5
     },
     "OA": {
-     "row": 410,
-     "row_and_method": 11
+     "row": 25,
+     "row_and_method": 0
     },
     "DEP": {
-     "row": 595,
-     "row_and_method": 3
+     "row": 149,
+     "row_and_method": 7
     }
    },
    "pubmed_ratio_vs_others": 0.0,
    "pubmed_broad": {
     "HTN": {
-     "row": 3466,
-     "row_and_method": 9
+     "row": 4345,
+     "row_and_method": 411
     },
     "T2D": {
-     "row": 1485,
-     "row_and_method": 39
+     "row": 2207,
+     "row_and_method": 224
     },
     "CKD": {
-     "row": 1142,
-     "row_and_method": 28
+     "row": 1568,
+     "row_and_method": 78
     },
     "OA": {
-     "row": 960,
-     "row_and_method": 40
+     "row": 375,
+     "row_and_method": 11
     },
     "DEP": {
-     "row": 1306,
-     "row_and_method": 11
+     "row": 790,
+     "row_and_method": 38
     }
    },
-   "broad_ratio_vs_others": 0.108,
+   "broad_ratio_vs_others": 0.348,
    "kept": true
   },
   {
@@ -106,32 +163,125 @@
    "row": "chemically induced",
    "method": "meta_analysis",
    "tagger": {
-    "observed": 0,
-    "expected": 16.1
+    "observed": 3,
+    "expected": 36.3
    },
    "pubmed": {
     "HTN": {
-     "row": 2699,
-     "row_and_method": 130
+     "row": 2891,
+     "row_and_method": 140
     },
     "T2D": {
-     "row": 1014,
-     "row_and_method": 105
+     "row": 1066,
+     "row_and_method": 109
     },
     "CKD": {
-     "row": 954,
-     "row_and_method": 56
+     "row": 1042,
+     "row_and_method": 59
     },
     "OA": {
-     "row": 490,
+     "row": 560,
      "row_and_method": 2
     },
     "DEP": {
-     "row": 191,
-     "row_and_method": 16
+     "row": 208,
+     "row_and_method": 18
     }
    },
-   "pubmed_ratio_vs_others": 0.065,
+   "pubmed_ratio_vs_others": 0.057,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": true
+  },
+  {
+   "disease": "CKD",
+   "kind": "context",
+   "row": "HIV Infections",
+   "method": "qualitative",
+   "tagger": {
+    "observed": 2,
+    "expected": 23.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 745,
+     "row_and_method": 80
+    },
+    "T2D": {
+     "row": 277,
+     "row_and_method": 18
+    },
+    "CKD": {
+     "row": 411,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 18,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 308,
+     "row_and_method": 65
+    }
+   },
+   "pubmed_ratio_vs_others": 0.06,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 1797,
+     "row_and_method": 139
+    },
+    "T2D": {
+     "row": 367,
+     "row_and_method": 24
+    },
+    "CKD": {
+     "row": 710,
+     "row_and_method": 9
+    },
+    "OA": {
+     "row": 29,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 389,
+     "row_and_method": 88
+    }
+   },
+   "broad_ratio_vs_others": 0.13,
+   "kept": true
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "chemically induced",
+   "method": "in_vitro",
+   "tagger": {
+    "observed": 2,
+    "expected": 14.5
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2891,
+     "row_and_method": 352
+    },
+    "T2D": {
+     "row": 1066,
+     "row_and_method": 97
+    },
+    "CKD": {
+     "row": 1042,
+     "row_and_method": 130
+    },
+    "OA": {
+     "row": 560,
+     "row_and_method": 182
+    },
+    "DEP": {
+     "row": 208,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 0.07,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": true
@@ -139,115 +289,208 @@
   {
    "disease": "OA",
    "kind": "context",
-   "row": "Magnetic Resonance Imaging",
-   "method": "transcriptomics",
+   "row": "MicroRNAs",
+   "method": "cross_sectional",
    "tagger": {
-    "observed": 0,
-    "expected": 6.0
+    "observed": 4,
+    "expected": 31.6
    },
    "pubmed": {
     "HTN": {
-     "row": 1623,
-     "row_and_method": 4
+     "row": 791,
+     "row_and_method": 23
     },
     "T2D": {
-     "row": 942,
-     "row_and_method": 3
+     "row": 1261,
+     "row_and_method": 49
     },
     "CKD": {
-     "row": 627,
-     "row_and_method": 1
-    },
-    "OA": {
-     "row": 2061,
-     "row_and_method": 2
-    },
-    "DEP": {
-     "row": 3245,
-     "row_and_method": 57
-    }
-   },
-   "pubmed_ratio_vs_others": 0.096,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 6248,
-     "row_and_method": 20
-    },
-    "T2D": {
-     "row": 1862,
+     "row": 329,
      "row_and_method": 14
     },
-    "CKD": {
-     "row": 1370,
-     "row_and_method": 5
-    },
     "OA": {
-     "row": 4229,
-     "row_and_method": 9
+     "row": 1169,
+     "row_and_method": 3
     },
     "DEP": {
-     "row": 4264,
-     "row_and_method": 66
+     "row": 231,
+     "row_and_method": 5
     }
    },
-   "broad_ratio_vs_others": 0.279,
+   "pubmed_ratio_vs_others": 0.074,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 1697,
+     "row_and_method": 50
+    },
+    "T2D": {
+     "row": 1918,
+     "row_and_method": 65
+    },
+    "CKD": {
+     "row": 908,
+     "row_and_method": 27
+    },
+    "OA": {
+     "row": 1557,
+     "row_and_method": 7
+    },
+    "DEP": {
+     "row": 351,
+     "row_and_method": 7
+    }
+   },
+   "broad_ratio_vs_others": 0.147,
    "kept": true
   },
   {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "epidemiology",
-   "method": "metabolomics",
+   "disease": "OA",
+   "kind": "context",
+   "row": "MicroRNAs",
+   "method": "microbiome",
    "tagger": {
     "observed": 1,
-    "expected": 9.1
+    "expected": 8.8
    },
    "pubmed": {
     "HTN": {
-     "row": 24401,
-     "row_and_method": 56
+     "row": 791,
+     "row_and_method": 4
     },
     "T2D": {
-     "row": 21311,
-     "row_and_method": 179
+     "row": 1261,
+     "row_and_method": 15
     },
     "CKD": {
-     "row": 13886,
-     "row_and_method": 33
+     "row": 329,
+     "row_and_method": 4
     },
     "OA": {
-     "row": 2681,
-     "row_and_method": 6
+     "row": 1169,
+     "row_and_method": 1
     },
     "DEP": {
-     "row": 8757,
-     "row_and_method": 4
+     "row": 231,
+     "row_and_method": 2
     }
    },
-   "pubmed_ratio_vs_others": 0.104,
+   "pubmed_ratio_vs_others": 0.089,
    "pubmed_broad": {
     "HTN": {
-     "row": 67011,
-     "row_and_method": 151
+     "row": 1697,
+     "row_and_method": 25
     },
     "T2D": {
-     "row": 37324,
-     "row_and_method": 372
+     "row": 1918,
+     "row_and_method": 34
     },
     "CKD": {
-     "row": 27924,
-     "row_and_method": 102
+     "row": 908,
+     "row_and_method": 12
     },
     "OA": {
-     "row": 7783,
-     "row_and_method": 19
+     "row": 1557,
+     "row_and_method": 2
     },
     "DEP": {
-     "row": 12731,
-     "row_and_method": 20
+     "row": 351,
+     "row_and_method": 6
     }
    },
-   "broad_ratio_vs_others": 0.342,
+   "broad_ratio_vs_others": 0.081,
+   "kept": true
+  },
+  {
+   "disease": "CKD",
+   "kind": "context",
+   "row": "Hypoglycemic Agents",
+   "method": "microbiome",
+   "tagger": {
+    "observed": 0,
+    "expected": 8.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 889,
+     "row_and_method": 7
+    },
+    "T2D": {
+     "row": 25285,
+     "row_and_method": 512
+    },
+    "CKD": {
+     "row": 1647,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 73,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 55,
+     "row_and_method": 1
+    }
+   },
+   "pubmed_ratio_vs_others": 0.092,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 3828,
+     "row_and_method": 31
+    },
+    "T2D": {
+     "row": 28394,
+     "row_and_method": 581
+    },
+    "CKD": {
+     "row": 2968,
+     "row_and_method": 9
+    },
+    "OA": {
+     "row": 131,
+     "row_and_method": 3
+    },
+    "DEP": {
+     "row": 89,
+     "row_and_method": 1
+    }
+   },
+   "broad_ratio_vs_others": 0.16,
+   "kept": true
+  },
+  {
+   "disease": "HTN",
+   "kind": "subheading",
+   "row": "chemically induced",
+   "method": "multiomics",
+   "tagger": {
+    "observed": 2,
+    "expected": 20.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2891,
+     "row_and_method": 2
+    },
+    "T2D": {
+     "row": 1066,
+     "row_and_method": 3
+    },
+    "CKD": {
+     "row": 1042,
+     "row_and_method": 13
+    },
+    "OA": {
+     "row": 560,
+     "row_and_method": 4
+    },
+    "DEP": {
+     "row": 208,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": 0.099,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
    "kept": true
   },
   {
@@ -256,20 +499,20 @@
    "row": "Coronary Artery Disease",
    "method": "gwas",
    "tagger": {
-    "observed": 1,
-    "expected": 9.0
+    "observed": 4,
+    "expected": 26.1
    },
    "pubmed": {
     "HTN": {
-     "row": 1094,
-     "row_and_method": 34
+     "row": 1145,
+     "row_and_method": 36
     },
     "T2D": {
-     "row": 1201,
-     "row_and_method": 102
+     "row": 1281,
+     "row_and_method": 111
     },
     "CKD": {
-     "row": 730,
+     "row": 775,
      "row_and_method": 5
     },
     "OA": {
@@ -277,91 +520,184 @@
      "row_and_method": 1
     },
     "DEP": {
-     "row": 58,
-     "row_and_method": 10
+     "row": 61,
+     "row_and_method": 11
     }
    },
-   "pubmed_ratio_vs_others": 0.11,
+   "pubmed_ratio_vs_others": 0.102,
    "pubmed_broad": {
     "HTN": {
-     "row": 8849,
-     "row_and_method": 260
+     "row": 9889,
+     "row_and_method": 296
     },
     "T2D": {
-     "row": 2975,
-     "row_and_method": 244
+     "row": 3315,
+     "row_and_method": 281
     },
     "CKD": {
-     "row": 2854,
-     "row_and_method": 26
+     "row": 3205,
+     "row_and_method": 30
     },
     "OA": {
-     "row": 89,
-     "row_and_method": 7
+     "row": 95,
+     "row_and_method": 10
     },
     "DEP": {
-     "row": 144,
-     "row_and_method": 32
+     "row": 159,
+     "row_and_method": 37
     }
    },
    "broad_ratio_vs_others": 0.202,
    "kept": true
   },
   {
-   "disease": "DEP",
-   "kind": "context",
-   "row": "Gastrointestinal Microbiome",
-   "method": "in_vitro",
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "virology",
+   "method": "microbiome",
    "tagger": {
     "observed": 1,
-    "expected": 7.7
+    "expected": 7.9
    },
    "pubmed": {
     "HTN": {
-     "row": 550,
-     "row_and_method": 20
+     "row": 120,
+     "row_and_method": 3
     },
     "T2D": {
-     "row": 1773,
-     "row_and_method": 112
+     "row": 117,
+     "row_and_method": 8
     },
     "CKD": {
-     "row": 555,
-     "row_and_method": 28
+     "row": 182,
+     "row_and_method": 1
     },
     "OA": {
-     "row": 126,
-     "row_and_method": 9
+     "row": 9,
+     "row_and_method": 1
     },
     "DEP": {
-     "row": 323,
-     "row_and_method": 2
+     "row": 20,
+     "row_and_method": 1
     }
    },
-   "pubmed_ratio_vs_others": 0.11,
+   "pubmed_ratio_vs_others": 0.112,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": true
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Cognitive Dysfunction",
+   "method": "metabolomics",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.8
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 825,
+     "row_and_method": 1
+    },
+    "T2D": {
+     "row": 1096,
+     "row_and_method": 21
+    },
+    "CKD": {
+     "row": 450,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 25,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 844,
+     "row_and_method": 3
+    }
+   },
+   "pubmed_ratio_vs_others": 0.113,
    "pubmed_broad": {
     "HTN": {
-     "row": 1195,
-     "row_and_method": 36
+     "row": 2469,
+     "row_and_method": 5
     },
     "T2D": {
-     "row": 2314,
-     "row_and_method": 151
+     "row": 1588,
+     "row_and_method": 35
     },
     "CKD": {
-     "row": 752,
-     "row_and_method": 47
+     "row": 660,
+     "row_and_method": 3
     },
     "OA": {
-     "row": 166,
-     "row_and_method": 11
+     "row": 67,
+     "row_and_method": 0
     },
     "DEP": {
-     "row": 432,
-     "row_and_method": 6
+     "row": 1304,
+     "row_and_method": 5
     }
    },
-   "broad_ratio_vs_others": 0.251,
+   "broad_ratio_vs_others": 0.17,
+   "kept": true
+  },
+  {
+   "disease": "DEP",
+   "kind": "context",
+   "row": "Pregnancy Complications",
+   "method": "in_vitro",
+   "tagger": {
+    "observed": 2,
+    "expected": 15.7
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 6849,
+     "row_and_method": 157
+    },
+    "T2D": {
+     "row": 2105,
+     "row_and_method": 18
+    },
+    "CKD": {
+     "row": 421,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 27,
+     "row_and_method": 8
+    },
+    "DEP": {
+     "row": 6082,
+     "row_and_method": 14
+    }
+   },
+   "pubmed_ratio_vs_others": 0.116,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 16174,
+     "row_and_method": 711
+    },
+    "T2D": {
+     "row": 2959,
+     "row_and_method": 45
+    },
+    "CKD": {
+     "row": 749,
+     "row_and_method": 11
+    },
+    "OA": {
+     "row": 49,
+     "row_and_method": 10
+    },
+    "DEP": {
+     "row": 6452,
+     "row_and_method": 15
+    }
+   },
+   "broad_ratio_vs_others": 0.06,
    "kept": true
   },
   {
@@ -370,298 +706,313 @@
    "row": "chemically induced",
    "method": "mendelian_randomization",
    "tagger": {
-    "observed": 1,
-    "expected": 9.3
+    "observed": 2,
+    "expected": 23.3
    },
    "pubmed": {
     "HTN": {
-     "row": 2699,
-     "row_and_method": 2
-    },
-    "T2D": {
-     "row": 1014,
-     "row_and_method": 10
-    },
-    "CKD": {
-     "row": 954,
-     "row_and_method": 6
-    },
-    "OA": {
-     "row": 490,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 191,
-     "row_and_method": 1
-    }
-   },
-   "pubmed_ratio_vs_others": 0.115,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": true
-  },
-  {
-   "disease": "T2D",
-   "kind": "subheading",
-   "row": "enzymology",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 391,
-     "row_and_method": 8
-    },
-    "T2D": {
-     "row": 464,
-     "row_and_method": 2
-    },
-    "CKD": {
-     "row": 128,
+     "row": 2891,
      "row_and_method": 3
     },
+    "T2D": {
+     "row": 1066,
+     "row_and_method": 13
+    },
+    "CKD": {
+     "row": 1042,
+     "row_and_method": 8
+    },
     "OA": {
-     "row": 128,
-     "row_and_method": 9
+     "row": 560,
+     "row_and_method": 1
     },
     "DEP": {
-     "row": 50,
-     "row_and_method": 4
+     "row": 208,
+     "row_and_method": 2
     }
    },
-   "pubmed_ratio_vs_others": 0.125,
+   "pubmed_ratio_vs_others": 0.124,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": true
   },
   {
    "disease": "HTN",
+   "kind": "subheading",
+   "row": "classification",
+   "method": "qualitative",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.8
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 302,
+     "row_and_method": 2
+    },
+    "T2D": {
+     "row": 117,
+     "row_and_method": 2
+    },
+    "CKD": {
+     "row": 142,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 180,
+     "row_and_method": 5
+    },
+    "DEP": {
+     "row": 273,
+     "row_and_method": 27
+    }
+   },
+   "pubmed_ratio_vs_others": 0.131,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": true
+  },
+  {
+   "disease": "OA",
+   "kind": "context",
+   "row": "Postoperative Complications",
+   "method": "transcriptomics",
+   "tagger": {
+    "observed": 0,
+    "expected": 5.2
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1117,
+     "row_and_method": 2
+    },
+    "T2D": {
+     "row": 727,
+     "row_and_method": 3
+    },
+    "CKD": {
+     "row": 2241,
+     "row_and_method": 32
+    },
+    "OA": {
+     "row": 3113,
+     "row_and_method": 4
+    },
+    "DEP": {
+     "row": 110,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": 0.146,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 6298,
+     "row_and_method": 6
+    },
+    "T2D": {
+     "row": 1177,
+     "row_and_method": 5
+    },
+    "CKD": {
+     "row": 4101,
+     "row_and_method": 68
+    },
+    "OA": {
+     "row": 5065,
+     "row_and_method": 8
+    },
+    "DEP": {
+     "row": 181,
+     "row_and_method": 0
+    }
+   },
+   "broad_ratio_vs_others": 0.235,
+   "kept": true
+  },
+  {
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "chemically induced",
+   "method": "case_control",
+   "tagger": {
+    "observed": 2,
+    "expected": 10.8
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2891,
+     "row_and_method": 249
+    },
+    "T2D": {
+     "row": 1066,
+     "row_and_method": 136
+    },
+    "CKD": {
+     "row": 1042,
+     "row_and_method": 139
+    },
+    "OA": {
+     "row": 560,
+     "row_and_method": 10
+    },
+    "DEP": {
+     "row": 208,
+     "row_and_method": 20
+    }
+   },
+   "pubmed_ratio_vs_others": 0.171,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": true
+  },
+  {
+   "disease": "DEP",
    "kind": "context",
    "row": "Cognitive Dysfunction",
    "method": "in_vitro",
    "tagger": {
-    "observed": 0,
-    "expected": 7.5
+    "observed": 2,
+    "expected": 13.0
    },
    "pubmed": {
     "HTN": {
-     "row": 746,
-     "row_and_method": 2
+     "row": 825,
+     "row_and_method": 4
     },
     "T2D": {
-     "row": 939,
-     "row_and_method": 34
+     "row": 1096,
+     "row_and_method": 40
     },
     "CKD": {
-     "row": 400,
+     "row": 450,
      "row_and_method": 4
     },
     "OA": {
-     "row": 23,
+     "row": 25,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 769,
+     "row": 844,
      "row_and_method": 3
     }
    },
-   "pubmed_ratio_vs_others": 0.139,
+   "pubmed_ratio_vs_others": 0.177,
    "pubmed_broad": {
     "HTN": {
-     "row": 2198,
-     "row_and_method": 13
+     "row": 2469,
+     "row_and_method": 19
     },
     "T2D": {
-     "row": 1377,
-     "row_and_method": 67
+     "row": 1588,
+     "row_and_method": 77
     },
     "CKD": {
-     "row": 581,
+     "row": 660,
      "row_and_method": 5
     },
     "OA": {
-     "row": 61,
+     "row": 67,
      "row_and_method": 1
     },
     "DEP": {
-     "row": 1185,
-     "row_and_method": 8
-    }
-   },
-   "broad_ratio_vs_others": 0.234,
-   "kept": true
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Coronary Artery Disease",
-   "method": "mendelian_randomization",
-   "tagger": {
-    "observed": 1,
-    "expected": 12.9
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1094,
-     "row_and_method": 22
-    },
-    "T2D": {
-     "row": 1201,
-     "row_and_method": 86
-    },
-    "CKD": {
-     "row": 730,
-     "row_and_method": 5
-    },
-    "OA": {
-     "row": 16,
-     "row_and_method": 1
-    },
-    "DEP": {
-     "row": 58,
-     "row_and_method": 4
-    }
-   },
-   "pubmed_ratio_vs_others": 0.144,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 8849,
-     "row_and_method": 194
-    },
-    "T2D": {
-     "row": 2975,
-     "row_and_method": 190
-    },
-    "CKD": {
-     "row": 2854,
-     "row_and_method": 30
-    },
-    "OA": {
-     "row": 89,
+     "row": 1304,
      "row_and_method": 9
-    },
-    "DEP": {
-     "row": 144,
-     "row_and_method": 18
     }
    },
-   "broad_ratio_vs_others": 0.308,
+   "broad_ratio_vs_others": 0.324,
    "kept": true
   },
   {
    "disease": "HTN",
    "kind": "context",
-   "row": "Cognitive Dysfunction",
-   "method": "microbiome",
+   "row": "Kidney",
+   "method": "spatial",
    "tagger": {
     "observed": 0,
-    "expected": 10.1
+    "expected": 5.5
    },
    "pubmed": {
     "HTN": {
-     "row": 746,
-     "row_and_method": 3
+     "row": 4284,
+     "row_and_method": 2
     },
     "T2D": {
-     "row": 939,
-     "row_and_method": 31
+     "row": 2423,
+     "row_and_method": 4
     },
     "CKD": {
-     "row": 400,
-     "row_and_method": 9
+     "row": 8996,
+     "row_and_method": 25
     },
     "OA": {
-     "row": 23,
+     "row": 13,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 769,
-     "row_and_method": 5
+     "row": 6,
+     "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 0.19,
+   "pubmed_ratio_vs_others": 0.184,
    "pubmed_broad": {
     "HTN": {
-     "row": 2198,
-     "row_and_method": 18
+     "row": 34810,
+     "row_and_method": 9
     },
     "T2D": {
-     "row": 1377,
-     "row_and_method": 43
-    },
-    "CKD": {
-     "row": 581,
+     "row": 15034,
      "row_and_method": 11
     },
+    "CKD": {
+     "row": 101425,
+     "row_and_method": 109
+    },
     "OA": {
-     "row": 61,
+     "row": 514,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 1185,
-     "row_and_method": 9
+     "row": 244,
+     "row_and_method": 0
     }
    },
-   "broad_ratio_vs_others": 0.416,
+   "broad_ratio_vs_others": 0.253,
    "kept": true
   },
   {
    "disease": "CKD",
-   "kind": "context",
-   "row": "Cognitive Dysfunction",
-   "method": "transcriptomics",
+   "kind": "subheading",
+   "row": "parasitology",
+   "method": "animal_model",
    "tagger": {
-    "observed": 0,
+    "observed": 1,
     "expected": 6.0
    },
    "pubmed": {
     "HTN": {
-     "row": 746,
-     "row_and_method": 5
+     "row": 29,
+     "row_and_method": 18
     },
     "T2D": {
-     "row": 939,
-     "row_and_method": 24
+     "row": 15,
+     "row_and_method": 3
     },
     "CKD": {
-     "row": 400,
+     "row": 12,
      "row_and_method": 1
     },
     "OA": {
-     "row": 23,
+     "row": 2,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 769,
-     "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.2,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 2198,
-     "row_and_method": 10
-    },
-    "T2D": {
-     "row": 1377,
-     "row_and_method": 33
-    },
-    "CKD": {
-     "row": 581,
-     "row_and_method": 1
-    },
-    "OA": {
-     "row": 61,
+     "row": 3,
      "row_and_method": 0
-    },
-    "DEP": {
-     "row": 1185,
-     "row_and_method": 6
     }
    },
-   "broad_ratio_vs_others": 0.169,
+   "pubmed_ratio_vs_others": 0.194,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
    "kept": true
   },
   {
@@ -670,146 +1021,146 @@
    "row": "MicroRNAs",
    "method": "rct",
    "tagger": {
-    "observed": 1,
-    "expected": 6.4
+    "observed": 4,
+    "expected": 22.9
    },
    "pubmed": {
     "HTN": {
-     "row": 743,
-     "row_and_method": 12
-    },
-    "T2D": {
-     "row": 1157,
-     "row_and_method": 32
-    },
-    "CKD": {
-     "row": 296,
-     "row_and_method": 2
-    },
-    "OA": {
-     "row": 1097,
-     "row_and_method": 5
-    },
-    "DEP": {
-     "row": 212,
-     "row_and_method": 8
-    }
-   },
-   "pubmed_ratio_vs_others": 0.203,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 1569,
-     "row_and_method": 26
-    },
-    "T2D": {
-     "row": 1746,
-     "row_and_method": 37
-    },
-    "CKD": {
-     "row": 807,
-     "row_and_method": 3
-    },
-    "OA": {
-     "row": 1454,
-     "row_and_method": 6
-    },
-    "DEP": {
-     "row": 319,
-     "row_and_method": 9
-    }
-   },
-   "broad_ratio_vs_others": 0.244,
-   "kept": true
-  },
-  {
-   "disease": "DEP",
-   "kind": "context",
-   "row": "Cognitive Dysfunction",
-   "method": "in_vitro",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 746,
-     "row_and_method": 2
-    },
-    "T2D": {
-     "row": 939,
-     "row_and_method": 34
-    },
-    "CKD": {
-     "row": 400,
-     "row_and_method": 4
-    },
-    "OA": {
-     "row": 23,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 769,
-     "row_and_method": 3
-    }
-   },
-   "pubmed_ratio_vs_others": 0.206,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 2198,
+     "row": 791,
      "row_and_method": 13
     },
     "T2D": {
-     "row": 1377,
-     "row_and_method": 67
+     "row": 1261,
+     "row_and_method": 33
     },
     "CKD": {
-     "row": 581,
-     "row_and_method": 5
-    },
-    "OA": {
-     "row": 61,
-     "row_and_method": 1
-    },
-    "DEP": {
-     "row": 1185,
-     "row_and_method": 8
-    }
-   },
-   "broad_ratio_vs_others": 0.331,
-   "kept": true
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "microbiology",
-   "method": "multiomics",
-   "tagger": {
-    "observed": 1,
-    "expected": 5.2
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 340,
+     "row": 329,
      "row_and_method": 2
     },
-    "T2D": {
-     "row": 1014,
-     "row_and_method": 32
-    },
-    "CKD": {
-     "row": 515,
-     "row_and_method": 7
-    },
     "OA": {
-     "row": 157,
+     "row": 1169,
      "row_and_method": 5
     },
     "DEP": {
-     "row": 176,
+     "row": 231,
      "row_and_method": 9
     }
    },
-   "pubmed_ratio_vs_others": 0.207,
+   "pubmed_ratio_vs_others": 0.196,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 1697,
+     "row_and_method": 28
+    },
+    "T2D": {
+     "row": 1918,
+     "row_and_method": 39
+    },
+    "CKD": {
+     "row": 908,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 1557,
+     "row_and_method": 6
+    },
+    "DEP": {
+     "row": 351,
+     "row_and_method": 10
+    }
+   },
+   "broad_ratio_vs_others": 0.235,
+   "kept": true
+  },
+  {
+   "disease": "OA",
+   "kind": "context",
+   "row": "MicroRNAs",
+   "method": "gwas",
+   "tagger": {
+    "observed": 2,
+    "expected": 10.0
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 791,
+     "row_and_method": 3
+    },
+    "T2D": {
+     "row": 1261,
+     "row_and_method": 25
+    },
+    "CKD": {
+     "row": 329,
+     "row_and_method": 1
+    },
+    "OA": {
+     "row": 1169,
+     "row_and_method": 4
+    },
+    "DEP": {
+     "row": 231,
+     "row_and_method": 13
+    }
+   },
+   "pubmed_ratio_vs_others": 0.213,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 1697,
+     "row_and_method": 16
+    },
+    "T2D": {
+     "row": 1918,
+     "row_and_method": 39
+    },
+    "CKD": {
+     "row": 908,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 1557,
+     "row_and_method": 10
+    },
+    "DEP": {
+     "row": 351,
+     "row_and_method": 14
+    }
+   },
+   "broad_ratio_vs_others": 0.441,
+   "kept": true
+  },
+  {
+   "disease": "T2D",
+   "kind": "subheading",
+   "row": "classification",
+   "method": "rct",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 302,
+     "row_and_method": 14
+    },
+    "T2D": {
+     "row": 117,
+     "row_and_method": 1
+    },
+    "CKD": {
+     "row": 142,
+     "row_and_method": 6
+    },
+    "OA": {
+     "row": 180,
+     "row_and_method": 8
+    },
+    "DEP": {
+     "row": 273,
+     "row_and_method": 6
+    }
+   },
+   "pubmed_ratio_vs_others": 0.225,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": true
@@ -817,208 +1168,721 @@
   {
    "disease": "CKD",
    "kind": "context",
-   "row": "Neoplasms",
-   "method": "rct",
+   "row": "Antihypertensive Agents",
+   "method": "in_vitro",
    "tagger": {
-    "observed": 1,
-    "expected": 11.0
+    "observed": 0,
+    "expected": 9.3
    },
    "pubmed": {
     "HTN": {
-     "row": 3040,
-     "row_and_method": 105
+     "row": 14270,
+     "row_and_method": 400
     },
     "T2D": {
-     "row": 3444,
-     "row_and_method": 91
+     "row": 588,
+     "row_and_method": 10
     },
     "CKD": {
-     "row": 1740,
-     "row_and_method": 13
-    },
-    "OA": {
-     "row": 308,
+     "row": 788,
      "row_and_method": 5
     },
+    "OA": {
+     "row": 16,
+     "row_and_method": 1
+    },
     "DEP": {
-     "row": 569,
-     "row_and_method": 44
+     "row": 20,
+     "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 0.224,
+   "pubmed_ratio_vs_others": 0.23,
    "pubmed_broad": {
     "HTN": {
-     "row": 11313,
-     "row_and_method": 735
+     "row": 16187,
+     "row_and_method": 593
     },
     "T2D": {
-     "row": 4609,
-     "row_and_method": 119
+     "row": 734,
+     "row_and_method": 15
     },
     "CKD": {
-     "row": 3234,
-     "row_and_method": 22
+     "row": 1351,
+     "row_and_method": 8
     },
     "OA": {
-     "row": 656,
-     "row_and_method": 14
+     "row": 21,
+     "row_and_method": 1
     },
     "DEP": {
-     "row": 777,
-     "row_and_method": 54
+     "row": 26,
+     "row_and_method": 0
     }
    },
-   "broad_ratio_vs_others": 0.128,
+   "broad_ratio_vs_others": 0.165,
    "kept": true
   },
   {
-   "disease": "OA",
+   "disease": "T2D",
    "kind": "subheading",
-   "row": "chemically induced",
-   "method": "rct",
+   "row": "diagnosis",
+   "method": "spatial",
    "tagger": {
-    "observed": 2,
-    "expected": 16.1
+    "observed": 1,
+    "expected": 5.2
    },
    "pubmed": {
     "HTN": {
-     "row": 2699,
-     "row_and_method": 118
+     "row": 17834,
+     "row_and_method": 2
     },
     "T2D": {
-     "row": 1014,
-     "row_and_method": 81
+     "row": 10317,
+     "row_and_method": 1
     },
     "CKD": {
-     "row": 954,
-     "row_and_method": 40
+     "row": 9585,
+     "row_and_method": 2
     },
     "OA": {
-     "row": 490,
-     "row_and_method": 7
+     "row": 9107,
+     "row_and_method": 13
     },
     "DEP": {
-     "row": 191,
-     "row_and_method": 8
+     "row": 9904,
+     "row_and_method": 1
     }
    },
-   "pubmed_ratio_vs_others": 0.281,
+   "pubmed_ratio_vs_others": 0.25,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 79875,
+     "row_and_method": 19
+    },
+    "T2D": {
+     "row": 37808,
+     "row_and_method": 9
+    },
+    "CKD": {
+     "row": 32306,
+     "row_and_method": 21
+    },
+    "OA": {
+     "row": 18936,
+     "row_and_method": 25
+    },
+    "DEP": {
+     "row": 22575,
+     "row_and_method": 9
+    }
+   },
+   "broad_ratio_vs_others": 0.494,
+   "kept": true
+  },
+  {
+   "disease": "HTN",
+   "kind": "subheading",
+   "row": "diagnosis",
+   "method": "spatial",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.9
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 17834,
+     "row_and_method": 2
+    },
+    "T2D": {
+     "row": 10317,
+     "row_and_method": 1
+    },
+    "CKD": {
+     "row": 9585,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 9107,
+     "row_and_method": 13
+    },
+    "DEP": {
+     "row": 9904,
+     "row_and_method": 1
+    }
+   },
+   "pubmed_ratio_vs_others": 0.257,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 79875,
+     "row_and_method": 19
+    },
+    "T2D": {
+     "row": 37808,
+     "row_and_method": 9
+    },
+    "CKD": {
+     "row": 32306,
+     "row_and_method": 21
+    },
+    "OA": {
+     "row": 18936,
+     "row_and_method": 25
+    },
+    "DEP": {
+     "row": 22575,
+     "row_and_method": 9
+    }
+   },
+   "broad_ratio_vs_others": 0.415,
+   "kept": true
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "cerebrospinal fluid",
+   "method": "animal_model",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.6
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 15,
+     "row_and_method": 2
+    },
+    "T2D": {
+     "row": 7,
+     "row_and_method": 2
+    },
+    "CKD": {
+     "row": 1,
+     "row_and_method": 0
+    },
+    "OA": {
+     "row": 8,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 64,
+     "row_and_method": 3
+    }
+   },
+   "pubmed_ratio_vs_others": 0.291,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": true
   },
   {
-   "disease": "OA",
+   "disease": "DEP",
    "kind": "subheading",
-   "row": "physiopathology",
-   "method": "mendelian_randomization",
+   "row": "complications",
+   "method": "metabolomics",
    "tagger": {
-    "observed": 0,
-    "expected": 13.0
+    "observed": 2,
+    "expected": 12.9
    },
    "pubmed": {
     "HTN": {
-     "row": 17176,
-     "row_and_method": 59
+     "row": 13920,
+     "row_and_method": 51
     },
     "T2D": {
-     "row": 5506,
-     "row_and_method": 30
+     "row": 32453,
+     "row_and_method": 362
     },
     "CKD": {
-     "row": 6686,
-     "row_and_method": 30
+     "row": 17132,
+     "row_and_method": 60
     },
     "OA": {
-     "row": 4548,
-     "row_and_method": 0
+     "row": 3245,
+     "row_and_method": 8
     },
     "DEP": {
-     "row": 4240,
-     "row_and_method": 9
+     "row": 2723,
+     "row_and_method": 7
+    }
+   },
+   "pubmed_ratio_vs_others": 0.357,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 62768,
+     "row_and_method": 225
+    },
+    "T2D": {
+     "row": 54407,
+     "row_and_method": 669
+    },
+    "CKD": {
+     "row": 37924,
+     "row_and_method": 190
+    },
+    "OA": {
+     "row": 12405,
+     "row_and_method": 16
+    },
+    "DEP": {
+     "row": 8585,
+     "row_and_method": 27
+    }
+   },
+   "broad_ratio_vs_others": 0.479,
+   "kept": true
+  },
+  {
+   "disease": "DEP",
+   "kind": "context",
+   "row": "Diabetes Mellitus, Type 2",
+   "method": "imaging",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 4096,
+     "row_and_method": 251
+    },
+    "T2D": {
+     "row": 105770,
+     "row_and_method": 6379
+    },
+    "CKD": {
+     "row": 3364,
+     "row_and_method": 124
+    },
+    "OA": {
+     "row": 205,
+     "row_and_method": 12
+    },
+    "DEP": {
+     "row": 325,
+     "row_and_method": 8
+    }
+   },
+   "pubmed_ratio_vs_others": 0.413,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 37347,
+     "row_and_method": 3506
+    },
+    "T2D": {
+     "row": 133710,
+     "row_and_method": 8137
+    },
+    "CKD": {
+     "row": 13771,
+     "row_and_method": 865
+    },
+    "OA": {
+     "row": 945,
+     "row_and_method": 63
+    },
+    "DEP": {
+     "row": 799,
+     "row_and_method": 16
+    }
+   },
+   "broad_ratio_vs_others": 0.296,
+   "kept": true
+  },
+  {
+   "disease": "T2D",
+   "kind": "subheading",
+   "row": "immunology",
+   "method": "spatial",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 646,
+     "row_and_method": 1
+    },
+    "T2D": {
+     "row": 1151,
+     "row_and_method": 0
+    },
+    "CKD": {
+     "row": 809,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 774,
+     "row_and_method": 7
+    },
+    "DEP": {
+     "row": 548,
+     "row_and_method": 1
     }
    },
    "pubmed_ratio_vs_others": 0.0,
    "pubmed_broad": {
     "HTN": {
-     "row": 44387,
-     "row_and_method": 348
+     "row": 36983,
+     "row_and_method": 33
     },
     "T2D": {
-     "row": 27979,
-     "row_and_method": 364
+     "row": 26309,
+     "row_and_method": 28
     },
     "CKD": {
-     "row": 18551,
-     "row_and_method": 111
+     "row": 22513,
+     "row_and_method": 69
     },
     "OA": {
-     "row": 13142,
-     "row_and_method": 101
+     "row": 18559,
+     "row_and_method": 49
     },
     "DEP": {
-     "row": 11747,
-     "row_and_method": 164
+     "row": 5436,
+     "row_and_method": 16
     }
    },
-   "broad_ratio_vs_others": 0.799,
+   "broad_ratio_vs_others": 0.532,
    "kept": false
   },
   {
    "disease": "OA",
    "kind": "subheading",
-   "row": "surgery",
-   "method": "single_cell",
+   "row": "blood",
+   "method": "digital_health",
    "tagger": {
     "observed": 0,
-    "expected": 10.8
+    "expected": 7.6
    },
    "pubmed": {
     "HTN": {
-     "row": 1619,
-     "row_and_method": 2
+     "row": 3896,
+     "row_and_method": 11
     },
     "T2D": {
-     "row": 1581,
-     "row_and_method": 2
+     "row": 16024,
+     "row_and_method": 341
     },
     "CKD": {
-     "row": 4060,
-     "row_and_method": 5
+     "row": 5587,
+     "row_and_method": 24
     },
     "OA": {
-     "row": 12165,
+     "row": 793,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 37,
+     "row": 1613,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 0.0,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 167266,
+     "row_and_method": 4216
+    },
+    "T2D": {
+     "row": 57711,
+     "row_and_method": 1044
+    },
+    "CKD": {
+     "row": 36394,
+     "row_and_method": 239
+    },
+    "OA": {
+     "row": 8114,
+     "row_and_method": 38
+    },
+    "DEP": {
+     "row": 5926,
+     "row_and_method": 34
+    }
+   },
+   "broad_ratio_vs_others": 0.226,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Coronary Artery Disease",
+   "method": "metabolomics",
+   "tagger": {
+    "observed": 0,
+    "expected": 11.2
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1145,
+     "row_and_method": 0
+    },
+    "T2D": {
+     "row": 1281,
+     "row_and_method": 24
+    },
+    "CKD": {
+     "row": 775,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 16,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 61,
      "row_and_method": 0
     }
    },
    "pubmed_ratio_vs_others": 0.0,
    "pubmed_broad": {
     "HTN": {
-     "row": 21588,
-     "row_and_method": 7
+     "row": 9889,
+     "row_and_method": 41
     },
     "T2D": {
-     "row": 6310,
-     "row_and_method": 11
+     "row": 3315,
+     "row_and_method": 43
     },
     "CKD": {
-     "row": 9953,
-     "row_and_method": 10
+     "row": 3205,
+     "row_and_method": 11
     },
     "OA": {
-     "row": 24196,
-     "row_and_method": 12
+     "row": 95,
+     "row_and_method": 0
     },
     "DEP": {
-     "row": 591,
+     "row": 159,
      "row_and_method": 0
     }
    },
-   "broad_ratio_vs_others": 0.681,
+   "broad_ratio_vs_others": 0.52,
+   "kept": false
+  },
+  {
+   "disease": "T2D",
+   "kind": "subheading",
+   "row": "surgery",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 3,
+    "expected": 13.4
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1733,
+     "row_and_method": 8
+    },
+    "T2D": {
+     "row": 1668,
+     "row_and_method": 1
+    },
+    "CKD": {
+     "row": 4451,
+     "row_and_method": 31
+    },
+    "OA": {
+     "row": 13224,
+     "row_and_method": 215
+    },
+    "DEP": {
+     "row": 40,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 0.046,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 24389,
+     "row_and_method": 259
+    },
+    "T2D": {
+     "row": 7331,
+     "row_and_method": 40
+    },
+    "CKD": {
+     "row": 11296,
+     "row_and_method": 73
+    },
+    "OA": {
+     "row": 27066,
+     "row_and_method": 402
+    },
+    "DEP": {
+     "row": 683,
+     "row_and_method": 8
+    }
+   },
+   "broad_ratio_vs_others": 0.466,
+   "kept": false
+  },
+  {
+   "disease": "T2D",
+   "kind": "context",
+   "row": "Stroke",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 1,
+    "expected": 9.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 3853,
+     "row_and_method": 61
+    },
+    "T2D": {
+     "row": 1269,
+     "row_and_method": 1
+    },
+    "CKD": {
+     "row": 950,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 42,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 270,
+     "row_and_method": 1
+    }
+   },
+   "pubmed_ratio_vs_others": 0.061,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 25563,
+     "row_and_method": 462
+    },
+    "T2D": {
+     "row": 5610,
+     "row_and_method": 38
+    },
+    "CKD": {
+     "row": 5333,
+     "row_and_method": 27
+    },
+    "OA": {
+     "row": 452,
+     "row_and_method": 7
+    },
+    "DEP": {
+     "row": 711,
+     "row_and_method": 3
+    }
+   },
+   "broad_ratio_vs_others": 0.435,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "complications",
+   "method": "in_vitro",
+   "tagger": {
+    "observed": 3,
+    "expected": 25.0
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 13920,
+     "row_and_method": 225
+    },
+    "T2D": {
+     "row": 32453,
+     "row_and_method": 844
+    },
+    "CKD": {
+     "row": 17132,
+     "row_and_method": 321
+    },
+    "OA": {
+     "row": 3245,
+     "row_and_method": 45
+    },
+    "DEP": {
+     "row": 2723,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 0.068,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 62768,
+     "row_and_method": 893
+    },
+    "T2D": {
+     "row": 54407,
+     "row_and_method": 1767
+    },
+    "CKD": {
+     "row": 37924,
+     "row_and_method": 764
+    },
+    "OA": {
+     "row": 12405,
+     "row_and_method": 129
+    },
+    "DEP": {
+     "row": 8585,
+     "row_and_method": 31
+    }
+   },
+   "broad_ratio_vs_others": 0.17,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "mortality",
+   "method": "mendelian_randomization",
+   "tagger": {
+    "observed": 9,
+    "expected": 42.7
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2069,
+     "row_and_method": 10
+    },
+    "T2D": {
+     "row": 2102,
+     "row_and_method": 13
+    },
+    "CKD": {
+     "row": 4519,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 136,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 134,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 0.079,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 57539,
+     "row_and_method": 198
+    },
+    "T2D": {
+     "row": 20260,
+     "row_and_method": 145
+    },
+    "CKD": {
+     "row": 35095,
+     "row_and_method": 55
+    },
+    "OA": {
+     "row": 4346,
+     "row_and_method": 13
+    },
+    "DEP": {
+     "row": 2354,
+     "row_and_method": 30
+    }
+   },
+   "broad_ratio_vs_others": 0.343,
    "kept": false
   },
   {
@@ -1027,169 +1891,112 @@
    "row": "Exercise",
    "method": "metabolomics",
    "tagger": {
-    "observed": 0,
-    "expected": 5.5
+    "observed": 1,
+    "expected": 10.5
    },
    "pubmed": {
     "HTN": {
-     "row": 2758,
-     "row_and_method": 1
+     "row": 2967,
+     "row_and_method": 2
     },
     "T2D": {
-     "row": 3243,
-     "row_and_method": 35
+     "row": 3566,
+     "row_and_method": 42
     },
     "CKD": {
-     "row": 696,
+     "row": 764,
      "row_and_method": 2
     },
     "OA": {
-     "row": 1804,
+     "row": 1948,
      "row_and_method": 2
     },
     "DEP": {
-     "row": 615,
+     "row": 646,
      "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.056,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 15083,
-     "row_and_method": 56
-    },
-    "T2D": {
-     "row": 7495,
-     "row_and_method": 81
-    },
-    "CKD": {
-     "row": 1972,
-     "row_and_method": 5
-    },
-    "OA": {
-     "row": 4870,
-     "row_and_method": 9
-    },
-    "DEP": {
-     "row": 1381,
-     "row_and_method": 8
-    }
-   },
-   "broad_ratio_vs_others": 0.567,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "mortality",
-   "method": "mendelian_randomization",
-   "tagger": {
-    "observed": 2,
-    "expected": 12.5
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1828,
-     "row_and_method": 10
-    },
-    "T2D": {
-     "row": 1818,
-     "row_and_method": 12
-    },
-    "CKD": {
-     "row": 4050,
-     "row_and_method": 2
-    },
-    "OA": {
-     "row": 122,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 123,
-     "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.08,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 51295,
-     "row_and_method": 158
-    },
-    "T2D": {
-     "row": 17681,
-     "row_and_method": 113
-    },
-    "CKD": {
-     "row": 30833,
-     "row_and_method": 35
-    },
-    "OA": {
-     "row": 3770,
-     "row_and_method": 7
-    },
-    "DEP": {
-     "row": 2082,
-     "row_and_method": 24
-    }
-   },
-   "broad_ratio_vs_others": 0.281,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "diagnostic imaging",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.4
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 2419,
-     "row_and_method": 147
-    },
-    "T2D": {
-     "row": 678,
-     "row_and_method": 33
-    },
-    "CKD": {
-     "row": 769,
-     "row_and_method": 64
-    },
-    "OA": {
-     "row": 5729,
-     "row_and_method": 317
-    },
-    "DEP": {
-     "row": 2467,
-     "row_and_method": 14
     }
    },
    "pubmed_ratio_vs_others": 0.097,
    "pubmed_broad": {
     "HTN": {
-     "row": 13129,
-     "row_and_method": 624
+     "row": 16635,
+     "row_and_method": 64
     },
     "T2D": {
-     "row": 3630,
-     "row_and_method": 257
+     "row": 8354,
+     "row_and_method": 96
     },
     "CKD": {
-     "row": 3714,
-     "row_and_method": 219
+     "row": 2265,
+     "row_and_method": 8
     },
     "OA": {
-     "row": 9981,
-     "row_and_method": 661
+     "row": 5495,
+     "row_and_method": 12
     },
     "DEP": {
-     "row": 4267,
-     "row_and_method": 75
+     "row": 1511,
+     "row_and_method": 8
     }
    },
-   "broad_ratio_vs_others": 0.304,
+   "broad_ratio_vs_others": 0.547,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "pathology",
+   "method": "in_vitro",
+   "tagger": {
+    "observed": 7,
+    "expected": 52.0
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 3363,
+     "row_and_method": 741
+    },
+    "T2D": {
+     "row": 4641,
+     "row_and_method": 753
+    },
+    "CKD": {
+     "row": 3830,
+     "row_and_method": 712
+    },
+    "OA": {
+     "row": 6550,
+     "row_and_method": 2212
+    },
+    "DEP": {
+     "row": 1274,
+     "row_and_method": 30
+    }
+   },
+   "pubmed_ratio_vs_others": 0.098,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 17010,
+     "row_and_method": 1558
+    },
+    "T2D": {
+     "row": 11719,
+     "row_and_method": 1486
+    },
+    "CKD": {
+     "row": 11333,
+     "row_and_method": 1470
+    },
+    "OA": {
+     "row": 13400,
+     "row_and_method": 3347
+    },
+    "DEP": {
+     "row": 2816,
+     "row_and_method": 76
+    }
+   },
+   "broad_ratio_vs_others": 0.184,
    "kept": false
   },
   {
@@ -1198,112 +2005,55 @@
    "row": "surgery",
    "method": "microbiome",
    "tagger": {
-    "observed": 0,
-    "expected": 38.8
+    "observed": 17,
+    "expected": 247.8
    },
    "pubmed": {
     "HTN": {
-     "row": 1619,
+     "row": 1733,
      "row_and_method": 6
     },
     "T2D": {
-     "row": 1581,
-     "row_and_method": 60
+     "row": 1668,
+     "row_and_method": 65
     },
     "CKD": {
-     "row": 4060,
-     "row_and_method": 21
+     "row": 4451,
+     "row_and_method": 28
     },
     "OA": {
-     "row": 12165,
-     "row_and_method": 17
+     "row": 13224,
+     "row_and_method": 19
     },
     "DEP": {
-     "row": 37,
+     "row": 40,
      "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 0.117,
+   "pubmed_ratio_vs_others": 0.115,
    "pubmed_broad": {
     "HTN": {
-     "row": 21588,
-     "row_and_method": 120
+     "row": 24389,
+     "row_and_method": 151
     },
     "T2D": {
-     "row": 6310,
-     "row_and_method": 278
+     "row": 7331,
+     "row_and_method": 326
     },
     "CKD": {
-     "row": 9953,
-     "row_and_method": 97
+     "row": 11296,
+     "row_and_method": 128
     },
     "OA": {
-     "row": 24196,
-     "row_and_method": 61
+     "row": 27066,
+     "row_and_method": 77
     },
     "DEP": {
-     "row": 591,
-     "row_and_method": 4
+     "row": 683,
+     "row_and_method": 5
     }
    },
-   "broad_ratio_vs_others": 0.194,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Diabetes, Gestational",
-   "method": "gwas",
-   "tagger": {
-    "observed": 0,
-    "expected": 7.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 723,
-     "row_and_method": 2
-    },
-    "T2D": {
-     "row": 1469,
-     "row_and_method": 31
-    },
-    "CKD": {
-     "row": 13,
-     "row_and_method": 0
-    },
-    "OA": {
-     "row": 1,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 46,
-     "row_and_method": 1
-    }
-   },
-   "pubmed_ratio_vs_others": 0.132,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 74123,
-     "row_and_method": 602
-    },
-    "T2D": {
-     "row": 141498,
-     "row_and_method": 2429
-    },
-    "CKD": {
-     "row": 22626,
-     "row_and_method": 148
-    },
-    "OA": {
-     "row": 1846,
-     "row_and_method": 27
-    },
-    "DEP": {
-     "row": 1412,
-     "row_and_method": 63
-    }
-   },
-   "broad_ratio_vs_others": 0.51,
+   "broad_ratio_vs_others": 0.204,
    "kept": false
   },
   {
@@ -1312,24 +2062,24 @@
    "row": "Kidney",
    "method": "machine_learning",
    "tagger": {
-    "observed": 0,
-    "expected": 12.0
+    "observed": 1,
+    "expected": 18.7
    },
    "pubmed": {
     "HTN": {
-     "row": 4057,
-     "row_and_method": 6
+     "row": 4284,
+     "row_and_method": 7
     },
     "T2D": {
-     "row": 2250,
-     "row_and_method": 14
+     "row": 2423,
+     "row_and_method": 18
     },
     "CKD": {
-     "row": 8335,
-     "row_and_method": 101
+     "row": 8996,
+     "row_and_method": 122
     },
     "OA": {
-     "row": 11,
+     "row": 13,
      "row_and_method": 0
     },
     "DEP": {
@@ -1337,87 +2087,30 @@
      "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 0.136,
+   "pubmed_ratio_vs_others": 0.133,
    "pubmed_broad": {
     "HTN": {
-     "row": 30986,
-     "row_and_method": 388
+     "row": 34810,
+     "row_and_method": 535
     },
     "T2D": {
-     "row": 12797,
-     "row_and_method": 186
+     "row": 15034,
+     "row_and_method": 260
     },
     "CKD": {
-     "row": 88422,
-     "row_and_method": 1378
+     "row": 101425,
+     "row_and_method": 1955
     },
     "OA": {
-     "row": 435,
-     "row_and_method": 6
+     "row": 514,
+     "row_and_method": 7
     },
     "DEP": {
-     "row": 216,
-     "row_and_method": 0
+     "row": 244,
+     "row_and_method": 1
     }
    },
-   "broad_ratio_vs_others": 0.812,
-   "kept": false
-  },
-  {
-   "disease": "OA",
-   "kind": "subheading",
-   "row": "physiopathology",
-   "method": "microbiome",
-   "tagger": {
-    "observed": 3,
-    "expected": 18.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 17176,
-     "row_and_method": 159
-    },
-    "T2D": {
-     "row": 5506,
-     "row_and_method": 89
-    },
-    "CKD": {
-     "row": 6686,
-     "row_and_method": 82
-    },
-    "OA": {
-     "row": 4548,
-     "row_and_method": 8
-    },
-    "DEP": {
-     "row": 4240,
-     "row_and_method": 58
-    }
-   },
-   "pubmed_ratio_vs_others": 0.152,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 44387,
-     "row_and_method": 1016
-    },
-    "T2D": {
-     "row": 27979,
-     "row_and_method": 1779
-    },
-    "CKD": {
-     "row": 18551,
-     "row_and_method": 532
-    },
-    "OA": {
-     "row": 13142,
-     "row_and_method": 132
-    },
-    "DEP": {
-     "row": 11747,
-     "row_and_method": 356
-    }
-   },
-   "broad_ratio_vs_others": 0.28,
+   "broad_ratio_vs_others": 0.81,
    "kept": false
   },
   {
@@ -1426,340 +2119,169 @@
    "row": "immunology",
    "method": "machine_learning",
    "tagger": {
-    "observed": 2,
-    "expected": 9.2
+    "observed": 3,
+    "expected": 14.3
    },
    "pubmed": {
     "HTN": {
-     "row": 574,
-     "row_and_method": 2
+     "row": 646,
+     "row_and_method": 3
     },
     "T2D": {
-     "row": 984,
-     "row_and_method": 16
+     "row": 1151,
+     "row_and_method": 20
     },
     "CKD": {
-     "row": 723,
-     "row_and_method": 5
+     "row": 809,
+     "row_and_method": 11
     },
     "OA": {
-     "row": 629,
-     "row_and_method": 21
+     "row": 774,
+     "row_and_method": 32
     },
     "DEP": {
-     "row": 439,
-     "row_and_method": 16
+     "row": 548,
+     "row_and_method": 34
     }
    },
-   "pubmed_ratio_vs_others": 0.167,
+   "pubmed_ratio_vs_others": 0.157,
    "pubmed_broad": {
     "HTN": {
-     "row": 32352,
-     "row_and_method": 301
+     "row": 36983,
+     "row_and_method": 440
     },
     "T2D": {
-     "row": 22395,
-     "row_and_method": 210
+     "row": 26309,
+     "row_and_method": 343
     },
     "CKD": {
-     "row": 18887,
-     "row_and_method": 231
+     "row": 22513,
+     "row_and_method": 375
     },
     "OA": {
-     "row": 15684,
-     "row_and_method": 266
+     "row": 18559,
+     "row_and_method": 410
     },
     "DEP": {
-     "row": 4550,
-     "row_and_method": 117
+     "row": 5436,
+     "row_and_method": 189
     }
    },
-   "broad_ratio_vs_others": 0.695,
+   "broad_ratio_vs_others": 0.658,
    "kept": false
   },
   {
    "disease": "CKD",
-   "kind": "subheading",
-   "row": "complications",
-   "method": "gwas",
+   "kind": "context",
+   "row": "Hypoglycemic Agents",
+   "method": "in_vitro",
    "tagger": {
-    "observed": 10,
-    "expected": 54.4
+    "observed": 1,
+    "expected": 15.1
    },
    "pubmed": {
     "HTN": {
-     "row": 12869,
-     "row_and_method": 57
+     "row": 889,
+     "row_and_method": 29
     },
     "T2D": {
-     "row": 28919,
-     "row_and_method": 262
+     "row": 25285,
+     "row_and_method": 1277
     },
     "CKD": {
-     "row": 15764,
-     "row_and_method": 20
+     "row": 1647,
+     "row_and_method": 14
     },
     "OA": {
-     "row": 3006,
-     "row_and_method": 5
+     "row": 73,
+     "row_and_method": 11
     },
     "DEP": {
-     "row": 2504,
-     "row_and_method": 33
+     "row": 55,
+     "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 0.168,
+   "pubmed_ratio_vs_others": 0.17,
    "pubmed_broad": {
     "HTN": {
-     "row": 55539,
-     "row_and_method": 218
+     "row": 3828,
+     "row_and_method": 153
     },
     "T2D": {
-     "row": 47745,
-     "row_and_method": 488
+     "row": 28394,
+     "row_and_method": 2050
     },
     "CKD": {
-     "row": 33428,
-     "row_and_method": 68
+     "row": 2968,
+     "row_and_method": 52
     },
     "OA": {
-     "row": 10830,
-     "row_and_method": 27
+     "row": 131,
+     "row_and_method": 18
     },
     "DEP": {
-     "row": 7633,
-     "row_and_method": 188
+     "row": 89,
+     "row_and_method": 1
     }
    },
-   "broad_ratio_vs_others": 0.269,
+   "broad_ratio_vs_others": 0.256,
    "kept": false
   },
   {
    "disease": "DEP",
-   "kind": "context",
-   "row": "Cognitive Dysfunction",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 9,
-    "expected": 39.1
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 746,
-     "row_and_method": 45
-    },
-    "T2D": {
-     "row": 939,
-     "row_and_method": 188
-    },
-    "CKD": {
-     "row": 400,
-     "row_and_method": 16
-    },
-    "OA": {
-     "row": 23,
-     "row_and_method": 1
-    },
-    "DEP": {
-     "row": 769,
-     "row_and_method": 16
-    }
-   },
-   "pubmed_ratio_vs_others": 0.175,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 2198,
-     "row_and_method": 116
-    },
-    "T2D": {
-     "row": 1377,
-     "row_and_method": 297
-    },
-    "CKD": {
-     "row": 581,
-     "row_and_method": 27
-    },
-    "OA": {
-     "row": 61,
-     "row_and_method": 7
-    },
-    "DEP": {
-     "row": 1185,
-     "row_and_method": 60
-    }
-   },
-   "broad_ratio_vs_others": 0.478,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
    "kind": "subheading",
-   "row": "diagnosis",
-   "method": "single_cell",
+   "row": "blood",
+   "method": "digital_health",
    "tagger": {
-    "observed": 2,
-    "expected": 14.1
+    "observed": 0,
+    "expected": 5.6
    },
    "pubmed": {
     "HTN": {
-     "row": 16372,
-     "row_and_method": 3
+     "row": 3896,
+     "row_and_method": 11
     },
     "T2D": {
-     "row": 9472,
-     "row_and_method": 10
+     "row": 16024,
+     "row_and_method": 341
     },
     "CKD": {
-     "row": 8867,
-     "row_and_method": 7
+     "row": 5587,
+     "row_and_method": 24
     },
     "OA": {
-     "row": 8395,
-     "row_and_method": 15
-    },
-    "DEP": {
-     "row": 8939,
-     "row_and_method": 4
-    }
-   },
-   "pubmed_ratio_vs_others": 0.182,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 70603,
-     "row_and_method": 47
-    },
-    "T2D": {
-     "row": 32815,
-     "row_and_method": 64
-    },
-    "CKD": {
-     "row": 28145,
-     "row_and_method": 75
-    },
-    "OA": {
-     "row": 16839,
-     "row_and_method": 86
-    },
-    "DEP": {
-     "row": 19942,
-     "row_and_method": 22
-    }
-   },
-   "broad_ratio_vs_others": 0.263,
-   "kept": false
-  },
-  {
-   "disease": "OA",
-   "kind": "subheading",
-   "row": "surgery",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 7,
-    "expected": 51.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1619,
-     "row_and_method": 4
-    },
-    "T2D": {
-     "row": 1581,
-     "row_and_method": 21
-    },
-    "CKD": {
-     "row": 4060,
-     "row_and_method": 30
-    },
-    "OA": {
-     "row": 12165,
-     "row_and_method": 17
-    },
-    "DEP": {
-     "row": 37,
+     "row": 793,
      "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": 0.185,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 21588,
-     "row_and_method": 46
-    },
-    "T2D": {
-     "row": 6310,
-     "row_and_method": 89
-    },
-    "CKD": {
-     "row": 9953,
-     "row_and_method": 55
-    },
-    "OA": {
-     "row": 24196,
-     "row_and_method": 103
     },
     "DEP": {
-     "row": 591,
+     "row": 1613,
      "row_and_method": 4
     }
    },
-   "broad_ratio_vs_others": 0.844,
-   "kept": false
-  },
-  {
-   "disease": "OA",
-   "kind": "subheading",
-   "row": "physiopathology",
-   "method": "gwas",
-   "tagger": {
-    "observed": 1,
-    "expected": 10.2
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 17176,
-     "row_and_method": 100
-    },
-    "T2D": {
-     "row": 5506,
-     "row_and_method": 41
-    },
-    "CKD": {
-     "row": 6686,
-     "row_and_method": 50
-    },
-    "OA": {
-     "row": 4548,
-     "row_and_method": 6
-    },
-    "DEP": {
-     "row": 4240,
-     "row_and_method": 48
-    }
-   },
-   "pubmed_ratio_vs_others": 0.186,
+   "pubmed_ratio_vs_others": 0.173,
    "pubmed_broad": {
     "HTN": {
-     "row": 44387,
-     "row_and_method": 545
+     "row": 167266,
+     "row_and_method": 4216
     },
     "T2D": {
-     "row": 27979,
-     "row_and_method": 663
+     "row": 57711,
+     "row_and_method": 1044
     },
     "CKD": {
-     "row": 18551,
-     "row_and_method": 180
+     "row": 36394,
+     "row_and_method": 239
     },
     "OA": {
-     "row": 13142,
-     "row_and_method": 140
+     "row": 8114,
+     "row_and_method": 38
     },
     "DEP": {
-     "row": 11747,
-     "row_and_method": 346
+     "row": 5926,
+     "row_and_method": 34
     }
    },
-   "broad_ratio_vs_others": 0.631,
+   "broad_ratio_vs_others": 0.279,
    "kept": false
   },
   {
@@ -1768,262 +2290,319 @@
    "row": "blood",
    "method": "digital_health",
    "tagger": {
-    "observed": 0,
-    "expected": 17.9
+    "observed": 3,
+    "expected": 40.2
    },
    "pubmed": {
     "HTN": {
-     "row": 3432,
-     "row_and_method": 9
+     "row": 3896,
+     "row_and_method": 11
     },
     "T2D": {
-     "row": 14042,
-     "row_and_method": 272
+     "row": 16024,
+     "row_and_method": 341
     },
     "CKD": {
-     "row": 4983,
-     "row_and_method": 19
+     "row": 5587,
+     "row_and_method": 24
     },
     "OA": {
-     "row": 694,
+     "row": 793,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 1380,
-     "row_and_method": 2
+     "row": 1613,
+     "row_and_method": 4
     }
    },
-   "pubmed_ratio_vs_others": 0.189,
+   "pubmed_ratio_vs_others": 0.184,
    "pubmed_broad": {
     "HTN": {
-     "row": 150298,
-     "row_and_method": 3508
+     "row": 167266,
+     "row_and_method": 4216
     },
     "T2D": {
-     "row": 51720,
-     "row_and_method": 879
+     "row": 57711,
+     "row_and_method": 1044
     },
     "CKD": {
-     "row": 32110,
-     "row_and_method": 186
+     "row": 36394,
+     "row_and_method": 239
     },
     "OA": {
-     "row": 7104,
-     "row_and_method": 32
+     "row": 8114,
+     "row_and_method": 38
     },
     "DEP": {
-     "row": 5176,
-     "row_and_method": 25
+     "row": 5926,
+     "row_and_method": 34
     }
    },
-   "broad_ratio_vs_others": 1.999,
+   "broad_ratio_vs_others": 2.012,
    "kept": false
   },
   {
-   "disease": "HTN",
+   "disease": "CKD",
    "kind": "context",
-   "row": "Insulin Resistance",
-   "method": "in_vitro",
+   "row": "Coronary Artery Disease",
+   "method": "mendelian_randomization",
    "tagger": {
-    "observed": 0,
-    "expected": 11.1
+    "observed": 5,
+    "expected": 31.4
    },
    "pubmed": {
     "HTN": {
-     "row": 2112,
-     "row_and_method": 30
+     "row": 1145,
+     "row_and_method": 25
     },
     "T2D": {
-     "row": 9227,
-     "row_and_method": 718
+     "row": 1281,
+     "row_and_method": 93
     },
     "CKD": {
-     "row": 495,
-     "row_and_method": 13
+     "row": 775,
+     "row_and_method": 7
     },
     "OA": {
-     "row": 143,
-     "row_and_method": 9
+     "row": 16,
+     "row_and_method": 1
     },
     "DEP": {
-     "row": 180,
-     "row_and_method": 0
+     "row": 61,
+     "row_and_method": 4
     }
    },
-   "pubmed_ratio_vs_others": 0.193,
+   "pubmed_ratio_vs_others": 0.184,
    "pubmed_broad": {
     "HTN": {
-     "row": 12888,
-     "row_and_method": 260
+     "row": 9889,
+     "row_and_method": 226
     },
     "T2D": {
-     "row": 21956,
-     "row_and_method": 2100
+     "row": 3315,
+     "row_and_method": 222
     },
     "CKD": {
-     "row": 1484,
-     "row_and_method": 43
+     "row": 3205,
+     "row_and_method": 36
     },
     "OA": {
-     "row": 253,
-     "row_and_method": 17
+     "row": 95,
+     "row_and_method": 11
     },
     "DEP": {
-     "row": 288,
-     "row_and_method": 1
+     "row": 159,
+     "row_and_method": 22
     }
    },
-   "broad_ratio_vs_others": 0.224,
+   "broad_ratio_vs_others": 0.314,
    "kept": false
   },
   {
    "disease": "CKD",
    "kind": "subheading",
-   "row": "nursing",
-   "method": "digital_health",
+   "row": "complications",
+   "method": "gwas",
    "tagger": {
-    "observed": 0,
-    "expected": 5.7
+    "observed": 30,
+    "expected": 130.5
    },
    "pubmed": {
     "HTN": {
-     "row": 128,
-     "row_and_method": 13
+     "row": 13920,
+     "row_and_method": 72
     },
     "T2D": {
-     "row": 211,
-     "row_and_method": 22
+     "row": 32453,
+     "row_and_method": 309
     },
     "CKD": {
-     "row": 177,
-     "row_and_method": 3
+     "row": 17132,
+     "row_and_method": 26
     },
     "OA": {
-     "row": 22,
-     "row_and_method": 0
+     "row": 3245,
+     "row_and_method": 7
     },
     "DEP": {
-     "row": 134,
-     "row_and_method": 7
+     "row": 2723,
+     "row_and_method": 37
     }
    },
-   "pubmed_ratio_vs_others": 0.2,
+   "pubmed_ratio_vs_others": 0.187,
    "pubmed_broad": {
     "HTN": {
-     "row": 3775,
-     "row_and_method": 347
+     "row": 62768,
+     "row_and_method": 259
     },
     "T2D": {
-     "row": 1927,
-     "row_and_method": 185
+     "row": 54407,
+     "row_and_method": 566
     },
     "CKD": {
-     "row": 1336,
-     "row_and_method": 56
+     "row": 37924,
+     "row_and_method": 89
     },
     "OA": {
-     "row": 331,
-     "row_and_method": 8
+     "row": 12405,
+     "row_and_method": 34
     },
     "DEP": {
-     "row": 697,
-     "row_and_method": 28
+     "row": 8585,
+     "row_and_method": 233
     }
    },
-   "broad_ratio_vs_others": 0.497,
+   "broad_ratio_vs_others": 0.297,
+   "kept": false
+  },
+  {
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "metabolism",
+   "method": "rct",
+   "tagger": {
+    "observed": 54,
+    "expected": 292.6
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 10702,
+     "row_and_method": 370
+    },
+    "T2D": {
+     "row": 30740,
+     "row_and_method": 3270
+    },
+    "CKD": {
+     "row": 10742,
+     "row_and_method": 554
+    },
+    "OA": {
+     "row": 7249,
+     "row_and_method": 105
+    },
+    "DEP": {
+     "row": 4226,
+     "row_and_method": 186
+    }
+   },
+   "pubmed_ratio_vs_others": 0.187,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
    "kept": false
   },
   {
    "disease": "DEP",
    "kind": "context",
-   "row": "Inflammation",
-   "method": "in_vitro",
+   "row": "Cognitive Dysfunction",
+   "method": "animal_model",
    "tagger": {
-    "observed": 0,
-    "expected": 8.4
+    "observed": 25,
+    "expected": 102.9
    },
    "pubmed": {
     "HTN": {
-     "row": 1796,
-     "row_and_method": 136
+     "row": 825,
+     "row_and_method": 50
     },
     "T2D": {
-     "row": 2851,
-     "row_and_method": 305
+     "row": 1096,
+     "row_and_method": 219
     },
     "CKD": {
-     "row": 1768,
-     "row_and_method": 130
+     "row": 450,
+     "row_and_method": 18
     },
     "OA": {
-     "row": 1692,
-     "row_and_method": 630
+     "row": 25,
+     "row_and_method": 1
     },
     "DEP": {
-     "row": 849,
-     "row_and_method": 26
+     "row": 844,
+     "row_and_method": 20
     }
    },
-   "pubmed_ratio_vs_others": 0.207,
+   "pubmed_ratio_vs_others": 0.197,
    "pubmed_broad": {
     "HTN": {
-     "row": 16635,
-     "row_and_method": 1200
+     "row": 2469,
+     "row_and_method": 133
     },
     "T2D": {
-     "row": 13028,
-     "row_and_method": 1442
+     "row": 1588,
+     "row_and_method": 338
     },
     "CKD": {
-     "row": 9270,
-     "row_and_method": 927
+     "row": 660,
+     "row_and_method": 32
     },
     "OA": {
-     "row": 7814,
-     "row_and_method": 2368
+     "row": 67,
+     "row_and_method": 7
     },
     "DEP": {
-     "row": 2677,
-     "row_and_method": 90
+     "row": 1304,
+     "row_and_method": 69
     }
    },
-   "broad_ratio_vs_others": 0.265,
+   "broad_ratio_vs_others": 0.496,
    "kept": false
   },
   {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "diagnosis",
-   "method": "animal_model",
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Diabetes, Gestational",
+   "method": "epigenetics",
    "tagger": {
     "observed": 1,
-    "expected": 10.7
+    "expected": 8.0
    },
    "pubmed": {
     "HTN": {
-     "row": 16372,
-     "row_and_method": 269
+     "row": 811,
+     "row_and_method": 3
     },
     "T2D": {
-     "row": 9472,
-     "row_and_method": 92
+     "row": 1597,
+     "row_and_method": 31
     },
     "CKD": {
-     "row": 8867,
-     "row_and_method": 162
+     "row": 16,
+     "row_and_method": 0
     },
     "OA": {
-     "row": 8395,
-     "row_and_method": 421
+     "row": 1,
+     "row_and_method": 0
     },
     "DEP": {
-     "row": 8939,
-     "row_and_method": 41
+     "row": 51,
+     "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 0.209,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
+   "pubmed_ratio_vs_others": 0.199,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 83130,
+     "row_and_method": 319
+    },
+    "T2D": {
+     "row": 159616,
+     "row_and_method": 1687
+    },
+    "CKD": {
+     "row": 26221,
+     "row_and_method": 131
+    },
+    "OA": {
+     "row": 2125,
+     "row_and_method": 10
+    },
+    "DEP": {
+     "row": 1554,
+     "row_and_method": 6
+    }
+   },
+   "broad_ratio_vs_others": 0.397,
    "kept": false
   },
   {
@@ -2032,298 +2611,184 @@
    "row": "therapy",
    "method": "in_vitro",
    "tagger": {
-    "observed": 0,
-    "expected": 18.2
+    "observed": 15,
+    "expected": 164.8
    },
    "pubmed": {
     "HTN": {
-     "row": 28243,
-     "row_and_method": 1001
+     "row": 30608,
+     "row_and_method": 1112
     },
     "T2D": {
-     "row": 41361,
-     "row_and_method": 1880
+     "row": 45510,
+     "row_and_method": 2059
     },
     "CKD": {
-     "row": 27418,
-     "row_and_method": 611
+     "row": 29994,
+     "row_and_method": 680
     },
     "OA": {
-     "row": 23051,
-     "row_and_method": 2094
+     "row": 25482,
+     "row_and_method": 2408
     },
     "DEP": {
-     "row": 15999,
-     "row_and_method": 162
+     "row": 17470,
+     "row_and_method": 172
     }
    },
-   "pubmed_ratio_vs_others": 0.218,
+   "pubmed_ratio_vs_others": 0.207,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
   },
   {
-   "disease": "OA",
+   "disease": "DEP",
+   "kind": "context",
+   "row": "Inflammation",
+   "method": "in_vitro",
+   "tagger": {
+    "observed": 2,
+    "expected": 37.7
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1925,
+     "row_and_method": 144
+    },
+    "T2D": {
+     "row": 3166,
+     "row_and_method": 324
+    },
+    "CKD": {
+     "row": 1913,
+     "row_and_method": 145
+    },
+    "OA": {
+     "row": 1883,
+     "row_and_method": 688
+    },
+    "DEP": {
+     "row": 965,
+     "row_and_method": 30
+    }
+   },
+   "pubmed_ratio_vs_others": 0.212,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 19045,
+     "row_and_method": 1323
+    },
+    "T2D": {
+     "row": 15248,
+     "row_and_method": 1603
+    },
+    "CKD": {
+     "row": 11149,
+     "row_and_method": 1110
+    },
+    "OA": {
+     "row": 9319,
+     "row_and_method": 2721
+    },
+    "DEP": {
+     "row": 3081,
+     "row_and_method": 109
+    }
+   },
+   "broad_ratio_vs_others": 0.287,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
    "kind": "subheading",
-   "row": "immunology",
-   "method": "cohort",
+   "row": "diagnosis",
+   "method": "single_cell",
    "tagger": {
-    "observed": 5,
-    "expected": 31.9
+    "observed": 11,
+    "expected": 65.6
    },
    "pubmed": {
     "HTN": {
-     "row": 574,
-     "row_and_method": 64
-    },
-    "T2D": {
-     "row": 984,
-     "row_and_method": 143
-    },
-    "CKD": {
-     "row": 723,
-     "row_and_method": 255
-    },
-    "OA": {
-     "row": 629,
-     "row_and_method": 27
-    },
-    "DEP": {
-     "row": 439,
-     "row_and_method": 66
-    }
-   },
-   "pubmed_ratio_vs_others": 0.221,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 32352,
-     "row_and_method": 6302
-    },
-    "T2D": {
-     "row": 22395,
-     "row_and_method": 2794
-    },
-    "CKD": {
-     "row": 18887,
-     "row_and_method": 4133
-    },
-    "OA": {
-     "row": 15684,
-     "row_and_method": 1474
-    },
-    "DEP": {
-     "row": 4550,
-     "row_and_method": 676
-    }
-   },
-   "broad_ratio_vs_others": 0.528,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Insulin Resistance",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 2112,
-     "row_and_method": 9
-    },
-    "T2D": {
-     "row": 9227,
-     "row_and_method": 180
-    },
-    "CKD": {
-     "row": 495,
-     "row_and_method": 3
-    },
-    "OA": {
-     "row": 143,
-     "row_and_method": 4
-    },
-    "DEP": {
-     "row": 180,
-     "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.226,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 12888,
-     "row_and_method": 75
-    },
-    "T2D": {
-     "row": 21956,
-     "row_and_method": 490
-    },
-    "CKD": {
-     "row": 1484,
-     "row_and_method": 14
-    },
-    "OA": {
-     "row": 253,
-     "row_and_method": 6
-    },
-    "DEP": {
-     "row": 288,
-     "row_and_method": 2
-    }
-   },
-   "broad_ratio_vs_others": 0.273,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Blood Glucose",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 0,
-    "expected": 6.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1702,
-     "row_and_method": 120
-    },
-    "T2D": {
-     "row": 18241,
-     "row_and_method": 2217
-    },
-    "CKD": {
-     "row": 560,
-     "row_and_method": 15
-    },
-    "OA": {
-     "row": 54,
-     "row_and_method": 11
-    },
-    "DEP": {
-     "row": 110,
-     "row_and_method": 4
-    }
-   },
-   "pubmed_ratio_vs_others": 0.229,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 12089,
-     "row_and_method": 623
-    },
-    "T2D": {
-     "row": 28791,
-     "row_and_method": 4151
-    },
-    "CKD": {
-     "row": 1708,
-     "row_and_method": 178
-    },
-    "OA": {
-     "row": 121,
-     "row_and_method": 16
-    },
-    "DEP": {
-     "row": 214,
-     "row_and_method": 13
-    }
-   },
-   "broad_ratio_vs_others": 0.894,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "Renal Insufficiency, Chronic",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 14,
-    "expected": 61.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 3625,
-     "row_and_method": 159
-    },
-    "T2D": {
-     "row": 3027,
-     "row_and_method": 41
-    },
-    "CKD": {
-     "row": 55053,
-     "row_and_method": 3042
-    },
-    "OA": {
-     "row": 32,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 64,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": 0.249,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Diabetes Mellitus",
-   "method": "epigenetics",
-   "tagger": {
-    "observed": 0,
-    "expected": 7.5
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 11051,
-     "row_and_method": 26
-    },
-    "T2D": {
-     "row": 97312,
-     "row_and_method": 945
-    },
-    "CKD": {
-     "row": 5927,
-     "row_and_method": 25
-    },
-    "OA": {
-     "row": 340,
-     "row_and_method": 2
-    },
-    "DEP": {
-     "row": 538,
-     "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.251,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 41727,
-     "row_and_method": 124
-    },
-    "T2D": {
-     "row": 123041,
-     "row_and_method": 1155
-    },
-    "CKD": {
-     "row": 15538,
-     "row_and_method": 100
-    },
-    "OA": {
-     "row": 946,
+     "row": 17834,
      "row_and_method": 5
     },
+    "T2D": {
+     "row": 10317,
+     "row_and_method": 13
+    },
+    "CKD": {
+     "row": 9585,
+     "row_and_method": 11
+    },
+    "OA": {
+     "row": 9107,
+     "row_and_method": 21
+    },
     "DEP": {
-     "row": 916,
-     "row_and_method": 3
+     "row": 9904,
+     "row_and_method": 6
     }
    },
-   "broad_ratio_vs_others": 0.33,
+   "pubmed_ratio_vs_others": 0.214,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 79875,
+     "row_and_method": 71
+    },
+    "T2D": {
+     "row": 37808,
+     "row_and_method": 94
+    },
+    "CKD": {
+     "row": 32306,
+     "row_and_method": 121
+    },
+    "OA": {
+     "row": 18936,
+     "row_and_method": 148
+    },
+    "DEP": {
+     "row": 22575,
+     "row_and_method": 50
+    }
+   },
+   "broad_ratio_vs_others": 0.24,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "etiology",
+   "method": "in_vitro",
+   "tagger": {
+    "observed": 5,
+    "expected": 36.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 30566,
+     "row_and_method": 1439
+    },
+    "T2D": {
+     "row": 44829,
+     "row_and_method": 1932
+    },
+    "CKD": {
+     "row": 25591,
+     "row_and_method": 887
+    },
+    "OA": {
+     "row": 10244,
+     "row_and_method": 1691
+    },
+    "DEP": {
+     "row": 8358,
+     "row_and_method": 104
+    }
+   },
+   "pubmed_ratio_vs_others": 0.233,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
    "kept": false
   },
   {
@@ -2332,91 +2797,55 @@
    "row": "drug therapy",
    "method": "digital_health",
    "tagger": {
-    "observed": 3,
-    "expected": 22.1
+    "observed": 10,
+    "expected": 77.3
    },
    "pubmed": {
     "HTN": {
-     "row": 17940,
-     "row_and_method": 316
+     "row": 19472,
+     "row_and_method": 372
     },
     "T2D": {
-     "row": 27765,
-     "row_and_method": 242
+     "row": 30670,
+     "row_and_method": 293
     },
     "CKD": {
-     "row": 4258,
-     "row_and_method": 12
+     "row": 4747,
+     "row_and_method": 15
     },
     "OA": {
-     "row": 5186,
-     "row_and_method": 14
+     "row": 5871,
+     "row_and_method": 16
     },
     "DEP": {
-     "row": 8042,
-     "row_and_method": 51
+     "row": 8761,
+     "row_and_method": 57
     }
    },
-   "pubmed_ratio_vs_others": 0.252,
+   "pubmed_ratio_vs_others": 0.235,
    "pubmed_broad": {
     "HTN": {
-     "row": 92360,
-     "row_and_method": 1733
+     "row": 102123,
+     "row_and_method": 2063
     },
     "T2D": {
-     "row": 62100,
-     "row_and_method": 870
+     "row": 69686,
+     "row_and_method": 1065
     },
     "CKD": {
-     "row": 35924,
-     "row_and_method": 284
+     "row": 40860,
+     "row_and_method": 355
     },
     "OA": {
-     "row": 27366,
-     "row_and_method": 316
+     "row": 30779,
+     "row_and_method": 356
     },
     "DEP": {
-     "row": 24722,
-     "row_and_method": 465
+     "row": 27817,
+     "row_and_method": 571
     }
    },
-   "broad_ratio_vs_others": 0.741,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "epidemiology",
-   "method": "imaging",
-   "tagger": {
-    "observed": 5,
-    "expected": 33.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 24401,
-     "row_and_method": 1615
-    },
-    "T2D": {
-     "row": 21311,
-     "row_and_method": 823
-    },
-    "CKD": {
-     "row": 13886,
-     "row_and_method": 637
-    },
-    "OA": {
-     "row": 2681,
-     "row_and_method": 444
-    },
-    "DEP": {
-     "row": 8757,
-     "row_and_method": 125
-    }
-   },
-   "pubmed_ratio_vs_others": 0.253,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
+   "broad_ratio_vs_others": 0.686,
    "kept": false
   },
   {
@@ -2425,112 +2854,283 @@
    "row": "mortality",
    "method": "gwas",
    "tagger": {
-    "observed": 1,
-    "expected": 7.7
+    "observed": 7,
+    "expected": 34.4
    },
    "pubmed": {
     "HTN": {
-     "row": 1828,
+     "row": 2069,
      "row_and_method": 5
     },
     "T2D": {
-     "row": 1818,
-     "row_and_method": 6
+     "row": 2102,
+     "row_and_method": 8
     },
     "CKD": {
-     "row": 4050,
+     "row": 4519,
      "row_and_method": 4
     },
     "OA": {
-     "row": 122,
+     "row": 136,
      "row_and_method": 1
     },
     "DEP": {
-     "row": 123,
+     "row": 134,
      "row_and_method": 2
     }
    },
-   "pubmed_ratio_vs_others": 0.274,
+   "pubmed_ratio_vs_others": 0.246,
    "pubmed_broad": {
     "HTN": {
-     "row": 51295,
-     "row_and_method": 233
+     "row": 57539,
+     "row_and_method": 255
     },
     "T2D": {
-     "row": 17681,
-     "row_and_method": 163
+     "row": 20260,
+     "row_and_method": 184
     },
     "CKD": {
-     "row": 30833,
-     "row_and_method": 53
+     "row": 35095,
+     "row_and_method": 69
     },
     "OA": {
-     "row": 3770,
-     "row_and_method": 13
+     "row": 4346,
+     "row_and_method": 16
     },
     "DEP": {
-     "row": 2082,
-     "row_and_method": 43
+     "row": 2354,
+     "row_and_method": 49
     }
    },
-   "broad_ratio_vs_others": 0.285,
+   "broad_ratio_vs_others": 0.33,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "epidemiology",
+   "method": "proteomics",
+   "tagger": {
+    "observed": 2,
+    "expected": 19.8
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 26675,
+     "row_and_method": 29
+    },
+    "T2D": {
+     "row": 23526,
+     "row_and_method": 82
+    },
+    "CKD": {
+     "row": 15204,
+     "row_and_method": 48
+    },
+    "OA": {
+     "row": 2961,
+     "row_and_method": 6
+    },
+    "DEP": {
+     "row": 9517,
+     "row_and_method": 6
+    }
+   },
+   "pubmed_ratio_vs_others": 0.261,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 74439,
+     "row_and_method": 95
+    },
+    "T2D": {
+     "row": 41795,
+     "row_and_method": 171
+    },
+    "CKD": {
+     "row": 31137,
+     "row_and_method": 110
+    },
+    "OA": {
+     "row": 8763,
+     "row_and_method": 22
+    },
+    "DEP": {
+     "row": 13941,
+     "row_and_method": 18
+    }
+   },
+   "broad_ratio_vs_others": 0.507,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "therapy",
+   "method": "gwas",
+   "tagger": {
+    "observed": 19,
+    "expected": 78.5
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 30608,
+     "row_and_method": 106
+    },
+    "T2D": {
+     "row": 45510,
+     "row_and_method": 155
+    },
+    "CKD": {
+     "row": 29994,
+     "row_and_method": 29
+    },
+    "OA": {
+     "row": 25482,
+     "row_and_method": 40
+    },
+    "DEP": {
+     "row": 17470,
+     "row_and_method": 130
+    }
+   },
+   "pubmed_ratio_vs_others": 0.267,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 118389,
+     "row_and_method": 468
+    },
+    "T2D": {
+     "row": 83407,
+     "row_and_method": 474
+    },
+    "CKD": {
+     "row": 64847,
+     "row_and_method": 143
+    },
+    "OA": {
+     "row": 45984,
+     "row_and_method": 133
+    },
+    "DEP": {
+     "row": 32616,
+     "row_and_method": 372
+    }
+   },
+   "broad_ratio_vs_others": 0.427,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "blood",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 11,
+    "expected": 63.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 3896,
+     "row_and_method": 11
+    },
+    "T2D": {
+     "row": 16024,
+     "row_and_method": 341
+    },
+    "CKD": {
+     "row": 5587,
+     "row_and_method": 24
+    },
+    "OA": {
+     "row": 793,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 1613,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 0.269,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 167266,
+     "row_and_method": 4216
+    },
+    "T2D": {
+     "row": 57711,
+     "row_and_method": 1044
+    },
+    "CKD": {
+     "row": 36394,
+     "row_and_method": 239
+    },
+    "OA": {
+     "row": 8114,
+     "row_and_method": 38
+    },
+    "DEP": {
+     "row": 5926,
+     "row_and_method": 34
+    }
+   },
+   "broad_ratio_vs_others": 0.294,
    "kept": false
   },
   {
    "disease": "OA",
    "kind": "subheading",
-   "row": "surgery",
-   "method": "proteomics",
+   "row": "metabolism",
+   "method": "digital_health",
    "tagger": {
-    "observed": 1,
-    "expected": 12.9
+    "observed": 0,
+    "expected": 7.7
    },
    "pubmed": {
     "HTN": {
-     "row": 1619,
-     "row_and_method": 1
+     "row": 10702,
+     "row_and_method": 26
     },
     "T2D": {
-     "row": 1581,
-     "row_and_method": 6
+     "row": 30740,
+     "row_and_method": 397
     },
     "CKD": {
-     "row": 4060,
-     "row_and_method": 8
+     "row": 10742,
+     "row_and_method": 42
     },
     "OA": {
-     "row": 12165,
-     "row_and_method": 7
+     "row": 7249,
+     "row_and_method": 17
     },
     "DEP": {
-     "row": 37,
-     "row_and_method": 0
+     "row": 4226,
+     "row_and_method": 9
     }
    },
-   "pubmed_ratio_vs_others": 0.28,
+   "pubmed_ratio_vs_others": 0.279,
    "pubmed_broad": {
     "HTN": {
-     "row": 21588,
-     "row_and_method": 14
+     "row": 46180,
+     "row_and_method": 375
     },
     "T2D": {
-     "row": 6310,
-     "row_and_method": 41
+     "row": 63407,
+     "row_and_method": 691
     },
     "CKD": {
-     "row": 9953,
-     "row_and_method": 19
+     "row": 21109,
+     "row_and_method": 103
     },
     "OA": {
-     "row": 24196,
-     "row_and_method": 48
+     "row": 10281,
+     "row_and_method": 32
     },
     "DEP": {
-     "row": 591,
-     "row_and_method": 0
+     "row": 6211,
+     "row_and_method": 27
     }
    },
-   "broad_ratio_vs_others": 1.031,
+   "broad_ratio_vs_others": 0.356,
    "kept": false
   },
   {
@@ -2539,32 +3139,32 @@
    "row": "Cardiovascular Diseases",
    "method": "gwas",
    "tagger": {
-    "observed": 2,
-    "expected": 21.0
+    "observed": 4,
+    "expected": 38.9
    },
    "pubmed": {
     "HTN": {
-     "row": 85141,
-     "row_and_method": 714
+     "row": 91245,
+     "row_and_method": 789
     },
     "T2D": {
-     "row": 22063,
-     "row_and_method": 403
+     "row": 23998,
+     "row_and_method": 441
     },
     "CKD": {
-     "row": 13821,
-     "row_and_method": 42
+     "row": 14842,
+     "row_and_method": 46
     },
     "OA": {
-     "row": 563,
-     "row_and_method": 12
+     "row": 602,
+     "row_and_method": 13
     },
     "DEP": {
-     "row": 1200,
-     "row_and_method": 41
+     "row": 1248,
+     "row_and_method": 50
     }
    },
-   "pubmed_ratio_vs_others": 0.283,
+   "pubmed_ratio_vs_others": 0.281,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -2572,130 +3172,115 @@
   {
    "disease": "CKD",
    "kind": "subheading",
-   "row": "physiopathology",
-   "method": "single_cell",
+   "row": "therapy",
+   "method": "mendelian_randomization",
    "tagger": {
-    "observed": 1,
-    "expected": 7.2
+    "observed": 12,
+    "expected": 59.8
    },
    "pubmed": {
     "HTN": {
-     "row": 17176,
-     "row_and_method": 33
+     "row": 30608,
+     "row_and_method": 75
     },
     "T2D": {
-     "row": 5506,
-     "row_and_method": 9
+     "row": 45510,
+     "row_and_method": 146
     },
     "CKD": {
-     "row": 6686,
-     "row_and_method": 3
+     "row": 29994,
+     "row_and_method": 22
     },
     "OA": {
-     "row": 4548,
-     "row_and_method": 2
+     "row": 25482,
+     "row_and_method": 48
     },
     "DEP": {
-     "row": 4240,
-     "row_and_method": 5
+     "row": 17470,
+     "row_and_method": 29
     }
    },
-   "pubmed_ratio_vs_others": 0.288,
+   "pubmed_ratio_vs_others": 0.293,
    "pubmed_broad": {
     "HTN": {
-     "row": 44387,
-     "row_and_method": 155
+     "row": 118389,
+     "row_and_method": 368
     },
     "T2D": {
-     "row": 27979,
-     "row_and_method": 233
+     "row": 83407,
+     "row_and_method": 422
     },
     "CKD": {
-     "row": 18551,
-     "row_and_method": 196
+     "row": 64847,
+     "row_and_method": 116
     },
     "OA": {
-     "row": 13142,
-     "row_and_method": 167
+     "row": 45984,
+     "row_and_method": 142
     },
     "DEP": {
-     "row": 11747,
-     "row_and_method": 70
+     "row": 32616,
+     "row_and_method": 168
     }
    },
-   "broad_ratio_vs_others": 1.644,
+   "broad_ratio_vs_others": 0.456,
    "kept": false
   },
   {
-   "disease": "OA",
-   "kind": "subheading",
-   "row": "metabolism",
-   "method": "microbiome",
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Obesity",
+   "method": "proteomics",
    "tagger": {
-    "observed": 29,
-    "expected": 173.5
+    "observed": 2,
+    "expected": 15.4
    },
    "pubmed": {
     "HTN": {
-     "row": 9579,
-     "row_and_method": 155
+     "row": 6575,
+     "row_and_method": 14
     },
     "T2D": {
-     "row": 27284,
-     "row_and_method": 936
+     "row": 12660,
+     "row_and_method": 95
     },
     "CKD": {
-     "row": 9559,
-     "row_and_method": 294
+     "row": 1294,
+     "row_and_method": 6
     },
     "OA": {
-     "row": 6170,
-     "row_and_method": 54
+     "row": 1037,
+     "row_and_method": 6
     },
     "DEP": {
-     "row": 3664,
-     "row_and_method": 124
+     "row": 383,
+     "row_and_method": 2
     }
    },
-   "pubmed_ratio_vs_others": 0.29,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "subheading",
-   "row": "therapy",
-   "method": "imaging",
-   "tagger": {
-    "observed": 27,
-    "expected": 137.3
-   },
-   "pubmed": {
+   "pubmed_ratio_vs_others": 0.3,
+   "pubmed_broad": {
     "HTN": {
-     "row": 28243,
-     "row_and_method": 1692
+     "row": 38493,
+     "row_and_method": 115
     },
     "T2D": {
-     "row": 41361,
-     "row_and_method": 1096
+     "row": 33992,
+     "row_and_method": 296
     },
     "CKD": {
-     "row": 27418,
-     "row_and_method": 1881
+     "row": 5843,
+     "row_and_method": 31
     },
     "OA": {
-     "row": 23051,
-     "row_and_method": 3538
+     "row": 3082,
+     "row_and_method": 17
     },
     "DEP": {
-     "row": 15999,
-     "row_and_method": 1230
+     "row": 1014,
+     "row_and_method": 3
     }
    },
-   "pubmed_ratio_vs_others": 0.301,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
+   "broad_ratio_vs_others": 0.378,
    "kept": false
   },
   {
@@ -2704,1028 +3289,182 @@
    "row": "Atrial Fibrillation",
    "method": "imaging",
    "tagger": {
-    "observed": 1,
-    "expected": 8.9
+    "observed": 3,
+    "expected": 26.2
    },
    "pubmed": {
     "HTN": {
-     "row": 1259,
-     "row_and_method": 146
+     "row": 1313,
+     "row_and_method": 152
     },
     "T2D": {
-     "row": 372,
+     "row": 401,
      "row_and_method": 21
     },
     "CKD": {
-     "row": 730,
-     "row_and_method": 23
+     "row": 766,
+     "row_and_method": 24
     },
     "OA": {
      "row": 12,
      "row_and_method": 1
     },
     "DEP": {
-     "row": 11,
+     "row": 13,
      "row_and_method": 1
     }
    },
-   "pubmed_ratio_vs_others": 0.308,
+   "pubmed_ratio_vs_others": 0.311,
    "pubmed_broad": {
     "HTN": {
-     "row": 7234,
-     "row_and_method": 889
+     "row": 8141,
+     "row_and_method": 991
     },
     "T2D": {
-     "row": 1101,
-     "row_and_method": 81
+     "row": 1286,
+     "row_and_method": 94
     },
     "CKD": {
-     "row": 2587,
-     "row_and_method": 165
+     "row": 2990,
+     "row_and_method": 196
     },
     "OA": {
-     "row": 60,
+     "row": 68,
      "row_and_method": 5
     },
     "DEP": {
-     "row": 45,
-     "row_and_method": 2
-    }
-   },
-   "broad_ratio_vs_others": 0.551,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "diagnosis",
-   "method": "in_vitro",
-   "tagger": {
-    "observed": 5,
-    "expected": 29.4
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 16372,
-     "row_and_method": 47
-    },
-    "T2D": {
-     "row": 9472,
-     "row_and_method": 112
-    },
-    "CKD": {
-     "row": 8867,
-     "row_and_method": 56
-    },
-    "OA": {
-     "row": 8395,
-     "row_and_method": 139
-    },
-    "DEP": {
-     "row": 8939,
-     "row_and_method": 14
-    }
-   },
-   "pubmed_ratio_vs_others": 0.319,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "epidemiology",
-   "method": "proteomics",
-   "tagger": {
-    "observed": 6,
-    "expected": 32.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 24401,
-     "row_and_method": 16
-    },
-    "T2D": {
-     "row": 21311,
-     "row_and_method": 52
-    },
-    "CKD": {
-     "row": 13886,
-     "row_and_method": 36
-    },
-    "OA": {
-     "row": 2681,
-     "row_and_method": 3
-    },
-    "DEP": {
-     "row": 8757,
+     "row": 57,
      "row_and_method": 3
     }
    },
-   "pubmed_ratio_vs_others": 0.325,
+   "broad_ratio_vs_others": 0.573,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "context",
+   "row": "COVID-19",
+   "method": "animal_model",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.4
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2124,
+     "row_and_method": 9
+    },
+    "T2D": {
+     "row": 1596,
+     "row_and_method": 8
+    },
+    "CKD": {
+     "row": 1129,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 80,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 726,
+     "row_and_method": 1
+    }
+   },
+   "pubmed_ratio_vs_others": 0.323,
    "pubmed_broad": {
     "HTN": {
-     "row": 67011,
-     "row_and_method": 68
+     "row": 9721,
+     "row_and_method": 37
     },
     "T2D": {
-     "row": 37324,
-     "row_and_method": 127
+     "row": 2814,
+     "row_and_method": 16
     },
     "CKD": {
-     "row": 27924,
-     "row_and_method": 89
+     "row": 3552,
+     "row_and_method": 4
     },
     "OA": {
-     "row": 7783,
-     "row_and_method": 17
+     "row": 285,
+     "row_and_method": 3
     },
     "DEP": {
-     "row": 12731,
-     "row_and_method": 12
+     "row": 1383,
+     "row_and_method": 3
     }
    },
-   "broad_ratio_vs_others": 0.355,
+   "broad_ratio_vs_others": 0.592,
    "kept": false
   },
   {
    "disease": "CKD",
-   "kind": "subheading",
-   "row": "immunology",
-   "method": "machine_learning",
+   "kind": "context",
+   "row": "Quality of Life",
+   "method": "imaging",
    "tagger": {
     "observed": 1,
-    "expected": 10.5
+    "expected": 11.8
    },
    "pubmed": {
     "HTN": {
-     "row": 574,
-     "row_and_method": 2
+     "row": 1405,
+     "row_and_method": 65
     },
     "T2D": {
-     "row": 984,
-     "row_and_method": 16
+     "row": 2498,
+     "row_and_method": 40
     },
     "CKD": {
-     "row": 723,
-     "row_and_method": 5
+     "row": 2627,
+     "row_and_method": 41
     },
     "OA": {
-     "row": 629,
-     "row_and_method": 21
+     "row": 2500,
+     "row_and_method": 228
     },
     "DEP": {
-     "row": 439,
-     "row_and_method": 16
-    }
-   },
-   "pubmed_ratio_vs_others": 0.33,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 32352,
-     "row_and_method": 301
-    },
-    "T2D": {
-     "row": 22395,
-     "row_and_method": 210
-    },
-    "CKD": {
-     "row": 18887,
-     "row_and_method": 231
-    },
-    "OA": {
-     "row": 15684,
-     "row_and_method": 266
-    },
-    "DEP": {
-     "row": 4550,
-     "row_and_method": 117
-    }
-   },
-   "broad_ratio_vs_others": 1.026,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "subheading",
-   "row": "surgery",
-   "method": "machine_learning",
-   "tagger": {
-    "observed": 1,
-    "expected": 8.9
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1619,
-     "row_and_method": 5
-    },
-    "T2D": {
-     "row": 1581,
-     "row_and_method": 7
-    },
-    "CKD": {
-     "row": 4060,
-     "row_and_method": 39
-    },
-    "OA": {
-     "row": 12165,
-     "row_and_method": 182
-    },
-    "DEP": {
-     "row": 37,
-     "row_and_method": 2
+     "row": 1788,
+     "row_and_method": 35
     }
    },
    "pubmed_ratio_vs_others": 0.347,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 21588,
-     "row_and_method": 314
-    },
-    "T2D": {
-     "row": 6310,
-     "row_and_method": 35
-    },
-    "CKD": {
-     "row": 9953,
-     "row_and_method": 115
-    },
-    "OA": {
-     "row": 24196,
-     "row_and_method": 329
-    },
-    "DEP": {
-     "row": 591,
-     "row_and_method": 9
-    }
-   },
-   "broad_ratio_vs_others": 0.407,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Metabolic Syndrome",
-   "method": "microbiome",
-   "tagger": {
-    "observed": 0,
-    "expected": 18.9
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1524,
-     "row_and_method": 26
-    },
-    "T2D": {
-     "row": 1985,
-     "row_and_method": 99
-    },
-    "CKD": {
-     "row": 298,
-     "row_and_method": 7
-    },
-    "OA": {
-     "row": 121,
-     "row_and_method": 7
-    },
-    "DEP": {
-     "row": 112,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": 0.38,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 12350,
-     "row_and_method": 342
-    },
-    "T2D": {
-     "row": 7057,
-     "row_and_method": 469
-    },
-    "CKD": {
-     "row": 1336,
-     "row_and_method": 48
-    },
-    "OA": {
-     "row": 361,
-     "row_and_method": 20
-    },
-    "DEP": {
-     "row": 263,
-     "row_and_method": 9
-    }
-   },
-   "broad_ratio_vs_others": 0.457,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Hypoglycemic Agents",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 2,
-    "expected": 9.9
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 819,
-     "row_and_method": 108
-    },
-    "T2D": {
-     "row": 22804,
-     "row_and_method": 1843
-    },
-    "CKD": {
-     "row": 1432,
-     "row_and_method": 48
-    },
-    "OA": {
-     "row": 49,
-     "row_and_method": 7
-    },
-    "DEP": {
-     "row": 45,
-     "row_and_method": 6
-    }
-   },
-   "pubmed_ratio_vs_others": 0.405,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "therapy",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 82,
-    "expected": 401.9
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 28243,
-     "row_and_method": 3103
-    },
-    "T2D": {
-     "row": 41361,
-     "row_and_method": 3662
-    },
-    "CKD": {
-     "row": 27418,
-     "row_and_method": 1056
-    },
-    "OA": {
-     "row": 23051,
-     "row_and_method": 2380
-    },
-    "DEP": {
-     "row": 15999,
-     "row_and_method": 790
-    }
-   },
-   "pubmed_ratio_vs_others": 0.421,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "Heart Failure",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 3,
-    "expected": 15.4
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 3451,
-     "row_and_method": 34
-    },
-    "T2D": {
-     "row": 2534,
-     "row_and_method": 8
-    },
-    "CKD": {
-     "row": 1807,
-     "row_and_method": 6
-    },
-    "OA": {
-     "row": 24,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 92,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": 0.424,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 19263,
-     "row_and_method": 156
-    },
-    "T2D": {
-     "row": 6820,
-     "row_and_method": 36
-    },
-    "CKD": {
-     "row": 8288,
-     "row_and_method": 32
-    },
-    "OA": {
-     "row": 223,
-     "row_and_method": 2
-    },
-    "DEP": {
-     "row": 212,
-     "row_and_method": 1
-    }
-   },
-   "broad_ratio_vs_others": 0.773,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "pathology",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 3,
-    "expected": 17.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 3097,
-     "row_and_method": 1319
-    },
-    "T2D": {
-     "row": 4280,
-     "row_and_method": 1133
-    },
-    "CKD": {
-     "row": 3410,
-     "row_and_method": 1088
-    },
-    "OA": {
-     "row": 5586,
-     "row_and_method": 1898
-    },
-    "DEP": {
-     "row": 1121,
-     "row_and_method": 161
-    }
-   },
-   "pubmed_ratio_vs_others": 0.432,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Diabetes Mellitus",
-   "method": "qualitative",
-   "tagger": {
-    "observed": 2,
-    "expected": 16.4
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 11051,
-     "row_and_method": 551
-    },
-    "T2D": {
-     "row": 97312,
-     "row_and_method": 3237
-    },
-    "CKD": {
-     "row": 5927,
-     "row_and_method": 91
-    },
-    "OA": {
-     "row": 340,
-     "row_and_method": 10
-    },
-    "DEP": {
-     "row": 538,
-     "row_and_method": 65
-    }
-   },
-   "pubmed_ratio_vs_others": 0.434,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
   },
   {
    "disease": "OA",
-   "kind": "context",
-   "row": "MicroRNAs",
-   "method": "case_control",
-   "tagger": {
-    "observed": 1,
-    "expected": 8.2
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 743,
-     "row_and_method": 76
-    },
-    "T2D": {
-     "row": 1157,
-     "row_and_method": 150
-    },
-    "CKD": {
-     "row": 296,
-     "row_and_method": 29
-    },
-    "OA": {
-     "row": 1097,
-     "row_and_method": 56
-    },
-    "DEP": {
-     "row": 212,
-     "row_and_method": 24
-    }
-   },
-   "pubmed_ratio_vs_others": 0.441,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "pathology",
-   "method": "rct",
-   "tagger": {
-    "observed": 0,
-    "expected": 8.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 3097,
-     "row_and_method": 33
-    },
-    "T2D": {
-     "row": 4280,
-     "row_and_method": 155
-    },
-    "CKD": {
-     "row": 3410,
-     "row_and_method": 73
-    },
-    "OA": {
-     "row": 5586,
-     "row_and_method": 87
-    },
-    "DEP": {
-     "row": 1121,
-     "row_and_method": 28
-    }
-   },
-   "pubmed_ratio_vs_others": 0.447,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
    "kind": "subheading",
    "row": "metabolism",
-   "method": "rct",
+   "method": "microbiome",
    "tagger": {
-    "observed": 9,
-    "expected": 43.7
+    "observed": 76,
+    "expected": 327.9
    },
    "pubmed": {
     "HTN": {
-     "row": 9579,
-     "row_and_method": 340
+     "row": 10702,
+     "row_and_method": 198
     },
     "T2D": {
-     "row": 27284,
-     "row_and_method": 2939
+     "row": 30740,
+     "row_and_method": 1137
     },
     "CKD": {
-     "row": 9559,
-     "row_and_method": 503
+     "row": 10742,
+     "row_and_method": 354
     },
     "OA": {
-     "row": 6170,
-     "row_and_method": 86
+     "row": 7249,
+     "row_and_method": 84
     },
     "DEP": {
-     "row": 3664,
+     "row": 4226,
      "row_and_method": 165
     }
    },
-   "pubmed_ratio_vs_others": 0.449,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "OA",
-   "kind": "subheading",
-   "row": "physiopathology",
-   "method": "proteomics",
-   "tagger": {
-    "observed": 1,
-    "expected": 8.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 17176,
-     "row_and_method": 59
-    },
-    "T2D": {
-     "row": 5506,
-     "row_and_method": 24
-    },
-    "CKD": {
-     "row": 6686,
-     "row_and_method": 25
-    },
-    "OA": {
-     "row": 4548,
-     "row_and_method": 7
-    },
-    "DEP": {
-     "row": 4240,
-     "row_and_method": 7
-    }
-   },
-   "pubmed_ratio_vs_others": 0.45,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 44387,
-     "row_and_method": 391
-    },
-    "T2D": {
-     "row": 27979,
-     "row_and_method": 434
-    },
-    "CKD": {
-     "row": 18551,
-     "row_and_method": 296
-    },
-    "OA": {
-     "row": 13142,
-     "row_and_method": 187
-    },
-    "DEP": {
-     "row": 11747,
-     "row_and_method": 120
-    }
-   },
-   "broad_ratio_vs_others": 1.177,
-   "kept": false
-  },
-  {
-   "disease": "OA",
-   "kind": "subheading",
-   "row": "physiopathology",
-   "method": "epigenetics",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 17176,
-     "row_and_method": 112
-    },
-    "T2D": {
-     "row": 5506,
-     "row_and_method": 42
-    },
-    "CKD": {
-     "row": 6686,
-     "row_and_method": 21
-    },
-    "OA": {
-     "row": 4548,
-     "row_and_method": 14
-    },
-    "DEP": {
-     "row": 4240,
-     "row_and_method": 44
-    }
-   },
-   "pubmed_ratio_vs_others": 0.472,
-   "pubmed_broad": {
-    "HTN": {
-     "row": 44387,
-     "row_and_method": 644
-    },
-    "T2D": {
-     "row": 27979,
-     "row_and_method": 739
-    },
-    "CKD": {
-     "row": 18551,
-     "row_and_method": 319
-    },
-    "OA": {
-     "row": 13142,
-     "row_and_method": 298
-    },
-    "DEP": {
-     "row": 11747,
-     "row_and_method": 284
-    }
-   },
-   "broad_ratio_vs_others": 1.172,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "COVID-19",
-   "method": "microbiome",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 2061,
-     "row_and_method": 10
-    },
-    "T2D": {
-     "row": 1537,
-     "row_and_method": 28
-    },
-    "CKD": {
-     "row": 1098,
-     "row_and_method": 3
-    },
-    "OA": {
-     "row": 78,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 699,
-     "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.502,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "physiopathology",
-   "method": "digital_health",
-   "tagger": {
-    "observed": 9,
-    "expected": 38.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 17176,
-     "row_and_method": 260
-    },
-    "T2D": {
-     "row": 5506,
-     "row_and_method": 78
-    },
-    "CKD": {
-     "row": 6686,
-     "row_and_method": 54
-    },
-    "OA": {
-     "row": 4548,
-     "row_and_method": 127
-    },
-    "DEP": {
-     "row": 4240,
-     "row_and_method": 37
-    }
-   },
-   "pubmed_ratio_vs_others": 0.506,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "ethnology",
-   "method": "meta_analysis",
-   "tagger": {
-    "observed": 5,
-    "expected": 25.5
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1249,
-     "row_and_method": 44
-    },
-    "T2D": {
-     "row": 1505,
-     "row_and_method": 117
-    },
-    "CKD": {
-     "row": 469,
-     "row_and_method": 22
-    },
-    "OA": {
-     "row": 148,
-     "row_and_method": 10
-    },
-    "DEP": {
-     "row": 425,
-     "row_and_method": 25
-    }
-   },
-   "pubmed_ratio_vs_others": 0.516,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Blood Glucose",
-   "method": "rct",
-   "tagger": {
-    "observed": 4,
-    "expected": 21.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1702,
-     "row_and_method": 182
-    },
-    "T2D": {
-     "row": 18241,
-     "row_and_method": 3233
-    },
-    "CKD": {
-     "row": 560,
-     "row_and_method": 51
-    },
-    "OA": {
-     "row": 54,
-     "row_and_method": 5
-    },
-    "DEP": {
-     "row": 110,
-     "row_and_method": 8
-    }
-   },
-   "pubmed_ratio_vs_others": 0.534,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "Myocardial Infarction",
-   "method": "cross_sectional",
-   "tagger": {
-    "observed": 5,
-    "expected": 22.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1159,
-     "row_and_method": 106
-    },
-    "T2D": {
-     "row": 984,
-     "row_and_method": 43
-    },
-    "CKD": {
-     "row": 601,
-     "row_and_method": 24
-    },
-    "OA": {
-     "row": 29,
-     "row_and_method": 3
-    },
-    "DEP": {
-     "row": 70,
-     "row_and_method": 11
-    }
-   },
-   "pubmed_ratio_vs_others": 0.564,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Hypertension",
-   "method": "qualitative",
-   "tagger": {
-    "observed": 3,
-    "expected": 15.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 82023,
-     "row_and_method": 2242
-    },
-    "T2D": {
-     "row": 3450,
-     "row_and_method": 129
-    },
-    "CKD": {
-     "row": 3365,
-     "row_and_method": 53
-    },
-    "OA": {
-     "row": 108,
-     "row_and_method": 7
-    },
-    "DEP": {
-     "row": 163,
-     "row_and_method": 17
-    }
-   },
-   "pubmed_ratio_vs_others": 0.564,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "physiopathology",
-   "method": "digital_health",
-   "tagger": {
-    "observed": 1,
-    "expected": 5.1
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 17176,
-     "row_and_method": 260
-    },
-    "T2D": {
-     "row": 5506,
-     "row_and_method": 78
-    },
-    "CKD": {
-     "row": 6686,
-     "row_and_method": 54
-    },
-    "OA": {
-     "row": 4548,
-     "row_and_method": 127
-    },
-    "DEP": {
-     "row": 4240,
-     "row_and_method": 37
-    }
-   },
-   "pubmed_ratio_vs_others": 0.57,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "diagnosis",
-   "method": "mendelian_randomization",
-   "tagger": {
-    "observed": 1,
-    "expected": 8.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 16372,
-     "row_and_method": 44
-    },
-    "T2D": {
-     "row": 9472,
-     "row_and_method": 77
-    },
-    "CKD": {
-     "row": 8867,
-     "row_and_method": 22
-    },
-    "OA": {
-     "row": 8395,
-     "row_and_method": 17
-    },
-    "DEP": {
-     "row": 8939,
-     "row_and_method": 19
-    }
-   },
-   "pubmed_ratio_vs_others": 0.573,
+   "pubmed_ratio_vs_others": 0.353,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -3734,31 +3473,733 @@
    "disease": "CKD",
    "kind": "context",
    "row": "Blood Pressure",
-   "method": "animal_model",
+   "method": "in_vitro",
    "tagger": {
-    "observed": 2,
-    "expected": 10.0
+    "observed": 0,
+    "expected": 6.1
    },
    "pubmed": {
     "HTN": {
-     "row": 33094,
-     "row_and_method": 3954
+     "row": 35607,
+     "row_and_method": 717
     },
     "T2D": {
-     "row": 2243,
-     "row_and_method": 70
+     "row": 2393,
+     "row_and_method": 13
     },
     "CKD": {
-     "row": 1906,
-     "row_and_method": 125
+     "row": 2033,
+     "row_and_method": 14
     },
     "OA": {
-     "row": 45,
+     "row": 46,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 84,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": 0.36,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 146808,
+     "row_and_method": 3194
+    },
+    "T2D": {
+     "row": 11248,
+     "row_and_method": 87
+    },
+    "CKD": {
+     "row": 8816,
+     "row_and_method": 100
+    },
+    "OA": {
+     "row": 265,
+     "row_and_method": 6
+    },
+    "DEP": {
+     "row": 495,
+     "row_and_method": 4
+    }
+   },
+   "broad_ratio_vs_others": 0.547,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "context",
+   "row": "Hypoglycemic Agents",
+   "method": "animal_model",
+   "tagger": {
+    "observed": 6,
+    "expected": 39.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 889,
+     "row_and_method": 118
+    },
+    "T2D": {
+     "row": 25285,
+     "row_and_method": 2000
+    },
+    "CKD": {
+     "row": 1647,
+     "row_and_method": 50
+    },
+    "OA": {
+     "row": 73,
+     "row_and_method": 7
+    },
+    "DEP": {
+     "row": 55,
+     "row_and_method": 6
+    }
+   },
+   "pubmed_ratio_vs_others": 0.375,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "rehabilitation",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 104,
+     "row_and_method": 7
+    },
+    "T2D": {
+     "row": 128,
+     "row_and_method": 9
+    },
+    "CKD": {
+     "row": 84,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 1085,
+     "row_and_method": 115
+    },
+    "DEP": {
+     "row": 111,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 0.383,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 13884,
+     "row_and_method": 538
+    },
+    "T2D": {
+     "row": 6514,
+     "row_and_method": 240
+    },
+    "CKD": {
+     "row": 2075,
+     "row_and_method": 58
+    },
+    "OA": {
+     "row": 7001,
+     "row_and_method": 443
+    },
+    "DEP": {
+     "row": 1115,
+     "row_and_method": 46
+    }
+   },
+   "broad_ratio_vs_others": 0.629,
+   "kept": false
+  },
+  {
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "immunology",
+   "method": "case_control",
+   "tagger": {
+    "observed": 2,
+    "expected": 17.4
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 646,
+     "row_and_method": 79
+    },
+    "T2D": {
+     "row": 1151,
+     "row_and_method": 173
+    },
+    "CKD": {
+     "row": 809,
+     "row_and_method": 183
+    },
+    "OA": {
+     "row": 774,
+     "row_and_method": 48
+    },
+    "DEP": {
+     "row": 548,
+     "row_and_method": 61
+    }
+   },
+   "pubmed_ratio_vs_others": 0.394,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "subheading",
+   "row": "etiology",
+   "method": "spatial",
+   "tagger": {
+    "observed": 1,
+    "expected": 6.2
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 30566,
+     "row_and_method": 14
+    },
+    "T2D": {
+     "row": 44829,
+     "row_and_method": 27
+    },
+    "CKD": {
+     "row": 25591,
+     "row_and_method": 21
+    },
+    "OA": {
+     "row": 10244,
+     "row_and_method": 42
+    },
+    "DEP": {
+     "row": 8358,
+     "row_and_method": 12
+    }
+   },
+   "pubmed_ratio_vs_others": 0.4,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 167060,
+     "row_and_method": 39
+    },
+    "T2D": {
+     "row": 93301,
+     "row_and_method": 40
+    },
+    "CKD": {
+     "row": 71273,
+     "row_and_method": 50
+    },
+    "OA": {
+     "row": 27147,
+     "row_and_method": 48
+    },
+    "DEP": {
+     "row": 22567,
+     "row_and_method": 18
+    }
+   },
+   "broad_ratio_vs_others": 0.321,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Atrial Fibrillation",
+   "method": "pharmacoepi",
+   "tagger": {
+    "observed": 0,
+    "expected": 9.6
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1313,
+     "row_and_method": 67
+    },
+    "T2D": {
+     "row": 401,
+     "row_and_method": 59
+    },
+    "CKD": {
+     "row": 766,
+     "row_and_method": 89
+    },
+    "OA": {
+     "row": 12,
+     "row_and_method": 2
+    },
+    "DEP": {
+     "row": 13,
+     "row_and_method": 1
+    }
+   },
+   "pubmed_ratio_vs_others": 0.403,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "context",
+   "row": "Blood Pressure",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 0,
+    "expected": 11.7
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 35607,
+     "row_and_method": 902
+    },
+    "T2D": {
+     "row": 2393,
+     "row_and_method": 62
+    },
+    "CKD": {
+     "row": 2033,
+     "row_and_method": 21
+    },
+    "OA": {
+     "row": 46,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 84,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": 0.409,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 146808,
+     "row_and_method": 4092
+    },
+    "T2D": {
+     "row": 11248,
+     "row_and_method": 352
+    },
+    "CKD": {
+     "row": 8816,
+     "row_and_method": 118
+    },
+    "OA": {
+     "row": 265,
+     "row_and_method": 5
+    },
+    "DEP": {
+     "row": 495,
+     "row_and_method": 6
+    }
+   },
+   "broad_ratio_vs_others": 0.477,
+   "kept": false
+  },
+  {
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "complications",
+   "method": "pharmacoepi",
+   "tagger": {
+    "observed": 5,
+    "expected": 25.5
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 13920,
+     "row_and_method": 597
+    },
+    "T2D": {
+     "row": 32453,
+     "row_and_method": 2445
+    },
+    "CKD": {
+     "row": 17132,
+     "row_and_method": 898
+    },
+    "OA": {
+     "row": 3245,
+     "row_and_method": 81
+    },
+    "DEP": {
+     "row": 2723,
+     "row_and_method": 86
+    }
+   },
+   "pubmed_ratio_vs_others": 0.411,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "immunology",
+   "method": "imaging",
+   "tagger": {
+    "observed": 3,
+    "expected": 12.0
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 646,
+     "row_and_method": 33
+    },
+    "T2D": {
+     "row": 1151,
+     "row_and_method": 25
+    },
+    "CKD": {
+     "row": 809,
+     "row_and_method": 13
+    },
+    "OA": {
+     "row": 774,
+     "row_and_method": 31
+    },
+    "DEP": {
+     "row": 548,
+     "row_and_method": 29
+    }
+   },
+   "pubmed_ratio_vs_others": 0.425,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 36983,
+     "row_and_method": 3305
+    },
+    "T2D": {
+     "row": 26309,
+     "row_and_method": 1342
+    },
+    "CKD": {
+     "row": 22513,
+     "row_and_method": 1071
+    },
+    "OA": {
+     "row": 18559,
+     "row_and_method": 1751
+    },
+    "DEP": {
+     "row": 5436,
+     "row_and_method": 321
+    }
+   },
+   "broad_ratio_vs_others": 0.618,
+   "kept": false
+  },
+  {
+   "disease": "OA",
+   "kind": "context",
+   "row": "MicroRNAs",
+   "method": "case_control",
+   "tagger": {
+    "observed": 4,
+    "expected": 32.8
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 791,
+     "row_and_method": 85
+    },
+    "T2D": {
+     "row": 1261,
+     "row_and_method": 171
+    },
+    "CKD": {
+     "row": 329,
+     "row_and_method": 30
+    },
+    "OA": {
+     "row": 1169,
+     "row_and_method": 60
+    },
+    "DEP": {
+     "row": 231,
+     "row_and_method": 24
+    }
+   },
+   "pubmed_ratio_vs_others": 0.432,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Heart Failure",
+   "method": "pharmacoepi",
+   "tagger": {
+    "observed": 4,
+    "expected": 32.7
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 3649,
+     "row_and_method": 174
+    },
+    "T2D": {
+     "row": 2731,
+     "row_and_method": 292
+    },
+    "CKD": {
+     "row": 1978,
+     "row_and_method": 196
+    },
+    "OA": {
+     "row": 25,
      "row_and_method": 1
     },
     "DEP": {
-     "row": 83,
+     "row": 95,
+     "row_and_method": 5
+    }
+   },
+   "pubmed_ratio_vs_others": 0.466,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "COVID-19",
+   "method": "microbiome",
+   "tagger": {
+    "observed": 1,
+    "expected": 13.6
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2124,
+     "row_and_method": 10
+    },
+    "T2D": {
+     "row": 1596,
+     "row_and_method": 29
+    },
+    "CKD": {
+     "row": 1129,
+     "row_and_method": 3
+    },
+    "OA": {
+     "row": 80,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 726,
      "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 0.489,
+   "pubmed_broad": {
+    "HTN": {
+     "row": 9721,
+     "row_and_method": 78
+    },
+    "T2D": {
+     "row": 2814,
+     "row_and_method": 60
+    },
+    "CKD": {
+     "row": 3552,
+     "row_and_method": 24
+    },
+    "OA": {
+     "row": 285,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 1383,
+     "row_and_method": 7
+    }
+   },
+   "broad_ratio_vs_others": 0.708,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Exercise",
+   "method": "transcriptomics",
+   "tagger": {
+    "observed": 0,
+    "expected": 5.8
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2967,
+     "row_and_method": 7
+    },
+    "T2D": {
+     "row": 3566,
+     "row_and_method": 24
+    },
+    "CKD": {
+     "row": 764,
+     "row_and_method": 2
+    },
+    "OA": {
+     "row": 1948,
+     "row_and_method": 4
+    },
+    "DEP": {
+     "row": 646,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 0.51,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Kidney Diseases",
+   "method": "economic",
+   "tagger": {
+    "observed": 0,
+    "expected": 5.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 7409,
+     "row_and_method": 222
+    },
+    "T2D": {
+     "row": 7816,
+     "row_and_method": 326
+    },
+    "CKD": {
+     "row": 59942,
+     "row_and_method": 3448
+    },
+    "OA": {
+     "row": 74,
+     "row_and_method": 6
+    },
+    "DEP": {
+     "row": 83,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 0.538,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "T2D",
+   "kind": "context",
+   "row": "Kidney",
+   "method": "microbiome",
+   "tagger": {
+    "observed": 4,
+    "expected": 17.2
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 4284,
+     "row_and_method": 50
+    },
+    "T2D": {
+     "row": 2423,
+     "row_and_method": 28
+    },
+    "CKD": {
+     "row": 8996,
+     "row_and_method": 230
+    },
+    "OA": {
+     "row": 13,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 6,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": 0.547,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "context",
+   "row": "Myocardial Infarction",
+   "method": "cross_sectional",
+   "tagger": {
+    "observed": 4,
+    "expected": 29.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1201,
+     "row_and_method": 108
+    },
+    "T2D": {
+     "row": 1043,
+     "row_and_method": 45
+    },
+    "CKD": {
+     "row": 629,
+     "row_and_method": 25
+    },
+    "OA": {
+     "row": 30,
+     "row_and_method": 3
+    },
+    "DEP": {
+     "row": 73,
+     "row_and_method": 11
+    }
+   },
+   "pubmed_ratio_vs_others": 0.559,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "subheading",
+   "row": "etiology",
+   "method": "gwas",
+   "tagger": {
+    "observed": 19,
+    "expected": 90.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 30566,
+     "row_and_method": 651
+    },
+    "T2D": {
+     "row": 44829,
+     "row_and_method": 1685
+    },
+    "CKD": {
+     "row": 25591,
+     "row_and_method": 321
+    },
+    "OA": {
+     "row": 10244,
+     "row_and_method": 314
+    },
+    "DEP": {
+     "row": 8358,
+     "row_and_method": 958
     }
    },
    "pubmed_ratio_vs_others": 0.578,
@@ -3767,250 +4208,106 @@
    "kept": false
   },
   {
-   "disease": "HTN",
+   "disease": "DEP",
    "kind": "context",
-   "row": "Blood Glucose",
-   "method": "animal_model",
+   "row": "Primary Health Care",
+   "method": "digital_health",
    "tagger": {
-    "observed": 1,
-    "expected": 10.9
+    "observed": 4,
+    "expected": 18.7
    },
    "pubmed": {
     "HTN": {
-     "row": 1702,
-     "row_and_method": 120
+     "row": 1775,
+     "row_and_method": 139
     },
     "T2D": {
-     "row": 18241,
-     "row_and_method": 2217
+     "row": 2059,
+     "row_and_method": 152
     },
     "CKD": {
-     "row": 560,
-     "row_and_method": 15
+     "row": 806,
+     "row_and_method": 34
     },
     "OA": {
-     "row": 54,
+     "row": 291,
      "row_and_method": 11
     },
     "DEP": {
-     "row": 110,
-     "row_and_method": 4
+     "row": 809,
+     "row_and_method": 33
     }
    },
-   "pubmed_ratio_vs_others": 0.595,
+   "pubmed_ratio_vs_others": 0.599,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
   },
   {
-   "disease": "T2D",
+   "disease": "HTN",
    "kind": "subheading",
-   "row": "chemically induced",
-   "method": "transcriptomics",
+   "row": "complications",
+   "method": "pharmacoepi",
    "tagger": {
-    "observed": 4,
-    "expected": 18.5
+    "observed": 21,
+    "expected": 119.5
    },
    "pubmed": {
     "HTN": {
-     "row": 2699,
-     "row_and_method": 51
+     "row": 13920,
+     "row_and_method": 597
     },
     "T2D": {
-     "row": 1014,
-     "row_and_method": 12
+     "row": 32453,
+     "row_and_method": 2445
     },
     "CKD": {
-     "row": 954,
-     "row_and_method": 13
+     "row": 17132,
+     "row_and_method": 898
     },
     "OA": {
-     "row": 490,
-     "row_and_method": 21
+     "row": 3245,
+     "row_and_method": 81
     },
     "DEP": {
-     "row": 191,
+     "row": 2723,
+     "row_and_method": 86
+    }
+   },
+   "pubmed_ratio_vs_others": 0.679,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "context",
+   "row": "Pregnancy Complications",
+   "method": "mendelian_randomization",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.9
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 6849,
+     "row_and_method": 64
+    },
+    "T2D": {
+     "row": 2105,
+     "row_and_method": 17
+    },
+    "CKD": {
+     "row": 421,
      "row_and_method": 1
-    }
-   },
-   "pubmed_ratio_vs_others": 0.596,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "context",
-   "row": "Hypertension",
-   "method": "gwas",
-   "tagger": {
-    "observed": 3,
-    "expected": 17.1
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 82023,
-     "row_and_method": 680
-    },
-    "T2D": {
-     "row": 3450,
-     "row_and_method": 75
-    },
-    "CKD": {
-     "row": 3365,
-     "row_and_method": 19
     },
     "OA": {
-     "row": 108,
-     "row_and_method": 4
+     "row": 27,
+     "row_and_method": 0
     },
     "DEP": {
-     "row": 163,
-     "row_and_method": 12
-    }
-   },
-   "pubmed_ratio_vs_others": 0.628,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "context",
-   "row": "Inflammation",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 5,
-    "expected": 25.5
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1796,
-     "row_and_method": 439
-    },
-    "T2D": {
-     "row": 2851,
-     "row_and_method": 615
-    },
-    "CKD": {
-     "row": 1768,
-     "row_and_method": 245
-    },
-    "OA": {
-     "row": 1692,
-     "row_and_method": 610
-    },
-    "DEP": {
-     "row": 849,
-     "row_and_method": 127
-    }
-   },
-   "pubmed_ratio_vs_others": 0.635,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "chemically induced",
-   "method": "pharmacoepi",
-   "tagger": {
-    "observed": 2,
-    "expected": 11.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 2699,
-     "row_and_method": 132
-    },
-    "T2D": {
-     "row": 1014,
-     "row_and_method": 104
-    },
-    "CKD": {
-     "row": 954,
-     "row_and_method": 70
-    },
-    "OA": {
-     "row": 490,
-     "row_and_method": 9
-    },
-    "DEP": {
-     "row": 191,
-     "row_and_method": 18
-    }
-   },
-   "pubmed_ratio_vs_others": 0.645,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "etiology",
-   "method": "imaging",
-   "tagger": {
-    "observed": 0,
-    "expected": 13.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 28201,
-     "row_and_method": 4275
-    },
-    "T2D": {
-     "row": 40275,
-     "row_and_method": 3421
-    },
-    "CKD": {
-     "row": 23370,
-     "row_and_method": 2154
-    },
-    "OA": {
-     "row": 9202,
-     "row_and_method": 1421
-    },
-    "DEP": {
-     "row": 7593,
-     "row_and_method": 565
-    }
-   },
-   "pubmed_ratio_vs_others": 0.667,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Cardiovascular Diseases",
-   "method": "pharmacoepi",
-   "tagger": {
-    "observed": 4,
-    "expected": 39.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 85141,
-     "row_and_method": 3557
-    },
-    "T2D": {
-     "row": 22063,
-     "row_and_method": 1502
-    },
-    "CKD": {
-     "row": 13821,
-     "row_and_method": 732
-    },
-    "OA": {
-     "row": 563,
-     "row_and_method": 38
-    },
-    "DEP": {
-     "row": 1200,
-     "row_and_method": 44
+     "row": 6082,
+     "row_and_method": 36
     }
    },
    "pubmed_ratio_vs_others": 0.679,
@@ -4021,611 +4318,179 @@
   {
    "disease": "T2D",
    "kind": "subheading",
+   "row": "therapy",
+   "method": "spatial",
+   "tagger": {
+    "observed": 1,
+    "expected": 6.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 30608,
+     "row_and_method": 2
+    },
+    "T2D": {
+     "row": 45510,
+     "row_and_method": 8
+    },
+    "CKD": {
+     "row": 29994,
+     "row_and_method": 8
+    },
+    "OA": {
+     "row": 25482,
+     "row_and_method": 12
+    },
+    "DEP": {
+     "row": 17470,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 0.7,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "subheading",
    "row": "etiology",
-   "method": "imaging",
-   "tagger": {
-    "observed": 6,
-    "expected": 48.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 28201,
-     "row_and_method": 4275
-    },
-    "T2D": {
-     "row": 40275,
-     "row_and_method": 3421
-    },
-    "CKD": {
-     "row": 23370,
-     "row_and_method": 2154
-    },
-    "OA": {
-     "row": 9202,
-     "row_and_method": 1421
-    },
-    "DEP": {
-     "row": 7593,
-     "row_and_method": 565
-    }
-   },
-   "pubmed_ratio_vs_others": 0.69,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "therapy",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 14,
-    "expected": 64.5
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 28243,
-     "row_and_method": 136
-    },
-    "T2D": {
-     "row": 41361,
-     "row_and_method": 243
-    },
-    "CKD": {
-     "row": 27418,
-     "row_and_method": 123
-    },
-    "OA": {
-     "row": 23051,
-     "row_and_method": 208
-    },
-    "DEP": {
-     "row": 15999,
-     "row_and_method": 102
-    }
-   },
-   "pubmed_ratio_vs_others": 0.707,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "complications",
-   "method": "pharmacoepi",
-   "tagger": {
-    "observed": 3,
-    "expected": 41.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 12869,
-     "row_and_method": 526
-    },
-    "T2D": {
-     "row": 28919,
-     "row_and_method": 1945
-    },
-    "CKD": {
-     "row": 15764,
-     "row_and_method": 752
-    },
-    "OA": {
-     "row": 3006,
-     "row_and_method": 75
-    },
-    "DEP": {
-     "row": 2504,
-     "row_and_method": 74
-    }
-   },
-   "pubmed_ratio_vs_others": 0.721,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "microbiology",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 0,
-    "expected": 7.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 340,
-     "row_and_method": 65
-    },
-    "T2D": {
-     "row": 1014,
-     "row_and_method": 183
-    },
-    "CKD": {
-     "row": 515,
-     "row_and_method": 61
-    },
-    "OA": {
-     "row": 157,
-     "row_and_method": 24
-    },
-    "DEP": {
-     "row": 176,
-     "row_and_method": 21
-    }
-   },
-   "pubmed_ratio_vs_others": 0.726,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "chemically induced",
-   "method": "gwas",
-   "tagger": {
-    "observed": 1,
-    "expected": 7.6
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 2699,
-     "row_and_method": 10
-    },
-    "T2D": {
-     "row": 1014,
-     "row_and_method": 9
-    },
-    "CKD": {
-     "row": 954,
-     "row_and_method": 1
-    },
-    "OA": {
-     "row": 490,
-     "row_and_method": 1
-    },
-    "DEP": {
-     "row": 191,
-     "row_and_method": 2
-    }
-   },
-   "pubmed_ratio_vs_others": 0.755,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "therapy",
-   "method": "single_cell",
-   "tagger": {
-    "observed": 1,
-    "expected": 17.1
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 28243,
-     "row_and_method": 23
-    },
-    "T2D": {
-     "row": 41361,
-     "row_and_method": 25
-    },
-    "CKD": {
-     "row": 27418,
-     "row_and_method": 22
-    },
-    "OA": {
-     "row": 23051,
-     "row_and_method": 56
-    },
-    "DEP": {
-     "row": 15999,
-     "row_and_method": 10
-    }
-   },
-   "pubmed_ratio_vs_others": 0.765,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "therapy",
-   "method": "in_vitro",
-   "tagger": {
-    "observed": 8,
-    "expected": 40.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 28243,
-     "row_and_method": 1001
-    },
-    "T2D": {
-     "row": 41361,
-     "row_and_method": 1880
-    },
-    "CKD": {
-     "row": 27418,
-     "row_and_method": 611
-    },
-    "OA": {
-     "row": 23051,
-     "row_and_method": 2094
-    },
-    "DEP": {
-     "row": 15999,
-     "row_and_method": 162
-    }
-   },
-   "pubmed_ratio_vs_others": 0.805,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "Benzhydryl Compounds",
-   "method": "economic",
-   "tagger": {
-    "observed": 2,
-    "expected": 35.0
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 169,
-     "row_and_method": 1
-    },
-    "T2D": {
-     "row": 2115,
-     "row_and_method": 100
-    },
-    "CKD": {
-     "row": 306,
-     "row_and_method": 28
-    },
-    "OA": {
-     "row": 6,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 16,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": 0.81,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "economics",
-   "method": "cross_sectional",
-   "tagger": {
-    "observed": 1,
-    "expected": 5.8
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 394,
-     "row_and_method": 103
-    },
-    "T2D": {
-     "row": 857,
-     "row_and_method": 133
-    },
-    "CKD": {
-     "row": 517,
-     "row_and_method": 63
-    },
-    "OA": {
-     "row": 235,
-     "row_and_method": 25
-    },
-    "DEP": {
-     "row": 256,
-     "row_and_method": 34
-    }
-   },
-   "pubmed_ratio_vs_others": 0.821,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "COVID-19",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 1,
-    "expected": 5.6
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 2061,
-     "row_and_method": 16
-    },
-    "T2D": {
-     "row": 1537,
-     "row_and_method": 9
-    },
-    "CKD": {
-     "row": 1098,
-     "row_and_method": 6
-    },
-    "OA": {
-     "row": 78,
-     "row_and_method": 3
-    },
-    "DEP": {
-     "row": 699,
-     "row_and_method": 3
-    }
-   },
-   "pubmed_ratio_vs_others": 0.823,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "subheading",
-   "row": "epidemiology",
-   "method": "pharmacoepi",
-   "tagger": {
-    "observed": 19,
-    "expected": 86.3
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 24401,
-     "row_and_method": 1667
-    },
-    "T2D": {
-     "row": 21311,
-     "row_and_method": 2137
-    },
-    "CKD": {
-     "row": 13886,
-     "row_and_method": 892
-    },
-    "OA": {
-     "row": 2681,
-     "row_and_method": 116
-    },
-    "DEP": {
-     "row": 8757,
-     "row_and_method": 356
-    }
-   },
-   "pubmed_ratio_vs_others": 0.91,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "Glucosides",
-   "method": "economic",
-   "tagger": {
-    "observed": 3,
-    "expected": 36.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 220,
-     "row_and_method": 2
-    },
-    "T2D": {
-     "row": 2766,
-     "row_and_method": 118
-    },
-    "CKD": {
-     "row": 378,
-     "row_and_method": 29
-    },
-    "OA": {
-     "row": 64,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 14,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": 0.93,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "surgery",
-   "method": "case_control",
-   "tagger": {
-    "observed": 5,
-    "expected": 21.2
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 1619,
-     "row_and_method": 349
-    },
-    "T2D": {
-     "row": 1581,
-     "row_and_method": 519
-    },
-    "CKD": {
-     "row": 4060,
-     "row_and_method": 1289
-    },
-    "OA": {
-     "row": 12165,
-     "row_and_method": 4359
-    },
-    "DEP": {
-     "row": 37,
-     "row_and_method": 7
-    }
-   },
-   "pubmed_ratio_vs_others": 0.934,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "CKD",
-   "kind": "subheading",
-   "row": "diet therapy",
-   "method": "digital_health",
-   "tagger": {
-    "observed": 0,
-    "expected": 5.5
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 496,
-     "row_and_method": 13
-    },
-    "T2D": {
-     "row": 1292,
-     "row_and_method": 36
-    },
-    "CKD": {
-     "row": 446,
-     "row_and_method": 11
-    },
-    "OA": {
-     "row": 71,
-     "row_and_method": 1
-    },
-    "DEP": {
-     "row": 90,
-     "row_and_method": 1
-    }
-   },
-   "pubmed_ratio_vs_others": 0.943,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "HTN",
-   "kind": "context",
-   "row": "Diabetes Mellitus, Type 2",
    "method": "pharmacoepi",
    "tagger": {
     "observed": 2,
-    "expected": 21.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 3812,
-     "row_and_method": 218
-    },
-    "T2D": {
-     "row": 97142,
-     "row_and_method": 5638
-    },
-    "CKD": {
-     "row": 3035,
-     "row_and_method": 301
-    },
-    "OA": {
-     "row": 182,
-     "row_and_method": 11
-    },
-    "DEP": {
-     "row": 307,
-     "row_and_method": 11
-    }
-   },
-   "pubmed_ratio_vs_others": 0.966,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "DEP",
-   "kind": "subheading",
-   "row": "epidemiology",
-   "method": "economic",
-   "tagger": {
-    "observed": 1,
     "expected": 11.7
    },
    "pubmed": {
     "HTN": {
-     "row": 24401,
-     "row_and_method": 1436
+     "row": 30566,
+     "row_and_method": 1044
     },
     "T2D": {
-     "row": 21311,
-     "row_and_method": 1570
+     "row": 44829,
+     "row_and_method": 2714
     },
     "CKD": {
-     "row": 13886,
-     "row_and_method": 1021
+     "row": 25591,
+     "row_and_method": 1153
     },
     "OA": {
-     "row": 2681,
-     "row_and_method": 251
+     "row": 10244,
+     "row_and_method": 123
     },
     "DEP": {
-     "row": 8757,
-     "row_and_method": 612
+     "row": 8358,
+     "row_and_method": 231
     }
    },
-   "pubmed_ratio_vs_others": 1.017,
+   "pubmed_ratio_vs_others": 0.72,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
   },
   {
-   "disease": "T2D",
-   "kind": "context",
-   "row": "Diabetic Nephropathies",
-   "method": "epigenetics",
+   "disease": "HTN",
+   "kind": "subheading",
+   "row": "ethnology",
+   "method": "economic",
    "tagger": {
-    "observed": 7,
-    "expected": 30.0
+    "observed": 3,
+    "expected": 19.9
    },
    "pubmed": {
     "HTN": {
-     "row": 460,
-     "row_and_method": 0
+     "row": 1377,
+     "row_and_method": 78
     },
     "T2D": {
-     "row": 4100,
-     "row_and_method": 38
+     "row": 1675,
+     "row_and_method": 125
     },
     "CKD": {
-     "row": 1883,
-     "row_and_method": 21
+     "row": 514,
+     "row_and_method": 46
     },
     "OA": {
-     "row": 1,
-     "row_and_method": 0
+     "row": 157,
+     "row_and_method": 15
     },
     "DEP": {
-     "row": 1,
-     "row_and_method": 0
+     "row": 459,
+     "row_and_method": 34
     }
    },
-   "pubmed_ratio_vs_others": 1.035,
+   "pubmed_ratio_vs_others": 0.722,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "subheading",
+   "row": "complications",
+   "method": "spatial",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.2
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 13920,
+     "row_and_method": 5
+    },
+    "T2D": {
+     "row": 32453,
+     "row_and_method": 13
+    },
+    "CKD": {
+     "row": 17132,
+     "row_and_method": 5
+    },
+    "OA": {
+     "row": 3245,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 2723,
+     "row_and_method": 1
+    }
+   },
+   "pubmed_ratio_vs_others": 0.764,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Pregnancy Complications",
+   "method": "epigenetics",
+   "tagger": {
+    "observed": 1,
+    "expected": 8.3
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 6849,
+     "row_and_method": 67
+    },
+    "T2D": {
+     "row": 2105,
+     "row_and_method": 53
+    },
+    "CKD": {
+     "row": 421,
+     "row_and_method": 4
+    },
+    "OA": {
+     "row": 27,
+     "row_and_method": 1
+    },
+    "DEP": {
+     "row": 6082,
+     "row_and_method": 50
+    }
+   },
+   "pubmed_ratio_vs_others": 0.782,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -4633,71 +4498,251 @@
   {
    "disease": "DEP",
    "kind": "subheading",
-   "row": "diagnosis",
-   "method": "imaging",
+   "row": "pathology",
+   "method": "transcriptomics",
    "tagger": {
-    "observed": 3,
-    "expected": 44.6
+    "observed": 4,
+    "expected": 27.9
    },
    "pubmed": {
     "HTN": {
-     "row": 16372,
-     "row_and_method": 3831
+     "row": 3363,
+     "row_and_method": 181
     },
     "T2D": {
-     "row": 9472,
-     "row_and_method": 1500
+     "row": 4641,
+     "row_and_method": 242
     },
     "CKD": {
-     "row": 8867,
-     "row_and_method": 1462
+     "row": 3830,
+     "row_and_method": 223
     },
     "OA": {
-     "row": 8395,
-     "row_and_method": 4505
+     "row": 6550,
+     "row_and_method": 512
     },
     "DEP": {
-     "row": 8939,
-     "row_and_method": 2545
+     "row": 1274,
+     "row_and_method": 63
     }
    },
-   "pubmed_ratio_vs_others": 1.086,
+   "pubmed_ratio_vs_others": 0.785,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "T2D",
+   "kind": "context",
+   "row": "Kidney",
+   "method": "single_cell",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 4284,
+     "row_and_method": 20
+    },
+    "T2D": {
+     "row": 2423,
+     "row_and_method": 20
+    },
+    "CKD": {
+     "row": 8996,
+     "row_and_method": 116
+    },
+    "OA": {
+     "row": 13,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 6,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": 0.807,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "immunology",
+   "method": "single_cell",
+   "tagger": {
+    "observed": 1,
+    "expected": 8.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 646,
+     "row_and_method": 16
+    },
+    "T2D": {
+     "row": 1151,
+     "row_and_method": 34
+    },
+    "CKD": {
+     "row": 809,
+     "row_and_method": 30
+    },
+    "OA": {
+     "row": 774,
+     "row_and_method": 56
+    },
+    "DEP": {
+     "row": 548,
+     "row_and_method": 18
+    }
+   },
+   "pubmed_ratio_vs_others": 0.816,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "genetics",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 1,
+    "expected": 6.9
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 4969,
+     "row_and_method": 13
+    },
+    "T2D": {
+     "row": 8971,
+     "row_and_method": 29
+    },
+    "CKD": {
+     "row": 2367,
+     "row_and_method": 5
+    },
+    "OA": {
+     "row": 3453,
+     "row_and_method": 8
+    },
+    "DEP": {
+     "row": 3308,
+     "row_and_method": 5
+    }
+   },
+   "pubmed_ratio_vs_others": 0.874,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
   },
   {
    "disease": "CKD",
-   "kind": "context",
-   "row": "Postoperative Complications",
-   "method": "case_control",
+   "kind": "subheading",
+   "row": "mortality",
+   "method": "single_cell",
    "tagger": {
-    "observed": 2,
-    "expected": 10.9
+    "observed": 4,
+    "expected": 18.0
    },
    "pubmed": {
     "HTN": {
-     "row": 1049,
-     "row_and_method": 483
+     "row": 2069,
+     "row_and_method": 0
     },
     "T2D": {
-     "row": 645,
-     "row_and_method": 276
+     "row": 2102,
+     "row_and_method": 1
     },
     "CKD": {
-     "row": 2052,
-     "row_and_method": 943
+     "row": 4519,
+     "row_and_method": 1
     },
     "OA": {
-     "row": 2822,
-     "row_and_method": 1134
+     "row": 136,
+     "row_and_method": 0
     },
     "DEP": {
-     "row": 105,
-     "row_and_method": 21
+     "row": 134,
+     "row_and_method": 0
     }
    },
-   "pubmed_ratio_vs_others": 1.11,
+   "pubmed_ratio_vs_others": 0.983,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "OA",
+   "kind": "subheading",
+   "row": "pathology",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 1,
+    "expected": 8.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 3363,
+     "row_and_method": 12
+    },
+    "T2D": {
+     "row": 4641,
+     "row_and_method": 29
+    },
+    "CKD": {
+     "row": 3830,
+     "row_and_method": 19
+    },
+    "OA": {
+     "row": 6550,
+     "row_and_method": 34
+    },
+    "DEP": {
+     "row": 1274,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 1.097,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "subheading",
+   "row": "diagnostic imaging",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.4
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2611,
+     "row_and_method": 38
+    },
+    "T2D": {
+     "row": 794,
+     "row_and_method": 11
+    },
+    "CKD": {
+     "row": 836,
+     "row_and_method": 9
+    },
+    "OA": {
+     "row": 6257,
+     "row_and_method": 104
+    },
+    "DEP": {
+     "row": 2906,
+     "row_and_method": 10
+    }
+   },
+   "pubmed_ratio_vs_others": 1.172,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -4708,32 +4753,104 @@
    "row": "Stroke",
    "method": "case_control",
    "tagger": {
-    "observed": 0,
-    "expected": 5.1
+    "observed": 2,
+    "expected": 17.2
    },
    "pubmed": {
     "HTN": {
-     "row": 3648,
-     "row_and_method": 708
+     "row": 3853,
+     "row_and_method": 757
     },
     "T2D": {
-     "row": 1175,
-     "row_and_method": 231
+     "row": 1269,
+     "row_and_method": 258
     },
     "CKD": {
-     "row": 914,
-     "row_and_method": 213
+     "row": 950,
+     "row_and_method": 226
     },
     "OA": {
-     "row": 40,
+     "row": 42,
      "row_and_method": 7
     },
     "DEP": {
-     "row": 263,
-     "row_and_method": 21
+     "row": 270,
+     "row_and_method": 22
     }
    },
-   "pubmed_ratio_vs_others": 1.235,
+   "pubmed_ratio_vs_others": 1.238,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "HTN",
+   "kind": "context",
+   "row": "Diet",
+   "method": "digital_health",
+   "tagger": {
+    "observed": 1,
+    "expected": 7.1
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 2930,
+     "row_and_method": 50
+    },
+    "T2D": {
+     "row": 7439,
+     "row_and_method": 99
+    },
+    "CKD": {
+     "row": 1439,
+     "row_and_method": 17
+    },
+    "OA": {
+     "row": 284,
+     "row_and_method": 8
+    },
+    "DEP": {
+     "row": 294,
+     "row_and_method": 2
+    }
+   },
+   "pubmed_ratio_vs_others": 1.281,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "CKD",
+   "kind": "context",
+   "row": "Hypertension",
+   "method": "pharmacoepi",
+   "tagger": {
+    "observed": 1,
+    "expected": 6.7
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 87932,
+     "row_and_method": 3881
+    },
+    "T2D": {
+     "row": 3715,
+     "row_and_method": 227
+    },
+    "CKD": {
+     "row": 3591,
+     "row_and_method": 223
+    },
+    "OA": {
+     "row": 117,
+     "row_and_method": 11
+    },
+    "DEP": {
+     "row": 169,
+     "row_and_method": 8
+    }
+   },
+   "pubmed_ratio_vs_others": 1.383,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -4744,32 +4861,32 @@
    "row": "Renal Insufficiency, Chronic",
    "method": "pharmacoepi",
    "tagger": {
-    "observed": 0,
-    "expected": 12.8
+    "observed": 3,
+    "expected": 33.9
    },
    "pubmed": {
     "HTN": {
-     "row": 3625,
-     "row_and_method": 206
+     "row": 3864,
+     "row_and_method": 232
     },
     "T2D": {
-     "row": 3027,
-     "row_and_method": 301
+     "row": 3356,
+     "row_and_method": 371
     },
     "CKD": {
-     "row": 55053,
-     "row_and_method": 2007
+     "row": 59718,
+     "row_and_method": 2360
     },
     "OA": {
-     "row": 32,
+     "row": 36,
      "row_and_method": 1
     },
     "DEP": {
-     "row": 64,
+     "row": 65,
      "row_and_method": 3
     }
    },
-   "pubmed_ratio_vs_others": 1.43,
+   "pubmed_ratio_vs_others": 1.387,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -4777,179 +4894,107 @@
   {
    "disease": "DEP",
    "kind": "subheading",
-   "row": "diagnosis",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 1,
-    "expected": 8.4
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 16372,
-     "row_and_method": 49
-    },
-    "T2D": {
-     "row": 9472,
-     "row_and_method": 78
-    },
-    "CKD": {
-     "row": 8867,
-     "row_and_method": 45
-    },
-    "OA": {
-     "row": 8395,
-     "row_and_method": 93
-    },
-    "DEP": {
-     "row": 8939,
-     "row_and_method": 96
-    }
-   },
-   "pubmed_ratio_vs_others": 1.747,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "subheading",
-   "row": "prevention & control",
-   "method": "transcriptomics",
-   "tagger": {
-    "observed": 2,
-    "expected": 13.7
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "T2D": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "CKD": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "OA": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 0,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": null,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "subheading",
-   "row": "prevention & control",
-   "method": "animal_model",
-   "tagger": {
-    "observed": 27,
-    "expected": 151.1
-   },
-   "pubmed": {
-    "HTN": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "T2D": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "CKD": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "OA": {
-     "row": 0,
-     "row_and_method": 0
-    },
-    "DEP": {
-     "row": 0,
-     "row_and_method": 0
-    }
-   },
-   "pubmed_ratio_vs_others": null,
-   "pubmed_broad": {},
-   "broad_ratio_vs_others": null,
-   "kept": false
-  },
-  {
-   "disease": "T2D",
-   "kind": "subheading",
-   "row": "prevention & control",
+   "row": "classification",
    "method": "imaging",
    "tagger": {
-    "observed": 2,
-    "expected": 11.2
+    "observed": 1,
+    "expected": 7.9
    },
    "pubmed": {
     "HTN": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 302,
+     "row_and_method": 34
     },
     "T2D": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 117,
+     "row_and_method": 3
     },
     "CKD": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 142,
+     "row_and_method": 10
     },
     "OA": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 180,
+     "row_and_method": 92
     },
     "DEP": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 273,
+     "row_and_method": 73
     }
    },
-   "pubmed_ratio_vs_others": null,
+   "pubmed_ratio_vs_others": 1.425,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
   },
   {
-   "disease": "T2D",
+   "disease": "HTN",
    "kind": "subheading",
-   "row": "prevention & control",
-   "method": "pharmacoepi",
+   "row": "nursing",
+   "method": "machine_learning",
    "tagger": {
     "observed": 1,
-    "expected": 5.1
+    "expected": 6.1
    },
    "pubmed": {
     "HTN": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 144,
+     "row_and_method": 2
     },
     "T2D": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 239,
+     "row_and_method": 3
     },
     "CKD": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 207,
+     "row_and_method": 2
     },
     "OA": {
-     "row": 0,
+     "row": 25,
      "row_and_method": 0
     },
     "DEP": {
-     "row": 0,
-     "row_and_method": 0
+     "row": 149,
+     "row_and_method": 1
     }
    },
-   "pubmed_ratio_vs_others": null,
+   "pubmed_ratio_vs_others": 1.435,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "psychology",
+   "method": "multiomics",
+   "tagger": {
+    "observed": 1,
+    "expected": 5.9
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 1465,
+     "row_and_method": 0
+    },
+    "T2D": {
+     "row": 3840,
+     "row_and_method": 1
+    },
+    "CKD": {
+     "row": 1832,
+     "row_and_method": 0
+    },
+    "OA": {
+     "row": 951,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 10855,
+     "row_and_method": 4
+    }
+   },
+   "pubmed_ratio_vs_others": 2.98,
    "pubmed_broad": {},
    "broad_ratio_vs_others": null,
    "kept": false
@@ -4960,8 +5005,8 @@
    "row": "prevention & control",
    "method": "digital_health",
    "tagger": {
-    "observed": 0,
-    "expected": 11.7
+    "observed": 6,
+    "expected": 66.7
    },
    "pubmed": {
     "HTN": {
@@ -4991,13 +5036,13 @@
    "kept": false
   },
   {
-   "disease": "CKD",
+   "disease": "OA",
    "kind": "subheading",
    "row": "prevention & control",
    "method": "qualitative",
    "tagger": {
-    "observed": 2,
-    "expected": 18.7
+    "observed": 7,
+    "expected": 54.3
    },
    "pubmed": {
     "HTN": {
@@ -5027,13 +5072,49 @@
    "kept": false
   },
   {
-   "disease": "CKD",
+   "disease": "OA",
    "kind": "subheading",
    "row": "prevention & control",
-   "method": "economic",
+   "method": "digital_health",
    "tagger": {
-    "observed": 1,
-    "expected": 9.3
+    "observed": 7,
+    "expected": 35.0
+   },
+   "pubmed": {
+    "HTN": {
+     "row": 0,
+     "row_and_method": 0
+    },
+    "T2D": {
+     "row": 0,
+     "row_and_method": 0
+    },
+    "CKD": {
+     "row": 0,
+     "row_and_method": 0
+    },
+    "OA": {
+     "row": 0,
+     "row_and_method": 0
+    },
+    "DEP": {
+     "row": 0,
+     "row_and_method": 0
+    }
+   },
+   "pubmed_ratio_vs_others": null,
+   "pubmed_broad": {},
+   "broad_ratio_vs_others": null,
+   "kept": false
+  },
+  {
+   "disease": "DEP",
+   "kind": "subheading",
+   "row": "prevention & control",
+   "method": "proteomics",
+   "tagger": {
+    "observed": 0,
+    "expected": 5.8
    },
    "pubmed": {
     "HTN": {
@@ -5068,8 +5149,8 @@
    "row": "prevention & control",
    "method": "in_vitro",
    "tagger": {
-    "observed": 0,
-    "expected": 5.4
+    "observed": 5,
+    "expected": 36.0
    },
    "pubmed": {
     "HTN": {

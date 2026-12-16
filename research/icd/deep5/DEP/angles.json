@@ -1,209 +1,572 @@
 {
- "version": "deep5-angles-v1",
+ "version": "deep5-angles-v3",
  "disease": "DEP",
- "papers": 13944,
+ "papers": 49061,
  "region": {
-  "papers_with_affiliation": 11564,
-  "east_asia_share": 0.394,
-  "korea_share": 0.0238,
+  "papers_with_affiliation": 38858,
+  "east_asia_share": 0.308,
+  "korea_share": 0.027,
   "candidates": [
    {
-    "entity": "topic:Hallucinogens",
-    "papers": 96,
-    "west": 89,
+    "entity": "topic:Veterans",
+    "papers": 211,
+    "west": 209,
     "east_asia": 2,
+    "korea": 1,
+    "east_asia_vs_expected": 0.03,
+    "korea_expected": 5.7,
+    "pubmed_all": 657,
+    "pubmed_korea": 3
+   },
+   {
+    "entity": "topic:Registries",
+    "papers": 86,
+    "west": 85,
+    "east_asia": 1,
     "korea": 0,
-    "east_asia_vs_expected": 0.05,
+    "east_asia_vs_expected": 0.04,
     "korea_expected": 2.3,
-    "pubmed_all": 37,
+    "pubmed_all": 182,
+    "pubmed_korea": 4
+   },
+   {
+    "entity": "topic:Black or African American",
+    "papers": 81,
+    "west": 81,
+    "east_asia": 1,
+    "korea": 1,
+    "east_asia_vs_expected": 0.04,
+    "korea_expected": 2.2,
+    "pubmed_all": 15,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Military Personnel",
+    "papers": 94,
+    "west": 91,
+    "east_asia": 3,
+    "korea": 0,
+    "east_asia_vs_expected": 0.1,
+    "korea_expected": 2.5,
+    "pubmed_all": 69,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Hallucinogens",
+    "papers": 181,
+    "west": 163,
+    "east_asia": 6,
+    "korea": 0,
+    "east_asia_vs_expected": 0.11,
+    "korea_expected": 4.9,
+    "pubmed_all": 39,
     "pubmed_korea": 0
    },
    {
     "entity": "chem:Hallucinogens",
-    "papers": 110,
-    "west": 100,
-    "east_asia": 4,
+    "papers": 207,
+    "west": 185,
+    "east_asia": 8,
     "korea": 1,
-    "east_asia_vs_expected": 0.09,
-    "korea_expected": 2.6,
-    "pubmed_all": 37,
+    "east_asia_vs_expected": 0.13,
+    "korea_expected": 5.6,
+    "pubmed_all": 39,
     "pubmed_korea": 0
    },
    {
-    "entity": "chem:Psilocybin",
-    "papers": 99,
-    "west": 91,
-    "east_asia": 5,
-    "korea": 1,
-    "east_asia_vs_expected": 0.13,
-    "korea_expected": 2.4,
-    "pubmed_all": 404,
-    "pubmed_korea": 2
-   },
-   {
-    "entity": "topic:Substance-Related Disorders",
-    "papers": 89,
-    "west": 84,
-    "east_asia": 5,
+    "entity": "topic:Personality Disorders",
+    "papers": 84,
+    "west": 77,
+    "east_asia": 4,
     "korea": 0,
-    "east_asia_vs_expected": 0.14,
-    "korea_expected": 2.1,
-    "pubmed_all": 37,
-    "pubmed_korea": 1
-   },
-   {
-    "entity": "topic:Psychotherapy",
-    "papers": 81,
-    "west": 72,
-    "east_asia": 8,
-    "korea": 1,
-    "east_asia_vs_expected": 0.25,
-    "korea_expected": 1.9,
-    "pubmed_all": 2150,
-    "pubmed_korea": 15
-   },
-   {
-    "entity": "topic:Mental Health",
-    "papers": 85,
-    "west": 71,
-    "east_asia": 10,
-    "korea": 0,
-    "east_asia_vs_expected": 0.3,
-    "korea_expected": 2.0,
-    "pubmed_all": 9372,
-    "pubmed_korea": 161
-   },
-   {
-    "entity": "topic:Stress Disorders, Post-Traumatic",
-    "papers": 203,
-    "west": 167,
-    "east_asia": 28,
-    "korea": 3,
-    "east_asia_vs_expected": 0.35,
-    "korea_expected": 4.8,
-    "pubmed_all": 108,
+    "east_asia_vs_expected": 0.15,
+    "korea_expected": 2.3,
+    "pubmed_all": 392,
     "pubmed_korea": 5
    },
    {
-    "entity": "topic:Cognitive Behavioral Therapy",
-    "papers": 277,
-    "west": 231,
-    "east_asia": 43,
-    "korea": 3,
-    "east_asia_vs_expected": 0.39,
-    "korea_expected": 6.6,
-    "pubmed_all": 1066,
-    "pubmed_korea": 15
+    "entity": "chem:Psilocybin",
+    "papers": 173,
+    "west": 158,
+    "east_asia": 10,
+    "korea": 2,
+    "east_asia_vs_expected": 0.19,
+    "korea_expected": 4.7,
+    "pubmed_all": 497,
+    "pubmed_korea": 3
    },
    {
-    "entity": "topic:Pregnancy Complications",
-    "papers": 171,
-    "west": 118,
-    "east_asia": 48,
+    "entity": "topic:Psychotherapy, Brief",
+    "papers": 84,
+    "west": 72,
+    "east_asia": 5,
     "korea": 0,
-    "east_asia_vs_expected": 0.71,
-    "korea_expected": 4.1,
-    "pubmed_all": 84,
+    "east_asia_vs_expected": 0.19,
+    "korea_expected": 2.3,
+    "pubmed_all": 2445,
+    "pubmed_korea": 18
+   },
+   {
+    "entity": "topic:Psilocybin",
+    "papers": 99,
+    "west": 89,
+    "east_asia": 6,
+    "korea": 2,
+    "east_asia_vs_expected": 0.2,
+    "korea_expected": 2.7,
+    "pubmed_all": 497,
+    "pubmed_korea": 3
+   },
+   {
+    "entity": "topic:Refugees",
+    "papers": 83,
+    "west": 74,
+    "east_asia": 5,
+    "korea": 4,
+    "east_asia_vs_expected": 0.2,
+    "korea_expected": 2.2,
+    "pubmed_all": 125,
+    "pubmed_korea": 4
+   },
+   {
+    "entity": "topic:Primary Health Care",
+    "papers": 222,
+    "west": 202,
+    "east_asia": 15,
+    "korea": 1,
+    "east_asia_vs_expected": 0.22,
+    "korea_expected": 6.0,
+    "pubmed_all": 246,
     "pubmed_korea": 0
    },
    {
-    "entity": "topic:Transcranial Magnetic Stimulation",
-    "papers": 286,
-    "west": 171,
-    "east_asia": 114,
+    "entity": "topic:Substance-Related Disorders",
+    "papers": 350,
+    "west": 320,
+    "east_asia": 25,
+    "korea": 3,
+    "east_asia_vs_expected": 0.23,
+    "korea_expected": 9.5,
+    "pubmed_all": 49,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Alcoholism",
+    "papers": 215,
+    "west": 189,
+    "east_asia": 18,
+    "korea": 7,
+    "east_asia_vs_expected": 0.27,
+    "korea_expected": 5.8,
+    "pubmed_all": 96,
+    "pubmed_korea": 4
+   },
+   {
+    "entity": "topic:Feeding and Eating Disorders",
+    "papers": 85,
+    "west": 72,
+    "east_asia": 7,
     "korea": 0,
-    "east_asia_vs_expected": 1.01,
-    "korea_expected": 6.8,
-    "pubmed_all": 1551,
-    "pubmed_korea": 12
+    "east_asia_vs_expected": 0.27,
+    "korea_expected": 2.3,
+    "pubmed_all": 14,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Psychotherapy",
+    "papers": 469,
+    "west": 425,
+    "east_asia": 41,
+    "korea": 4,
+    "east_asia_vs_expected": 0.28,
+    "korea_expected": 12.7
+   },
+   {
+    "entity": "chem:Analgesics, Opioid",
+    "papers": 80,
+    "west": 68,
+    "east_asia": 7,
+    "korea": 0,
+    "east_asia_vs_expected": 0.28,
+    "korea_expected": 2.2
+   },
+   {
+    "entity": "topic:Child of Impaired Parents",
+    "papers": 148,
+    "west": 130,
+    "east_asia": 13,
+    "korea": 0,
+    "east_asia_vs_expected": 0.29,
+    "korea_expected": 4.0
+   },
+   {
+    "entity": "topic:HIV Infections",
+    "papers": 196,
+    "west": 172,
+    "east_asia": 18,
+    "korea": 0,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 5.3
+   },
+   {
+    "entity": "topic:Borderline Personality Disorder",
+    "papers": 162,
+    "west": 141,
+    "east_asia": 15,
+    "korea": 2,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 4.4
+   },
+   {
+    "entity": "topic:Motivation",
+    "papers": 97,
+    "west": 87,
+    "east_asia": 9,
+    "korea": 0,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 2.6
+   },
+   {
+    "entity": "topic:Mental Health Services",
+    "papers": 197,
+    "west": 175,
+    "east_asia": 19,
+    "korea": 2,
+    "east_asia_vs_expected": 0.31,
+    "korea_expected": 5.3
+   },
+   {
+    "entity": "topic:Stress Disorders, Post-Traumatic",
+    "papers": 849,
+    "west": 733,
+    "east_asia": 92,
+    "korea": 18,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 23.0
+   },
+   {
+    "entity": "topic:Mental Health",
+    "papers": 319,
+    "west": 271,
+    "east_asia": 35,
+    "korea": 4,
+    "east_asia_vs_expected": 0.36,
+    "korea_expected": 8.6
+   },
+   {
+    "entity": "topic:Affect",
+    "papers": 247,
+    "west": 212,
+    "east_asia": 27,
+    "korea": 5,
+    "east_asia_vs_expected": 0.36,
+    "korea_expected": 6.7
+   },
+   {
+    "entity": "topic:Patient Acceptance of Health Care",
+    "papers": 187,
+    "west": 162,
+    "east_asia": 22,
+    "korea": 3,
+    "east_asia_vs_expected": 0.38,
+    "korea_expected": 5.1
+   },
+   {
+    "entity": "topic:Emigrants and Immigrants",
+    "papers": 91,
+    "west": 80,
+    "east_asia": 11,
+    "korea": 1,
+    "east_asia_vs_expected": 0.39,
+    "korea_expected": 2.5
+   },
+   {
+    "entity": "topic:Deep Brain Stimulation",
+    "papers": 188,
+    "west": 163,
+    "east_asia": 23,
+    "korea": 1,
+    "east_asia_vs_expected": 0.4,
+    "korea_expected": 5.1
+   },
+   {
+    "entity": "chem:Pregnanolone",
+    "papers": 117,
+    "west": 92,
+    "east_asia": 16,
+    "korea": 0,
+    "east_asia_vs_expected": 0.44,
+    "korea_expected": 3.2
+   },
+   {
+    "entity": "topic:Fathers",
+    "papers": 129,
+    "west": 85,
+    "east_asia": 30,
+    "korea": 0,
+    "east_asia_vs_expected": 0.76,
+    "korea_expected": 3.5
+   },
+   {
+    "entity": "topic:Pregnant People",
+    "papers": 124,
+    "west": 90,
+    "east_asia": 29,
+    "korea": 0,
+    "east_asia_vs_expected": 0.76,
+    "korea_expected": 3.4
+   },
+   {
+    "entity": "topic:Neuronal Plasticity",
+    "papers": 125,
+    "west": 84,
+    "east_asia": 38,
+    "korea": 0,
+    "east_asia_vs_expected": 0.99,
+    "korea_expected": 3.4
+   },
+   {
+    "entity": "chem:gamma-Aminobutyric Acid",
+    "papers": 128,
+    "west": 83,
+    "east_asia": 43,
+    "korea": 0,
+    "east_asia_vs_expected": 1.09,
+    "korea_expected": 3.5
+   },
+   {
+    "entity": "chem:Duloxetine Hydrochloride",
+    "papers": 112,
+    "west": 67,
+    "east_asia": 39,
+    "korea": 0,
+    "east_asia_vs_expected": 1.13,
+    "korea_expected": 3.0
    }
   ]
  },
  "evidence": {
   "candidates": [
    {
-    "entity": "topic:Substance-Related Disorders",
-    "observational": 54,
-    "rct": 2,
+    "entity": "topic:Socioeconomic Factors",
+    "observational": 30,
+    "rct": 1,
     "mr": 0,
     "target_trial_or_new_user": 0,
-    "meta_analysis": 7,
-    "obs_per_causal": 18.0,
-    "pubmed_rct": 2,
-    "pubmed_mr": 0,
-    "pubmed_cohort": 10
+    "meta_analysis": 3,
+    "obs_per_causal": 15.0,
+    "pubmed_rct": 3,
+    "pubmed_mr": 3,
+    "pubmed_cohort": 46
    }
   ]
  },
  "trend": {
   "candidates": [
    {
-    "method": "meta_analysis",
+    "method": "in_vitro",
     "years": [
-     2021,
-     2027
+     2016,
+     2026
     ],
     "others_share": [
-     0.0,
-     0.1429
+     0.0228,
+     0.0352
     ],
     "this_share": [
-     0.0,
-     0.0
+     0.003,
+     0.0063
     ],
-    "lag": 0.0,
-    "pubmed_this": 4858
+    "lag": 0.18,
+    "pubmed_this": 693
    },
    {
-    "method": "cross_sectional",
+    "method": "pharmacoepi",
     "years": [
-     2021,
-     2027
+     2016,
+     2026
     ],
     "others_share": [
-     0.0,
-     0.4286
+     0.0021,
+     0.0112
     ],
     "this_share": [
-     0.0,
-     0.0
+     0.0022,
+     0.0044
     ],
-    "lag": 0.0,
-    "pubmed_this": 7916
+    "lag": 0.39,
+    "pubmed_this": 2261
+   }
+  ]
+ },
+ "won": {
+  "g1": [
+   {
+    "entity": "Alcoholism",
+    "observational": 130,
+    "mr": 2,
+    "rct": 22,
+    "obs_per_mr": 43.3,
+    "pubmed_mr": 1,
+    "pubmed_cohort": 40
    },
    {
-    "method": "economic",
-    "years": [
-     2021,
-     2027
-    ],
-    "others_share": [
-     0.0,
-     0.1429
-    ],
-    "this_share": [
-     0.0,
-     0.0
-    ],
-    "lag": 0.0,
-    "pubmed_this": 2909
+    "entity": "Sleep Wake Disorders",
+    "observational": 128,
+    "mr": 2,
+    "rct": 31,
+    "obs_per_mr": 42.7,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 4
    },
    {
-    "method": "digital_health",
-    "years": [
-     2021,
-     2027
+    "entity": "Tumor Necrosis Factor-alpha",
+    "observational": 51,
+    "mr": 1,
+    "rct": 14,
+    "obs_per_mr": 25.5,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 75
+   },
+   {
+    "entity": "Blood Glucose",
+    "observational": 50,
+    "mr": 2,
+    "rct": 11,
+    "obs_per_mr": 16.7,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 39
+   },
+   {
+    "entity": "Serotonin Plasma Membrane Transport Proteins",
+    "observational": 42,
+    "mr": 2,
+    "rct": 9,
+    "obs_per_mr": 14.0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 0
+   }
+  ],
+  "g2": [],
+  "g3": [
+   {
+    "entity": "Patient Education as Topic",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
     ],
-    "others_share": [
-     0.0,
-     0.1429
+    "papers": {
+     "CKD": 231,
+     "DEP": 82,
+     "HTN": 167,
+     "OA": 152,
+     "T2D": 669
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 0
+   },
+   {
+    "entity": "Anti-Inflammatory Agents, Non-Steroidal",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
     ],
-    "this_share": [
-     0.0,
-     0.0
+    "papers": {
+     "CKD": 120,
+     "DEP": 41,
+     "HTN": 152,
+     "OA": 766,
+     "T2D": 73
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 33
+   },
+   {
+    "entity": "NLR Family, Pyrin Domain-Containing 3 Protein",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
     ],
-    "lag": 0.0,
-    "pubmed_this": 1197
+    "papers": {
+     "CKD": 124,
+     "DEP": 58,
+     "HTN": 115,
+     "OA": 157,
+     "T2D": 242
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 12
+   },
+   {
+    "entity": "Sleep Quality",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 30,
+     "DEP": 35,
+     "HTN": 51,
+     "T2D": 52
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 44
+   },
+   {
+    "entity": "Estradiol",
+    "diseases": [
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "DEP": 80,
+     "HTN": 102,
+     "T2D": 83
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 133
+   },
+   {
+    "entity": "Smoking Cessation",
+    "diseases": [
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "DEP": 46,
+     "HTN": 44,
+     "T2D": 67
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 51
+   },
+   {
+    "entity": "Membrane Glycoproteins",
+    "diseases": [
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "DEP": 35,
+     "HTN": 36,
+     "T2D": 59
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 2
    }
   ]
  }

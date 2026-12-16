@@ -4,11 +4,11 @@
  "confirmed_and_demanded": [],
  "confirmed_only": [
   {
-   "disease": "OA",
-   "facet": "q:veterinary",
-   "method": "microbiome",
+   "disease": "T2D",
+   "facet": "q:chemically induced",
+   "method": "single_cell",
    "pubmed": {
-    "row": 501,
+    "row": 1066,
     "row_and_method": 0
    },
    "ratio": 0.0,
@@ -20,22 +20,70 @@
    "facet": "q:chemically induced",
    "method": "meta_analysis",
    "pubmed": {
-    "row": 490,
+    "row": 560,
     "row_and_method": 2
    },
-   "ratio": 0.065,
+   "ratio": 0.057,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "DEP",
+   "facet": "x:Pregnancy Complications",
+   "method": "in_vitro",
+   "pubmed": {
+    "row": 6082,
+    "row_and_method": 14
+   },
+   "ratio": 0.06,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "DEP",
+   "facet": "q:chemically induced",
+   "method": "in_vitro",
+   "pubmed": {
+    "row": 208,
+    "row_and_method": 2
+   },
+   "ratio": 0.07,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "OA",
+   "facet": "x:MicroRNAs",
+   "method": "microbiome",
+   "pubmed": {
+    "row": 1169,
+    "row_and_method": 1
+   },
+   "ratio": 0.081,
    "authors_asking": 0,
    "examples": []
   },
   {
    "disease": "HTN",
-   "facet": "x:Machine Learning",
-   "method": "single_cell",
+   "facet": "q:chemically induced",
+   "method": "multiomics",
    "pubmed": {
-    "row": 587,
-    "row_and_method": 0
+    "row": 2891,
+    "row_and_method": 2
    },
-   "ratio": 0.108,
+   "ratio": 0.099,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "CKD",
+   "facet": "q:virology",
+   "method": "microbiome",
+   "pubmed": {
+    "row": 182,
+    "row_and_method": 1
+   },
+   "ratio": 0.112,
    "authors_asking": 0,
    "examples": []
   },
@@ -44,46 +92,106 @@
    "facet": "q:chemically induced",
    "method": "mendelian_randomization",
    "pubmed": {
-    "row": 2699,
-    "row_and_method": 2
+    "row": 2891,
+    "row_and_method": 3
    },
-   "ratio": 0.115,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "T2D",
-   "facet": "q:enzymology",
-   "method": "transcriptomics",
-   "pubmed": {
-    "row": 464,
-    "row_and_method": 2
-   },
-   "ratio": 0.125,
+   "ratio": 0.124,
    "authors_asking": 0,
    "examples": []
   },
   {
    "disease": "CKD",
-   "facet": "x:Neoplasms",
-   "method": "rct",
+   "facet": "x:HIV Infections",
+   "method": "qualitative",
    "pubmed": {
-    "row": 1740,
-    "row_and_method": 13
+    "row": 411,
+    "row_and_method": 3
    },
-   "ratio": 0.128,
+   "ratio": 0.13,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "HTN",
+   "facet": "q:classification",
+   "method": "qualitative",
+   "pubmed": {
+    "row": 302,
+    "row_and_method": 2
+   },
+   "ratio": 0.131,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "OA",
+   "facet": "x:MicroRNAs",
+   "method": "cross_sectional",
+   "pubmed": {
+    "row": 1169,
+    "row_and_method": 3
+   },
+   "ratio": 0.147,
    "authors_asking": 0,
    "examples": []
   },
   {
    "disease": "CKD",
+   "facet": "x:Hypoglycemic Agents",
+   "method": "microbiome",
+   "pubmed": {
+    "row": 1647,
+    "row_and_method": 3
+   },
+   "ratio": 0.16,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "CKD",
+   "facet": "x:Antihypertensive Agents",
+   "method": "in_vitro",
+   "pubmed": {
+    "row": 788,
+    "row_and_method": 5
+   },
+   "ratio": 0.165,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "HTN",
    "facet": "x:Cognitive Dysfunction",
-   "method": "transcriptomics",
+   "method": "metabolomics",
    "pubmed": {
-    "row": 400,
+    "row": 825,
     "row_and_method": 1
    },
-   "ratio": 0.169,
+   "ratio": 0.17,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "OA",
+   "facet": "q:chemically induced",
+   "method": "case_control",
+   "pubmed": {
+    "row": 560,
+    "row_and_method": 10
+   },
+   "ratio": 0.171,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "CKD",
+   "facet": "q:parasitology",
+   "method": "animal_model",
+   "pubmed": {
+    "row": 12,
+    "row_and_method": 1
+   },
+   "ratio": 0.194,
    "authors_asking": 0,
    "examples": []
   },
@@ -92,7 +200,7 @@
    "facet": "x:Coronary Artery Disease",
    "method": "gwas",
    "pubmed": {
-    "row": 730,
+    "row": 775,
     "row_and_method": 5
    },
    "ratio": 0.202,
@@ -100,26 +208,26 @@
    "examples": []
   },
   {
-   "disease": "HTN",
-   "facet": "q:microbiology",
-   "method": "multiomics",
+   "disease": "T2D",
+   "facet": "q:classification",
+   "method": "rct",
    "pubmed": {
-    "row": 340,
-    "row_and_method": 2
+    "row": 117,
+    "row_and_method": 1
    },
-   "ratio": 0.207,
+   "ratio": 0.225,
    "authors_asking": 0,
    "examples": []
   },
   {
-   "disease": "HTN",
-   "facet": "x:Cognitive Dysfunction",
-   "method": "in_vitro",
+   "disease": "OA",
+   "facet": "x:Postoperative Complications",
+   "method": "transcriptomics",
    "pubmed": {
-    "row": 746,
-    "row_and_method": 2
+    "row": 3113,
+    "row_and_method": 4
    },
-   "ratio": 0.234,
+   "ratio": 0.235,
    "authors_asking": 0,
    "examples": []
   },
@@ -128,94 +236,130 @@
    "facet": "x:MicroRNAs",
    "method": "rct",
    "pubmed": {
-    "row": 1097,
+    "row": 1169,
     "row_and_method": 5
    },
-   "ratio": 0.244,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "DEP",
-   "facet": "x:Gastrointestinal Microbiome",
-   "method": "in_vitro",
-   "pubmed": {
-    "row": 323,
-    "row_and_method": 2
-   },
-   "ratio": 0.251,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "OA",
-   "facet": "x:Magnetic Resonance Imaging",
-   "method": "transcriptomics",
-   "pubmed": {
-    "row": 2061,
-    "row_and_method": 2
-   },
-   "ratio": 0.279,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "OA",
-   "facet": "q:chemically induced",
-   "method": "rct",
-   "pubmed": {
-    "row": 490,
-    "row_and_method": 7
-   },
-   "ratio": 0.281,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "CKD",
-   "facet": "x:Coronary Artery Disease",
-   "method": "mendelian_randomization",
-   "pubmed": {
-    "row": 730,
-    "row_and_method": 5
-   },
-   "ratio": 0.308,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "DEP",
-   "facet": "x:Cognitive Dysfunction",
-   "method": "in_vitro",
-   "pubmed": {
-    "row": 769,
-    "row_and_method": 3
-   },
-   "ratio": 0.331,
-   "authors_asking": 0,
-   "examples": []
-  },
-  {
-   "disease": "DEP",
-   "facet": "q:epidemiology",
-   "method": "metabolomics",
-   "pubmed": {
-    "row": 8757,
-    "row_and_method": 4
-   },
-   "ratio": 0.342,
+   "ratio": 0.235,
    "authors_asking": 0,
    "examples": []
   },
   {
    "disease": "HTN",
-   "facet": "x:Cognitive Dysfunction",
-   "method": "microbiome",
+   "facet": "x:Kidney",
+   "method": "spatial",
    "pubmed": {
-    "row": 746,
+    "row": 4284,
+    "row_and_method": 2
+   },
+   "ratio": 0.253,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "DEP",
+   "facet": "q:cerebrospinal fluid",
+   "method": "animal_model",
+   "pubmed": {
+    "row": 64,
     "row_and_method": 3
    },
-   "ratio": 0.416,
+   "ratio": 0.291,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "DEP",
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "method": "imaging",
+   "pubmed": {
+    "row": 325,
+    "row_and_method": 8
+   },
+   "ratio": 0.296,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "DEP",
+   "facet": "x:Cognitive Dysfunction",
+   "method": "in_vitro",
+   "pubmed": {
+    "row": 844,
+    "row_and_method": 3
+   },
+   "ratio": 0.324,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "HTN",
+   "facet": "q:drug therapy",
+   "method": "spatial",
+   "pubmed": {
+    "row": 19472,
+    "row_and_method": 0
+   },
+   "ratio": 0.348,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "OA",
+   "facet": "q:nursing",
+   "method": "digital_health",
+   "pubmed": {
+    "row": 25,
+    "row_and_method": 0
+   },
+   "ratio": 0.348,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "HTN",
+   "facet": "q:diagnosis",
+   "method": "spatial",
+   "pubmed": {
+    "row": 17834,
+    "row_and_method": 2
+   },
+   "ratio": 0.415,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "OA",
+   "facet": "x:MicroRNAs",
+   "method": "gwas",
+   "pubmed": {
+    "row": 1169,
+    "row_and_method": 4
+   },
+   "ratio": 0.441,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "DEP",
+   "facet": "q:complications",
+   "method": "metabolomics",
+   "pubmed": {
+    "row": 2723,
+    "row_and_method": 7
+   },
+   "ratio": 0.479,
+   "authors_asking": 0,
+   "examples": []
+  },
+  {
+   "disease": "T2D",
+   "facet": "q:diagnosis",
+   "method": "spatial",
+   "pubmed": {
+    "row": 10317,
+    "row_and_method": 1
+   },
+   "ratio": 0.494,
    "authors_asking": 0,
    "examples": []
   }
@@ -225,7 +369,7 @@
    "disease": "T2D",
    "facet": "p:older",
    "method": "cohort",
-   "authors_asking": 604,
+   "authors_asking": 1589,
    "examples": [
     {
      "pmid": "36319588",
@@ -257,7 +401,7 @@
    "disease": "T2D",
    "facet": "q:complications",
    "method": "cohort",
-   "authors_asking": 537,
+   "authors_asking": 1371,
    "examples": [
     {
      "pmid": "35352665",
@@ -289,7 +433,7 @@
    "disease": "HTN",
    "facet": "p:older",
    "method": "cohort",
-   "authors_asking": 475,
+   "authors_asking": 1093,
    "examples": [
     {
      "pmid": "34227421",
@@ -321,7 +465,7 @@
    "disease": "HTN",
    "facet": "q:epidemiology",
    "method": "cohort",
-   "authors_asking": 429,
+   "authors_asking": 977,
    "examples": [
     {
      "pmid": "35322331",
@@ -353,7 +497,7 @@
    "disease": "CKD",
    "facet": "p:older",
    "method": "cohort",
-   "authors_asking": 368,
+   "authors_asking": 911,
    "examples": [
     {
      "pmid": "34227421",
@@ -385,7 +529,7 @@
    "disease": "T2D",
    "facet": "q:epidemiology",
    "method": "cohort",
-   "authors_asking": 336,
+   "authors_asking": 853,
    "examples": [
     {
      "pmid": "35352665",
@@ -417,7 +561,7 @@
    "disease": "T2D",
    "facet": "q:blood",
    "method": "cohort",
-   "authors_asking": 244,
+   "authors_asking": 682,
    "examples": [
     {
      "pmid": "36698056",
@@ -449,7 +593,7 @@
    "disease": "DEP",
    "facet": "x:Major Depressive Disorder",
    "method": "cohort",
-   "authors_asking": 231,
+   "authors_asking": 604,
    "examples": [
     {
      "pmid": "34958613",
@@ -481,7 +625,7 @@
    "disease": "CKD",
    "facet": "q:complications",
    "method": "cohort",
-   "authors_asking": 210,
+   "authors_asking": 524,
    "examples": [
     {
      "pmid": "34227421",
@@ -510,10 +654,42 @@
    ]
   },
   {
+   "disease": "T2D",
+   "facet": "q:drug therapy",
+   "method": "cohort",
+   "authors_asking": 521,
+   "examples": [
+    {
+     "pmid": "35427194",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Large, prospective, multisite studies are needed to confirm findings of this retrospective study."
+    },
+    {
+     "pmid": "35722684",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further prospective, well-designed, large studies are warranted to identify the clinical characteristics of ‘responders’ to empagliflozin."
+    },
+    {
+     "pmid": "36516054",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Large-scale longitudinal studies are warranted to investigate the effects of isCGM on long-term cardiac outcome in individuals with diabetes and recent MI."
+    },
+    {
+     "pmid": "36525906",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further studies will be needed to examine the effectiveness of this approach in a larger cohort of patients, and to consider strategies (e.g., involvement of clinical nurses and pharmacists) to enable its feasible implementation in practice."
+    }
+   ]
+  },
+  {
    "disease": "CKD",
    "facet": "q:therapy",
    "method": "cohort",
-   "authors_asking": 182,
+   "authors_asking": 492,
    "examples": [
     {
      "pmid": "34227421",
@@ -543,137 +719,9 @@
   },
   {
    "disease": "HTN",
-   "facet": "q:complications",
-   "method": "cohort",
-   "authors_asking": 180,
-   "examples": [
-    {
-     "pmid": "34227421",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Future larger sample sizes, multi-center, and prospective trials are needed to make sure which type of access will benefit on their survival for MHD patients with SPAP ⩾35 mmHg."
-    },
-    {
-     "pmid": "36202546",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further studies are needed to prospectively validate the results including more patients with larger haemorrhages."
-    },
-    {
-     "pmid": "36207420",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Further prospective studies in larger cohorts will be necessary to further define the role of unilateral adrenalectomy in the setting of PA due to bilateral adrenal disease."
-    },
-    {
-     "pmid": "36591647",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Additional large‐scale prospective studies are required to confirm these results and further explore the underlying mechanisms and observed sex differences."
-    }
-   ]
-  },
-  {
-   "disease": "OA",
-   "facet": "p:older",
-   "method": "cohort",
-   "authors_asking": 171,
-   "examples": [
-    {
-     "pmid": "36540945",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future studies should focus on assessing factors influencing the RTW after PIP arthroplasty in a larger cohort."
-    },
-    {
-     "pmid": "36822841",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "While our cohort was reflective of the racial/ethnic and geographic diversity in the US, it is unclear if our findings would be generalizable to other countries with different demographic and healthcare utilization patterns."
-    },
-    {
-     "pmid": "36966317",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Although our study provides clinically meaningful information for patients and surgeons, further prospective studies are necessary to draw definitive conclusions regarding the association between age and clinical outcomes."
-    },
-    {
-     "pmid": "37038964",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "The negative mediation effect was due to the inverse association between new-onset knee pain and incident catastrophizing, which contrasts to a previous longitudinal study showing a positive association between them.(15) The reason for the inconsistency is unclear but may be due to that the definiti"
-    }
-   ]
-  },
-  {
-   "disease": "CKD",
-   "facet": "q:epidemiology",
-   "method": "cohort",
-   "authors_asking": 161,
-   "examples": [
-    {
-     "pmid": "36270480",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "More prospective and clinical trials are needed to clarify the issue."
-    },
-    {
-     "pmid": "36307575",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "In terms of unpredictable change, it should be noted that Inside CKD was designed in, and for, a pre-COVID-19 world; the full implications of a global pandemic are still being realized, and the complex interplay between COVID-19 and pre-existing chronic conditions is still unclear, as is the extent "
-    },
-    {
-     "pmid": "36864195",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Since this is a result from a cohort of Asian CKD patients, the present study warrants further investigation for patients of non-Caucasian ethnicity."
-    },
-    {
-     "pmid": "36935072",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Sixth, in the present study, echocardiographic measures were assessed once at baseline; and therefore, longitudinal change in echocardiographic parameters (e.g., LVH) and the risk of KFRT should be examined in the future research."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "q:drug therapy",
-   "method": "cohort",
-   "authors_asking": 160,
-   "examples": [
-    {
-     "pmid": "35427194",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Large, prospective, multisite studies are needed to confirm findings of this retrospective study."
-    },
-    {
-     "pmid": "35722684",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective, well-designed, large studies are warranted to identify the clinical characteristics of ‘responders’ to empagliflozin."
-    },
-    {
-     "pmid": "36516054",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Large-scale longitudinal studies are warranted to investigate the effects of isCGM on long-term cardiac outcome in individuals with diabetes and recent MI."
-    },
-    {
-     "pmid": "36525906",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further studies will be needed to examine the effectiveness of this approach in a larger cohort of patients, and to consider strategies (e.g., involvement of clinical nurses and pharmacists) to enable its feasible implementation in practice."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
    "facet": "q:physiopathology",
    "method": "cohort",
-   "authors_asking": 147,
+   "authors_asking": 428,
    "examples": [
     {
      "pmid": "37682069",
@@ -703,33 +751,97 @@
   },
   {
    "disease": "HTN",
-   "facet": "q:diagnosis",
+   "facet": "q:complications",
    "method": "cohort",
-   "authors_asking": 136,
+   "authors_asking": 422,
    "examples": [
     {
-     "pmid": "35322331",
+     "pmid": "34227421",
      "year": "2023",
      "source": "abstract",
-     "sentence": "Further cohort studies are needed to confirm these findings."
+     "sentence": "Future larger sample sizes, multi-center, and prospective trials are needed to make sure which type of access will benefit on their survival for MHD patients with SPAP ⩾35 mmHg."
     },
     {
-     "pmid": "35396537",
+     "pmid": "36202546",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further studies are needed to prospectively validate the results including more patients with larger haemorrhages."
+    },
+    {
+     "pmid": "36207420",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Further prospective studies in larger cohorts will be necessary to further define the role of unilateral adrenalectomy in the setting of PA due to bilateral adrenal disease."
+    },
+    {
+     "pmid": "36591647",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Additional large‐scale prospective studies are required to confirm these results and further explore the underlying mechanisms and observed sex differences."
+    }
+   ]
+  },
+  {
+   "disease": "CKD",
+   "facet": "q:epidemiology",
+   "method": "cohort",
+   "authors_asking": 396,
+   "examples": [
+    {
+     "pmid": "36270480",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "More prospective and clinical trials are needed to clarify the issue."
+    },
+    {
+     "pmid": "36307575",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "In terms of unpredictable change, it should be noted that Inside CKD was designed in, and for, a pre-COVID-19 world; the full implications of a global pandemic are still being realized, and the complex interplay between COVID-19 and pre-existing chronic conditions is still unclear, as is the extent "
+    },
+    {
+     "pmid": "36864195",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Since this is a result from a cohort of Asian CKD patients, the present study warrants further investigation for patients of non-Caucasian ethnicity."
+    },
+    {
+     "pmid": "36935072",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Sixth, in the present study, echocardiographic measures were assessed once at baseline; and therefore, longitudinal change in echocardiographic parameters (e.g., LVH) and the risk of KFRT should be examined in the future research."
+    }
+   ]
+  },
+  {
+   "disease": "OA",
+   "facet": "p:older",
+   "method": "cohort",
+   "authors_asking": 395,
+   "examples": [
+    {
+     "pmid": "36540945",
      "year": "2024",
      "source": "fulltext",
-     "sentence": "As the real impact of the screening campaigns in children and adolescents on health is unknown, further research on the impact of these interventions with longitudinal follow-up is urgently needed."
+     "sentence": "Future studies should focus on assessing factors influencing the RTW after PIP arthroplasty in a larger cohort."
     },
     {
-     "pmid": "35396539",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Because this study was a cross-sectional design, future prospective studies are needed to confirm these findings."
-    },
-    {
-     "pmid": "35678779",
+     "pmid": "36822841",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Future work will need to externally validate our findings in other datasets as well as in a prospective, time-controlled manner prior to implementation into clinical practice."
+     "sentence": "While our cohort was reflective of the racial/ethnic and geographic diversity in the US, it is unclear if our findings would be generalizable to other countries with different demographic and healthcare utilization patterns."
+    },
+    {
+     "pmid": "36966317",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Although our study provides clinically meaningful information for patients and surgeons, further prospective studies are necessary to draw definitive conclusions regarding the association between age and clinical outcomes."
+    },
+    {
+     "pmid": "37038964",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "The negative mediation effect was due to the inverse association between new-onset knee pain and incident catastrophizing, which contrasts to a previous longitudinal study showing a positive association between them.(15) The reason for the inconsistency is unclear but may be due to that the definiti"
     }
    ]
   },
@@ -737,7 +849,7 @@
    "disease": "HTN",
    "facet": "x:Blood Pressure",
    "method": "cohort",
-   "authors_asking": 128,
+   "authors_asking": 378,
    "examples": [
     {
      "pmid": "37682069",
@@ -766,10 +878,42 @@
    ]
   },
   {
+   "disease": "HTN",
+   "facet": "q:diagnosis",
+   "method": "cohort",
+   "authors_asking": 362,
+   "examples": [
+    {
+     "pmid": "35322331",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Further cohort studies are needed to confirm these findings."
+    },
+    {
+     "pmid": "35396537",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "As the real impact of the screening campaigns in children and adolescents on health is unknown, further research on the impact of these interventions with longitudinal follow-up is urgently needed."
+    },
+    {
+     "pmid": "35396539",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Because this study was a cross-sectional design, future prospective studies are needed to confirm these findings."
+    },
+    {
+     "pmid": "35678779",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future work will need to externally validate our findings in other datasets as well as in a prospective, time-controlled manner prior to implementation into clinical practice."
+    }
+   ]
+  },
+  {
    "disease": "T2D",
    "facet": "q:diagnosis",
    "method": "cohort",
-   "authors_asking": 111,
+   "authors_asking": 306,
    "examples": [
     {
      "pmid": "36698056",
@@ -798,10 +942,74 @@
    ]
   },
   {
+   "disease": "HTN",
+   "facet": "q:drug therapy",
+   "method": "cohort",
+   "authors_asking": 287,
+   "examples": [
+    {
+     "pmid": "36172951",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "PDE5i treatment in ILD-PH should be investigated by a prospective randomized trial."
+    },
+    {
+     "pmid": "36583425",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future studies should use prospectively collected 24‐hour ambulatory blood pressure monitoring or home BP measurements and should separately investigate the associations between survival and either experiencing a BP rise or having/reaching BP thresholds for hypertension."
+    },
+    {
+     "pmid": "37012686",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "In the future, prospective, well-matched, long-term studies are warranted to overcome these limitations."
+    },
+    {
+     "pmid": "37016938",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Larger, multinational prospective studies are needed to determine the systematic factors that precede and predict hypertension in PLWH."
+    }
+   ]
+  },
+  {
+   "disease": "DEP",
+   "facet": "p:child",
+   "method": "cohort",
+   "authors_asking": 283,
+   "examples": [
+    {
+     "pmid": "36424335",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Longitudinal data are needed to assess severity of MH needs and appropriateness of care."
+    },
+    {
+     "pmid": "36624694",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "If this is the case, longer-term prospective studies will be needed to trace out important long-term causal pathways."
+    },
+    {
+     "pmid": "36696871",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further prospective research is required to confirm these ideas."
+    },
+    {
+     "pmid": "36863245",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "The joint impact of maternal mental health and infant temperament on maternal postnatal bonding remains unclear, with limited research reporting longitudinal data."
+    }
+   ]
+  },
+  {
    "disease": "CKD",
    "facet": "q:blood",
    "method": "cohort",
-   "authors_asking": 107,
+   "authors_asking": 281,
    "examples": [
     {
      "pmid": "37354935",
@@ -830,42 +1038,10 @@
    ]
   },
   {
-   "disease": "HTN",
-   "facet": "q:blood",
-   "method": "cohort",
-   "authors_asking": 96,
-   "examples": [
-    {
-     "pmid": "37365746",
-     "year": "2025",
-     "source": "abstract",
-     "sentence": "PTX-3 is a promising biomarker of PH risk status in patients with SSc as well as a possible marker of precapillary PH, which should be validated in an external cohort."
-    },
-    {
-     "pmid": "38381171",
-     "year": "2024",
-     "source": "abstract",
-     "sentence": "However, longitudinal studies are needed to evaluate how FSTL1 could influence the association of PON1 activity and Hcys with CVD."
-    },
-    {
-     "pmid": "38711984",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are required to confirm these findings."
-    },
-    {
-     "pmid": "38751368",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Therefore, further prospective studies are required."
-    }
-   ]
-  },
-  {
    "disease": "CKD",
    "facet": "x:Renal Dialysis",
    "method": "cohort",
-   "authors_asking": 96,
+   "authors_asking": 272,
    "examples": [
     {
      "pmid": "37394104",
@@ -895,161 +1071,33 @@
   },
   {
    "disease": "T2D",
-   "facet": "q:drug therapy",
-   "method": "rct",
-   "authors_asking": 95,
-   "examples": [
-    {
-     "pmid": "35581701",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Further randomized clinical trials are needed to confirm these benefits especially among patients without DM."
-    },
-    {
-     "pmid": "36047065",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "However, glycated hemoglobin (HbA1c) has not been evaluated in randomised controlled trials after taurine treatment for more than 12 weeks."
-    },
-    {
-     "pmid": "36314281",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
-    },
-    {
-     "pmid": "36427372",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Further long-term randomized controlled trials are needed to evaluate the effect of SGLT2 inhibitors on clinically important outcomes, including mortality reduction, in solid organ transplant recipients."
-    }
-   ]
-  },
-  {
-   "disease": "CKD",
-   "facet": "q:mortality",
+   "facet": "q:metabolism",
    "method": "cohort",
-   "authors_asking": 95,
+   "authors_asking": 249,
    "examples": [
     {
-     "pmid": "36543210",
+     "pmid": "37447401",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Although those studies found that lifestyle interventions for obese CKD only analyzed effects on the physical activity and renal function, the impact on the life expectancy remains unknown, mainly due to the small cohort sizes and relatively short duration of follow-up."
+     "sentence": "Future studies should ideally employ a prospective randomized controlled design with a sufficiently long study duration, additional DAL markers (e.g., based on 24 h urine samples) as well as seminal fluid parameters."
     },
     {
-     "pmid": "37952094",
-     "year": "2024",
+     "pmid": "37459623",
+     "year": "2023",
      "source": "abstract",
-     "sentence": "Early recognition and improvement of mild kidney function or sarcopenia in older people may reduce mortality risk but would require more prospective confirmation."
+     "sentence": "However, further large cohort validation studies are needed."
     },
     {
-     "pmid": "38185099",
+     "pmid": "37909396",
      "year": "2024",
      "source": "fulltext",
-     "sentence": "Therefore, future prospective studies are needed to validate our findings and investigate additional patient populations."
+     "sentence": "Hence, future prospective investigations are warranted to minimize potential analysis bias from this retrospective study."
     },
     {
-     "pmid": "38650947",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Future well-designed, longitudinal, prospective studies are warranted to validate our findings."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "q:drug therapy",
-   "method": "cohort",
-   "authors_asking": 94,
-   "examples": [
-    {
-     "pmid": "36172951",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "PDE5i treatment in ILD-PH should be investigated by a prospective randomized trial."
-    },
-    {
-     "pmid": "36583425",
+     "pmid": "38065905",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Future studies should use prospectively collected 24‐hour ambulatory blood pressure monitoring or home BP measurements and should separately investigate the associations between survival and either experiencing a BP rise or having/reaching BP thresholds for hypertension."
-    },
-    {
-     "pmid": "37012686",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "In the future, prospective, well-matched, long-term studies are warranted to overcome these limitations."
-    },
-    {
-     "pmid": "37016938",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Larger, multinational prospective studies are needed to determine the systematic factors that precede and predict hypertension in PLWH."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "q:etiology",
-   "method": "cohort",
-   "authors_asking": 93,
-   "examples": [
-    {
-     "pmid": "34227421",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Future larger sample sizes, multi-center, and prospective trials are needed to make sure which type of access will benefit on their survival for MHD patients with SPAP ⩾35 mmHg."
-    },
-    {
-     "pmid": "35678779",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future work will need to externally validate our findings in other datasets as well as in a prospective, time-controlled manner prior to implementation into clinical practice."
-    },
-    {
-     "pmid": "35933484",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "We have also reported basic analyses of our data by ethnicity and BMI but recognise that the sample is relatively small to draw firm conclusions from these and that population cohort data would be required to investigate this further."
-    },
-    {
-     "pmid": "36172951",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "PDE5i treatment in ILD-PH should be investigated by a prospective randomized trial."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "q:complications",
-   "method": "rct",
-   "authors_asking": 84,
-   "examples": [
-    {
-     "pmid": "35833320",
-     "year": "2025",
-     "source": "abstract",
-     "sentence": "However, data is still limited and randomised controlled trials are needed to further explore this interesting potential."
-    },
-    {
-     "pmid": "36314281",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
-    },
-    {
-     "pmid": "36480102",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Prospective randomized clinical trials are recommended for further elucidation of long-term outcomes."
-    },
-    {
-     "pmid": "36502891",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "More randomized clinical trials are still needed to confirm the results of our study."
+     "sentence": "However, to confirm and expand upon these findings regarding the influence of DPP-4 inhibitors on T cells in patients with diabetes and CKD, large-scale, randomized prospective studies will be essential."
     }
    ]
   },
@@ -1057,7 +1105,7 @@
    "disease": "HTN",
    "facet": "p:child",
    "method": "cohort",
-   "authors_asking": 81,
+   "authors_asking": 245,
    "examples": [
     {
      "pmid": "35396537",
@@ -1086,226 +1134,194 @@
    ]
   },
   {
-   "disease": "DEP",
-   "facet": "p:child",
+   "disease": "CKD",
+   "facet": "q:physiopathology",
    "method": "cohort",
-   "authors_asking": 81,
+   "authors_asking": 240,
    "examples": [
     {
-     "pmid": "36424335",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Longitudinal data are needed to assess severity of MH needs and appropriateness of care."
-    },
-    {
-     "pmid": "36624694",
+     "pmid": "37439126",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "If this is the case, longer-term prospective studies will be needed to trace out important long-term causal pathways."
+     "sentence": "Additional studies using artificial muscle stimulation testing in a larger CKD cohort are needed to determine the origin of these findings."
     },
     {
-     "pmid": "36696871",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective research is required to confirm these ideas."
-    },
-    {
-     "pmid": "36863245",
-     "year": "2023",
+     "pmid": "37952094",
+     "year": "2024",
      "source": "abstract",
-     "sentence": "The joint impact of maternal mental health and infant temperament on maternal postnatal bonding remains unclear, with limited research reporting longitudinal data."
+     "sentence": "Early recognition and improvement of mild kidney function or sarcopenia in older people may reduce mortality risk but would require more prospective confirmation."
+    },
+    {
+     "pmid": "38315278",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Second, considering that the current study is derived from a single center cohort, further large-scale, multicenter studies are required to validate the present findings."
+    },
+    {
+     "pmid": "38427073",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "In conclusion, our study supports the monitoring of both CysC and Cr post-transplant, which should be validated in future prospective, multicenter clinical trials."
     }
    ]
   },
   {
    "disease": "HTN",
-   "facet": "x:Cardiovascular Diseases",
+   "facet": "q:etiology",
    "method": "cohort",
-   "authors_asking": 80,
+   "authors_asking": 234,
    "examples": [
     {
-     "pmid": "36662790",
+     "pmid": "34227421",
      "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective population-based and mechanistic studies are needed to validate our findings."
-    },
-    {
-     "pmid": "36729898",
-     "year": "2024",
      "source": "abstract",
-     "sentence": "Furthermore, a uniform exercise testing protocol, a position statement by leading experts to unify the definition of HRE, and prospective studies are warranted to confirm these cut-offs and the associated morbidity and mortality."
+     "sentence": "Future larger sample sizes, multi-center, and prospective trials are needed to make sure which type of access will benefit on their survival for MHD patients with SPAP ⩾35 mmHg."
     },
     {
-     "pmid": "36750741",
+     "pmid": "35678779",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Lastly, the current study did not include other potentially important covariates, such as physical activity, diet, and socioeconomic status, which may significantly impact growth patterns and BP levels during this pivotal stage of development.73-76 Future research should examine the relationship bet"
+     "sentence": "Future work will need to externally validate our findings in other datasets as well as in a prospective, time-controlled manner prior to implementation into clinical practice."
     },
     {
-     "pmid": "36864195",
+     "pmid": "35933484",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Since this is a result from a cohort of Asian CKD patients, the present study warrants further investigation for patients of non-Caucasian ethnicity."
+     "sentence": "We have also reported basic analyses of our data by ethnicity and BMI but recognise that the sample is relatively small to draw firm conclusions from these and that population cohort data would be required to investigate this further."
+    },
+    {
+     "pmid": "36172951",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "PDE5i treatment in ILD-PH should be investigated by a prospective randomized trial."
     }
    ]
   },
   {
-   "disease": "OA",
-   "facet": "q:surgery",
+   "disease": "CKD",
+   "facet": "q:mortality",
    "method": "cohort",
-   "authors_asking": 80,
+   "authors_asking": 228,
    "examples": [
     {
-     "pmid": "34601628",
+     "pmid": "36543210",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Moreover, further investigations are required not only in larger patient groups but also prospectively to assess pre- to post-operative kinematic changes."
+     "sentence": "Although those studies found that lifestyle interventions for obese CKD only analyzed effects on the physical activity and renal function, the impact on the life expectancy remains unknown, mainly due to the small cohort sizes and relatively short duration of follow-up."
     },
     {
-     "pmid": "36476176",
-     "year": "2023",
+     "pmid": "37952094",
+     "year": "2024",
      "source": "abstract",
-     "sentence": "Prospective studies are needed to identify the full range of factors that may contribute to high rates of loss to follow-up after TJA, which should be of concern to researchers, clinicians, and hospitals."
+     "sentence": "Early recognition and improvement of mild kidney function or sarcopenia in older people may reduce mortality risk but would require more prospective confirmation."
     },
     {
-     "pmid": "36540945",
+     "pmid": "38185099",
      "year": "2024",
      "source": "fulltext",
-     "sentence": "Future studies should focus on assessing factors influencing the RTW after PIP arthroplasty in a larger cohort."
+     "sentence": "Therefore, future prospective studies are needed to validate our findings and investigate additional patient populations."
     },
     {
-     "pmid": "36724578",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "More extensive prospective studies are required to investigate gait function further with the help of wearable sensors in patients with knee osteoarthritis."
+     "pmid": "38650947",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future well-designed, longitudinal, prospective studies are warranted to validate our findings."
     }
    ]
   },
   {
    "disease": "T2D",
-   "facet": "x:Blood Glucose",
-   "method": "cohort",
-   "authors_asking": 78,
-   "examples": [
-    {
-     "pmid": "36698056",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are needed to analyze the potential pathophysiological mechanism of this correlation."
-    },
-    {
-     "pmid": "37580856",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "In future, high‐quality and prospective studies are required to investigate the true diagnostic efficacy of blood GV indicators for postoperative outcomes and their applicability in clinical practice and to conduct in‐depth research on the role of strict blood glucose control in reducing the inciden"
-    },
-    {
-     "pmid": "38225901",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Moreover, our analysis was confined to the aged in a Chinese community cohort and it is unclear whether our results could apply to other populations."
-    },
-    {
-     "pmid": "38251792",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are warranted to confirm the role of the glycemia risk index in the progression of arterial stiffness and other macrovascular complications."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "x:Gastrointestinal Microbiome",
-   "method": "microbiome",
-   "authors_asking": 76,
-   "examples": [
-    {
-     "pmid": "35107058",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Exercise intensity had a distinct effect on gut microbiome abundance and metabolic function, without impacting short-chain fatty acid output.HighlightsEvidence of exercise effect on gut microbiome outcomes is limited to healthy and athletic populationsIn low active people with type 2 diabetes, diffe"
-    },
-    {
-     "pmid": "36008102",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Gut-derived serotonin secretion is a microbiota-influenced trait49 that has been shown to impact glucose regulation50 and gut morphology.51 In addition, while we showed that the human microbiota from women could transmit changes in blood glucose in female mice, any sex-dependent effect in males is n"
-    },
-    {
-     "pmid": "36411560",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Few studies have been done to assess the impact of gut microbiota on human."
-    },
-    {
-     "pmid": "36674452",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further research is needed to clarify the intricate link between vitamin D, microbiota, and cardiometabolic diseases."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "x:Diabetic Nephropathies",
-   "method": "cohort",
-   "authors_asking": 76,
-   "examples": [
-    {
-     "pmid": "36271990",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "This panel of biomarkers now warrants further validation on large-scale longitudinal studies involving type 1 and type 2 diabetes populations before the transition to clinical routine."
-    },
-    {
-     "pmid": "36824009",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Thus, further prospective studies are needed to explore the relationship between progesterone and DKD progression."
-    },
-    {
-     "pmid": "36901633",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "More prospective studies are needed to prove the causal relationship between them; (2) The lack of available vitamin indicators makes it difficult to verify the effects of drugs on vitamins."
-    },
-    {
-     "pmid": "37015210",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Since observational studies do not necessarily allow a conclusion on cause and effect, further studies are needed to investigate why the longitudinal outcome of patients with T2DM varies significantly across European countries."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "p:older",
+   "facet": "q:drug therapy",
    "method": "rct",
-   "authors_asking": 76,
+   "authors_asking": 225,
    "examples": [
     {
-     "pmid": "36508692",
+     "pmid": "35581701",
      "year": "2023",
      "source": "abstract",
-     "sentence": "Randomized controlled trials are warranted."
+     "sentence": "Further randomized clinical trials are needed to confirm these benefits especially among patients without DM."
     },
     {
-     "pmid": "37138539",
+     "pmid": "36047065",
      "year": "2023",
      "source": "abstract",
-     "sentence": "A randomized controlled trial is needed to confirm its effectiveness."
+     "sentence": "However, glycated hemoglobin (HbA1c) has not been evaluated in randomised controlled trials after taurine treatment for more than 12 weeks."
     },
     {
-     "pmid": "37268885",
+     "pmid": "36314281",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
+    },
+    {
+     "pmid": "36427372",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Further long-term randomized controlled trials are needed to evaluate the effect of SGLT2 inhibitors on clinically important outcomes, including mortality reduction, in solid organ transplant recipients."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "x:Hypoglycemic Agents",
+   "method": "cohort",
+   "authors_asking": 221,
+   "examples": [
+    {
+     "pmid": "35722684",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Furthermore, further biological studies and randomized controlled trials are needed to validate the findings of this study and to support the biological role of DM2 in the pathogenesis of OP."
+     "sentence": "Further prospective, well-designed, large studies are warranted to identify the clinical characteristics of ‘responders’ to empagliflozin."
     },
     {
-     "pmid": "37814592",
+     "pmid": "38361246",
      "year": "2024",
      "source": "abstract",
-     "sentence": "While a randomized clinical trial has been conducted to evaluate changes in skeletal muscle mass and function as well as those in cognitive function with SGLT2i use in older Japanese individuals with type 2 diabetes who are otherwise healthy, the safety of SGLT2is remains to be established among old"
+     "sentence": "Larger prospective studies are needed in this unique population."
+    },
+    {
+     "pmid": "38465586",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "Well-conducted observational and prospective studies are needed to determine the risk of pulmonary aspiration in persons receiving GLP-1 RA for the treatment of diabetes and obesity, as well as the short-term impact of discontinuing GLP-1 RA on glycemic control before elective procedures in persons "
+    },
+    {
+     "pmid": "38914437",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "Further prospective studies are needed to confirm the observed associations.Annals Early Access article."
+    }
+   ]
+  },
+  {
+   "disease": "HTN",
+   "facet": "q:blood",
+   "method": "cohort",
+   "authors_asking": 220,
+   "examples": [
+    {
+     "pmid": "37365746",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "PTX-3 is a promising biomarker of PH risk status in patients with SSc as well as a possible marker of precapillary PH, which should be validated in an external cohort."
+    },
+    {
+     "pmid": "38381171",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "However, longitudinal studies are needed to evaluate how FSTL1 could influence the association of PON1 activity and Hcys with CVD."
+    },
+    {
+     "pmid": "38711984",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Further prospective studies are required to confirm these findings."
+    },
+    {
+     "pmid": "38751368",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Therefore, further prospective studies are required."
     }
    ]
   },
@@ -1313,7 +1329,7 @@
    "disease": "CKD",
    "facet": "q:diagnosis",
    "method": "cohort",
-   "authors_asking": 76,
+   "authors_asking": 220,
    "examples": [
     {
      "pmid": "34227421",
@@ -1343,97 +1359,161 @@
   },
   {
    "disease": "T2D",
-   "facet": "q:metabolism",
+   "facet": "q:physiopathology",
    "method": "cohort",
-   "authors_asking": 75,
+   "authors_asking": 215,
    "examples": [
     {
-     "pmid": "37447401",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future studies should ideally employ a prospective randomized controlled design with a sufficiently long study duration, additional DAL markers (e.g., based on 24 h urine samples) as well as seminal fluid parameters."
-    },
-    {
-     "pmid": "37459623",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "However, further large cohort validation studies are needed."
-    },
-    {
-     "pmid": "37909396",
+     "pmid": "38215056",
      "year": "2024",
      "source": "fulltext",
-     "sentence": "Hence, future prospective investigations are warranted to minimize potential analysis bias from this retrospective study."
+     "sentence": "Although longitudinal studies are needed to further strengthen this notion, our data suggests that PhA may be useful for DPN screening or for identifying patient subgroups at risk for DPN to prevent further complications."
     },
     {
-     "pmid": "38065905",
-     "year": "2023",
+     "pmid": "38251792",
+     "year": "2024",
      "source": "fulltext",
-     "sentence": "However, to confirm and expand upon these findings regarding the influence of DPP-4 inhibitors on T cells in patients with diabetes and CKD, large-scale, randomized prospective studies will be essential."
+     "sentence": "Further prospective studies are warranted to confirm the role of the glycemia risk index in the progression of arterial stiffness and other macrovascular complications."
+    },
+    {
+     "pmid": "38600828",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "Longitudinal, multi-center studies are warranted to understand the underlying mechanisms."
+    },
+    {
+     "pmid": "38872969",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "To establish causality and better understand the longitudinal impact, further prospective studies are needed."
     }
    ]
   },
   {
-   "disease": "CKD",
-   "facet": "q:physiopathology",
+   "disease": "DEP",
+   "facet": "q:epidemiology",
    "method": "cohort",
-   "authors_asking": 74,
+   "authors_asking": 209,
    "examples": [
     {
-     "pmid": "37439126",
+     "pmid": "35665850",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Additional studies using artificial muscle stimulation testing in a larger CKD cohort are needed to determine the origin of these findings."
+     "sentence": "Altogether, our findings support the need for additional research in a larger cohort on the interactions between poorly controlled pain, depression symptoms—not necessarily a diagnosis only—and quality of childbirth recovery in new mothers."
     },
     {
-     "pmid": "37952094",
-     "year": "2024",
+     "pmid": "37156273",
+     "year": "2023",
      "source": "abstract",
-     "sentence": "Early recognition and improvement of mild kidney function or sarcopenia in older people may reduce mortality risk but would require more prospective confirmation."
+     "sentence": "Analyses were cross-sectional and in middle-/older aged adults: comparison with longitudinal investigations and younger cohorts is necessary."
     },
     {
-     "pmid": "38315278",
-     "year": "2024",
+     "pmid": "37227837",
+     "year": "2023",
      "source": "fulltext",
-     "sentence": "Second, considering that the current study is derived from a single center cohort, further large-scale, multicenter studies are required to validate the present findings."
+     "sentence": "Previous research has examined DIF on measures of depressive symptoms in other racial and ethnic groups (e.g., Di Florio et al., 2017; Mellick et al., 2019), and future work should explore similar questions in longitudinal, postpartum samples."
     },
     {
-     "pmid": "38427073",
-     "year": "2024",
+     "pmid": "37441650",
+     "year": "2023",
      "source": "fulltext",
-     "sentence": "In conclusion, our study supports the monitoring of both CysC and Cr post-transplant, which should be validated in future prospective, multicenter clinical trials."
+     "sentence": "Future research should explore longitudinal associations between these factors and mental health outcomes, as well as potential mediators and moderators of these relationships."
     }
    ]
   },
   {
    "disease": "T2D",
-   "facet": "x:Cardiovascular Diseases",
+   "facet": "x:Diabetic Nephropathies",
    "method": "cohort",
-   "authors_asking": 73,
+   "authors_asking": 206,
    "examples": [
     {
-     "pmid": "36610322",
+     "pmid": "36271990",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "This panel of biomarkers now warrants further validation on large-scale longitudinal studies involving type 1 and type 2 diabetes populations before the transition to clinical routine."
+    },
+    {
+     "pmid": "36824009",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Thus, further prospective studies are needed to explore the relationship between progesterone and DKD progression."
+    },
+    {
+     "pmid": "36901633",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "More prospective studies are needed to prove the causal relationship between them; (2) The lack of available vitamin indicators makes it difficult to verify the effects of drugs on vitamins."
+    },
+    {
+     "pmid": "37015210",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Since observational studies do not necessarily allow a conclusion on cause and effect, further studies are needed to investigate why the longitudinal outcome of patients with T2DM varies significantly across European countries."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "x:Blood Glucose",
+   "method": "cohort",
+   "authors_asking": 197,
+   "examples": [
+    {
+     "pmid": "36698056",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further prospective studies are needed to analyze the potential pathophysiological mechanism of this correlation."
+    },
+    {
+     "pmid": "37580856",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "In future, high‐quality and prospective studies are required to investigate the true diagnostic efficacy of blood GV indicators for postoperative outcomes and their applicability in clinical practice and to conduct in‐depth research on the role of strict blood glucose control in reducing the inciden"
+    },
+    {
+     "pmid": "38225901",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Moreover, our analysis was confined to the aged in a Chinese community cohort and it is unclear whether our results could apply to other populations."
+    },
+    {
+     "pmid": "38251792",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Further prospective studies are warranted to confirm the role of the glycemia risk index in the progression of arterial stiffness and other macrovascular complications."
+    }
+   ]
+  },
+  {
+   "disease": "DEP",
+   "facet": "q:psychology",
+   "method": "cohort",
+   "authors_asking": 197,
+   "examples": [
+    {
+     "pmid": "36624694",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "If this is the case, longer-term prospective studies will be needed to trace out important long-term causal pathways."
+    },
+    {
+     "pmid": "36863245",
      "year": "2023",
      "source": "abstract",
-     "sentence": "Further prospective studies are needed to examine the impact of GLP-1RAs on PAD-related incidents including major adverse limb events, lower limb amputations and revascularization procedures."
+     "sentence": "The joint impact of maternal mental health and infant temperament on maternal postnatal bonding remains unclear, with limited research reporting longitudinal data."
     },
     {
-     "pmid": "36695299",
+     "pmid": "37146651",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Only a single time point was assessed and therefore future longitudinal studies are warranted."
+     "sentence": "Future work should assess these constructs over time and use longitudinal mediation to better characterize pathways between childhood trauma exposure, postpartum depression symptoms, and the two high-risk eating phenotypes in postpartum women."
     },
     {
-     "pmid": "36904197",
+     "pmid": "37227837",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Further prospective and experimental studies are warranted to confirm these findings and clarify the underlying mechanisms of these metals on CVD and all-cause mortality among individuals with T2D."
-    },
-    {
-     "pmid": "36979403",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Thus, further large-scale prospective studies are needed to confirm the associations between RemL-C and clinical parameters in patients with T2DM."
+     "sentence": "Previous research has examined DIF on measures of depressive symptoms in other racial and ethnic groups (e.g., Di Florio et al., 2017; Mellick et al., 2019), and future work should explore similar questions in longitudinal, postpartum samples."
     }
    ]
   },
@@ -1441,7 +1521,7 @@
    "disease": "DEP",
    "facet": "p:older",
    "method": "cohort",
-   "authors_asking": 70,
+   "authors_asking": 191,
    "examples": [
     {
      "pmid": "34958613",
@@ -1470,98 +1550,194 @@
    ]
   },
   {
-   "disease": "OA",
-   "facet": "q:epidemiology",
+   "disease": "HTN",
+   "facet": "x:Cardiovascular Diseases",
    "method": "cohort",
-   "authors_asking": 68,
+   "authors_asking": 185,
    "examples": [
     {
-     "pmid": "36645015",
+     "pmid": "36662790",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Similarly, the term ‘clinical knee OA’ was used to describe the partial application of the Luyten et al. 12 criteria in our sample to be consistent with previous published work from our cohort.30 However, this may also be described as early knee OA symptoms and is consistent with the heterogeneity i"
+     "sentence": "Further prospective population-based and mechanistic studies are needed to validate our findings."
     },
     {
-     "pmid": "36683031",
+     "pmid": "36729898",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "Furthermore, a uniform exercise testing protocol, a position statement by leading experts to unify the definition of HRE, and prospective studies are warranted to confirm these cut-offs and the associated morbidity and mortality."
+    },
+    {
+     "pmid": "36750741",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Our results may seemingly suggest that current therapies are sub-optimal and that lifestyle behaviour change may be neglected, but longitudinal research is needed to corroborate these hypotheses."
+     "sentence": "Lastly, the current study did not include other potentially important covariates, such as physical activity, diet, and socioeconomic status, which may significantly impact growth patterns and BP levels during this pivotal stage of development.73-76 Future research should examine the relationship bet"
     },
     {
-     "pmid": "36809693",
+     "pmid": "36864195",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Since this is a result from a cohort of Asian CKD patients, the present study warrants further investigation for patients of non-Caucasian ethnicity."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "q:complications",
+   "method": "rct",
+   "authors_asking": 185,
+   "examples": [
+    {
+     "pmid": "35833320",
+     "year": "2025",
+     "source": "abstract",
+     "sentence": "However, data is still limited and randomised controlled trials are needed to further explore this interesting potential."
+    },
+    {
+     "pmid": "36314281",
      "year": "2023",
      "source": "abstract",
-     "sentence": "It is unclear whether running volume is associated with increased knee osteoarthritis prevalence, future large-scale, high quality prospective studies are required."
+     "sentence": "Further adequately powered and high-quality randomized controlled trials are warranted for conclusive findings."
     },
     {
-     "pmid": "36890196",
+     "pmid": "36480102",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Prospective randomized clinical trials are recommended for further elucidation of long-term outcomes."
+    },
+    {
+     "pmid": "36502891",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "However, although NHANES is a representative sample of the general population in the United States, this is a cross-sectional study, which requires further validation of the effect of smoking on OA in prospective studies."
+     "sentence": "More randomized clinical trials are still needed to confirm the results of our study."
     }
    ]
   },
   {
    "disease": "T2D",
    "facet": "p:older",
-   "method": "cross_sectional",
-   "authors_asking": 66,
+   "method": "rct",
+   "authors_asking": 181,
    "examples": [
     {
-     "pmid": "36130856",
+     "pmid": "36508692",
      "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future research should consider the neighborhood context of adults with VI in other public administrative claims databases or in nationally representative survey data."
+     "source": "abstract",
+     "sentence": "Randomized controlled trials are warranted."
     },
     {
-     "pmid": "36732517",
+     "pmid": "37138539",
      "year": "2023",
-     "source": "fulltext",
-     "sentence": "As the effects of antibiotic treatments can last longer time, our findings should be further validated in other large cohorts that surveyed the long-term antibiotics use (>6 months)."
+     "source": "abstract",
+     "sentence": "A randomized controlled trial is needed to confirm its effectiveness."
     },
     {
-     "pmid": "36904289",
+     "pmid": "37268885",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Because cross-sectional studies and primary urine sampling reflect long-term antibiotic exposure, more prospective studies and experimental studies are needed to further explore these associations and their underlying mechanisms."
+     "sentence": "Furthermore, further biological studies and randomized controlled trials are needed to validate the findings of this study and to support the biological role of DM2 in the pathogenesis of OP."
     },
     {
-     "pmid": "37634057",
+     "pmid": "37814592",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "While a randomized clinical trial has been conducted to evaluate changes in skeletal muscle mass and function as well as those in cognitive function with SGLT2i use in older Japanese individuals with type 2 diabetes who are otherwise healthy, the safety of SGLT2is remains to be established among old"
+    }
+   ]
+  },
+  {
+   "disease": "OA",
+   "facet": "q:surgery",
+   "method": "cohort",
+   "authors_asking": 179,
+   "examples": [
+    {
+     "pmid": "34601628",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Firstly, due to the cross-sectional design, further research is required to investigate whether modulating thyroid function can potentially improve the severity and prognosis of DR."
+     "sentence": "Moreover, further investigations are required not only in larger patient groups but also prospectively to assess pre- to post-operative kinematic changes."
+    },
+    {
+     "pmid": "36476176",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Prospective studies are needed to identify the full range of factors that may contribute to high rates of loss to follow-up after TJA, which should be of concern to researchers, clinicians, and hospitals."
+    },
+    {
+     "pmid": "36540945",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Future studies should focus on assessing factors influencing the RTW after PIP arthroplasty in a larger cohort."
+    },
+    {
+     "pmid": "36724578",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "More extensive prospective studies are required to investigate gait function further with the help of wearable sensors in patients with knee osteoarthritis."
+    }
+   ]
+  },
+  {
+   "disease": "HTN",
+   "facet": "p:pregnancy",
+   "method": "cohort",
+   "authors_asking": 178,
+   "examples": [
+    {
+     "pmid": "35754336",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "The findings should be investigated more thoroughly in a larger cohort, particularly in women at risk for Preeclampsia, as this cohort of participants were generally low-risk, with no prior history of Preeclampsia, and no pre-existing hypertension or other medical comorbidities."
+    },
+    {
+     "pmid": "36597834",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Prospective studies are needed to guide delivery timing in patients with preeclampsia and elevated liver enzymes."
+    },
+    {
+     "pmid": "36683415",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Along the same lines, cohort sizes of the different groups may not be representative of the general population and warrant further larger scale studies examining the utility of FN and JMJD6 in PE at different gestational time points throughout pregnancy."
+    },
+    {
+     "pmid": "36695898",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Whether or not this association is causal should be evaluated in prospective studies."
     }
    ]
   },
   {
    "disease": "T2D",
-   "facet": "q:psychology",
+   "facet": "x:Cardiovascular Diseases",
    "method": "cohort",
-   "authors_asking": 66,
+   "authors_asking": 170,
    "examples": [
     {
-     "pmid": "36549506",
+     "pmid": "36610322",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Further prospective studies are needed to examine the impact of GLP-1RAs on PAD-related incidents including major adverse limb events, lower limb amputations and revascularization procedures."
+    },
+    {
+     "pmid": "36695299",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Future studies will evaluate the directionality of these relationships longitudinally and will examine potential differences in emotional distress over time across GRADE treatment arms."
+     "sentence": "Only a single time point was assessed and therefore future longitudinal studies are warranted."
     },
     {
-     "pmid": "36597936",
+     "pmid": "36904197",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Future research should focus on bridging this gap through longitudinal research and intervention studies targeting sleep problems in T2D patients with the goal of improving QoL."
+     "sentence": "Further prospective and experimental studies are warranted to confirm these findings and clarify the underlying mechanisms of these metals on CVD and all-cause mortality among individuals with T2D."
     },
     {
-     "pmid": "38701667",
-     "year": "2024",
+     "pmid": "36979403",
+     "year": "2023",
      "source": "fulltext",
-     "sentence": "Future research should also consider longitudinal trajectories of change in parameters of insulin dysregulation, so as to identify threshold effects or inflection points of risk for cognitive impairment in people with pre-diabetes."
-    },
-    {
-     "pmid": "38813430",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "To establish the chronological order of these associations, longitudinal studies are warranted."
+     "sentence": "Thus, further large-scale prospective studies are needed to confirm the associations between RemL-C and clinical parameters in patients with T2DM."
     }
    ]
   },
@@ -1569,7 +1745,7 @@
    "disease": "T2D",
    "facet": "q:metabolism",
    "method": "animal_model",
-   "authors_asking": 65,
+   "authors_asking": 169,
    "examples": [
     {
      "pmid": "36625462",
@@ -1599,33 +1775,129 @@
   },
   {
    "disease": "T2D",
-   "facet": "x:Hypoglycemic Agents",
-   "method": "cohort",
-   "authors_asking": 62,
+   "facet": "x:Gastrointestinal Microbiome",
+   "method": "microbiome",
+   "authors_asking": 166,
    "examples": [
     {
-     "pmid": "35722684",
+     "pmid": "35107058",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Exercise intensity had a distinct effect on gut microbiome abundance and metabolic function, without impacting short-chain fatty acid output.HighlightsEvidence of exercise effect on gut microbiome outcomes is limited to healthy and athletic populationsIn low active people with type 2 diabetes, diffe"
+    },
+    {
+     "pmid": "36008102",
      "year": "2023",
      "source": "fulltext",
-     "sentence": "Further prospective, well-designed, large studies are warranted to identify the clinical characteristics of ‘responders’ to empagliflozin."
+     "sentence": "Gut-derived serotonin secretion is a microbiota-influenced trait49 that has been shown to impact glucose regulation50 and gut morphology.51 In addition, while we showed that the human microbiota from women could transmit changes in blood glucose in female mice, any sex-dependent effect in males is n"
     },
     {
-     "pmid": "38361246",
+     "pmid": "36411560",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Few studies have been done to assess the impact of gut microbiota on human."
+    },
+    {
+     "pmid": "36674452",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further research is needed to clarify the intricate link between vitamin D, microbiota, and cardiometabolic diseases."
+    }
+   ]
+  },
+  {
+   "disease": "CKD",
+   "facet": "q:etiology",
+   "method": "cohort",
+   "authors_asking": 166,
+   "examples": [
+    {
+     "pmid": "36864195",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Since this is a result from a cohort of Asian CKD patients, the present study warrants further investigation for patients of non-Caucasian ethnicity."
+    },
+    {
+     "pmid": "36926340",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "More extensive and prospective studies are needed in the future."
+    },
+    {
+     "pmid": "36986174",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Prospective cohort studies are warranted to confirm our results."
+    },
+    {
+     "pmid": "37008943",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "In conclusion, our results revealed that there is a causal relationship between PCOS and CKD, but whether this causal relationship is direct or indirect is still unclear, large-scale prospective cohort studies are needed to validate the preliminary findings of our study, and even more basic experime"
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "q:psychology",
+   "method": "cohort",
+   "authors_asking": 165,
+   "examples": [
+    {
+     "pmid": "36549506",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future studies will evaluate the directionality of these relationships longitudinally and will examine potential differences in emotional distress over time across GRADE treatment arms."
+    },
+    {
+     "pmid": "36597936",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future research should focus on bridging this gap through longitudinal research and intervention studies targeting sleep problems in T2D patients with the goal of improving QoL."
+    },
+    {
+     "pmid": "38701667",
      "year": "2024",
-     "source": "abstract",
-     "sentence": "Larger prospective studies are needed in this unique population."
+     "source": "fulltext",
+     "sentence": "Future research should also consider longitudinal trajectories of change in parameters of insulin dysregulation, so as to identify threshold effects or inflection points of risk for cognitive impairment in people with pre-diabetes."
     },
     {
-     "pmid": "38465586",
-     "year": "2025",
-     "source": "abstract",
-     "sentence": "Well-conducted observational and prospective studies are needed to determine the risk of pulmonary aspiration in persons receiving GLP-1 RA for the treatment of diabetes and obesity, as well as the short-term impact of discontinuing GLP-1 RA on glycemic control before elective procedures in persons "
-    },
-    {
-     "pmid": "38914437",
+     "pmid": "38813430",
      "year": "2024",
-     "source": "abstract",
-     "sentence": "Further prospective studies are needed to confirm the observed associations.Annals Early Access article."
+     "source": "fulltext",
+     "sentence": "To establish the chronological order of these associations, longitudinal studies are warranted."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "x:Diabetic Retinopathy",
+   "method": "cohort",
+   "authors_asking": 156,
+   "examples": [
+    {
+     "pmid": "36734963",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "The value of chromatic perimetry for patient selection and outcome assessment remains to be determined in longitudinal trials."
+    },
+    {
+     "pmid": "36811237",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Further prospective studies are necessary to confirm these results and to identify the mechanisms underlying associations between DHEA and diabetic microvascular complications."
+    },
+    {
+     "pmid": "36901633",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "More prospective studies are needed to prove the causal relationship between them; (2) The lack of available vitamin indicators makes it difficult to verify the effects of drugs on vitamins."
+    },
+    {
+     "pmid": "36908480",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "We expect more prospective studies on these factors to be explored and included them to update our model in the future."
     }
    ]
   },
@@ -1633,7 +1905,7 @@
    "disease": "T2D",
    "facet": "q:therapy",
    "method": "cohort",
-   "authors_asking": 62,
+   "authors_asking": 155,
    "examples": [
     {
      "pmid": "36726463",
@@ -1662,74 +1934,10 @@
    ]
   },
   {
-   "disease": "DEP",
-   "facet": "q:epidemiology",
-   "method": "cohort",
-   "authors_asking": 61,
-   "examples": [
-    {
-     "pmid": "35665850",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Altogether, our findings support the need for additional research in a larger cohort on the interactions between poorly controlled pain, depression symptoms—not necessarily a diagnosis only—and quality of childbirth recovery in new mothers."
-    },
-    {
-     "pmid": "37227837",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Previous research has examined DIF on measures of depressive symptoms in other racial and ethnic groups (e.g., Di Florio et al., 2017; Mellick et al., 2019), and future work should explore similar questions in longitudinal, postpartum samples."
-    },
-    {
-     "pmid": "37903136",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future research could adopt a prospective study design, cover a wider group of Chinese women and take into account family support, mental impact, and socioeconomic factors during the DTM period."
-    },
-    {
-     "pmid": "37932648",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "We further showed that a relatively high percentage of this cohort developed persistent pain and/or PPD, indicating the need for more research in this area and the need for longitudinal analyses of neuroinflammation in the context of persistent pain or PPD development."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "p:pregnancy",
-   "method": "cohort",
-   "authors_asking": 60,
-   "examples": [
-    {
-     "pmid": "35754336",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "The findings should be investigated more thoroughly in a larger cohort, particularly in women at risk for Preeclampsia, as this cohort of participants were generally low-risk, with no prior history of Preeclampsia, and no pre-existing hypertension or other medical comorbidities."
-    },
-    {
-     "pmid": "36597834",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Prospective studies are needed to guide delivery timing in patients with preeclampsia and elevated liver enzymes."
-    },
-    {
-     "pmid": "36683415",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Along the same lines, cohort sizes of the different groups may not be representative of the general population and warrant further larger scale studies examining the utility of FN and JMJD6 in PE at different gestational time points throughout pregnancy."
-    },
-    {
-     "pmid": "36695898",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Whether or not this association is causal should be evaluated in prospective studies."
-    }
-   ]
-  },
-  {
    "disease": "OA",
    "facet": "q:diagnostic imaging",
    "method": "cohort",
-   "authors_asking": 60,
+   "authors_asking": 150,
    "examples": [
     {
      "pmid": "36379393",
@@ -1759,9 +1967,265 @@
   },
   {
    "disease": "T2D",
+   "facet": "p:older",
+   "method": "cross_sectional",
+   "authors_asking": 149,
+   "examples": [
+    {
+     "pmid": "36130856",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future research should consider the neighborhood context of adults with VI in other public administrative claims databases or in nationally representative survey data."
+    },
+    {
+     "pmid": "36732517",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "As the effects of antibiotic treatments can last longer time, our findings should be further validated in other large cohorts that surveyed the long-term antibiotics use (>6 months)."
+    },
+    {
+     "pmid": "36904289",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Because cross-sectional studies and primary urine sampling reflect long-term antibiotic exposure, more prospective studies and experimental studies are needed to further explore these associations and their underlying mechanisms."
+    },
+    {
+     "pmid": "37634057",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Firstly, due to the cross-sectional design, further research is required to investigate whether modulating thyroid function can potentially improve the severity and prognosis of DR."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "q:genetics",
+   "method": "cohort",
+   "authors_asking": 148,
+   "examples": [
+    {
+     "pmid": "36833435",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Cohort studies are very valuable due to the fact that they enable testing different interesting research hypotheses; however, ideally, they should be confirmed in prospective studies to confirm the causality of some factor (gene or gene marker)."
+    },
+    {
+     "pmid": "37049500",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "However, prospective studies are warranted to verify these associations."
+    },
+    {
+     "pmid": "37223012",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "However, prospective studies are needed to confirm these findings and explain the role of these genes in the risk of developing prediabetes and type 2 diabetes mellitus."
+    },
+    {
+     "pmid": "37282546",
+     "year": "2024",
+     "source": "abstract",
+     "sentence": "More longitudinal studies and randomised trials are required before clinical recommendations can be made."
+    }
+   ]
+  },
+  {
+   "disease": "OA",
+   "facet": "q:epidemiology",
+   "method": "cohort",
+   "authors_asking": 143,
+   "examples": [
+    {
+     "pmid": "36645015",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Similarly, the term ‘clinical knee OA’ was used to describe the partial application of the Luyten et al. 12 criteria in our sample to be consistent with previous published work from our cohort.30 However, this may also be described as early knee OA symptoms and is consistent with the heterogeneity i"
+    },
+    {
+     "pmid": "36683031",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Our results may seemingly suggest that current therapies are sub-optimal and that lifestyle behaviour change may be neglected, but longitudinal research is needed to corroborate these hypotheses."
+    },
+    {
+     "pmid": "36809693",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "It is unclear whether running volume is associated with increased knee osteoarthritis prevalence, future large-scale, high quality prospective studies are required."
+    },
+    {
+     "pmid": "36890196",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "However, although NHANES is a representative sample of the general population in the United States, this is a cross-sectional study, which requires further validation of the effect of smoking on OA in prospective studies."
+    }
+   ]
+  },
+  {
+   "disease": "HTN",
+   "facet": "p:older",
+   "method": "rct",
+   "authors_asking": 137,
+   "examples": [
+    {
+     "pmid": "36860390",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Due to methodological limitations, further research prospective studies or well-designed randomized controlled trials are needed to confirm the causal association."
+    },
+    {
+     "pmid": "37930066",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Furthermore, our results suggest that excessively low achieved DBP levels of <70 mm Hg could paradoxically enhance CVD risk, albeit further evaluation in randomized controlled trials is required to rule out reverse causality."
+    },
+    {
+     "pmid": "38223134",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "We conducted a retrospective study, the collected data may have selection and recall biases, and further prospective randomized controlled trials are needed to verify our findings."
+    },
+    {
+     "pmid": "38300966",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Further studies investigating treatment-related adverse events or quality of life, long-term randomized trials including a more representative patient sample, and meta-analyses of individual patient data from clinical trials will be needed to identify subgroups of patients who are likely to benefit "
+    }
+   ]
+  },
+  {
+   "disease": "HTN",
+   "facet": "q:epidemiology",
+   "method": "cross_sectional",
+   "authors_asking": 134,
+   "examples": [
+    {
+     "pmid": "35396539",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Because this study was a cross-sectional design, future prospective studies are needed to confirm these findings."
+    },
+    {
+     "pmid": "36401011",
+     "year": "2023",
+     "source": "abstract",
+     "sentence": "Considering the limitations of our cross-sectional study with the small sample, further prospective studies are necessary to validate our findings."
+    },
+    {
+     "pmid": "36724744",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "However, it is uncertain whether hypokalemia is a risk factor for albuminuria because our study was a cross-sectional investigation."
+    },
+    {
+     "pmid": "36828662",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "First, it is necessary to highlight that this study had a cross-sectional design, which only permits association, but not causality, to be established among different variables."
+    }
+   ]
+  },
+  {
+   "disease": "OA",
+   "facet": "q:metabolism",
+   "method": "animal_model",
+   "authors_asking": 134,
+   "examples": [
+    {
+     "pmid": "36495056",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "In addition, because this study was a preliminary investigative study at the cellular level and in an animal model of OA, clinical trials are still needed to further verify the preventive and therapeutic effects of AS on OA."
+    },
+    {
+     "pmid": "36765372",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "The exact mechanisms behind this decreased threshold for exercise in persons with or at risk of OA remain to be elucidated; however, in vivo studies of mice which have undergone surgical destabilization of the medial meniscus (DMM) showed that joint loading and especially shear stress induced OA [33"
+    },
+    {
+     "pmid": "36896597",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Although several studies have estimated 7α,25-DHC levels in mouse liver and plasma to be 4.7 ng/g and 0.5 ng/ml, respectively, and 0.4 ng/ml in human plasma (Sun and Liu, 2015), the level of 7α,25-DHC during OA remains unknown."
+    },
+    {
+     "pmid": "37550003",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future studies would be needed to examine for differences in female mice."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "p:child",
+   "method": "cohort",
+   "authors_asking": 130,
+   "examples": [
+    {
+     "pmid": "36695022",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Multiyear prospective research is required in the future to verify the causality between stigmatic status and glycemic outcome over time."
+    },
+    {
+     "pmid": "36695299",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Only a single time point was assessed and therefore future longitudinal studies are warranted."
+    },
+    {
+     "pmid": "36918070",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "We suggest future studies should employ longitudinal designs that account for 1) neighborhood-level characteristics, 2) the cumulative effect of residing in a neighborhood, 3) physical and social changes within the neighborhood environment, and 4) residential mobility among participants."
+    },
+    {
+     "pmid": "36949507",
+     "year": "2023",
+     "source": "fulltext",
+     "sentence": "Future large multicentre prospective research is recommended to help clarify causality on associations between mental health, QoL and any barriers in people with T2DM involving individuals from different cultural backgrounds."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
+   "facet": "x:Biomarkers",
+   "method": "cohort",
+   "authors_asking": 123,
+   "examples": [
+    {
+     "pmid": "38685054",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Therefore, the results of our study should be confirmed in a multicenter, prospective study."
+    },
+    {
+     "pmid": "38843864",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Additional research is warranted to establish conclusive findings, as prior investigations have employed non-optimal techniques for assessing insulin resistance and have been limited in sample size. 14 Future studies should employ more accurate methodologies and expand the study cohort."
+    },
+    {
+     "pmid": "38909127",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Finally, due to data scarcity, the selected cohort included all participants without T2DM, which should be investigated in future studies with the availability of a larger and more specific cohort to provide targeted insights."
+    },
+    {
+     "pmid": "38951808",
+     "year": "2024",
+     "source": "fulltext",
+     "sentence": "Additional prospective studies are needed to confirm our findings beyond the population undergoing health screenings."
+    }
+   ]
+  },
+  {
+   "disease": "T2D",
    "facet": "q:microbiology",
    "method": "microbiome",
-   "authors_asking": 56,
+   "authors_asking": 122,
    "examples": [
     {
      "pmid": "35675471",
@@ -1791,169 +2255,9 @@
   },
   {
    "disease": "T2D",
-   "facet": "q:physiopathology",
-   "method": "cohort",
-   "authors_asking": 56,
-   "examples": [
-    {
-     "pmid": "38215056",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Although longitudinal studies are needed to further strengthen this notion, our data suggests that PhA may be useful for DPN screening or for identifying patient subgroups at risk for DPN to prevent further complications."
-    },
-    {
-     "pmid": "38251792",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are warranted to confirm the role of the glycemia risk index in the progression of arterial stiffness and other macrovascular complications."
-    },
-    {
-     "pmid": "38600828",
-     "year": "2024",
-     "source": "abstract",
-     "sentence": "Longitudinal, multi-center studies are warranted to understand the underlying mechanisms."
-    },
-    {
-     "pmid": "38872969",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "To establish causality and better understand the longitudinal impact, further prospective studies are needed."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "q:epidemiology",
-   "method": "cross_sectional",
-   "authors_asking": 55,
-   "examples": [
-    {
-     "pmid": "35396539",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Because this study was a cross-sectional design, future prospective studies are needed to confirm these findings."
-    },
-    {
-     "pmid": "36401011",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Considering the limitations of our cross-sectional study with the small sample, further prospective studies are necessary to validate our findings."
-    },
-    {
-     "pmid": "36724744",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "However, it is uncertain whether hypokalemia is a risk factor for albuminuria because our study was a cross-sectional investigation."
-    },
-    {
-     "pmid": "36828662",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "First, it is necessary to highlight that this study had a cross-sectional design, which only permits association, but not causality, to be established among different variables."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "p:older",
-   "method": "rct",
-   "authors_asking": 55,
-   "examples": [
-    {
-     "pmid": "36860390",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Due to methodological limitations, further research prospective studies or well-designed randomized controlled trials are needed to confirm the causal association."
-    },
-    {
-     "pmid": "37930066",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Furthermore, our results suggest that excessively low achieved DBP levels of <70 mm Hg could paradoxically enhance CVD risk, albeit further evaluation in randomized controlled trials is required to rule out reverse causality."
-    },
-    {
-     "pmid": "38223134",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "We conducted a retrospective study, the collected data may have selection and recall biases, and further prospective randomized controlled trials are needed to verify our findings."
-    },
-    {
-     "pmid": "38300966",
-     "year": "2024",
-     "source": "fulltext",
-     "sentence": "Further studies investigating treatment-related adverse events or quality of life, long-term randomized trials including a more representative patient sample, and meta-analyses of individual patient data from clinical trials will be needed to identify subgroups of patients who are likely to benefit "
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "q:genetics",
-   "method": "cohort",
-   "authors_asking": 54,
-   "examples": [
-    {
-     "pmid": "36833435",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Cohort studies are very valuable due to the fact that they enable testing different interesting research hypotheses; however, ideally, they should be confirmed in prospective studies to confirm the causality of some factor (gene or gene marker)."
-    },
-    {
-     "pmid": "37049500",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "However, prospective studies are warranted to verify these associations."
-    },
-    {
-     "pmid": "37223012",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "However, prospective studies are needed to confirm these findings and explain the role of these genes in the risk of developing prediabetes and type 2 diabetes mellitus."
-    },
-    {
-     "pmid": "37282546",
-     "year": "2024",
-     "source": "abstract",
-     "sentence": "More longitudinal studies and randomised trials are required before clinical recommendations can be made."
-    }
-   ]
-  },
-  {
-   "disease": "DEP",
-   "facet": "x:Depression",
-   "method": "cohort",
-   "authors_asking": 53,
-   "examples": [
-    {
-     "pmid": "36106616",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "More studies are warranted to further investigate this multifaceted relationship, including longitudinal studies with standardised methodology, a larger sample size and detailed supplement usage."
-    },
-    {
-     "pmid": "36696871",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective research is required to confirm these ideas."
-    },
-    {
-     "pmid": "37072448",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further research is needed in longitudinal studies, such as which connections are involved in the development of MDD."
-    },
-    {
-     "pmid": "37156273",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "Analyses were cross-sectional and in middle-/older aged adults: comparison with longitudinal investigations and younger cohorts is necessary."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
    "facet": "q:complications",
    "method": "cross_sectional",
-   "authors_asking": 52,
+   "authors_asking": 120,
    "examples": [
     {
      "pmid": "36130856",
@@ -1978,166 +2282,6 @@
      "year": "2023",
      "source": "fulltext",
      "sentence": "Furthermore, the cross-sectional design of the study did not allow causal inferences to be made, so further studies on a larger number of individuals and different cohorts are needed."
-    }
-   ]
-  },
-  {
-   "disease": "DEP",
-   "facet": "q:psychology",
-   "method": "cohort",
-   "authors_asking": 52,
-   "examples": [
-    {
-     "pmid": "36863245",
-     "year": "2023",
-     "source": "abstract",
-     "sentence": "The joint impact of maternal mental health and infant temperament on maternal postnatal bonding remains unclear, with limited research reporting longitudinal data."
-    },
-    {
-     "pmid": "37146651",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future work should assess these constructs over time and use longitudinal mediation to better characterize pathways between childhood trauma exposure, postpartum depression symptoms, and the two high-risk eating phenotypes in postpartum women."
-    },
-    {
-     "pmid": "37227837",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Previous research has examined DIF on measures of depressive symptoms in other racial and ethnic groups (e.g., Di Florio et al., 2017; Mellick et al., 2019), and future work should explore similar questions in longitudinal, postpartum samples."
-    },
-    {
-     "pmid": "37365599",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further studies will be needed to examine how autistic traits are related to longitudinal changes in anxiety/depression and mother–infant bonding from pregnancy to several months or several years postpartum."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "x:Diabetes Mellitus",
-   "method": "cohort",
-   "authors_asking": 51,
-   "examples": [
-    {
-     "pmid": "36323395",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "These data suggest that further longitudinal or interventional studies are warranted to explore whether gardening could be employed to improve the health of older adults."
-    },
-    {
-     "pmid": "36653051",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "We excluded populations aged <35 and >74 years which may have limited information on early life exposure.19 (2) Due to a low percentage of male participants in the cohort, which mainly resulted from the outflow of the male labour force and lower participation rate from men; thus, age- and sex-standa"
-    },
-    {
-     "pmid": "36662790",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective population-based and mechanistic studies are needed to validate our findings."
-    },
-    {
-     "pmid": "36662845",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further investigations especially longitudinal studies are needed to get deep insights into the prevalence and risk factors of dyslipidemia among the Bangladeshi population."
-    }
-   ]
-  },
-  {
-   "disease": "OA",
-   "facet": "q:metabolism",
-   "method": "animal_model",
-   "authors_asking": 50,
-   "examples": [
-    {
-     "pmid": "36495056",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "In addition, because this study was a preliminary investigative study at the cellular level and in an animal model of OA, clinical trials are still needed to further verify the preventive and therapeutic effects of AS on OA."
-    },
-    {
-     "pmid": "36765372",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "The exact mechanisms behind this decreased threshold for exercise in persons with or at risk of OA remain to be elucidated; however, in vivo studies of mice which have undergone surgical destabilization of the medial meniscus (DMM) showed that joint loading and especially shear stress induced OA [33"
-    },
-    {
-     "pmid": "36896597",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Although several studies have estimated 7α,25-DHC levels in mouse liver and plasma to be 4.7 ng/g and 0.5 ng/ml, respectively, and 0.4 ng/ml in human plasma (Sun and Liu, 2015), the level of 7α,25-DHC during OA remains unknown."
-    },
-    {
-     "pmid": "37550003",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Future studies would be needed to examine for differences in female mice."
-    }
-   ]
-  },
-  {
-   "disease": "HTN",
-   "facet": "x:Diabetes Mellitus, Type 2",
-   "method": "cohort",
-   "authors_asking": 49,
-   "examples": [
-    {
-     "pmid": "36767932",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "The finding of the long persistence of IgM antibodies in some participants of the post-COVID-19 cohort warrants additional investigation, particularly the determination of whether the persistence of IgM is related to persistent infection with SARS-CoV-2."
-    },
-    {
-     "pmid": "36808709",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Forth, we were unable to investigate the chronological link between the UCPCR levels and the progression of coronary atherosclerosis due to the cross‐sectional nature of methodology; consequently, more longitudinal investigations are required."
-    },
-    {
-     "pmid": "36811237",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are necessary to confirm these results and to identify the mechanisms underlying associations between DHEA and diabetic microvascular complications."
-    },
-    {
-     "pmid": "36915073",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "In the future, multicenter, large sample and prospective studies are needed to further confirm the conclusions of this study."
-    }
-   ]
-  },
-  {
-   "disease": "T2D",
-   "facet": "x:Diabetic Retinopathy",
-   "method": "cohort",
-   "authors_asking": 49,
-   "examples": [
-    {
-     "pmid": "36734963",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "The value of chromatic perimetry for patient selection and outcome assessment remains to be determined in longitudinal trials."
-    },
-    {
-     "pmid": "36811237",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "Further prospective studies are necessary to confirm these results and to identify the mechanisms underlying associations between DHEA and diabetic microvascular complications."
-    },
-    {
-     "pmid": "36901633",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "More prospective studies are needed to prove the causal relationship between them; (2) The lack of available vitamin indicators makes it difficult to verify the effects of drugs on vitamins."
-    },
-    {
-     "pmid": "36908480",
-     "year": "2023",
-     "source": "fulltext",
-     "sentence": "We expect more prospective studies on these factors to be explored and included them to update our model in the future."
     }
    ]
   }
