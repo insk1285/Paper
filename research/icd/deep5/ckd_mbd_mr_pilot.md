@@ -1,6 +1,6 @@
 # CKD-MBD MR pilot: serum albumin <-> kidney function (eGFR)
 
-Status 2026-12-17 02:35 KST. Cloud session. East Asian pilot done; European pair in progress.
+Status 2026-12-17 02:50 KST. Cloud session. East Asian and European bidirectional pilots done.
 Scripts: `ckd_mbd_mr/scripts/`, instrument lists: `ckd_mbd_mr/instruments/`, raw MR output: `ckd_mbd_mr/mr*.txt`.
 
 ## Data used (all public summary statistics)
@@ -28,7 +28,7 @@ Variants absent from 1000G were dropped (same as PLINK). Autosomes only.
 | Albumin, BBJ | EAS | 4,519 | 95 | **27** | 65.5 | 30.3 |
 | eGFR, BBJ | EAS | 7,815 | 101 | **46** | 57.9 | 30.6 |
 | eGFR, CKDGen European | EUR | 23,061 | 123 | **202** | 73.3 | 29.7 |
-| Albumin, European | EUR | pending | | | | |
+| Albumin, European (GRCh38 lifted to 37) | EUR | 33,328 | 747 | **265** | 86.9 | 29.8 |
 
 All instruments have F > 29, so weak-instrument bias is not a concern at this stage.
 
@@ -68,6 +68,37 @@ Q = 430.4 on 40 df. No evidence for kidney function -> albumin.
 
 **Overlapping check (same cohort, biased toward observational): BBJ albumin -> BBJ eGFR**, 26 SNPs:
 IVW 0.061 (SE 0.040) p = 0.13; weighted median 0.057 (SE 0.029) p = 0.051; Egger -0.022 p = 0.84. Same direction.
+
+## European bidirectional MR (CKDGen excludes UK Biobank; albumin is EstBB + UKB)
+
+Possible small overlap: Estonian samples may sit in both. eGFR betas in CKDGen are on the ln(eGFR) scale; albumin per its
+file's unit.
+
+**Albumin (EUR) -> eGFR (CKDGen EUR)**, 247 SNPs, mean F 88.4
+
+| Method | Beta | SE | P |
+|---|---|---|---|
+| IVW | 0.0011 | 0.0041 | 0.78 |
+| Weighted median | -0.0025 | 0.0030 | 0.42 |
+| MR-Egger | 0.0019 | 0.0075 | 0.80 (intercept p = 0.90) |
+
+Q = 2009 on 246 df. Precise null: the IVW 95 % CI (-0.007 to 0.009 ln eGFR) excludes more than about a 1 % change in eGFR.
+
+**eGFR (CKDGen EUR) -> albumin (EUR)**, 195 SNPs, mean F 73.8
+
+| Method | Beta | SE | P |
+|---|---|---|---|
+| IVW | 0.053 | 0.131 | 0.69 |
+| Weighted median | -0.031 | 0.087 | 0.72 |
+| MR-Egger | -0.054 | 0.316 | 0.86 (intercept p = 0.71) |
+
+## Overall reading
+
+- Instruments are strong in both ancestries (all F > 29).
+- No robust causal effect of serum albumin on eGFR or of eGFR on albumin. The nominal East Asian albumin -> eGFR
+  signal (p = 0.02) is not replicated in Europeans, where the estimate is a tight null, and it fades without GCKR.
+- For the topic decision: an albumin -> kidney MR paper would likely be a well-powered null, possibly with an
+  ancestry-difference angle. That is publishable but weaker than a positive gap.
 
 ## Caveats
 
