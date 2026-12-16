@@ -11,7 +11,7 @@ Raw records stay in data/deep5/*.jsonl (not committed). analyze writes small sum
 files to research/icd/deep5/ that can be committed.
 """
 import argparse, collections as C, datetime as dt, gzip, json, os, re, sys, time
-import urllib.error, urllib.parse, urllib.request
+import http.client, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 try:
