@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-12-13",
+  "reviewed_on": "2026-12-17",
   "rules": [
     {
       "code": "A26",
@@ -28,6 +28,16 @@
         "15460335"
       ],
       "note": "Separate human disease from veterinary and model-only evidence."
+    },
+    {
+      "code": "A33",
+      "aliases": [
+        "tetanus neonatorum",
+        "neonatal tetanus"
+      ],
+      "route": "prevention_vs_treatment",
+      "hold_pmids": [],
+      "note": "Separate newborn disease from maternal immunization and prevention studies."
     },
     {
       "code": "A38",
@@ -105,6 +115,17 @@
       "note": "Do not equate chronic HBV, acute infection and vaccination."
     },
     {
+      "code": "B25",
+      "aliases": [
+        "cytomegaloviral disease",
+        "cytomegalovirus disease",
+        "CMV disease"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [],
+      "note": "Separate disease from serostatus or infection alone. Retain transplant setting."
+    },
+    {
       "code": "B41",
       "aliases": [
         "paracoccidioidomycosis"
@@ -112,6 +133,16 @@
       "route": "host_pathogen_scope",
       "hold_pmids": [],
       "note": "Distinguish fungal experimental findings from human outcomes."
+    },
+    {
+      "code": "B52",
+      "aliases": [
+        "Plasmodium malariae malaria",
+        "malaria due to Plasmodium malariae"
+      ],
+      "route": "host_pathogen_scope",
+      "hold_pmids": [],
+      "note": "Require species confirmation. Exclude other species and differential diagnoses."
     },
     {
       "code": "B72",
@@ -192,6 +223,17 @@
       "note": "Combined malnutrition phenotype, not all malnutrition."
     },
     {
+      "code": "E58",
+      "aliases": [
+        "dietary calcium deficiency"
+      ],
+      "route": "nutrition_intervention_scope",
+      "hold_pmids": [
+        "25320190"
+      ],
+      "note": "Neonatal piglet study. Keep separate from human dietary deficiency evidence."
+    },
+    {
       "code": "E60",
       "aliases": [
         "dietary zinc deficiency",
@@ -211,6 +253,17 @@
       "route": "syndrome_context",
       "hold_pmids": [],
       "note": "Underlying disease and dehydration interventions need separation."
+    },
+    {
+      "code": "F65",
+      "aliases": [
+        "disorders of sexual preference"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "22972042"
+      ],
+      "note": "Withdrawn publication. Exclude from evidence. Do not infer diagnosis from offender status."
     },
     {
       "code": "F90",
@@ -238,6 +291,15 @@
       "route": "narrow_molecular_indication",
       "hold_pmids": [],
       "note": "Vascular occlusion subtypes require separate evaluation."
+    },
+    {
+      "code": "H49",
+      "aliases": [
+        "paralytic strabismus"
+      ],
+      "route": "syndrome_context",
+      "hold_pmids": [],
+      "note": "Separate surgical outcomes from evidence for a specific nerve lesion."
     },
     {
       "code": "I25",
@@ -307,6 +369,15 @@
       "note": "Separate clinical toxin-mediated syndrome from generic staphylococcal infection."
     },
     {
+      "code": "L04",
+      "aliases": [
+        "acute lymphadenitis"
+      ],
+      "route": "acute_chronic_scope",
+      "hold_pmids": [],
+      "note": "Retain case-level and etiology limits. Do not generalize to chronic disease."
+    },
+    {
       "code": "L26",
       "aliases": [
         "exfoliative dermatitis",
@@ -343,6 +414,16 @@
         "39633525"
       ],
       "note": "Separate leprosy-associated ENL from conventional erythema nodosum; retain IBD-associated EN only as scoped context."
+    },
+    {
+      "code": "L60",
+      "aliases": [
+        "nail disorders",
+        "nail disorder"
+      ],
+      "route": "etiology_specific",
+      "hold_pmids": [],
+      "note": "Separate drug-associated changes from primary nail disease."
     },
     {
       "code": "M00",
@@ -384,6 +465,28 @@
       "note": "Separate cervical and lumbar disease; device/surgery out of drug scope."
     },
     {
+      "code": "N01",
+      "aliases": [
+        "rapidly progressive nephritic syndrome"
+      ],
+      "route": "syndrome_context",
+      "hold_pmids": [],
+      "note": "Preserve case-level cirrhosis context. Do not assign a molecular subtype."
+    },
+    {
+      "code": "N44",
+      "aliases": [
+        "torsion of testis",
+        "testicular torsion",
+        "torsion of the testis"
+      ],
+      "route": "scope_contamination",
+      "hold_pmids": [
+        "23695408"
+      ],
+      "note": "The source describes a mimic. Require confirmed torsion for inclusion."
+    },
+    {
       "code": "O40",
       "aliases": [
         "polyhydramnios",
@@ -392,6 +495,16 @@
       "route": "etiology_specific",
       "hold_pmids": [],
       "note": "Separate maternal, fetal and idiopathic causes."
+    },
+    {
+      "code": "O61",
+      "aliases": [
+        "failed induction of labour",
+        "failed induction of labor"
+      ],
+      "route": "syndrome_context",
+      "hold_pmids": [],
+      "note": "Distinguish failed induction from planned induction and general obstetric outcomes."
     },
     {
       "code": "P23",
