@@ -1,0 +1,190 @@
+"""19: three more ways to look for gaps in the deep5 corpus, each with an automatic PubMed reality check.
+
+  python src/deep5_angles.py all [--only CKD] [--no-pubmed] [--check 15]
+
+  region    topics and drugs studied a lot worldwide but rarely by East Asian or Korean authors
+            (first and last author affiliations; needs records collected with deep5 v3 or later)
+  evidence  drugs and co-topics with many observational papers but few RCTs or causal designs
+            (Mendelian randomization, target trial / new-user designs)
+  trend     methods whose share is rising across the other four diseases but lags in this one
+
+Facet-level holes in these five common diseases turned out to be mostly tagging artefacts; these
+angles ask narrower questions. Every top candidate gets a free-text PubMed count over 2016-2025 so
+false gaps show before anyone reads them. Writes research/icd/deep5/<KEY>/angles.json.
+"""
+import argparse, collections as C, json, re, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import deep5  # noqa: E402
+import deep5_validate as V  # noqa: E402
+
+COUNTRIES = {
+    "Korea": r"\bKorea\b", "China": r"\bChina\b|P\.\s?R\.\s?China", "Japan": r"\bJapan\b", "Taiwan": r"\bTaiwan\b",
+    "Hong Kong": r"Hong Kong", "Singapore": r"\bSingapore\b", "India": r"\bIndia\b", "Iran": r"\bIran\b",
+    "USA": r"\bUSA\b|United States|\bU\.S\.A?\b", "Canada": r"\bCanada\b", "UK": r"United Kingdom|\bUK\b|England|Scotland|Wales",
+    "Germany": r"\bGermany\b", "France": r"\bFrance\b", "Italy": r"\bItaly\b", "Spain": r"\bSpain\b",
+    "Netherlands": r"Netherlands", "Sweden": r"\bSweden\b", "Denmark": r"\bDenmark\b", "Norway": r"\bNorway\b",
+    "Finland": r"\bFinland\b", "Switzerland": r"Switzerland", "Belgium": r"\bBelgium\b", "Poland": r"\bPoland\b",
+    "Australia": r"\bAustralia\b", "Brazil": r"\bBrazil\b", "Turkey": r"\bTurkey\b|T[üu]rkiye", "Saudi Arabia": r"Saudi Arabia",
+    "Egypt": r"\bEgypt\b", "Pakistan": r"\bPakistan\b",
+}
+COUNTRY_RX = {k: re.compile(v) for k, v in COUNTRIES.items()}
+REGION = {"Korea": "east_asia", "China": "east_asia", "Japan": "east_asia", "Taiwan": "east_asia", "Hong Kong": "east_asia",
+          "Singapore": "east_asia", "USA": "west", "Canada": "west", "UK": "west", "Germany": "west", "France": "west",
+          "Italy": "west", "Spain": "west", "Netherlands": "west", "Sweden": "west", "Denmark": "west", "Norway": "west",
+          "Finland": "west", "Switzerland": "west", "Belgium": "west", "Poland": "west", "Australia": "west"}
+OBSERVATIONAL = {"cohort", "case_control", "cross_sectional"}
+CAUSAL = {"rct", "mendelian_randomization", "pharmacoepi"}
+
+
+def countries_of(r):
+    found = set()
+    for a in r.get("affiliations", []):
+        for k, rx in COUNTRY_RX.items():
+            if rx.search(a): found.add(k)
+    return found
+
+
+def entities_of(r, key):
+    _, x, _ = deep5.facets(r, key)
+    return {"chem:" + c for c in r.get("chemicals", [])} | {"topic:" + a for a in x}
+
+
+def name_of(entity):
+    return entity.split(":", 1)[1]
+
+
+def scan(key):
+    recs = list(deep5.read_records(deep5.DATA / ("%s_abstracts.jsonl" % key)))
+    seen = set(); rows = []
+    for r in recs:
+        if r["pmid"] in seen: continue
+        seen.add(r["pmid"]); rows.append(r)
+    return rows
+
+
+def region(rows, key, min_papers=80):
+    ent = C.defaultdict(C.Counter); base = C.Counter(); with_aff = 0
+    for r in rows:
+        cs = countries_of(r)
+        if not cs: continue
+        with_aff += 1
+        regs = {REGION.get(c, "other") for c in cs}
+        tags = regs | ({"korea"} if "Korea" in cs else set())
+        base.update(tags); base["all"] += 1
+        for e in entities_of(r, key):
+            ent[e].update(tags); ent[e]["all"] += 1
+    if not base["all"]: return {"papers_with_affiliation": 0, "candidates": []}
+    ea_share = base["east_asia"] / base["all"]; kr_share = base["korea"] / base["all"]
+    out = []
+    for e, c in ent.items():
+        if c["all"] < min_papers: continue
+        exp_ea, exp_kr = c["all"] * ea_share, c["all"] * kr_share
+        out.append({"entity": e, "papers": c["all"], "west": c["west"], "east_asia": c["east_asia"], "korea": c["korea"],
+                    "east_asia_vs_expected": round(c["east_asia"] / exp_ea, 2) if exp_ea else None,
+                    "korea_expected": round(exp_kr, 1)})
+    # thin in East Asia relative to the disease's own East Asian share, or Korea absent where >= 3 expected
+    out = [x for x in out if (x["east_asia_vs_expected"] is not None and x["east_asia_vs_expected"] <= 0.4)
+           or (x["korea"] == 0 and x["korea_expected"] >= 3)]
+    out.sort(key=lambda x: (x["east_asia_vs_expected"] if x["east_asia_vs_expected"] is not None else 9, -x["papers"]))
+    return {"papers_with_affiliation": with_aff, "east_asia_share": round(ea_share, 3), "korea_share": round(kr_share, 4),
+            "candidates": out[:80]}
+
+
+def evidence(rows, key, min_obs=30):
+    ent = C.defaultdict(C.Counter)
+    for r in rows:
+        ms = deep5.methods_of(r)
+        kinds = {"observational"} if ms & OBSERVATIONAL else set()
+        kinds |= {m for m in ms & CAUSAL} | ({"meta_analysis"} if "meta_analysis" in ms else set())
+        if not kinds: continue
+        for e in entities_of(r, key):
+            ent[e].update(kinds)
+    out = []
+    for e, c in ent.items():
+        causal = c["rct"] + c["mendelian_randomization"] + c["pharmacoepi"]
+        if c["observational"] >= min_obs and causal <= max(2, 0.03 * c["observational"]):
+            out.append({"entity": e, "observational": c["observational"], "rct": c["rct"], "mr": c["mendelian_randomization"],
+                        "target_trial_or_new_user": c["pharmacoepi"], "meta_analysis": c["meta_analysis"],
+                        "obs_per_causal": round(c["observational"] / (causal + 1), 1)})
+    out.sort(key=lambda x: -x["obs_per_causal"])
+    return {"candidates": out[:80]}
+
+
+def trend(all_rows):
+    """Share of papers using each method by year, this disease vs the other four pooled."""
+    by = {k: C.defaultdict(C.Counter) for k in all_rows}
+    tot = {k: C.Counter() for k in all_rows}
+    for k, rows in all_rows.items():
+        for r in rows:
+            y = int(r["year"]) if r["year"].isdigit() else 0
+            if not y: continue
+            tot[k][y] += 1
+            for m in deep5.methods_of(r): by[k][m][y] += 1
+    years = sorted({y for k in tot for y in tot[k]})
+    if len(years) < 2: return {k: {"candidates": []} for k in all_rows}
+    first, last = years[0], years[-1]
+    res = {}
+    for k in all_rows:
+        out = []
+        for m in deep5.METHODS:
+            o_first = sum(by[o][m][first] for o in all_rows if o != k) / max(1, sum(tot[o][first] for o in all_rows if o != k))
+            o_last = sum(by[o][m][last] for o in all_rows if o != k) / max(1, sum(tot[o][last] for o in all_rows if o != k))
+            me_last = by[k][m][last] / max(1, tot[k][last])
+            me_first = by[k][m][first] / max(1, tot[k][first])
+            if o_last >= 0.005 and o_last > 1.5 * o_first and me_last < 0.5 * o_last:
+                out.append({"method": m, "years": [first, last], "others_share": [round(o_first, 4), round(o_last, 4)],
+                            "this_share": [round(me_first, 4), round(me_last, 4)], "lag": round(me_last / o_last, 2)})
+        res[k] = {"candidates": sorted(out, key=lambda x: x["lag"])}
+    return res
+
+
+def pubmed_check(key, entity, method=None, korea=False, y0=2016, y1=2025):
+    """Free-text count: disease words AND entity name AND (method) AND (Korean affiliation)."""
+    term = "((%s) OR %s) AND \"%s\"[tiab]" % (deep5.query(key), V.disease_text(key), name_of(entity).split(",")[0])
+    if method: term += " AND " + V.PUBMED_METHOD[method]
+    if korea: term += " AND Korea[ad]"
+    return V.count(term, y0, y1)
+
+
+def check_all(key, res, k_top):
+    for x in res["region"]["candidates"][:k_top]:
+        x["pubmed_all"] = pubmed_check(key, x["entity"]); x["pubmed_korea"] = pubmed_check(key, x["entity"], korea=True)
+    for x in res["evidence"]["candidates"][:k_top]:
+        x["pubmed_rct"] = pubmed_check(key, x["entity"], "rct")
+        x["pubmed_mr"] = pubmed_check(key, x["entity"], "mendelian_randomization")
+        x["pubmed_cohort"] = pubmed_check(key, x["entity"], "cohort")
+    for x in res["trend"]["candidates"][:k_top]:
+        x["pubmed_this"] = V.count("((%s) OR %s) AND %s" % (deep5.query(key), V.disease_text(key), V.PUBMED_METHOD[x["method"]]), 2016, 2025)
+
+
+def run(keys, do_pubmed, k_top):
+    all_rows = {k: scan(k) for k in deep5.DISEASES if (deep5.DATA / ("%s_abstracts.jsonl" % k)).exists()}
+    tr = trend(all_rows)
+    for k in keys:
+        if k not in all_rows: print(k, "no corpus; skipped", flush=True); continue
+        res = {"version": "deep5-angles-v1", "disease": k, "papers": len(all_rows[k]),
+               "region": region(all_rows[k], k), "evidence": evidence(all_rows[k], k), "trend": tr[k]}
+        if do_pubmed: check_all(k, res, k_top)
+        d = deep5.OUT / k; d.mkdir(parents=True, exist_ok=True)
+        (d / "angles.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(k, "region", len(res["region"]["candidates"]), "evidence", len(res["evidence"]["candidates"]),
+              "trend", len(res["trend"]["candidates"]), flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("step", choices=["all"])
+    ap.add_argument("--only", choices=list(deep5.DISEASES))
+    ap.add_argument("--no-pubmed", action="store_true", help="skip the PubMed reality checks")
+    ap.add_argument("--check", type=int, default=15, help="top candidates per angle to check on PubMed")
+    ap.add_argument("--data"); ap.add_argument("--out")
+    a = ap.parse_args()
+    if a.data: deep5.DATA = Path(a.data)
+    if a.out: deep5.OUT = Path(a.out)
+    run([a.only] if a.only else list(deep5.DISEASES), not a.no_pubmed, a.check)
+
+
+if __name__ == "__main__":
+    main()
