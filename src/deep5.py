@@ -1,4 +1,4 @@
-﻿"""15: whole-literature review of five common diseases, run on a local PC.
+"""15: whole-literature review of five common diseases, run on a local PC.
 
   python src/deep5.py collect            # PubMed 2016-2025, all abstracts, resumable
   python src/deep5.py analyze            # topic x method maps, author-stated gaps, then compare
@@ -121,7 +121,7 @@ def call(endpoint, data):
             req = urllib.request.Request(EUTILS + endpoint, data=body, headers={"User-Agent": "deep5-review/1.0"})
             with urllib.request.urlopen(req, timeout=180) as f:
                 return f.read()
-        except (urllib.error.URLError, OSError) as e:
+        except (urllib.error.URLError, OSError, http.client.HTTPException) as e:  # IncompleteRead on large efetch
             last = e
     raise RuntimeError("NCBI request failed: %s" % last)
 
