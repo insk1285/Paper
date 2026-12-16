@@ -62,3 +62,40 @@ Center), single-cell eQTL resources. Closing message of the lecture: triangulate
 - **Gut microbiome demand (depression, CKD)**: outside his lead areas.
 - **Shared genetics of the five diseases (HTN, T2D, CKD, OA, depression)**: template 2 (Genomic SEM). Overlap with existing
   cross-trait work not yet checked.
+
+## Method, evidence-gap and scale style (the owner's focus, 2026-12-16)
+
+Read from the gap sentences in the abstracts of his 44 first/last-author papers.
+
+### The evidence gaps he fills (six types)
+
+| Gap he states | What he does | Examples |
+|---|---|---|
+| G1 association seen in observational studies, causality unknown | two-sample MR, often one exposure x many outcomes | leisure activity -> CVD, adiposity -> 19 GI diseases, Abeta/tau -> AD, 14 micronutrients -> 22 cancers |
+| G2 genetics studied only in Europeans | East Asian / cross-ancestry GWAS, PRS transferability | serum urate (1.03 M), well-being, educational attainment, amyloid PET (SORL1), AD PRS |
+| G3 components studied one by one, shared architecture unknown | Genomic SEM, multivariate GWAS, bivariate mixture models | metabolic syndrome (5 M), obesity endotypes (2 M), alcohol use x 11 psychiatric disorders |
+| G4 loci known, causal genes or proteins unknown | eQTL/pQTL MR + colocalization + single-cell | dyslipidemia targets, alcohol-use targets, psoriasis cell subtypes, SORL1 in microglia |
+| G5 how far lifestyle offsets genetic risk is unknown | PRS x lifestyle in UK Biobank | obesity and obesity-related morbidity (Cell Metab 2024) |
+| G6 a new phenotype has no genetic architecture yet | GWAS of a new or ML-derived phenotype | occupational attainment, creativity, TLCPD, plasma pTau217 |
+
+Never: RCTs, primary prospective data collection, claims-based drug comparisons, wet-lab-first studies.
+
+### Scale
+
+- Mostly secondary analysis of public GWAS summary statistics and UK Biobank: hundreds of thousands to millions of people
+  (psoriasis 1.13 M, urate 1.03 M, micronutrients 0.94 M, obesity 2 M, metabolic syndrome 5 M).
+- Korean in-house cohorts are small (K-ROAD 3.4 k, pTau217 2 k, WGS 1.6 k, NTM 1.9 k) and are used as the East Asian
+  discovery or replication arm next to large European data.
+- Breadth: many exposures x many outcomes in one paper (11, 16, 19, 22 or 97 outcomes); phenome-wide scans.
+- Standard package: discovery -> replication -> MR sensitivity analyses -> colocalization -> PheWAS / triangulation.
+- Small core team (1-2 students) with Broad Institute collaborators; little cost beyond compute.
+
+### What this means for deep5 gap screening
+
+- Keep evidence gaps of type G1 only when the exposure has genetic instruments (biomarkers, body traits, behaviours, drug
+  targets, protein/gene expression). Drop exposures without instruments (air pollution, healthcare access, registries).
+- Turn the region angle into "MR or GWAS exists in Europeans but not in East Asians" (G2), counted on genetic papers only,
+  rather than the share of all papers.
+- Score G3 when several of our five diseases share a facet but no multi-trait genetic paper exists.
+- Expected size of a fitting project: public summary statistics (+ BBJ / KoGES / UK Biobank), N exposures x M outcomes,
+  no new data collection.
