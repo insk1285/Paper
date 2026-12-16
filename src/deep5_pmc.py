@@ -107,7 +107,10 @@ def meta(key):
         for i in range(0, len(todo), IDS_PER_QUERY):
             batch = todo[i:i + IDS_PER_QUERY]
             q = "SRC:MED AND (%s)" % " OR ".join("EXT_ID:%s" % p for p in batch)
-            d = get(REST + "search", {"query": q, "resultType": "lite", "format": "json", "pageSize": 1000})
+            try:
+                d = get(REST + "search", {"query": q, "resultType": "lite", "format": "json", "pageSize": 1000})
+            except RuntimeError as e:  # a server error after all retries: leave this batch for the next run
+                print(key, "meta batch skipped:", e, flush=True); continue
             found = {}
             for x in (d or {}).get("resultList", {}).get("result", []):
                 if x.get("pmid") in recs:
