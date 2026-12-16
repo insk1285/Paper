@@ -195,6 +195,18 @@ def read_records(path):
             except json.JSONDecodeError: continue
 
 
+def fetch_batch(pmids, tries=4):
+    """efetch one batch and parse it; NCBI sometimes answers 200 with truncated XML, so fetch again."""
+    for k in range(tries):
+        xml = call("efetch.fcgi", {"db": "pubmed", "id": ",".join(pmids), "retmode": "xml"})
+        try:
+            return xml, list(parse(xml))
+        except ET.ParseError as e:
+            print("truncated efetch (%s), retry %d" % (e, k + 1), flush=True)
+            time.sleep(10 * (k + 1))
+    raise RuntimeError("efetch kept returning truncated XML for %s..." % pmids[0])
+
+
 def collect(key, now=False):
     DATA.mkdir(parents=True, exist_ok=True)
     idf, absf = DATA / ("%s_ids.json" % key), DATA / ("%s_abstracts.jsonl" % key)
@@ -215,10 +227,10 @@ def collect(key, now=False):
         f.write("\n")  # close any line cut off by an interrupted run
         for i in range(0, len(todo), BATCH):
             if not now: wait_for_window()
-            xml = call("efetch.fcgi", {"db": "pubmed", "id": ",".join(todo[i:i + BATCH]), "retmode": "xml"})
+            xml, recs = fetch_batch(todo[i:i + BATCH])
             raw = DATA / "raw" / key; raw.mkdir(parents=True, exist_ok=True)  # full XML: any later field without re-download
             with gzip.open(raw / ("%s.xml.gz" % todo[i]), "wb") as g: g.write(xml if isinstance(xml, bytes) else xml.encode("utf-8"))
-            for r in parse(xml):
+            for r in recs:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
             f.flush()
             if (i // BATCH) % 25 == 0: print(key, "fetched", min(i + BATCH, len(todo)), "/", len(todo), flush=True)

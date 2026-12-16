@@ -109,7 +109,11 @@ def main():
             if name == "pmc" and not a.no_meta:
                 meta = start_meta(); say("meta started in background, pid", meta.pid)
             say("start", name)
-            if not run_step(name, cmds): raise SystemExit(1)
+            ok = run_step(name, cmds)
+            for retry in range(5 if name == "collect" else 0):  # collect resumes; NCBI drops are transient
+                if ok: break
+                say("retrying", name, "in 5 min"); time.sleep(300); ok = run_step(name, cmds)
+            if not ok: raise SystemExit(1)
             say("done", name)
         if not a.no_push: push()
         say("main results complete")
