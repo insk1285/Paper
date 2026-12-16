@@ -1,0 +1,210 @@
+{
+ "version": "deep5-angles-v1",
+ "disease": "DEP",
+ "papers": 13944,
+ "region": {
+  "papers_with_affiliation": 11564,
+  "east_asia_share": 0.394,
+  "korea_share": 0.0238,
+  "candidates": [
+   {
+    "entity": "topic:Hallucinogens",
+    "papers": 96,
+    "west": 89,
+    "east_asia": 2,
+    "korea": 0,
+    "east_asia_vs_expected": 0.05,
+    "korea_expected": 2.3,
+    "pubmed_all": 37,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "chem:Hallucinogens",
+    "papers": 110,
+    "west": 100,
+    "east_asia": 4,
+    "korea": 1,
+    "east_asia_vs_expected": 0.09,
+    "korea_expected": 2.6,
+    "pubmed_all": 37,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "chem:Psilocybin",
+    "papers": 99,
+    "west": 91,
+    "east_asia": 5,
+    "korea": 1,
+    "east_asia_vs_expected": 0.13,
+    "korea_expected": 2.4,
+    "pubmed_all": 404,
+    "pubmed_korea": 2
+   },
+   {
+    "entity": "topic:Substance-Related Disorders",
+    "papers": 89,
+    "west": 84,
+    "east_asia": 5,
+    "korea": 0,
+    "east_asia_vs_expected": 0.14,
+    "korea_expected": 2.1,
+    "pubmed_all": 37,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Psychotherapy",
+    "papers": 81,
+    "west": 72,
+    "east_asia": 8,
+    "korea": 1,
+    "east_asia_vs_expected": 0.25,
+    "korea_expected": 1.9,
+    "pubmed_all": 2150,
+    "pubmed_korea": 15
+   },
+   {
+    "entity": "topic:Mental Health",
+    "papers": 85,
+    "west": 71,
+    "east_asia": 10,
+    "korea": 0,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 2.0,
+    "pubmed_all": 9372,
+    "pubmed_korea": 161
+   },
+   {
+    "entity": "topic:Stress Disorders, Post-Traumatic",
+    "papers": 203,
+    "west": 167,
+    "east_asia": 28,
+    "korea": 3,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 4.8,
+    "pubmed_all": 108,
+    "pubmed_korea": 5
+   },
+   {
+    "entity": "topic:Cognitive Behavioral Therapy",
+    "papers": 277,
+    "west": 231,
+    "east_asia": 43,
+    "korea": 3,
+    "east_asia_vs_expected": 0.39,
+    "korea_expected": 6.6,
+    "pubmed_all": 1066,
+    "pubmed_korea": 15
+   },
+   {
+    "entity": "topic:Pregnancy Complications",
+    "papers": 171,
+    "west": 118,
+    "east_asia": 48,
+    "korea": 0,
+    "east_asia_vs_expected": 0.71,
+    "korea_expected": 4.1,
+    "pubmed_all": 84,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Transcranial Magnetic Stimulation",
+    "papers": 286,
+    "west": 171,
+    "east_asia": 114,
+    "korea": 0,
+    "east_asia_vs_expected": 1.01,
+    "korea_expected": 6.8,
+    "pubmed_all": 1551,
+    "pubmed_korea": 12
+   }
+  ]
+ },
+ "evidence": {
+  "candidates": [
+   {
+    "entity": "topic:Substance-Related Disorders",
+    "observational": 54,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 7,
+    "obs_per_causal": 18.0,
+    "pubmed_rct": 2,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 10
+   }
+  ]
+ },
+ "trend": {
+  "candidates": [
+   {
+    "method": "meta_analysis",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1429
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 4858
+   },
+   {
+    "method": "cross_sectional",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.4286
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 7916
+   },
+   {
+    "method": "economic",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1429
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 2909
+   },
+   {
+    "method": "digital_health",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1429
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 1197
+   }
+  ]
+ }
+}

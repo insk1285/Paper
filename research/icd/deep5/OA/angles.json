@@ -1,0 +1,273 @@
+{
+ "version": "deep5-angles-v1",
+ "disease": "OA",
+ "papers": 17599,
+ "region": {
+  "papers_with_affiliation": 14803,
+  "east_asia_share": 0.486,
+  "korea_share": 0.0439,
+  "candidates": [
+   {
+    "entity": "topic:Arthroplasty, Replacement, Shoulder",
+    "papers": 162,
+    "west": 154,
+    "east_asia": 8,
+    "korea": 5,
+    "east_asia_vs_expected": 0.1,
+    "korea_expected": 7.1,
+    "pubmed_all": 16271,
+    "pubmed_korea": 656
+   },
+   {
+    "entity": "topic:Shoulder Joint",
+    "papers": 180,
+    "west": 163,
+    "east_asia": 16,
+    "korea": 6,
+    "east_asia_vs_expected": 0.18,
+    "korea_expected": 7.9,
+    "pubmed_all": 134,
+    "pubmed_korea": 10
+   },
+   {
+    "entity": "topic:Reoperation",
+    "papers": 80,
+    "west": 72,
+    "east_asia": 7,
+    "korea": 2,
+    "east_asia_vs_expected": 0.18,
+    "korea_expected": 3.5,
+    "pubmed_all": 870,
+    "pubmed_korea": 23
+   },
+   {
+    "entity": "topic:Chronic Pain",
+    "papers": 115,
+    "west": 89,
+    "east_asia": 19,
+    "korea": 1,
+    "east_asia_vs_expected": 0.34,
+    "korea_expected": 5.0,
+    "pubmed_all": 1845,
+    "pubmed_korea": 34
+   },
+   {
+    "entity": "topic:Trapezium Bone",
+    "papers": 92,
+    "west": 75,
+    "east_asia": 16,
+    "korea": 2,
+    "east_asia_vs_expected": 0.36,
+    "korea_expected": 4.0,
+    "pubmed_all": 13,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Carpometacarpal Joints",
+    "papers": 162,
+    "west": 129,
+    "east_asia": 29,
+    "korea": 4,
+    "east_asia_vs_expected": 0.37,
+    "korea_expected": 7.1,
+    "pubmed_all": 36,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Patient Reported Outcome Measures",
+    "papers": 147,
+    "west": 115,
+    "east_asia": 27,
+    "korea": 5,
+    "east_asia_vs_expected": 0.38,
+    "korea_expected": 6.5,
+    "pubmed_all": 1985,
+    "pubmed_korea": 37
+   },
+   {
+    "entity": "topic:Anterior Cruciate Ligament Reconstruction",
+    "papers": 87,
+    "west": 72,
+    "east_asia": 16,
+    "korea": 2,
+    "east_asia_vs_expected": 0.38,
+    "korea_expected": 3.8,
+    "pubmed_all": 1185,
+    "pubmed_korea": 23
+   },
+   {
+    "entity": "topic:Knee Injuries",
+    "papers": 86,
+    "west": 68,
+    "east_asia": 16,
+    "korea": 2,
+    "east_asia_vs_expected": 0.38,
+    "korea_expected": 3.8,
+    "pubmed_all": 295,
+    "pubmed_korea": 2
+   },
+   {
+    "entity": "topic:Macrophages",
+    "papers": 114,
+    "west": 17,
+    "east_asia": 98,
+    "korea": 0,
+    "east_asia_vs_expected": 1.77,
+    "korea_expected": 5.0,
+    "pubmed_all": 1064,
+    "pubmed_korea": 39
+   },
+   {
+    "entity": "chem:NF-E2-Related Factor 2",
+    "papers": 88,
+    "west": 3,
+    "east_asia": 85,
+    "korea": 0,
+    "east_asia_vs_expected": 1.99,
+    "korea_expected": 3.9,
+    "pubmed_all": 6,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Ferroptosis",
+    "papers": 125,
+    "west": 1,
+    "east_asia": 124,
+    "korea": 0,
+    "east_asia_vs_expected": 2.04,
+    "korea_expected": 5.5,
+    "pubmed_all": 297,
+    "pubmed_korea": 3
+   }
+  ]
+ },
+ "evidence": {
+  "candidates": [
+   {
+    "entity": "topic:Cardiovascular Diseases",
+    "observational": 34,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 34.0,
+    "pubmed_rct": 8,
+    "pubmed_mr": 7,
+    "pubmed_cohort": 59
+   },
+   {
+    "entity": "topic:Nutrition Surveys",
+    "observational": 32,
+    "rct": 0,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 16.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 1
+   },
+   {
+    "entity": "topic:Femur",
+    "observational": 34,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 11.3,
+    "pubmed_rct": 61,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 696
+   }
+  ]
+ },
+ "trend": {
+  "candidates": [
+   {
+    "method": "meta_analysis",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 4798
+   },
+   {
+    "method": "rct",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.4
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 5248
+   },
+   {
+    "method": "imaging",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 11920
+   },
+   {
+    "method": "economic",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 3487
+   },
+   {
+    "method": "digital_health",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 1053
+   }
+  ]
+ }
+}

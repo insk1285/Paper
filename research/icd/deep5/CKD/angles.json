@@ -1,0 +1,469 @@
+{
+ "version": "deep5-angles-v1",
+ "disease": "CKD",
+ "papers": 21623,
+ "region": {
+  "papers_with_affiliation": 16797,
+  "east_asia_share": 0.422,
+  "korea_share": 0.0396,
+  "candidates": [
+   {
+    "entity": "topic:Graft Rejection",
+    "papers": 179,
+    "west": 147,
+    "east_asia": 22,
+    "korea": 2,
+    "east_asia_vs_expected": 0.29,
+    "korea_expected": 7.1,
+    "pubmed_all": 191,
+    "pubmed_korea": 7
+   },
+   {
+    "entity": "topic:Nephrology",
+    "papers": 102,
+    "west": 77,
+    "east_asia": 15,
+    "korea": 0,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 4.0,
+    "pubmed_all": 5386,
+    "pubmed_korea": 102
+   },
+   {
+    "entity": "topic:Kidney Transplantation",
+    "papers": 956,
+    "west": 692,
+    "east_asia": 148,
+    "korea": 19,
+    "east_asia_vs_expected": 0.37,
+    "korea_expected": 37.8,
+    "pubmed_all": 6699,
+    "pubmed_korea": 260
+   },
+   {
+    "entity": "chem:Uremic Toxins",
+    "papers": 110,
+    "west": 68,
+    "east_asia": 34,
+    "korea": 0,
+    "east_asia_vs_expected": 0.73,
+    "korea_expected": 4.4,
+    "pubmed_all": 1334,
+    "pubmed_korea": 35
+   },
+   {
+    "entity": "chem:Sodium",
+    "papers": 103,
+    "west": 63,
+    "east_asia": 32,
+    "korea": 0,
+    "east_asia_vs_expected": 0.74,
+    "korea_expected": 4.1,
+    "pubmed_all": 4827,
+    "pubmed_korea": 112
+   },
+   {
+    "entity": "topic:Chronic Kidney Disease-Mineral and Bone Disorder",
+    "papers": 85,
+    "west": 48,
+    "east_asia": 30,
+    "korea": 0,
+    "east_asia_vs_expected": 0.84,
+    "korea_expected": 3.4,
+    "pubmed_all": 404,
+    "pubmed_korea": 11
+   },
+   {
+    "entity": "chem:Erythropoietin",
+    "papers": 82,
+    "west": 28,
+    "east_asia": 38,
+    "korea": 0,
+    "east_asia_vs_expected": 1.1,
+    "korea_expected": 3.2,
+    "pubmed_all": 1223,
+    "pubmed_korea": 28
+   },
+   {
+    "entity": "topic:Glomerulonephritis, IGA",
+    "papers": 114,
+    "west": 28,
+    "east_asia": 79,
+    "korea": 0,
+    "east_asia_vs_expected": 1.64,
+    "korea_expected": 4.5,
+    "pubmed_all": 2045,
+    "pubmed_korea": 80
+   },
+   {
+    "entity": "chem:Glycine",
+    "papers": 80,
+    "west": 21,
+    "east_asia": 56,
+    "korea": 0,
+    "east_asia_vs_expected": 1.66,
+    "korea_expected": 3.2,
+    "pubmed_all": 97,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "chem:Drugs, Chinese Herbal",
+    "papers": 99,
+    "west": 0,
+    "east_asia": 99,
+    "korea": 0,
+    "east_asia_vs_expected": 2.37,
+    "korea_expected": 3.9,
+    "pubmed_all": 4511,
+    "pubmed_korea": 120
+   },
+   {
+    "entity": "topic:Drugs, Chinese Herbal",
+    "papers": 88,
+    "west": 0,
+    "east_asia": 88,
+    "korea": 0,
+    "east_asia_vs_expected": 2.37,
+    "korea_expected": 3.5,
+    "pubmed_all": 4511,
+    "pubmed_korea": 120
+   }
+  ]
+ },
+ "evidence": {
+  "candidates": [
+   {
+    "entity": "topic:Machine Learning",
+    "observational": 45,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 2,
+    "obs_per_causal": 45.0,
+    "pubmed_rct": 12,
+    "pubmed_mr": 8,
+    "pubmed_cohort": 410
+   },
+   {
+    "entity": "topic:Registries",
+    "observational": 35,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 35.0,
+    "pubmed_rct": 44,
+    "pubmed_mr": 1,
+    "pubmed_cohort": 282
+   },
+   {
+    "entity": "chem:Air Pollutants",
+    "observational": 34,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 34.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 36
+   },
+   {
+    "entity": "topic:Air Pollutants",
+    "observational": 31,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 31.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 36
+   },
+   {
+    "entity": "chem:Particulate Matter",
+    "observational": 31,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 31.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 55
+   },
+   {
+    "entity": "topic:Environmental Exposure",
+    "observational": 51,
+    "rct": 0,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 25.5,
+    "pubmed_rct": 1,
+    "pubmed_mr": 1,
+    "pubmed_cohort": 24
+   },
+   {
+    "entity": "topic:Cat Diseases",
+    "observational": 43,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 21.5,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 0
+   },
+   {
+    "entity": "topic:Triglycerides",
+    "observational": 37,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 18.5,
+    "pubmed_rct": 44,
+    "pubmed_mr": 15,
+    "pubmed_cohort": 292
+   },
+   {
+    "entity": "topic:Kidney Neoplasms",
+    "observational": 35,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 6,
+    "obs_per_causal": 17.5,
+    "pubmed_rct": 2,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 35
+   },
+   {
+    "entity": "topic:Malnutrition",
+    "observational": 51,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 17.0,
+    "pubmed_rct": 46,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 414
+   },
+   {
+    "entity": "chem:Cholesterol",
+    "observational": 32,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 16.0,
+    "pubmed_rct": 134,
+    "pubmed_mr": 40,
+    "pubmed_cohort": 934
+   },
+   {
+    "entity": "topic:Neoplasms",
+    "observational": 46,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 15.3,
+    "pubmed_rct": 4,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 148
+   },
+   {
+    "entity": "topic:Creatinine",
+    "observational": 43,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 14.3,
+    "pubmed_rct": 935,
+    "pubmed_mr": 89,
+    "pubmed_cohort": 5560
+   },
+   {
+    "entity": "topic:HIV Infections",
+    "observational": 42,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 6,
+    "obs_per_causal": 14.0,
+    "pubmed_rct": 1,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 6
+   },
+   {
+    "entity": "topic:Practice Patterns, Physicians'",
+    "observational": 42,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 1,
+    "meta_analysis": 0,
+    "obs_per_causal": 14.0,
+    "pubmed_rct": 14,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 162
+   },
+   {
+    "entity": "topic:Non-alcoholic Fatty Liver Disease",
+    "observational": 40,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 9,
+    "obs_per_causal": 13.3
+   },
+   {
+    "entity": "topic:Waiting Lists",
+    "observational": 37,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 12.3
+   },
+   {
+    "entity": "topic:Peritonitis",
+    "observational": 34,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 7,
+    "obs_per_causal": 11.3
+   },
+   {
+    "entity": "chem:COVID-19 Vaccines",
+    "observational": 34,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 2,
+    "obs_per_causal": 11.3
+   },
+   {
+    "entity": "topic:Lupus Nephritis",
+    "observational": 33,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 11.0
+   },
+   {
+    "entity": "chem:Natriuretic Peptide, Brain",
+    "observational": 33,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 11.0
+   },
+   {
+    "entity": "chem:Albumins",
+    "observational": 30,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 1,
+    "meta_analysis": 4,
+    "obs_per_causal": 10.0
+   }
+  ]
+ },
+ "trend": {
+  "candidates": [
+   {
+    "method": "meta_analysis",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1111
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 4670
+   },
+   {
+    "method": "rct",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.4444
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 4650
+   },
+   {
+    "method": "imaging",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1111
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 8069
+   },
+   {
+    "method": "economic",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1111
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 5778
+   },
+   {
+    "method": "digital_health",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.1111
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 919
+   }
+  ]
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "version": "deep5-angles-v1",
+ "disease": "T2D",
+ "papers": 39730,
+ "region": {
+  "papers_with_affiliation": 31522,
+  "east_asia_share": 0.42,
+  "korea_share": 0.0337,
+  "candidates": [
+   {
+    "entity": "topic:Primary Health Care",
+    "papers": 134,
+    "west": 105,
+    "east_asia": 18,
+    "korea": 0,
+    "east_asia_vs_expected": 0.32,
+    "korea_expected": 4.5,
+    "pubmed_all": 739,
+    "pubmed_korea": 6
+   },
+   {
+    "entity": "chem:Insulin, Regular, Human",
+    "papers": 97,
+    "west": 83,
+    "east_asia": 15,
+    "korea": 0,
+    "east_asia_vs_expected": 0.37,
+    "korea_expected": 3.3,
+    "pubmed_all": 41003,
+    "pubmed_korea": 1328
+   },
+   {
+    "entity": "chem:Fatty Acids",
+    "papers": 111,
+    "west": 70,
+    "east_asia": 35,
+    "korea": 0,
+    "east_asia_vs_expected": 0.75,
+    "korea_expected": 3.7,
+    "pubmed_all": 3103,
+    "pubmed_korea": 84
+   },
+   {
+    "entity": "topic:Overweight",
+    "papers": 137,
+    "west": 74,
+    "east_asia": 47,
+    "korea": 0,
+    "east_asia_vs_expected": 0.82,
+    "korea_expected": 4.6,
+    "pubmed_all": 5034,
+    "pubmed_korea": 86
+   },
+   {
+    "entity": "chem:Canagliflozin",
+    "papers": 130,
+    "west": 68,
+    "east_asia": 45,
+    "korea": 0,
+    "east_asia_vs_expected": 0.82,
+    "korea_expected": 4.4,
+    "pubmed_all": 1249,
+    "pubmed_korea": 9
+   },
+   {
+    "entity": "chem:C-Reactive Protein",
+    "papers": 168,
+    "west": 51,
+    "east_asia": 64,
+    "korea": 0,
+    "east_asia_vs_expected": 0.91,
+    "korea_expected": 5.7,
+    "pubmed_all": 2349,
+    "pubmed_korea": 62
+   },
+   {
+    "entity": "chem:Tumor Necrosis Factor-alpha",
+    "papers": 146,
+    "west": 36,
+    "east_asia": 57,
+    "korea": 0,
+    "east_asia_vs_expected": 0.93,
+    "korea_expected": 4.9,
+    "pubmed_all": 1124,
+    "pubmed_korea": 38
+   },
+   {
+    "entity": "chem:Interleukin-6",
+    "papers": 125,
+    "west": 32,
+    "east_asia": 49,
+    "korea": 0,
+    "east_asia_vs_expected": 0.93,
+    "korea_expected": 4.2,
+    "pubmed_all": 1101,
+    "pubmed_korea": 24
+   },
+   {
+    "entity": "topic:Oxidative Stress",
+    "papers": 129,
+    "west": 39,
+    "east_asia": 57,
+    "korea": 0,
+    "east_asia_vs_expected": 1.05,
+    "korea_expected": 4.3,
+    "pubmed_all": 6188,
+    "pubmed_korea": 193
+   },
+   {
+    "entity": "topic:Genetic Predisposition to Disease",
+    "papers": 156,
+    "west": 47,
+    "east_asia": 78,
+    "korea": 0,
+    "east_asia_vs_expected": 1.19,
+    "korea_expected": 5.3,
+    "pubmed_all": 11,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "chem:RNA, Messenger",
+    "papers": 101,
+    "west": 37,
+    "east_asia": 51,
+    "korea": 0,
+    "east_asia_vs_expected": 1.2,
+    "korea_expected": 3.4,
+    "pubmed_all": 2379,
+    "pubmed_korea": 58
+   },
+   {
+    "entity": "chem:NF-E2-Related Factor 2",
+    "papers": 89,
+    "west": 13,
+    "east_asia": 57,
+    "korea": 0,
+    "east_asia_vs_expected": 1.53,
+    "korea_expected": 3.0,
+    "pubmed_all": 21,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "chem:Polysaccharides",
+    "papers": 107,
+    "west": 10,
+    "east_asia": 99,
+    "korea": 0,
+    "east_asia_vs_expected": 2.2,
+    "korea_expected": 3.6,
+    "pubmed_all": 335,
+    "pubmed_korea": 6
+   }
+  ]
+ },
+ "evidence": {
+  "candidates": [
+   {
+    "entity": "topic:Healthcare Disparities",
+    "observational": 31,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 31.0,
+    "pubmed_rct": 4,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 19
+   },
+   {
+    "entity": "topic:Air Pollutants",
+    "observational": 42,
+    "rct": 0,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 21.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 51
+   },
+   {
+    "entity": "topic:Environmental Exposure",
+    "observational": 38,
+    "rct": 0,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 9,
+    "obs_per_causal": 19.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 17
+   },
+   {
+    "entity": "topic:Air Pollution",
+    "observational": 40,
+    "rct": 0,
+    "mr": 2,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 13.3,
+    "pubmed_rct": 1,
+    "pubmed_mr": 5,
+    "pubmed_cohort": 142
+   },
+   {
+    "entity": "topic:Elasticity Imaging Techniques",
+    "observational": 38,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 12.7,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 2
+   },
+   {
+    "entity": "chem:Autoantibodies",
+    "observational": 31,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 10.3,
+    "pubmed_rct": 9,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 121
+   },
+   {
+    "entity": "topic:Environmental Pollutants",
+    "observational": 30,
+    "rct": 0,
+    "mr": 2,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 10.0,
+    "pubmed_rct": 1,
+    "pubmed_mr": 3,
+    "pubmed_cohort": 9
+   }
+  ]
+ },
+ "trend": {
+  "candidates": [
+   {
+    "method": "imaging",
+    "years": [
+     2021,
+     2027
+    ],
+    "others_share": [
+     0.0,
+     0.125
+    ],
+    "this_share": [
+     0.0,
+     0.0
+    ],
+    "lag": 0.0,
+    "pubmed_this": 8466
+   }
+  ]
+ }
+}
