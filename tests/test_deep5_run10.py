@@ -6,7 +6,9 @@ import deep5_run10 as R
 
 class Run10Tests(unittest.TestCase):
     def test_step_order(self):
-        self.assertEqual(R.NAMES, ["collect", "pmc", "pmc_extra", "analyze", "validate", "pmc_analyze", "shortlist", "angles"])
+        self.assertEqual(R.NAMES, ["collect", "pmc", "analyze", "validate", "pmc_analyze", "shortlist", "angles",
+                                   "pmc_extra", "pmc_analyze_late", "shortlist_late"])
+        self.assertNotIn(R.META, [c for _, cs in R.STEPS for c in cs])
         self.assertIn(["src/deep5_angles.py", "all", "--check", "15"], dict(R.STEPS)["angles"])
 
     def test_run_step_logs_and_reports_failure(self):
