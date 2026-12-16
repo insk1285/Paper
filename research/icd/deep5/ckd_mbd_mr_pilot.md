@@ -1,40 +1,90 @@
-# CKD-MBD MR pilot: serum albumin <-> kidney function (status 2026-12-17 01:20 KST)
+# CKD-MBD MR pilot: serum albumin <-> kidney function (eGFR)
 
-Follows `ckd_mbd_mr_check.md` (commit 16ea7f7). Goal: instrument strength (F) per ancestry and a quick
-two-sample bidirectional MR (IVW, weighted median, MR-Egger) for serum albumin and eGFR.
+Status 2026-12-17 02:35 KST. Cloud session. East Asian pilot done; European pair in progress.
+Scripts: `ckd_mbd_mr/scripts/`, instrument lists: `ckd_mbd_mr/instruments/`, raw MR output: `ckd_mbd_mr/mr*.txt`.
 
-## Result: not run yet, data download blocked in the cloud session
+## Data used (all public summary statistics)
 
-The cloud session that picked this up on 2026-12-16 could not reach any host that serves the summary
-statistics. Each host was tried once and refused by the session's network policy (HTTP 403 at the proxy):
+| Role | Dataset | N | Source | Build |
+|---|---|---|---|---|
+| Albumin, East Asian | Taiwan Biobank only, GCST90278616 (PMID 38116116) | 92,615 | GWAS Catalog FTP, CC0 | GRCh37 |
+| Albumin, East Asian | BioBank Japan, hum0197.v3.BBJ.Alb (PMID 34594039) | 120,539 | pheweb.jp / NBDC humandbs | GRCh37 |
+| eGFR (creatinine), East Asian | BioBank Japan, hum0197.v5.gwas.eGFR | 154,633 | pheweb.jp / NBDC humandbs | GRCh37 |
+| eGFR (creatinine), European | CKDGen 2019 discovery, European ancestry (Wuttke, PMID 31152163); excludes UK Biobank (UKB was replication) | up to 567,460 | ckdgen.imbi.uni-freiburg.de | GRCh37 |
+| Albumin, European | GCST90451359 (PMID 42162431), EstBB + UK Biobank | 599,249 EUR (+ small non-EUR) | GWAS Catalog FTP | GRCh38 (lifted to 37 with Ensembl chain) |
 
-| Data | Official host (from the papers' data availability) | Reached? |
-|---|---|---|
-| Albumin, Taiwan Biobank (PMID 38116116) | GWAS Catalog GCST90278615 onward; Zenodo 10.5281/zenodo.8303402 and 8303422 | no (www.ebi.ac.uk, zenodo.org) |
-| Albumin, BBJ (PMID 34594039) | GWAS Catalog; pheweb.jp | no (www.ebi.ac.uk, pheweb.jp) |
-| Albumin, European 599k (PMID 42162431) | GWAS Catalog (GCST90132315 cited in text, check it is the albumin file) | no |
-| Albumin and eGFR, Korea KoGES (PMID 40436827) | Zenodo record 7042518; pheweb.jp | not tried (same hosts) |
-| eGFR, trans-ancestry 1.2M (PMID 35710981) | CKDGen download site; GWAS Catalog | no (ckdgen.imbi.uni-freiburg.de) |
-| eGFR, CKDGen 2019 incl. East Asian (PMID 31152163) | ckdgen.imbi.uni-freiburg.de | no |
-| Potassium, BBJ Kanai 2018 (PMID 29403010) | JENGER (jenger.riken.jp); not in PMC | no, access terms not checked |
+The trans-ancestry eGFR GWAS (PMID 35710981) was not needed for the pilot: CKDGen European and BBJ East Asian give
+cleaner non-overlapping pairs.
 
-No instrument counts, F statistics or MR estimates exist yet. Nothing was routed around the block.
+## Instruments
 
-## What is needed to run it
+p < 5e-8, MAF >= 1 %, biallelic SNVs with rsID; greedy clumping r2 < 0.001 within 10 Mb using 1000 Genomes phase 3
+genotypes of the matched super-population (EAS n = 504, EUR n = 503), read by tabix from the EBI 1000G mirror.
+Variants absent from 1000G were dropped (same as PLINK). Autosomes only.
 
-Either run steps (1)-(3) from the PC session, which has open internet, or allow these hosts for the cloud
-session: www.ebi.ac.uk and ftp.ebi.ac.uk (GWAS Catalog), zenodo.org, pheweb.jp, jenger.riken.jp,
-ckdgen.imbi.uni-freiburg.de, plus a host for the 1000 Genomes EAS/EUR LD reference.
+| Trait | Ancestry ref | Significant SNVs | Not in ref | Instruments | Mean F | Min F |
+|---|---|---|---|---|---|---|
+| Albumin, Taiwan Biobank | EAS | 5,522 | 21 | **46** | 75.7 | 29.9 |
+| Albumin, BBJ | EAS | 4,519 | 95 | **27** | 65.5 | 30.3 |
+| eGFR, BBJ | EAS | 7,815 | 101 | **46** | 57.9 | 30.6 |
+| eGFR, CKDGen European | EUR | 23,061 | 123 | **202** | 73.3 | 29.7 |
+| Albumin, European | EUR | pending | | | | |
 
-Planned non-overlapping combinations (unchanged from the check):
-- East Asian: Taiwan Biobank albumin -> BBJ / CKDGen East Asian eGFR, and the reverse.
-  Caveat: CKDGen East Asian includes BBJ, so use TWB against CKDGen-EAS minus BBJ, or TWB against BBJ only.
-- European: albumin 599k -> CKDGen European eGFR. Caveat: both contain UK Biobank, so overlap bias
-  toward the observational estimate; use a non-UKB eGFR release if one exists.
+All instruments have F > 29, so weak-instrument bias is not a concern at this stage.
 
-## Papers downloaded (PMC open full text)
+## East Asian bidirectional MR (non-overlapping: Taiwan vs Japan)
 
-18 of 19 PMC records saved as text in the project folder `research/icd/deep5/ckd_mbd_papers/`
-(not committed here because the repository is public). `ckd_mbd_papers/INDEX.tsv` lists PMID, PMCID, DOI,
-title and any GCST accessions found in the text. PMC gave no full text for PMID 35902130 (CJASN FGF23 MR).
-No PMC copy exists for PMIDs 29403010 (BBJ potassium), 35260827, 36062972 and 41342154.
+Effects are in the units of the source files (both appear to be per SD of the transformed trait). Palindromic SNPs
+with EAF 0.42-0.58 dropped. IVW uses multiplicative random effects; weighted median SE from 2,000 bootstraps.
+
+**Albumin (TWB) -> eGFR (BBJ)**, 39 SNPs, mean F 82.9
+
+| Method | Beta | SE | P |
+|---|---|---|---|
+| IVW | 0.042 | 0.018 | 0.021 |
+| Weighted median | 0.040 | 0.017 | 0.018 |
+| MR-Egger | 0.127 | 0.036 | 0.001 (intercept -0.0047, p = 0.01) |
+
+Cochran's Q = 151.6 on 38 df (p = 1.7e-15): strong heterogeneity.
+
+Sensitivity (`sens.py`):
+- Without GCKR rs1260326 (a known kidney-function locus, Wald p = 4.9e-11 on eGFR): IVW 0.025 (SE 0.018), p = 0.16.
+- Removing 4 outliers by per-SNP Q (Bonferroni): IVW 0.021 (SE 0.014), p = 0.15. Dropped rs12729418, rs1260326,
+  rs117525671, rs12577019.
+- Cis instrument near ALB (rs76989104, chr4:74.03 Mb): Wald 0.056 (SE 0.048), p = 0.24, same direction.
+
+Reading: higher genetically predicted albumin goes with higher eGFR in every method, but the nominal signal rests largely on
+the pleiotropic GCKR locus and the Egger intercept flags directional pleiotropy. Treat as suggestive, not causal.
+
+**eGFR (BBJ) -> albumin (TWB)**, 41 SNPs, mean F 56.2
+
+| Method | Beta | SE | P |
+|---|---|---|---|
+| IVW | 0.131 | 0.140 | 0.35 |
+| Weighted median | -0.021 | 0.074 | 0.78 |
+| MR-Egger | 0.239 | 0.536 | 0.66 (intercept p = 0.84) |
+
+Q = 430.4 on 40 df. No evidence for kidney function -> albumin.
+
+**Overlapping check (same cohort, biased toward observational): BBJ albumin -> BBJ eGFR**, 26 SNPs:
+IVW 0.061 (SE 0.040) p = 0.13; weighted median 0.057 (SE 0.029) p = 0.051; Egger -0.022 p = 0.84. Same direction.
+
+## Caveats
+
+- eGFR is creatinine-based; albumin-raising loci that change muscle mass or creatinine handling can move eGFR without a
+  kidney effect. A cystatin C eGFR outcome would help.
+- GCKR and other metabolic loci act on both traits; next step is MR-PRESSO, multivariable MR with lipids/glucose, and
+  colocalization at the ALB locus.
+- Unit scaling is not yet harmonised between files.
+- Clumping used 1000G (n ~ 500 per ancestry), not in-sample LD.
+
+## BBJ serum potassium (Kanai 2018, PMID 29403010)
+
+GWAS Catalog study GCST006031 (132,938 Japanese) has no full summary statistics. pheweb.jp does not list potassium.
+JENGER (jenger.riken.jp), where these files were released, did not respond (upstream timeout, HTTP 503) on
+2026-12-17, so access terms are unverified. Nothing restricted was downloaded.
+
+## Papers
+
+18 of 19 PMC full texts are in the project folder `research/icd/deep5/ckd_mbd_papers/`; index in
+`ckd_mbd_papers/INDEX.tsv` here.
