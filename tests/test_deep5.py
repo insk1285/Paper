@@ -42,6 +42,31 @@ class Deep5Tests(unittest.TestCase):
         self.assertTrue(in_window(dt.datetime(2026, 12, 15, 22, tzinfo=ny)))
         self.assertFalse(in_window(dt.datetime(2026, 12, 15, 12, tzinfo=ny)))
 
+    def test_plausible_pairs(self):
+        from deep5 import plausible
+        self.assertFalse(plausible("Knee Prosthesis", "animal_model"))
+        self.assertFalse(plausible("Arthroplasty, Replacement, Hip", "in_vitro"))
+        self.assertFalse(plausible("nursing", "animal_model"))
+        self.assertFalse(plausible("Diabetes Mellitus, Experimental", "rct"))
+        self.assertFalse(plausible("veterinary", "microbiome"))
+        self.assertFalse(plausible("Machine Learning", "single_cell"))
+        self.assertTrue(plausible("Coronary Artery Disease", "mendelian_randomization"))
+        self.assertTrue(plausible("nursing", "digital_health"))
+        rows = [{"Knee Prosthesis"}] * 50 + [{"Kidney"}] * 50
+        cols = [set()] * 50 + [{"animal_model"}] * 50
+        holes, _, _ = cell_gaps(rows, cols, 100, min_expected=1)
+        self.assertNotIn(("Knee Prosthesis", "animal_model"), {(h["row"], h["method"]) for h in holes})
+
+    def test_text_quals_and_near_heading(self):
+        from deep5 import text_quals
+        r = {"title": "Prevalence and drug treatment of depression", "abstract": [{"label": "", "text": "Mortality was higher."}]}
+        self.assertEqual(text_quals(r) >= {"epidemiology", "drug therapy", "therapy", "mortality"}, True)
+        rec = {"mesh": [{"d": "Depression", "major": True, "q": ["drug therapy"]}, {"d": "Aged", "major": False, "q": []}]}
+        q, x, p = facets(rec, "DEP")
+        self.assertEqual((q, x, p), ({"drug therapy"}, set(), {"older"}))
+        rec["mesh"].append({"d": "Depressive Disorder", "major": True, "q": ["genetics"]})
+        self.assertEqual(facets(rec, "DEP")[0], {"genetics"})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,4 +1,4 @@
-"""15: whole-literature review of five common diseases, run on a local PC.
+﻿"""15: whole-literature review of five common diseases, run on a local PC.
 
   python src/deep5.py collect            # PubMed 2016-2025, all abstracts, resumable
   python src/deep5.py analyze            # topic x method maps, author-stated gaps, then compare
@@ -23,7 +23,7 @@ except Exception:  # Windows without the tzdata package
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from icd_archive_gap_statements import statements, remaining  # noqa: E402
 
-VERSION = "deep5-v4"
+VERSION = "deep5-v5"
 DISEASES = {
     "HTN": {"label": "Hypertension", "icd": "I10-I15", "mesh": ["Hypertension"],
             "title": ["hypertension", "hypertensive", "blood pressure"],
@@ -37,6 +37,9 @@ DISEASES = {
     "OA": {"label": "Osteoarthritis", "icd": "M15-M19", "mesh": ["Osteoarthritis"], "title": ["osteoarthritis"]},
     "DEP": {"label": "Depressive disorder", "icd": "F32-F33", "mesh": ["Depressive Disorder"],
             "family": ["Depression, Postpartum", "Dysthymic Disorder", "Seasonal Affective Disorder"],
+            # indexers often file depressive-disorder papers under the symptom heading; use its
+            # subheadings only when the paper has no disorder heading
+            "qual_from": ["Depression"],
             "title": ["major depressive disorder", "major depression", "depressive disorder", "postpartum depression",
                       "treatment-resistant depression", "dysthymia"]},
 }
@@ -236,13 +239,74 @@ def methods_of(r):
 
 def facets(r, key):
     roots = DISEASES[key]["mesh"]; fam = set(DISEASES[key].get("family", []))
-    quals, context = set(), set()
+    near = set(DISEASES[key].get("qual_from", []))
+    quals, near_quals, context = set(), set(), set()
     for h in r["mesh"]:
         if h["d"] in fam or any(h["d"] == m or h["d"].startswith(m + ",") for m in roots): quals.update(h["q"])
+        elif h["d"] in near: near_quals.update(h["q"])
         elif h["major"] and h["d"] not in ("Humans", "Animals"): context.add(h["d"])
+    if not quals: quals = near_quals
     heads = {h["d"] for h in r["mesh"]}
     pops = {p for p, s in POPULATION.items() if heads & s}
     return quals, context, pops
+
+
+# Subheadings for papers PubMed has not indexed yet (no MeSH at all): a coarse reading of the
+# title and abstract, so recent and non-MEDLINE papers still land in the subheading rows.
+TEXT_QUALS = {
+    "drug therapy": r"\b(drug|medication|pharmacotherap|inhibitor|agonist|antagonist|dose|doses|dosing)\b",
+    "therapy": r"\b(treatment|therapy|therapies|intervention|management)\b",
+    "diagnosis": r"\b(diagnos\w*|screening|detection|biomarkers?|prediction model|predictive model)\b",
+    "epidemiology": r"\b(prevalence|incidence|epidemiolog\w*|risk factors?|burden)\b",
+    "genetics": r"\b(genetic|genes?|polymorphisms?|variants?|heritab\w*|genome)\b",
+    "mortality": r"\b(mortality|death|survival)\b",
+    "prevention & control": r"\b(prevent\w*|prophyla\w*)\b",
+    "physiopathology": r"\b(pathophysiolog\w*|mechanisms?|pathogenesis)\b",
+    "complications": r"\b(complications?|comorbid\w*)\b",
+    "surgery": r"\b(surg\w*|arthroplasty|operative|transplant\w*)\b",
+    "psychology": r"\b(psycholog\w*|quality of life|stigma|coping)\b",
+    "economics": r"\b(cost|costs|economic\w*)\b",
+    "nursing": r"\bnurs\w*",
+}
+TEXT_QUALS_RX = {k: re.compile(v, re.I) for k, v in TEXT_QUALS.items()}
+
+
+def text_quals(r):
+    blob = r["title"] + " " + " ".join(p["text"] for p in r["abstract"])
+    return {k for k, rx in TEXT_QUALS_RX.items() if rx.search(blob)}
+
+
+# Row x method pairs that cannot be research gaps: the row is human-only (care, services, devices,
+# psychotherapy) and the method studies animals or cells; the row is an animal model and the method
+# needs patients; or the row is itself a method or not about human disease at all.
+NONHUMAN_METHODS = {"animal_model", "in_vitro"}
+HUMAN_ONLY_METHODS = {"rct", "cohort", "case_control", "cross_sectional", "qualitative", "economic",
+                      "digital_health", "pharmacoepi", "mendelian_randomization", "gwas", "meta_analysis"}
+HUMAN_ONLY_ROWS = {
+    "nursing", "economics", "ethnology", "epidemiology", "psychology", "statistics & numerical data",
+    "organization & administration", "rehabilitation", "legislation & jurisprudence", "education",
+    "Primary Health Care", "Telemedicine", "Self-Management", "Self Care", "Quality of Life", "Robotic Surgical Procedures",
+    "Cognitive Behavioral Therapy", "Psychotherapy", "Suicidal Ideation", "Suicide", "Suicide, Attempted",
+    "Exercise Therapy", "Patient Education as Topic", "Health Knowledge, Attitudes, Practice", "Medication Adherence",
+    "Socioeconomic Factors", "Health Services Accessibility", "Renal Dialysis", "Kidney Transplantation",
+    "Physical Therapy Modalities", "Mindfulness", "Antidepressive Agents, Second-Generation"}
+HUMAN_ONLY_PREFIX = ("Arthroplasty", "Knee Prosthesis", "Hip Prosthesis", "Prosthesis")
+ANIMAL_ONLY_ROWS = {"Diabetes Mellitus, Experimental", "Disease Models, Animal", "Hypertension, Experimental",
+                    "Arthritis, Experimental"}
+EXCLUDED_ROWS = {"veterinary", "Machine Learning", "Deep Learning", "Artificial Intelligence", "Magnetic Resonance Imaging",
+                 "Tomography, X-Ray Computed", "Mendelian Randomization Analysis", "Genome-Wide Association Study",
+                 "Gene Expression Profiling", "Transcriptome", "Proteomics", "Metabolomics", "Single-Cell Analysis",
+                 "Sequence Analysis, RNA", "Cohort Studies", "Cross-Sectional Studies", "Retrospective Studies",
+                 "Prospective Studies", "Case-Control Studies", "Surveys and Questionnaires", "Meta-Analysis as Topic",
+                 "Randomized Controlled Trials as Topic", "Systematic Reviews as Topic", "Gastrointestinal Microbiome",
+                 "Microbiota"}
+
+
+def plausible(row, method):
+    if row in EXCLUDED_ROWS: return False
+    if (row in HUMAN_ONLY_ROWS or row.startswith(HUMAN_ONLY_PREFIX)) and method in NONHUMAN_METHODS: return False
+    if row in ANIMAL_ONLY_ROWS and method in HUMAN_ONLY_METHODS: return False
+    return True
 
 
 def cell_gaps(rows, cols, n, min_expected=None, max_ratio=0.25):
@@ -257,7 +321,7 @@ def cell_gaps(rows, cols, n, min_expected=None, max_ratio=0.25):
     for a in rt:
         for b in ct:
             e = rt[a] * ct[b] / n
-            if e >= min_expected:
+            if e >= min_expected and plausible(a, b):
                 o = obs[(a, b)]
                 out.append({"row": a, "method": b, "observed": o, "expected": round(e, 1), "ratio": round(o / e, 3)})
     holes = sorted([x for x in out if x["ratio"] <= max_ratio], key=lambda x: (x["ratio"], -x["expected"]))
@@ -288,6 +352,7 @@ def compare_matrices(mats, min_expected=5.0, max_ratio=0.25, min_other=5):
             on = sum(mats[o].get(r, {}).get("_n", 0) for o in mats if o != d)
             if not on: continue
             for m in METHODS:
+                if not plausible(r, m): continue
                 om = sum(mats[o].get(r, {}).get(m, 0) for o in mats if o != d)
                 if om < min_other: continue
                 e = cnt["_n"] * om / on
@@ -324,13 +389,15 @@ def analyze(key):
     Q, X, P, M = [], [], [], []
     gap_by = C.defaultdict(lambda: {"papers": 0, "with_gap": 0, "examples": []})
     meth_year = C.Counter()
-    with_abs = with_gap = mesh_hit = 0
+    with_abs = with_gap = mesh_hit = text_q = 0
     roots = DISEASES[key]["mesh"]; fam = set(DISEASES[key].get("family", []))
     for r in read_records(absf):  # streamed: the full corpus never sits in memory
         if r["pmid"] in seen: continue
         seen.add(r["pmid"])
         mesh_hit += any(h["d"] in fam or any(h["d"] == m or h["d"].startswith(m + ",") for m in roots) for h in r["mesh"])
         q, x, p = facets(r, key); m = methods_of(r)
+        if not r["mesh"]:  # not indexed yet: read subheadings from the text
+            q = text_quals(r); text_q += bool(q)
         Q.append(q); X.append(x); P.append(p); M.append(m)
         yr = int(r["year"]) if r["year"].isdigit() else 0
         for k in m: meth_year[(k, "2016_2020" if yr <= 2020 else "2021_2025")] += 1
@@ -362,7 +429,7 @@ def analyze(key):
         a, b = meth_year[(k, "2016_2020")], meth_year[(k, "2021_2025")]
         growth.append({"method": k, "2016_2020": a, "2021_2025": b, "fold": round(b / a, 2) if a else None})
     res = {"version": VERSION, "disease": key, **DISEASES[key], "papers": n, "papers_by_disease_mesh": mesh_hit,
-           "papers_by_title_only": n - mesh_hit, "with_abstract": with_abs,
+           "papers_by_title_only": n - mesh_hit, "papers_subheadings_from_text": text_q, "with_abstract": with_abs,
            "papers_with_remaining_gap": with_gap, "remaining_gap_share": round(base, 3),
            "methods": dict(cm.most_common()), "subheadings": dict(rq.most_common()), "contexts": dict(rx.most_common()),
            "populations": dict(rp.most_common()), "method_growth": growth,
