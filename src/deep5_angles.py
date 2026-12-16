@@ -92,6 +92,15 @@ def region(rows, key, min_papers=80):
             "candidates": out[:80]}
 
 
+EXPOSURE = re.compile(r"pollut|particulate|air|smok|tobacco|alcohol|diet|food|coffee|sleep|exercise|physical activity|"
+                      r"noise|temperature|heat|socioeconomic|income|education|shift work|vitamin|supplement", re.I)
+
+
+def evidence_entities(r, key):
+    """Drugs and chemicals, plus co-topics that are exposures; leaves out anatomy, methods and settings."""
+    return {e for e in entities_of(r, key) if e.startswith("chem:") or EXPOSURE.search(name_of(e))}
+
+
 def evidence(rows, key, min_obs=30):
     ent = C.defaultdict(C.Counter)
     for r in rows:
@@ -99,7 +108,7 @@ def evidence(rows, key, min_obs=30):
         kinds = {"observational"} if ms & OBSERVATIONAL else set()
         kinds |= {m for m in ms & CAUSAL} | ({"meta_analysis"} if "meta_analysis" in ms else set())
         if not kinds: continue
-        for e in entities_of(r, key):
+        for e in evidence_entities(r, key):
             ent[e].update(kinds)
     out = []
     for e, c in ent.items():
@@ -122,7 +131,11 @@ def trend(all_rows):
             if not y: continue
             tot[k][y] += 1
             for m in deep5.methods_of(r): by[k][m][y] += 1
-    years = sorted({y for k in tot for y in tot[k]})
+    # only years inside the collection range with a real volume (stray print-year records skew shares)
+    pooled = C.Counter()
+    for k in tot: pooled.update(tot[k])
+    big = max(pooled.values()) if pooled else 0
+    years = sorted(y for y, n in pooled.items() if y in deep5.YEARS and n >= max(200, 0.2 * big))
     if len(years) < 2: return {k: {"candidates": []} for k in all_rows}
     first, last = years[0], years[-1]
     res = {}
@@ -164,7 +177,7 @@ def run(keys, do_pubmed, k_top):
     tr = trend(all_rows)
     for k in keys:
         if k not in all_rows: print(k, "no corpus; skipped", flush=True); continue
-        res = {"version": "deep5-angles-v1", "disease": k, "papers": len(all_rows[k]),
+        res = {"version": "deep5-angles-v2", "disease": k, "papers": len(all_rows[k]),
                "region": region(all_rows[k], k), "evidence": evidence(all_rows[k], k), "trend": tr[k]}
         if do_pubmed: check_all(k, res, k_top)
         d = deep5.OUT / k; d.mkdir(parents=True, exist_ok=True)

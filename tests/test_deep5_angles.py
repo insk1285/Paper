@@ -22,10 +22,12 @@ class AnglesTests(unittest.TestCase):
         self.assertEqual({x["entity"] for x in ev["candidates"]}, {"chem:Drug A", "chem:Drug B"})
 
     def test_trend(self):
-        mk = lambda k, y, t, n, s: [rec("%s%d%d%d" % (k, y, s, i), y, "USA", "X", t) for i in range(n)]
+        mk = lambda k, y, t, n, s: [rec("%s%d%d%d" % (k, y, s, i), y, "USA", "X", t) for i in range(n * 3)]
         rows = {"HTN": mk("H", 2023, "plain", 100, 0) + mk("H", 2025, "plain", 100, 0),
                 "T2D": mk("T", 2023, "plain", 99, 0) + mk("T", 2023, "single-cell study", 1, 1)
                        + mk("T", 2025, "plain", 90, 0) + mk("T", 2025, "single-cell study", 10, 1)}
+        A.deep5.YEARS = range(2016, 2026)
+        rows["HTN"] += [rec("stray%d" % i, 2027, "USA", "X", "plain") for i in range(3)]
         tr = A.trend(rows)
         self.assertEqual([x["method"] for x in tr["HTN"]["candidates"]], ["single_cell"])
         self.assertEqual(tr["T2D"]["candidates"], [])
