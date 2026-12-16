@@ -13,7 +13,7 @@ Europe PMC has no off-peak window; requests are paced at about 5 per second.
 Raw files stay in data/deep5/pmc/ (not committed); analyze writes research/icd/deep5/<KEY>/pmc_summary.json.
 """
 import argparse, collections as C, gzip, json, re, statistics, sys, time
-import urllib.error, urllib.parse, urllib.request
+import http.client, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -41,7 +41,7 @@ def get(url, params=None, as_json=True):
         except urllib.error.HTTPError as e:
             if e.code == 404: return None
             last = e
-        except (urllib.error.URLError, OSError, ValueError) as e:
+        except (urllib.error.URLError, OSError, ValueError, http.client.HTTPException) as e:
             last = e
     raise RuntimeError("Europe PMC failed: %s" % last)
 
