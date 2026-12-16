@@ -32,6 +32,23 @@ class AnglesTests(unittest.TestCase):
         self.assertEqual([x["method"] for x in tr["HTN"]["candidates"]], ["single_cell"])
         self.assertEqual(tr["T2D"]["candidates"], [])
 
+    def test_won_screens(self):
+        self.assertTrue(A.instrumentable("chem:Uric Acid"))
+        self.assertFalse(A.instrumentable("topic:Air Pollution"))
+        self.assertFalse(A.instrumentable("chem:Particulate Matter"))
+        rows = [rec(i, 2023, "Boston, USA", "Uric Acid", "A cohort study") for i in range(40)]
+        rows += [rec(100 + i, 2023, "Boston, USA", "Particulate Matter", "A cohort study") for i in range(40)]
+        rows += [rec(200 + i, 2023, "London, UK", "Cholesterol, LDL", "A Mendelian randomization study") for i in range(4)]
+        g1 = A.won_g1(rows, "HTN", min_obs=30)
+        self.assertEqual([x["entity"] for x in g1], ["chem:Uric Acid"])
+        g2 = A.won_g2(rows, "HTN", min_west=3)
+        self.assertEqual([x["entity"] for x in g2], ["chem:Cholesterol, LDL"])
+        all_rows = {k: [rec("%s%d" % (k, i), 2023, "USA", "Uric Acid", "cohort") for i in range(30)]
+                    for k in ("HTN", "T2D", "CKD")}
+        g3 = A.won_g3(all_rows, min_papers=30, min_diseases=3)
+        self.assertEqual(g3[0]["diseases"], ["CKD", "HTN", "T2D"])
+        all_rows["OA"] = [rec("O%d" % i, 2023, "USA", "Uric Acid", "genetic correlation of urate") for i in range(5)]
+        self.assertEqual(A.won_g3(all_rows, min_papers=30, min_diseases=3), [])
 
 if __name__ == "__main__":
     unittest.main()
