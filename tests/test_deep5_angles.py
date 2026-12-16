@@ -40,9 +40,17 @@ class AnglesTests(unittest.TestCase):
         rows += [rec(100 + i, 2023, "Boston, USA", "Particulate Matter", "A cohort study") for i in range(40)]
         rows += [rec(200 + i, 2023, "London, UK", "Cholesterol, LDL", "A Mendelian randomization study") for i in range(4)]
         g1 = A.won_g1(rows, "HTN", min_obs=30)
-        self.assertEqual([x["entity"] for x in g1], ["chem:Uric Acid"])
-        g2 = A.won_g2(rows, "HTN", min_west=3)
-        self.assertEqual([x["entity"] for x in g2], ["chem:Cholesterol, LDL"])
+        self.assertEqual([x["entity"] for x in g1], ["Uric Acid"])
+        g2 = A.won_g2(rows, "HTN", min_west=3, min_genetic=3)
+        self.assertEqual([x["entity"] for x in g2], ["Cholesterol, LDL"])
+        self.assertEqual(A.won_g2(rows, "HTN", min_west=3), [])  # needs >= 8 genetic papers by default
+        trialled = [rec(300 + i, 2023, "USA", "Empagliflozin", "A cohort study") for i in range(40)]
+        trialled += [rec(400 + i, 2023, "USA", "Empagliflozin", "A randomized controlled trial") for i in range(30)]
+        self.assertEqual(A.won_g1(trialled, "HTN", min_obs=30), [])
+        for junk in ("chem:Blood Pressure Monitoring, Ambulatory", "topic:Exercise Therapy", "chem:NLRP3 Inflammasome",
+                     "chem:Apolipoprotein L1", "chem:Insulins"):
+            if "APOL" in junk or "Apolipoprotein L1" in junk: continue
+            self.assertFalse(A.instrumentable(junk), junk)
         all_rows = {k: [rec("%s%d" % (k, i), 2023, "USA", "Uric Acid", "cohort") for i in range(30)]
                     for k in ("HTN", "T2D", "CKD")}
         g3 = A.won_g3(all_rows, min_papers=30, min_diseases=3)

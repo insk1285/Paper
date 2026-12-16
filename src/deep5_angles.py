@@ -57,7 +57,7 @@ def entities_of(r, key):
 
 
 def name_of(entity):
-    return entity.split(":", 1)[1]
+    return entity.split(":", 1)[1] if entity.startswith(("chem:", "topic:")) else entity
 
 
 def scan(key):
@@ -174,6 +174,12 @@ INSTRUMENTABLE = re.compile(
     r"anti-inflammatory|glucocorticoid|hyaluronic|bisphosphonate|denosumab", re.I)
 NOT_INSTRUMENTABLE = re.compile(r"pollut|particulate|noise|temperature|heat|income|socioeconomic|access|insurance|"
                                 r"shift work|occupation|pesticide|plastic|metal|lead\b|cadmium|arsenic", re.I)
+# procedures, measurements, therapies, anatomy and signalling machinery are not exposures a study can instrument
+NOT_EXPOSURE = re.compile(r"monitoring|determination|therapy|therapies|surgery|recombinant|fusion protein|morbid obesity|"
+                          r"adipose tissue|^insulins?$|adaptor|kinase|phosphatidylinositol|inflammasome|NLRP3|NF-kappa|"
+                          r"signal|transduction|transcription factor|^anticoagulants$|^glucocorticoids$|^proteins?$|"
+                          r"^receptors?\b|agents$", re.I)
+ANCESTRY_SPECIFIC = re.compile(r"APOL1|apolipoprotein L1", re.I)
 GENETIC = {"mendelian_randomization", "gwas"}
 CROSS_TRAIT = re.compile(r"genetic correlation|genomic SEM|structural equation model\w* of genetic|multivariate GWAS|"
                          r"cross-trait|pleiotrop|shared genetic|polygenic overlap|MTAG|LD score regression", re.I)
@@ -181,7 +187,12 @@ CROSS_TRAIT = re.compile(r"genetic correlation|genomic SEM|structural equation m
 
 def instrumentable(entity):
     n = name_of(entity)
-    return bool(INSTRUMENTABLE.search(n)) and not NOT_INSTRUMENTABLE.search(n)
+    return bool(INSTRUMENTABLE.search(n)) and not NOT_INSTRUMENTABLE.search(n) and not NOT_EXPOSURE.search(n)
+
+
+def won_entities(r, key):
+    """Instrumentable exposures of a record, one per name (chem: and topic: of the same name merge)."""
+    return {name_of(e) for e in entities_of(r, key) if instrumentable(e)}
 
 
 def won_g1(rows, key, min_obs=30):
@@ -189,30 +200,30 @@ def won_g1(rows, key, min_obs=30):
     ent = C.defaultdict(C.Counter)
     for r in rows:
         ms = deep5.methods_of(r)
-        for e in entities_of(r, key):
-            if not instrumentable(e): continue
+        for e in won_entities(r, key):
             if ms & OBSERVATIONAL: ent[e]["observational"] += 1
             if "mendelian_randomization" in ms: ent[e]["mr"] += 1
             if "rct" in ms: ent[e]["rct"] += 1
     out = [{"entity": e, "observational": c["observational"], "mr": c["mr"], "rct": c["rct"],
             "obs_per_mr": round(c["observational"] / (c["mr"] + 1), 1)}
-           for e, c in ent.items() if c["observational"] >= min_obs and c["mr"] <= max(2, 0.02 * c["observational"])]
+           for e, c in ent.items() if c["observational"] >= min_obs and c["mr"] <= max(2, 0.02 * c["observational"])
+           and c["rct"] < c["observational"] / 2]  # well-trialled drugs: MR is not the missing evidence
     out.sort(key=lambda x: -x["obs_per_mr"])
     return out[:80]
 
 
-def won_g2(rows, key, min_west=3):
+def won_g2(rows, key, min_west=3, min_genetic=8):
     """G2: genetic (MR/GWAS) papers on an exposure by Western authors, none or few by East Asian authors."""
     ent = C.defaultdict(C.Counter)
     for r in rows:
         if not deep5.methods_of(r) & GENETIC: continue
         regs = {REGION.get(c, "other") for c in countries_of(r)}
         if not regs: continue
-        for e in entities_of(r, key):
-            if not instrumentable(e): continue
+        for e in won_entities(r, key):
+            if ANCESTRY_SPECIFIC.search(e): continue
             ent[e].update(regs); ent[e]["all"] += 1
     out = [{"entity": e, "genetic_papers": c["all"], "west": c["west"], "east_asia": c["east_asia"]}
-           for e, c in ent.items() if c["west"] >= min_west and c["east_asia"] <= 0.2 * c["west"]]
+           for e, c in ent.items() if c["all"] >= min_genetic and c["west"] >= min_west and c["east_asia"] <= 0.2 * c["west"]]
     out.sort(key=lambda x: (x["east_asia"] / max(1, x["west"]), -x["west"]))
     return out[:80]
 
@@ -224,8 +235,7 @@ def won_g3(all_rows, min_papers=30, min_diseases=3):
         for r in rows:
             blob = r["title"] + " " + " ".join(p["text"] for p in r["abstract"])
             is_cross = bool(CROSS_TRAIT.search(blob))
-            for e in entities_of(r, k):
-                if not instrumentable(e): continue
+            for e in won_entities(r, k):
                 per[e][k] += 1
                 if is_cross: cross[e] += 1
     out = []
@@ -249,20 +259,21 @@ def pubmed_check(key, entity, method=None, korea=False, y0=2016, y1=2025):
 
 
 def check_won(key, won, k_top):
+    # MR is young and summary statistics are reused for years: count over 2010-2025, not the corpus window
     for x in won["g1"][:k_top]:
-        x["pubmed_mr"] = pubmed_check(key, x["entity"], "mendelian_randomization")
-        x["pubmed_cohort"] = pubmed_check(key, x["entity"], "cohort")
+        x["pubmed_mr"] = pubmed_check(key, x["entity"], "mendelian_randomization", y0=2010)
+        x["pubmed_cohort"] = pubmed_check(key, x["entity"], "cohort", y0=2010)
     for x in won["g2"][:k_top]:
         base = "((%s) OR %s) AND \"%s\"[tiab] AND (%s OR %s)" % (
             deep5.query(key), V.disease_text(key), name_of(x["entity"]).split(",")[0],
             V.PUBMED_METHOD["mendelian_randomization"], V.PUBMED_METHOD["gwas"])
-        x["pubmed_genetic"] = V.count(base, 2016, 2025)
-        x["pubmed_genetic_east_asia"] = V.count(base + " AND " + EAST_ASIA_AD, 2016, 2025)
+        x["pubmed_genetic"] = V.count(base, 2010, 2025)
+        x["pubmed_genetic_east_asia"] = V.count(base + " AND " + EAST_ASIA_AD, 2010, 2025)
     for x in won.get("g3", [])[:k_top]:
         if "pubmed_cross_trait" in x: continue
         x["pubmed_cross_trait"] = V.count('"%s"[tiab] AND ("genetic correlation"[tiab] OR "genomic SEM"[tiab] OR '
                                           '"cross-trait"[tiab] OR "shared genetic"[tiab] OR pleiotrop*[tiab])'
-                                          % name_of(x["entity"]).split(",")[0], 2016, 2025)
+                                          % name_of(x["entity"]).split(",")[0], 2010, 2025)
 
 
 def check_all(key, res, k_top):
