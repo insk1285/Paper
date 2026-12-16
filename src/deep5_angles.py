@@ -14,7 +14,7 @@
             g3 exposures shared by >= 3 of the 5 diseases with no cross-trait genetic paper
 
 Facet-level holes in these five common diseases turned out to be mostly tagging artefacts; these
-angles ask narrower questions. Every top candidate gets a free-text PubMed count over 2016-2025 so
+angles ask narrower questions. Every top candidate gets a free-text PubMed count over 2016-2026 so
 false gaps show before anyone reads them. Writes research/icd/deep5/<KEY>/angles.json.
 """
 import argparse, collections as C, json, re, sys
@@ -250,7 +250,7 @@ def won_g3(all_rows, min_papers=30, min_diseases=3):
 EAST_ASIA_AD = "(Korea[ad] OR Japan[ad] OR China[ad] OR Taiwan[ad] OR \"Hong Kong\"[ad] OR Singapore[ad])"
 
 
-def pubmed_check(key, entity, method=None, korea=False, y0=2016, y1=2025):
+def pubmed_check(key, entity, method=None, korea=False, y0=2016, y1=2026):
     """Free-text count: disease words AND entity name AND (method) AND (Korean affiliation)."""
     term = "((%s) OR %s) AND \"%s\"[tiab]" % (deep5.query(key), V.disease_text(key), name_of(entity).split(",")[0])
     if method: term += " AND " + V.PUBMED_METHOD[method]
@@ -259,7 +259,7 @@ def pubmed_check(key, entity, method=None, korea=False, y0=2016, y1=2025):
 
 
 def check_won(key, won, k_top):
-    # MR is young and summary statistics are reused for years: count over 2010-2025, not the corpus window
+    # MR is young and summary statistics are reused for years: count over 2010-2026, not the corpus window
     for x in won["g1"][:k_top]:
         x["pubmed_mr"] = pubmed_check(key, x["entity"], "mendelian_randomization", y0=2010)
         x["pubmed_cohort"] = pubmed_check(key, x["entity"], "cohort", y0=2010)
@@ -267,13 +267,13 @@ def check_won(key, won, k_top):
         base = "((%s) OR %s) AND \"%s\"[tiab] AND (%s OR %s)" % (
             deep5.query(key), V.disease_text(key), name_of(x["entity"]).split(",")[0],
             V.PUBMED_METHOD["mendelian_randomization"], V.PUBMED_METHOD["gwas"])
-        x["pubmed_genetic"] = V.count(base, 2010, 2025)
-        x["pubmed_genetic_east_asia"] = V.count(base + " AND " + EAST_ASIA_AD, 2010, 2025)
+        x["pubmed_genetic"] = V.count(base, 2010, 2026)
+        x["pubmed_genetic_east_asia"] = V.count(base + " AND " + EAST_ASIA_AD, 2010, 2026)
     for x in won.get("g3", [])[:k_top]:
         if "pubmed_cross_trait" in x: continue
         x["pubmed_cross_trait"] = V.count('"%s"[tiab] AND ("genetic correlation"[tiab] OR "genomic SEM"[tiab] OR '
                                           '"cross-trait"[tiab] OR "shared genetic"[tiab] OR pleiotrop*[tiab])'
-                                          % name_of(x["entity"]).split(",")[0], 2010, 2025)
+                                          % name_of(x["entity"]).split(",")[0], 2010, 2026)
 
 
 def check_all(key, res, k_top):
@@ -284,7 +284,7 @@ def check_all(key, res, k_top):
         x["pubmed_mr"] = pubmed_check(key, x["entity"], "mendelian_randomization")
         x["pubmed_cohort"] = pubmed_check(key, x["entity"], "cohort")
     for x in res["trend"]["candidates"][:k_top]:
-        x["pubmed_this"] = V.count("((%s) OR %s) AND %s" % (deep5.query(key), V.disease_text(key), V.PUBMED_METHOD[x["method"]]), 2016, 2025)
+        x["pubmed_this"] = V.count("((%s) OR %s) AND %s" % (deep5.query(key), V.disease_text(key), V.PUBMED_METHOD[x["method"]]), 2016, 2026)
 
 
 def run(keys, do_pubmed, k_top):

@@ -1,6 +1,6 @@
 """17: check deep5 cross-disease holes against PubMed itself before anyone reads them.
 
-  python src/deep5_validate.py [--years 2016-2025] [--top 15]
+  python src/deep5_validate.py [--years 2016-2026] [--top 15]
 
 For each hole (disease x row x method) it counts, with PubMed esearch over the whole period,
 papers matching disease AND row AND a broad PubMed version of the method (MeSH + publication type
@@ -140,7 +140,7 @@ def validate(y0, y1, top):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--years", default="2016-2025")
+    ap.add_argument("--years", default="2016-2026")
     ap.add_argument("--top", type=int, default=15, help="holes per disease and kind to check")
     ap.add_argument("--out", help="summary folder (default research/icd/deep5)")
     a = ap.parse_args()

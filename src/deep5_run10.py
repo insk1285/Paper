@@ -1,4 +1,4 @@
-"""deep5 10-year pipeline on one PC: PubMed 2016-2025 -> PMC full text and citations -> analysis
+"""deep5 10-year pipeline on one PC: PubMed 2016-2026 -> PMC full text and citations -> analysis
 -> validation -> author demand -> shortlist -> angles -> commit and push the summaries.
 
   python src/deep5_run10.py                    # run every step (each resumes where it stopped)
@@ -21,7 +21,7 @@ STEPS = [
     ("collect", [["src/deep5.py", "collect"]]),                       # waits for the NCBI off-peak window
     ("pmc", [["src/deep5_pmc.py", "fulltext", "--aws-only", "--workers", "16"]]),  # AWS, fast
     ("analyze", [["src/deep5.py", "analyze"]]),                       # all diseases + cross-disease compare
-    ("validate", [["src/deep5_validate.py", "--years", "2016-2025", "--top", "15"]]),
+    ("validate", [["src/deep5_validate.py", "--years", "2016-2026", "--top", "15"]]),
     ("pmc_analyze", [["src/deep5_pmc.py", "analyze"]]),
     ("shortlist", [["src/deep5_shortlist.py"]]),
     ("angles", [["src/deep5_angles.py", "all", "--check", "15"]]),
@@ -79,7 +79,7 @@ def push():
     git("add", "research/icd/deep5")
     if not git("diff", "--cached", "--quiet", check=False).returncode:
         say("nothing to commit"); return
-    msg = ["deep5 10-year run: PubMed 2016-2025, PMC full text, validation, shortlist, angles",
+    msg = ["deep5 10-year run: PubMed 2016-2026, PMC full text, validation, shortlist, angles",
            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_011W3Scar9TMi2d2ePSL2jV3"]
     git("commit", "-m", msg[0], "-m", msg[1])

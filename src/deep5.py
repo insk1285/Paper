@@ -1,6 +1,6 @@
 """15: whole-literature review of five common diseases, run on a local PC.
 
-  python src/deep5.py collect            # PubMed 2016-2025, all abstracts, resumable
+  python src/deep5.py collect            # PubMed 2016-2026, all abstracts, resumable
   python src/deep5.py analyze            # topic x method maps, author-stated gaps, then compare
   python src/deep5.py compare            # holes against the other four diseases only
   python src/deep5.py collect --only T2D # one disease
@@ -43,7 +43,7 @@ DISEASES = {
             "title": ["major depressive disorder", "major depression", "depressive disorder", "postpartum depression",
                       "treatment-resistant depression", "dysthymia"]},
 }
-YEARS = range(2016, 2026)
+YEARS = range(2016, 2027)  # 2026 is nearly complete (collected Dec 2026); recent papers often lack MeSH, title words catch them
 MONTHS = list(range(1, 13))
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 DATA = Path("data/deep5")
