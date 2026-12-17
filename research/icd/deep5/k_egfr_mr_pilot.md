@@ -60,3 +60,52 @@ So higher eGFR lowers potassium as well: the relationship is bidirectional, whic
 - Potassium loci include kidney-expressed transporters; colocalization and a multivariable MR with eGFR, diuretic use
   proxies and blood pressure were not run.
 - Outcome units are log(eGFR) from CKDGen; no non-linear or clinical-threshold analysis.
+
+---
+
+# Cross-ancestry check (2026-12-17, same day)
+
+Kim asked for the other-ancestry check before deciding on the topic.
+
+## Data added
+| Role | GWAS | N | md5 |
+|---|---|---|---|
+| Exposure | MVP serum potassium, African American, GCST90476306 | 118,506 | checked |
+| Exposure | MVP serum potassium, Hispanic/Latin American, GCST90476305 | 57,434 | checked |
+| Outcome | CKDGen 2019 eGFR, trans-ethnic, 61 studies (567,460 European, 165,726 East Asian, 13,842 African American, 13,120 Hispanic) | up to 765,348 | - |
+
+The trans-ethnic outcome is still mostly European, so this checks the instruments' ancestry, not the outcome's.
+MVP is not in CKDGen, so there is no overlap either way.
+
+## Instruments
+| Ancestry | Significant SNVs | With a GRCh37 position | Instruments after clumping | Mean F | Min F |
+|---|---|---|---|---|---|
+| European | 26,049 | 24,565 | 256 | 66.6 | 29.7 |
+| African American (AFR panel) | 845 | 503 | 34 | 44.4 | 30.1 |
+| Hispanic (AMR panel) | 501 | 483 | 10 | 41.1 | 29.7 |
+
+## Results against the same trans-ethnic eGFR outcome
+| Instrument set | SNPs | All: IVW (p) | Drop outcome p<5e-8: IVW (p) | Q outliers removed: IVW (p) | Weighted median after outlier removal (p) |
+|---|---|---|---|---|---|
+| European | 247 | -0.0137 (1.4e-04) | -0.0082 (7.9e-05) | -0.0046 (0.009) | +0.0000 (1.00) |
+| African American | 33 | -0.0078 (0.33) | +0.0002 (0.95) | +0.0035 (0.16) | +0.0066 (0.027) |
+| Hispanic | 9 | -0.0211 (0.21) | +0.0070 (0.24) | +0.0140 (2.1e-04) | +0.0152 (7.2e-04) |
+
+## Leave-one-out within Europeans (trans-ethnic outcome)
+No single locus carries the European result: dropping any one instrument leaves p between 8.6e-06 and 4.4e-04,
+and dropping the five biggest movers (rs2270114, rs10265221, rs963837, rs716877, rs12509595) still gives
+-0.0127 (SE 0.0031), p=3.6e-05.
+
+## Reading
+- The European result is robust to leave-one-out but is **not reproduced in the other two ancestries**. Once variants
+  directly associated with eGFR are removed, both other ancestries point the other way, and in the Hispanic set the
+  reversal is itself significant (+0.0140, p=2.1e-04; weighted median p=7.2e-04).
+- Low power alone does not explain it: the African American outlier-removed estimate (+0.0035, SE 0.0025) and the
+  Hispanic one (+0.0140, SE 0.0038) both exclude the European estimate of -0.0072.
+- Within Europeans, the estimate also shrinks from -0.0137 to -0.0046 (p=0.009) after outlier removal, and the
+  weighted median falls to zero, so the European effect sits mostly in the heterogeneous, strongly associated loci.
+- Most likely reading: shared pleiotropic loci rather than a potassium effect, with blood pressure and diuretic use as
+  the obvious candidate paths. The two ancestries have far fewer potassium loci (34 and 10), so they also sample
+  different biology.
+- Before this becomes a research plan, the pleiotropy question has to be settled, for example by excluding
+  blood-pressure loci, multivariable MR with blood pressure, and colocalization at the driver loci.
