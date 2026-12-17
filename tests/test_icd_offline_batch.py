@@ -20,15 +20,22 @@ class OfflineBatchTests(unittest.TestCase):
         from icd_full_scope import scope_rows
         raw=[dict(code="A00",label="A",chapter="I",parent="block",non_disease_or_special=False),
              dict(code="A01",label="B",chapter="I",parent="block",non_disease_or_special=False),
-             dict(code="U07",label="C",chapter="XXII",parent="block",non_disease_or_special=True)]
+             dict(code="U08",label="C",chapter="XXII",parent="block",non_disease_or_special=True),
+             dict(code="U07",label="Emergency use of U07",chapter="XXII",parent="block",non_disease_or_special=True),
+             dict(code="U13",label="Emergency use of U13",chapter="XXII",parent="block",non_disease_or_special=True)]
         plan={"rows":[raw[0]|{"query_base":"candidate","mapping_status":"seed_candidate"}]}
         review=[dict(code=r["code"],baseline_clean=True,mapping_status="unreviewed") for r in raw]
         audit=[dict(code=r["code"],decision="review") for r in raw]
         rows=scope_rows({"rows":raw},plan,review,shortlist(plan,review,[]),audit)
-        self.assertEqual({r["code"] for r in rows},{"A00","A01","U07"})
-        self.assertEqual([r["scope_status"] for r in rows],
-            ["provisional_query_ready","mapping_review_required","special_scope_review"])
-        self.assertIsNone(rows[2]["query_base"])
+        self.assertEqual({r["code"] for r in rows},{"A00","A01","U07","U08","U13"})
+        status={r["code"]:r["scope_status"] for r in rows}
+        self.assertEqual(status,{"A00":"provisional_query_ready","A01":"mapping_review_required",
+            "U07":"mapping_review_required","U08":"special_scope_review","U13":"placeholder_excluded"})
+        byc={r["code"]:r for r in rows}
+        self.assertEqual(byc["U07"]["label"],"COVID-19")
+        self.assertEqual(byc["U07"]["research_track"],"disease_mechanism_clinical")
+        self.assertFalse(byc["U13"]["in_denominator"])
+        self.assertIsNone(byc["U08"]["query_base"])
         self.assertTrue(all(not r["novelty_validated"] for r in rows))
 
     def test_query_aliases_and_no_dispatch(self):

@@ -1,10 +1,10 @@
 name: ICD offline research workbench
 on:
   pull_request:
-    paths: ['src/icd_offline_batch.py','src/icd_full_scope.py','tests/test_icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
+    paths: ['src/icd_offline_batch.py','src/icd_full_scope.py','src/icd_scope.py','tests/test_icd_offline_batch.py','.github/workflows/icd-offline-workbench.yml']
   push:
     branches: [main]
-    paths: ['src/icd_offline_batch.py','src/icd_full_scope.py','.github/workflows/icd-offline-workbench.yml']
+    paths: ['src/icd_offline_batch.py','src/icd_full_scope.py','src/icd_scope.py','.github/workflows/icd-offline-workbench.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -51,13 +51,15 @@ jobs:
           assert set(rows)==expected and len({s["source_manifest_sha256"] for s in rows.values()})==1
           assert all(s["new_network_requests"]==s["validated_novelty_claims"]==0 for s in rows.values())
           assert rows["profile"]["categories"]==2090 and rows["quality"]["queries_reviewed"]==5889
+          assert (rows["profile"]["active_categories"],rows["profile"]["disease_priority"],rows["profile"]["special_review"],rows["profile"]["placeholder_excluded"])==(2053,1302,751,37)
           assert rows["papers"]["sampled_packet_papers"]==54
           assert rows["gaps"]["question_rows"]==144 and rows["feasibility"]["roles"]==384
           scope=rows["priority"]
           assert scope["requested"]==scope["selected"]==2090
           assert len(scope["chapter_counts"])==22 and sum(scope["scope_counts"].values())==2090
-          assert scope["scope_counts"]["special_scope_review"]==792
-          assert scope["question_registry_rows"]==25080 and scope["technology_registry_rows"]==16720
+          assert scope["scope_counts"]["special_scope_review"]==751 and scope["scope_counts"]["placeholder_excluded"]==37
+          assert scope["active_categories"]==2053 and scope["scope_version"]=="who2019-scope-v2"
+          assert scope["question_registry_rows"]==24636 and scope["technology_registry_rows"]==16424
           assert scope["live_queries_started"]==scope["mapping_validated"]==0
           out=Path("result");out.mkdir()
           (out/"workbench_summary.json").write_text(json.dumps(rows,indent=2)+"\n")
