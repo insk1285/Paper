@@ -1,0 +1,965 @@
+[
+  {
+    "id": "HS_structural_inflammatory_discordance",
+    "codes": [
+      "L73"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch10.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "hs_hb0043",
+        "url": "https://www.nature.com/articles/s41392-026-02886-z",
+        "key": "10.1038/s41392-026-02886-z",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hs_early",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41722764/",
+        "key": "41722764",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hs_niches",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42914005/",
+        "key": "42914005",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hs_tunnel",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13660994/",
+        "key": "PMC13660994",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hs_remission",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42823605/",
+        "key": "42823605",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hs_us",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42960977/",
+        "key": "42960977",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hs_extension",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39611771/",
+        "key": "39611771",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "IGAN_residual_chronicity",
+    "codes": [
+      "N02"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch10.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": false,
+    "refs": [
+      {
+        "source_id": "iga_factorb3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41910396/",
+        "key": "41910396",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "iga_april3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+        "key": "42911185",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "iga_urine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37020564/",
+        "key": "37020564",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "iga_longitudinal",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40008348/",
+        "key": "40008348",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "iga_fibrosis",
+        "url": "https://link.springer.com/article/10.1186/s12882-026-05464-1",
+        "key": "10.1186/s12882-026-05464-1",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "iga_framework",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13587349/",
+        "key": "PMC13587349",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "PBC_symptom_injury_discordance",
+    "codes": [
+      "K74"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch10.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "pbc_response",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2312100",
+        "key": "10.1056/nejmoa2312100",
+        "checkpoint_pmid": "38381664"
+      },
+      {
+        "source_id": "pbc_elative",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37962077/",
+        "key": "37962077",
+        "checkpoint_pmid": "37962077"
+      },
+      {
+        "source_id": "pbc_il31",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38117036/",
+        "key": "38117036",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pbc_metabolome",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42798953/",
+        "key": "42798953",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pbc_glisten",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41173016/",
+        "key": "41173016",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pbc_glisten_meta",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43012812/",
+        "key": "43012812",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pbc_guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42914292/",
+        "key": "42914292",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "EOE_cytokine_withdrawal_differentiation_recovery",
+    "codes": [
+      "K20"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch11.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "eoe_messina",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38924732/",
+        "key": "38924732",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "eoe_epithelial",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734470/",
+        "key": "PMC11734470",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "eoe_deep_remission",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38154664/",
+        "key": "38154664",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "eoe_nix",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42779802/",
+        "key": "42779802",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "eoe_foxm1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40501685/",
+        "key": "40501685",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "eoe_dup_rna",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42031097/",
+        "key": "42031097",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "eoe_endotypes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42059451/",
+        "key": "42059451",
+        "checkpoint_pmid": "42059451"
+      }
+    ]
+  },
+  {
+    "id": "CED_downstream_injury_after_antigen_block",
+    "codes": [
+      "K90"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch11.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "ced_tg2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9623982/",
+        "key": "9623982",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ced_zed_poc",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34192430/",
+        "key": "34192430",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ced_cec4",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-004612-97/results",
+        "key": null,
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ced_tg2_rna",
+        "url": "https://www.nature.com/articles/s41590-024-01867-0",
+        "key": "10.1038/s41590-024-01867-0",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ced_il7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747932/",
+        "key": "PMC11747932",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ced_amg714",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31494096/",
+        "key": "31494096",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ced_atlas",
+        "url": "https://www.nature.com/articles/s41590-025-02146-2",
+        "key": "10.1038/s41590-025-02146-2",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "IPF_native_matrix_pde4_response",
+    "codes": [
+      "J84"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch12.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "ipf_pde4_preclinical",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35517783/",
+        "key": "35517783",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ipf_culture",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41993306/",
+        "key": "41993306",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ipf_pcls",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43078415/",
+        "key": "43078415",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ipf_matrix_imaging",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41430670/",
+        "key": "41430670",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ipf_spatial_nfat",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985369/",
+        "key": "PMC12985369",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ipf_pak",
+        "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.00022-2025",
+        "key": "10.1183/13993003.00022-2025",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "PSC_epithelial_immune_context_cholestasis",
+    "codes": [
+      "K83"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch12.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "psc_cilofexor_phase2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6767458/",
+        "key": "PMC6767458",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "psc_primis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41173015/",
+        "key": "41173015",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "psc_organoid",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11489200/",
+        "key": "PMC11489200",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "psc_atlas",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38199298/",
+        "key": "38199298",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "psc_cd226",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42833310/",
+        "key": "42833310",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "psc_ba_review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41903685/",
+        "key": "41903685",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "MOG_functional_incremental_relapse",
+    "codes": [
+      "G37"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch13.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": false,
+    "refs": [
+      {
+        "source_id": "mog_fceffector",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37097758/",
+        "key": "37097758",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "mog_multimogad",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39939136/",
+        "key": "39939136",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "mog_ar_external",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41870604/",
+        "key": "41870604",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "mog_criteria",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36706773/",
+        "key": "36706773",
+        "checkpoint_pmid": "36706773"
+      },
+      {
+        "source_id": "mog_ritux_2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41894908/",
+        "key": "41894908",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "AQP4_recovery_separate_from_prevention",
+    "codes": [
+      "G36",
+      "G37"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch13.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "nmo_prevent",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31050279/",
+        "key": "31050279",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "triple_csf",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42908053/",
+        "key": "42908053",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "mog_multimogad",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39939136/",
+        "key": "39939136",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "nmo_mog_disability",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43050919/",
+        "key": "43050919",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "SCD_post_editing_organ_increment",
+    "codes": [
+      "D57"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch14.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "scd_hbf_distribution",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24222332/",
+        "key": "24222332",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "scd_hbf_three_cohorts",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42282210/",
+        "key": "42282210",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "scd_climb",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+        "key": "38661449",
+        "checkpoint_pmid": "38661449"
+      },
+      {
+        "source_id": "scd_landscape",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42400217/",
+        "key": "42400217",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "PTLD_external_phenotype_validation",
+    "codes": [
+      "A15"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch16.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "tb_ptld_signature",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42898833/",
+        "key": "42898833",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "tb_ptld_lipid",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41950292/",
+        "key": "41950292",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "tb_5yr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41821325/",
+        "key": "41821325",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "tb_life_korea",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12784122/",
+        "key": "PMC12784122",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "CRC_spatial_state_increment_external",
+    "codes": [
+      "C18"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch17.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "crc_spatial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42167227/",
+        "key": "42167227",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "crc_ctdna",
+        "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.3511",
+        "key": "10.1200/jco.2026.44.16_suppl.3511",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "kras_pooled",
+        "url": "https://doi.org/10.1016/j.annonc.2025.01.020",
+        "key": "10.1016/j.annonc.2025.01.020",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "FIBROID_antagonist_genotype_increment",
+    "codes": [
+      "D25"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch18.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "fib_genotyped720",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42692323/",
+        "key": "42692323",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fib_mri_antagonist",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42908236/",
+        "key": "42908236",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fib_liberty",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33596357/",
+        "key": "33596357",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fib_single_cell",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36001050/",
+        "key": "36001050",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fib_geo",
+        "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162122",
+        "key": null,
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "FXS_joint_molecular_EEG_external_longitudinal",
+    "codes": [
+      "Q99"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch19.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": false,
+    "refs": [
+      {
+        "source_id": "fx_fmrp_pbmc",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38540415/",
+        "key": "38540415",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fx_mrna",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42856480/",
+        "key": "42856480",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fx_alpha",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41659484/",
+        "key": "41659484",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fx_microstate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37751055/",
+        "key": "37751055",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fx_bk",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41946887/",
+        "key": "41946887",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "fx_fxlearn",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37651202/",
+        "key": "37651202",
+        "checkpoint_pmid": "37651202"
+      }
+    ]
+  },
+  {
+    "id": "WD_early_copper_external_landmark",
+    "codes": [
+      "E83"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch20.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "wd_neuro_worsen",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43005414/",
+        "key": "43005414",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "wd_monitor",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42083149/",
+        "key": "42083149",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "wd_cuexc",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41952595/",
+        "key": "41952595",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "AP_endothelium_increment_external",
+    "codes": [
+      "K85"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch21.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "ap_endothelial_tnf",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42236225/",
+        "key": "42236225",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ap_endothelial_prediction",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42676544/",
+        "key": "42676544",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ap_organ_model",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42771601/",
+        "key": "42771601",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ap_next_design",
+        "url": "https://ir.calcimedica.com/news-releases/news-release-details/calcimedica-announces-fda-alignment-phase-2b-trial-design-auxora",
+        "key": null,
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "SJ_iana_activity_symptom_discordance",
+    "codes": [
+      "M35"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch23.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "sj_neptunus",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMoa2601088",
+        "key": "10.1056/nejmoa2601088",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "sj_endotypes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41448992/",
+        "key": "41448992",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "sj_tractiss_tissue",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38073013/",
+        "key": "38073013",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "sj_mechanistic",
+        "url": "https://acrabstracts.org/abstract/evidence-of-the-dual-mechanism-of-action-of-ianalumab-in-the-circulation-and-salivary-gland-tissue-of-patients-with-sjogrens-disease-results-from-a-phase-2-mechanistic-study/",
+        "key": null,
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "sj_extension",
+        "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-two-year-data-acr-show-further-improvements-sjogrens-disease-activity",
+        "key": null,
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "PTS_established_symptom_increment",
+    "codes": [
+      "I87"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch24.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "pts_ctract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41972998/",
+        "key": "41972998",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pts_attract_us",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31354089/",
+        "key": "31354089",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pts_panel_review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40992691/",
+        "key": "40992691",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pts_restenosis_review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737709/",
+        "key": "PMC13737709",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "pts_ariva_qol",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42568863/",
+        "key": "42568863",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "IC_hunner_post_ablation_recurrence_increment",
+    "codes": [
+      "N30"
+    ],
+    "source": "research/icd/mechanism_driven_discovery_batch25.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "ic_il817",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42700556/",
+        "key": "42700556",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ic_glr",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42735265/",
+        "key": "42735265",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ic_urine_review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42831916/",
+        "key": "42831916",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ic_recurrence",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30945347/",
+        "key": "30945347",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ic_recurrence_prospective",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35619236/",
+        "key": "35619236",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ic_capacity",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29232035/",
+        "key": "29232035",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "ic_spatial",
+        "url": "https://www.nature.com/articles/s12276-026-01768-2",
+        "key": "10.1038/s12276-026-01768-2",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "HD_G10",
+    "codes": [
+      "G10"
+    ],
+    "source": "research/icd/level1_learning_batch13.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "hd_as1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31059641/",
+        "key": "31059641",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hd_hd1",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMc2300400",
+        "key": "10.1056/nejmc2300400",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hd_hd2",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/18796397261499360",
+        "key": "10.1177/18796397261499360",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hd_repeat",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39824182/",
+        "key": "39824182",
+        "checkpoint_pmid": "39824182"
+      },
+      {
+        "source_id": "hd_cortex",
+        "url": "https://doi.org/10.1016/j.cell.2026.10.001",
+        "key": "10.1016/j.cell.2026.10.001",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hd_loi",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42735686/",
+        "key": "42735686",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "hd_yas",
+        "url": "https://www.nature.com/articles/s41591-024-03424-6",
+        "key": "10.1038/s41591-024-03424-6",
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "DMD_G71",
+    "codes": [
+      "G71"
+    ],
+    "source": "research/icd/level1_learning_batch13.json",
+    "atlas_literature_candidates": false,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "dmd_phase1",
+        "url": "https://doi.org/10.1001/jamaneurol.2020.1484",
+        "key": "10.1001/jamaneurol.2020.1484",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "dmd_embark",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39385046/",
+        "key": "39385046",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "dmd_3y",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42944976/",
+        "key": "42944976",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "dmd_fda",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal",
+        "key": null,
+        "checkpoint_pmid": null
+      }
+    ]
+  },
+  {
+    "id": "DENGUE_A97",
+    "codes": [
+      "A97"
+    ],
+    "source": "research/icd/level1_learning_batch15.json",
+    "atlas_literature_candidates": true,
+    "atlas_clinical_candidates": true,
+    "refs": [
+      {
+        "source_id": "den_vaccine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38245116/",
+        "key": "38245116",
+        "checkpoint_pmid": "38245116"
+      },
+      {
+        "source_id": "den_challenge",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41297006/",
+        "key": "41297006",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "den_ns1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27416066/",
+        "key": "27416066",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "den_tnf",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41218088/",
+        "key": "41218088",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "den_host",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43100500/",
+        "key": "43100500",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "den_cohort",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38536887/",
+        "key": "38536887",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "den_biomarkers",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39756695/",
+        "key": "39756695",
+        "checkpoint_pmid": null
+      },
+      {
+        "source_id": "den_viral",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37130105/",
+        "key": "37130105",
+        "checkpoint_pmid": null
+      }
+    ]
+  }
+]
