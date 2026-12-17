@@ -167,3 +167,61 @@ blood-pressure-associated instruments. Power is far too low to call this a repli
 - What remains to be settled before writing: diuretic use (not available as a GWAS, best approached through
   drug-target loci such as SLC12A3 and SLC12A1), colocalization at the driver loci, and a multivariable analysis with a
   combined instrument set and a conditional F above 10.
+
+---
+
+# Diuretic check (2026-12-17, same day)
+
+Kim asked for the drug-target analysis. Diuretic use cannot confound a genetic instrument directly, so the real
+question is whether the signal runs through renal tubular transporters, the same proteins diuretics block, rather
+than through systemic potassium. Two analyses.
+
+## Gene windows
+Twenty-one genes: the diuretic targets SLC12A3 (thiazide), SLC12A1 (loop), SCNN1A/B/G and NR3C2 (potassium-sparing),
+CA2 (acetazolamide), AVPR2 (tolvaptan), KCNJ1, SLC12A2; and the wider tubular set WNK1, WNK4, KLHL3, CUL3, NEDD4L,
+HSD11B2, ATP1A1, SLC9A3, SLC22A6, SLC22A8, UMOD. Coordinates from the Ensembl GRCh37 and GRCh38 gene sets
+(release 87 and 115, EBI mirror), window gene +/-100 kb.
+
+## 1. Drop instruments at those loci
+| Set | SNPs | IVW (SE) | p | Weighted median p |
+|---|---|---|---|---|
+| All | 247 | -0.01395 (0.00372) | 1.8e-04 | 1.3e-02 |
+| Drop diuretic targets | 244 | -0.01414 (0.00377) | 1.8e-04 | 1.0e-02 |
+| Drop diuretic + wider tubular set | 242 | -0.01435 (0.00387) | 2.1e-04 | 1.3e-02 |
+| Only diuretic + tubular | 5 | -0.00722 (0.00466) | 0.12 | 4.5e-02 |
+
+Only 3 of 247 instruments sit within 100 kb of a diuretic target (SLC12A3 1, SCNN1B 2), and 5 within the wider set.
+Removing them leaves the estimate unchanged, so the main result does not come from these loci.
+
+## 2. cis-MR at each gene
+Potassium-associated variants (p<1e-4) inside each window, clumped at r2<0.01 in 1000G Europeans, against the same
+eGFR outcome. Fifteen genes had at least one usable variant.
+
+| Gene | Candidates | Instruments | Estimate (SE) | p |
+|---|---|---|---|---|
+| SLC12A3 (thiazide target) | 144 | 3 | -0.00080 (0.01262) | 0.95 |
+| SCNN1B | 174 | 6 | -0.00108 (0.00930) | 0.91 |
+| WNK1 | 312 | 2 | +0.00236 (0.01044) | 0.82 |
+| KLHL3 | 298 | 7 | -0.01172 (0.00509) | 0.021 |
+| CUL3 | 84 | 1 | -0.05208 (0.02200) | 0.018 |
+| UMOD | 40 | 2 | -0.31254 (0.13990) | 0.026 |
+| SLC9A3 | 102 | 3 | -0.03293 (0.03028) | 0.28 |
+| SLC12A2 | 42 | 3 | -0.00797 (0.01660) | 0.63 |
+| Others (ATP1A1, NEDD4L, NR3C2, WNK4, KCNJ1, SCNN1A, HSD11B2) | - | 1-2 each | - | 0.15 to 0.54 |
+
+SLC12A1, CA2, SLC22A6 and SLC22A8 had no potassium variant at p<1e-4; AVPR2 sits on the X chromosome, which the
+potassium file does not cover.
+
+The thiazide target itself gives a flat null, so the overall effect is not a thiazide-like tubular effect in disguise.
+KLHL3 and CUL3, both in the WNK pathway that sets distal potassium handling, point the same way as the main estimate
+and are the mechanistically interesting loci. The UMOD estimate is 20 times the main one; UMOD is one of the strongest
+known eGFR loci, so this is its direct kidney effect divided by a weak potassium association, not a potassium effect,
+and it is the clearest reminder that single-gene cis estimates here are fragile.
+
+## Reading, after four checks
+- Reverse causation, blood pressure and tubular or diuretic-target loci have each been ruled out as the explanation
+  for the European potassium -> eGFR result.
+- What remains unresolved is the ancestry picture, which is underpowered rather than contradictory.
+- The WNK pathway loci (KLHL3, CUL3) are the natural mechanistic thread if the topic is written up.
+- Still open before writing: colocalization at the driver loci, and multivariable MR with a combined instrument set
+  so conditional F clears 10.

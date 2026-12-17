@@ -1,0 +1,9 @@
+# K -> eGFR, diuretic-target loci
+all                       	n=247	IVW -0.01395 (0.00372) p=1.79e-04	WM -0.00579 p=1.29e-02	Egger -0.00697 p=4.77e-01 int p=4.41e-01
+drop diuretic targets     	n=244	IVW -0.01414 (0.00377) p=1.76e-04	WM -0.00598 p=1.04e-02	Egger -0.00732 p=4.59e-01 int p=4.55e-01
+drop diuretic+tubular     	n=242	IVW -0.01435 (0.00387) p=2.08e-04	WM -0.00579 p=1.29e-02	Egger -0.00718 p=4.96e-01 int p=4.65e-01
+only diuretic targets     	n=3 too few
+only diuretic+tubular     	n=5	IVW -0.00722 (0.00466) p=1.22e-01	WM -0.01191 p=4.50e-02	Egger -0.02147 p=7.91e-02 int p=2.07e-01
+
+instruments within 100 kb of each gene: {'KLHL3': 1, 'WNK1': 1, 'SCNN1B': 2, 'SLC12A3': 1}
+total 247 | in diuretic targets 3 | in diuretic+tubular 5
