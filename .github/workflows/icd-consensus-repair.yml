@@ -1,0 +1,33 @@
+name: 04 Consensus mapping repair
+on:
+  pull_request:
+    paths: ['src/icd_consensus_repair.py','tests/test_icd_consensus_repair.py','.github/workflows/icd-consensus-repair.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: icd-consensus-repair-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  repair:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_consensus_repair.py'
+      - name: Live PubMed repair queries (NCBI off-hours only)
+        run: |
+          if [ -f research/icd/foundations/consensus_repair/repair_mapping.json ]; then echo "repair already recorded"; exit 0; fi
+          PYTHONPATH=src python src/icd_consensus_repair.py --live
+      - name: Commit results to the PR branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/icd/foundations/consensus_repair
+          if git diff --cached --quiet; then echo "no result changes"; exit 0; fi
+          git commit -m "Repair: record consensus repair results from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"

@@ -1,0 +1,3624 @@
+{
+ "version": "deep5-v2",
+ "disease": "OA",
+ "label": "Osteoarthritis",
+ "icd": "M15-M19",
+ "mesh": [
+  "Osteoarthritis"
+ ],
+ "papers": 1538,
+ "with_abstract": 1537,
+ "papers_with_remaining_gap": 179,
+ "remaining_gap_share": 0.116,
+ "methods": {
+  "cohort": 297,
+  "animal_model": 268,
+  "rct": 183,
+  "imaging": 176,
+  "in_vitro": 169,
+  "cross_sectional": 152,
+  "meta_analysis": 133,
+  "narrative_review": 100,
+  "transcriptomics": 95,
+  "machine_learning": 77,
+  "single_cell": 41,
+  "mendelian_randomization": 30,
+  "gwas": 22,
+  "digital_health": 21,
+  "economic": 21,
+  "qualitative": 20,
+  "proteomics": 20,
+  "metabolomics": 19,
+  "case_control": 18,
+  "multiomics": 16,
+  "microbiome": 11,
+  "spatial": 5,
+  "epigenetics": 3,
+  "pharmacoepi": 1
+ },
+ "subheadings": {
+  "surgery": 443,
+  "pathology": 375,
+  "metabolism": 335,
+  "therapy": 301,
+  "drug therapy": 289,
+  "physiopathology": 257,
+  "diagnostic imaging": 256,
+  "genetics": 166,
+  "epidemiology": 128,
+  "complications": 124,
+  "diagnosis": 105,
+  "etiology": 82,
+  "rehabilitation": 62,
+  "psychology": 61,
+  "immunology": 50,
+  "blood": 48,
+  "chemically induced": 21,
+  "prevention & control": 16,
+  "economics": 15,
+  "microbiology": 13,
+  "veterinary": 10,
+  "classification": 10,
+  "mortality": 10,
+  "radiotherapy": 7,
+  "ethnology": 6,
+  "enzymology": 3,
+  "diet therapy": 2,
+  "urine": 2,
+  "virology": 1
+ },
+ "contexts": {
+  "Arthroplasty, Replacement, Knee": 225,
+  "Knee Joint": 148,
+  "Chondrocytes": 103,
+  "Cartilage, Articular": 77,
+  "Arthroplasty, Replacement, Hip": 68,
+  "Tibia": 63,
+  "Exercise Therapy": 48,
+  "Knee Prosthesis": 47,
+  "Osteotomy": 41,
+  "Magnetic Resonance Imaging": 38,
+  "Mesenchymal Stem Cells": 38,
+  "Robotic Surgical Procedures": 34,
+  "Shoulder Joint": 33,
+  "Anti-Inflammatory Agents": 33,
+  "Temporomandibular Joint Disorders": 32,
+  "Arthroplasty, Replacement, Shoulder": 32,
+  "Patient Reported Outcome Measures": 32,
+  "Hyaluronic Acid": 32,
+  "Quality of Life": 31,
+  "Inflammation": 29,
+  "Nanoparticles": 28,
+  "Arthralgia": 28,
+  "Synovial Membrane": 28,
+  "Adipose Tissue": 28,
+  "Carpometacarpal Joints": 28,
+  "Pain Management": 27,
+  "Gait": 27,
+  "Platelet-Rich Plasma": 27,
+  "Ferroptosis": 26,
+  "Mesenchymal Stem Cell Transplantation": 26,
+  "Machine Learning": 25,
+  "Postoperative Complications": 24,
+  "Exercise": 24,
+  "Drugs, Chinese Herbal": 23,
+  "Ankle Joint": 23,
+  "MicroRNAs": 23,
+  "Signal Transduction": 23,
+  "Hydrogels": 23,
+  "Macrophages": 22,
+  "Pain": 22,
+  "Thumb": 22,
+  "Obesity": 19,
+  "Arthritis, Rheumatoid": 19,
+  "Chronic Pain": 17,
+  "Range of Motion, Articular": 16,
+  "Exosomes": 16,
+  "Walking": 16,
+  "Cellular Senescence": 16,
+  "NF-kappa B": 16,
+  "Trapezium Bone": 16,
+  "Femur": 16,
+  "Prosthesis Design": 15,
+  "Extracellular Matrix": 15,
+  "Autophagy": 15,
+  "Extracellular Vesicles": 15,
+  "Reoperation": 14,
+  "Adrenal Cortex Hormones": 14,
+  "Pain Measurement": 13,
+  "Apoptosis": 13,
+  "Tomography, X-Ray Computed": 13
+ },
+ "populations": {
+  "older": 803,
+  "child": 18,
+  "pregnancy": 1
+ },
+ "method_growth": [
+  {
+   "method": "meta_analysis",
+   "2016_2020": 0,
+   "2021_2025": 133,
+   "fold": null
+  },
+  {
+   "method": "rct",
+   "2016_2020": 0,
+   "2021_2025": 183,
+   "fold": null
+  },
+  {
+   "method": "cohort",
+   "2016_2020": 0,
+   "2021_2025": 297,
+   "fold": null
+  },
+  {
+   "method": "case_control",
+   "2016_2020": 0,
+   "2021_2025": 18,
+   "fold": null
+  },
+  {
+   "method": "cross_sectional",
+   "2016_2020": 0,
+   "2021_2025": 152,
+   "fold": null
+  },
+  {
+   "method": "gwas",
+   "2016_2020": 0,
+   "2021_2025": 22,
+   "fold": null
+  },
+  {
+   "method": "mendelian_randomization",
+   "2016_2020": 0,
+   "2021_2025": 30,
+   "fold": null
+  },
+  {
+   "method": "transcriptomics",
+   "2016_2020": 0,
+   "2021_2025": 95,
+   "fold": null
+  },
+  {
+   "method": "proteomics",
+   "2016_2020": 0,
+   "2021_2025": 20,
+   "fold": null
+  },
+  {
+   "method": "metabolomics",
+   "2016_2020": 0,
+   "2021_2025": 19,
+   "fold": null
+  },
+  {
+   "method": "single_cell",
+   "2016_2020": 0,
+   "2021_2025": 41,
+   "fold": null
+  },
+  {
+   "method": "spatial",
+   "2016_2020": 0,
+   "2021_2025": 5,
+   "fold": null
+  },
+  {
+   "method": "microbiome",
+   "2016_2020": 0,
+   "2021_2025": 11,
+   "fold": null
+  },
+  {
+   "method": "epigenetics",
+   "2016_2020": 0,
+   "2021_2025": 3,
+   "fold": null
+  },
+  {
+   "method": "multiomics",
+   "2016_2020": 0,
+   "2021_2025": 16,
+   "fold": null
+  },
+  {
+   "method": "machine_learning",
+   "2016_2020": 0,
+   "2021_2025": 77,
+   "fold": null
+  },
+  {
+   "method": "imaging",
+   "2016_2020": 0,
+   "2021_2025": 176,
+   "fold": null
+  },
+  {
+   "method": "animal_model",
+   "2016_2020": 0,
+   "2021_2025": 268,
+   "fold": null
+  },
+  {
+   "method": "in_vitro",
+   "2016_2020": 0,
+   "2021_2025": 169,
+   "fold": null
+  },
+  {
+   "method": "qualitative",
+   "2016_2020": 0,
+   "2021_2025": 20,
+   "fold": null
+  },
+  {
+   "method": "economic",
+   "2016_2020": 0,
+   "2021_2025": 21,
+   "fold": null
+  },
+  {
+   "method": "digital_health",
+   "2016_2020": 0,
+   "2021_2025": 21,
+   "fold": null
+  },
+  {
+   "method": "pharmacoepi",
+   "2016_2020": 0,
+   "2021_2025": 1,
+   "fold": null
+  }
+ ],
+ "holes_subheading_x_method": [
+  {
+   "row": "epidemiology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 22.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "rct",
+   "observed": 0,
+   "expected": 19.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 15.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 14.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 11.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "rehabilitation",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 10.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 10.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "immunology",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 9.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 7.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 6.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "rehabilitation",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 6.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 6.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 6.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 5.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "immunology",
+   "method": "rct",
+   "observed": 0,
+   "expected": 5.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "proteomics",
+   "observed": 0,
+   "expected": 5.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "blood",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 5.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "pathology",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 5.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "physiopathology",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 5.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 5.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "pathology",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 4.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 4.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 4.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "drug therapy",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "rehabilitation",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "physiopathology",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "physiopathology",
+   "method": "proteomics",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "proteomics",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "physiopathology",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "microbiome",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "blood",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "rehabilitation",
+   "method": "machine_learning",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "in_vitro",
+   "observed": 1,
+   "expected": 48.7,
+   "ratio": 0.021
+  },
+  {
+   "row": "surgery",
+   "method": "animal_model",
+   "observed": 2,
+   "expected": 77.2,
+   "ratio": 0.026
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "in_vitro",
+   "observed": 1,
+   "expected": 28.1,
+   "ratio": 0.036
+  },
+  {
+   "row": "diagnosis",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 18.3,
+   "ratio": 0.055
+  },
+  {
+   "row": "pathology",
+   "method": "meta_analysis",
+   "observed": 2,
+   "expected": 32.4,
+   "ratio": 0.062
+  },
+  {
+   "row": "metabolism",
+   "method": "meta_analysis",
+   "observed": 2,
+   "expected": 29.0,
+   "ratio": 0.069
+  },
+  {
+   "row": "physiopathology",
+   "method": "in_vitro",
+   "observed": 2,
+   "expected": 28.2,
+   "ratio": 0.071
+  },
+  {
+   "row": "surgery",
+   "method": "transcriptomics",
+   "observed": 2,
+   "expected": 27.4,
+   "ratio": 0.073
+  },
+  {
+   "row": "metabolism",
+   "method": "rct",
+   "observed": 4,
+   "expected": 39.9,
+   "ratio": 0.1
+  },
+  {
+   "row": "genetics",
+   "method": "imaging",
+   "observed": 2,
+   "expected": 19.0,
+   "ratio": 0.105
+  },
+  {
+   "row": "pathology",
+   "method": "rct",
+   "observed": 6,
+   "expected": 44.6,
+   "ratio": 0.134
+  },
+  {
+   "row": "drug therapy",
+   "method": "machine_learning",
+   "observed": 2,
+   "expected": 14.5,
+   "ratio": 0.138
+  },
+  {
+   "row": "drug therapy",
+   "method": "cross_sectional",
+   "observed": 4,
+   "expected": 28.6,
+   "ratio": 0.14
+  },
+  {
+   "row": "physiopathology",
+   "method": "single_cell",
+   "observed": 1,
+   "expected": 6.9,
+   "ratio": 0.146
+  },
+  {
+   "row": "complications",
+   "method": "in_vitro",
+   "observed": 2,
+   "expected": 13.6,
+   "ratio": 0.147
+  },
+  {
+   "row": "metabolism",
+   "method": "cohort",
+   "observed": 11,
+   "expected": 64.7,
+   "ratio": 0.17
+  },
+  {
+   "row": "surgery",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 5.8,
+   "ratio": 0.174
+  },
+  {
+   "row": "blood",
+   "method": "rct",
+   "observed": 1,
+   "expected": 5.7,
+   "ratio": 0.175
+  },
+  {
+   "row": "immunology",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 5.7,
+   "ratio": 0.175
+  },
+  {
+   "row": "surgery",
+   "method": "metabolomics",
+   "observed": 1,
+   "expected": 5.5,
+   "ratio": 0.183
+  },
+  {
+   "row": "physiopathology",
+   "method": "transcriptomics",
+   "observed": 3,
+   "expected": 15.9,
+   "ratio": 0.189
+  },
+  {
+   "row": "epidemiology",
+   "method": "rct",
+   "observed": 3,
+   "expected": 15.2,
+   "ratio": 0.197
+  },
+  {
+   "row": "physiopathology",
+   "method": "animal_model",
+   "observed": 9,
+   "expected": 44.8,
+   "ratio": 0.201
+  },
+  {
+   "row": "surgery",
+   "method": "multiomics",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.217
+  },
+  {
+   "row": "pathology",
+   "method": "case_control",
+   "observed": 1,
+   "expected": 4.4,
+   "ratio": 0.228
+  },
+  {
+   "row": "surgery",
+   "method": "mendelian_randomization",
+   "observed": 2,
+   "expected": 8.6,
+   "ratio": 0.231
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "narrative_review",
+   "observed": 4,
+   "expected": 16.6,
+   "ratio": 0.24
+  },
+  {
+   "row": "blood",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 4.2,
+   "ratio": 0.241
+  },
+  {
+   "row": "drug therapy",
+   "method": "gwas",
+   "observed": 1,
+   "expected": 4.1,
+   "ratio": 0.242
+  },
+  {
+   "row": "rehabilitation",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.248
+  }
+ ],
+ "holes_context_x_method": [
+  {
+   "row": "Arthroplasty, Replacement, Knee",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 39.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Knee",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 24.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Chondrocytes",
+   "method": "rct",
+   "observed": 0,
+   "expected": 12.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Tibia",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 11.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Chondrocytes",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 10.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Knee Joint",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 9.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Chondrocytes",
+   "method": "meta_analysis",
+   "observed": 0,
+   "expected": 8.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Exercise Therapy",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 8.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Knee Prosthesis",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 8.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Hip",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 7.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Osteotomy",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 7.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Tibia",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 6.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Magnetic Resonance Imaging",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 6.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Anti-Inflammatory Agents",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 6.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Knee",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 6.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Robotic Surgical Procedures",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 5.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Shoulder Joint",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 5.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Shoulder",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 5.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Patient Reported Outcome Measures",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 5.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Synovial Membrane",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 5.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Exercise Therapy",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 5.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Knee Prosthesis",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 5.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Ferroptosis",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 5.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Carpometacarpal Joints",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Pain Management",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Gait",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Knee Prosthesis",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 4.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Osteotomy",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Signal Transduction",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 4.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Postoperative Complications",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Magnetic Resonance Imaging",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Hip",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Macrophages",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Exercise",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Ankle Joint",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Tibia",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Shoulder Joint",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Knee Joint",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Anti-Inflammatory Agents",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Mesenchymal Stem Cells",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Thumb",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Robotic Surgical Procedures",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Shoulder Joint",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Quality of Life",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Shoulder",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Patient Reported Outcome Measures",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Robotic Surgical Procedures",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Shoulder Joint",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Anti-Inflammatory Agents",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Nanoparticles",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthritis, Rheumatoid",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Synovial Membrane",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Shoulder",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arthroplasty, Replacement, Knee",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Ferroptosis",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Knee Prosthesis",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Exosomes",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Exercise Therapy",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cellular Senescence",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Gait",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "NF-kappa B",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Carpometacarpal Joints",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Chondrocytes",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 19.9,
+   "ratio": 0.05
+  },
+  {
+   "row": "Knee Joint",
+   "method": "in_vitro",
+   "observed": 1,
+   "expected": 16.3,
+   "ratio": 0.061
+  },
+  {
+   "row": "Arthroplasty, Replacement, Knee",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 13.9,
+   "ratio": 0.072
+  },
+  {
+   "row": "Knee Joint",
+   "method": "animal_model",
+   "observed": 2,
+   "expected": 25.8,
+   "ratio": 0.078
+  },
+  {
+   "row": "Arthroplasty, Replacement, Hip",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 11.8,
+   "ratio": 0.084
+  },
+  {
+   "row": "Cartilage, Articular",
+   "method": "rct",
+   "observed": 1,
+   "expected": 9.2,
+   "ratio": 0.109
+  },
+  {
+   "row": "Mesenchymal Stem Cells",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 7.3,
+   "ratio": 0.136
+  },
+  {
+   "row": "Arthroplasty, Replacement, Knee",
+   "method": "narrative_review",
+   "observed": 2,
+   "expected": 14.6,
+   "ratio": 0.137
+  },
+  {
+   "row": "Cartilage, Articular",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 6.7,
+   "ratio": 0.15
+  },
+  {
+   "row": "Tibia",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 6.2,
+   "ratio": 0.161
+  },
+  {
+   "row": "Quality of Life",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 5.4,
+   "ratio": 0.185
+  },
+  {
+   "row": "Nanoparticles",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 5.4,
+   "ratio": 0.185
+  },
+  {
+   "row": "Adipose Tissue",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 5.4,
+   "ratio": 0.185
+  },
+  {
+   "row": "Chondrocytes",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 5.2,
+   "ratio": 0.194
+  },
+  {
+   "row": "Mesenchymal Stem Cell Transplantation",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 5.0,
+   "ratio": 0.199
+  },
+  {
+   "row": "Arthralgia",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.205
+  },
+  {
+   "row": "Knee Joint",
+   "method": "narrative_review",
+   "observed": 2,
+   "expected": 9.6,
+   "ratio": 0.208
+  },
+  {
+   "row": "Exercise Therapy",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.211
+  }
+ ],
+ "holes_population_x_method": [],
+ "author_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 133,
+   "with_gap": 40,
+   "share": 0.301,
+   "vs_disease": 2.58,
+   "examples": [
+    {
+     "pmid": "38867545",
+     "year": "2025",
+     "sentence": "However, the variability in methodology and study characteristics warrants further longitudinal studies to confirm its efficacy."
+    },
+    {
+     "pmid": "38984531",
+     "year": "2025",
+     "sentence": "Further investigation using large-scale, high-quality randomized controlled trials is necessary for optimal transcranial direct current stimulation approach in knee osteoarthritis."
+    },
+    {
+     "pmid": "38997539",
+     "year": "2025",
+     "sentence": "However, this requires further research and reliable data to provide specific recommendations for clinical practice."
+    },
+    {
+     "pmid": "39067777",
+     "year": "2025",
+     "sentence": "Further high-quality studies are needed to clarify the role of stemmed components in TKA for this patient population."
+    },
+    {
+     "pmid": "39267256",
+     "year": "2025",
+     "sentence": "Although there is robust evidence suggesting greater efficacy of PRP, potentially including biologics, over other interventions, future research is needed to identify the phenotype or patient subgroup that would benefit most from PRP."
+    },
+    {
+     "pmid": "39307390",
+     "year": "2025",
+     "sentence": "Only one study employed a randomized controlled trial design, underscoring the need for more high-quality studies in this area."
+    }
+   ]
+  },
+  {
+   "facet": "q:rehabilitation",
+   "papers": 62,
+   "with_gap": 14,
+   "share": 0.226,
+   "vs_disease": 1.94,
+   "examples": [
+    {
+     "pmid": "38644616",
+     "year": "2025",
+     "sentence": "Further investigation is warranted to assess the effectiveness of O2O3 therapy in managing TMC-OA."
+    },
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    },
+    {
+     "pmid": "39566359",
+     "year": "2025",
+     "sentence": "A full-scale randomised clinical trial is warranted and should consider individualising the intervention."
+    },
+    {
+     "pmid": "39762894",
+     "year": "2025",
+     "sentence": "Thus, informing a need for future studies to focus on developing specific and detailed guidelines if physiotherapists are to align more closely to the core guideline-based recommendations."
+    },
+    {
+     "pmid": "39798216",
+     "year": "2025",
+     "sentence": "High-quality physical exercise intervention studies are warranted to estimate their effectiveness more accurately on pain, functional capacity, and inflammatory status in OA."
+    },
+    {
+     "pmid": "41438103",
+     "year": "2025",
+     "sentence": "However, inconsistent evidence regarding its effects on functional performance and muscle strength underscores the need for further high-quality research."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 183,
+   "with_gap": 35,
+   "share": 0.191,
+   "vs_disease": 1.64,
+   "examples": [
+    {
+     "pmid": "38984531",
+     "year": "2025",
+     "sentence": "Further investigation using large-scale, high-quality randomized controlled trials is necessary for optimal transcranial direct current stimulation approach in knee osteoarthritis."
+    },
+    {
+     "pmid": "39067777",
+     "year": "2025",
+     "sentence": "Further high-quality studies are needed to clarify the role of stemmed components in TKA for this patient population."
+    },
+    {
+     "pmid": "39267256",
+     "year": "2025",
+     "sentence": "Although there is robust evidence suggesting greater efficacy of PRP, potentially including biologics, over other interventions, future research is needed to identify the phenotype or patient subgroup that would benefit most from PRP."
+    },
+    {
+     "pmid": "39307390",
+     "year": "2025",
+     "sentence": "Only one study employed a randomized controlled trial design, underscoring the need for more high-quality studies in this area."
+    },
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    },
+    {
+     "pmid": "39566359",
+     "year": "2025",
+     "sentence": "A full-scale randomised clinical trial is warranted and should consider individualising the intervention."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 297,
+   "with_gap": 49,
+   "share": 0.165,
+   "vs_disease": 1.42,
+   "examples": [
+    {
+     "pmid": "38644616",
+     "year": "2025",
+     "sentence": "Further investigation is warranted to assess the effectiveness of O2O3 therapy in managing TMC-OA."
+    },
+    {
+     "pmid": "38867545",
+     "year": "2025",
+     "sentence": "However, the variability in methodology and study characteristics warrants further longitudinal studies to confirm its efficacy."
+    },
+    {
+     "pmid": "39067777",
+     "year": "2025",
+     "sentence": "Further high-quality studies are needed to clarify the role of stemmed components in TKA for this patient population."
+    },
+    {
+     "pmid": "39082212",
+     "year": "2025",
+     "sentence": "Few studies (n = 2) leveraged ultrasound."
+    },
+    {
+     "pmid": "39348360",
+     "year": "2025",
+     "sentence": "This relationship might be due to low-grade chronic inflammation; however, further research is required to clarify the underlying mechanisms."
+    },
+    {
+     "pmid": "39473239",
+     "year": "2025",
+     "sentence": "Future studies should seek to identify modifiable risk factors for the development of sarcopenia in individuals with knee OA."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 128,
+   "with_gap": 21,
+   "share": 0.164,
+   "vs_disease": 1.41,
+   "examples": [
+    {
+     "pmid": "39348360",
+     "year": "2025",
+     "sentence": "This relationship might be due to low-grade chronic inflammation; however, further research is required to clarify the underlying mechanisms."
+    },
+    {
+     "pmid": "39473239",
+     "year": "2025",
+     "sentence": "Future studies should seek to identify modifiable risk factors for the development of sarcopenia in individuals with knee OA."
+    },
+    {
+     "pmid": "39626485",
+     "year": "2025",
+     "sentence": "However, little evidence focused on the comprehensive modification of fluoride exposure and personal susceptibility on osteoarticular health."
+    },
+    {
+     "pmid": "39819402",
+     "year": "2025",
+     "sentence": "Further studies are required to determine the efficacy of lifestyle-based interventions in reducing the population-wide disease burden of osteoarthritis."
+    },
+    {
+     "pmid": "39889186",
+     "year": "2025",
+     "sentence": "Further studies are needed to elucidate the potential mechanisms underlying the causal associations between AFS, AFB, and NOB and site-specific OA."
+    },
+    {
+     "pmid": "39949552",
+     "year": "2025",
+     "sentence": "Further prospective studies are needed to examine the association between EO exposure and OA risk."
+    }
+   ]
+  },
+  {
+   "facet": "q:complications",
+   "papers": 124,
+   "with_gap": 20,
+   "share": 0.161,
+   "vs_disease": 1.38,
+   "examples": [
+    {
+     "pmid": "39267256",
+     "year": "2025",
+     "sentence": "Although there is robust evidence suggesting greater efficacy of PRP, potentially including biologics, over other interventions, future research is needed to identify the phenotype or patient subgroup that would benefit most from PRP."
+    },
+    {
+     "pmid": "39473239",
+     "year": "2025",
+     "sentence": "Future studies should seek to identify modifiable risk factors for the development of sarcopenia in individuals with knee OA."
+    },
+    {
+     "pmid": "39475823",
+     "year": "2025",
+     "sentence": "Despite the lack of case-control studies comparing offset analgesia between people with KOA and healthy controls, these findings suggest that offset analgesia may provide information about endogenous pain modulation beyond CPM and TSP, though its clinical translation remains uncertain."
+    },
+    {
+     "pmid": "39651537",
+     "year": "2025",
+     "sentence": "Whether modification of these risk factors can influence pain outcomes requires further investigation."
+    },
+    {
+     "pmid": "39833050",
+     "year": "2025",
+     "sentence": "Although the exact mechanism of pain relief is unclear, we hypothesize that alterations in neurotransmission, with or without endorphin release, may play a role."
+    },
+    {
+     "pmid": "39841308",
+     "year": "2025",
+     "sentence": "Effective delivery methods are evolving and can transform treatment options in the future, for which large cohort studies are warranted."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 152,
+   "with_gap": 24,
+   "share": 0.158,
+   "vs_disease": 1.36,
+   "examples": [
+    {
+     "pmid": "39348360",
+     "year": "2025",
+     "sentence": "This relationship might be due to low-grade chronic inflammation; however, further research is required to clarify the underlying mechanisms."
+    },
+    {
+     "pmid": "39626485",
+     "year": "2025",
+     "sentence": "However, little evidence focused on the comprehensive modification of fluoride exposure and personal susceptibility on osteoarticular health."
+    },
+    {
+     "pmid": "39831683",
+     "year": "2025",
+     "sentence": "Future studies should investigate the associations further."
+    },
+    {
+     "pmid": "39949552",
+     "year": "2025",
+     "sentence": "Further prospective studies are needed to examine the association between EO exposure and OA risk."
+    },
+    {
+     "pmid": "40460147",
+     "year": "2025",
+     "sentence": "While future longitudinal analyses are necessary, these observations indicate both potential compensatory changes and their limitations in varus-type knee osteoarthritis."
+    },
+    {
+     "pmid": "41170494",
+     "year": "2025",
+     "sentence": "Integrating SDoH assessment into OA clinical management pathways and public health programs may improve prognostic outcomes; however, future research should validate these findings through large-scale prospective cohort studies and intervention trials."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 301,
+   "with_gap": 47,
+   "share": 0.156,
+   "vs_disease": 1.34,
+   "examples": [
+    {
+     "pmid": "37082796",
+     "year": "2025",
+     "sentence": "Addressing low reach and adoption requires further implementation strategies to facilitate greater telehealth opportunities for patients and physiotherapists."
+    },
+    {
+     "pmid": "38644616",
+     "year": "2025",
+     "sentence": "Further investigation is warranted to assess the effectiveness of O2O3 therapy in managing TMC-OA."
+    },
+    {
+     "pmid": "38984531",
+     "year": "2025",
+     "sentence": "Further investigation using large-scale, high-quality randomized controlled trials is necessary for optimal transcranial direct current stimulation approach in knee osteoarthritis."
+    },
+    {
+     "pmid": "39267256",
+     "year": "2025",
+     "sentence": "Although there is robust evidence suggesting greater efficacy of PRP, potentially including biologics, over other interventions, future research is needed to identify the phenotype or patient subgroup that would benefit most from PRP."
+    },
+    {
+     "pmid": "39506910",
+     "year": "2025",
+     "sentence": "The indications for the use of bone marrow aspirate concentrate (BMAC) are still unclear."
+    },
+    {
+     "pmid": "39612738",
+     "year": "2025",
+     "sentence": "Further research is necessary to carry out larger studies of the effectiveness of ADSC therapy."
+    }
+   ]
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 257,
+   "with_gap": 32,
+   "share": 0.125,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39475823",
+     "year": "2025",
+     "sentence": "Despite the lack of case-control studies comparing offset analgesia between people with KOA and healthy controls, these findings suggest that offset analgesia may provide information about endogenous pain modulation beyond CPM and TSP, though its clinical translation remains uncertain."
+    },
+    {
+     "pmid": "39566359",
+     "year": "2025",
+     "sentence": "A full-scale randomised clinical trial is warranted and should consider individualising the intervention."
+    },
+    {
+     "pmid": "39651537",
+     "year": "2025",
+     "sentence": "Whether modification of these risk factors can influence pain outcomes requires further investigation."
+    },
+    {
+     "pmid": "39711097",
+     "year": "2025",
+     "sentence": "The CONTROL group demonstrated faster recovery on the TUG and 30STS, but it is unknown if this is due to improved recovery in the surgical knee or increased movement compensation relying on contralateral knee function."
+    },
+    {
+     "pmid": "39741451",
+     "year": "2025",
+     "sentence": "There was limited evidence of clinically meaningful improvements in performance-based measures of physical function at any time point."
+    },
+    {
+     "pmid": "39750034",
+     "year": "2025",
+     "sentence": "Future research should investigate the mechanisms and refine activity thresholds for osteoarthritis management."
+    }
+   ]
+  },
+  {
+   "facet": "x:Arthroplasty, Replacement, Knee",
+   "papers": 225,
+   "with_gap": 28,
+   "share": 0.124,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "39067777",
+     "year": "2025",
+     "sentence": "Further high-quality studies are needed to clarify the role of stemmed components in TKA for this patient population."
+    },
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    },
+    {
+     "pmid": "39711097",
+     "year": "2025",
+     "sentence": "The CONTROL group demonstrated faster recovery on the TUG and 30STS, but it is unknown if this is due to improved recovery in the surgical knee or increased movement compensation relying on contralateral knee function."
+    },
+    {
+     "pmid": "39741451",
+     "year": "2025",
+     "sentence": "There was limited evidence of clinically meaningful improvements in performance-based measures of physical function at any time point."
+    },
+    {
+     "pmid": "39848709",
+     "year": "2025",
+     "sentence": "However, long-term effectiveness require further investigation."
+    },
+    {
+     "pmid": "39863062",
+     "year": "2025",
+     "sentence": "Since our joint line did not significantly change between technique groups, future work is warranted to understand the effects of joint line-driven changes on lower extremity joint biomechanics in total knee arthroplasty populations."
+    }
+   ]
+  },
+  {
+   "facet": "x:Knee Joint",
+   "papers": 148,
+   "with_gap": 18,
+   "share": 0.122,
+   "vs_disease": 1.04,
+   "examples": [
+    {
+     "pmid": "39711097",
+     "year": "2025",
+     "sentence": "The CONTROL group demonstrated faster recovery on the TUG and 30STS, but it is unknown if this is due to improved recovery in the surgical knee or increased movement compensation relying on contralateral knee function."
+    },
+    {
+     "pmid": "39823698",
+     "year": "2025",
+     "sentence": "Therefore, future studies should detail participant characteristic and experiment design."
+    },
+    {
+     "pmid": "39833050",
+     "year": "2025",
+     "sentence": "Although the exact mechanism of pain relief is unclear, we hypothesize that alterations in neurotransmission, with or without endorphin release, may play a role."
+    },
+    {
+     "pmid": "39863062",
+     "year": "2025",
+     "sentence": "Since our joint line did not significantly change between technique groups, future work is warranted to understand the effects of joint line-driven changes on lower extremity joint biomechanics in total knee arthroplasty populations."
+    },
+    {
+     "pmid": "39927706",
+     "year": "2025",
+     "sentence": "Further research is necessary to develop suitable prosthetic solutions."
+    },
+    {
+     "pmid": "40424168",
+     "year": "2025",
+     "sentence": "However, further high-quality studies are warranted to validate these observations and ascertain optimal centralization techniques."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 61,
+   "with_gap": 7,
+   "share": 0.115,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "39651537",
+     "year": "2025",
+     "sentence": "Whether modification of these risk factors can influence pain outcomes requires further investigation."
+    },
+    {
+     "pmid": "39903790",
+     "year": "2025",
+     "sentence": "Limitations of our study included the fact that participants were responding to a hypothetical scenario, and so findings may not necessarily translate to real-world clinical situations, and that it is unclear whether effects would impact subsequent OA management behaviours."
+    },
+    {
+     "pmid": "39905344",
+     "year": "2025",
+     "sentence": "Despite being widely known as a long-term issue, there are still noticeable gaps in the understanding of the joint impact, potential risks, and effective treatment methods for osteoarthritis."
+    },
+    {
+     "pmid": "39918017",
+     "year": "2025",
+     "sentence": "Further studies are needed to test the generalizability of these identified self-management trajectories in patients with KOA and their association with psychosocial aspects."
+    },
+    {
+     "pmid": "39929870",
+     "year": "2025",
+     "sentence": "Bayesian machine learning methods generated predictive distributions, enabling outcomes and uncertainty to be determined on an individual basis to further inform decision-making."
+    },
+    {
+     "pmid": "40001137",
+     "year": "2025",
+     "sentence": "Future research should include diverse populations and longitudinal data to improve interventions and guide global health policies for integrating the biopsychosocial perspective for KOA management."
+    }
+   ]
+  },
+  {
+   "facet": "x:Tibia",
+   "papers": 63,
+   "with_gap": 7,
+   "share": 0.111,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "39067777",
+     "year": "2025",
+     "sentence": "Further high-quality studies are needed to clarify the role of stemmed components in TKA for this patient population."
+    },
+    {
+     "pmid": "40765553",
+     "year": "2025",
+     "sentence": "Further studies are needed to provide more convincing evidence of the efficacy of the combined therapy."
+    },
+    {
+     "pmid": "41124546",
+     "year": "2025",
+     "sentence": "However, due to the retrospective nature of the study and group heterogeneity, prospective multicenter trials are warranted to validate these findings."
+    },
+    {
+     "pmid": "39038516",
+     "year": "2025",
+     "sentence": "The hypothesis is confirmed; however, additional studies would be necessary to validate these numerical results: an experimental component on instrumented cadaveric bones, as well as comparative studies of different fixation plates."
+    },
+    {
+     "pmid": "39667104",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these findings in diverse populations and with long-term follow ups."
+    },
+    {
+     "pmid": "39905723",
+     "year": "2025",
+     "sentence": "Future research should focus on longitudinal studies to confirm these benefits and further establish the FA strategy as a standard in knee arthroplasty, particularly its capacity to maintain CPAK classification alignment."
+    }
+   ]
+  },
+  {
+   "facet": "q:surgery",
+   "papers": 442,
+   "with_gap": 47,
+   "share": 0.106,
+   "vs_disease": 0.91,
+   "examples": [
+    {
+     "pmid": "39067777",
+     "year": "2025",
+     "sentence": "Further high-quality studies are needed to clarify the role of stemmed components in TKA for this patient population."
+    },
+    {
+     "pmid": "39307390",
+     "year": "2025",
+     "sentence": "Only one study employed a randomized controlled trial design, underscoring the need for more high-quality studies in this area."
+    },
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    },
+    {
+     "pmid": "39711097",
+     "year": "2025",
+     "sentence": "The CONTROL group demonstrated faster recovery on the TUG and 30STS, but it is unknown if this is due to improved recovery in the surgical knee or increased movement compensation relying on contralateral knee function."
+    },
+    {
+     "pmid": "39741451",
+     "year": "2025",
+     "sentence": "There was limited evidence of clinically meaningful improvements in performance-based measures of physical function at any time point."
+    },
+    {
+     "pmid": "39752286",
+     "year": "2025",
+     "sentence": "It is still not known which type of implant is best for degenerative osteoarthritis and if the carpometacarpal joint should be included in the arthrodesis."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 105,
+   "with_gap": 11,
+   "share": 0.105,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "39082212",
+     "year": "2025",
+     "sentence": "Few studies (n = 2) leveraged ultrasound."
+    },
+    {
+     "pmid": "39651537",
+     "year": "2025",
+     "sentence": "Whether modification of these risk factors can influence pain outcomes requires further investigation."
+    },
+    {
+     "pmid": "39793978",
+     "year": "2025",
+     "sentence": "To better understand action mechanism of different treatments, future trials should include hand OA subtyping and be powered for subgroup analyses."
+    },
+    {
+     "pmid": "39854182",
+     "year": "2025",
+     "sentence": "Future studies should further investigate the mechanisms of these biomarkers and their potential as therapeutic targets for OA."
+    },
+    {
+     "pmid": "37382031",
+     "year": "2025",
+     "sentence": "No studies evaluated clinician- or system-level strategies."
+    },
+    {
+     "pmid": "39228051",
+     "year": "2025",
+     "sentence": "Future research should place a stronger emphasis on patients with hip OA and participation as an outcome."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 77,
+   "with_gap": 8,
+   "share": 0.104,
+   "vs_disease": 0.89,
+   "examples": [
+    {
+     "pmid": "38997539",
+     "year": "2025",
+     "sentence": "However, this requires further research and reliable data to provide specific recommendations for clinical practice."
+    },
+    {
+     "pmid": "39779817",
+     "year": "2025",
+     "sentence": "However, further experimental and clinical studies are required to validate their diagnostic value and therapeutic potential."
+    },
+    {
+     "pmid": "41406075",
+     "year": "2025",
+     "sentence": "Longitudinal studies are required to establish temporal relationships and explore potential causal associations."
+    },
+    {
+     "pmid": "39929870",
+     "year": "2025",
+     "sentence": "Bayesian machine learning methods generated predictive distributions, enabling outcomes and uncertainty to be determined on an individual basis to further inform decision-making."
+    },
+    {
+     "pmid": "40044764",
+     "year": "2025",
+     "sentence": "However, the potential of lactylation-related genes (LRGs) in OA is poorly understood."
+    },
+    {
+     "pmid": "40053915",
+     "year": "2025",
+     "sentence": "Future research should focus on optimising its grading performance and improving accuracy to enhance diagnostic reliability."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 803,
+   "with_gap": 80,
+   "share": 0.1,
+   "vs_disease": 0.86,
+   "examples": [
+    {
+     "pmid": "37082796",
+     "year": "2025",
+     "sentence": "Addressing low reach and adoption requires further implementation strategies to facilitate greater telehealth opportunities for patients and physiotherapists."
+    },
+    {
+     "pmid": "38644616",
+     "year": "2025",
+     "sentence": "Further investigation is warranted to assess the effectiveness of O2O3 therapy in managing TMC-OA."
+    },
+    {
+     "pmid": "39441022",
+     "year": "2025",
+     "sentence": "In this case, the cause was unknown by BAT."
+    },
+    {
+     "pmid": "39473239",
+     "year": "2025",
+     "sentence": "Future studies should seek to identify modifiable risk factors for the development of sarcopenia in individuals with knee OA."
+    },
+    {
+     "pmid": "39475823",
+     "year": "2025",
+     "sentence": "Despite the lack of case-control studies comparing offset analgesia between people with KOA and healthy controls, these findings suggest that offset analgesia may provide information about endogenous pain modulation beyond CPM and TSP, though its clinical translation remains uncertain."
+    },
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 100,
+   "with_gap": 10,
+   "share": 0.1,
+   "vs_disease": 0.86,
+   "examples": [
+    {
+     "pmid": "40057958",
+     "year": "2025",
+     "sentence": "The safety needs to be further established, and the optimal dose and duration of treatment are still uncertain."
+    },
+    {
+     "pmid": "40765553",
+     "year": "2025",
+     "sentence": "Further studies are needed to provide more convincing evidence of the efficacy of the combined therapy."
+    },
+    {
+     "pmid": "40765556",
+     "year": "2025",
+     "sentence": "Further research is essential to clarify the spatiotemporal activation patterns of PIEZO1, its downstream effects, and the potential for targeting this channel in clinical interventions for degenerative cartilage diseases."
+    },
+    {
+     "pmid": "40977699",
+     "year": "2025",
+     "sentence": "This knowledge gap hinders the translational application of exosome-based interventions in clinical settings."
+    },
+    {
+     "pmid": "41101906",
+     "year": "2025",
+     "sentence": "Regardless, the potential utility of exosomes as an injection treatment option for KOA is compelling and merits further clinical research."
+    },
+    {
+     "pmid": "37382031",
+     "year": "2025",
+     "sentence": "No studies evaluated clinician- or system-level strategies."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 289,
+   "with_gap": 28,
+   "share": 0.097,
+   "vs_disease": 0.83,
+   "examples": [
+    {
+     "pmid": "38644616",
+     "year": "2025",
+     "sentence": "Further investigation is warranted to assess the effectiveness of O2O3 therapy in managing TMC-OA."
+    },
+    {
+     "pmid": "38867545",
+     "year": "2025",
+     "sentence": "However, the variability in methodology and study characteristics warrants further longitudinal studies to confirm its efficacy."
+    },
+    {
+     "pmid": "38988173",
+     "year": "2025",
+     "sentence": "Further experimental and clinical studies are warranted to confirm these findings and translate them into clinical practice."
+    },
+    {
+     "pmid": "39106443",
+     "year": "2025",
+     "sentence": "However, its effectiveness has not yet been evaluated in models of OA."
+    },
+    {
+     "pmid": "39441022",
+     "year": "2025",
+     "sentence": "In this case, the cause was unknown by BAT."
+    },
+    {
+     "pmid": "39608176",
+     "year": "2025",
+     "sentence": "Further studies are needed to determine the long-term safety and therapeutic potential of MA and to expand its application scope."
+    }
+   ]
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 166,
+   "with_gap": 16,
+   "share": 0.096,
+   "vs_disease": 0.83,
+   "examples": [
+    {
+     "pmid": "39549656",
+     "year": "2025",
+     "sentence": "Additional research is warranted to reveal the underlying mechanisms further."
+    },
+    {
+     "pmid": "39779817",
+     "year": "2025",
+     "sentence": "However, further experimental and clinical studies are required to validate their diagnostic value and therapeutic potential."
+    },
+    {
+     "pmid": "39819402",
+     "year": "2025",
+     "sentence": "Further studies are required to determine the efficacy of lifestyle-based interventions in reducing the population-wide disease burden of osteoarthritis."
+    },
+    {
+     "pmid": "39835491",
+     "year": "2025",
+     "sentence": "Future research should aim to include larger patient cohorts and clinical validation to improve the applicability of these findings."
+    },
+    {
+     "pmid": "39854182",
+     "year": "2025",
+     "sentence": "Future studies should further investigate the mechanisms of these biomarkers and their potential as therapeutic targets for OA."
+    },
+    {
+     "pmid": "39889186",
+     "year": "2025",
+     "sentence": "Further studies are needed to elucidate the potential mechanisms underlying the causal associations between AFS, AFB, and NOB and site-specific OA."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 176,
+   "with_gap": 16,
+   "share": 0.091,
+   "vs_disease": 0.78,
+   "examples": [
+    {
+     "pmid": "39082212",
+     "year": "2025",
+     "sentence": "Few studies (n = 2) leveraged ultrasound."
+    },
+    {
+     "pmid": "39348360",
+     "year": "2025",
+     "sentence": "This relationship might be due to low-grade chronic inflammation; however, further research is required to clarify the underlying mechanisms."
+    },
+    {
+     "pmid": "39833050",
+     "year": "2025",
+     "sentence": "Although the exact mechanism of pain relief is unclear, we hypothesize that alterations in neurotransmission, with or without endorphin release, may play a role."
+    },
+    {
+     "pmid": "39862747",
+     "year": "2025",
+     "sentence": "Further studies are necessary to confirm our findings and to identify factors associated with the progression of pantrapezial disease in patients with TMC OA."
+    },
+    {
+     "pmid": "39883054",
+     "year": "2025",
+     "sentence": "Further studies are needed."
+    },
+    {
+     "pmid": "39927706",
+     "year": "2025",
+     "sentence": "Further research is necessary to develop suitable prosthetic solutions."
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 335,
+   "with_gap": 30,
+   "share": 0.09,
+   "vs_disease": 0.77,
+   "examples": [
+    {
+     "pmid": "38988173",
+     "year": "2025",
+     "sentence": "Further experimental and clinical studies are warranted to confirm these findings and translate them into clinical practice."
+    },
+    {
+     "pmid": "39662267",
+     "year": "2025",
+     "sentence": "Despite extensive research on modulating synovial inflammation to retard OA progression, the underlying pathophysiological mechanisms of synovial inflammation in OA remain elusive."
+    },
+    {
+     "pmid": "39718447",
+     "year": "2025",
+     "sentence": "While the role of biochemical cues has been widely studied for OA, how matrix mechanical cues influence OA phenotype remains poorly understood."
+    },
+    {
+     "pmid": "39747466",
+     "year": "2025",
+     "sentence": "However, whether echinatin has inhibitory effects on OA is still unknown."
+    },
+    {
+     "pmid": "39775906",
+     "year": "2025",
+     "sentence": "Larger studies are needed in naturally occurring osteoarthritis to interrogate putative changes identified by this study."
+    },
+    {
+     "pmid": "39779817",
+     "year": "2025",
+     "sentence": "However, further experimental and clinical studies are required to validate their diagnostic value and therapeutic potential."
+    }
+   ]
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 375,
+   "with_gap": 31,
+   "share": 0.083,
+   "vs_disease": 0.71,
+   "examples": [
+    {
+     "pmid": "38988173",
+     "year": "2025",
+     "sentence": "Further experimental and clinical studies are warranted to confirm these findings and translate them into clinical practice."
+    },
+    {
+     "pmid": "39608176",
+     "year": "2025",
+     "sentence": "Further studies are needed to determine the long-term safety and therapeutic potential of MA and to expand its application scope."
+    },
+    {
+     "pmid": "39662267",
+     "year": "2025",
+     "sentence": "Despite extensive research on modulating synovial inflammation to retard OA progression, the underlying pathophysiological mechanisms of synovial inflammation in OA remain elusive."
+    },
+    {
+     "pmid": "39662776",
+     "year": "2025",
+     "sentence": "These findings merit further investigation to translate into clinical applications."
+    },
+    {
+     "pmid": "39718447",
+     "year": "2025",
+     "sentence": "While the role of biochemical cues has been widely studied for OA, how matrix mechanical cues influence OA phenotype remains poorly understood."
+    },
+    {
+     "pmid": "39747466",
+     "year": "2025",
+     "sentence": "However, whether echinatin has inhibitory effects on OA is still unknown."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnostic imaging",
+   "papers": 256,
+   "with_gap": 21,
+   "share": 0.082,
+   "vs_disease": 0.7,
+   "examples": [
+    {
+     "pmid": "38997539",
+     "year": "2025",
+     "sentence": "However, this requires further research and reliable data to provide specific recommendations for clinical practice."
+    },
+    {
+     "pmid": "39082212",
+     "year": "2025",
+     "sentence": "Few studies (n = 2) leveraged ultrasound."
+    },
+    {
+     "pmid": "39348360",
+     "year": "2025",
+     "sentence": "This relationship might be due to low-grade chronic inflammation; however, further research is required to clarify the underlying mechanisms."
+    },
+    {
+     "pmid": "39808271",
+     "year": "2025",
+     "sentence": "However, these findings warrant further validation through additional studies to confirm these associations."
+    },
+    {
+     "pmid": "39862747",
+     "year": "2025",
+     "sentence": "Further studies are necessary to confirm our findings and to identify factors associated with the progression of pantrapezial disease in patients with TMC OA."
+    },
+    {
+     "pmid": "39927706",
+     "year": "2025",
+     "sentence": "Further research is necessary to develop suitable prosthetic solutions."
+    }
+   ]
+  },
+  {
+   "facet": "q:immunology",
+   "papers": 50,
+   "with_gap": 4,
+   "share": 0.08,
+   "vs_disease": 0.69,
+   "examples": [
+    {
+     "pmid": "39662267",
+     "year": "2025",
+     "sentence": "Despite extensive research on modulating synovial inflammation to retard OA progression, the underlying pathophysiological mechanisms of synovial inflammation in OA remain elusive."
+    },
+    {
+     "pmid": "39835491",
+     "year": "2025",
+     "sentence": "Future research should aim to include larger patient cohorts and clinical validation to improve the applicability of these findings."
+    },
+    {
+     "pmid": "39851120",
+     "year": "2025",
+     "sentence": "However, more preclinical and clinical research is required to assess the benefits and safety of treating osteoarthritic patients with BM-MSCs and CD-MSCs."
+    },
+    {
+     "pmid": "40977699",
+     "year": "2025",
+     "sentence": "This knowledge gap hinders the translational application of exosome-based interventions in clinical settings."
+    }
+   ]
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 268,
+   "with_gap": 20,
+   "share": 0.075,
+   "vs_disease": 0.64,
+   "examples": [
+    {
+     "pmid": "38988173",
+     "year": "2025",
+     "sentence": "Further experimental and clinical studies are warranted to confirm these findings and translate them into clinical practice."
+    },
+    {
+     "pmid": "39106443",
+     "year": "2025",
+     "sentence": "However, its effectiveness has not yet been evaluated in models of OA."
+    },
+    {
+     "pmid": "39608176",
+     "year": "2025",
+     "sentence": "Further studies are needed to determine the long-term safety and therapeutic potential of MA and to expand its application scope."
+    },
+    {
+     "pmid": "39612738",
+     "year": "2025",
+     "sentence": "Further research is necessary to carry out larger studies of the effectiveness of ADSC therapy."
+    },
+    {
+     "pmid": "39662776",
+     "year": "2025",
+     "sentence": "These findings merit further investigation to translate into clinical applications."
+    },
+    {
+     "pmid": "39747466",
+     "year": "2025",
+     "sentence": "However, whether echinatin has inhibitory effects on OA is still unknown."
+    }
+   ]
+  },
+  {
+   "facet": "x:Arthroplasty, Replacement, Hip",
+   "papers": 68,
+   "with_gap": 5,
+   "share": 0.074,
+   "vs_disease": 0.63,
+   "examples": [
+    {
+     "pmid": "39521022",
+     "year": "2025",
+     "sentence": "Further randomized trials are needed to assess its clinical impact."
+    },
+    {
+     "pmid": "39513420",
+     "year": "2025",
+     "sentence": "Further research is needed to explore the impact of MS progression on PROMs and perioperative outcomes."
+    },
+    {
+     "pmid": "39693720",
+     "year": "2025",
+     "sentence": "These findings suggest sex steroids contribute to musculoskeletal health in later life, although the mechanisms by which sex steroids might influence joint replacement remain unclear."
+    },
+    {
+     "pmid": "40013542",
+     "year": "2025",
+     "sentence": "Little data are available to compare gait parameters in HR and THA."
+    },
+    {
+     "pmid": "40025561",
+     "year": "2025",
+     "sentence": "Future studies should explore the benefits of long-term nutritional interventions and the role of continuous dietary education in enhancing postoperative recovery."
+    }
+   ]
+  },
+  {
+   "facet": "m:transcriptomics",
+   "papers": 95,
+   "with_gap": 7,
+   "share": 0.074,
+   "vs_disease": 0.63,
+   "examples": [
+    {
+     "pmid": "39775906",
+     "year": "2025",
+     "sentence": "Larger studies are needed in naturally occurring osteoarthritis to interrogate putative changes identified by this study."
+    },
+    {
+     "pmid": "39835491",
+     "year": "2025",
+     "sentence": "Future research should aim to include larger patient cohorts and clinical validation to improve the applicability of these findings."
+    },
+    {
+     "pmid": "39919076",
+     "year": "2025",
+     "sentence": "However, to confirm the effectiveness of these genes as therapeutic targets, more in-depth mechanistic studies are needed in the future, particularly to explore the feasibility and specific mechanisms of combating disease progression by regulating the expression of these genes."
+    },
+    {
+     "pmid": "39964979",
+     "year": "2025",
+     "sentence": "IL-17RB has rarely been reported in previous studies about OA, and worthy of further study."
+    },
+    {
+     "pmid": "41112282",
+     "year": "2025",
+     "sentence": "However, further investigation is warranted to clarify Caspase-1's physiological roles, including possible off-target effects of its inhibitors, in cartilage and other joint tissues and the clinical relevance of inter-individual variability, with genomic variants (e.g., rs61751523) as one potential "
+    },
+    {
+     "pmid": "38622351",
+     "year": "2025",
+     "sentence": "However, current research has not yet clarified the potential mechanism between AD and KOA."
+    }
+   ]
+  },
+  {
+   "facet": "x:Chondrocytes",
+   "papers": 103,
+   "with_gap": 7,
+   "share": 0.068,
+   "vs_disease": 0.58,
+   "examples": [
+    {
+     "pmid": "39608176",
+     "year": "2025",
+     "sentence": "Further studies are needed to determine the long-term safety and therapeutic potential of MA and to expand its application scope."
+    },
+    {
+     "pmid": "39718447",
+     "year": "2025",
+     "sentence": "While the role of biochemical cues has been widely studied for OA, how matrix mechanical cues influence OA phenotype remains poorly understood."
+    },
+    {
+     "pmid": "40765556",
+     "year": "2025",
+     "sentence": "Further research is essential to clarify the spatiotemporal activation patterns of PIEZO1, its downstream effects, and the potential for targeting this channel in clinical interventions for degenerative cartilage diseases."
+    },
+    {
+     "pmid": "40765832",
+     "year": "2025",
+     "sentence": "Although increased intracellular OCN expression is often considered a marker of osteoarthritis (OA) and chondrocyte hypertrophy, the specific role of extracellular ucOCN in chondrocytes remains largely unexplored and has received little attention, especially regarding its potential to modulate OA-re"
+    },
+    {
+     "pmid": "41112282",
+     "year": "2025",
+     "sentence": "However, further investigation is warranted to clarify Caspase-1's physiological roles, including possible off-target effects of its inhibitors, in cartilage and other joint tissues and the clinical relevance of inter-individual variability, with genomic variants (e.g., rs61751523) as one potential "
+    },
+    {
+     "pmid": "39905448",
+     "year": "2025",
+     "sentence": "These observations may inform future strategies for the early detection of SBC formation and its progression, as well as timely intervention to prevent further joint damage in similar cases, though further research is needed to establish broader clinical implications."
+    }
+   ]
+  },
+  {
+   "facet": "m:in_vitro",
+   "papers": 169,
+   "with_gap": 11,
+   "share": 0.065,
+   "vs_disease": 0.56,
+   "examples": [
+    {
+     "pmid": "39608176",
+     "year": "2025",
+     "sentence": "Further studies are needed to determine the long-term safety and therapeutic potential of MA and to expand its application scope."
+    },
+    {
+     "pmid": "39612738",
+     "year": "2025",
+     "sentence": "Further research is necessary to carry out larger studies of the effectiveness of ADSC therapy."
+    },
+    {
+     "pmid": "39662267",
+     "year": "2025",
+     "sentence": "Despite extensive research on modulating synovial inflammation to retard OA progression, the underlying pathophysiological mechanisms of synovial inflammation in OA remain elusive."
+    },
+    {
+     "pmid": "39747466",
+     "year": "2025",
+     "sentence": "However, whether echinatin has inhibitory effects on OA is still unknown."
+    },
+    {
+     "pmid": "39849578",
+     "year": "2025",
+     "sentence": "Further research is necessary to elucidate the mechanisms underlying sEVs-mediated cartilage regeneration and to facilitate their translation into effective OA therapies."
+    },
+    {
+     "pmid": "39964979",
+     "year": "2025",
+     "sentence": "IL-17RB has rarely been reported in previous studies about OA, and worthy of further study."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 81,
+   "with_gap": 4,
+   "share": 0.049,
+   "vs_disease": 0.42,
+   "examples": [
+    {
+     "pmid": "39082212",
+     "year": "2025",
+     "sentence": "Few studies (n = 2) leveraged ultrasound."
+    },
+    {
+     "pmid": "39819402",
+     "year": "2025",
+     "sentence": "Further studies are required to determine the efficacy of lifestyle-based interventions in reducing the population-wide disease burden of osteoarthritis."
+    },
+    {
+     "pmid": "39910214",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm these findings and clarify the underlying mechanisms."
+    },
+    {
+     "pmid": "40004032",
+     "year": "2025",
+     "sentence": "However, whether these factors serve as a bridging mechanism between CKD and OA comorbidities, as well as their detailed roles in this context, remains unclear."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cartilage, Articular",
+   "papers": 77,
+   "with_gap": 3,
+   "share": 0.039,
+   "vs_disease": 0.33,
+   "examples": [
+    {
+     "pmid": "39849578",
+     "year": "2025",
+     "sentence": "Further research is necessary to elucidate the mechanisms underlying sEVs-mediated cartilage regeneration and to facilitate their translation into effective OA therapies."
+    },
+    {
+     "pmid": "39990654",
+     "year": "2025",
+     "sentence": "However, the role of PEMF in cartilage damage and the underlying mechanisms are not well understood."
+    },
+    {
+     "pmid": "39914283",
+     "year": "2025",
+     "sentence": "Psoralen, a compound derived from Psoralea, can be well applied to the treatment of various diseases, while researches have not fully explored its therapeutic effect for OA."
+    }
+   ]
+  }
+ ],
+ "matrix_subheading_x_method": {
+  "physiopathology": {
+   "_n": 257,
+   "cross_sectional": 40,
+   "digital_health": 11,
+   "meta_analysis": 20,
+   "imaging": 37,
+   "rct": 51,
+   "qualitative": 5,
+   "single_cell": 1,
+   "transcriptomics": 3,
+   "animal_model": 9,
+   "case_control": 4,
+   "cohort": 53,
+   "in_vitro": 2,
+   "machine_learning": 9,
+   "narrative_review": 6,
+   "economic": 3,
+   "multiomics": 1
+  },
+  "epidemiology": {
+   "_n": 128,
+   "cross_sectional": 56,
+   "cohort": 54,
+   "gwas": 5,
+   "mendelian_randomization": 7,
+   "meta_analysis": 9,
+   "imaging": 6,
+   "rct": 3,
+   "machine_learning": 3,
+   "epigenetics": 1,
+   "narrative_review": 4,
+   "microbiome": 1,
+   "proteomics": 1,
+   "qualitative": 1,
+   "economic": 1,
+   "case_control": 1
+  },
+  "diagnostic imaging": {
+   "_n": 256,
+   "cross_sectional": 32,
+   "cohort": 67,
+   "imaging": 117,
+   "economic": 3,
+   "machine_learning": 35,
+   "animal_model": 14,
+   "meta_analysis": 6,
+   "rct": 15,
+   "narrative_review": 4,
+   "case_control": 7,
+   "in_vitro": 1
+  },
+  "complications": {
+   "_n": 124,
+   "cross_sectional": 21,
+   "narrative_review": 5,
+   "meta_analysis": 8,
+   "rct": 21,
+   "cohort": 26,
+   "case_control": 6,
+   "animal_model": 7,
+   "single_cell": 3,
+   "transcriptomics": 3,
+   "spatial": 1,
+   "proteomics": 1,
+   "in_vitro": 2,
+   "imaging": 23,
+   "microbiome": 1,
+   "mendelian_randomization": 1,
+   "machine_learning": 4,
+   "qualitative": 1,
+   "digital_health": 1
+  },
+  "surgery": {
+   "_n": 443,
+   "meta_analysis": 35,
+   "cross_sectional": 25,
+   "economic": 6,
+   "rct": 48,
+   "imaging": 46,
+   "cohort": 144,
+   "animal_model": 2,
+   "qualitative": 1,
+   "narrative_review": 14,
+   "case_control": 7,
+   "machine_learning": 12,
+   "mendelian_randomization": 2,
+   "in_vitro": 1,
+   "transcriptomics": 2,
+   "metabolomics": 1,
+   "multiomics": 1,
+   "digital_health": 2
+  },
+  "therapy": {
+   "_n": 301,
+   "qualitative": 14,
+   "digital_health": 11,
+   "narrative_review": 46,
+   "economic": 6,
+   "rct": 88,
+   "cohort": 26,
+   "meta_analysis": 59,
+   "animal_model": 47,
+   "transcriptomics": 12,
+   "in_vitro": 29,
+   "imaging": 29,
+   "multiomics": 3,
+   "machine_learning": 4,
+   "microbiome": 5,
+   "cross_sectional": 20,
+   "proteomics": 3,
+   "single_cell": 4,
+   "pharmacoepi": 1,
+   "case_control": 2
+  },
+  "etiology": {
+   "_n": 82,
+   "cohort": 15,
+   "cross_sectional": 5,
+   "imaging": 12,
+   "animal_model": 22,
+   "narrative_review": 12,
+   "transcriptomics": 5,
+   "metabolomics": 2,
+   "in_vitro": 7,
+   "gwas": 3,
+   "mendelian_randomization": 3,
+   "case_control": 4,
+   "meta_analysis": 5,
+   "rct": 3,
+   "microbiome": 2,
+   "machine_learning": 3,
+   "qualitative": 2,
+   "single_cell": 1,
+   "economic": 1
+  },
+  "economics": {
+   "_n": 15,
+   "imaging": 1,
+   "economic": 6,
+   "rct": 4,
+   "meta_analysis": 1,
+   "cohort": 4,
+   "cross_sectional": 2
+  },
+  "drug therapy": {
+   "_n": 289,
+   "imaging": 20,
+   "economic": 4,
+   "animal_model": 119,
+   "narrative_review": 33,
+   "in_vitro": 86,
+   "cohort": 20,
+   "meta_analysis": 17,
+   "transcriptomics": 24,
+   "rct": 46,
+   "cross_sectional": 4,
+   "single_cell": 6,
+   "metabolomics": 6,
+   "proteomics": 3,
+   "machine_learning": 2,
+   "mendelian_randomization": 5,
+   "case_control": 2,
+   "multiomics": 3,
+   "gwas": 1,
+   "qualitative": 1,
+   "spatial": 1
+  },
+  "pathology": {
+   "_n": 375,
+   "animal_model": 192,
+   "proteomics": 13,
+   "imaging": 52,
+   "transcriptomics": 57,
+   "in_vitro": 114,
+   "meta_analysis": 2,
+   "single_cell": 24,
+   "narrative_review": 27,
+   "spatial": 5,
+   "machine_learning": 15,
+   "cohort": 21,
+   "metabolomics": 7,
+   "gwas": 3,
+   "economic": 2,
+   "rct": 6,
+   "cross_sectional": 15,
+   "multiomics": 8,
+   "microbiome": 1,
+   "case_control": 1,
+   "mendelian_randomization": 2,
+   "pharmacoepi": 1
+  },
+  "metabolism": {
+   "_n": 335,
+   "animal_model": 173,
+   "proteomics": 16,
+   "cross_sectional": 9,
+   "in_vitro": 110,
+   "transcriptomics": 66,
+   "cohort": 11,
+   "single_cell": 32,
+   "narrative_review": 37,
+   "metabolomics": 18,
+   "imaging": 15,
+   "machine_learning": 16,
+   "gwas": 6,
+   "meta_analysis": 2,
+   "rct": 4,
+   "microbiome": 2,
+   "economic": 2,
+   "case_control": 2,
+   "multiomics": 13,
+   "spatial": 4,
+   "mendelian_randomization": 6
+  },
+  "blood": {
+   "_n": 48,
+   "proteomics": 4,
+   "cohort": 18,
+   "cross_sectional": 15,
+   "transcriptomics": 1,
+   "epigenetics": 1,
+   "metabolomics": 3,
+   "animal_model": 5,
+   "mendelian_randomization": 4,
+   "imaging": 4,
+   "gwas": 3,
+   "case_control": 2,
+   "machine_learning": 3,
+   "meta_analysis": 1,
+   "rct": 1
+  },
+  "genetics": {
+   "_n": 166,
+   "proteomics": 2,
+   "cross_sectional": 5,
+   "gwas": 22,
+   "mendelian_randomization": 28,
+   "meta_analysis": 7,
+   "transcriptomics": 57,
+   "animal_model": 55,
+   "epigenetics": 3,
+   "in_vitro": 40,
+   "narrative_review": 6,
+   "cohort": 9,
+   "single_cell": 32,
+   "machine_learning": 21,
+   "multiomics": 9,
+   "spatial": 3,
+   "metabolomics": 4,
+   "imaging": 2,
+   "microbiome": 1
+  },
+  "rehabilitation": {
+   "_n": 62,
+   "cohort": 9,
+   "meta_analysis": 16,
+   "qualitative": 9,
+   "rct": 28,
+   "digital_health": 9,
+   "cross_sectional": 5,
+   "narrative_review": 1,
+   "imaging": 3
+  },
+  "veterinary": {
+   "_n": 10,
+   "imaging": 3,
+   "animal_model": 10,
+   "in_vitro": 1,
+   "cohort": 1,
+   "transcriptomics": 1,
+   "rct": 1,
+   "proteomics": 1,
+   "metabolomics": 1,
+   "cross_sectional": 1
+  },
+  "psychology": {
+   "_n": 61,
+   "cohort": 17,
+   "cross_sectional": 23,
+   "qualitative": 5,
+   "rct": 9,
+   "digital_health": 4,
+   "machine_learning": 2,
+   "meta_analysis": 3,
+   "imaging": 2,
+   "case_control": 1,
+   "narrative_review": 1
+  },
+  "ethnology": {
+   "_n": 6,
+   "narrative_review": 2,
+   "cross_sectional": 3
+  },
+  "classification": {
+   "_n": 10,
+   "machine_learning": 4,
+   "meta_analysis": 1,
+   "imaging": 2,
+   "cross_sectional": 4,
+   "cohort": 3,
+   "economic": 1
+  },
+  "diagnosis": {
+   "_n": 105,
+   "cohort": 19,
+   "imaging": 8,
+   "meta_analysis": 8,
+   "rct": 15,
+   "narrative_review": 12,
+   "cross_sectional": 21,
+   "transcriptomics": 5,
+   "machine_learning": 19,
+   "digital_health": 2,
+   "mendelian_randomization": 3,
+   "in_vitro": 4,
+   "gwas": 1,
+   "economic": 5,
+   "case_control": 1,
+   "single_cell": 4,
+   "animal_model": 1,
+   "metabolomics": 2,
+   "qualitative": 1
+  },
+  "chemically induced": {
+   "_n": 21,
+   "in_vitro": 5,
+   "animal_model": 15,
+   "cross_sectional": 3,
+   "cohort": 5,
+   "epigenetics": 1,
+   "gwas": 1,
+   "proteomics": 1,
+   "transcriptomics": 1
+  },
+  "immunology": {
+   "_n": 50,
+   "transcriptomics": 18,
+   "narrative_review": 7,
+   "in_vitro": 7,
+   "animal_model": 15,
+   "single_cell": 10,
+   "spatial": 2,
+   "proteomics": 4,
+   "mendelian_randomization": 1,
+   "meta_analysis": 3,
+   "cross_sectional": 2,
+   "imaging": 1,
+   "machine_learning": 9,
+   "multiomics": 4,
+   "gwas": 1,
+   "microbiome": 1
+  },
+  "mortality": {
+   "_n": 10,
+   "cohort": 6,
+   "cross_sectional": 4,
+   "epigenetics": 1,
+   "gwas": 1
+  },
+  "enzymology": {
+   "_n": 3,
+   "cohort": 1,
+   "proteomics": 1,
+   "in_vitro": 1,
+   "animal_model": 1,
+   "narrative_review": 1
+  },
+  "diet therapy": {
+   "_n": 2,
+   "cross_sectional": 2,
+   "cohort": 1,
+   "rct": 1
+  },
+  "radiotherapy": {
+   "_n": 7,
+   "narrative_review": 3,
+   "animal_model": 1,
+   "cohort": 1,
+   "rct": 2
+  },
+  "prevention & control": {
+   "_n": 16,
+   "in_vitro": 7,
+   "animal_model": 10,
+   "cohort": 2,
+   "narrative_review": 1,
+   "meta_analysis": 1,
+   "transcriptomics": 1,
+   "qualitative": 1,
+   "imaging": 1,
+   "cross_sectional": 1
+  },
+  "microbiology": {
+   "_n": 13,
+   "microbiome": 10,
+   "meta_analysis": 2,
+   "rct": 2,
+   "multiomics": 1,
+   "machine_learning": 1,
+   "single_cell": 1,
+   "metabolomics": 1,
+   "transcriptomics": 1
+  },
+  "virology": {
+   "_n": 1,
+   "gwas": 1,
+   "mendelian_randomization": 1
+  },
+  "urine": {
+   "_n": 2,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "cohort": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Temporomandibular Joint Disorders": {
+   "_n": 32,
+   "cohort": 6,
+   "cross_sectional": 2,
+   "meta_analysis": 2,
+   "machine_learning": 1,
+   "imaging": 8,
+   "in_vitro": 6,
+   "animal_model": 14,
+   "transcriptomics": 5,
+   "rct": 3,
+   "single_cell": 1,
+   "proteomics": 1
+  },
+  "Tibia": {
+   "_n": 63,
+   "cohort": 18,
+   "meta_analysis": 2,
+   "rct": 3,
+   "imaging": 11,
+   "machine_learning": 1,
+   "narrative_review": 3,
+   "economic": 1,
+   "cross_sectional": 1,
+   "case_control": 1
+  },
+  "Osteotomy": {
+   "_n": 41,
+   "imaging": 6,
+   "rct": 2,
+   "cohort": 6,
+   "machine_learning": 1,
+   "narrative_review": 5,
+   "cross_sectional": 1,
+   "meta_analysis": 1
+  },
+  "Quality of Life": {
+   "_n": 31,
+   "qualitative": 2,
+   "digital_health": 2,
+   "in_vitro": 1,
+   "animal_model": 1,
+   "rct": 7,
+   "cross_sectional": 14,
+   "cohort": 6,
+   "machine_learning": 1,
+   "meta_analysis": 1
+  },
+  "Postoperative Complications": {
+   "_n": 24,
+   "cross_sectional": 2,
+   "cohort": 8,
+   "imaging": 4,
+   "rct": 3,
+   "economic": 1,
+   "meta_analysis": 1
+  },
+  "Chondrocytes": {
+   "_n": 103,
+   "animal_model": 58,
+   "in_vitro": 48,
+   "transcriptomics": 25,
+   "single_cell": 8,
+   "metabolomics": 3,
+   "gwas": 1,
+   "imaging": 4,
+   "narrative_review": 5,
+   "machine_learning": 1,
+   "multiomics": 2,
+   "proteomics": 1,
+   "mendelian_randomization": 2,
+   "cohort": 1
+  },
+  "Ferroptosis": {
+   "_n": 26,
+   "animal_model": 18,
+   "transcriptomics": 8,
+   "metabolomics": 2,
+   "in_vitro": 12,
+   "narrative_review": 3,
+   "single_cell": 2,
+   "multiomics": 1
+  },
+  "Chronic Pain": {
+   "_n": 17,
+   "economic": 1,
+   "rct": 6,
+   "narrative_review": 2,
+   "cohort": 2,
+   "cross_sectional": 2,
+   "imaging": 3,
+   "animal_model": 1
+  },
+  "Arthroplasty, Replacement, Shoulder": {
+   "_n": 32,
+   "imaging": 6,
+   "meta_analysis": 2,
+   "rct": 1,
+   "cohort": 14,
+   "economic": 1
+  },
+  "Pain Management": {
+   "_n": 27,
+   "cohort": 5,
+   "in_vitro": 1,
+   "rct": 18,
+   "meta_analysis": 5,
+   "imaging": 2,
+   "narrative_review": 3,
+   "cross_sectional": 1,
+   "digital_health": 1,
+   "qualitative": 1
+  },
+  "Pain Measurement": {
+   "_n": 13,
+   "cohort": 4,
+   "meta_analysis": 2,
+   "cross_sectional": 3,
+   "case_control": 1,
+   "rct": 1
+  },
+  "Magnetic Resonance Imaging": {
+   "_n": 38,
+   "cohort": 16,
+   "machine_learning": 8,
+   "imaging": 37,
+   "rct": 3,
+   "cross_sectional": 5,
+   "meta_analysis": 1
+  },
+  "Prosthesis Design": {
+   "_n": 15,
+   "imaging": 2,
+   "cohort": 7,
+   "rct": 2
+  },
+  "Shoulder Joint": {
+   "_n": 33,
+   "imaging": 8,
+   "meta_analysis": 2,
+   "cohort": 13,
+   "qualitative": 1,
+   "transcriptomics": 1
+  },
+  "Cartilage, Articular": {
+   "_n": 77,
+   "imaging": 20,
+   "animal_model": 37,
+   "transcriptomics": 9,
+   "cohort": 10,
+   "proteomics": 1,
+   "narrative_review": 4,
+   "in_vitro": 19,
+   "qualitative": 1,
+   "meta_analysis": 1,
+   "cross_sectional": 5,
+   "machine_learning": 3,
+   "single_cell": 2,
+   "metabolomics": 1,
+   "rct": 1,
+   "case_control": 1,
+   "spatial": 1
+  },
+  "Arthroplasty, Replacement, Knee": {
+   "_n": 225,
+   "cohort": 83,
+   "imaging": 16,
+   "rct": 26,
+   "meta_analysis": 15,
+   "qualitative": 1,
+   "cross_sectional": 12,
+   "case_control": 6,
+   "machine_learning": 7,
+   "narrative_review": 2,
+   "mendelian_randomization": 1,
+   "economic": 2,
+   "transcriptomics": 1,
+   "metabolomics": 1,
+   "multiomics": 1,
+   "digital_health": 2
+  },
+  "Patient Reported Outcome Measures": {
+   "_n": 32,
+   "cohort": 15,
+   "meta_analysis": 1,
+   "rct": 3,
+   "cross_sectional": 4,
+   "imaging": 1,
+   "machine_learning": 2,
+   "digital_health": 1,
+   "case_control": 1
+  },
+  "Robotic Surgical Procedures": {
+   "_n": 34,
+   "rct": 5,
+   "cohort": 12,
+   "imaging": 3,
+   "meta_analysis": 1
+  },
+  "Anti-Inflammatory Agents": {
+   "_n": 33,
+   "narrative_review": 5,
+   "animal_model": 18,
+   "in_vitro": 16,
+   "rct": 1
+  },
+  "Reoperation": {
+   "_n": 14,
+   "cohort": 7,
+   "meta_analysis": 1,
+   "rct": 2,
+   "imaging": 1
+  },
+  "Arthroplasty, Replacement, Hip": {
+   "_n": 68,
+   "cohort": 24,
+   "animal_model": 1,
+   "qualitative": 1,
+   "rct": 7,
+   "imaging": 5,
+   "machine_learning": 3,
+   "narrative_review": 1,
+   "cross_sectional": 7,
+   "mendelian_randomization": 1,
+   "meta_analysis": 4,
+   "economic": 1
+  },
+  "Obesity": {
+   "_n": 19,
+   "cohort": 5,
+   "meta_analysis": 1,
+   "rct": 3,
+   "cross_sectional": 5,
+   "case_control": 1,
+   "animal_model": 1,
+   "narrative_review": 2
+  },
+  "Inflammation": {
+   "_n": 29,
+   "animal_model": 11,
+   "in_vitro": 4,
+   "cohort": 4,
+   "cross_sectional": 4,
+   "narrative_review": 4,
+   "single_cell": 1,
+   "transcriptomics": 1,
+   "meta_analysis": 1,
+   "microbiome": 1,
+   "rct": 1,
+   "imaging": 1,
+   "proteomics": 1
+  },
+  "Drugs, Chinese Herbal": {
+   "_n": 23,
+   "animal_model": 17,
+   "in_vitro": 10,
+   "single_cell": 2,
+   "metabolomics": 3,
+   "transcriptomics": 4,
+   "proteomics": 2,
+   "case_control": 1,
+   "multiomics": 1,
+   "cohort": 2,
+   "spatial": 1,
+   "rct": 1
+  },
+  "Knee Prosthesis": {
+   "_n": 47,
+   "cohort": 20,
+   "imaging": 8,
+   "rct": 10,
+   "meta_analysis": 2
+  },
+  "Knee Joint": {
+   "_n": 148,
+   "cohort": 41,
+   "imaging": 36,
+   "rct": 16,
+   "meta_analysis": 7,
+   "cross_sectional": 19,
+   "case_control": 4,
+   "machine_learning": 11,
+   "proteomics": 1,
+   "animal_model": 2,
+   "microbiome": 1,
+   "digital_health": 2,
+   "narrative_review": 2,
+   "in_vitro": 1
+  },
+  "Range of Motion, Articular": {
+   "_n": 16,
+   "cohort": 9,
+   "imaging": 3,
+   "rct": 3,
+   "cross_sectional": 1,
+   "case_control": 1
+  },
+  "Apoptosis": {
+   "_n": 13,
+   "animal_model": 6,
+   "transcriptomics": 4,
+   "in_vitro": 4,
+   "multiomics": 1,
+   "machine_learning": 1,
+   "single_cell": 3
+  },
+  "Mesenchymal Stem Cell Transplantation": {
+   "_n": 26,
+   "animal_model": 11,
+   "meta_analysis": 6,
+   "in_vitro": 7,
+   "multiomics": 1,
+   "imaging": 6,
+   "rct": 7,
+   "transcriptomics": 4,
+   "single_cell": 1,
+   "qualitative": 1,
+   "microbiome": 1,
+   "narrative_review": 1,
+   "cohort": 1,
+   "pharmacoepi": 1
+  },
+  "Nanoparticles": {
+   "_n": 28,
+   "animal_model": 18,
+   "in_vitro": 15,
+   "single_cell": 2,
+   "transcriptomics": 3,
+   "metabolomics": 1,
+   "meta_analysis": 1,
+   "cohort": 1,
+   "narrative_review": 1,
+   "imaging": 1
+  },
+  "Mesenchymal Stem Cells": {
+   "_n": 38,
+   "animal_model": 18,
+   "narrative_review": 3,
+   "in_vitro": 14,
+   "multiomics": 2,
+   "transcriptomics": 5,
+   "proteomics": 3,
+   "single_cell": 1,
+   "qualitative": 1,
+   "meta_analysis": 2,
+   "imaging": 4,
+   "rct": 3,
+   "microbiome": 1,
+   "cohort": 1,
+   "pharmacoepi": 1,
+   "metabolomics": 1
+  },
+  "Tomography, X-Ray Computed": {
+   "_n": 13,
+   "imaging": 12,
+   "machine_learning": 1,
+   "cohort": 2,
+   "animal_model": 1
+  },
+  "Exosomes": {
+   "_n": 16,
+   "transcriptomics": 1,
+   "in_vitro": 5,
+   "animal_model": 7,
+   "narrative_review": 6,
+   "imaging": 1,
+   "machine_learning": 1,
+   "metabolomics": 1,
+   "economic": 1
+  },
+  "Walking": {
+   "_n": 16,
+   "cross_sectional": 4,
+   "cohort": 5,
+   "case_control": 1,
+   "imaging": 1
+  },
+  "Arthralgia": {
+   "_n": 28,
+   "cohort": 8,
+   "cross_sectional": 7,
+   "single_cell": 1,
+   "transcriptomics": 1,
+   "spatial": 1,
+   "proteomics": 1,
+   "in_vitro": 1,
+   "animal_model": 1,
+   "meta_analysis": 2,
+   "imaging": 6,
+   "machine_learning": 1,
+   "rct": 7,
+   "narrative_review": 1
+  },
+  "Arthritis, Rheumatoid": {
+   "_n": 19,
+   "cross_sectional": 7,
+   "mendelian_randomization": 2,
+   "meta_analysis": 1,
+   "gwas": 1,
+   "in_vitro": 1,
+   "narrative_review": 4,
+   "transcriptomics": 1,
+   "cohort": 3,
+   "machine_learning": 1,
+   "economic": 1
+  },
+  "Macrophages": {
+   "_n": 22,
+   "transcriptomics": 6,
+   "in_vitro": 8,
+   "animal_model": 10,
+   "single_cell": 3,
+   "metabolomics": 1,
+   "narrative_review": 4,
+   "multiomics": 2,
+   "meta_analysis": 1,
+   "proteomics": 1
+  },
+  "Exercise Therapy": {
+   "_n": 48,
+   "rct": 29,
+   "cohort": 10,
+   "imaging": 3,
+   "meta_analysis": 14,
+   "economic": 2,
+   "digital_health": 6,
+   "qualitative": 3,
+   "cross_sectional": 1
+  },
+  "Cellular Senescence": {
+   "_n": 16,
+   "in_vitro": 5,
+   "animal_model": 11,
+   "imaging": 1,
+   "narrative_review": 1,
+   "transcriptomics": 3,
+   "single_cell": 1,
+   "mendelian_randomization": 1
+  },
+  "Machine Learning": {
+   "_n": 25,
+   "cohort": 6,
+   "machine_learning": 25,
+   "cross_sectional": 3,
+   "imaging": 2,
+   "single_cell": 3,
+   "transcriptomics": 4,
+   "in_vitro": 2,
+   "economic": 2,
+   "multiomics": 2,
+   "gwas": 1,
+   "animal_model": 1
+  },
+  "Ankle Joint": {
+   "_n": 23,
+   "cross_sectional": 3,
+   "cohort": 7,
+   "imaging": 3,
+   "narrative_review": 4,
+   "rct": 2,
+   "machine_learning": 1,
+   "case_control": 1
+  },
+  "MicroRNAs": {
+   "_n": 23,
+   "in_vitro": 8,
+   "animal_model": 8,
+   "transcriptomics": 5,
+   "cohort": 1,
+   "machine_learning": 1,
+   "imaging": 1,
+   "single_cell": 1
+  },
+  "Synovial Membrane": {
+   "_n": 28,
+   "single_cell": 7,
+   "transcriptomics": 10,
+   "animal_model": 10,
+   "spatial": 2,
+   "proteomics": 3,
+   "narrative_review": 2,
+   "machine_learning": 4,
+   "imaging": 3,
+   "multiomics": 2,
+   "in_vitro": 3,
+   "metabolomics": 1
+  },
+  "Signal Transduction": {
+   "_n": 23,
+   "single_cell": 3,
+   "in_vitro": 12,
+   "animal_model": 15,
+   "imaging": 2,
+   "transcriptomics": 2,
+   "spatial": 1,
+   "machine_learning": 1,
+   "narrative_review": 1
+  },
+  "Pain": {
+   "_n": 22,
+   "cohort": 3,
+   "in_vitro": 2,
+   "animal_model": 4,
+   "imaging": 5,
+   "rct": 4,
+   "meta_analysis": 1,
+   "microbiome": 1,
+   "machine_learning": 1,
+   "cross_sectional": 2,
+   "narrative_review": 2
+  },
+  "Exercise": {
+   "_n": 24,
+   "gwas": 1,
+   "mendelian_randomization": 2,
+   "cohort": 4,
+   "meta_analysis": 4,
+   "economic": 1,
+   "rct": 5,
+   "digital_health": 2,
+   "cross_sectional": 8,
+   "qualitative": 1
+  },
+  "Gait": {
+   "_n": 27,
+   "rct": 3,
+   "digital_health": 4,
+   "cross_sectional": 7,
+   "meta_analysis": 1,
+   "cohort": 2,
+   "machine_learning": 1
+  },
+  "Extracellular Matrix": {
+   "_n": 15,
+   "in_vitro": 4,
+   "animal_model": 9,
+   "transcriptomics": 2,
+   "narrative_review": 2,
+   "proteomics": 1,
+   "single_cell": 1
+  },
+  "Autophagy": {
+   "_n": 15,
+   "in_vitro": 4,
+   "animal_model": 8,
+   "machine_learning": 1,
+   "narrative_review": 1,
+   "single_cell": 1,
+   "transcriptomics": 1,
+   "imaging": 1
+  },
+  "Hydrogels": {
+   "_n": 23,
+   "machine_learning": 1,
+   "animal_model": 11,
+   "in_vitro": 10,
+   "imaging": 2,
+   "narrative_review": 1,
+   "transcriptomics": 3,
+   "cohort": 1,
+   "multiomics": 1,
+   "proteomics": 1,
+   "metabolomics": 1
+  },
+  "Hyaluronic Acid": {
+   "_n": 32,
+   "narrative_review": 2,
+   "animal_model": 6,
+   "meta_analysis": 12,
+   "rct": 11,
+   "imaging": 7,
+   "cohort": 2,
+   "cross_sectional": 1,
+   "in_vitro": 2
+  },
+  "Adipose Tissue": {
+   "_n": 28,
+   "in_vitro": 3,
+   "animal_model": 6,
+   "meta_analysis": 2,
+   "imaging": 12,
+   "transcriptomics": 4,
+   "rct": 5,
+   "multiomics": 1,
+   "single_cell": 1,
+   "spatial": 1,
+   "metabolomics": 1,
+   "cross_sectional": 2,
+   "cohort": 1
+  },
+  "Extracellular Vesicles": {
+   "_n": 15,
+   "transcriptomics": 3,
+   "animal_model": 7,
+   "in_vitro": 6,
+   "proteomics": 3,
+   "qualitative": 1,
+   "meta_analysis": 1,
+   "narrative_review": 2,
+   "imaging": 1,
+   "multiomics": 1
+  },
+  "NF-kappa B": {
+   "_n": 16,
+   "in_vitro": 8,
+   "animal_model": 14,
+   "transcriptomics": 2
+  },
+  "Platelet-Rich Plasma": {
+   "_n": 27,
+   "meta_analysis": 15,
+   "rct": 11,
+   "cohort": 4,
+   "imaging": 3,
+   "narrative_review": 3,
+   "in_vitro": 1,
+   "animal_model": 2
+  },
+  "Thumb": {
+   "_n": 22,
+   "cohort": 2,
+   "imaging": 4,
+   "meta_analysis": 3,
+   "cross_sectional": 2,
+   "narrative_review": 1
+  },
+  "Carpometacarpal Joints": {
+   "_n": 28,
+   "cohort": 3,
+   "imaging": 3,
+   "narrative_review": 3,
+   "cross_sectional": 2,
+   "meta_analysis": 2,
+   "rct": 1
+  },
+  "Adrenal Cortex Hormones": {
+   "_n": 14,
+   "cohort": 4,
+   "in_vitro": 1,
+   "rct": 9,
+   "transcriptomics": 1,
+   "imaging": 1,
+   "meta_analysis": 3,
+   "cross_sectional": 2,
+   "animal_model": 1,
+   "narrative_review": 1
+  },
+  "Trapezium Bone": {
+   "_n": 16,
+   "imaging": 3,
+   "cohort": 1,
+   "narrative_review": 2,
+   "cross_sectional": 1,
+   "meta_analysis": 1,
+   "rct": 1
+  },
+  "Femur": {
+   "_n": 16,
+   "cross_sectional": 3,
+   "imaging": 4,
+   "cohort": 4,
+   "narrative_review": 1,
+   "case_control": 1
+  }
+ }
+}

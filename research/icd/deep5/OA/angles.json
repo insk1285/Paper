@@ -1,0 +1,683 @@
+{
+ "version": "deep5-angles-v3",
+ "disease": "OA",
+ "papers": 52597,
+ "region": {
+  "papers_with_affiliation": 43194,
+  "east_asia_share": 0.436,
+  "korea_share": 0.0464,
+  "candidates": [
+   {
+    "entity": "topic:Physical Therapists",
+    "papers": 96,
+    "west": 88,
+    "east_asia": 1,
+    "korea": 0,
+    "east_asia_vs_expected": 0.02,
+    "korea_expected": 4.5,
+    "pubmed_all": 139,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Horse Diseases",
+    "papers": 81,
+    "west": 72,
+    "east_asia": 1,
+    "korea": 0,
+    "east_asia_vs_expected": 0.03,
+    "korea_expected": 3.8,
+    "pubmed_all": 0,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Shoulder Prosthesis",
+    "papers": 87,
+    "west": 84,
+    "east_asia": 2,
+    "korea": 1,
+    "east_asia_vs_expected": 0.05,
+    "korea_expected": 4.0,
+    "pubmed_all": 49,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Registries",
+    "papers": 81,
+    "west": 77,
+    "east_asia": 2,
+    "korea": 0,
+    "east_asia_vs_expected": 0.06,
+    "korea_expected": 3.8,
+    "pubmed_all": 319,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Arthroplasty, Replacement, Shoulder",
+    "papers": 391,
+    "west": 374,
+    "east_asia": 16,
+    "korea": 9,
+    "east_asia_vs_expected": 0.09,
+    "korea_expected": 18.1,
+    "pubmed_all": 18513,
+    "pubmed_korea": 722
+   },
+   {
+    "entity": "topic:Dog Diseases",
+    "papers": 178,
+    "west": 153,
+    "east_asia": 11,
+    "korea": 5,
+    "east_asia_vs_expected": 0.14,
+    "korea_expected": 8.3,
+    "pubmed_all": 0,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Shoulder Joint",
+    "papers": 497,
+    "west": 459,
+    "east_asia": 35,
+    "korea": 11,
+    "east_asia_vs_expected": 0.16,
+    "korea_expected": 23.1,
+    "pubmed_all": 146,
+    "pubmed_korea": 11
+   },
+   {
+    "entity": "topic:Reoperation",
+    "papers": 223,
+    "west": 194,
+    "east_asia": 21,
+    "korea": 4,
+    "east_asia_vs_expected": 0.22,
+    "korea_expected": 10.3,
+    "pubmed_all": 1084,
+    "pubmed_korea": 28
+   },
+   {
+    "entity": "chem:Contrast Media",
+    "papers": 84,
+    "west": 74,
+    "east_asia": 8,
+    "korea": 0,
+    "east_asia_vs_expected": 0.22,
+    "korea_expected": 3.9,
+    "pubmed_all": 5,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Patient Education as Topic",
+    "papers": 129,
+    "west": 105,
+    "east_asia": 14,
+    "korea": 3,
+    "east_asia_vs_expected": 0.25,
+    "korea_expected": 6.0,
+    "pubmed_all": 8,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Arthroplasty, Replacement",
+    "papers": 190,
+    "west": 170,
+    "east_asia": 22,
+    "korea": 0,
+    "east_asia_vs_expected": 0.27,
+    "korea_expected": 8.8,
+    "pubmed_all": 18513,
+    "pubmed_korea": 722
+   },
+   {
+    "entity": "topic:Thumb",
+    "papers": 220,
+    "west": 177,
+    "east_asia": 28,
+    "korea": 2,
+    "east_asia_vs_expected": 0.29,
+    "korea_expected": 10.2,
+    "pubmed_all": 1145,
+    "pubmed_korea": 12
+   },
+   {
+    "entity": "topic:Adrenal Cortex Hormones",
+    "papers": 95,
+    "west": 73,
+    "east_asia": 12,
+    "korea": 3,
+    "east_asia_vs_expected": 0.29,
+    "korea_expected": 4.4,
+    "pubmed_all": 1,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Joint Prosthesis",
+    "papers": 208,
+    "west": 182,
+    "east_asia": 27,
+    "korea": 5,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 9.7,
+    "pubmed_all": 74,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:Prosthesis Failure",
+    "papers": 198,
+    "west": 167,
+    "east_asia": 26,
+    "korea": 10,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 9.2,
+    "pubmed_all": 29,
+    "pubmed_korea": 2
+   },
+   {
+    "entity": "topic:Carpometacarpal Joints",
+    "papers": 475,
+    "west": 395,
+    "east_asia": 64,
+    "korea": 8,
+    "east_asia_vs_expected": 0.31,
+    "korea_expected": 22.0
+   },
+   {
+    "entity": "chem:Adrenal Cortex Hormones",
+    "papers": 192,
+    "west": 148,
+    "east_asia": 28,
+    "korea": 5,
+    "east_asia_vs_expected": 0.33,
+    "korea_expected": 8.9
+   },
+   {
+    "entity": "topic:Musculoskeletal Pain",
+    "papers": 87,
+    "west": 70,
+    "east_asia": 13,
+    "korea": 2,
+    "east_asia_vs_expected": 0.34,
+    "korea_expected": 4.0
+   },
+   {
+    "entity": "topic:Anterior Cruciate Ligament Reconstruction",
+    "papers": 305,
+    "west": 253,
+    "east_asia": 46,
+    "korea": 5,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 14.2
+   },
+   {
+    "entity": "topic:Trapezium Bone",
+    "papers": 221,
+    "west": 183,
+    "east_asia": 34,
+    "korea": 5,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 10.3
+   },
+   {
+    "entity": "topic:Femoracetabular Impingement",
+    "papers": 126,
+    "west": 103,
+    "east_asia": 19,
+    "korea": 2,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 5.8
+   },
+   {
+    "entity": "topic:Patient Reported Outcome Measures",
+    "papers": 382,
+    "west": 312,
+    "east_asia": 60,
+    "korea": 10,
+    "east_asia_vs_expected": 0.36,
+    "korea_expected": 17.7
+   },
+   {
+    "entity": "topic:Pain Measurement",
+    "papers": 222,
+    "west": 158,
+    "east_asia": 36,
+    "korea": 4,
+    "east_asia_vs_expected": 0.37,
+    "korea_expected": 10.3
+   },
+   {
+    "entity": "topic:Foot Orthoses",
+    "papers": 91,
+    "west": 65,
+    "east_asia": 16,
+    "korea": 4,
+    "east_asia_vs_expected": 0.4,
+    "korea_expected": 4.2
+   },
+   {
+    "entity": "chem:Acetaminophen",
+    "papers": 89,
+    "west": 65,
+    "east_asia": 19,
+    "korea": 0,
+    "east_asia_vs_expected": 0.49,
+    "korea_expected": 4.1
+   },
+   {
+    "entity": "topic:Activities of Daily Living",
+    "papers": 92,
+    "west": 60,
+    "east_asia": 20,
+    "korea": 0,
+    "east_asia_vs_expected": 0.5,
+    "korea_expected": 4.3
+   },
+   {
+    "entity": "topic:Polymorphism, Single Nucleotide",
+    "papers": 107,
+    "west": 11,
+    "east_asia": 82,
+    "korea": 0,
+    "east_asia_vs_expected": 1.76,
+    "korea_expected": 5.0
+   },
+   {
+    "entity": "topic:Computational Biology",
+    "papers": 80,
+    "west": 4,
+    "east_asia": 76,
+    "korea": 0,
+    "east_asia_vs_expected": 2.18,
+    "korea_expected": 3.7
+   },
+   {
+    "entity": "topic:NF-E2-Related Factor 2",
+    "papers": 110,
+    "west": 5,
+    "east_asia": 105,
+    "korea": 0,
+    "east_asia_vs_expected": 2.19,
+    "korea_expected": 5.1
+   },
+   {
+    "entity": "chem:RNA, Circular",
+    "papers": 162,
+    "west": 4,
+    "east_asia": 157,
+    "korea": 0,
+    "east_asia_vs_expected": 2.22,
+    "korea_expected": 7.5
+   },
+   {
+    "entity": "topic:RNA, Circular",
+    "papers": 105,
+    "west": 0,
+    "east_asia": 103,
+    "korea": 0,
+    "east_asia_vs_expected": 2.25,
+    "korea_expected": 4.9
+   },
+   {
+    "entity": "topic:Phosphatidylinositol 3-Kinases",
+    "papers": 91,
+    "west": 2,
+    "east_asia": 90,
+    "korea": 0,
+    "east_asia_vs_expected": 2.27,
+    "korea_expected": 4.2
+   },
+   {
+    "entity": "topic:Ferroptosis",
+    "papers": 193,
+    "west": 1,
+    "east_asia": 192,
+    "korea": 0,
+    "east_asia_vs_expected": 2.28,
+    "korea_expected": 9.0
+   }
+  ]
+ },
+ "evidence": {
+  "candidates": []
+ },
+ "trend": {
+  "candidates": [
+   {
+    "method": "pharmacoepi",
+    "years": [
+     2016,
+     2026
+    ],
+    "others_share": [
+     0.0024,
+     0.0116
+    ],
+    "this_share": [
+     0.0003,
+     0.0036
+    ],
+    "lag": 0.31,
+    "pubmed_this": 1280
+   }
+  ]
+ },
+ "won": {
+  "g1": [
+   {
+    "entity": "C-Reactive Protein",
+    "observational": 67,
+    "mr": 2,
+    "rct": 33,
+    "obs_per_mr": 22.3,
+    "pubmed_mr": 6,
+    "pubmed_cohort": 274
+   },
+   {
+    "entity": "Blood Glucose",
+    "observational": 35,
+    "mr": 2,
+    "rct": 6,
+    "obs_per_mr": 11.7,
+    "pubmed_mr": 5,
+    "pubmed_cohort": 25
+   }
+  ],
+  "g2": [],
+  "g3": [
+   {
+    "entity": "Patient Education as Topic",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 231,
+     "DEP": 82,
+     "HTN": 167,
+     "OA": 152,
+     "T2D": 669
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 0
+   },
+   {
+    "entity": "Anti-Inflammatory Agents, Non-Steroidal",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 120,
+     "DEP": 41,
+     "HTN": 152,
+     "OA": 766,
+     "T2D": 73
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 33
+   },
+   {
+    "entity": "NLR Family, Pyrin Domain-Containing 3 Protein",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 124,
+     "DEP": 58,
+     "HTN": 115,
+     "OA": 157,
+     "T2D": 242
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 12
+   },
+   {
+    "entity": "Obesity, Morbid",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 126,
+     "HTN": 292,
+     "OA": 84,
+     "T2D": 1339
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 1754
+   },
+   {
+    "entity": "Magnesium",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 203,
+     "HTN": 141,
+     "OA": 41,
+     "T2D": 209
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 82
+   },
+   {
+    "entity": "Adenosine Triphosphate",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 40,
+     "HTN": 76,
+     "OA": 31,
+     "T2D": 156
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 45
+   },
+   {
+    "entity": "Basic Helix-Loop-Helix Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 65,
+     "HTN": 72,
+     "OA": 49,
+     "T2D": 67
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 0
+   },
+   {
+    "entity": "Cell Cycle Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 41,
+     "HTN": 60,
+     "OA": 44,
+     "T2D": 70
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 2
+   },
+   {
+    "entity": "Nuclear Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 32,
+     "HTN": 60,
+     "OA": 53,
+     "T2D": 64
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 15
+   },
+   {
+    "entity": "Tumor Suppressor Protein p53",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 37,
+     "HTN": 38,
+     "OA": 43,
+     "T2D": 60
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 2
+   },
+   {
+    "entity": "Bone Morphogenetic Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 51,
+     "HTN": 41,
+     "OA": 33,
+     "T2D": 45
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 54
+   },
+   {
+    "entity": "Smad3 Protein",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA"
+    ],
+    "papers": {
+     "CKD": 77,
+     "HTN": 34,
+     "OA": 47
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 0
+   },
+   {
+    "entity": "Repressor Proteins",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 33,
+     "OA": 33,
+     "T2D": 81
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 6
+   },
+   {
+    "entity": "HMGB1 Protein",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 47,
+     "OA": 45,
+     "T2D": 40
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 3
+   },
+   {
+    "entity": "bcl-2-Associated X Protein",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 43,
+     "OA": 43,
+     "T2D": 43
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 5
+   },
+   {
+    "entity": "NFE2L2 protein, human",
+    "diseases": [
+     "CKD",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 40,
+     "OA": 35,
+     "T2D": 50
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Nfe2l2 protein, rat",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 43,
+     "OA": 31,
+     "T2D": 48
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Proto-Oncogene Proteins c-bcl-2",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 33,
+     "OA": 38,
+     "T2D": 44
+    },
+    "cross_trait_papers": 0
+   }
+  ]
+ }
+}

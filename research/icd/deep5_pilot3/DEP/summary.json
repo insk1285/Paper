@@ -1,0 +1,2807 @@
+{
+ "version": "deep5-v2",
+ "disease": "DEP",
+ "label": "Depressive disorder",
+ "icd": "F32-F33",
+ "mesh": [
+  "Depressive Disorder"
+ ],
+ "family": [
+  "Depression, Postpartum",
+  "Dysthymic Disorder",
+  "Seasonal Affective Disorder"
+ ],
+ "papers": 1471,
+ "with_abstract": 1469,
+ "papers_with_remaining_gap": 218,
+ "remaining_gap_share": 0.148,
+ "methods": {
+  "cohort": 307,
+  "rct": 214,
+  "cross_sectional": 198,
+  "meta_analysis": 169,
+  "imaging": 143,
+  "machine_learning": 97,
+  "narrative_review": 76,
+  "qualitative": 56,
+  "animal_model": 45,
+  "mendelian_randomization": 42,
+  "transcriptomics": 40,
+  "gwas": 39,
+  "microbiome": 35,
+  "case_control": 32,
+  "digital_health": 27,
+  "economic": 17,
+  "metabolomics": 12,
+  "in_vitro": 11,
+  "epigenetics": 10,
+  "proteomics": 9,
+  "single_cell": 8,
+  "multiomics": 8,
+  "pharmacoepi": 1
+ },
+ "subheadings": {
+  "psychology": 232,
+  "epidemiology": 211,
+  "therapy": 177,
+  "drug therapy": 128,
+  "diagnosis": 111,
+  "physiopathology": 48,
+  "blood": 43,
+  "etiology": 37,
+  "prevention & control": 33,
+  "metabolism": 32,
+  "genetics": 26,
+  "complications": 20,
+  "ethnology": 15,
+  "microbiology": 11,
+  "diagnostic imaging": 11,
+  "immunology": 10,
+  "pathology": 8,
+  "economics": 6,
+  "nursing": 5,
+  "mortality": 3,
+  "chemically induced": 2,
+  "diet therapy": 2,
+  "urine": 1,
+  "surgery": 1,
+  "classification": 1
+ },
+ "contexts": {
+  "Major Depressive Disorder": 864,
+  "Depression": 228,
+  "Antidepressive Agents": 178,
+  "Brain": 124,
+  "Anxiety Disorders": 106,
+  "Bipolar Disorder": 97,
+  "Anxiety": 67,
+  "Mothers": 65,
+  "Ketamine": 61,
+  "Transcranial Magnetic Stimulation": 55,
+  "Cognitive Behavioral Therapy": 54,
+  "Suicidal Ideation": 53,
+  "Nerve Net": 50,
+  "Magnetic Resonance Imaging": 44,
+  "Schizophrenia": 42,
+  "Pregnancy Complications": 40,
+  "Stress, Psychological": 40,
+  "Electroconvulsive Therapy": 40,
+  "Outcome Assessment, Health Care": 38,
+  "Machine Learning": 32,
+  "Postpartum Period": 32,
+  "Cognition": 27,
+  "Anhedonia": 26,
+  "Cognitive Dysfunction": 26,
+  "Psychotherapy": 25,
+  "Electroencephalography": 25,
+  "Selective Serotonin Reuptake Inhibitors": 24,
+  "Connectome": 24,
+  "COVID-19": 23,
+  "Stress Disorders, Post-Traumatic": 23,
+  "Cerebral Cortex": 22,
+  "Mental Disorders": 22,
+  "Suicide, Attempted": 22,
+  "Premenstrual Dysphoric Disorder": 21,
+  "Gastrointestinal Microbiome": 21,
+  "Psychiatric Status Rating Scales": 20,
+  "Mental Health": 19,
+  "Prefrontal Cortex": 19,
+  "Psychotic Disorders": 19,
+  "Social Support": 18,
+  "Inflammation": 18,
+  "White Matter": 16,
+  "Suicide": 15,
+  "Emotional Regulation": 15,
+  "Gray Matter": 15,
+  "Sleep Initiation and Maintenance Disorders": 15,
+  "Mother-Child Relations": 15,
+  "Hippocampus": 15,
+  "Quality of Life": 15,
+  "Mobile Applications": 14,
+  "Dorsolateral Prefrontal Cortex": 14,
+  "Exercise": 14,
+  "Internet-Based Intervention": 13,
+  "Fathers": 13,
+  "Emotions": 13,
+  "Adverse Childhood Experiences": 13,
+  "Sleep Wake Disorders": 13,
+  "Transcranial Direct Current Stimulation": 13,
+  "Object Attachment": 13,
+  "Reward": 12
+ },
+ "populations": {
+  "child": 255,
+  "older": 231,
+  "pregnancy": 171
+ },
+ "method_growth": [
+  {
+   "method": "meta_analysis",
+   "2016_2020": 0,
+   "2021_2025": 169,
+   "fold": null
+  },
+  {
+   "method": "rct",
+   "2016_2020": 0,
+   "2021_2025": 214,
+   "fold": null
+  },
+  {
+   "method": "cohort",
+   "2016_2020": 0,
+   "2021_2025": 307,
+   "fold": null
+  },
+  {
+   "method": "case_control",
+   "2016_2020": 0,
+   "2021_2025": 32,
+   "fold": null
+  },
+  {
+   "method": "cross_sectional",
+   "2016_2020": 0,
+   "2021_2025": 198,
+   "fold": null
+  },
+  {
+   "method": "gwas",
+   "2016_2020": 0,
+   "2021_2025": 39,
+   "fold": null
+  },
+  {
+   "method": "mendelian_randomization",
+   "2016_2020": 0,
+   "2021_2025": 42,
+   "fold": null
+  },
+  {
+   "method": "transcriptomics",
+   "2016_2020": 0,
+   "2021_2025": 40,
+   "fold": null
+  },
+  {
+   "method": "proteomics",
+   "2016_2020": 0,
+   "2021_2025": 9,
+   "fold": null
+  },
+  {
+   "method": "metabolomics",
+   "2016_2020": 0,
+   "2021_2025": 12,
+   "fold": null
+  },
+  {
+   "method": "single_cell",
+   "2016_2020": 0,
+   "2021_2025": 8,
+   "fold": null
+  },
+  {
+   "method": "spatial",
+   "2016_2020": 0,
+   "2021_2025": 0,
+   "fold": null
+  },
+  {
+   "method": "microbiome",
+   "2016_2020": 0,
+   "2021_2025": 35,
+   "fold": null
+  },
+  {
+   "method": "epigenetics",
+   "2016_2020": 0,
+   "2021_2025": 10,
+   "fold": null
+  },
+  {
+   "method": "multiomics",
+   "2016_2020": 0,
+   "2021_2025": 8,
+   "fold": null
+  },
+  {
+   "method": "machine_learning",
+   "2016_2020": 0,
+   "2021_2025": 97,
+   "fold": null
+  },
+  {
+   "method": "imaging",
+   "2016_2020": 0,
+   "2021_2025": 143,
+   "fold": null
+  },
+  {
+   "method": "animal_model",
+   "2016_2020": 0,
+   "2021_2025": 45,
+   "fold": null
+  },
+  {
+   "method": "in_vitro",
+   "2016_2020": 0,
+   "2021_2025": 11,
+   "fold": null
+  },
+  {
+   "method": "qualitative",
+   "2016_2020": 0,
+   "2021_2025": 56,
+   "fold": null
+  },
+  {
+   "method": "economic",
+   "2016_2020": 0,
+   "2021_2025": 17,
+   "fold": null
+  },
+  {
+   "method": "digital_health",
+   "2016_2020": 0,
+   "2021_2025": 27,
+   "fold": null
+  },
+  {
+   "method": "pharmacoepi",
+   "2016_2020": 0,
+   "2021_2025": 1,
+   "fold": null
+  }
+ ],
+ "holes_subheading_x_method": [
+  {
+   "row": "psychology",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 6.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 6.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 6.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 6.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 5.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 5.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 5.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 4.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 4.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "drug therapy",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "etiology",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnosis",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnosis",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "prevention & control",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "drug therapy",
+   "method": "microbiome",
+   "observed": 0,
+   "expected": 3.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnosis",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 3.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 22.6,
+   "ratio": 0.044
+  },
+  {
+   "row": "epidemiology",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 20.5,
+   "ratio": 0.049
+  },
+  {
+   "row": "therapy",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 17.2,
+   "ratio": 0.058
+  },
+  {
+   "row": "psychology",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 15.3,
+   "ratio": 0.065
+  },
+  {
+   "row": "diagnosis",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 10.8,
+   "ratio": 0.093
+  },
+  {
+   "row": "drug therapy",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 8.4,
+   "ratio": 0.118
+  },
+  {
+   "row": "drug therapy",
+   "method": "imaging",
+   "observed": 2,
+   "expected": 12.4,
+   "ratio": 0.161
+  },
+  {
+   "row": "epidemiology",
+   "method": "mendelian_randomization",
+   "observed": 1,
+   "expected": 6.0,
+   "ratio": 0.166
+  },
+  {
+   "row": "epidemiology",
+   "method": "rct",
+   "observed": 6,
+   "expected": 30.7,
+   "ratio": 0.195
+  },
+  {
+   "row": "epidemiology",
+   "method": "microbiome",
+   "observed": 1,
+   "expected": 5.0,
+   "ratio": 0.199
+  },
+  {
+   "row": "metabolism",
+   "method": "rct",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.215
+  },
+  {
+   "row": "blood",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 4.2,
+   "ratio": 0.239
+  }
+ ],
+ "holes_context_x_method": [
+  {
+   "row": "Schizophrenia",
+   "method": "rct",
+   "observed": 0,
+   "expected": 6.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Schizophrenia",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 5.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Brain",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 4.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Pregnancy Complications",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Stress, Psychological",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Outcome Assessment, Health Care",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Connectome",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Electroencephalography",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Mothers",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Anxiety Disorders",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cerebral Cortex",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Mental Disorders",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Suicide, Attempted",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Postpartum Period",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Antidepressive Agents",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 6.8,
+   "ratio": 0.148
+  },
+  {
+   "row": "Mothers",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 6.3,
+   "ratio": 0.158
+  },
+  {
+   "row": "Anxiety Disorders",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 5.5,
+   "ratio": 0.183
+  },
+  {
+   "row": "Electroconvulsive Therapy",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 5.4,
+   "ratio": 0.186
+  },
+  {
+   "row": "Cognitive Behavioral Therapy",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 5.2,
+   "ratio": 0.19
+  },
+  {
+   "row": "Antidepressive Agents",
+   "method": "mendelian_randomization",
+   "observed": 1,
+   "expected": 5.1,
+   "ratio": 0.197
+  },
+  {
+   "row": "Connectome",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 5.0,
+   "ratio": 0.2
+  },
+  {
+   "row": "Antidepressive Agents",
+   "method": "cross_sectional",
+   "observed": 5,
+   "expected": 24.0,
+   "ratio": 0.209
+  },
+  {
+   "row": "Stress, Psychological",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.218
+  },
+  {
+   "row": "Mothers",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 4.3,
+   "ratio": 0.233
+  },
+  {
+   "row": "Ketamine",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.249
+  }
+ ],
+ "holes_population_x_method": [
+  {
+   "row": "pregnancy",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "pregnancy",
+   "method": "imaging",
+   "observed": 2,
+   "expected": 16.6,
+   "ratio": 0.12
+  },
+  {
+   "row": "child",
+   "method": "mendelian_randomization",
+   "observed": 1,
+   "expected": 7.3,
+   "ratio": 0.137
+  },
+  {
+   "row": "child",
+   "method": "gwas",
+   "observed": 1,
+   "expected": 6.8,
+   "ratio": 0.148
+  },
+  {
+   "row": "older",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 6.3,
+   "ratio": 0.159
+  },
+  {
+   "row": "older",
+   "method": "microbiome",
+   "observed": 1,
+   "expected": 5.5,
+   "ratio": 0.182
+  },
+  {
+   "row": "pregnancy",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.215
+  },
+  {
+   "row": "older",
+   "method": "digital_health",
+   "observed": 1,
+   "expected": 4.2,
+   "ratio": 0.236
+  }
+ ],
+ "author_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 169,
+   "with_gap": 52,
+   "share": 0.308,
+   "vs_disease": 2.07,
+   "examples": [
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Still, there are few rigorous studies with large samples and further research is needed to identify which subgroups of patients may benefit more from STPP."
+    },
+    {
+     "pmid": "38969878",
+     "year": "2025",
+     "sentence": "Few studies examined preference heterogeneity with latent subgroups."
+    },
+    {
+     "pmid": "39303889",
+     "year": "2025",
+     "sentence": "Further research is needed to draw more conclusive insights and improve our understanding of interoception in mood disorders."
+    },
+    {
+     "pmid": "39424151",
+     "year": "2025",
+     "sentence": "Future studies should evaluate the gut microbiome profiles between depressive disorder diagnoses that may reveal potential differences and predictors of AD response, as well as new combinatorial therapeutics with agents (e.g., specific-strain probiotic adjunctive treatment) that can ameliorate micro"
+    },
+    {
+     "pmid": "39748788",
+     "year": "2025",
+     "sentence": "Although the accumulating research on the impacts of environmental change on depression and anxiety is filling important knowledge gaps, important questions remain, for example concerning the risk factors for the development of mental health disorders caused by ecological crises, tailored preventive"
+    },
+    {
+     "pmid": "39793617",
+     "year": "2025",
+     "sentence": "Future research should focus on elucidating the underlying mechanisms of rTMS efficacy and optimizing stimulation protocols, including the precise targeting of stimulation sites, as well as refining frequency, intensity, and duration parameters to better address cognitive impairment."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 56,
+   "with_gap": 15,
+   "share": 0.268,
+   "vs_disease": 1.8,
+   "examples": [
+    {
+     "pmid": "39799336",
+     "year": "2025",
+     "sentence": "Participants suggested fewer survey moments, more reminders, and a need for more unique content compared to commercially available apps."
+    },
+    {
+     "pmid": "39873833",
+     "year": "2025",
+     "sentence": "Our findings of a strong association between physical disability and PPD support the need for more research."
+    },
+    {
+     "pmid": "39891230",
+     "year": "2025",
+     "sentence": "Nonetheless, there is an imperative need for future longitudinal and qualitative research, to better understand obstetrical experiences, address PPD and confirm causality of the associations found."
+    },
+    {
+     "pmid": "39913542",
+     "year": "2025",
+     "sentence": "Further well-designed randomized clinical trials are warranted to confirm the clinical benefits of MBBT."
+    },
+    {
+     "pmid": "41417808",
+     "year": "2025",
+     "sentence": "Further research is needed that extends beyond postnatal depression and includes parent-infant relationships."
+    },
+    {
+     "pmid": "38319980",
+     "year": "2025",
+     "sentence": "The multi-faceted nature of deterioration requires further research to rely on multiple perspectives and mixed methods."
+    }
+   ]
+  },
+  {
+   "facet": "x:Transcranial Magnetic Stimulation",
+   "papers": 55,
+   "with_gap": 13,
+   "share": 0.236,
+   "vs_disease": 1.59,
+   "examples": [
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39725000",
+     "year": "2025",
+     "sentence": "There was a -2.44 point difference, favoring BL-rTMS (one-tailed lower 95 % CI = -4.19, p = 0.091 for non-inferiority), and non-inferiority of BL-TBS was not established."
+    },
+    {
+     "pmid": "39772341",
+     "year": "2025",
+     "sentence": "Larger, double-blind sham-controlled trials are needed to confirm the response and remission rates observed in this study."
+    },
+    {
+     "pmid": "39793617",
+     "year": "2025",
+     "sentence": "Future research should focus on elucidating the underlying mechanisms of rTMS efficacy and optimizing stimulation protocols, including the precise targeting of stimulation sites, as well as refining frequency, intensity, and duration parameters to better address cognitive impairment."
+    },
+    {
+     "pmid": "39881587",
+     "year": "2026",
+     "sentence": "Future research is needed to explore approaches to enhance the cognitive benefits of standard rTMS and TBS in patients with LLD."
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 214,
+   "with_gap": 47,
+   "share": 0.22,
+   "vs_disease": 1.48,
+   "examples": [
+    {
+     "pmid": "38346242",
+     "year": "2025",
+     "sentence": "More research is necessary to recommend relaxation training as a primary and long-term treatment and to understand how it should be included in a comprehensive treatment plan."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39271063",
+     "year": "2025",
+     "sentence": "However, the need for further research hinders the ability to draw definitive conclusions."
+    },
+    {
+     "pmid": "39733498",
+     "year": "2025",
+     "sentence": "Further studies are needed with a larger sample size and longer follow-ups."
+    },
+    {
+     "pmid": "39772341",
+     "year": "2025",
+     "sentence": "Larger, double-blind sham-controlled trials are needed to confirm the response and remission rates observed in this study."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 176,
+   "with_gap": 37,
+   "share": 0.21,
+   "vs_disease": 1.42,
+   "examples": [
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Still, there are few rigorous studies with large samples and further research is needed to identify which subgroups of patients may benefit more from STPP."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39521033",
+     "year": "2025",
+     "sentence": "However, the mechanism of miRNAs' involvement in the pathological process of depression is not well understood."
+    },
+    {
+     "pmid": "39725000",
+     "year": "2025",
+     "sentence": "There was a -2.44 point difference, favoring BL-rTMS (one-tailed lower 95 % CI = -4.19, p = 0.091 for non-inferiority), and non-inferiority of BL-TBS was not established."
+    },
+    {
+     "pmid": "39792703",
+     "year": "2025",
+     "sentence": "However, no significant effects in ECT miRNA modulation were observed, highlighting the need for future replications in broader samples to confirm these results."
+    }
+   ]
+  },
+  {
+   "facet": "x:Bipolar Disorder",
+   "papers": 97,
+   "with_gap": 19,
+   "share": 0.196,
+   "vs_disease": 1.32,
+   "examples": [
+    {
+     "pmid": "39303889",
+     "year": "2025",
+     "sentence": "Further research is needed to draw more conclusive insights and improve our understanding of interoception in mood disorders."
+    },
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "sentence": "Further research is needed to elucidate the complex interplay between psychotropic medications and neurodegenerative processes in BD, aiming to optimize therapeutic strategies and improve patient outcomes."
+    },
+    {
+     "pmid": "39809352",
+     "year": "2025",
+     "sentence": "Future studies should focus on whether a sustained decrease in Lp(a) levels could cause the development of mental disorders, and which target value is suitable for clinical practice."
+    },
+    {
+     "pmid": "39828023",
+     "year": "2025",
+     "sentence": "Further experimental validation required to confirm the computational predictions."
+    },
+    {
+     "pmid": "39829389",
+     "year": "2025",
+     "sentence": "Furthermore, larger randomised placebo-controlled trials are warranted."
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 76,
+   "with_gap": 14,
+   "share": 0.184,
+   "vs_disease": 1.24,
+   "examples": [
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39521033",
+     "year": "2025",
+     "sentence": "However, the mechanism of miRNAs' involvement in the pathological process of depression is not well understood."
+    },
+    {
+     "pmid": "39756509",
+     "year": "2025",
+     "sentence": "However, the specific intervention targets and mechanisms of microglial activation pathways in neuroinflammation are still unclear."
+    },
+    {
+     "pmid": "39841021",
+     "year": "2025",
+     "sentence": "However, the place of neurosteroids in practice is still unclear and needs to be clarified by future research and clinical experience."
+    },
+    {
+     "pmid": "39892331",
+     "year": "2025",
+     "sentence": "Comprehensive studies are essential to unravel the complex mechanisms of galectin-mediated pathways and unlock their full potential for managing neuropsychiatric conditions."
+    },
+    {
+     "pmid": "40700627",
+     "year": "2025",
+     "sentence": "Further research is necessary to confirm its clinical utility and establish protocols for safe integration into psychiatric practice."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 307,
+   "with_gap": 55,
+   "share": 0.179,
+   "vs_disease": 1.21,
+   "examples": [
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "sentence": "Further research is needed to elucidate the complex interplay between psychotropic medications and neurodegenerative processes in BD, aiming to optimize therapeutic strategies and improve patient outcomes."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "Future work may use multimodal data to predict treatment response in MDD."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although a causal link was not established, antibiotic exposure during pregnancy may be a contributing risk factor for PDS."
+    },
+    {
+     "pmid": "39809007",
+     "year": "2025",
+     "sentence": "Future research should prioritize larger cohorts to better identify predictors of relapse and optimize post-ECT treatment protocols."
+    },
+    {
+     "pmid": "39809352",
+     "year": "2025",
+     "sentence": "Future studies should focus on whether a sustained decrease in Lp(a) levels could cause the development of mental disorders, and which target value is suitable for clinical practice."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 231,
+   "with_gap": 39,
+   "share": 0.169,
+   "vs_disease": 1.14,
+   "examples": [
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39484734",
+     "year": "2025",
+     "sentence": "Further research is needed to elucidate the complex interplay between psychotropic medications and neurodegenerative processes in BD, aiming to optimize therapeutic strategies and improve patient outcomes."
+    },
+    {
+     "pmid": "39725000",
+     "year": "2025",
+     "sentence": "There was a -2.44 point difference, favoring BL-rTMS (one-tailed lower 95 % CI = -4.19, p = 0.091 for non-inferiority), and non-inferiority of BL-TBS was not established."
+    },
+    {
+     "pmid": "39792703",
+     "year": "2025",
+     "sentence": "However, no significant effects in ECT miRNA modulation were observed, highlighting the need for future replications in broader samples to confirm these results."
+    },
+    {
+     "pmid": "39809007",
+     "year": "2025",
+     "sentence": "Future research should prioritize larger cohorts to better identify predictors of relapse and optimize post-ECT treatment protocols."
+    },
+    {
+     "pmid": "39819774",
+     "year": "2025",
+     "sentence": "Future studies should investigate individualized dosing strategies and explore long-term outcomes in this population."
+    }
+   ]
+  },
+  {
+   "facet": "x:Anxiety Disorders",
+   "papers": 105,
+   "with_gap": 17,
+   "share": 0.162,
+   "vs_disease": 1.09,
+   "examples": [
+    {
+     "pmid": "39277032",
+     "year": "2025",
+     "sentence": "Future studies should elucidate the definitive genetic etiology of this familial coaggregation."
+    },
+    {
+     "pmid": "39748788",
+     "year": "2025",
+     "sentence": "Although the accumulating research on the impacts of environmental change on depression and anxiety is filling important knowledge gaps, important questions remain, for example concerning the risk factors for the development of mental health disorders caused by ecological crises, tailored preventive"
+    },
+    {
+     "pmid": "39809705",
+     "year": "2025",
+     "sentence": "The association with other neurodevelopmental disorders remained poorly investigated."
+    },
+    {
+     "pmid": "39828235",
+     "year": "2025",
+     "sentence": "Exploratory analyses restricted to studies containing medicated MDD patients were inconclusive, and for medicated ADs patients, analyses were not possible due to insufficient data."
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    },
+    {
+     "pmid": "39913542",
+     "year": "2025",
+     "sentence": "Further well-designed randomized clinical trials are warranted to confirm the clinical benefits of MBBT."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 211,
+   "with_gap": 33,
+   "share": 0.156,
+   "vs_disease": 1.05,
+   "examples": [
+    {
+     "pmid": "39748788",
+     "year": "2025",
+     "sentence": "Although the accumulating research on the impacts of environmental change on depression and anxiety is filling important knowledge gaps, important questions remain, for example concerning the risk factors for the development of mental health disorders caused by ecological crises, tailored preventive"
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although a causal link was not established, antibiotic exposure during pregnancy may be a contributing risk factor for PDS."
+    },
+    {
+     "pmid": "39809705",
+     "year": "2025",
+     "sentence": "The association with other neurodevelopmental disorders remained poorly investigated."
+    },
+    {
+     "pmid": "39815363",
+     "year": "2025",
+     "sentence": "Further research is required to confirm these phenotypic differences and their relevance to delayed sleep-wake phase disorder aetiology and treatment."
+    },
+    {
+     "pmid": "39864324",
+     "year": "2025",
+     "sentence": "Future research should explore the nuances of participation in decision-making and how it impacts women's mental health."
+    },
+    {
+     "pmid": "39873833",
+     "year": "2025",
+     "sentence": "Our findings of a strong association between physical disability and PPD support the need for more research."
+    }
+   ]
+  },
+  {
+   "facet": "x:Depression",
+   "papers": 228,
+   "with_gap": 35,
+   "share": 0.154,
+   "vs_disease": 1.03,
+   "examples": [
+    {
+     "pmid": "39521033",
+     "year": "2025",
+     "sentence": "However, the mechanism of miRNAs' involvement in the pathological process of depression is not well understood."
+    },
+    {
+     "pmid": "39713871",
+     "year": "2025",
+     "sentence": "While progress has been made in understanding the gut-brain axis, more research is needed to clarify causative relationships and develop new treatments."
+    },
+    {
+     "pmid": "39799336",
+     "year": "2025",
+     "sentence": "Participants suggested fewer survey moments, more reminders, and a need for more unique content compared to commercially available apps."
+    },
+    {
+     "pmid": "39805502",
+     "year": "2025",
+     "sentence": "Future studies should incorporate a longer-term evaluation of its effects on infant behavioral and temperament outcomes."
+    },
+    {
+     "pmid": "39815363",
+     "year": "2025",
+     "sentence": "Further research is required to confirm these phenotypic differences and their relevance to delayed sleep-wake phase disorder aetiology and treatment."
+    },
+    {
+     "pmid": "39818657",
+     "year": "2025",
+     "sentence": "Further research is needed to explore whether these interventions can reduce the risk of developing MDD."
+    }
+   ]
+  },
+  {
+   "facet": "x:Mothers",
+   "papers": 65,
+   "with_gap": 10,
+   "share": 0.154,
+   "vs_disease": 1.04,
+   "examples": [
+    {
+     "pmid": "39864324",
+     "year": "2025",
+     "sentence": "Future research should explore the nuances of participation in decision-making and how it impacts women's mental health."
+    },
+    {
+     "pmid": "39873833",
+     "year": "2025",
+     "sentence": "Our findings of a strong association between physical disability and PPD support the need for more research."
+    },
+    {
+     "pmid": "41417808",
+     "year": "2025",
+     "sentence": "Further research is needed that extends beyond postnatal depression and includes parent-infant relationships."
+    },
+    {
+     "pmid": "41480357",
+     "year": "2025",
+     "sentence": "Although the factors determining who develops PPD remain unclear, our findings may highlight the potential value of integrating OT response assessments with EPDS screening to improve early detection."
+    },
+    {
+     "pmid": "39611342",
+     "year": "2025",
+     "sentence": "Well-designed prospective analytical studies are needed to conclude on the risk of diabetes mellitus in relation to PPD."
+    },
+    {
+     "pmid": "40013848",
+     "year": "2025",
+     "sentence": "Future research should refine assessment tools and examine longitudinal impacts of these therapies."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 198,
+   "with_gap": 30,
+   "share": 0.152,
+   "vs_disease": 1.02,
+   "examples": [
+    {
+     "pmid": "39799336",
+     "year": "2025",
+     "sentence": "Participants suggested fewer survey moments, more reminders, and a need for more unique content compared to commercially available apps."
+    },
+    {
+     "pmid": "39820199",
+     "year": "2025",
+     "sentence": "Future research should include healthy control groups, consider additional brain regions and functional connectivity, and employ longitudinal designs to better understand the temporal dynamics of amygdala changes and their relation to symptomatology."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    },
+    {
+     "pmid": "39891230",
+     "year": "2025",
+     "sentence": "Nonetheless, there is an imperative need for future longitudinal and qualitative research, to better understand obstetrical experiences, address PPD and confirm causality of the associations found."
+    },
+    {
+     "pmid": "39908872",
+     "year": "2025",
+     "sentence": "Future studies should explore the relationship between abnormal brainstem-to-cortex FC and depressive symptomatology in more detail."
+    },
+    {
+     "pmid": "40386227",
+     "year": "2025",
+     "sentence": "However, further research is needed to enhance their understanding and attitudes, particularly in addressing the negative beliefs about PPD identified in this study."
+    }
+   ]
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 171,
+   "with_gap": 25,
+   "share": 0.146,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although a causal link was not established, antibiotic exposure during pregnancy may be a contributing risk factor for PDS."
+    },
+    {
+     "pmid": "39799336",
+     "year": "2025",
+     "sentence": "Participants suggested fewer survey moments, more reminders, and a need for more unique content compared to commercially available apps."
+    },
+    {
+     "pmid": "39805502",
+     "year": "2025",
+     "sentence": "Future studies should incorporate a longer-term evaluation of its effects on infant behavioral and temperament outcomes."
+    },
+    {
+     "pmid": "39837281",
+     "year": "2025",
+     "sentence": "More research is needed to confirm relationship between gut microbes and PPD and to gain the mechanistic understanding required to realize the therapeutic potential of microbiota-gut-brain axis in this mood disorder."
+    },
+    {
+     "pmid": "39864324",
+     "year": "2025",
+     "sentence": "Future research should explore the nuances of participation in decision-making and how it impacts women's mental health."
+    },
+    {
+     "pmid": "39873833",
+     "year": "2025",
+     "sentence": "Our findings of a strong association between physical disability and PPD support the need for more research."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 111,
+   "with_gap": 16,
+   "share": 0.144,
+   "vs_disease": 0.97,
+   "examples": [
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39772732",
+     "year": "2025",
+     "sentence": "Future studies should expand sample diversity, confirm diagnoses with SCID, and validate biomarkers in larger cohorts to ensure their clinical applicability."
+    },
+    {
+     "pmid": "39891230",
+     "year": "2025",
+     "sentence": "Nonetheless, there is an imperative need for future longitudinal and qualitative research, to better understand obstetrical experiences, address PPD and confirm causality of the associations found."
+    },
+    {
+     "pmid": "40969643",
+     "year": "2025",
+     "sentence": "Future research should optimize the model, improve its prediction accuracy, and test its applicability across cultures and populations to reduce the incidence of PPD and guarantee the mental health of pregnant and maternal women."
+    },
+    {
+     "pmid": "41480357",
+     "year": "2025",
+     "sentence": "Although the factors determining who develops PPD remain unclear, our findings may highlight the potential value of integrating OT response assessments with EPDS screening to improve early detection."
+    },
+    {
+     "pmid": "39151790",
+     "year": "2025",
+     "sentence": "The authors suggest that more evaluative work is required to ensure the validity of the measurement properties of the tools utilized to measure depression symptom severity in adolescents with depression."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 128,
+   "with_gap": 18,
+   "share": 0.141,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "38277263",
+     "year": "2025",
+     "sentence": "The literature mainly discusses dissociation during esketamine treatment sessions, with limited data on differed spontaneous episodes."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39341294",
+     "year": "2025",
+     "sentence": "It highlights the need for further research to improve and expand our knowledge of this innovative, more accessible, and cost-effective therapeutic approach."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    },
+    {
+     "pmid": "39829389",
+     "year": "2025",
+     "sentence": "Furthermore, larger randomised placebo-controlled trials are warranted."
+    },
+    {
+     "pmid": "39841021",
+     "year": "2025",
+     "sentence": "However, the place of neurosteroids in practice is still unclear and needs to be clarified by future research and clinical experience."
+    }
+   ]
+  },
+  {
+   "facet": "x:Antidepressive Agents",
+   "papers": 178,
+   "with_gap": 25,
+   "share": 0.14,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "38687843",
+     "year": "2025",
+     "sentence": "Still, there are few rigorous studies with large samples and further research is needed to identify which subgroups of patients may benefit more from STPP."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39293608",
+     "year": "2025",
+     "sentence": "Further considerations of the potential impact on trial design and analysis should be explored."
+    },
+    {
+     "pmid": "39341294",
+     "year": "2025",
+     "sentence": "It highlights the need for further research to improve and expand our knowledge of this innovative, more accessible, and cost-effective therapeutic approach."
+    },
+    {
+     "pmid": "39424151",
+     "year": "2025",
+     "sentence": "Future studies should evaluate the gut microbiome profiles between depressive disorder diagnoses that may reveal potential differences and predictors of AD response, as well as new combinatorial therapeutics with agents (e.g., specific-strain probiotic adjunctive treatment) that can ameliorate micro"
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 232,
+   "with_gap": 31,
+   "share": 0.134,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39777688",
+     "year": "2025",
+     "sentence": "Although a causal link was not established, antibiotic exposure during pregnancy may be a contributing risk factor for PDS."
+    },
+    {
+     "pmid": "39799336",
+     "year": "2025",
+     "sentence": "Participants suggested fewer survey moments, more reminders, and a need for more unique content compared to commercially available apps."
+    },
+    {
+     "pmid": "39805502",
+     "year": "2025",
+     "sentence": "Future studies should incorporate a longer-term evaluation of its effects on infant behavioral and temperament outcomes."
+    },
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    },
+    {
+     "pmid": "39853314",
+     "year": "2025",
+     "sentence": "-Patients with treatment-resistant depression (TRD) referred for ECT may experience anxiety.- Little is known about anxiety symptom changes during an ECT course.- Retrospective data was analyzed for 117 TRD patients during an acute ECT course.- Anxiety symptoms improved but not as robustly as depres"
+    }
+   ]
+  },
+  {
+   "facet": "x:Major Depressive Disorder",
+   "papers": 864,
+   "with_gap": 116,
+   "share": 0.134,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "However, the dynamics linking resting-state properties and task-evoked activity remain poorly understood."
+    },
+    {
+     "pmid": "38969878",
+     "year": "2025",
+     "sentence": "Few studies examined preference heterogeneity with latent subgroups."
+    },
+    {
+     "pmid": "39243988",
+     "year": "2025",
+     "sentence": "However, further research is needed to confirm the finding and to ascertain the reason for such a delayed effect."
+    },
+    {
+     "pmid": "39271063",
+     "year": "2025",
+     "sentence": "However, the need for further research hinders the ability to draw definitive conclusions."
+    },
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39277032",
+     "year": "2025",
+     "sentence": "Future studies should elucidate the definitive genetic etiology of this familial coaggregation."
+    }
+   ]
+  },
+  {
+   "facet": "x:Anxiety",
+   "papers": 67,
+   "with_gap": 9,
+   "share": 0.134,
+   "vs_disease": 0.91,
+   "examples": [
+    {
+     "pmid": "39853314",
+     "year": "2025",
+     "sentence": "-Patients with treatment-resistant depression (TRD) referred for ECT may experience anxiety.- Little is known about anxiety symptom changes during an ECT course.- Retrospective data was analyzed for 117 TRD patients during an acute ECT course.- Anxiety symptoms improved but not as robustly as depres"
+    },
+    {
+     "pmid": "39889930",
+     "year": "2025",
+     "sentence": "Future prospective studies are required to confirm the predictive value of anxiety symptoms in UDD and BDD patients who suffer from comorbid anxiety."
+    },
+    {
+     "pmid": "39913542",
+     "year": "2025",
+     "sentence": "Further well-designed randomized clinical trials are warranted to confirm the clinical benefits of MBBT."
+    },
+    {
+     "pmid": "39923273",
+     "year": "2025",
+     "sentence": "As behavioral measures are resource-intensive to collect, research is needed to establish whether the SPRS predicts anxious behavior and functional impairment in real-world settings, over and above easier-to-obtain self-report measures."
+    },
+    {
+     "pmid": "40421469",
+     "year": "2025",
+     "sentence": "Few studies examined comorbid anxiety and depressive symptoms, but preliminary findings suggest associations with lower maternal sensitivity and reduced guided learning behaviors."
+    },
+    {
+     "pmid": "41324229",
+     "year": "2025",
+     "sentence": "Future research should explore within-group differences among Latinas and consider variables such as acculturation, immigration status, income, and country of origin."
+    }
+   ]
+  },
+  {
+   "facet": "x:Ketamine",
+   "papers": 61,
+   "with_gap": 8,
+   "share": 0.131,
+   "vs_disease": 0.88,
+   "examples": [
+    {
+     "pmid": "38277263",
+     "year": "2025",
+     "sentence": "The literature mainly discusses dissociation during esketamine treatment sessions, with limited data on differed spontaneous episodes."
+    },
+    {
+     "pmid": "39265871",
+     "year": "2025",
+     "sentence": "Compared to propofol-ECT, esketamine-ECT also had higher depression response (80 % vs. 70 %; p = .06) and remission (65 % vs. 55 %; p = .11) rates but non-inferiority was not established."
+    },
+    {
+     "pmid": "39341294",
+     "year": "2025",
+     "sentence": "It highlights the need for further research to improve and expand our knowledge of this innovative, more accessible, and cost-effective therapeutic approach."
+    },
+    {
+     "pmid": "39876682",
+     "year": "2025",
+     "sentence": "These findings need to be considered in light of esketamine's abuse potential and the fact that long-term effects are still not fully known."
+    },
+    {
+     "pmid": "39631703",
+     "year": "2025",
+     "sentence": "Larger, more controlled studies are needed to validate these preliminary findings."
+    },
+    {
+     "pmid": "39674325",
+     "year": "2025",
+     "sentence": "Although we did not find a moderation effect of the plasma HPA axis hormones on the antidepressant effects of ketamine, moderation effects of the brain HPA axis hormones cannot be precluded and warrants further investigation."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 255,
+   "with_gap": 31,
+   "share": 0.122,
+   "vs_disease": 0.82,
+   "examples": [
+    {
+     "pmid": "39277032",
+     "year": "2025",
+     "sentence": "Future studies should elucidate the definitive genetic etiology of this familial coaggregation."
+    },
+    {
+     "pmid": "39513727",
+     "year": "2025",
+     "sentence": "Initial studies suggest positive effects of surf therapy in terms of symptom reduction, although the research is limited and requires further investigation."
+    },
+    {
+     "pmid": "39733498",
+     "year": "2025",
+     "sentence": "Further studies are needed with a larger sample size and longer follow-ups."
+    },
+    {
+     "pmid": "39818657",
+     "year": "2025",
+     "sentence": "Further research is needed to explore whether these interventions can reduce the risk of developing MDD."
+    },
+    {
+     "pmid": "39827377",
+     "year": "2025",
+     "sentence": "These findings underscore the necessity of evaluating and enhancing social skills and reward sensitivity in the clinical management of DMDD, as these distinct psychological and behavioral profiles suggest the need for more tailored therapeutic approaches."
+    },
+    {
+     "pmid": "39855566",
+     "year": "2025",
+     "sentence": "These insights underscore the need for further research into the links between oral health, mental health, and cognitive functions."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cognitive Behavioral Therapy",
+   "papers": 54,
+   "with_gap": 6,
+   "share": 0.111,
+   "vs_disease": 0.75,
+   "examples": [
+    {
+     "pmid": "39303878",
+     "year": "2025",
+     "sentence": "Further intentionally designed research is warranted to improve understanding of predictors, moderators, and mediators of patient outcomes based on treatment time of day and circadian phase and amplitude."
+    },
+    {
+     "pmid": "39862380",
+     "year": "2025",
+     "sentence": "Few studies examine the prospective relationships between depression and P300, especially in young children."
+    },
+    {
+     "pmid": "40556954",
+     "year": "2025",
+     "sentence": "For depressive disorders, no consistent activation patterns emerged in the task state, likely due to limited studies or heterogeneity in task paradigms across included studies."
+    },
+    {
+     "pmid": "39557303",
+     "year": "2025",
+     "sentence": "However, further studies are needed for deeper our comprehension of the efficacy of MCT in depression."
+    },
+    {
+     "pmid": "40053801",
+     "year": "2025",
+     "sentence": "Future research is needed to explore modifications to ICBT to address more severe depressive symptoms."
+    },
+    {
+     "pmid": "40163048",
+     "year": "2025",
+     "sentence": "Between the two groups, there was no significant difference in the odds of recovery at 12 months (odds ratio 1.02, 95% confidence interval 0.62 to 1.66), highlighting a need for more intensive therapies and/or longer-term care plans for this group of patients."
+    }
+   ]
+  },
+  {
+   "facet": "x:Suicidal Ideation",
+   "papers": 53,
+   "with_gap": 5,
+   "share": 0.094,
+   "vs_disease": 0.64,
+   "examples": [
+    {
+     "pmid": "39823946",
+     "year": "2025",
+     "sentence": "Future research should include repeated measures of hsCRP in a controlled setting to confirm these findings."
+    },
+    {
+     "pmid": "40040511",
+     "year": "2025",
+     "sentence": "Future trials should consider a suitable environment to improve the feasibility of delivering this treatment."
+    },
+    {
+     "pmid": "40129307",
+     "year": "2025",
+     "sentence": "Further clinical research is needed to directly compare efficacy across medication statuses, in addition to evaluating psychedelic effects in individuals continuing antidepressants during PAP."
+    },
+    {
+     "pmid": "40157511",
+     "year": "2025",
+     "sentence": "However, the role of bipolar disorders in the association remains unclear."
+    },
+    {
+     "pmid": "40268326",
+     "year": "2025",
+     "sentence": "We were unable to analyze the association between brain features and clinical detail because of a lack of data."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 97,
+   "with_gap": 9,
+   "share": 0.093,
+   "vs_disease": 0.63,
+   "examples": [
+    {
+     "pmid": "39378915",
+     "year": "2025",
+     "sentence": "We use GMV and fALFF for multimodal fusion shows promise, but requires further validation with other datasets and exploration of additional multimodal features."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "Future work may use multimodal data to predict treatment response in MDD."
+    },
+    {
+     "pmid": "39772732",
+     "year": "2025",
+     "sentence": "Future studies should expand sample diversity, confirm diagnoses with SCID, and validate biomarkers in larger cohorts to ensure their clinical applicability."
+    },
+    {
+     "pmid": "39818338",
+     "year": "2025",
+     "sentence": "Lacking external validation, generalizability to other samples remains uncertain."
+    },
+    {
+     "pmid": "39855566",
+     "year": "2025",
+     "sentence": "These insights underscore the need for further research into the links between oral health, mental health, and cognitive functions."
+    },
+    {
+     "pmid": "40014805",
+     "year": "2025",
+     "sentence": "The association between tDCS and sleep improvement warrants further study. tDCS may be more effective for specific symptom clusters."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 143,
+   "with_gap": 13,
+   "share": 0.091,
+   "vs_disease": 0.61,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "However, the dynamics linking resting-state properties and task-evoked activity remain poorly understood."
+    },
+    {
+     "pmid": "39271069",
+     "year": "2025",
+     "sentence": "However, combined left DLPFC rTMS with ADP causes deviation from the normal resting brain function of the left DLPFC, indicating that future research should explore targeted treatment methods to normalize the left DLPFC."
+    },
+    {
+     "pmid": "39303889",
+     "year": "2025",
+     "sentence": "Further research is needed to draw more conclusive insights and improve our understanding of interoception in mood disorders."
+    },
+    {
+     "pmid": "39378915",
+     "year": "2025",
+     "sentence": "We use GMV and fALFF for multimodal fusion shows promise, but requires further validation with other datasets and exploration of additional multimodal features."
+    },
+    {
+     "pmid": "39616866",
+     "year": "2025",
+     "sentence": "Our findings suggest an association between 5-HT4R signalling and changes in hippocampal volume in females with MDD during antidepressant treatment, highlighting the need for further investigation into the role of serotonergic mechanisms in hippocampal plasticity."
+    },
+    {
+     "pmid": "39757979",
+     "year": "2025",
+     "sentence": "Future work may use multimodal data to predict treatment response in MDD."
+    }
+   ]
+  },
+  {
+   "facet": "x:Brain",
+   "papers": 124,
+   "with_gap": 10,
+   "share": 0.081,
+   "vs_disease": 0.54,
+   "examples": [
+    {
+     "pmid": "38951625",
+     "year": "2025",
+     "sentence": "However, the dynamics linking resting-state properties and task-evoked activity remain poorly understood."
+    },
+    {
+     "pmid": "39713871",
+     "year": "2025",
+     "sentence": "While progress has been made in understanding the gut-brain axis, more research is needed to clarify causative relationships and develop new treatments."
+    },
+    {
+     "pmid": "39837281",
+     "year": "2025",
+     "sentence": "More research is needed to confirm relationship between gut microbes and PPD and to gain the mechanistic understanding required to realize the therapeutic potential of microbiota-gut-brain axis in this mood disorder."
+    },
+    {
+     "pmid": "40556954",
+     "year": "2025",
+     "sentence": "For depressive disorders, no consistent activation patterns emerged in the task state, likely due to limited studies or heterogeneity in task paradigms across included studies."
+    },
+    {
+     "pmid": "39120643",
+     "year": "2025",
+     "sentence": "Despite its prevalence and considerable impact on people, little is known about its pathogenesis."
+    },
+    {
+     "pmid": "39187625",
+     "year": "2025",
+     "sentence": "Future studies are needed to predict outcomes using multiple MRI features, and to clarify whether imaging features predict outcomes generally or differ depending on treatments."
+    }
+   ]
+  },
+  {
+   "facet": "x:Nerve Net",
+   "papers": 50,
+   "with_gap": 1,
+   "share": 0.02,
+   "vs_disease": 0.13,
+   "examples": [
+    {
+     "pmid": "39120643",
+     "year": "2025",
+     "sentence": "Despite its prevalence and considerable impact on people, little is known about its pathogenesis."
+    }
+   ]
+  }
+ ],
+ "matrix_subheading_x_method": {
+  "etiology": {
+   "_n": 37,
+   "cohort": 19,
+   "animal_model": 2,
+   "narrative_review": 4,
+   "meta_analysis": 7,
+   "microbiome": 1,
+   "rct": 3,
+   "case_control": 1,
+   "cross_sectional": 4
+  },
+  "epidemiology": {
+   "_n": 211,
+   "cohort": 98,
+   "cross_sectional": 65,
+   "machine_learning": 5,
+   "meta_analysis": 28,
+   "microbiome": 1,
+   "in_vitro": 1,
+   "digital_health": 1,
+   "qualitative": 5,
+   "narrative_review": 6,
+   "mendelian_randomization": 1,
+   "rct": 6,
+   "imaging": 1,
+   "case_control": 3
+  },
+  "psychology": {
+   "_n": 232,
+   "cross_sectional": 56,
+   "case_control": 3,
+   "rct": 28,
+   "cohort": 58,
+   "meta_analysis": 30,
+   "qualitative": 23,
+   "narrative_review": 9,
+   "microbiome": 2,
+   "in_vitro": 1,
+   "digital_health": 4,
+   "imaging": 1,
+   "animal_model": 3,
+   "economic": 1,
+   "machine_learning": 1
+  },
+  "therapy": {
+   "_n": 177,
+   "qualitative": 18,
+   "meta_analysis": 35,
+   "rct": 62,
+   "economic": 8,
+   "cohort": 20,
+   "animal_model": 2,
+   "machine_learning": 4,
+   "narrative_review": 17,
+   "cross_sectional": 8,
+   "microbiome": 3,
+   "imaging": 1,
+   "digital_health": 7,
+   "case_control": 1
+  },
+  "drug therapy": {
+   "_n": 128,
+   "rct": 32,
+   "meta_analysis": 16,
+   "narrative_review": 15,
+   "cohort": 19,
+   "economic": 1,
+   "cross_sectional": 12,
+   "animal_model": 5,
+   "transcriptomics": 1,
+   "pharmacoepi": 1,
+   "gwas": 2,
+   "imaging": 2,
+   "qualitative": 2,
+   "in_vitro": 1,
+   "case_control": 2,
+   "digital_health": 2,
+   "machine_learning": 1
+  },
+  "diagnosis": {
+   "_n": 111,
+   "cohort": 31,
+   "case_control": 2,
+   "machine_learning": 17,
+   "meta_analysis": 6,
+   "imaging": 1,
+   "qualitative": 9,
+   "cross_sectional": 21,
+   "narrative_review": 9,
+   "proteomics": 2,
+   "microbiome": 1,
+   "rct": 6,
+   "economic": 1
+  },
+  "physiopathology": {
+   "_n": 48,
+   "rct": 6,
+   "narrative_review": 6,
+   "cohort": 4,
+   "imaging": 7,
+   "meta_analysis": 5,
+   "animal_model": 2,
+   "cross_sectional": 5,
+   "machine_learning": 4,
+   "qualitative": 3
+  },
+  "ethnology": {
+   "_n": 15,
+   "cross_sectional": 4,
+   "cohort": 1,
+   "narrative_review": 1,
+   "economic": 2,
+   "rct": 2,
+   "qualitative": 1
+  },
+  "mortality": {
+   "_n": 3,
+   "cohort": 3,
+   "cross_sectional": 1
+  },
+  "blood": {
+   "_n": 43,
+   "cohort": 13,
+   "cross_sectional": 8,
+   "gwas": 2,
+   "mendelian_randomization": 2,
+   "microbiome": 1,
+   "machine_learning": 1,
+   "proteomics": 2,
+   "case_control": 3,
+   "imaging": 1,
+   "meta_analysis": 2,
+   "qualitative": 1,
+   "rct": 2,
+   "animal_model": 1,
+   "transcriptomics": 1
+  },
+  "microbiology": {
+   "_n": 11,
+   "cohort": 2,
+   "microbiome": 11,
+   "epigenetics": 1,
+   "gwas": 2,
+   "mendelian_randomization": 3,
+   "meta_analysis": 2,
+   "rct": 2,
+   "cross_sectional": 1
+  },
+  "metabolism": {
+   "_n": 32,
+   "narrative_review": 8,
+   "meta_analysis": 1,
+   "cross_sectional": 4,
+   "animal_model": 6,
+   "epigenetics": 1,
+   "microbiome": 2,
+   "transcriptomics": 1,
+   "cohort": 3,
+   "rct": 1,
+   "in_vitro": 2,
+   "multiomics": 1
+  },
+  "prevention & control": {
+   "_n": 33,
+   "rct": 18,
+   "meta_analysis": 10,
+   "cross_sectional": 3,
+   "qualitative": 2,
+   "narrative_review": 1,
+   "digital_health": 3,
+   "cohort": 5,
+   "microbiome": 1,
+   "economic": 2
+  },
+  "diagnostic imaging": {
+   "_n": 11,
+   "imaging": 7,
+   "rct": 1,
+   "cohort": 1,
+   "cross_sectional": 2,
+   "meta_analysis": 1
+  },
+  "genetics": {
+   "_n": 26,
+   "imaging": 2,
+   "narrative_review": 1,
+   "gwas": 7,
+   "mendelian_randomization": 8,
+   "microbiome": 3,
+   "machine_learning": 1,
+   "transcriptomics": 2,
+   "meta_analysis": 3,
+   "cohort": 2,
+   "qualitative": 1,
+   "rct": 1
+  },
+  "pathology": {
+   "_n": 8,
+   "imaging": 3,
+   "cross_sectional": 1,
+   "narrative_review": 1
+  },
+  "immunology": {
+   "_n": 10,
+   "cohort": 1,
+   "microbiome": 1,
+   "case_control": 1,
+   "machine_learning": 1,
+   "qualitative": 1,
+   "in_vitro": 1,
+   "multiomics": 1,
+   "narrative_review": 1
+  },
+  "nursing": {
+   "_n": 5,
+   "qualitative": 1,
+   "economic": 1,
+   "rct": 1
+  },
+  "complications": {
+   "_n": 20,
+   "cohort": 5,
+   "meta_analysis": 3,
+   "rct": 4,
+   "narrative_review": 2,
+   "qualitative": 3,
+   "cross_sectional": 2
+  },
+  "chemically induced": {
+   "_n": 2,
+   "cohort": 2,
+   "microbiome": 1
+  },
+  "economics": {
+   "_n": 6,
+   "cohort": 1,
+   "rct": 3,
+   "economic": 4,
+   "cross_sectional": 1
+  },
+  "diet therapy": {
+   "_n": 2,
+   "meta_analysis": 1,
+   "rct": 1,
+   "microbiome": 1
+  },
+  "urine": {
+   "_n": 1,
+   "cross_sectional": 1
+  },
+  "surgery": {
+   "_n": 1,
+   "meta_analysis": 1,
+   "rct": 1
+  },
+  "classification": {
+   "_n": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Depression": {
+   "_n": 228,
+   "cohort": 53,
+   "meta_analysis": 32,
+   "narrative_review": 18,
+   "microbiome": 8,
+   "machine_learning": 14,
+   "cross_sectional": 50,
+   "rct": 27,
+   "epigenetics": 1,
+   "qualitative": 14,
+   "digital_health": 5,
+   "animal_model": 7,
+   "gwas": 7,
+   "mendelian_randomization": 7,
+   "imaging": 6,
+   "transcriptomics": 4,
+   "case_control": 4,
+   "economic": 1,
+   "proteomics": 1,
+   "single_cell": 1
+  },
+  "COVID-19": {
+   "_n": 23,
+   "cross_sectional": 7,
+   "machine_learning": 1,
+   "cohort": 9,
+   "qualitative": 1,
+   "imaging": 1,
+   "rct": 2,
+   "digital_health": 1
+  },
+  "Social Support": {
+   "_n": 18,
+   "cross_sectional": 7,
+   "cohort": 4,
+   "narrative_review": 1,
+   "imaging": 1
+  },
+  "Psychotherapy": {
+   "_n": 25,
+   "qualitative": 3,
+   "machine_learning": 1,
+   "rct": 10,
+   "meta_analysis": 10,
+   "cross_sectional": 1,
+   "digital_health": 2,
+   "economic": 1,
+   "cohort": 2,
+   "transcriptomics": 1,
+   "imaging": 1
+  },
+  "Antidepressive Agents": {
+   "_n": 178,
+   "rct": 46,
+   "cohort": 28,
+   "meta_analysis": 34,
+   "microbiome": 4,
+   "narrative_review": 18,
+   "economic": 3,
+   "machine_learning": 8,
+   "imaging": 11,
+   "epigenetics": 2,
+   "gwas": 4,
+   "mendelian_randomization": 1,
+   "animal_model": 12,
+   "cross_sectional": 5,
+   "transcriptomics": 2,
+   "in_vitro": 3,
+   "proteomics": 1,
+   "pharmacoepi": 1,
+   "multiomics": 1,
+   "case_control": 2,
+   "metabolomics": 1,
+   "qualitative": 1,
+   "digital_health": 1
+  },
+  "Ketamine": {
+   "_n": 61,
+   "rct": 22,
+   "machine_learning": 1,
+   "economic": 1,
+   "cohort": 10,
+   "meta_analysis": 11,
+   "proteomics": 1,
+   "imaging": 2,
+   "narrative_review": 3,
+   "animal_model": 2,
+   "cross_sectional": 4,
+   "metabolomics": 1,
+   "gwas": 1
+  },
+  "Major Depressive Disorder": {
+   "_n": 864,
+   "meta_analysis": 80,
+   "cohort": 152,
+   "rct": 114,
+   "microbiome": 22,
+   "narrative_review": 40,
+   "imaging": 135,
+   "case_control": 23,
+   "gwas": 32,
+   "cross_sectional": 92,
+   "machine_learning": 72,
+   "metabolomics": 12,
+   "economic": 6,
+   "mendelian_randomization": 34,
+   "transcriptomics": 37,
+   "epigenetics": 9,
+   "animal_model": 34,
+   "proteomics": 8,
+   "qualitative": 18,
+   "single_cell": 8,
+   "in_vitro": 8,
+   "digital_health": 13,
+   "multiomics": 7
+  },
+  "Anxiety Disorders": {
+   "_n": 106,
+   "qualitative": 7,
+   "meta_analysis": 16,
+   "rct": 17,
+   "cross_sectional": 17,
+   "cohort": 24,
+   "gwas": 3,
+   "mendelian_randomization": 3,
+   "metabolomics": 1,
+   "imaging": 6,
+   "machine_learning": 7,
+   "digital_health": 1,
+   "case_control": 2,
+   "economic": 1,
+   "narrative_review": 1,
+   "microbiome": 1
+  },
+  "Cognitive Behavioral Therapy": {
+   "_n": 54,
+   "rct": 36,
+   "cross_sectional": 3,
+   "qualitative": 8,
+   "metabolomics": 1,
+   "digital_health": 2,
+   "economic": 7,
+   "cohort": 6,
+   "meta_analysis": 7,
+   "narrative_review": 1,
+   "machine_learning": 2,
+   "imaging": 1,
+   "case_control": 1
+  },
+  "Suicide": {
+   "_n": 15,
+   "cross_sectional": 2,
+   "cohort": 3,
+   "case_control": 3,
+   "machine_learning": 1,
+   "meta_analysis": 2,
+   "epigenetics": 1
+  },
+  "Suicidal Ideation": {
+   "_n": 53,
+   "cross_sectional": 12,
+   "machine_learning": 2,
+   "imaging": 7,
+   "cohort": 7,
+   "rct": 7,
+   "transcriptomics": 2,
+   "meta_analysis": 6,
+   "case_control": 1,
+   "microbiome": 2,
+   "qualitative": 1
+  },
+  "Premenstrual Dysphoric Disorder": {
+   "_n": 21,
+   "cross_sectional": 9,
+   "rct": 3,
+   "cohort": 4,
+   "economic": 1,
+   "narrative_review": 5,
+   "meta_analysis": 1
+  },
+  "Mobile Applications": {
+   "_n": 14,
+   "qualitative": 2,
+   "meta_analysis": 1,
+   "rct": 6,
+   "cross_sectional": 2,
+   "digital_health": 8,
+   "cohort": 3,
+   "machine_learning": 1
+  },
+  "Internet-Based Intervention": {
+   "_n": 13,
+   "qualitative": 3,
+   "meta_analysis": 3,
+   "rct": 10,
+   "economic": 1,
+   "cohort": 1,
+   "machine_learning": 1
+  },
+  "Anxiety": {
+   "_n": 67,
+   "meta_analysis": 10,
+   "cohort": 22,
+   "rct": 12,
+   "cross_sectional": 14,
+   "narrative_review": 1,
+   "qualitative": 3,
+   "machine_learning": 3,
+   "imaging": 2,
+   "case_control": 2,
+   "digital_health": 1,
+   "animal_model": 1,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "microbiome": 1
+  },
+  "Pregnancy Complications": {
+   "_n": 40,
+   "meta_analysis": 11,
+   "cohort": 18,
+   "microbiome": 1,
+   "cross_sectional": 5,
+   "rct": 8,
+   "in_vitro": 1,
+   "pharmacoepi": 1,
+   "narrative_review": 1,
+   "digital_health": 1,
+   "case_control": 1,
+   "transcriptomics": 1
+  },
+  "Fathers": {
+   "_n": 13,
+   "cohort": 7,
+   "cross_sectional": 2,
+   "qualitative": 2
+  },
+  "Schizophrenia": {
+   "_n": 42,
+   "gwas": 3,
+   "mendelian_randomization": 4,
+   "meta_analysis": 4,
+   "machine_learning": 6,
+   "case_control": 1,
+   "microbiome": 1,
+   "cohort": 7,
+   "single_cell": 1,
+   "imaging": 5,
+   "transcriptomics": 1,
+   "narrative_review": 2,
+   "metabolomics": 2,
+   "digital_health": 1,
+   "qualitative": 2
+  },
+  "Psychiatric Status Rating Scales": {
+   "_n": 20,
+   "cohort": 3,
+   "qualitative": 2,
+   "cross_sectional": 5,
+   "meta_analysis": 1,
+   "machine_learning": 2,
+   "rct": 1
+  },
+  "Brain": {
+   "_n": 124,
+   "imaging": 71,
+   "cohort": 13,
+   "cross_sectional": 6,
+   "epigenetics": 1,
+   "microbiome": 3,
+   "rct": 5,
+   "single_cell": 1,
+   "gwas": 1,
+   "transcriptomics": 7,
+   "case_control": 3,
+   "narrative_review": 5,
+   "mendelian_randomization": 1,
+   "machine_learning": 15,
+   "metabolomics": 3,
+   "meta_analysis": 7,
+   "animal_model": 3,
+   "multiomics": 1
+  },
+  "Magnetic Resonance Imaging": {
+   "_n": 44,
+   "imaging": 32,
+   "rct": 3,
+   "meta_analysis": 5,
+   "machine_learning": 11,
+   "mendelian_randomization": 1,
+   "cross_sectional": 2,
+   "gwas": 2,
+   "single_cell": 1,
+   "transcriptomics": 3,
+   "cohort": 4,
+   "case_control": 1
+  },
+  "Nerve Net": {
+   "_n": 50,
+   "imaging": 30,
+   "rct": 3,
+   "meta_analysis": 2,
+   "cross_sectional": 2,
+   "cohort": 4,
+   "transcriptomics": 3,
+   "machine_learning": 3,
+   "animal_model": 2,
+   "narrative_review": 1,
+   "case_control": 1
+  },
+  "Emotions": {
+   "_n": 13,
+   "cohort": 1,
+   "rct": 2,
+   "cross_sectional": 1,
+   "digital_health": 1,
+   "machine_learning": 1
+  },
+  "Stress, Psychological": {
+   "_n": 40,
+   "machine_learning": 2,
+   "rct": 4,
+   "cross_sectional": 5,
+   "cohort": 8,
+   "in_vitro": 2,
+   "transcriptomics": 2,
+   "animal_model": 8,
+   "narrative_review": 3,
+   "case_control": 1,
+   "digital_health": 1,
+   "qualitative": 1,
+   "single_cell": 1,
+   "epigenetics": 1,
+   "meta_analysis": 1,
+   "microbiome": 1
+  },
+  "Mental Health": {
+   "_n": 19,
+   "cohort": 6,
+   "in_vitro": 1,
+   "cross_sectional": 7,
+   "meta_analysis": 2,
+   "rct": 1,
+   "qualitative": 1,
+   "narrative_review": 1
+  },
+  "Emotional Regulation": {
+   "_n": 15,
+   "machine_learning": 2,
+   "imaging": 3,
+   "economic": 1,
+   "rct": 3,
+   "cohort": 2,
+   "cross_sectional": 2,
+   "digital_health": 1
+  },
+  "Anhedonia": {
+   "_n": 26,
+   "cohort": 2,
+   "imaging": 7,
+   "animal_model": 2,
+   "cross_sectional": 6,
+   "rct": 1,
+   "transcriptomics": 1,
+   "qualitative": 2,
+   "narrative_review": 1
+  },
+  "Adverse Childhood Experiences": {
+   "_n": 13,
+   "cohort": 3,
+   "rct": 1,
+   "case_control": 1,
+   "cross_sectional": 1,
+   "imaging": 1,
+   "meta_analysis": 1
+  },
+  "Electroencephalography": {
+   "_n": 25,
+   "meta_analysis": 1,
+   "cohort": 2,
+   "imaging": 2,
+   "machine_learning": 8,
+   "economic": 1,
+   "case_control": 1,
+   "rct": 2
+  },
+  "Reward": {
+   "_n": 12,
+   "animal_model": 1,
+   "cohort": 1,
+   "imaging": 4,
+   "narrative_review": 1
+  },
+  "Stress Disorders, Post-Traumatic": {
+   "_n": 23,
+   "rct": 6,
+   "cross_sectional": 7,
+   "cohort": 3,
+   "imaging": 1,
+   "qualitative": 2,
+   "meta_analysis": 1
+  },
+  "Inflammation": {
+   "_n": 18,
+   "cohort": 6,
+   "rct": 1,
+   "gwas": 1,
+   "mendelian_randomization": 2,
+   "narrative_review": 1,
+   "machine_learning": 1,
+   "meta_analysis": 2,
+   "cross_sectional": 3,
+   "microbiome": 1,
+   "animal_model": 2,
+   "transcriptomics": 1,
+   "imaging": 1
+  },
+  "Sleep Wake Disorders": {
+   "_n": 13,
+   "cohort": 5,
+   "animal_model": 1,
+   "cross_sectional": 2,
+   "transcriptomics": 1,
+   "microbiome": 1,
+   "rct": 1,
+   "digital_health": 2,
+   "narrative_review": 1,
+   "qualitative": 1,
+   "meta_analysis": 1
+  },
+  "Bipolar Disorder": {
+   "_n": 97,
+   "meta_analysis": 14,
+   "imaging": 18,
+   "cross_sectional": 7,
+   "machine_learning": 8,
+   "proteomics": 1,
+   "cohort": 22,
+   "gwas": 6,
+   "narrative_review": 6,
+   "single_cell": 1,
+   "transcriptomics": 1,
+   "case_control": 4,
+   "mendelian_randomization": 5,
+   "rct": 4,
+   "qualitative": 5,
+   "digital_health": 1,
+   "metabolomics": 2
+  },
+  "Cerebral Cortex": {
+   "_n": 22,
+   "imaging": 16,
+   "machine_learning": 2,
+   "cross_sectional": 4,
+   "gwas": 2,
+   "cohort": 5,
+   "mendelian_randomization": 2,
+   "meta_analysis": 2,
+   "transcriptomics": 2
+  },
+  "Electroconvulsive Therapy": {
+   "_n": 40,
+   "rct": 8,
+   "cohort": 12,
+   "imaging": 5,
+   "meta_analysis": 7,
+   "narrative_review": 2,
+   "microbiome": 1,
+   "qualitative": 1,
+   "cross_sectional": 1,
+   "transcriptomics": 1
+  },
+  "Transcranial Magnetic Stimulation": {
+   "_n": 55,
+   "imaging": 6,
+   "qualitative": 4,
+   "rct": 19,
+   "cross_sectional": 2,
+   "meta_analysis": 6,
+   "animal_model": 1,
+   "cohort": 4,
+   "narrative_review": 2,
+   "machine_learning": 2,
+   "transcriptomics": 1
+  },
+  "Dorsolateral Prefrontal Cortex": {
+   "_n": 14,
+   "imaging": 2,
+   "cohort": 1,
+   "machine_learning": 1,
+   "rct": 6,
+   "epigenetics": 1
+  },
+  "Mental Disorders": {
+   "_n": 22,
+   "gwas": 5,
+   "mendelian_randomization": 5,
+   "meta_analysis": 3,
+   "narrative_review": 2,
+   "single_cell": 1,
+   "imaging": 2,
+   "transcriptomics": 1,
+   "metabolomics": 1,
+   "cohort": 3,
+   "case_control": 2,
+   "cross_sectional": 1
+  },
+  "Machine Learning": {
+   "_n": 32,
+   "transcriptomics": 2,
+   "machine_learning": 32,
+   "cohort": 8,
+   "imaging": 2,
+   "proteomics": 1,
+   "rct": 3,
+   "economic": 2,
+   "cross_sectional": 4,
+   "case_control": 1,
+   "meta_analysis": 1,
+   "single_cell": 1,
+   "metabolomics": 1
+  },
+  "Selective Serotonin Reuptake Inhibitors": {
+   "_n": 24,
+   "meta_analysis": 5,
+   "cohort": 4,
+   "imaging": 1,
+   "rct": 9,
+   "metabolomics": 1,
+   "cross_sectional": 1,
+   "narrative_review": 1
+  },
+  "Gastrointestinal Microbiome": {
+   "_n": 21,
+   "cohort": 3,
+   "microbiome": 19,
+   "meta_analysis": 3,
+   "animal_model": 1,
+   "machine_learning": 2,
+   "case_control": 2,
+   "narrative_review": 1,
+   "rct": 5,
+   "epigenetics": 2,
+   "gwas": 2,
+   "mendelian_randomization": 3,
+   "cross_sectional": 1,
+   "multiomics": 2
+  },
+  "Mothers": {
+   "_n": 65,
+   "rct": 9,
+   "cohort": 23,
+   "cross_sectional": 21,
+   "digital_health": 2,
+   "qualitative": 3,
+   "meta_analysis": 8,
+   "machine_learning": 1,
+   "imaging": 1,
+   "case_control": 1,
+   "economic": 1,
+   "microbiome": 1
+  },
+  "Gray Matter": {
+   "_n": 15,
+   "cohort": 3,
+   "imaging": 7,
+   "cross_sectional": 1,
+   "transcriptomics": 1,
+   "rct": 2,
+   "meta_analysis": 1
+  },
+  "Suicide, Attempted": {
+   "_n": 22,
+   "cross_sectional": 6,
+   "imaging": 7,
+   "machine_learning": 1,
+   "cohort": 4,
+   "metabolomics": 1,
+   "case_control": 2,
+   "meta_analysis": 2,
+   "narrative_review": 1
+  },
+  "Cognitive Dysfunction": {
+   "_n": 26,
+   "cross_sectional": 6,
+   "rct": 3,
+   "meta_analysis": 4,
+   "cohort": 5,
+   "digital_health": 1,
+   "machine_learning": 1,
+   "multiomics": 1,
+   "microbiome": 1,
+   "imaging": 4
+  },
+  "Cognition": {
+   "_n": 27,
+   "cross_sectional": 2,
+   "cohort": 7,
+   "imaging": 5,
+   "meta_analysis": 5,
+   "rct": 3,
+   "narrative_review": 1
+  },
+  "Sleep Initiation and Maintenance Disorders": {
+   "_n": 15,
+   "cohort": 3,
+   "cross_sectional": 1,
+   "meta_analysis": 3,
+   "rct": 4,
+   "digital_health": 1,
+   "imaging": 2
+  },
+  "Prefrontal Cortex": {
+   "_n": 19,
+   "machine_learning": 3,
+   "imaging": 4,
+   "animal_model": 3,
+   "meta_analysis": 1,
+   "rct": 1,
+   "cohort": 1,
+   "single_cell": 2,
+   "transcriptomics": 2
+  },
+  "Exercise": {
+   "_n": 14,
+   "cross_sectional": 2,
+   "meta_analysis": 5,
+   "rct": 7,
+   "digital_health": 1,
+   "imaging": 1,
+   "cohort": 3
+  },
+  "Transcranial Direct Current Stimulation": {
+   "_n": 13,
+   "rct": 10,
+   "meta_analysis": 4,
+   "cohort": 2,
+   "machine_learning": 1
+  },
+  "Object Attachment": {
+   "_n": 13,
+   "cohort": 1,
+   "cross_sectional": 2,
+   "case_control": 1,
+   "narrative_review": 1
+  },
+  "Mother-Child Relations": {
+   "_n": 15,
+   "cohort": 2,
+   "cross_sectional": 3,
+   "digital_health": 1,
+   "rct": 2,
+   "case_control": 1,
+   "imaging": 1
+  },
+  "White Matter": {
+   "_n": 16,
+   "cohort": 6,
+   "cross_sectional": 5,
+   "rct": 1,
+   "imaging": 7,
+   "meta_analysis": 1
+  },
+  "Postpartum Period": {
+   "_n": 32,
+   "animal_model": 2,
+   "cohort": 8,
+   "cross_sectional": 7,
+   "narrative_review": 1,
+   "meta_analysis": 5,
+   "qualitative": 2,
+   "case_control": 1,
+   "rct": 3
+  },
+  "Psychotic Disorders": {
+   "_n": 19,
+   "gwas": 1,
+   "cohort": 5,
+   "qualitative": 3,
+   "case_control": 1,
+   "imaging": 1,
+   "cross_sectional": 2
+  },
+  "Outcome Assessment, Health Care": {
+   "_n": 38,
+   "rct": 24,
+   "cohort": 4,
+   "meta_analysis": 9,
+   "cross_sectional": 2,
+   "machine_learning": 1,
+   "gwas": 1
+  },
+  "Hippocampus": {
+   "_n": 15,
+   "imaging": 8,
+   "transcriptomics": 3,
+   "animal_model": 4,
+   "cohort": 4,
+   "rct": 1,
+   "cross_sectional": 1,
+   "narrative_review": 1
+  },
+  "Connectome": {
+   "_n": 24,
+   "imaging": 14,
+   "meta_analysis": 2,
+   "cross_sectional": 2,
+   "cohort": 1,
+   "machine_learning": 4,
+   "transcriptomics": 2,
+   "case_control": 2,
+   "metabolomics": 1
+  },
+  "Quality of Life": {
+   "_n": 15,
+   "cohort": 6,
+   "cross_sectional": 9
+  }
+ }
+}

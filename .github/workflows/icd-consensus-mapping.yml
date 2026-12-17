@@ -1,0 +1,70 @@
+name: 02 Consensus mapping
+on:
+  pull_request:
+    paths: ['src/icd_consensus_mapping.py','tests/test_icd_consensus_mapping.py','.github/workflows/icd-consensus-mapping.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: icd-consensus-mapping-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    outputs:
+      done: ${{ steps.state.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_consensus_mapping.py'
+      - id: state
+        run: |
+          if [ -f research/icd/foundations/consensus/consensus_mapping.json ]; then echo "done=true" >> "$GITHUB_OUTPUT"; else echo "done=false" >> "$GITHUB_OUTPUT"; fi
+  collect:
+    needs: test
+    if: needs.test.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live PubMed counts for one shard (NCBI off-hours only)
+        run: PYTHONPATH=src python src/icd_consensus_mapping.py --collect-shard ${{ matrix.shard }} 4 --output raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: consensus-raw-${{ matrix.shard }}
+          path: raw/
+          if-no-files-found: error
+          retention-days: 30
+  consolidate:
+    needs: [test, collect]
+    if: needs.test.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: consensus-raw-*
+          path: raw
+          merge-multiple: true
+      - name: Consolidate and commit to the PR branch
+        run: |
+          set -euo pipefail
+          out=research/icd/foundations/consensus
+          mkdir -p "$out"
+          cat raw/raw-*.jsonl > "$out/live_counts.jsonl"
+          PYTHONPATH=src python src/icd_consensus_mapping.py --output "$out"
+          PYTHONPATH=src python src/icd_consensus_mapping.py --output "$out" --consolidate "$out/live_counts.jsonl"
+          gzip -9 -f "$out/live_counts.jsonl"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$out"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Consensus mapping: record live results from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"

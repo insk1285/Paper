@@ -1,0 +1,192 @@
+{
+  "schema_note": "Mirrors question_inventory.json fields; not merged into the shared ledger. Classification-methodology track, separate from disease-mechanism questions.",
+  "as_of": "2026-12-13",
+  "validated_novelty": 0,
+  "questions": [
+    {
+      "id": "ICDSYS_G6_bibliometric_volume_sensitivity_to_icd_mapping",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Research-volume ranks across ICD categories vary with classification/mapping method (title query vs MONDO-MeSH crosswalk vs ICD-11 route)",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G1_icd10_to_icd11_comparability_loss_atlas",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Category/chapter-level loss of comparability when moving ICD-10 2019 scope to ICD-11 MMS (1:1, 1:N, N:1, unmappable, residual)",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G5_diseases_without_dedicated_icd_code",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Literature-active disease concepts (MONDO/MeSH) lacking a dedicated ICD-10 code and whether ICD-11 resolves them",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 2,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G4_korean_claims_icd_validity_by_chapter",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Chapter-level evidence map of ICD code validity in Korean (East Asian) claims data",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 2,
+      "data_feasibility": "high"
+    },
+    {
+      "id": "ICDSYS_G7_korean_text_to_icd11_autocoding",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Korean clinical text to ICD-11 automated coding with LLM plus ICD-11 API retrieval",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 3,
+      "data_feasibility": "medium_low"
+    },
+    {
+      "id": "ICDSYS_G2_icd11_comorbidity_index_validation",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Predictive validity of ICD-11 Charlson/Elixhauser on real ICD-11 coded data",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 3,
+      "data_feasibility": "low"
+    },
+    {
+      "id": "ICDSYS_G3_kcd_to_icd11_mapping",
+      "codes": [
+        "ALL"
+      ],
+      "question": "Coverage and accuracy of automated KCD to ICD-11 mapping",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 3,
+      "data_feasibility": "medium"
+    },
+    {
+      "id": "ICDSYS_G8_icd11_garbage_code_redistribution_korea",
+      "codes": [
+        "ALL"
+      ],
+      "question": "ICD-11-based ill-defined cause list and redistribution in Korean mortality statistics",
+      "track": "classification_methodology",
+      "decision": "conditional_novelty_search",
+      "effective_decision": "conditional_novelty_search",
+      "source": "research/icd/foundations/research_gaps.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 4,
+      "data_feasibility": "medium"
+    },
+    {
+      "id": "CG_L03_cellulitis_host_response_omics",
+      "codes": [
+        "L03"
+      ],
+      "question": "Host-response transcriptomic/proteomic signature separating microbiologically confirmed cellulitis from pseudocellulitis, with tissue validation of MR-nominated proteins (CSK, ULK3, FN1)",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "conditional_source_and_protocol_review",
+      "effective_decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/foundations/digests/G_candidate_deep_dive.md",
+      "evidence_level": "E2",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "checked_06: no CELLxGENE, no cellulitis-specific GEO; adjacent S. aureus infection blood (GSE30119, GSE16129) and inflammatory skin (GSE280220); new samples needed",
+      "prior_work_note": "Only human host omics study is a 28-person NanoString pilot (Pallin 2016, PMID 27656884; 3/15 confirmed). Proteome-wide MR 2026 (PMID 41799426) nominates CSK/ULK3. Main obstacle: no reference standard. 2021 review (PMID 34263717) also concludes no gold-standard diagnosis and biomarkers needed."
+    },
+    {
+      "id": "CG_I26_acute_pe_to_cteph_transition_single_cell",
+      "codes": [
+        "I26",
+        "I27"
+      ],
+      "question": "Do CD16+/SPP1+ monocyte programs and MCP-1 at acute PE diagnosis predict non-resolution and CTEPD/CTEPH at 3-6 months (prospective longitudinal)",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "conditional_source_and_protocol_review",
+      "effective_decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/foundations/digests/G_candidate_deep_dive.md",
+      "evidence_level": "E2",
+      "validated_novelty": false,
+      "priority": 1,
+      "data_feasibility": "checked_06: no CELLxGENE; CTEPH scRNA GSE224143, GSE270483, GSE271435, GSE274381; acute PE miRNA GSE24149; predictive miRNA GSE247365",
+      "prior_work_note": "Acute PE thrombus scRNA already exists (Chen 2026, PMID 42210291, n=5); screen premise corrected. No longitudinal acute PE to CTEPH cell-state study found; authors call for one. Public data: GSE274381, GSE224143, PRJNA929967, GSE216009. Longitudinal protein (SUNSET sPE, PMID 37353154) and miRNA (GSE247365) predictors already exist; remaining gap is cell-state level."
+    },
+    {
+      "id": "CG_I46_cardiac_arrest_gwas",
+      "codes": [
+        "I46"
+      ],
+      "question": "GWAS of cardiac arrest",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "held_mapping_artifact",
+      "effective_decision": "held_mapping_artifact",
+      "source": "research/icd/foundations/consensus_gap/README.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": null,
+      "data_feasibility": null,
+      "note": "Sudden cardiac death GWAS literature (138 PubMed hits) sits under a different MeSH concept"
+    },
+    {
+      "id": "CG_J93_pneumothorax_bleb_tissue_omics",
+      "codes": [
+        "J93"
+      ],
+      "question": "Single-cell/spatial transcriptomics of resected blebs and visceral pleura in primary spontaneous pneumothorax, linked to GWAS loci (CBX7, MMP signalling)",
+      "track": "disease_mechanism_consensus_gap",
+      "decision": "conditional_source_and_protocol_review",
+      "effective_decision": "conditional_source_and_protocol_review",
+      "source": "research/icd/foundations/candidate_data_check/README.md",
+      "evidence_level": "E1",
+      "validated_novelty": false,
+      "priority": 2,
+      "data_feasibility": "checked_06: no CELLxGENE, no pneumothorax tissue GEO; healthy parietal pleura scRNA GSE243446 as reference",
+      "prior_work_note": "GWAS 2016 (PMID 27203581) and 2025 (PMID 40473309, CBX7); >=6 MR studies; tissue omics limited to 2010 small microarray (PMID 20653473) and MMP-9 IHC (PMID 30033106). Rescreen 05 robust candidate."
+    }
+  ]
+}

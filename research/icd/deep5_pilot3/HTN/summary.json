@@ -1,0 +1,3686 @@
+{
+ "version": "deep5-v2",
+ "disease": "HTN",
+ "label": "Hypertension",
+ "icd": "I10-I15",
+ "mesh": [
+  "Hypertension"
+ ],
+ "papers": 2284,
+ "with_abstract": 2279,
+ "papers_with_remaining_gap": 253,
+ "remaining_gap_share": 0.111,
+ "methods": {
+  "cohort": 574,
+  "cross_sectional": 436,
+  "animal_model": 286,
+  "rct": 206,
+  "narrative_review": 188,
+  "meta_analysis": 158,
+  "imaging": 111,
+  "machine_learning": 69,
+  "digital_health": 68,
+  "qualitative": 55,
+  "in_vitro": 54,
+  "transcriptomics": 50,
+  "gwas": 31,
+  "microbiome": 30,
+  "mendelian_randomization": 30,
+  "case_control": 29,
+  "economic": 26,
+  "metabolomics": 25,
+  "proteomics": 16,
+  "single_cell": 11,
+  "epigenetics": 11,
+  "pharmacoepi": 9,
+  "multiomics": 8,
+  "spatial": 1
+ },
+ "subheadings": {
+  "physiopathology": 828,
+  "epidemiology": 771,
+  "drug therapy": 640,
+  "diagnosis": 495,
+  "complications": 394,
+  "therapy": 318,
+  "etiology": 302,
+  "metabolism": 239,
+  "blood": 197,
+  "genetics": 178,
+  "mortality": 136,
+  "pathology": 115,
+  "psychology": 101,
+  "chemically induced": 86,
+  "prevention & control": 71,
+  "diagnostic imaging": 70,
+  "ethnology": 53,
+  "surgery": 50,
+  "immunology": 31,
+  "economics": 22,
+  "diet therapy": 20,
+  "microbiology": 16,
+  "urine": 15,
+  "nursing": 13,
+  "classification": 8,
+  "enzymology": 7,
+  "veterinary": 6,
+  "rehabilitation": 4,
+  "virology": 2,
+  "parasitology": 1
+ },
+ "contexts": {
+  "Blood Pressure": 435,
+  "Antihypertensive Agents": 333,
+  "Cardiovascular Diseases": 111,
+  "Pulmonary Arterial Hypertension": 76,
+  "Diabetes Mellitus": 68,
+  "Blood Pressure Monitoring, Ambulatory": 65,
+  "Obesity": 62,
+  "Diabetes Mellitus, Type 2": 60,
+  "Pulmonary Artery": 52,
+  "Kidney": 49,
+  "Renal Insufficiency, Chronic": 46,
+  "Heart Failure": 43,
+  "Exercise": 42,
+  "Pulmonary Embolism": 41,
+  "Pre-Eclampsia": 34,
+  "Health Knowledge, Attitudes, Practice": 34,
+  "Medication Adherence": 34,
+  "Stroke": 32,
+  "Inflammation": 32,
+  "Vascular Remodeling": 30,
+  "Essential Hypertension": 30,
+  "Blood Pressure Determination": 29,
+  "COVID-19": 27,
+  "Endothelium, Vascular": 27,
+  "Blood Glucose": 27,
+  "Hypoxia": 26,
+  "Body Mass Index": 25,
+  "Hyperaldosteronism": 25,
+  "Triglycerides": 25,
+  "Angiotensin-Converting Enzyme Inhibitors": 24,
+  "Cognitive Dysfunction": 24,
+  "Primary Health Care": 24,
+  "Hypertrophy, Left Ventricular": 22,
+  "Drugs, Chinese Herbal": 22,
+  "Ischemic Stroke": 21,
+  "Echocardiography": 21,
+  "Arterial Pressure": 21,
+  "Machine Learning": 20,
+  "Circadian Rhythm": 20,
+  "Gastrointestinal Microbiome": 20,
+  "Vascular Stiffness": 20,
+  "Amlodipine": 20,
+  "Environmental Exposure": 19,
+  "Angiotensin II": 19,
+  "Sodium Chloride, Dietary": 18,
+  "Heart Ventricles": 18,
+  "Diabetes, Gestational": 18,
+  "Signal Transduction": 18,
+  "Telemedicine": 18,
+  "MicroRNAs": 18,
+  "Polymorphism, Single Nucleotide": 18,
+  "Metabolic Syndrome": 18,
+  "Oxidative Stress": 17,
+  "Life Style": 17,
+  "Hemodynamics": 17,
+  "Endothelial Cells": 17,
+  "Diet": 16,
+  "HIV Infections": 16,
+  "Angiotensin Receptor Antagonists": 16,
+  "Muscle, Smooth, Vascular": 16
+ },
+ "populations": {
+  "older": 1014,
+  "pregnancy": 199,
+  "child": 197
+ },
+ "method_growth": [
+  {
+   "method": "meta_analysis",
+   "2016_2020": 0,
+   "2021_2025": 158,
+   "fold": null
+  },
+  {
+   "method": "rct",
+   "2016_2020": 0,
+   "2021_2025": 206,
+   "fold": null
+  },
+  {
+   "method": "cohort",
+   "2016_2020": 0,
+   "2021_2025": 574,
+   "fold": null
+  },
+  {
+   "method": "case_control",
+   "2016_2020": 0,
+   "2021_2025": 29,
+   "fold": null
+  },
+  {
+   "method": "cross_sectional",
+   "2016_2020": 0,
+   "2021_2025": 436,
+   "fold": null
+  },
+  {
+   "method": "gwas",
+   "2016_2020": 0,
+   "2021_2025": 31,
+   "fold": null
+  },
+  {
+   "method": "mendelian_randomization",
+   "2016_2020": 0,
+   "2021_2025": 30,
+   "fold": null
+  },
+  {
+   "method": "transcriptomics",
+   "2016_2020": 0,
+   "2021_2025": 50,
+   "fold": null
+  },
+  {
+   "method": "proteomics",
+   "2016_2020": 0,
+   "2021_2025": 16,
+   "fold": null
+  },
+  {
+   "method": "metabolomics",
+   "2016_2020": 0,
+   "2021_2025": 25,
+   "fold": null
+  },
+  {
+   "method": "single_cell",
+   "2016_2020": 0,
+   "2021_2025": 11,
+   "fold": null
+  },
+  {
+   "method": "spatial",
+   "2016_2020": 0,
+   "2021_2025": 1,
+   "fold": null
+  },
+  {
+   "method": "microbiome",
+   "2016_2020": 0,
+   "2021_2025": 30,
+   "fold": null
+  },
+  {
+   "method": "epigenetics",
+   "2016_2020": 0,
+   "2021_2025": 11,
+   "fold": null
+  },
+  {
+   "method": "multiomics",
+   "2016_2020": 0,
+   "2021_2025": 8,
+   "fold": null
+  },
+  {
+   "method": "machine_learning",
+   "2016_2020": 0,
+   "2021_2025": 69,
+   "fold": null
+  },
+  {
+   "method": "imaging",
+   "2016_2020": 0,
+   "2021_2025": 111,
+   "fold": null
+  },
+  {
+   "method": "animal_model",
+   "2016_2020": 0,
+   "2021_2025": 286,
+   "fold": null
+  },
+  {
+   "method": "in_vitro",
+   "2016_2020": 0,
+   "2021_2025": 54,
+   "fold": null
+  },
+  {
+   "method": "qualitative",
+   "2016_2020": 0,
+   "2021_2025": 55,
+   "fold": null
+  },
+  {
+   "method": "economic",
+   "2016_2020": 0,
+   "2021_2025": 26,
+   "fold": null
+  },
+  {
+   "method": "digital_health",
+   "2016_2020": 0,
+   "2021_2025": 68,
+   "fold": null
+  },
+  {
+   "method": "pharmacoepi",
+   "2016_2020": 0,
+   "2021_2025": 9,
+   "fold": null
+  }
+ ],
+ "holes_subheading_x_method": [
+  {
+   "row": "mortality",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 17.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 12.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 11.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "pathology",
+   "method": "rct",
+   "observed": 0,
+   "expected": 10.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 9.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "etiology",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 9.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "etiology",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 7.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 7.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "ethnology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 6.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnosis",
+   "method": "microbiome",
+   "observed": 0,
+   "expected": 6.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "blood",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 5.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 5.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "proteomics",
+   "observed": 0,
+   "expected": 5.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 5.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 4.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "case_control",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "pathology",
+   "method": "digital_health",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "drug therapy",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "animal_model",
+   "observed": 2,
+   "expected": 96.5,
+   "ratio": 0.021
+  },
+  {
+   "row": "pathology",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 22.0,
+   "ratio": 0.046
+  },
+  {
+   "row": "metabolism",
+   "method": "rct",
+   "observed": 1,
+   "expected": 21.6,
+   "ratio": 0.046
+  },
+  {
+   "row": "chemically induced",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 16.4,
+   "ratio": 0.061
+  },
+  {
+   "row": "genetics",
+   "method": "rct",
+   "observed": 1,
+   "expected": 16.1,
+   "ratio": 0.062
+  },
+  {
+   "row": "diagnosis",
+   "method": "animal_model",
+   "observed": 5,
+   "expected": 62.0,
+   "ratio": 0.081
+  },
+  {
+   "row": "epidemiology",
+   "method": "transcriptomics",
+   "observed": 2,
+   "expected": 16.9,
+   "ratio": 0.118
+  },
+  {
+   "row": "metabolism",
+   "method": "meta_analysis",
+   "observed": 2,
+   "expected": 16.5,
+   "ratio": 0.121
+  },
+  {
+   "row": "pathology",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 8.0,
+   "ratio": 0.126
+  },
+  {
+   "row": "therapy",
+   "method": "in_vitro",
+   "observed": 1,
+   "expected": 7.5,
+   "ratio": 0.133
+  },
+  {
+   "row": "metabolism",
+   "method": "cross_sectional",
+   "observed": 7,
+   "expected": 45.6,
+   "ratio": 0.153
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "rct",
+   "observed": 1,
+   "expected": 6.3,
+   "ratio": 0.158
+  },
+  {
+   "row": "metabolism",
+   "method": "cohort",
+   "observed": 10,
+   "expected": 60.1,
+   "ratio": 0.166
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 5.8,
+   "ratio": 0.174
+  },
+  {
+   "row": "diagnosis",
+   "method": "transcriptomics",
+   "observed": 2,
+   "expected": 10.8,
+   "ratio": 0.185
+  },
+  {
+   "row": "epidemiology",
+   "method": "microbiome",
+   "observed": 2,
+   "expected": 10.1,
+   "ratio": 0.197
+  },
+  {
+   "row": "diet therapy",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 5.0,
+   "ratio": 0.199
+  },
+  {
+   "row": "epidemiology",
+   "method": "rct",
+   "observed": 14,
+   "expected": 69.5,
+   "ratio": 0.201
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 4.8,
+   "ratio": 0.207
+  },
+  {
+   "row": "pathology",
+   "method": "cohort",
+   "observed": 6,
+   "expected": 28.9,
+   "ratio": 0.208
+  },
+  {
+   "row": "complications",
+   "method": "qualitative",
+   "observed": 2,
+   "expected": 9.5,
+   "ratio": 0.211
+  },
+  {
+   "row": "blood",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.211
+  },
+  {
+   "row": "epidemiology",
+   "method": "in_vitro",
+   "observed": 4,
+   "expected": 18.2,
+   "ratio": 0.219
+  },
+  {
+   "row": "ethnology",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 4.4,
+   "ratio": 0.229
+  },
+  {
+   "row": "etiology",
+   "method": "gwas",
+   "observed": 1,
+   "expected": 4.1,
+   "ratio": 0.244
+  },
+  {
+   "row": "drug therapy",
+   "method": "case_control",
+   "observed": 2,
+   "expected": 8.1,
+   "ratio": 0.246
+  },
+  {
+   "row": "blood",
+   "method": "narrative_review",
+   "observed": 4,
+   "expected": 16.2,
+   "ratio": 0.247
+  }
+ ],
+ "holes_context_x_method": [
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 13.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 8.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Vascular Remodeling",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 7.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Vascular Remodeling",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 5.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Drugs, Chinese Herbal",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 5.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Hypoxia",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 5.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Blood Pressure",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 4.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Signal Transduction",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 4.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Health Knowledge, Attitudes, Practice",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Endothelial Cells",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Medication Adherence",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "Drugs, Chinese Herbal",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 4.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Muscle, Smooth, Vascular",
+   "method": "cohort",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Essential Hypertension",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Blood Pressure Determination",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "COVID-19",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Blood Glucose",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Endothelial Cells",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Body Mass Index",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Health Knowledge, Attitudes, Practice",
+   "method": "rct",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Muscle, Smooth, Vascular",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Triglycerides",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Primary Health Care",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Pulmonary Artery",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 9.9,
+   "ratio": 0.101
+  },
+  {
+   "row": "Kidney",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 9.4,
+   "ratio": 0.107
+  },
+  {
+   "row": "Blood Pressure Monitoring, Ambulatory",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 8.1,
+   "ratio": 0.123
+  },
+  {
+   "row": "Pulmonary Embolism",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 7.8,
+   "ratio": 0.128
+  },
+  {
+   "row": "Kidney",
+   "method": "cohort",
+   "observed": 2,
+   "expected": 12.3,
+   "ratio": 0.162
+  },
+  {
+   "row": "Renal Insufficiency, Chronic",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 5.8,
+   "ratio": 0.174
+  },
+  {
+   "row": "Diabetes Mellitus",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 5.6,
+   "ratio": 0.179
+  },
+  {
+   "row": "Exercise",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 5.3,
+   "ratio": 0.19
+  },
+  {
+   "row": "Endothelium, Vascular",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 5.2,
+   "ratio": 0.194
+  },
+  {
+   "row": "Pulmonary Embolism",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 5.1,
+   "ratio": 0.195
+  },
+  {
+   "row": "Diabetes Mellitus, Type 2",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.202
+  },
+  {
+   "row": "Angiotensin II",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 4.8,
+   "ratio": 0.209
+  },
+  {
+   "row": "Angiotensin-Converting Enzyme Inhibitors",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.218
+  },
+  {
+   "row": "Sodium Chloride, Dietary",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 4.5,
+   "ratio": 0.221
+  },
+  {
+   "row": "Pre-Eclampsia",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 4.3,
+   "ratio": 0.235
+  },
+  {
+   "row": "Antihypertensive Agents",
+   "method": "case_control",
+   "observed": 1,
+   "expected": 4.2,
+   "ratio": 0.237
+  },
+  {
+   "row": "Heart Failure",
+   "method": "cross_sectional",
+   "observed": 2,
+   "expected": 8.2,
+   "ratio": 0.244
+  },
+  {
+   "row": "Echocardiography",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.249
+  },
+  {
+   "row": "Stroke",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 4.0,
+   "ratio": 0.25
+  }
+ ],
+ "holes_population_x_method": [
+  {
+   "row": "child",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 4.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "older",
+   "method": "single_cell",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.205
+  },
+  {
+   "row": "child",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 4.3,
+   "ratio": 0.232
+  }
+ ],
+ "author_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 158,
+   "with_gap": 35,
+   "share": 0.222,
+   "vs_disease": 2.0,
+   "examples": [
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "sentence": "There was limited evidence on the prescription of antihypertensive therapies and medication adherence."
+    },
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39765439",
+     "year": "2025",
+     "sentence": "Prospective trials are necessary to validate the findings and determine if early intervention improves clinical outcomes."
+    },
+    {
+     "pmid": "39804370",
+     "year": "2025",
+     "sentence": "Further research is needed to develop robust conversion factors among different biomarkers and standardized measures of Hg exposure."
+    },
+    {
+     "pmid": "39806548",
+     "year": "2025",
+     "sentence": "There were insufficient data to investigate the quantitative association of post-craniotomy hypertension with 30-day adverse events."
+    },
+    {
+     "pmid": "39826001",
+     "year": "2025",
+     "sentence": "Further studies are warranted to elucidate the impact of nocturnal BP patterns in the retinal microvasculature."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 55,
+   "with_gap": 12,
+   "share": 0.218,
+   "vs_disease": 1.97,
+   "examples": [
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39762680",
+     "year": "2025",
+     "sentence": "Future studies should examine the impact of different clinic staffing models, including multidisciplinary care teams, telemedicine, and remote BP monitoring, on BP outcomes in diverse primary care settings."
+    },
+    {
+     "pmid": "40168279",
+     "year": "2025",
+     "sentence": "There is currently a paucity of knowledge about the cost-effectiveness of VBC interventions in developing countries."
+    },
+    {
+     "pmid": "40273161",
+     "year": "2025",
+     "sentence": "Further research is needed to evaluate the suggested strategies' effectiveness and to explore other improvements."
+    },
+    {
+     "pmid": "40926604",
+     "year": "2025",
+     "sentence": "Nonadherence patterns vary across settings and contexts, reinforcing the need for more longitudinal studies and context-specific targeted interventions."
+    },
+    {
+     "pmid": "41063664",
+     "year": "2025",
+     "sentence": "Data analysis was based on the COM-B model to interpret the results, using NVivo software.ResultsIdentified barriers included a lack of knowledge about hypertension, difficulties in accessing medications due to high costs, and psychosocial issues such as family stress affecting treatment adherence."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 187,
+   "with_gap": 36,
+   "share": 0.193,
+   "vs_disease": 1.73,
+   "examples": [
+    {
+     "pmid": "39369773",
+     "year": "2025",
+     "sentence": "Further research is necessary to substantiate these aspects and explore the operative implications of CBP in clinical settings."
+    },
+    {
+     "pmid": "39466552",
+     "year": "2025",
+     "sentence": "However, more studies are needed to evaluate the reduction in mortality."
+    },
+    {
+     "pmid": "39513976",
+     "year": "2025",
+     "sentence": "BP target at different periods posttransplant is uncertain, but likely higher than that in nontransplant patients given factors related to long-standing uremic milieu and kidney transplantation such as vascular calcification altering transplant renal hemodynamic and allograft perfusion and immunosup"
+    },
+    {
+     "pmid": "39534957",
+     "year": "2025",
+     "sentence": "The complex interplay between GPCR (G-protein coupled receptor) signaling, ion channel activation, and redox injury pathways underscores the need for additional research aimed at identifying targeted therapies to protect podocytes and preserve glomerular function."
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    },
+    {
+     "pmid": "39686847",
+     "year": "2025",
+     "sentence": "Inflammation is associated with the occurrence and progression of hypertension, but the underlying mechanism remains elusive, while chronic inflammation leads to tissue damage, fibrosis, and irreversible organ dysfunction."
+    }
+   ]
+  },
+  {
+   "facet": "m:digital_health",
+   "papers": 68,
+   "with_gap": 13,
+   "share": 0.191,
+   "vs_disease": 1.72,
+   "examples": [
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39762680",
+     "year": "2025",
+     "sentence": "Future studies should examine the impact of different clinic staffing models, including multidisciplinary care teams, telemedicine, and remote BP monitoring, on BP outcomes in diverse primary care settings."
+    },
+    {
+     "pmid": "39804564",
+     "year": "2025",
+     "sentence": "Further testing on diverse populations and external validation are recommended."
+    },
+    {
+     "pmid": "39850864",
+     "year": "2024",
+     "sentence": "Future work will focus on enhancing cloud-based infrastructures for real-time analysis and refining anomaly detection models to improve patient outcomes."
+    },
+    {
+     "pmid": "40878435",
+     "year": "2025",
+     "sentence": "Nevertheless, due to limitations regarding long-term continuity and policy design, cautious interpretation is required, and further prospective studies are warranted."
+    },
+    {
+     "pmid": "39396072",
+     "year": "2025",
+     "sentence": "Conversely, hypertensive participants experienced a significant reduction in office systolic BP at both three- and six-month (three-month, -7.71 mmHg, -10.63 to -4.79; six-month, -1.88 mmHg, -3.41 to -0.35), albeit with limited evidence thereafter."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 197,
+   "with_gap": 35,
+   "share": 0.178,
+   "vs_disease": 1.6,
+   "examples": [
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39288253",
+     "year": "2025",
+     "sentence": "Thus, these BP phenotypes should be confirmed with repeat ambulatory BP monitoring."
+    },
+    {
+     "pmid": "39410754",
+     "year": "2025",
+     "sentence": "Further research is needed to determine the optimal combination, sequence, dosing, and disease-specific indications for combination therapy."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Although nifedipine was widely used in this pediatric cohort, the appropriateness of this treatment remains unclear."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Future research should prioritize well-designed prospective multicenter studies with adequate sample sizes and, where feasible, randomized controlled trials with standardized protocols and appropriate endpoints."
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    }
+   ]
+  },
+  {
+   "facet": "x:Obesity",
+   "papers": 62,
+   "with_gap": 10,
+   "share": 0.161,
+   "vs_disease": 1.45,
+   "examples": [
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Treatment with empagliflozin, an effective but incompletely understood HFpEF therapy, improved multiple endpoints."
+    },
+    {
+     "pmid": "39779781",
+     "year": "2025",
+     "sentence": "For obese adult males who require additional selenium supplementation to enhancing their overall health and well-being, it is strongly recommended that the serum selenium concentrations be monitored throughout the course of supplementation to ensure that they remain within the relatively safe range "
+    },
+    {
+     "pmid": "39824873",
+     "year": "2025",
+     "sentence": "Further research is needed to understand the underlying mechanisms behind these relationships."
+    },
+    {
+     "pmid": "39881352",
+     "year": "2025",
+     "sentence": "Further studies are needed to validate these findings in external hypertensive cohorts."
+    },
+    {
+     "pmid": "40567975",
+     "year": "2025",
+     "sentence": "Further research is warranted to explore the effects of various intensities and types of PA on vascular health and metabolic function."
+    },
+    {
+     "pmid": "41459237",
+     "year": "2025",
+     "sentence": "Knowledge gaps persist regarding Zn toxicity thresholds, long-term impacts, and interactions with other nutrients."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 300,
+   "with_gap": 44,
+   "share": 0.147,
+   "vs_disease": 1.32,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39395716",
+     "year": "2025",
+     "sentence": "Further studies are required to determine optimal therapies and strategies for prevention and treatment of PH in this population."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Although nifedipine was widely used in this pediatric cohort, the appropriateness of this treatment remains unclear."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Future research should prioritize well-designed prospective multicenter studies with adequate sample sizes and, where feasible, randomized controlled trials with standardized protocols and appropriate endpoints."
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 101,
+   "with_gap": 14,
+   "share": 0.139,
+   "vs_disease": 1.25,
+   "examples": [
+    {
+     "pmid": "39834484",
+     "year": "2025",
+     "sentence": "This suggests that knowledge alone may not be a sufficient predictor of self-care behavior in this population and further research is required to understand the complex factors influencing self-care adherence and develop effective interventions to improve patient outcomes."
+    },
+    {
+     "pmid": "39927472",
+     "year": "2025",
+     "sentence": "Future work should evaluate other points of intervention across the lifecourse (eg, participant education) to reduce late-life cognitive disparities across levels of parental education."
+    },
+    {
+     "pmid": "40264318",
+     "year": "2025",
+     "sentence": "Further scientific studies are necessary to validate this integrative approach, which has the potential to offer a safer, non-pharmacological alternative for managing hypertension and improving overall wellbeing."
+    },
+    {
+     "pmid": "40823226",
+     "year": "2025",
+     "sentence": "Further interventional studies are needed to evaluate the prognostic impact of depression treatment in this population."
+    },
+    {
+     "pmid": "41063664",
+     "year": "2025",
+     "sentence": "Data analysis was based on the COM-B model to interpret the results, using NVivo software.ResultsIdentified barriers included a lack of knowledge about hypertension, difficulties in accessing medications due to high costs, and psychosocial issues such as family stress affecting treatment adherence."
+    },
+    {
+     "pmid": "41108180",
+     "year": "2025",
+     "sentence": "Future work should expand this integrated clinic model, optimize resource allocation, and improve clinic management and service quality to better meet patients' health needs and enhance their quality of life."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 315,
+   "with_gap": 42,
+   "share": 0.133,
+   "vs_disease": 1.2,
+   "examples": [
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    },
+    {
+     "pmid": "39745852",
+     "year": "2025",
+     "sentence": "Despite the paucity of evidence to support PAH therapy use in this patient population, widespread off-label use of PAH therapies arose as a result of a historical lack of PH-ILD-approved treatment."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 574,
+   "with_gap": 76,
+   "share": 0.132,
+   "vs_disease": 1.19,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39291965",
+     "year": "2025",
+     "sentence": "Stronger associations of DBP control with dementia merit further investigation."
+    },
+    {
+     "pmid": "39320299",
+     "year": "2025",
+     "sentence": "Future research will build on these findings with a larger, more comprehensive study."
+    },
+    {
+     "pmid": "39395716",
+     "year": "2025",
+     "sentence": "Further studies are required to determine optimal therapies and strategies for prevention and treatment of PH in this population."
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 494,
+   "with_gap": 65,
+   "share": 0.132,
+   "vs_disease": 1.19,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39288253",
+     "year": "2025",
+     "sentence": "Thus, these BP phenotypes should be confirmed with repeat ambulatory BP monitoring."
+    },
+    {
+     "pmid": "39369773",
+     "year": "2025",
+     "sentence": "Further research is necessary to substantiate these aspects and explore the operative implications of CBP in clinical settings."
+    },
+    {
+     "pmid": "39395716",
+     "year": "2025",
+     "sentence": "Further studies are required to determine optimal therapies and strategies for prevention and treatment of PH in this population."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    }
+   ]
+  },
+  {
+   "facet": "x:Pulmonary Arterial Hypertension",
+   "papers": 76,
+   "with_gap": 10,
+   "share": 0.132,
+   "vs_disease": 1.19,
+   "examples": [
+    {
+     "pmid": "39250896",
+     "year": "2025",
+     "sentence": "Moreover, there is an urgent need for more effective therapies alongside less burdensome drug delivery methods."
+    },
+    {
+     "pmid": "39466552",
+     "year": "2025",
+     "sentence": "However, more studies are needed to evaluate the reduction in mortality."
+    },
+    {
+     "pmid": "39884744",
+     "year": "2025",
+     "sentence": "Though long-term outcomes in patients with SLE-related PAH (SLE-PAH) remain unclear, this case highlights the importance of immunosuppression in the treatment of this cohort, with the potential for weaning pulmonary vasodilator therapy, provided that adequate control of the underlying autoimmune pro"
+    },
+    {
+     "pmid": "38607223",
+     "year": "2025",
+     "sentence": "Despite advances in surgical techniques, there remains a notable gap in understanding the nuanced interplay between these conditions and the variable outcomes of valve surgery."
+    },
+    {
+     "pmid": "39580973",
+     "year": "2025",
+     "sentence": "Future studies should explore the simultaneous use of inhaled and intravenous prostacyclin analogs in pregnant patients with PAH."
+    },
+    {
+     "pmid": "39745285",
+     "year": "2025",
+     "sentence": "The prolonged efficacy and safety of imatinib in patients with PAH warrant further studies."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 206,
+   "with_gap": 27,
+   "share": 0.131,
+   "vs_disease": 1.18,
+   "examples": [
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Future research should prioritize well-designed prospective multicenter studies with adequate sample sizes and, where feasible, randomized controlled trials with standardized protocols and appropriate endpoints."
+    },
+    {
+     "pmid": "39635965",
+     "year": "2025",
+     "sentence": "Future research should address biases and explore long-term impacts to optimize telemedicine's effectiveness in diverse populations."
+    },
+    {
+     "pmid": "39681098",
+     "year": "2025",
+     "sentence": "While a majority of institutions have established standardized protocols for post-MT BP management, further prospective randomized trials are warranted to determine the optimal BP target."
+    },
+    {
+     "pmid": "39777672",
+     "year": "2025",
+     "sentence": "Further research is needed to explore long-term benefits and cost-effectiveness."
+    },
+    {
+     "pmid": "39856716",
+     "year": "2025",
+     "sentence": "Further randomized controlled trials are required to confirm our findings."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 69,
+   "with_gap": 9,
+   "share": 0.13,
+   "vs_disease": 1.17,
+   "examples": [
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "39804564",
+     "year": "2025",
+     "sentence": "Further testing on diverse populations and external validation are recommended."
+    },
+    {
+     "pmid": "39842936",
+     "year": "2025",
+     "sentence": "Further research with larger cohorts is needed to validate these findings and refine management strategies for CoA patients."
+    },
+    {
+     "pmid": "39850864",
+     "year": "2024",
+     "sentence": "Future work will focus on enhancing cloud-based infrastructures for real-time analysis and refining anomaly detection models to improve patient outcomes."
+    },
+    {
+     "pmid": "39881352",
+     "year": "2025",
+     "sentence": "Further studies are needed to validate these findings in external hypertensive cohorts."
+    },
+    {
+     "pmid": "39752763",
+     "year": "2025",
+     "sentence": "Future research should focus on external validation and integration of more diverse variables to enhance predictive power."
+    }
+   ]
+  },
+  {
+   "facet": "q:prevention & control",
+   "papers": 70,
+   "with_gap": 9,
+   "share": 0.129,
+   "vs_disease": 1.16,
+   "examples": [
+    {
+     "pmid": "39670456",
+     "year": "2025",
+     "sentence": "Future studies are needed to better define approaches to hypertension control in the community and high-risk groups."
+    },
+    {
+     "pmid": "39777893",
+     "year": "2025",
+     "sentence": "Lung disease-modifying agents need to be explored to help slow down or prevent the occurrence of pulmonary function abnormalities."
+    },
+    {
+     "pmid": "40266782",
+     "year": "2025",
+     "sentence": "The objective of this letter to the editor is to emphasize about the control of chronic diseases, especially hypertension during the COVID-19 pandemic, as well as to comment some aspects about the research done in a primary care unit, specifically about the factors that could contribute on the poor "
+    },
+    {
+     "pmid": "40661694",
+     "year": "2025",
+     "sentence": "This scoping review provided recommendations that future research should expand intervention strategies, emphasize biomarkers, adopt modern delivery methods like AI chatbots and mobile apps, and include follow-ups beyond 12 weeks to ensure lasting impact."
+    },
+    {
+     "pmid": "39143736",
+     "year": "2025",
+     "sentence": "Further investigation is warranted on the organizational factors that may influence the degree of success in eliminating health care disparities."
+    },
+    {
+     "pmid": "40102720",
+     "year": "2025",
+     "sentence": "These findings highlight the need for further research to understand the underlying mechanisms and support the development of effective public health interventions."
+    }
+   ]
+  },
+  {
+   "facet": "q:mortality",
+   "papers": 136,
+   "with_gap": 17,
+   "share": 0.125,
+   "vs_disease": 1.13,
+   "examples": [
+    {
+     "pmid": "39181986",
+     "year": "2025",
+     "sentence": "There is limited data on long-term outcomes of children with bronchopulmonary dysplasia (BPD) who receive chronic invasive ventilation at home, and no data on those with the comorbidity of pulmonary hypertension (PH)."
+    },
+    {
+     "pmid": "39724685",
+     "year": "2025",
+     "sentence": "Further multicenter research is needed to explore confounders and deepen our understanding of the long-term outcomes in this high-risk population."
+    },
+    {
+     "pmid": "39765439",
+     "year": "2025",
+     "sentence": "Prospective trials are necessary to validate the findings and determine if early intervention improves clinical outcomes."
+    },
+    {
+     "pmid": "39856716",
+     "year": "2025",
+     "sentence": "Further randomized controlled trials are required to confirm our findings."
+    },
+    {
+     "pmid": "39881352",
+     "year": "2025",
+     "sentence": "Further studies are needed to validate these findings in external hypertensive cohorts."
+    },
+    {
+     "pmid": "40031892",
+     "year": "2025",
+     "sentence": "Among the 1,710 articles, none had a relevant control group and no studies met the eligibility criteria."
+    }
+   ]
+  },
+  {
+   "facet": "x:Blood Pressure Monitoring, Ambulatory",
+   "papers": 65,
+   "with_gap": 8,
+   "share": 0.123,
+   "vs_disease": 1.11,
+   "examples": [
+    {
+     "pmid": "39288253",
+     "year": "2025",
+     "sentence": "Thus, these BP phenotypes should be confirmed with repeat ambulatory BP monitoring."
+    },
+    {
+     "pmid": "39826056",
+     "year": "2025",
+     "sentence": "Compared with office blood pressure, ambulatory blood pressure monitoring and home blood pressure monitoring provide superior accuracy, reproducibility, and stronger associations with target organ damage although future work is needed to determine the utility of home blood pressure monitoring to pre"
+    },
+    {
+     "pmid": "39937109",
+     "year": "2025",
+     "sentence": "Thus, at present, the clinical utility of kiosk BP measurements is uncertain."
+    },
+    {
+     "pmid": "41132912",
+     "year": "2025",
+     "sentence": "Adult hypertensive patients in Yemen show low awareness of SMBP, with notable gaps in understanding proper measurement timing, frequency, and precautions."
+    },
+    {
+     "pmid": "41406142",
+     "year": "2025",
+     "sentence": "Future studies should explore strategies to enhance adherence in populations at risk of early discontinuation."
+    },
+    {
+     "pmid": "39155625",
+     "year": "2025",
+     "sentence": "While providing free devices addresses access barriers, low reporting to the care team suggests the need for further support mechanisms."
+    }
+   ]
+  },
+  {
+   "facet": "p:pregnancy",
+   "papers": 198,
+   "with_gap": 24,
+   "share": 0.121,
+   "vs_disease": 1.09,
+   "examples": [
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39543417",
+     "year": "2025",
+     "sentence": "It remains unclear whether maternal exercise during pregnancy can improve vascular function in hypertensive offspring by regulating FGF21 and its underlying mechanisms."
+    },
+    {
+     "pmid": "39686846",
+     "year": "2025",
+     "sentence": "Further studies are needed to elucidate the causes of hypertensive disorders of pregnancy and interventions to address including the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) and food pantries, as it may be more feasible to address issues of food security among pr"
+    },
+    {
+     "pmid": "39835844",
+     "year": "2025",
+     "sentence": "Further high-quality research is required to better understand the role of SHBG in pregnancy-related hypertensive disorders."
+    },
+    {
+     "pmid": "40289969",
+     "year": "2025",
+     "sentence": "While numerous studies have investigated the composition of breast milk and its numerous benefits for both infants and mothers, limited research examines the relationship between colostrum, breast milk, and hypertension."
+    },
+    {
+     "pmid": "40367069",
+     "year": "2025",
+     "sentence": "Further research is needed to analyse the complex relationships between migration, social status, women's living conditions, and perinatal outcome."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cardiovascular Diseases",
+   "papers": 110,
+   "with_gap": 13,
+   "share": 0.118,
+   "vs_disease": 1.06,
+   "examples": [
+    {
+     "pmid": "39856716",
+     "year": "2025",
+     "sentence": "Further randomized controlled trials are required to confirm our findings."
+    },
+    {
+     "pmid": "40451811",
+     "year": "2025",
+     "sentence": "However, it is unclear whether SUA has an impact on all-cause mortality (ACM) and cardiovascular mortality (CVM) in hypertensive individuals."
+    },
+    {
+     "pmid": "40567975",
+     "year": "2025",
+     "sentence": "Further research is warranted to explore the effects of various intensities and types of PA on vascular health and metabolic function."
+    },
+    {
+     "pmid": "41459237",
+     "year": "2025",
+     "sentence": "Knowledge gaps persist regarding Zn toxicity thresholds, long-term impacts, and interactions with other nutrients."
+    },
+    {
+     "pmid": "38703941",
+     "year": "2025",
+     "sentence": "Reducing adverse pregnancy outcomes and increasing surveillance with targeted interventions after an adverse pregnancy outcome should be studied as potential avenues to enhance long-term cardiovascular health in the offspring exposed in utero."
+    },
+    {
+     "pmid": "39527022",
+     "year": "2025",
+     "sentence": "Future cohort studies are needed to explore the association between different types of potato intake and cardiometabolic disease."
+    }
+   ]
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 828,
+   "with_gap": 97,
+   "share": 0.117,
+   "vs_disease": 1.06,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39288253",
+     "year": "2025",
+     "sentence": "Thus, these BP phenotypes should be confirmed with repeat ambulatory BP monitoring."
+    },
+    {
+     "pmid": "39363020",
+     "year": "2025",
+     "sentence": "Future studies are needed to translate this knowledge into novel therapies for the treatment of hypertension and other cardiorenal diseases."
+    },
+    {
+     "pmid": "39369773",
+     "year": "2025",
+     "sentence": "Further research is necessary to substantiate these aspects and explore the operative implications of CBP in clinical settings."
+    }
+   ]
+  },
+  {
+   "facet": "x:Pulmonary Artery",
+   "papers": 52,
+   "with_gap": 6,
+   "share": 0.115,
+   "vs_disease": 1.04,
+   "examples": [
+    {
+     "pmid": "39406312",
+     "year": "2025",
+     "sentence": "Further prospective studies are warranted to establish the prognostic value of the TAPSE/PASP ratio and ability to guide treatment decisions."
+    },
+    {
+     "pmid": "39652215",
+     "year": "2025",
+     "sentence": "Further research is warranted to explore the long-term cardiovascular benefits of LSG in diverse populations."
+    },
+    {
+     "pmid": "39765439",
+     "year": "2025",
+     "sentence": "Prospective trials are necessary to validate the findings and determine if early intervention improves clinical outcomes."
+    },
+    {
+     "pmid": "41281770",
+     "year": "2025",
+     "sentence": "The revelation merits further research."
+    },
+    {
+     "pmid": "39745285",
+     "year": "2025",
+     "sentence": "The prolonged efficacy and safety of imatinib in patients with PAH warrant further studies."
+    },
+    {
+     "pmid": "40075458",
+     "year": "2025",
+     "sentence": "Future research should focus on the underlying mechanisms through which lactylation influences the pathophysiology of PAH, thereby aiding in the development of targeted interventions."
+    }
+   ]
+  },
+  {
+   "facet": "q:ethnology",
+   "papers": 53,
+   "with_gap": 6,
+   "share": 0.113,
+   "vs_disease": 1.02,
+   "examples": [
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "41196914",
+     "year": "2025",
+     "sentence": "Future studies should aim to understand how utilization trends among various vulnerable populations influence HTN outcomes."
+    },
+    {
+     "pmid": "38099995",
+     "year": "2025",
+     "sentence": "The positive association of untreated stage 1 hypertension and fatal PCa warrants additional confirmation, especially in Black men, and characterization of the underlying mechanism."
+    },
+    {
+     "pmid": "39901187",
+     "year": "2025",
+     "sentence": "Race-specific models are not sufficient to resolve such biases and require further decision threshold tuning."
+    },
+    {
+     "pmid": "39972584",
+     "year": "2025",
+     "sentence": "But the relationship isn't clearly understood, and future research should explore the underlying mechanisms and potential confounders."
+    },
+    {
+     "pmid": "39976766",
+     "year": "2025",
+     "sentence": "This review demonstrates current gaps in the evidence, specifically in relation to social, economic, and environmental factors."
+    }
+   ]
+  },
+  {
+   "facet": "x:Blood Pressure",
+   "papers": 435,
+   "with_gap": 46,
+   "share": 0.106,
+   "vs_disease": 0.95,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39288253",
+     "year": "2025",
+     "sentence": "Thus, these BP phenotypes should be confirmed with repeat ambulatory BP monitoring."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39626645",
+     "year": "2025",
+     "sentence": "Future research should prioritize well-designed prospective multicenter studies with adequate sample sizes and, where feasible, randomized controlled trials with standardized protocols and appropriate endpoints."
+    },
+    {
+     "pmid": "39681098",
+     "year": "2025",
+     "sentence": "While a majority of institutions have established standardized protocols for post-MT BP management, further prospective randomized trials are warranted to determine the optimal BP target."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 640,
+   "with_gap": 67,
+   "share": 0.105,
+   "vs_disease": 0.94,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39410754",
+     "year": "2025",
+     "sentence": "Further research is needed to determine the optimal combination, sequence, dosing, and disease-specific indications for combination therapy."
+    },
+    {
+     "pmid": "39466552",
+     "year": "2025",
+     "sentence": "However, more studies are needed to evaluate the reduction in mortality."
+    }
+   ]
+  },
+  {
+   "facet": "q:complications",
+   "papers": 394,
+   "with_gap": 41,
+   "share": 0.104,
+   "vs_disease": 0.94,
+   "examples": [
+    {
+     "pmid": "39291965",
+     "year": "2025",
+     "sentence": "Stronger associations of DBP control with dementia merit further investigation."
+    },
+    {
+     "pmid": "39533035",
+     "year": "2025",
+     "sentence": "Further research is needed to establish precise CT cutoff values for clinical use in detecting and monitoring hypertension-related ocular changes."
+    },
+    {
+     "pmid": "39670456",
+     "year": "2025",
+     "sentence": "Future studies are needed to better define approaches to hypertension control in the community and high-risk groups."
+    },
+    {
+     "pmid": "39724685",
+     "year": "2025",
+     "sentence": "Further multicenter research is needed to explore confounders and deepen our understanding of the long-term outcomes in this high-risk population."
+    },
+    {
+     "pmid": "39752925",
+     "year": "2025",
+     "sentence": "The role that hypertension plays in mediating these pathological changes is uncertain."
+    },
+    {
+     "pmid": "39780067",
+     "year": "2025",
+     "sentence": "Further research is needed to provide a detailed evaluation of the effects of AH medications on cancer survival."
+    }
+   ]
+  },
+  {
+   "facet": "x:Antihypertensive Agents",
+   "papers": 333,
+   "with_gap": 34,
+   "share": 0.102,
+   "vs_disease": 0.92,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Although nifedipine was widely used in this pediatric cohort, the appropriateness of this treatment remains unclear."
+    },
+    {
+     "pmid": "39513976",
+     "year": "2025",
+     "sentence": "BP target at different periods posttransplant is uncertain, but likely higher than that in nontransplant patients given factors related to long-standing uremic milieu and kidney transplantation such as vascular calcification altering transplant renal hemodynamic and allograft perfusion and immunosup"
+    },
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "sentence": "There was limited evidence on the prescription of antihypertensive therapies and medication adherence."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 771,
+   "with_gap": 77,
+   "share": 0.1,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "39494845",
+     "year": "2025",
+     "sentence": "Although nifedipine was widely used in this pediatric cohort, the appropriateness of this treatment remains unclear."
+    },
+    {
+     "pmid": "39528733",
+     "year": "2025",
+     "sentence": "However, further longitudinal and experimental studies are necessary to confirm this finding."
+    },
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "sentence": "There was limited evidence on the prescription of antihypertensive therapies and medication adherence."
+    },
+    {
+     "pmid": "39648916",
+     "year": "2025",
+     "sentence": "However, the epidemiology, pathophysiology, optimal diagnostic and treatment approaches, and thresholds for pulmonary vascular resistance in pulmonary hypertension associated with left heart disease remain unclear because of lack of evidence, particularly in pediatrics."
+    },
+    {
+     "pmid": "39681098",
+     "year": "2025",
+     "sentence": "While a majority of institutions have established standardized protocols for post-MT BP management, further prospective randomized trials are warranted to determine the optimal BP target."
+    },
+    {
+     "pmid": "39686846",
+     "year": "2025",
+     "sentence": "Further studies are needed to elucidate the causes of hypertensive disorders of pregnancy and interventions to address including the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) and food pantries, as it may be more feasible to address issues of food security among pr"
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnostic imaging",
+   "papers": 70,
+   "with_gap": 7,
+   "share": 0.1,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "39406312",
+     "year": "2025",
+     "sentence": "Further prospective studies are warranted to establish the prognostic value of the TAPSE/PASP ratio and ability to guide treatment decisions."
+    },
+    {
+     "pmid": "39823265",
+     "year": "2025",
+     "sentence": "Further studies are needed to explore the prognostic potential of LA strain in this population."
+    },
+    {
+     "pmid": "41368279",
+     "year": "2025",
+     "sentence": "Prospective studies are needed to establish prognostic utility."
+    },
+    {
+     "pmid": "39715791",
+     "year": "2025",
+     "sentence": "Further outcome and mortality studies are needed to verify these results."
+    },
+    {
+     "pmid": "40007226",
+     "year": "2025",
+     "sentence": "The detection of the association of diabetes mellitus, OSA, and asymptomatic PHT in the pathophysiology of heart failure with preserved ejection fraction requires further longitudinal studies."
+    },
+    {
+     "pmid": "40089678",
+     "year": "2025",
+     "sentence": "Irrespective of the exact cause of raised right ventricular systolic pressure, the association with increased in hospital mortality warrants further investigation."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "papers": 197,
+   "with_gap": 19,
+   "share": 0.096,
+   "vs_disease": 0.87,
+   "examples": [
+    {
+     "pmid": "39528733",
+     "year": "2025",
+     "sentence": "However, further longitudinal and experimental studies are necessary to confirm this finding."
+    },
+    {
+     "pmid": "39775363",
+     "year": "2025",
+     "sentence": "Further research is warranted for pentadecanoic acid (15:0), heptadecanoic acid (17:0), stearic acid (18:0), alpha-linolenic acid (18:3n3), docosapentaenoic acid (22:5n3), linoleic acid (18:2n6), dihomo-gamma-linolenic acid (20:3n6), arachidonic acid (20:4n6), palmitoleic acid (16:1n7), and ruminant"
+    },
+    {
+     "pmid": "39779781",
+     "year": "2025",
+     "sentence": "For obese adult males who require additional selenium supplementation to enhancing their overall health and well-being, it is strongly recommended that the serum selenium concentrations be monitored throughout the course of supplementation to ensure that they remain within the relatively safe range "
+    },
+    {
+     "pmid": "39835844",
+     "year": "2025",
+     "sentence": "Further high-quality research is required to better understand the role of SHBG in pregnancy-related hypertensive disorders."
+    },
+    {
+     "pmid": "39881352",
+     "year": "2025",
+     "sentence": "Further studies are needed to validate these findings in external hypertensive cohorts."
+    },
+    {
+     "pmid": "40122023",
+     "year": "2025",
+     "sentence": "Regulating PAC levels may help mitigate SRC formation; however, further prospective studies are required to confirm this causal relationship."
+    }
+   ]
+  },
+  {
+   "facet": "q:chemically induced",
+   "papers": 86,
+   "with_gap": 8,
+   "share": 0.093,
+   "vs_disease": 0.84,
+   "examples": [
+    {
+     "pmid": "39702745",
+     "year": "2025",
+     "sentence": "Further research is warranted to clarify the acute effects of quercetin on renal arteries in this hypertensive model."
+    },
+    {
+     "pmid": "39804370",
+     "year": "2025",
+     "sentence": "Further research is needed to develop robust conversion factors among different biomarkers and standardized measures of Hg exposure."
+    },
+    {
+     "pmid": "39835452",
+     "year": "2025",
+     "sentence": "Whether this can be applied to newer BTKi remains to be explored but it could be important for patients to whom ibrutinib is proposed."
+    },
+    {
+     "pmid": "40053562",
+     "year": "2025",
+     "sentence": "Further longitudinal studies are warranted."
+    },
+    {
+     "pmid": "40290310",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm these findings in larger populations and to investigate whether calcium supplementation before glucocorticoid therapy may reduce such risk."
+    },
+    {
+     "pmid": "39971146",
+     "year": "2025",
+     "sentence": "While diaphragm blood flow is not a limitation to maximal exercise in health, whether it limits diaphragm function in PH is unknown."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 436,
+   "with_gap": 40,
+   "share": 0.092,
+   "vs_disease": 0.83,
+   "examples": [
+    {
+     "pmid": "38377964",
+     "year": "2025",
+     "sentence": "More high-quality studies are needed to guide clinical practice."
+    },
+    {
+     "pmid": "38641089",
+     "year": "2025",
+     "sentence": "There is insufficient evidence to suggest that furosemide reduces average mean arterial pressure in the 24 hours before discharge from the delivery hospitalization (or antihypertensive medication initiation) compared with placebo."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    },
+    {
+     "pmid": "39528733",
+     "year": "2025",
+     "sentence": "However, further longitudinal and experimental studies are necessary to confirm this finding."
+    },
+    {
+     "pmid": "39681098",
+     "year": "2025",
+     "sentence": "While a majority of institutions have established standardized protocols for post-MT BP management, further prospective randomized trials are warranted to determine the optimal BP target."
+    },
+    {
+     "pmid": "39686846",
+     "year": "2025",
+     "sentence": "Further studies are needed to elucidate the causes of hypertensive disorders of pregnancy and interventions to address including the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) and food pantries, as it may be more feasible to address issues of food security among pr"
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 239,
+   "with_gap": 22,
+   "share": 0.092,
+   "vs_disease": 0.83,
+   "examples": [
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "39534957",
+     "year": "2025",
+     "sentence": "The complex interplay between GPCR (G-protein coupled receptor) signaling, ion channel activation, and redox injury pathways underscores the need for additional research aimed at identifying targeted therapies to protect podocytes and preserve glomerular function."
+    },
+    {
+     "pmid": "39543417",
+     "year": "2025",
+     "sentence": "It remains unclear whether maternal exercise during pregnancy can improve vascular function in hypertensive offspring by regulating FGF21 and its underlying mechanisms."
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Treatment with empagliflozin, an effective but incompletely understood HFpEF therapy, improved multiple endpoints."
+    },
+    {
+     "pmid": "39817721",
+     "year": "2025",
+     "sentence": "Further investigations are needed to validate these findings and explore their clinical implications for postmenopausal women."
+    },
+    {
+     "pmid": "39824873",
+     "year": "2025",
+     "sentence": "Further research is needed to understand the underlying mechanisms behind these relationships."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 1014,
+   "with_gap": 86,
+   "share": 0.085,
+   "vs_disease": 0.76,
+   "examples": [
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39291965",
+     "year": "2025",
+     "sentence": "Stronger associations of DBP control with dementia merit further investigation."
+    },
+    {
+     "pmid": "39320299",
+     "year": "2025",
+     "sentence": "Future research will build on these findings with a larger, more comprehensive study."
+    },
+    {
+     "pmid": "39406312",
+     "year": "2025",
+     "sentence": "Further prospective studies are warranted to establish the prognostic value of the TAPSE/PASP ratio and ability to guide treatment decisions."
+    },
+    {
+     "pmid": "39488619",
+     "year": "2025",
+     "sentence": "Future research should explore physician and patient factors to improve hypertension control."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus",
+   "papers": 68,
+   "with_gap": 5,
+   "share": 0.074,
+   "vs_disease": 0.66,
+   "examples": [
+    {
+     "pmid": "39545715",
+     "year": "2025",
+     "sentence": "There was limited evidence on the prescription of antihypertensive therapies and medication adherence."
+    },
+    {
+     "pmid": "41459237",
+     "year": "2025",
+     "sentence": "Knowledge gaps persist regarding Zn toxicity thresholds, long-term impacts, and interactions with other nutrients."
+    },
+    {
+     "pmid": "39527022",
+     "year": "2025",
+     "sentence": "Future cohort studies are needed to explore the association between different types of potato intake and cardiometabolic disease."
+    },
+    {
+     "pmid": "39890353",
+     "year": "2025",
+     "sentence": "Most patients require more than 1 medication to control their blood pressure, and clinicians should follow published guidelines to select the most appropriate and efficacious blood pressure agents for their patients."
+    },
+    {
+     "pmid": "40291528",
+     "year": "2025",
+     "sentence": "This study contributes to the existing literature by using recent and newly available CHIS 2023 data to address gaps in understanding the health risks associated with gambling."
+    }
+   ]
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 286,
+   "with_gap": 18,
+   "share": 0.063,
+   "vs_disease": 0.57,
+   "examples": [
+    {
+     "pmid": "39363020",
+     "year": "2025",
+     "sentence": "Future studies are needed to translate this knowledge into novel therapies for the treatment of hypertension and other cardiorenal diseases."
+    },
+    {
+     "pmid": "39543417",
+     "year": "2025",
+     "sentence": "It remains unclear whether maternal exercise during pregnancy can improve vascular function in hypertensive offspring by regulating FGF21 and its underlying mechanisms."
+    },
+    {
+     "pmid": "39702745",
+     "year": "2025",
+     "sentence": "Further research is warranted to clarify the acute effects of quercetin on renal arteries in this hypertensive model."
+    },
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Treatment with empagliflozin, an effective but incompletely understood HFpEF therapy, improved multiple endpoints."
+    },
+    {
+     "pmid": "39752925",
+     "year": "2025",
+     "sentence": "The role that hypertension plays in mediating these pathological changes is uncertain."
+    },
+    {
+     "pmid": "39817721",
+     "year": "2025",
+     "sentence": "Further investigations are needed to validate these findings and explore their clinical implications for postmenopausal women."
+    }
+   ]
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 115,
+   "with_gap": 7,
+   "share": 0.061,
+   "vs_disease": 0.55,
+   "examples": [
+    {
+     "pmid": "38506416",
+     "year": "2025",
+     "sentence": "Further experiments are needed to confirm our findings."
+    },
+    {
+     "pmid": "39534957",
+     "year": "2025",
+     "sentence": "The complex interplay between GPCR (G-protein coupled receptor) signaling, ion channel activation, and redox injury pathways underscores the need for additional research aimed at identifying targeted therapies to protect podocytes and preserve glomerular function."
+    },
+    {
+     "pmid": "39752925",
+     "year": "2025",
+     "sentence": "The role that hypertension plays in mediating these pathological changes is uncertain."
+    },
+    {
+     "pmid": "39880976",
+     "year": "2025",
+     "sentence": "[Hydrangeaceae]), has antiproliferative, antihypertrophic, antifibrotic, and other effects, but its protective effects on HAPH remains unclear."
+    },
+    {
+     "pmid": "39921764",
+     "year": "2025",
+     "sentence": "To improve treatment outcomes for individuals with diabetes and hypertension comorbidities, future studies should investigate the combination of multi-pathway modulators."
+    },
+    {
+     "pmid": "39979525",
+     "year": "2025",
+     "sentence": "Therefore, the relationship between PANoptosis and inflammation in PAH warrants further investigation."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 111,
+   "with_gap": 6,
+   "share": 0.054,
+   "vs_disease": 0.49,
+   "examples": [
+    {
+     "pmid": "38990435",
+     "year": "2025",
+     "sentence": "The cause of the patient's refractory periodic vomiting remains unclear."
+    },
+    {
+     "pmid": "39668312",
+     "year": "2025",
+     "sentence": "No report exists of PoPH occurring within one year after splenectomy, however we report here a very rare case in which a splenectomy brought about the onset of PoPH."
+    },
+    {
+     "pmid": "39715791",
+     "year": "2025",
+     "sentence": "Further outcome and mortality studies are needed to verify these results."
+    },
+    {
+     "pmid": "39927753",
+     "year": "2025",
+     "sentence": "This study suggests that moderate chronic kidney disease exacerbates vascular alterations in obese individuals, highlighting the need for further research on the role of small conduit arteries in cardiovascular risk."
+    },
+    {
+     "pmid": "39933828",
+     "year": "2025",
+     "sentence": "LV hypertrophy was a risk modifier, and its prognostic significance in adults without hypertension requires further study."
+    },
+    {
+     "pmid": "40040356",
+     "year": "2025",
+     "sentence": "Further clinical trials are warranted to validate these results."
+    }
+   ]
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 178,
+   "with_gap": 9,
+   "share": 0.051,
+   "vs_disease": 0.46,
+   "examples": [
+    {
+     "pmid": "38561610",
+     "year": "2025",
+     "sentence": "However, continued research and clinical trials are necessary to fully realize their therapeutic potential in the field of PH treatment."
+    },
+    {
+     "pmid": "38987187",
+     "year": "2025",
+     "sentence": "However, the association between gene mutations in NF1 and the occurrence of PAH has not yet been elucidated."
+    },
+    {
+     "pmid": "39390683",
+     "year": "2025",
+     "sentence": "However, the effects of VAT on renal function indicators require further investigation."
+    },
+    {
+     "pmid": "39633557",
+     "year": "2025",
+     "sentence": "Future research should focus on investigating select miRNAs with potent physiological effects, understanding cellular context-dependent mechanisms conferring specificity to miRNA action, and integrating miRNAs as powerful modulators into the molecular system that underlies the regulation of blood pr"
+    },
+    {
+     "pmid": "40020104",
+     "year": "2025",
+     "sentence": "Isoleucine may be a promising biomarker for PH diagnosis or treatment, but more clinical validation is needed."
+    },
+    {
+     "pmid": "40075458",
+     "year": "2025",
+     "sentence": "Future research should focus on the underlying mechanisms through which lactylation influences the pathophysiology of PAH, thereby aiding in the development of targeted interventions."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "papers": 60,
+   "with_gap": 2,
+   "share": 0.033,
+   "vs_disease": 0.3,
+   "examples": [
+    {
+     "pmid": "39533035",
+     "year": "2025",
+     "sentence": "Further research is needed to establish precise CT cutoff values for clinical use in detecting and monitoring hypertension-related ocular changes."
+    },
+    {
+     "pmid": "40081981",
+     "year": "2025",
+     "sentence": "Future studies are needed to investigate this association and to explore potential mechanisms linking plant-based dietary pattern with hypertension in diverse populations."
+    }
+   ]
+  },
+  {
+   "facet": "m:transcriptomics",
+   "papers": 50,
+   "with_gap": 1,
+   "share": 0.02,
+   "vs_disease": 0.18,
+   "examples": [
+    {
+     "pmid": "39747575",
+     "year": "2025",
+     "sentence": "Treatment with empagliflozin, an effective but incompletely understood HFpEF therapy, improved multiple endpoints."
+    }
+   ]
+  },
+  {
+   "facet": "m:in_vitro",
+   "papers": 54,
+   "with_gap": 1,
+   "share": 0.019,
+   "vs_disease": 0.17,
+   "examples": [
+    {
+     "pmid": "40125892",
+     "year": "2025",
+     "sentence": "Vitamin D has been shown to improve lung angiogenesis and lung development in inflammatory models of BPD, but its therapeutic potential in the setting of preeclampsia is unknown."
+    }
+   ]
+  }
+ ],
+ "matrix_subheading_x_method": {
+  "drug therapy": {
+   "_n": 640,
+   "meta_analysis": 62,
+   "rct": 112,
+   "cross_sectional": 73,
+   "machine_learning": 10,
+   "narrative_review": 79,
+   "cohort": 136,
+   "animal_model": 103,
+   "metabolomics": 10,
+   "imaging": 18,
+   "qualitative": 16,
+   "transcriptomics": 9,
+   "in_vitro": 19,
+   "microbiome": 9,
+   "multiomics": 5,
+   "proteomics": 4,
+   "pharmacoepi": 9,
+   "digital_health": 14,
+   "case_control": 2,
+   "economic": 8,
+   "mendelian_randomization": 6,
+   "epigenetics": 2,
+   "gwas": 3
+  },
+  "diet therapy": {
+   "_n": 20,
+   "meta_analysis": 4,
+   "cohort": 1,
+   "cross_sectional": 4,
+   "rct": 11,
+   "animal_model": 2,
+   "digital_health": 1,
+   "microbiome": 1
+  },
+  "surgery": {
+   "_n": 50,
+   "cohort": 8,
+   "narrative_review": 8,
+   "imaging": 10,
+   "rct": 7,
+   "meta_analysis": 7,
+   "animal_model": 4,
+   "machine_learning": 1
+  },
+  "complications": {
+   "_n": 394,
+   "cohort": 116,
+   "imaging": 38,
+   "cross_sectional": 62,
+   "meta_analysis": 19,
+   "narrative_review": 25,
+   "rct": 36,
+   "animal_model": 28,
+   "machine_learning": 12,
+   "economic": 8,
+   "mendelian_randomization": 5,
+   "microbiome": 3,
+   "case_control": 8,
+   "transcriptomics": 4,
+   "in_vitro": 6,
+   "metabolomics": 5,
+   "multiomics": 1,
+   "qualitative": 2,
+   "proteomics": 4,
+   "gwas": 3,
+   "digital_health": 3
+  },
+  "mortality": {
+   "_n": 136,
+   "cohort": 67,
+   "meta_analysis": 19,
+   "cross_sectional": 32,
+   "mendelian_randomization": 3,
+   "rct": 12,
+   "machine_learning": 5,
+   "imaging": 2,
+   "economic": 1,
+   "gwas": 2,
+   "epigenetics": 1
+  },
+  "epidemiology": {
+   "_n": 771,
+   "cross_sectional": 283,
+   "cohort": 292,
+   "meta_analysis": 45,
+   "imaging": 13,
+   "narrative_review": 37,
+   "digital_health": 10,
+   "economic": 9,
+   "gwas": 15,
+   "mendelian_randomization": 19,
+   "microbiome": 2,
+   "case_control": 11,
+   "rct": 14,
+   "machine_learning": 24,
+   "qualitative": 9,
+   "pharmacoepi": 2,
+   "in_vitro": 4,
+   "metabolomics": 3,
+   "transcriptomics": 2,
+   "multiomics": 1,
+   "epigenetics": 1,
+   "animal_model": 2
+  },
+  "diagnosis": {
+   "_n": 495,
+   "cross_sectional": 75,
+   "machine_learning": 36,
+   "cohort": 122,
+   "meta_analysis": 27,
+   "digital_health": 30,
+   "narrative_review": 69,
+   "qualitative": 17,
+   "economic": 6,
+   "pharmacoepi": 1,
+   "rct": 41,
+   "animal_model": 5,
+   "case_control": 4,
+   "imaging": 26,
+   "mendelian_randomization": 6,
+   "metabolomics": 3,
+   "gwas": 3,
+   "transcriptomics": 2,
+   "proteomics": 1,
+   "in_vitro": 3,
+   "multiomics": 1,
+   "epigenetics": 1
+  },
+  "physiopathology": {
+   "_n": 828,
+   "cross_sectional": 99,
+   "cohort": 199,
+   "imaging": 55,
+   "machine_learning": 27,
+   "meta_analysis": 56,
+   "digital_health": 18,
+   "narrative_review": 99,
+   "qualitative": 7,
+   "in_vitro": 11,
+   "animal_model": 128,
+   "economic": 3,
+   "pharmacoepi": 2,
+   "rct": 93,
+   "gwas": 10,
+   "mendelian_randomization": 9,
+   "microbiome": 11,
+   "transcriptomics": 19,
+   "case_control": 8,
+   "metabolomics": 4,
+   "multiomics": 3,
+   "proteomics": 6,
+   "single_cell": 3,
+   "epigenetics": 5
+  },
+  "pathology": {
+   "_n": 115,
+   "single_cell": 5,
+   "transcriptomics": 15,
+   "animal_model": 80,
+   "in_vitro": 18,
+   "narrative_review": 8,
+   "cohort": 6,
+   "imaging": 8,
+   "gwas": 2,
+   "spatial": 1,
+   "cross_sectional": 1,
+   "multiomics": 1,
+   "machine_learning": 4,
+   "proteomics": 3,
+   "metabolomics": 2,
+   "qualitative": 1,
+   "meta_analysis": 1
+  },
+  "metabolism": {
+   "_n": 239,
+   "narrative_review": 25,
+   "animal_model": 160,
+   "microbiome": 7,
+   "in_vitro": 29,
+   "cross_sectional": 7,
+   "proteomics": 8,
+   "metabolomics": 16,
+   "transcriptomics": 30,
+   "multiomics": 4,
+   "machine_learning": 3,
+   "rct": 1,
+   "single_cell": 5,
+   "spatial": 1,
+   "epigenetics": 4,
+   "meta_analysis": 2,
+   "cohort": 10,
+   "case_control": 1,
+   "imaging": 8,
+   "economic": 1,
+   "gwas": 2
+  },
+  "therapy": {
+   "_n": 318,
+   "machine_learning": 9,
+   "rct": 64,
+   "cohort": 48,
+   "qualitative": 26,
+   "narrative_review": 50,
+   "cross_sectional": 53,
+   "meta_analysis": 33,
+   "digital_health": 40,
+   "transcriptomics": 3,
+   "animal_model": 18,
+   "microbiome": 5,
+   "imaging": 11,
+   "economic": 9,
+   "proteomics": 1,
+   "in_vitro": 1,
+   "single_cell": 2
+  },
+  "genetics": {
+   "_n": 178,
+   "machine_learning": 5,
+   "single_cell": 8,
+   "transcriptomics": 28,
+   "animal_model": 66,
+   "narrative_review": 11,
+   "in_vitro": 15,
+   "cohort": 15,
+   "gwas": 29,
+   "cross_sectional": 11,
+   "mendelian_randomization": 27,
+   "microbiome": 4,
+   "meta_analysis": 10,
+   "case_control": 4,
+   "imaging": 6,
+   "metabolomics": 4,
+   "multiomics": 4,
+   "proteomics": 4,
+   "spatial": 1,
+   "epigenetics": 10,
+   "rct": 1
+  },
+  "etiology": {
+   "_n": 302,
+   "cohort": 89,
+   "imaging": 28,
+   "meta_analysis": 16,
+   "narrative_review": 47,
+   "cross_sectional": 28,
+   "rct": 10,
+   "animal_model": 36,
+   "transcriptomics": 5,
+   "metabolomics": 5,
+   "microbiome": 3,
+   "proteomics": 1,
+   "machine_learning": 5,
+   "in_vitro": 6,
+   "multiomics": 1,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "case_control": 3,
+   "economic": 1
+  },
+  "blood": {
+   "_n": 197,
+   "imaging": 6,
+   "animal_model": 8,
+   "cohort": 66,
+   "cross_sectional": 58,
+   "economic": 6,
+   "gwas": 3,
+   "mendelian_randomization": 5,
+   "metabolomics": 3,
+   "proteomics": 3,
+   "rct": 8,
+   "narrative_review": 4,
+   "in_vitro": 6,
+   "meta_analysis": 5,
+   "case_control": 5,
+   "transcriptomics": 4,
+   "machine_learning": 8,
+   "microbiome": 2,
+   "single_cell": 1,
+   "qualitative": 1
+  },
+  "psychology": {
+   "_n": 101,
+   "rct": 11,
+   "qualitative": 14,
+   "cohort": 19,
+   "cross_sectional": 41,
+   "digital_health": 5,
+   "meta_analysis": 8,
+   "narrative_review": 3,
+   "machine_learning": 1,
+   "case_control": 1,
+   "gwas": 1,
+   "mendelian_randomization": 1
+  },
+  "nursing": {
+   "_n": 13,
+   "rct": 5,
+   "cohort": 1,
+   "meta_analysis": 2,
+   "digital_health": 3,
+   "qualitative": 3,
+   "cross_sectional": 2
+  },
+  "diagnostic imaging": {
+   "_n": 70,
+   "cohort": 31,
+   "cross_sectional": 5,
+   "imaging": 31,
+   "in_vitro": 1,
+   "animal_model": 3,
+   "machine_learning": 4,
+   "digital_health": 1,
+   "gwas": 1,
+   "rct": 1,
+   "meta_analysis": 1,
+   "narrative_review": 1,
+   "case_control": 2
+  },
+  "chemically induced": {
+   "_n": 86,
+   "animal_model": 49,
+   "cohort": 11,
+   "narrative_review": 5,
+   "single_cell": 1,
+   "transcriptomics": 3,
+   "meta_analysis": 5,
+   "imaging": 5,
+   "in_vitro": 8,
+   "gwas": 1,
+   "epigenetics": 1,
+   "cross_sectional": 1,
+   "rct": 2,
+   "machine_learning": 2,
+   "metabolomics": 1
+  },
+  "immunology": {
+   "_n": 31,
+   "cross_sectional": 3,
+   "in_vitro": 4,
+   "animal_model": 7,
+   "epigenetics": 1,
+   "microbiome": 4,
+   "cohort": 4,
+   "narrative_review": 5,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "meta_analysis": 1,
+   "case_control": 1,
+   "transcriptomics": 2,
+   "single_cell": 1,
+   "metabolomics": 1
+  },
+  "ethnology": {
+   "_n": 53,
+   "cross_sectional": 20,
+   "cohort": 19,
+   "rct": 6,
+   "machine_learning": 1,
+   "narrative_review": 1,
+   "meta_analysis": 1,
+   "qualitative": 1,
+   "digital_health": 1,
+   "gwas": 1
+  },
+  "urine": {
+   "_n": 15,
+   "cross_sectional": 8,
+   "cohort": 2,
+   "metabolomics": 2,
+   "rct": 2,
+   "narrative_review": 1,
+   "meta_analysis": 1,
+   "case_control": 1,
+   "machine_learning": 1
+  },
+  "prevention & control": {
+   "_n": 71,
+   "animal_model": 16,
+   "narrative_review": 6,
+   "cross_sectional": 13,
+   "cohort": 15,
+   "qualitative": 4,
+   "microbiome": 4,
+   "meta_analysis": 5,
+   "economic": 2,
+   "imaging": 3,
+   "rct": 10,
+   "digital_health": 2,
+   "transcriptomics": 2,
+   "gwas": 1,
+   "in_vitro": 2,
+   "mendelian_randomization": 1
+  },
+  "microbiology": {
+   "_n": 16,
+   "cohort": 3,
+   "gwas": 1,
+   "cross_sectional": 4,
+   "mendelian_randomization": 1,
+   "microbiome": 14,
+   "transcriptomics": 3,
+   "animal_model": 4,
+   "rct": 1,
+   "case_control": 1,
+   "in_vitro": 1
+  },
+  "rehabilitation": {
+   "_n": 4,
+   "meta_analysis": 1,
+   "rct": 2,
+   "cross_sectional": 1,
+   "qualitative": 1
+  },
+  "economics": {
+   "_n": 22,
+   "cohort": 5,
+   "economic": 8,
+   "rct": 1,
+   "cross_sectional": 8,
+   "meta_analysis": 2,
+   "narrative_review": 2,
+   "qualitative": 2,
+   "imaging": 1
+  },
+  "veterinary": {
+   "_n": 6,
+   "cohort": 3,
+   "animal_model": 6,
+   "in_vitro": 1,
+   "rct": 1,
+   "case_control": 1,
+   "imaging": 1
+  },
+  "classification": {
+   "_n": 8,
+   "cohort": 2,
+   "machine_learning": 4,
+   "digital_health": 1,
+   "imaging": 1,
+   "rct": 1,
+   "narrative_review": 1
+  },
+  "enzymology": {
+   "_n": 7,
+   "animal_model": 4
+  },
+  "virology": {
+   "_n": 2,
+   "animal_model": 1
+  },
+  "parasitology": {
+   "_n": 1,
+   "animal_model": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Antihypertensive Agents": {
+   "_n": 333,
+   "meta_analysis": 43,
+   "rct": 73,
+   "cross_sectional": 40,
+   "narrative_review": 46,
+   "cohort": 70,
+   "metabolomics": 2,
+   "animal_model": 25,
+   "imaging": 6,
+   "qualitative": 12,
+   "in_vitro": 3,
+   "multiomics": 2,
+   "proteomics": 1,
+   "pharmacoepi": 7,
+   "machine_learning": 6,
+   "mendelian_randomization": 5,
+   "economic": 6,
+   "microbiome": 3,
+   "transcriptomics": 3,
+   "digital_health": 3,
+   "case_control": 1,
+   "gwas": 2
+  },
+  "Blood Pressure": {
+   "_n": 435,
+   "meta_analysis": 49,
+   "rct": 87,
+   "cross_sectional": 72,
+   "cohort": 112,
+   "imaging": 10,
+   "qualitative": 6,
+   "narrative_review": 39,
+   "animal_model": 33,
+   "microbiome": 6,
+   "in_vitro": 5,
+   "digital_health": 16,
+   "pharmacoepi": 2,
+   "gwas": 10,
+   "mendelian_randomization": 9,
+   "single_cell": 2,
+   "transcriptomics": 5,
+   "machine_learning": 7,
+   "proteomics": 1,
+   "epigenetics": 5,
+   "economic": 2,
+   "case_control": 3,
+   "multiomics": 1
+  },
+  "Diabetes Mellitus": {
+   "_n": 68,
+   "cross_sectional": 29,
+   "cohort": 25,
+   "meta_analysis": 5,
+   "machine_learning": 3,
+   "rct": 3,
+   "economic": 3,
+   "imaging": 2,
+   "qualitative": 3,
+   "narrative_review": 1,
+   "digital_health": 2
+  },
+  "COVID-19": {
+   "_n": 27,
+   "cross_sectional": 7,
+   "digital_health": 1,
+   "case_control": 1,
+   "cohort": 7,
+   "transcriptomics": 1,
+   "imaging": 1,
+   "machine_learning": 1,
+   "metabolomics": 1,
+   "proteomics": 1
+  },
+  "Ischemic Stroke": {
+   "_n": 21,
+   "cross_sectional": 2,
+   "case_control": 2,
+   "meta_analysis": 3,
+   "cohort": 7,
+   "rct": 7,
+   "machine_learning": 1,
+   "mendelian_randomization": 1
+  },
+  "Heart Failure": {
+   "_n": 43,
+   "cohort": 11,
+   "animal_model": 4,
+   "narrative_review": 9,
+   "cross_sectional": 2,
+   "transcriptomics": 2,
+   "metabolomics": 2,
+   "microbiome": 1,
+   "rct": 3,
+   "economic": 1,
+   "imaging": 2,
+   "meta_analysis": 2,
+   "pharmacoepi": 1,
+   "machine_learning": 1
+  },
+  "Angiotensin-Converting Enzyme Inhibitors": {
+   "_n": 24,
+   "cross_sectional": 1,
+   "case_control": 1,
+   "animal_model": 4,
+   "in_vitro": 1,
+   "narrative_review": 4,
+   "cohort": 7,
+   "meta_analysis": 3,
+   "rct": 3,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "microbiome": 1
+  },
+  "Hypertrophy, Left Ventricular": {
+   "_n": 22,
+   "imaging": 5,
+   "cohort": 6,
+   "case_control": 1,
+   "narrative_review": 1,
+   "cross_sectional": 2,
+   "animal_model": 2
+  },
+  "Blood Pressure Monitoring, Ambulatory": {
+   "_n": 65,
+   "machine_learning": 2,
+   "cross_sectional": 11,
+   "cohort": 16,
+   "qualitative": 5,
+   "rct": 15,
+   "digital_health": 13,
+   "imaging": 1,
+   "narrative_review": 2,
+   "meta_analysis": 5,
+   "animal_model": 1
+  },
+  "Cardiovascular Diseases": {
+   "_n": 111,
+   "machine_learning": 3,
+   "cohort": 41,
+   "qualitative": 3,
+   "cross_sectional": 32,
+   "microbiome": 1,
+   "imaging": 2,
+   "digital_health": 2,
+   "mendelian_randomization": 2,
+   "meta_analysis": 12,
+   "narrative_review": 5,
+   "rct": 8,
+   "gwas": 2,
+   "case_control": 2,
+   "economic": 1
+  },
+  "Diabetes Mellitus, Type 2": {
+   "_n": 60,
+   "cohort": 14,
+   "cross_sectional": 19,
+   "imaging": 1,
+   "meta_analysis": 3,
+   "rct": 6,
+   "qualitative": 2,
+   "mendelian_randomization": 4,
+   "microbiome": 2,
+   "narrative_review": 1,
+   "case_control": 1,
+   "gwas": 1,
+   "animal_model": 2,
+   "digital_health": 1,
+   "machine_learning": 3
+  },
+  "Pulmonary Embolism": {
+   "_n": 41,
+   "cohort": 14,
+   "meta_analysis": 4,
+   "rct": 4,
+   "narrative_review": 5,
+   "imaging": 8,
+   "machine_learning": 2,
+   "transcriptomics": 3,
+   "single_cell": 1,
+   "cross_sectional": 1,
+   "animal_model": 1
+  },
+  "Pre-Eclampsia": {
+   "_n": 34,
+   "cohort": 17,
+   "cross_sectional": 3,
+   "meta_analysis": 4,
+   "imaging": 2,
+   "rct": 4,
+   "animal_model": 1,
+   "narrative_review": 1,
+   "transcriptomics": 1,
+   "in_vitro": 1,
+   "case_control": 2
+  },
+  "Stroke": {
+   "_n": 32,
+   "cohort": 13,
+   "qualitative": 1,
+   "cross_sectional": 2,
+   "meta_analysis": 5,
+   "rct": 8,
+   "narrative_review": 2,
+   "machine_learning": 1,
+   "mendelian_randomization": 1,
+   "imaging": 2,
+   "animal_model": 1,
+   "case_control": 1
+  },
+  "Machine Learning": {
+   "_n": 20,
+   "machine_learning": 20,
+   "digital_health": 2,
+   "cohort": 6,
+   "cross_sectional": 4,
+   "rct": 1,
+   "imaging": 1,
+   "metabolomics": 1
+  },
+  "Oxidative Stress": {
+   "_n": 17,
+   "narrative_review": 3,
+   "cross_sectional": 3,
+   "rct": 2,
+   "animal_model": 9,
+   "cohort": 2,
+   "multiomics": 1,
+   "in_vitro": 1,
+   "metabolomics": 1,
+   "transcriptomics": 1
+  },
+  "Endothelium, Vascular": {
+   "_n": 27,
+   "narrative_review": 3,
+   "animal_model": 14,
+   "single_cell": 1,
+   "transcriptomics": 3,
+   "in_vitro": 3,
+   "cohort": 4,
+   "rct": 2,
+   "cross_sectional": 1,
+   "metabolomics": 1,
+   "proteomics": 1,
+   "meta_analysis": 1
+  },
+  "Body Mass Index": {
+   "_n": 25,
+   "cohort": 11,
+   "cross_sectional": 11,
+   "imaging": 1,
+   "gwas": 1,
+   "economic": 1
+  },
+  "Life Style": {
+   "_n": 17,
+   "cross_sectional": 7,
+   "rct": 4,
+   "digital_health": 3,
+   "cohort": 5,
+   "economic": 1,
+   "machine_learning": 1
+  },
+  "Hyperaldosteronism": {
+   "_n": 25,
+   "imaging": 3,
+   "cross_sectional": 2,
+   "cohort": 8,
+   "machine_learning": 1,
+   "case_control": 1,
+   "in_vitro": 1,
+   "animal_model": 1,
+   "narrative_review": 2
+  },
+  "Drugs, Chinese Herbal": {
+   "_n": 22,
+   "metabolomics": 4,
+   "animal_model": 12,
+   "transcriptomics": 2,
+   "in_vitro": 3,
+   "multiomics": 1,
+   "proteomics": 3,
+   "microbiome": 1,
+   "narrative_review": 3,
+   "rct": 1,
+   "machine_learning": 1,
+   "qualitative": 1
+  },
+  "Health Knowledge, Attitudes, Practice": {
+   "_n": 34,
+   "cross_sectional": 23,
+   "cohort": 5,
+   "digital_health": 4,
+   "qualitative": 6
+  },
+  "Sodium Chloride, Dietary": {
+   "_n": 18,
+   "cross_sectional": 5,
+   "narrative_review": 2,
+   "animal_model": 5,
+   "epigenetics": 1,
+   "microbiome": 2,
+   "rct": 4,
+   "meta_analysis": 1,
+   "digital_health": 1,
+   "in_vitro": 1,
+   "cohort": 1
+  },
+  "Pulmonary Arterial Hypertension": {
+   "_n": 76,
+   "cohort": 16,
+   "qualitative": 5,
+   "narrative_review": 13,
+   "mendelian_randomization": 1,
+   "animal_model": 20,
+   "meta_analysis": 6,
+   "cross_sectional": 4,
+   "in_vitro": 3,
+   "imaging": 4,
+   "rct": 3,
+   "epigenetics": 1,
+   "transcriptomics": 1,
+   "single_cell": 1
+  },
+  "Kidney": {
+   "_n": 49,
+   "animal_model": 22,
+   "microbiome": 2,
+   "imaging": 7,
+   "rct": 5,
+   "meta_analysis": 5,
+   "narrative_review": 6,
+   "cohort": 2,
+   "cross_sectional": 1,
+   "case_control": 1,
+   "gwas": 1,
+   "epigenetics": 1,
+   "transcriptomics": 1,
+   "proteomics": 1
+  },
+  "Heart Ventricles": {
+   "_n": 18,
+   "cohort": 8,
+   "cross_sectional": 2,
+   "imaging": 3,
+   "proteomics": 1,
+   "animal_model": 4
+  },
+  "Diet": {
+   "_n": 16,
+   "cross_sectional": 9,
+   "cohort": 7,
+   "rct": 1,
+   "meta_analysis": 2,
+   "narrative_review": 1
+  },
+  "HIV Infections": {
+   "_n": 16,
+   "cohort": 6,
+   "economic": 2,
+   "cross_sectional": 2,
+   "qualitative": 2,
+   "meta_analysis": 1,
+   "animal_model": 1,
+   "digital_health": 1
+  },
+  "Environmental Exposure": {
+   "_n": 19,
+   "cohort": 5,
+   "meta_analysis": 4,
+   "machine_learning": 1,
+   "narrative_review": 3,
+   "cross_sectional": 1
+  },
+  "Echocardiography": {
+   "_n": 21,
+   "cross_sectional": 1,
+   "cohort": 13,
+   "imaging": 2,
+   "animal_model": 1,
+   "economic": 1
+  },
+  "Circadian Rhythm": {
+   "_n": 20,
+   "cohort": 7,
+   "rct": 2,
+   "meta_analysis": 2,
+   "cross_sectional": 2
+  },
+  "Gastrointestinal Microbiome": {
+   "_n": 20,
+   "animal_model": 11,
+   "microbiome": 19,
+   "cohort": 2,
+   "gwas": 1,
+   "cross_sectional": 2,
+   "mendelian_randomization": 2,
+   "transcriptomics": 4,
+   "metabolomics": 2,
+   "rct": 1,
+   "case_control": 1,
+   "multiomics": 1
+  },
+  "Renal Insufficiency, Chronic": {
+   "_n": 46,
+   "cross_sectional": 9,
+   "narrative_review": 4,
+   "cohort": 15,
+   "animal_model": 1,
+   "imaging": 3,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "rct": 3,
+   "economic": 1,
+   "machine_learning": 1,
+   "meta_analysis": 1
+  },
+  "Angiotensin Receptor Antagonists": {
+   "_n": 16,
+   "cross_sectional": 1,
+   "narrative_review": 2,
+   "transcriptomics": 1,
+   "animal_model": 1,
+   "meta_analysis": 5,
+   "cohort": 3,
+   "rct": 3
+  },
+  "Diabetes, Gestational": {
+   "_n": 18,
+   "imaging": 1,
+   "cohort": 8,
+   "cross_sectional": 3,
+   "machine_learning": 1,
+   "qualitative": 3,
+   "in_vitro": 1
+  },
+  "Pulmonary Artery": {
+   "_n": 52,
+   "cohort": 13,
+   "animal_model": 16,
+   "microbiome": 1,
+   "single_cell": 2,
+   "transcriptomics": 5,
+   "meta_analysis": 4,
+   "imaging": 7,
+   "narrative_review": 2,
+   "machine_learning": 3,
+   "metabolomics": 1,
+   "rct": 2,
+   "in_vitro": 2,
+   "cross_sectional": 1
+  },
+  "Signal Transduction": {
+   "_n": 18,
+   "in_vitro": 4,
+   "animal_model": 15,
+   "narrative_review": 2,
+   "rct": 1,
+   "cross_sectional": 1
+  },
+  "Vascular Stiffness": {
+   "_n": 20,
+   "narrative_review": 1,
+   "cohort": 6,
+   "cross_sectional": 6,
+   "imaging": 3,
+   "animal_model": 2,
+   "digital_health": 1
+  },
+  "Vascular Remodeling": {
+   "_n": 30,
+   "in_vitro": 2,
+   "proteomics": 2,
+   "animal_model": 26,
+   "single_cell": 2,
+   "transcriptomics": 8,
+   "imaging": 3,
+   "metabolomics": 2,
+   "multiomics": 1,
+   "narrative_review": 1,
+   "gwas": 1
+  },
+  "Muscle, Smooth, Vascular": {
+   "_n": 16,
+   "in_vitro": 4,
+   "proteomics": 2,
+   "animal_model": 14,
+   "transcriptomics": 3,
+   "imaging": 1,
+   "narrative_review": 1,
+   "single_cell": 1,
+   "gwas": 1
+  },
+  "Hemodynamics": {
+   "_n": 17,
+   "cohort": 6,
+   "imaging": 3,
+   "rct": 3,
+   "cross_sectional": 1,
+   "narrative_review": 1,
+   "animal_model": 1
+  },
+  "Obesity": {
+   "_n": 62,
+   "metabolomics": 3,
+   "cohort": 14,
+   "cross_sectional": 23,
+   "transcriptomics": 1,
+   "animal_model": 4,
+   "rct": 4,
+   "mendelian_randomization": 2,
+   "machine_learning": 2,
+   "narrative_review": 3,
+   "microbiome": 2,
+   "meta_analysis": 6,
+   "in_vitro": 1,
+   "imaging": 4
+  },
+  "Blood Pressure Determination": {
+   "_n": 29,
+   "digital_health": 4,
+   "imaging": 1,
+   "meta_analysis": 3,
+   "cohort": 4,
+   "machine_learning": 2,
+   "cross_sectional": 5,
+   "narrative_review": 5,
+   "rct": 3,
+   "qualitative": 1
+  },
+  "Blood Glucose": {
+   "_n": 27,
+   "economic": 4,
+   "cohort": 12,
+   "cross_sectional": 11,
+   "mendelian_randomization": 2,
+   "machine_learning": 1,
+   "meta_analysis": 2,
+   "rct": 1,
+   "gwas": 1
+  },
+  "Triglycerides": {
+   "_n": 25,
+   "economic": 4,
+   "cohort": 11,
+   "cross_sectional": 11,
+   "mendelian_randomization": 1,
+   "machine_learning": 1,
+   "meta_analysis": 1,
+   "rct": 1,
+   "case_control": 1
+  },
+  "Arterial Pressure": {
+   "_n": 21,
+   "animal_model": 5,
+   "cohort": 6,
+   "meta_analysis": 3,
+   "cross_sectional": 2,
+   "imaging": 1,
+   "machine_learning": 1,
+   "narrative_review": 4,
+   "rct": 1
+  },
+  "Telemedicine": {
+   "_n": 18,
+   "cohort": 6,
+   "cross_sectional": 1,
+   "digital_health": 16,
+   "rct": 8,
+   "meta_analysis": 5,
+   "qualitative": 4
+  },
+  "Inflammation": {
+   "_n": 32,
+   "cohort": 4,
+   "cross_sectional": 8,
+   "animal_model": 8,
+   "case_control": 2,
+   "machine_learning": 1,
+   "rct": 1,
+   "microbiome": 2,
+   "narrative_review": 3,
+   "transcriptomics": 1,
+   "mendelian_randomization": 1,
+   "in_vitro": 1
+  },
+  "Essential Hypertension": {
+   "_n": 30,
+   "gwas": 4,
+   "mendelian_randomization": 2,
+   "imaging": 2,
+   "rct": 3,
+   "narrative_review": 3,
+   "cross_sectional": 4,
+   "cohort": 4,
+   "transcriptomics": 1,
+   "proteomics": 1,
+   "case_control": 2,
+   "meta_analysis": 1,
+   "metabolomics": 1,
+   "epigenetics": 1
+  },
+  "Amlodipine": {
+   "_n": 20,
+   "rct": 9,
+   "cohort": 6,
+   "meta_analysis": 1,
+   "animal_model": 1,
+   "narrative_review": 1,
+   "cross_sectional": 1
+  },
+  "Endothelial Cells": {
+   "_n": 17,
+   "animal_model": 13,
+   "transcriptomics": 6,
+   "single_cell": 4,
+   "spatial": 1,
+   "in_vitro": 2
+  },
+  "Medication Adherence": {
+   "_n": 34,
+   "cohort": 11,
+   "narrative_review": 1,
+   "cross_sectional": 16,
+   "meta_analysis": 5,
+   "qualitative": 3,
+   "digital_health": 2,
+   "rct": 2
+  },
+  "Cognitive Dysfunction": {
+   "_n": 24,
+   "cross_sectional": 6,
+   "cohort": 5,
+   "rct": 6,
+   "imaging": 1,
+   "meta_analysis": 1,
+   "animal_model": 3,
+   "case_control": 1,
+   "metabolomics": 1,
+   "proteomics": 1,
+   "economic": 1,
+   "digital_health": 1,
+   "machine_learning": 1,
+   "narrative_review": 1
+  },
+  "Hypoxia": {
+   "_n": 26,
+   "animal_model": 17,
+   "imaging": 1,
+   "narrative_review": 2,
+   "cohort": 3,
+   "rct": 1,
+   "proteomics": 1,
+   "transcriptomics": 5,
+   "metabolomics": 2,
+   "multiomics": 1
+  },
+  "MicroRNAs": {
+   "_n": 18,
+   "animal_model": 6,
+   "transcriptomics": 3,
+   "in_vitro": 2,
+   "cross_sectional": 1,
+   "proteomics": 1,
+   "narrative_review": 2,
+   "cohort": 2,
+   "machine_learning": 1
+  },
+  "Polymorphism, Single Nucleotide": {
+   "_n": 18,
+   "case_control": 5,
+   "meta_analysis": 3,
+   "gwas": 7,
+   "mendelian_randomization": 3,
+   "cohort": 2,
+   "animal_model": 1,
+   "epigenetics": 1,
+   "transcriptomics": 1,
+   "cross_sectional": 1
+  },
+  "Angiotensin II": {
+   "_n": 19,
+   "animal_model": 17,
+   "cohort": 1,
+   "case_control": 1,
+   "in_vitro": 2,
+   "metabolomics": 1,
+   "cross_sectional": 1
+  },
+  "Primary Health Care": {
+   "_n": 24,
+   "qualitative": 4,
+   "digital_health": 1,
+   "cohort": 6,
+   "rct": 2,
+   "economic": 1,
+   "cross_sectional": 7,
+   "machine_learning": 1,
+   "meta_analysis": 1
+  },
+  "Metabolic Syndrome": {
+   "_n": 18,
+   "animal_model": 2,
+   "cohort": 9,
+   "cross_sectional": 6,
+   "case_control": 1,
+   "imaging": 1,
+   "narrative_review": 1,
+   "meta_analysis": 1,
+   "rct": 2
+  },
+  "Exercise": {
+   "_n": 42,
+   "rct": 10,
+   "cohort": 6,
+   "cross_sectional": 14,
+   "qualitative": 2,
+   "meta_analysis": 5,
+   "narrative_review": 2,
+   "machine_learning": 1,
+   "animal_model": 1,
+   "mendelian_randomization": 1
+  }
+ }
+}

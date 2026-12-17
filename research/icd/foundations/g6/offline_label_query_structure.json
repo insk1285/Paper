@@ -1,0 +1,162 @@
+{
+  "by_chapter": {
+    "I": {
+      "clean": 0.5353,
+      "missing_or_error": 0.1176,
+      "n": 170,
+      "no_hits_notice": 0.0882,
+      "phrase_not_found": 0.2588
+    },
+    "II": {
+      "clean": 0.2993,
+      "missing_or_error": 0.1314,
+      "n": 137,
+      "no_hits_notice": 0.0803,
+      "phrase_not_found": 0.4891
+    },
+    "III": {
+      "clean": 0.4118,
+      "missing_or_error": 0.1176,
+      "n": 34,
+      "no_hits_notice": 0.2059,
+      "phrase_not_found": 0.2647
+    },
+    "IV": {
+      "clean": 0.4384,
+      "missing_or_error": 0.1096,
+      "n": 73,
+      "no_hits_notice": 0.137,
+      "phrase_not_found": 0.3151
+    },
+    "IX": {
+      "clean": 0.5132,
+      "missing_or_error": 0.1316,
+      "n": 76,
+      "no_hits_notice": 0.0658,
+      "phrase_not_found": 0.2895
+    },
+    "V": {
+      "clean": 0.5,
+      "missing_or_error": 0.1282,
+      "n": 78,
+      "no_hits_notice": 0.1026,
+      "phrase_not_found": 0.2692
+    },
+    "VI": {
+      "clean": 0.4412,
+      "missing_or_error": 0.1471,
+      "n": 68,
+      "no_hits_notice": 0.0588,
+      "phrase_not_found": 0.3529
+    },
+    "VII": {
+      "clean": 0.4468,
+      "missing_or_error": 0.1064,
+      "n": 47,
+      "no_hits_notice": 0.0213,
+      "phrase_not_found": 0.4255
+    },
+    "VIII": {
+      "clean": 0.3333,
+      "missing_or_error": 0.125,
+      "n": 24,
+      "no_hits_notice": 0.0417,
+      "phrase_not_found": 0.5
+    },
+    "X": {
+      "clean": 0.5469,
+      "missing_or_error": 0.125,
+      "n": 64,
+      "no_hits_notice": 0.0469,
+      "phrase_not_found": 0.2812
+    },
+    "XI": {
+      "clean": 0.5278,
+      "missing_or_error": 0.1111,
+      "n": 72,
+      "no_hits_notice": 0.0556,
+      "phrase_not_found": 0.3056
+    },
+    "XII": {
+      "clean": 0.5417,
+      "missing_or_error": 0.1389,
+      "n": 72,
+      "no_hits_notice": 0.0556,
+      "phrase_not_found": 0.2639
+    },
+    "XIII": {
+      "clean": 0.3797,
+      "missing_or_error": 0.1266,
+      "n": 79,
+      "no_hits_notice": 0.1139,
+      "phrase_not_found": 0.3797
+    },
+    "XIV": {
+      "clean": 0.3171,
+      "missing_or_error": 0.122,
+      "n": 82,
+      "no_hits_notice": 0.0854,
+      "phrase_not_found": 0.4756
+    },
+    "XV": {
+      "clean": 0.3684,
+      "missing_or_error": 0.1316,
+      "n": 76,
+      "no_hits_notice": 0.0526,
+      "phrase_not_found": 0.4474
+    },
+    "XVI": {
+      "clean": 0.1525,
+      "missing_or_error": 0.1017,
+      "n": 59,
+      "no_hits_notice": 0.0847,
+      "phrase_not_found": 0.661
+    },
+    "XVII": {
+      "clean": 0.2529,
+      "missing_or_error": 0.1379,
+      "n": 87,
+      "no_hits_notice": 0.046,
+      "phrase_not_found": 0.5632
+    }
+  },
+  "by_label_type": {
+    "residual_label": {
+      "clean": 0.182,
+      "missing_or_error": 0.1336,
+      "n": 434,
+      "no_hits_notice": 0.0991,
+      "phrase_not_found": 0.5853
+    },
+    "specific_label": {
+      "clean": 0.5359,
+      "missing_or_error": 0.1204,
+      "n": 864,
+      "no_hits_notice": 0.0683,
+      "phrase_not_found": 0.2755
+    }
+  },
+  "disease_categories": 1298,
+  "note": "phrase_not_found and no_hits_notice are recorded as 0 in the legacy count table; they are query artifacts, not evidence of absent literature.",
+  "status_counts": {
+    "clean": 542,
+    "mesh_mapped:clean": 204,
+    "mesh_mapped:missing_or_error": 27,
+    "mesh_mapped:no_hits_notice": 2,
+    "missing_or_error": 162,
+    "no_hits_notice": 102,
+    "no_mesh_mapping:clean": 338,
+    "no_mesh_mapping:missing_or_error": 135,
+    "no_mesh_mapping:no_hits_notice": 100,
+    "no_mesh_mapping:phrase_not_found": 492,
+    "phrase_not_found": 492,
+    "residual_label:clean": 79,
+    "residual_label:missing_or_error": 58,
+    "residual_label:no_hits_notice": 43,
+    "residual_label:phrase_not_found": 254,
+    "specific_label:clean": 463,
+    "specific_label:missing_or_error": 104,
+    "specific_label:no_hits_notice": 59,
+    "specific_label:phrase_not_found": 238
+  }
+}

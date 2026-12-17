@@ -1,0 +1,3414 @@
+{
+ "version": "deep5-v2",
+ "disease": "CKD",
+ "label": "Chronic kidney disease",
+ "icd": "N18",
+ "mesh": [
+  "Renal Insufficiency, Chronic"
+ ],
+ "family": [
+  "Kidney Failure, Chronic"
+ ],
+ "papers": 2014,
+ "with_abstract": 2013,
+ "papers_with_remaining_gap": 266,
+ "remaining_gap_share": 0.132,
+ "methods": {
+  "cohort": 586,
+  "cross_sectional": 285,
+  "narrative_review": 202,
+  "animal_model": 167,
+  "rct": 154,
+  "meta_analysis": 117,
+  "imaging": 91,
+  "machine_learning": 63,
+  "qualitative": 59,
+  "transcriptomics": 54,
+  "in_vitro": 51,
+  "economic": 47,
+  "microbiome": 47,
+  "digital_health": 22,
+  "case_control": 22,
+  "mendelian_randomization": 21,
+  "metabolomics": 18,
+  "gwas": 16,
+  "single_cell": 15,
+  "proteomics": 14,
+  "multiomics": 12,
+  "pharmacoepi": 9,
+  "epigenetics": 4,
+  "spatial": 2
+ },
+ "subheadings": {
+  "therapy": 754,
+  "complications": 647,
+  "epidemiology": 433,
+  "physiopathology": 365,
+  "diagnosis": 297,
+  "mortality": 268,
+  "blood": 268,
+  "etiology": 222,
+  "drug therapy": 207,
+  "metabolism": 196,
+  "pathology": 176,
+  "surgery": 135,
+  "psychology": 122,
+  "genetics": 96,
+  "chemically induced": 52,
+  "urine": 49,
+  "prevention & control": 45,
+  "immunology": 38,
+  "diet therapy": 34,
+  "diagnostic imaging": 33,
+  "economics": 31,
+  "ethnology": 25,
+  "microbiology": 23,
+  "veterinary": 11,
+  "nursing": 9,
+  "enzymology": 7,
+  "classification": 4,
+  "rehabilitation": 3,
+  "virology": 3,
+  "congenital": 2
+ },
+ "contexts": {
+  "Renal Dialysis": 384,
+  "Kidney": 159,
+  "Kidney Transplantation": 152,
+  "Cardiovascular Diseases": 127,
+  "Diabetes Mellitus, Type 2": 110,
+  "Peritoneal Dialysis": 84,
+  "Acute Kidney Injury": 72,
+  "Glomerular Filtration Rate": 71,
+  "Diabetic Nephropathies": 63,
+  "Hypertension": 49,
+  "Heart Failure": 47,
+  "Quality of Life": 45,
+  "Arteriovenous Shunt, Surgical": 43,
+  "Inflammation": 38,
+  "Sodium-Glucose Transporter 2 Inhibitors": 37,
+  "Postoperative Complications": 35,
+  "Graft Rejection": 34,
+  "Vascular Calcification": 29,
+  "Diet": 27,
+  "Frailty": 27,
+  "Coronary Artery Disease": 25,
+  "Cognitive Dysfunction": 25,
+  "Obesity": 24,
+  "Health Services Accessibility": 24,
+  "Anemia": 23,
+  "COVID-19": 23,
+  "Blood Glucose": 22,
+  "Machine Learning": 21,
+  "Diabetes Mellitus": 21,
+  "Nutritional Status": 20,
+  "Renal Replacement Therapy": 20,
+  "Sarcopenia": 20,
+  "Blood Pressure": 19,
+  "Hypoglycemic Agents": 19,
+  "Tissue and Organ Procurement": 19,
+  "Health Knowledge, Attitudes, Practice": 18,
+  "Creatinine": 18,
+  "Diabetes Mellitus, Type 1": 18,
+  "Mineralocorticoid Receptor Antagonists": 18,
+  "Gastrointestinal Microbiome": 18,
+  "Exercise": 18,
+  "Catheterization, Central Venous": 17,
+  "Drugs, Chinese Herbal": 17,
+  "Naphthyridines": 17,
+  "Global Burden of Disease": 17,
+  "Catheters, Indwelling": 16,
+  "Nephrology": 16,
+  "Albuminuria": 16,
+  "Depression": 16,
+  "Atrial Fibrillation": 16,
+  "Hyperparathyroidism, Secondary": 15,
+  "Living Donors": 15,
+  "Patient Education as Topic": 15,
+  "Kidney Diseases": 15,
+  "Tissue Donors": 15,
+  "Healthcare Disparities": 15,
+  "Triglycerides": 15,
+  "Waiting Lists": 14,
+  "Hemodialysis, Home": 14,
+  "Immunosuppressive Agents": 14
+ },
+ "populations": {
+  "older": 1087,
+  "child": 170,
+  "pregnancy": 16
+ },
+ "method_growth": [
+  {
+   "method": "meta_analysis",
+   "2016_2020": 0,
+   "2021_2025": 117,
+   "fold": null
+  },
+  {
+   "method": "rct",
+   "2016_2020": 0,
+   "2021_2025": 154,
+   "fold": null
+  },
+  {
+   "method": "cohort",
+   "2016_2020": 0,
+   "2021_2025": 586,
+   "fold": null
+  },
+  {
+   "method": "case_control",
+   "2016_2020": 0,
+   "2021_2025": 22,
+   "fold": null
+  },
+  {
+   "method": "cross_sectional",
+   "2016_2020": 0,
+   "2021_2025": 285,
+   "fold": null
+  },
+  {
+   "method": "gwas",
+   "2016_2020": 0,
+   "2021_2025": 16,
+   "fold": null
+  },
+  {
+   "method": "mendelian_randomization",
+   "2016_2020": 0,
+   "2021_2025": 21,
+   "fold": null
+  },
+  {
+   "method": "transcriptomics",
+   "2016_2020": 0,
+   "2021_2025": 54,
+   "fold": null
+  },
+  {
+   "method": "proteomics",
+   "2016_2020": 0,
+   "2021_2025": 14,
+   "fold": null
+  },
+  {
+   "method": "metabolomics",
+   "2016_2020": 0,
+   "2021_2025": 18,
+   "fold": null
+  },
+  {
+   "method": "single_cell",
+   "2016_2020": 0,
+   "2021_2025": 15,
+   "fold": null
+  },
+  {
+   "method": "spatial",
+   "2016_2020": 0,
+   "2021_2025": 2,
+   "fold": null
+  },
+  {
+   "method": "microbiome",
+   "2016_2020": 0,
+   "2021_2025": 47,
+   "fold": null
+  },
+  {
+   "method": "epigenetics",
+   "2016_2020": 0,
+   "2021_2025": 4,
+   "fold": null
+  },
+  {
+   "method": "multiomics",
+   "2016_2020": 0,
+   "2021_2025": 12,
+   "fold": null
+  },
+  {
+   "method": "machine_learning",
+   "2016_2020": 0,
+   "2021_2025": 63,
+   "fold": null
+  },
+  {
+   "method": "imaging",
+   "2016_2020": 0,
+   "2021_2025": 91,
+   "fold": null
+  },
+  {
+   "method": "animal_model",
+   "2016_2020": 0,
+   "2021_2025": 167,
+   "fold": null
+  },
+  {
+   "method": "in_vitro",
+   "2016_2020": 0,
+   "2021_2025": 51,
+   "fold": null
+  },
+  {
+   "method": "qualitative",
+   "2016_2020": 0,
+   "2021_2025": 59,
+   "fold": null
+  },
+  {
+   "method": "economic",
+   "2016_2020": 0,
+   "2021_2025": 47,
+   "fold": null
+  },
+  {
+   "method": "digital_health",
+   "2016_2020": 0,
+   "2021_2025": 22,
+   "fold": null
+  },
+  {
+   "method": "pharmacoepi",
+   "2016_2020": 0,
+   "2021_2025": 9,
+   "fold": null
+  }
+ ],
+ "holes_subheading_x_method": [
+  {
+   "row": "epidemiology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 35.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 11.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 11.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 11.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 10.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "blood",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 7.9,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnosis",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 7.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "rct",
+   "observed": 0,
+   "expected": 7.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 7.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 6.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 6.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "metabolism",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 5.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 5.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "therapy",
+   "method": "proteomics",
+   "observed": 0,
+   "expected": 5.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "complications",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 5.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "economics",
+   "method": "cross_sectional",
+   "observed": 0,
+   "expected": 4.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "genetics",
+   "method": "imaging",
+   "observed": 0,
+   "expected": 4.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "pathology",
+   "method": "economic",
+   "observed": 0,
+   "expected": 4.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "transcriptomics",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "diagnostic imaging",
+   "method": "narrative_review",
+   "observed": 0,
+   "expected": 3.3,
+   "ratio": 0.0
+  },
+  {
+   "row": "epidemiology",
+   "method": "single_cell",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "surgery",
+   "method": "economic",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "psychology",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "mortality",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 22.2,
+   "ratio": 0.045
+  },
+  {
+   "row": "metabolism",
+   "method": "rct",
+   "observed": 1,
+   "expected": 15.0,
+   "ratio": 0.067
+  },
+  {
+   "row": "pathology",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 10.2,
+   "ratio": 0.098
+  },
+  {
+   "row": "therapy",
+   "method": "transcriptomics",
+   "observed": 2,
+   "expected": 20.2,
+   "ratio": 0.099
+  },
+  {
+   "row": "therapy",
+   "method": "mendelian_randomization",
+   "observed": 1,
+   "expected": 7.9,
+   "ratio": 0.127
+  },
+  {
+   "row": "mortality",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 7.9,
+   "ratio": 0.127
+  },
+  {
+   "row": "pathology",
+   "method": "rct",
+   "observed": 2,
+   "expected": 13.5,
+   "ratio": 0.149
+  },
+  {
+   "row": "etiology",
+   "method": "qualitative",
+   "observed": 1,
+   "expected": 6.5,
+   "ratio": 0.154
+  },
+  {
+   "row": "therapy",
+   "method": "in_vitro",
+   "observed": 3,
+   "expected": 19.1,
+   "ratio": 0.157
+  },
+  {
+   "row": "therapy",
+   "method": "gwas",
+   "observed": 1,
+   "expected": 6.0,
+   "ratio": 0.167
+  },
+  {
+   "row": "therapy",
+   "method": "animal_model",
+   "observed": 11,
+   "expected": 62.5,
+   "ratio": 0.176
+  },
+  {
+   "row": "therapy",
+   "method": "single_cell",
+   "observed": 1,
+   "expected": 5.6,
+   "ratio": 0.178
+  },
+  {
+   "row": "mortality",
+   "method": "narrative_review",
+   "observed": 5,
+   "expected": 26.9,
+   "ratio": 0.186
+  },
+  {
+   "row": "blood",
+   "method": "narrative_review",
+   "observed": 5,
+   "expected": 26.9,
+   "ratio": 0.186
+  },
+  {
+   "row": "chemically induced",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 5.2,
+   "ratio": 0.192
+  },
+  {
+   "row": "epidemiology",
+   "method": "economic",
+   "observed": 2,
+   "expected": 10.1,
+   "ratio": 0.198
+  },
+  {
+   "row": "diagnosis",
+   "method": "animal_model",
+   "observed": 5,
+   "expected": 24.6,
+   "ratio": 0.203
+  },
+  {
+   "row": "urine",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.203
+  },
+  {
+   "row": "complications",
+   "method": "single_cell",
+   "observed": 1,
+   "expected": 4.8,
+   "ratio": 0.208
+  },
+  {
+   "row": "epidemiology",
+   "method": "digital_health",
+   "observed": 1,
+   "expected": 4.7,
+   "ratio": 0.211
+  },
+  {
+   "row": "metabolism",
+   "method": "economic",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.219
+  },
+  {
+   "row": "complications",
+   "method": "proteomics",
+   "observed": 1,
+   "expected": 4.5,
+   "ratio": 0.222
+  },
+  {
+   "row": "metabolism",
+   "method": "cohort",
+   "observed": 13,
+   "expected": 57.0,
+   "ratio": 0.228
+  },
+  {
+   "row": "physiopathology",
+   "method": "economic",
+   "observed": 2,
+   "expected": 8.5,
+   "ratio": 0.235
+  },
+  {
+   "row": "pathology",
+   "method": "cross_sectional",
+   "observed": 6,
+   "expected": 24.9,
+   "ratio": 0.241
+  }
+ ],
+ "holes_context_x_method": [
+  {
+   "row": "Renal Dialysis",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 31.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Kidney Transplantation",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 12.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 10.5,
+   "ratio": 0.0
+  },
+  {
+   "row": "Renal Dialysis",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 9.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus, Type 2",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 9.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Peritoneal Dialysis",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 7.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetic Nephropathies",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 5.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Renal Dialysis",
+   "method": "mendelian_randomization",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Cardiovascular Diseases",
+   "method": "machine_learning",
+   "observed": 0,
+   "expected": 4.0,
+   "ratio": 0.0
+  },
+  {
+   "row": "Kidney Transplantation",
+   "method": "in_vitro",
+   "observed": 0,
+   "expected": 3.8,
+   "ratio": 0.0
+  },
+  {
+   "row": "Quality of Life",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.7,
+   "ratio": 0.0
+  },
+  {
+   "row": "Arteriovenous Shunt, Surgical",
+   "method": "animal_model",
+   "observed": 0,
+   "expected": 3.6,
+   "ratio": 0.0
+  },
+  {
+   "row": "Renal Dialysis",
+   "method": "metabolomics",
+   "observed": 0,
+   "expected": 3.4,
+   "ratio": 0.0
+  },
+  {
+   "row": "Diabetes Mellitus, Type 2",
+   "method": "qualitative",
+   "observed": 0,
+   "expected": 3.2,
+   "ratio": 0.0
+  },
+  {
+   "row": "Renal Dialysis",
+   "method": "gwas",
+   "observed": 0,
+   "expected": 3.1,
+   "ratio": 0.0
+  },
+  {
+   "row": "Renal Dialysis",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 10.3,
+   "ratio": 0.097
+  },
+  {
+   "row": "Acute Kidney Injury",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 10.2,
+   "ratio": 0.098
+  },
+  {
+   "row": "Glomerular Filtration Rate",
+   "method": "narrative_review",
+   "observed": 1,
+   "expected": 7.1,
+   "ratio": 0.14
+  },
+  {
+   "row": "Arteriovenous Shunt, Surgical",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 6.1,
+   "ratio": 0.164
+  },
+  {
+   "row": "Glomerular Filtration Rate",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 5.9,
+   "ratio": 0.17
+  },
+  {
+   "row": "Mineralocorticoid Receptor Antagonists",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 5.2,
+   "ratio": 0.191
+  },
+  {
+   "row": "Diabetes Mellitus, Type 2",
+   "method": "imaging",
+   "observed": 1,
+   "expected": 5.0,
+   "ratio": 0.201
+  },
+  {
+   "row": "Drugs, Chinese Herbal",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.202
+  },
+  {
+   "row": "Naphthyridines",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 4.9,
+   "ratio": 0.202
+  },
+  {
+   "row": "Graft Rejection",
+   "method": "cross_sectional",
+   "observed": 1,
+   "expected": 4.8,
+   "ratio": 0.208
+  },
+  {
+   "row": "Patient Education as Topic",
+   "method": "cohort",
+   "observed": 1,
+   "expected": 4.4,
+   "ratio": 0.229
+  },
+  {
+   "row": "Acute Kidney Injury",
+   "method": "meta_analysis",
+   "observed": 1,
+   "expected": 4.2,
+   "ratio": 0.239
+  },
+  {
+   "row": "Hypertension",
+   "method": "animal_model",
+   "observed": 1,
+   "expected": 4.1,
+   "ratio": 0.246
+  }
+ ],
+ "holes_population_x_method": [
+  {
+   "row": "older",
+   "method": "meta_analysis",
+   "observed": 11,
+   "expected": 63.1,
+   "ratio": 0.174
+  },
+  {
+   "row": "child",
+   "method": "machine_learning",
+   "observed": 1,
+   "expected": 5.3,
+   "ratio": 0.188
+  },
+  {
+   "row": "child",
+   "method": "meta_analysis",
+   "observed": 2,
+   "expected": 9.9,
+   "ratio": 0.203
+  },
+  {
+   "row": "child",
+   "method": "transcriptomics",
+   "observed": 1,
+   "expected": 4.6,
+   "ratio": 0.219
+  },
+  {
+   "row": "older",
+   "method": "single_cell",
+   "observed": 2,
+   "expected": 8.1,
+   "ratio": 0.247
+  }
+ ],
+ "author_gap_by_facet": [
+  {
+   "facet": "m:meta_analysis",
+   "papers": 117,
+   "with_gap": 28,
+   "share": 0.239,
+   "vs_disease": 1.81,
+   "examples": [
+    {
+     "pmid": "38925323",
+     "year": "2025",
+     "sentence": "Future studies should employ standardized methods, explore new assessment tools, and prioritize longitudinal assessments to advance our understanding and management of olfactory dysfunctions in this population."
+    },
+    {
+     "pmid": "39117096",
+     "year": "2025",
+     "sentence": "However, the participation of these countries in randomized controlled trials (RCTs) remains uncertain."
+    },
+    {
+     "pmid": "39614034",
+     "year": "2025",
+     "sentence": "However, their role in preventing thromboembolic events remains uncertain, highlighting the need for further research, especially in patients with advanced CKD and kidney failure."
+    },
+    {
+     "pmid": "39763170",
+     "year": "2025",
+     "sentence": "Prediction Intervals confirmed CKD prevalence in India in future studies will fall between 2.64% and 30.17%."
+    },
+    {
+     "pmid": "39778610",
+     "year": "2025",
+     "sentence": "While promising, these findings require further validation in large well controlled clinical studies."
+    },
+    {
+     "pmid": "39812436",
+     "year": "2025",
+     "sentence": "The study revealed that musculoskeletal disorders are a considerable concern within the CKD population but are insufficiently explored among ESKD patients."
+    }
+   ]
+  },
+  {
+   "facet": "m:qualitative",
+   "papers": 59,
+   "with_gap": 12,
+   "share": 0.203,
+   "vs_disease": 1.54,
+   "examples": [
+    {
+     "pmid": "39833615",
+     "year": "2025",
+     "sentence": "However, larger studies are warranted along with qualitative studies to examine the complete impacts of APD on HRQoL among pediatric patients with stage 5 CKD and their families."
+    },
+    {
+     "pmid": "40505638",
+     "year": "2025",
+     "sentence": "Very few studies have described patient and caregiver involvement in the identification and design of interventions for research in CKD."
+    },
+    {
+     "pmid": "40802428",
+     "year": "2025",
+     "sentence": "the study identified that elderly women have limited knowledge about the conservative treatment of chronic kidney disease, influenced by social, economic and educational barriers."
+    },
+    {
+     "pmid": "41231885",
+     "year": "2025",
+     "sentence": "Key barriers to CKD care included patient misconceptions, low patient and healthcare provider awareness, shortage of health workforce, knowledge gaps among junior healthcare providers, limited resources, high out-of-pocket costs, absence of registries for CKD, weak referral systems, inconsistent acc"
+    },
+    {
+     "pmid": "39626453",
+     "year": "2025",
+     "sentence": "Future work should address healthcare disparities and improve palliative care discussions, including virtual advance directives."
+    },
+    {
+     "pmid": "39865407",
+     "year": "2025",
+     "sentence": "Future research should explore cost-effective methods for personalised sick day management plans."
+    }
+   ]
+  },
+  {
+   "facet": "m:rct",
+   "papers": 154,
+   "with_gap": 31,
+   "share": 0.201,
+   "vs_disease": 1.52,
+   "examples": [
+    {
+     "pmid": "39117096",
+     "year": "2025",
+     "sentence": "However, the participation of these countries in randomized controlled trials (RCTs) remains uncertain."
+    },
+    {
+     "pmid": "39611277",
+     "year": "2025",
+     "sentence": "Pragmatic studies are needed to inform the efficacy and safety of incremental hemodialysis as a personalized dialysis regimen, and could inform its consideration as a conservation strategy during times of supply shortages."
+    },
+    {
+     "pmid": "39614034",
+     "year": "2025",
+     "sentence": "However, their role in preventing thromboembolic events remains uncertain, highlighting the need for further research, especially in patients with advanced CKD and kidney failure."
+    },
+    {
+     "pmid": "39833615",
+     "year": "2025",
+     "sentence": "However, larger studies are warranted along with qualitative studies to examine the complete impacts of APD on HRQoL among pediatric patients with stage 5 CKD and their families."
+    },
+    {
+     "pmid": "39835591",
+     "year": "2025",
+     "sentence": "Further longitudinal studies are needed to confirm these findings and evaluate long-term outcomes."
+    },
+    {
+     "pmid": "39863261",
+     "year": "2025",
+     "sentence": "However, the extrapolation of these findings to those with chronic kidney disease (CKD) is uncertain."
+    }
+   ]
+  },
+  {
+   "facet": "m:narrative_review",
+   "papers": 201,
+   "with_gap": 40,
+   "share": 0.199,
+   "vs_disease": 1.51,
+   "examples": [
+    {
+     "pmid": "38942339",
+     "year": "2025",
+     "sentence": "Although it is evident that low levels of HL are associated with poor clinical outcomes in end-stage renal disease, it is unclear how varying HL levels are associated with nutrition-specific adherence."
+    },
+    {
+     "pmid": "39608501",
+     "year": "2025",
+     "sentence": "Mitochondria-targeting therapeutic strategies using these approaches show the potential to stabilise or improve renal function, and clinical studies are needed to further confirm their safety and efficacy in human contexts."
+    },
+    {
+     "pmid": "39611279",
+     "year": "2025",
+     "sentence": "Limited studies suggest low muscle mass impacts CKD progression."
+    },
+    {
+     "pmid": "39676576",
+     "year": "2025",
+     "sentence": "Although these newer compounds might eventually improve phosphate management in CKD patients, enhancing adherence and reducing pill burden, future studies are required to elucidate the best treatment for hyperphosphatemia."
+    },
+    {
+     "pmid": "39760137",
+     "year": "2025",
+     "sentence": "Lack of consistent definitions, screening tools with differential subgroup validity, and insufficient evidence-base contribute to concerns about reliance on psychosocial factors in transplant listing decisions."
+    },
+    {
+     "pmid": "39809248",
+     "year": "2025",
+     "sentence": "The newer potassium binders have shown efficacy in lowering chronically elevated potassium levels in CKD and HF patients, offering an alternative to diuretics and other older agents such as sodium polystyrene sulfonate, which has significant adverse effects and limited evidence for chronic use."
+    }
+   ]
+  },
+  {
+   "facet": "q:genetics",
+   "papers": 96,
+   "with_gap": 17,
+   "share": 0.177,
+   "vs_disease": 1.34,
+   "examples": [
+    {
+     "pmid": "39393529",
+     "year": "2025",
+     "sentence": "However, little is known about the role of ALDH2 in CKD."
+    },
+    {
+     "pmid": "39556059",
+     "year": "2025",
+     "sentence": "However, further molecular biological experiments are required to confirm these findings."
+    },
+    {
+     "pmid": "39587987",
+     "year": "2025",
+     "sentence": "Myeloid-derived growth factor (MYDGF), a novel secreted protein, plays important roles in multiple cardiovascular diseases, but the function of MYDGF in tubular epithelial cells remains unknown."
+    },
+    {
+     "pmid": "39761974",
+     "year": "2025",
+     "sentence": "Together, these data revealed that arterial stiffness precedes vascular inflammatory responses in CKD mice and that the Runx2-NLRP3 axis orchestrates matrix stiffness and the VSMC inflammatory phenotype, which may contribute to the pathogenic role in arterial stiffness-related vascular inflammation "
+    },
+    {
+     "pmid": "39778778",
+     "year": "2025",
+     "sentence": "Whereas, whether it is implicated in renal tubular epithelial cell injury and kidney disease remains unexplored."
+    },
+    {
+     "pmid": "39826006",
+     "year": "2025",
+     "sentence": "Further longitudinal research is needed to validate these findings."
+    }
+   ]
+  },
+  {
+   "facet": "q:psychology",
+   "papers": 122,
+   "with_gap": 21,
+   "share": 0.172,
+   "vs_disease": 1.3,
+   "examples": [
+    {
+     "pmid": "39760137",
+     "year": "2025",
+     "sentence": "Lack of consistent definitions, screening tools with differential subgroup validity, and insufficient evidence-base contribute to concerns about reliance on psychosocial factors in transplant listing decisions."
+    },
+    {
+     "pmid": "39799543",
+     "year": "2025",
+     "sentence": "There was little evidence of symptom variability across centres, although in a small sub-analysis, psychosocial provision showed a weak negative correlation with depression symptoms."
+    },
+    {
+     "pmid": "39833615",
+     "year": "2025",
+     "sentence": "However, larger studies are warranted along with qualitative studies to examine the complete impacts of APD on HRQoL among pediatric patients with stage 5 CKD and their families."
+    },
+    {
+     "pmid": "39863263",
+     "year": "2025",
+     "sentence": "The lack of data on actual continued use of SPIRIT and low provider participation in acceptability survey."
+    },
+    {
+     "pmid": "40224525",
+     "year": "2025",
+     "sentence": "Further longitudinal research is necessary to establish causality and determine the efficacy of targeted dietary modifications in CKD patients with depression."
+    },
+    {
+     "pmid": "40773437",
+     "year": "2025",
+     "sentence": "Exercise training (n = 14) was the most common nonpharmacological approach studied, but few studies have explored other promising nonpharmacological approaches such as cognitive rehabilitation interventions."
+    }
+   ]
+  },
+  {
+   "facet": "q:metabolism",
+   "papers": 196,
+   "with_gap": 30,
+   "share": 0.153,
+   "vs_disease": 1.16,
+   "examples": [
+    {
+     "pmid": "39317262",
+     "year": "2025",
+     "sentence": "The regulation of this space is unclear, though it may differ from other organs due to the presence of the blood brain barrier."
+    },
+    {
+     "pmid": "39393529",
+     "year": "2025",
+     "sentence": "However, little is known about the role of ALDH2 in CKD."
+    },
+    {
+     "pmid": "39547397",
+     "year": "2025",
+     "sentence": "Despite the extensive efforts and numerous omics studies conducted on renal fibrosis, to date, no study has been undertaken to investigate the role of phosphorylated proteins in UUO models."
+    },
+    {
+     "pmid": "39587987",
+     "year": "2025",
+     "sentence": "Myeloid-derived growth factor (MYDGF), a novel secreted protein, plays important roles in multiple cardiovascular diseases, but the function of MYDGF in tubular epithelial cells remains unknown."
+    },
+    {
+     "pmid": "39608501",
+     "year": "2025",
+     "sentence": "Mitochondria-targeting therapeutic strategies using these approaches show the potential to stabilise or improve renal function, and clinical studies are needed to further confirm their safety and efficacy in human contexts."
+    },
+    {
+     "pmid": "39752406",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm these associations in diverse populations and to explore the underlying mechanisms."
+    }
+   ]
+  },
+  {
+   "facet": "q:therapy",
+   "papers": 753,
+   "with_gap": 112,
+   "share": 0.149,
+   "vs_disease": 1.13,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "38942339",
+     "year": "2025",
+     "sentence": "Although it is evident that low levels of HL are associated with poor clinical outcomes in end-stage renal disease, it is unclear how varying HL levels are associated with nutrition-specific adherence."
+    },
+    {
+     "pmid": "39067660",
+     "year": "2025",
+     "sentence": "Potential misclassification bias if pruritus is not clinically recognized, lack of information on pruritus intensity/severity, use of diagnostic codes for exposure and outcome diagnoses."
+    },
+    {
+     "pmid": "39091092",
+     "year": "2025",
+     "sentence": "Further research is required to validate and refine existing tools to establish standardized patient screening criteria and evaluation processes."
+    },
+    {
+     "pmid": "39389821",
+     "year": "2025",
+     "sentence": "Although thymectomy at time of parathyroidectomy did not appear to decrease recurrence, future studies should include extent of parathyroidectomy to determine impact of thymectomy on recurrence in secondary hyperparathyroidism."
+    },
+    {
+     "pmid": "39611277",
+     "year": "2025",
+     "sentence": "Pragmatic studies are needed to inform the efficacy and safety of incremental hemodialysis as a personalized dialysis regimen, and could inform its consideration as a conservation strategy during times of supply shortages."
+    }
+   ]
+  },
+  {
+   "facet": "q:pathology",
+   "papers": 176,
+   "with_gap": 26,
+   "share": 0.148,
+   "vs_disease": 1.12,
+   "examples": [
+    {
+     "pmid": "39097168",
+     "year": "2025",
+     "sentence": "However, the precise immunologic mechanisms driving AKI-to-CKD progression and development of these kidney diseases remain unclear, which hinders the development of novel therapeutic approaches."
+    },
+    {
+     "pmid": "39393529",
+     "year": "2025",
+     "sentence": "However, little is known about the role of ALDH2 in CKD."
+    },
+    {
+     "pmid": "39547397",
+     "year": "2025",
+     "sentence": "Despite the extensive efforts and numerous omics studies conducted on renal fibrosis, to date, no study has been undertaken to investigate the role of phosphorylated proteins in UUO models."
+    },
+    {
+     "pmid": "39587987",
+     "year": "2025",
+     "sentence": "Myeloid-derived growth factor (MYDGF), a novel secreted protein, plays important roles in multiple cardiovascular diseases, but the function of MYDGF in tubular epithelial cells remains unknown."
+    },
+    {
+     "pmid": "39608501",
+     "year": "2025",
+     "sentence": "Mitochondria-targeting therapeutic strategies using these approaches show the potential to stabilise or improve renal function, and clinical studies are needed to further confirm their safety and efficacy in human contexts."
+    },
+    {
+     "pmid": "39752925",
+     "year": "2025",
+     "sentence": "The role that hypertension plays in mediating these pathological changes is uncertain."
+    }
+   ]
+  },
+  {
+   "facet": "q:complications",
+   "papers": 646,
+   "with_gap": 93,
+   "share": 0.144,
+   "vs_disease": 1.09,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "38925323",
+     "year": "2025",
+     "sentence": "Future studies should employ standardized methods, explore new assessment tools, and prioritize longitudinal assessments to advance our understanding and management of olfactory dysfunctions in this population."
+    },
+    {
+     "pmid": "39067660",
+     "year": "2025",
+     "sentence": "Potential misclassification bias if pruritus is not clinically recognized, lack of information on pruritus intensity/severity, use of diagnostic codes for exposure and outcome diagnoses."
+    },
+    {
+     "pmid": "39074599",
+     "year": "2025",
+     "sentence": "Future randomized intervention trials are needed to identify whether a high dietary fiber intake translates into improved clinical outcomes in CKD."
+    },
+    {
+     "pmid": "39154888",
+     "year": "2025",
+     "sentence": "These findings support the need for further research on longitudinal changes in CAC as a possible aid to establishing prognosis among patients with kidney disease and to inform treatment."
+    },
+    {
+     "pmid": "39389821",
+     "year": "2025",
+     "sentence": "Although thymectomy at time of parathyroidectomy did not appear to decrease recurrence, future studies should include extent of parathyroidectomy to determine impact of thymectomy on recurrence in secondary hyperparathyroidism."
+    }
+   ]
+  },
+  {
+   "facet": "m:cohort",
+   "papers": 586,
+   "with_gap": 83,
+   "share": 0.142,
+   "vs_disease": 1.07,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "38925323",
+     "year": "2025",
+     "sentence": "Future studies should employ standardized methods, explore new assessment tools, and prioritize longitudinal assessments to advance our understanding and management of olfactory dysfunctions in this population."
+    },
+    {
+     "pmid": "39074599",
+     "year": "2025",
+     "sentence": "Future randomized intervention trials are needed to identify whether a high dietary fiber intake translates into improved clinical outcomes in CKD."
+    },
+    {
+     "pmid": "39154888",
+     "year": "2025",
+     "sentence": "These findings support the need for further research on longitudinal changes in CAC as a possible aid to establishing prognosis among patients with kidney disease and to inform treatment."
+    },
+    {
+     "pmid": "39389821",
+     "year": "2025",
+     "sentence": "Although thymectomy at time of parathyroidectomy did not appear to decrease recurrence, future studies should include extent of parathyroidectomy to determine impact of thymectomy on recurrence in secondary hyperparathyroidism."
+    },
+    {
+     "pmid": "39434445",
+     "year": "2025",
+     "sentence": "Interventional studies are needed to elucidate the role of vitamin K in persons with type 1 diabetes."
+    }
+   ]
+  },
+  {
+   "facet": "x:Acute Kidney Injury",
+   "papers": 72,
+   "with_gap": 10,
+   "share": 0.139,
+   "vs_disease": 1.05,
+   "examples": [
+    {
+     "pmid": "39097168",
+     "year": "2025",
+     "sentence": "However, the precise immunologic mechanisms driving AKI-to-CKD progression and development of these kidney diseases remain unclear, which hinders the development of novel therapeutic approaches."
+    },
+    {
+     "pmid": "39870554",
+     "year": "2026",
+     "sentence": "The panel concludes that the use of iodinated contrast media or group II gadolinium-based contrast agents should not be postponed in chronic kidney disease patients when clinically significant imaging studies are required."
+    },
+    {
+     "pmid": "39898256",
+     "year": "2025",
+     "sentence": "Conclusion: This study highlights a significant association between HS and renal dysfunction, emphasizing the need for further exploration of shared pathophysiological mechanisms."
+    },
+    {
+     "pmid": "40258360",
+     "year": "2025",
+     "sentence": "Further studies in a larger hospital cohort are necessary to elucidate these issues."
+    },
+    {
+     "pmid": "40771619",
+     "year": "2025",
+     "sentence": "This \"AKI to CKD transition\" is incompletely understood at a cellular level and there is a pressing need to identify the basic mechanisms of successful recovery from AKI and to develop therapeutic interventions to prevent the AKI to CKD transition."
+    },
+    {
+     "pmid": "39110280",
+     "year": "2025",
+     "sentence": "Although the exact therapeutic mechanism of ncRNAs remains uncertain, their value in treatment has been studied in clinical trials."
+    }
+   ]
+  },
+  {
+   "facet": "x:Kidney",
+   "papers": 159,
+   "with_gap": 22,
+   "share": 0.138,
+   "vs_disease": 1.05,
+   "examples": [
+    {
+     "pmid": "39809657",
+     "year": "2025",
+     "sentence": "The data suggests syndecan-1 could be a potential biomarker for assessing donor kidney quality, although its implications on recipient outcomes require further study."
+    },
+    {
+     "pmid": "39826006",
+     "year": "2025",
+     "sentence": "Further longitudinal research is needed to validate these findings."
+    },
+    {
+     "pmid": "39850482",
+     "year": "2024",
+     "sentence": "Larger, multi-center studies are needed to validate these findings and explore additional factors that may impact the management of DKA in patients with CKD."
+    },
+    {
+     "pmid": "40093417",
+     "year": "2025",
+     "sentence": "These findings suggest a potential protective effect of ABC on kidney function, highlighting the need for further large-scale, long-term randomized controlled trials to confirm these results."
+    },
+    {
+     "pmid": "40554574",
+     "year": "2025",
+     "sentence": "The interplay between phenotypes at SHROOM3 and SLC34A1 and the role of thyroid function as a genetic effect modifier warrant further investigations."
+    },
+    {
+     "pmid": "40622935",
+     "year": "2025",
+     "sentence": "Although ribosome biogenesis has been reported to be increased in several kidney diseases, its role in renal fibrosis remains unclear."
+    }
+   ]
+  },
+  {
+   "facet": "m:animal_model",
+   "papers": 167,
+   "with_gap": 23,
+   "share": 0.138,
+   "vs_disease": 1.04,
+   "examples": [
+    {
+     "pmid": "39317262",
+     "year": "2025",
+     "sentence": "The regulation of this space is unclear, though it may differ from other organs due to the presence of the blood brain barrier."
+    },
+    {
+     "pmid": "39393529",
+     "year": "2025",
+     "sentence": "However, little is known about the role of ALDH2 in CKD."
+    },
+    {
+     "pmid": "39547397",
+     "year": "2025",
+     "sentence": "Despite the extensive efforts and numerous omics studies conducted on renal fibrosis, to date, no study has been undertaken to investigate the role of phosphorylated proteins in UUO models."
+    },
+    {
+     "pmid": "39587987",
+     "year": "2025",
+     "sentence": "Myeloid-derived growth factor (MYDGF), a novel secreted protein, plays important roles in multiple cardiovascular diseases, but the function of MYDGF in tubular epithelial cells remains unknown."
+    },
+    {
+     "pmid": "39752925",
+     "year": "2025",
+     "sentence": "The role that hypertension plays in mediating these pathological changes is uncertain."
+    },
+    {
+     "pmid": "39761974",
+     "year": "2025",
+     "sentence": "Together, these data revealed that arterial stiffness precedes vascular inflammatory responses in CKD mice and that the Runx2-NLRP3 axis orchestrates matrix stiffness and the VSMC inflammatory phenotype, which may contribute to the pathogenic role in arterial stiffness-related vascular inflammation "
+    }
+   ]
+  },
+  {
+   "facet": "q:diagnosis",
+   "papers": 297,
+   "with_gap": 39,
+   "share": 0.131,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "39091092",
+     "year": "2025",
+     "sentence": "Further research is required to validate and refine existing tools to establish standardized patient screening criteria and evaluation processes."
+    },
+    {
+     "pmid": "39472382",
+     "year": "2025",
+     "sentence": "Further research is warranted to verify the influence of muscle mass on bone health in CKD."
+    },
+    {
+     "pmid": "39474822",
+     "year": "2025",
+     "sentence": "Causes of variability of TRK/Ccr require additional investigation."
+    },
+    {
+     "pmid": "39482172",
+     "year": "2025",
+     "sentence": "Further investigation is required to optimize postoperative outcomes in this patient population."
+    },
+    {
+     "pmid": "39614034",
+     "year": "2025",
+     "sentence": "However, their role in preventing thromboembolic events remains uncertain, highlighting the need for further research, especially in patients with advanced CKD and kidney failure."
+    },
+    {
+     "pmid": "39760137",
+     "year": "2025",
+     "sentence": "Lack of consistent definitions, screening tools with differential subgroup validity, and insufficient evidence-base contribute to concerns about reliance on psychosocial factors in transplant listing decisions."
+    }
+   ]
+  },
+  {
+   "facet": "x:Peritoneal Dialysis",
+   "papers": 84,
+   "with_gap": 11,
+   "share": 0.131,
+   "vs_disease": 0.99,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39833615",
+     "year": "2025",
+     "sentence": "However, larger studies are warranted along with qualitative studies to examine the complete impacts of APD on HRQoL among pediatric patients with stage 5 CKD and their families."
+    },
+    {
+     "pmid": "39982237",
+     "year": "2025",
+     "sentence": "Further research is needed to elucidate the pathophysiology of UTC and optimize its management in dialysis patients."
+    },
+    {
+     "pmid": "38562120",
+     "year": "2025",
+     "sentence": "Knowledge gaps suggest that education for both healthcare providers and patients is needed regarding the practice of exercise for people living with PD."
+    },
+    {
+     "pmid": "39368015",
+     "year": "2025",
+     "sentence": "Future research should focus on developing tools to manage catheter removal proactively and enhance patient prognosis."
+    },
+    {
+     "pmid": "39893386",
+     "year": "2025",
+     "sentence": "Although the results have potential application value, further studies are needed to verify their generality and long-term efficacy in larger samples."
+    }
+   ]
+  },
+  {
+   "facet": "q:physiopathology",
+   "papers": 365,
+   "with_gap": 47,
+   "share": 0.129,
+   "vs_disease": 0.97,
+   "examples": [
+    {
+     "pmid": "39317262",
+     "year": "2025",
+     "sentence": "The regulation of this space is unclear, though it may differ from other organs due to the presence of the blood brain barrier."
+    },
+    {
+     "pmid": "39472382",
+     "year": "2025",
+     "sentence": "Further research is warranted to verify the influence of muscle mass on bone health in CKD."
+    },
+    {
+     "pmid": "39482172",
+     "year": "2025",
+     "sentence": "Further investigation is required to optimize postoperative outcomes in this patient population."
+    },
+    {
+     "pmid": "39655978",
+     "year": "2025",
+     "sentence": "The management of hemodynamics in this population comes with unique considerations that warrant further systematic evaluation."
+    },
+    {
+     "pmid": "39778610",
+     "year": "2025",
+     "sentence": "While promising, these findings require further validation in large well controlled clinical studies."
+    },
+    {
+     "pmid": "39826006",
+     "year": "2025",
+     "sentence": "Further longitudinal research is needed to validate these findings."
+    }
+   ]
+  },
+  {
+   "facet": "q:blood",
+   "papers": 268,
+   "with_gap": 32,
+   "share": 0.119,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "39434445",
+     "year": "2025",
+     "sentence": "Interventional studies are needed to elucidate the role of vitamin K in persons with type 1 diabetes."
+    },
+    {
+     "pmid": "39474822",
+     "year": "2025",
+     "sentence": "Causes of variability of TRK/Ccr require additional investigation."
+    },
+    {
+     "pmid": "39739466",
+     "year": "2025",
+     "sentence": "A portion of CKD was unknown etiology (CKDu) which was found 17.31%."
+    },
+    {
+     "pmid": "39809657",
+     "year": "2025",
+     "sentence": "The data suggests syndecan-1 could be a potential biomarker for assessing donor kidney quality, although its implications on recipient outcomes require further study."
+    },
+    {
+     "pmid": "39826006",
+     "year": "2025",
+     "sentence": "Further longitudinal research is needed to validate these findings."
+    },
+    {
+     "pmid": "39835591",
+     "year": "2025",
+     "sentence": "Further longitudinal studies are needed to confirm these findings and evaluate long-term outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "m:cross_sectional",
+   "papers": 285,
+   "with_gap": 34,
+   "share": 0.119,
+   "vs_disease": 0.9,
+   "examples": [
+    {
+     "pmid": "38777306",
+     "year": "2025",
+     "sentence": "There may be a lack of knowledge regarding CKD as a long-term complication of HTN and diabetes."
+    },
+    {
+     "pmid": "39091092",
+     "year": "2025",
+     "sentence": "Further research is required to validate and refine existing tools to establish standardized patient screening criteria and evaluation processes."
+    },
+    {
+     "pmid": "39472382",
+     "year": "2025",
+     "sentence": "Further research is warranted to verify the influence of muscle mass on bone health in CKD."
+    },
+    {
+     "pmid": "39752406",
+     "year": "2025",
+     "sentence": "Further research is needed to confirm these associations in diverse populations and to explore the underlying mechanisms."
+    },
+    {
+     "pmid": "39754172",
+     "year": "2025",
+     "sentence": "Further longitudinal and intervention studies are needed to confirm these associations."
+    },
+    {
+     "pmid": "39799543",
+     "year": "2025",
+     "sentence": "There was little evidence of symptom variability across centres, although in a small sub-analysis, psychosocial provision showed a weak negative correlation with depression symptoms."
+    }
+   ]
+  },
+  {
+   "facet": "q:epidemiology",
+   "papers": 433,
+   "with_gap": 49,
+   "share": 0.113,
+   "vs_disease": 0.86,
+   "examples": [
+    {
+     "pmid": "39067660",
+     "year": "2025",
+     "sentence": "Potential misclassification bias if pruritus is not clinically recognized, lack of information on pruritus intensity/severity, use of diagnostic codes for exposure and outcome diagnoses."
+    },
+    {
+     "pmid": "39117096",
+     "year": "2025",
+     "sentence": "However, the participation of these countries in randomized controlled trials (RCTs) remains uncertain."
+    },
+    {
+     "pmid": "39154888",
+     "year": "2025",
+     "sentence": "These findings support the need for further research on longitudinal changes in CAC as a possible aid to establishing prognosis among patients with kidney disease and to inform treatment."
+    },
+    {
+     "pmid": "39611277",
+     "year": "2025",
+     "sentence": "Pragmatic studies are needed to inform the efficacy and safety of incremental hemodialysis as a personalized dialysis regimen, and could inform its consideration as a conservation strategy during times of supply shortages."
+    },
+    {
+     "pmid": "39739466",
+     "year": "2025",
+     "sentence": "A portion of CKD was unknown etiology (CKDu) which was found 17.31%."
+    },
+    {
+     "pmid": "39754172",
+     "year": "2025",
+     "sentence": "Further longitudinal and intervention studies are needed to confirm these associations."
+    }
+   ]
+  },
+  {
+   "facet": "q:etiology",
+   "papers": 222,
+   "with_gap": 24,
+   "share": 0.108,
+   "vs_disease": 0.82,
+   "examples": [
+    {
+     "pmid": "39739466",
+     "year": "2025",
+     "sentence": "A portion of CKD was unknown etiology (CKDu) which was found 17.31%."
+    },
+    {
+     "pmid": "39819700",
+     "year": "2025",
+     "sentence": "There is currently insufficient evidence to compare the accuracy of the KFRE and OC in determining outcomes in IgAN."
+    },
+    {
+     "pmid": "39887000",
+     "year": "2025",
+     "sentence": "Future research should focus on therapeutic strategies that address inflammation in both RA and CKD to optimize patient care."
+    },
+    {
+     "pmid": "39898256",
+     "year": "2025",
+     "sentence": "Conclusion: This study highlights a significant association between HS and renal dysfunction, emphasizing the need for further exploration of shared pathophysiological mechanisms."
+    },
+    {
+     "pmid": "39908750",
+     "year": "2025",
+     "sentence": "IL-1 blocker efficacy in altering these outcomes remains uncertain owing to the small sample size."
+    },
+    {
+     "pmid": "39956888",
+     "year": "2025",
+     "sentence": "Further research is needed to determine the optimal surgical approach for each patient to minimize risks of CKD upstaging, UAS, and PH."
+    }
+   ]
+  },
+  {
+   "facet": "x:Renal Dialysis",
+   "papers": 383,
+   "with_gap": 41,
+   "share": 0.107,
+   "vs_disease": 0.81,
+   "examples": [
+    {
+     "pmid": "38942339",
+     "year": "2025",
+     "sentence": "Although it is evident that low levels of HL are associated with poor clinical outcomes in end-stage renal disease, it is unclear how varying HL levels are associated with nutrition-specific adherence."
+    },
+    {
+     "pmid": "39067660",
+     "year": "2025",
+     "sentence": "Potential misclassification bias if pruritus is not clinically recognized, lack of information on pruritus intensity/severity, use of diagnostic codes for exposure and outcome diagnoses."
+    },
+    {
+     "pmid": "39611277",
+     "year": "2025",
+     "sentence": "Pragmatic studies are needed to inform the efficacy and safety of incremental hemodialysis as a personalized dialysis regimen, and could inform its consideration as a conservation strategy during times of supply shortages."
+    },
+    {
+     "pmid": "39655978",
+     "year": "2025",
+     "sentence": "The management of hemodynamics in this population comes with unique considerations that warrant further systematic evaluation."
+    },
+    {
+     "pmid": "39835591",
+     "year": "2025",
+     "sentence": "Further longitudinal studies are needed to confirm these findings and evaluate long-term outcomes."
+    },
+    {
+     "pmid": "39863263",
+     "year": "2025",
+     "sentence": "The lack of data on actual continued use of SPIRIT and low provider participation in acceptability survey."
+    }
+   ]
+  },
+  {
+   "facet": "p:child",
+   "papers": 170,
+   "with_gap": 18,
+   "share": 0.106,
+   "vs_disease": 0.8,
+   "examples": [
+    {
+     "pmid": "39833615",
+     "year": "2025",
+     "sentence": "However, larger studies are warranted along with qualitative studies to examine the complete impacts of APD on HRQoL among pediatric patients with stage 5 CKD and their families."
+    },
+    {
+     "pmid": "39849386",
+     "year": "2025",
+     "sentence": "Further research is essential to better understand the disease's regional and demographic drivers."
+    },
+    {
+     "pmid": "39940317",
+     "year": "2025",
+     "sentence": "The long-term impact of this unfavorable lipid profile requires further investigation."
+    },
+    {
+     "pmid": "39940394",
+     "year": "2025",
+     "sentence": "Much work is needed to optimise the nutritional status of children with CKD as an important modifiable risk factor for disease progression and other important outcomes."
+    },
+    {
+     "pmid": "40206600",
+     "year": "2025",
+     "sentence": "Future research should focus on SDI-specific needs, resource allocation, public awareness, and community health education."
+    },
+    {
+     "pmid": "40852501",
+     "year": "2025",
+     "sentence": "Nevertheless, larger studies are needed to validate the predictive value of individual non-HLA antibodies for clinical application."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetes Mellitus, Type 2",
+   "papers": 110,
+   "with_gap": 11,
+   "share": 0.1,
+   "vs_disease": 0.76,
+   "examples": [
+    {
+     "pmid": "39754172",
+     "year": "2025",
+     "sentence": "Further longitudinal and intervention studies are needed to confirm these associations."
+    },
+    {
+     "pmid": "39991732",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these results and explore the underlying mechanisms."
+    },
+    {
+     "pmid": "38899413",
+     "year": "2025",
+     "sentence": "Details of oral hypoglycaemic agents such as type and dose were not investigated."
+    },
+    {
+     "pmid": "39503150",
+     "year": "2025",
+     "sentence": "Further studies are warranted to investigate the long-term clinical outcomes of atrasentan treatment in these distinct phenotypic clusters."
+    },
+    {
+     "pmid": "39521399",
+     "year": "2025",
+     "sentence": "Randomized controlled trials are needed to confirm these findings."
+    },
+    {
+     "pmid": "39907542",
+     "year": "2025",
+     "sentence": "This review highlights the evidence for combination therapy in CKD, explores how to improve its use, and discusses how future studies may answer remaining questions."
+    }
+   ]
+  },
+  {
+   "facet": "x:Glomerular Filtration Rate",
+   "papers": 71,
+   "with_gap": 7,
+   "share": 0.099,
+   "vs_disease": 0.75,
+   "examples": [
+    {
+     "pmid": "39474822",
+     "year": "2025",
+     "sentence": "Causes of variability of TRK/Ccr require additional investigation."
+    },
+    {
+     "pmid": "39778610",
+     "year": "2025",
+     "sentence": "While promising, these findings require further validation in large well controlled clinical studies."
+    },
+    {
+     "pmid": "39826006",
+     "year": "2025",
+     "sentence": "Further longitudinal research is needed to validate these findings."
+    },
+    {
+     "pmid": "41307427",
+     "year": "2025",
+     "sentence": "Future research should focus on targeted strategies to slow kidney function deterioration and improve patient outcomes."
+    },
+    {
+     "pmid": "39390683",
+     "year": "2025",
+     "sentence": "However, the effects of VAT on renal function indicators require further investigation."
+    },
+    {
+     "pmid": "39930337",
+     "year": "2025",
+     "sentence": "Furthermore, it underscores the need for future research in this patient population, including investigations about other relevant risk factors and the impact of different medications, such as anti-diabetic and antihypertensive medications, on the GFR decline and mortality rate."
+    }
+   ]
+  },
+  {
+   "facet": "p:older",
+   "papers": 1087,
+   "with_gap": 107,
+   "share": 0.098,
+   "vs_disease": 0.74,
+   "examples": [
+    {
+     "pmid": "38596899",
+     "year": "2025",
+     "sentence": "Further studies are needed to confirm if switching to APD could be an effective treatment for uncontrolled hypertension among CAPD patients."
+    },
+    {
+     "pmid": "39067660",
+     "year": "2025",
+     "sentence": "Potential misclassification bias if pruritus is not clinically recognized, lack of information on pruritus intensity/severity, use of diagnostic codes for exposure and outcome diagnoses."
+    },
+    {
+     "pmid": "39074599",
+     "year": "2025",
+     "sentence": "Future randomized intervention trials are needed to identify whether a high dietary fiber intake translates into improved clinical outcomes in CKD."
+    },
+    {
+     "pmid": "39154888",
+     "year": "2025",
+     "sentence": "These findings support the need for further research on longitudinal changes in CAC as a possible aid to establishing prognosis among patients with kidney disease and to inform treatment."
+    },
+    {
+     "pmid": "39389821",
+     "year": "2025",
+     "sentence": "Although thymectomy at time of parathyroidectomy did not appear to decrease recurrence, future studies should include extent of parathyroidectomy to determine impact of thymectomy on recurrence in secondary hyperparathyroidism."
+    },
+    {
+     "pmid": "39472382",
+     "year": "2025",
+     "sentence": "Further research is warranted to verify the influence of muscle mass on bone health in CKD."
+    }
+   ]
+  },
+  {
+   "facet": "q:drug therapy",
+   "papers": 207,
+   "with_gap": 20,
+   "share": 0.097,
+   "vs_disease": 0.73,
+   "examples": [
+    {
+     "pmid": "39556059",
+     "year": "2025",
+     "sentence": "However, further molecular biological experiments are required to confirm these findings."
+    },
+    {
+     "pmid": "39608501",
+     "year": "2025",
+     "sentence": "Mitochondria-targeting therapeutic strategies using these approaches show the potential to stabilise or improve renal function, and clinical studies are needed to further confirm their safety and efficacy in human contexts."
+    },
+    {
+     "pmid": "39676576",
+     "year": "2025",
+     "sentence": "Although these newer compounds might eventually improve phosphate management in CKD patients, enhancing adherence and reducing pill burden, future studies are required to elucidate the best treatment for hyperphosphatemia."
+    },
+    {
+     "pmid": "39863261",
+     "year": "2025",
+     "sentence": "However, the extrapolation of these findings to those with chronic kidney disease (CKD) is uncertain."
+    },
+    {
+     "pmid": "39892309",
+     "year": "2025",
+     "sentence": "Future studies are needed to focus on the inherent molecular mechanisms and clinical applications."
+    },
+    {
+     "pmid": "39893521",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these results and explore its long-term effects in CKD management."
+    }
+   ]
+  },
+  {
+   "facet": "q:chemically induced",
+   "papers": 52,
+   "with_gap": 5,
+   "share": 0.096,
+   "vs_disease": 0.73,
+   "examples": [
+    {
+     "pmid": "39761974",
+     "year": "2025",
+     "sentence": "Together, these data revealed that arterial stiffness precedes vascular inflammatory responses in CKD mice and that the Runx2-NLRP3 axis orchestrates matrix stiffness and the VSMC inflammatory phenotype, which may contribute to the pathogenic role in arterial stiffness-related vascular inflammation "
+    },
+    {
+     "pmid": "39885282",
+     "year": "2025",
+     "sentence": "Furthermore, given the limited research available on RLDC-induced CKD rat models, it is urgent to focus on developing RLDC methods that can induce detailed characteristics of CKD in rats."
+    },
+    {
+     "pmid": "40769945",
+     "year": "2025",
+     "sentence": "However, its molecular mechanisms remain unclear."
+    },
+    {
+     "pmid": "39716914",
+     "year": "2025",
+     "sentence": "Together, these findings establish a key role for G-3-P in mineral metabolism in CKD, although more work is required to parse the factors that regulate both Gpd1-dependent and Gpd1-independent G-3-P production in this context.NEW & NOTEWORTHY This study shows that glycerol-3-phosphate, a glycolytic "
+    },
+    {
+     "pmid": "39923962",
+     "year": "2025",
+     "sentence": "Mitochondrial dysfunction and cardiac metabolic remodeling are early features of cardiac injury that predate development of hypertrophy, but these mechanisms have been insufficiently studied in models of CKD."
+    }
+   ]
+  },
+  {
+   "facet": "q:surgery",
+   "papers": 135,
+   "with_gap": 13,
+   "share": 0.096,
+   "vs_disease": 0.73,
+   "examples": [
+    {
+     "pmid": "39482172",
+     "year": "2025",
+     "sentence": "Further investigation is required to optimize postoperative outcomes in this patient population."
+    },
+    {
+     "pmid": "39760137",
+     "year": "2025",
+     "sentence": "Lack of consistent definitions, screening tools with differential subgroup validity, and insufficient evidence-base contribute to concerns about reliance on psychosocial factors in transplant listing decisions."
+    },
+    {
+     "pmid": "39809657",
+     "year": "2025",
+     "sentence": "The data suggests syndecan-1 could be a potential biomarker for assessing donor kidney quality, although its implications on recipient outcomes require further study."
+    },
+    {
+     "pmid": "39894358",
+     "year": "2025",
+     "sentence": "These results underscore the need for further research into the mechanisms driving the clinician-level variation and its implications for organ allocation efficacy, equity, and patient outcomes."
+    },
+    {
+     "pmid": "40852501",
+     "year": "2025",
+     "sentence": "Nevertheless, larger studies are needed to validate the predictive value of individual non-HLA antibodies for clinical application."
+    },
+    {
+     "pmid": "39362396",
+     "year": "2025",
+     "sentence": "Further studies are warranted to define the feasibility of expanding living kidney donation among older adults."
+    }
+   ]
+  },
+  {
+   "facet": "x:Diabetic Nephropathies",
+   "papers": 63,
+   "with_gap": 6,
+   "share": 0.095,
+   "vs_disease": 0.72,
+   "examples": [
+    {
+     "pmid": "39434445",
+     "year": "2025",
+     "sentence": "Interventional studies are needed to elucidate the role of vitamin K in persons with type 1 diabetes."
+    },
+    {
+     "pmid": "39991732",
+     "year": "2025",
+     "sentence": "Further research is needed to validate these results and explore the underlying mechanisms."
+    },
+    {
+     "pmid": "38989634",
+     "year": "2025",
+     "sentence": "Further research is needed to validate our proposed algorithms."
+    },
+    {
+     "pmid": "39907542",
+     "year": "2025",
+     "sentence": "This review highlights the evidence for combination therapy in CKD, explores how to improve its use, and discusses how future studies may answer remaining questions."
+    },
+    {
+     "pmid": "39930337",
+     "year": "2025",
+     "sentence": "Furthermore, it underscores the need for future research in this patient population, including investigations about other relevant risk factors and the impact of different medications, such as anti-diabetic and antihypertensive medications, on the GFR decline and mortality rate."
+    },
+    {
+     "pmid": "40113409",
+     "year": "2025",
+     "sentence": "However, how to combine those drugs effectively and reduce side effects deserves further attention. \"Renal triple therapy \" (RTT) refers to combined and sequential use of three key medications in treatment of T2DM-CKD, namely renin-angiotensin system inhibitor (RASi), sodium-glucose cotransporter 2 "
+    }
+   ]
+  },
+  {
+   "facet": "m:transcriptomics",
+   "papers": 54,
+   "with_gap": 5,
+   "share": 0.093,
+   "vs_disease": 0.7,
+   "examples": [
+    {
+     "pmid": "39547397",
+     "year": "2025",
+     "sentence": "Despite the extensive efforts and numerous omics studies conducted on renal fibrosis, to date, no study has been undertaken to investigate the role of phosphorylated proteins in UUO models."
+    },
+    {
+     "pmid": "39761974",
+     "year": "2025",
+     "sentence": "Together, these data revealed that arterial stiffness precedes vascular inflammatory responses in CKD mice and that the Runx2-NLRP3 axis orchestrates matrix stiffness and the VSMC inflammatory phenotype, which may contribute to the pathogenic role in arterial stiffness-related vascular inflammation "
+    },
+    {
+     "pmid": "40771619",
+     "year": "2025",
+     "sentence": "This \"AKI to CKD transition\" is incompletely understood at a cellular level and there is a pressing need to identify the basic mechanisms of successful recovery from AKI and to develop therapeutic interventions to prevent the AKI to CKD transition."
+    },
+    {
+     "pmid": "40059824",
+     "year": "2025",
+     "sentence": "However, both the mechanism of how NAD+ supplementation protects from CKD, as well as the cell types involved, are poorly understood."
+    },
+    {
+     "pmid": "40065170",
+     "year": "2025",
+     "sentence": "While larger and prospective studies are needed, our data provide insights on the genetic variation underlying kidney transplant outcomes."
+    }
+   ]
+  },
+  {
+   "facet": "q:mortality",
+   "papers": 268,
+   "with_gap": 24,
+   "share": 0.09,
+   "vs_disease": 0.68,
+   "examples": [
+    {
+     "pmid": "39074599",
+     "year": "2025",
+     "sentence": "Future randomized intervention trials are needed to identify whether a high dietary fiber intake translates into improved clinical outcomes in CKD."
+    },
+    {
+     "pmid": "39434445",
+     "year": "2025",
+     "sentence": "Interventional studies are needed to elucidate the role of vitamin K in persons with type 1 diabetes."
+    },
+    {
+     "pmid": "39482172",
+     "year": "2025",
+     "sentence": "Further investigation is required to optimize postoperative outcomes in this patient population."
+    },
+    {
+     "pmid": "39614034",
+     "year": "2025",
+     "sentence": "However, their role in preventing thromboembolic events remains uncertain, highlighting the need for further research, especially in patients with advanced CKD and kidney failure."
+    },
+    {
+     "pmid": "39870055",
+     "year": "2025",
+     "sentence": "Further studies are needed to corroborate the potential benefits of niacin on kidney function and survival."
+    },
+    {
+     "pmid": "39908750",
+     "year": "2025",
+     "sentence": "IL-1 blocker efficacy in altering these outcomes remains uncertain owing to the small sample size."
+    }
+   ]
+  },
+  {
+   "facet": "m:imaging",
+   "papers": 91,
+   "with_gap": 8,
+   "share": 0.088,
+   "vs_disease": 0.67,
+   "examples": [
+    {
+     "pmid": "39824917",
+     "year": "2025",
+     "sentence": "Nuclear magnetic resonance metabolomics offers new insights into renal health, though further validation studies are needed in the future."
+    },
+    {
+     "pmid": "39870554",
+     "year": "2026",
+     "sentence": "The panel concludes that the use of iodinated contrast media or group II gadolinium-based contrast agents should not be postponed in chronic kidney disease patients when clinically significant imaging studies are required."
+    },
+    {
+     "pmid": "39982237",
+     "year": "2025",
+     "sentence": "Further research is needed to elucidate the pathophysiology of UTC and optimize its management in dialysis patients."
+    },
+    {
+     "pmid": "38990435",
+     "year": "2025",
+     "sentence": "The cause of the patient's refractory periodic vomiting remains unclear."
+    },
+    {
+     "pmid": "39667649",
+     "year": "2025",
+     "sentence": "Each syndrome manifests distinct imaging patterns: Dialysis Disequilibrium Syndrome shows bilateral, patchy, diffuse white matter alterations; Osmotic Demyelination Syndrome causes central pontine and less often extrapontine lesions (involving bilateral basal ganglia, thalamus, and cerebral peduncle"
+    },
+    {
+     "pmid": "40035786",
+     "year": "2025",
+     "sentence": "However, future studies should investigate the exact mechanism of the alteration of peritoneal function with amyloidosis therapy."
+    }
+   ]
+  },
+  {
+   "facet": "x:Kidney Transplantation",
+   "papers": 152,
+   "with_gap": 13,
+   "share": 0.086,
+   "vs_disease": 0.65,
+   "examples": [
+    {
+     "pmid": "39760137",
+     "year": "2025",
+     "sentence": "Lack of consistent definitions, screening tools with differential subgroup validity, and insufficient evidence-base contribute to concerns about reliance on psychosocial factors in transplant listing decisions."
+    },
+    {
+     "pmid": "39809657",
+     "year": "2025",
+     "sentence": "The data suggests syndecan-1 could be a potential biomarker for assessing donor kidney quality, although its implications on recipient outcomes require further study."
+    },
+    {
+     "pmid": "39894358",
+     "year": "2025",
+     "sentence": "These results underscore the need for further research into the mechanisms driving the clinician-level variation and its implications for organ allocation efficacy, equity, and patient outcomes."
+    },
+    {
+     "pmid": "40852501",
+     "year": "2025",
+     "sentence": "Nevertheless, larger studies are needed to validate the predictive value of individual non-HLA antibodies for clinical application."
+    },
+    {
+     "pmid": "39198967",
+     "year": "2025",
+     "sentence": "In this review, we will address the challenges of the management of a KT patient with a reduced estimated glomerular filtration rate, cover the published evidence, and highlight the critical knowledge gaps."
+    },
+    {
+     "pmid": "39362396",
+     "year": "2025",
+     "sentence": "Further studies are warranted to define the feasibility of expanding living kidney donation among older adults."
+    }
+   ]
+  },
+  {
+   "facet": "m:machine_learning",
+   "papers": 63,
+   "with_gap": 4,
+   "share": 0.063,
+   "vs_disease": 0.48,
+   "examples": [
+    {
+     "pmid": "39763170",
+     "year": "2025",
+     "sentence": "Prediction Intervals confirmed CKD prevalence in India in future studies will fall between 2.64% and 30.17%."
+    },
+    {
+     "pmid": "39824917",
+     "year": "2025",
+     "sentence": "Nuclear magnetic resonance metabolomics offers new insights into renal health, though further validation studies are needed in the future."
+    },
+    {
+     "pmid": "41000396",
+     "year": "2025",
+     "sentence": "The causal relationship between gut microbiota dysbiosis and CKD progression, which remains unclear, is further complicated by methodological heterogeneity across studies."
+    },
+    {
+     "pmid": "39962186",
+     "year": "2025",
+     "sentence": "However, these studies used small datasets, had overfitting problems, lacked generalizability, or used complex algorithms that may require additional computational resources."
+    }
+   ]
+  },
+  {
+   "facet": "m:in_vitro",
+   "papers": 51,
+   "with_gap": 2,
+   "share": 0.039,
+   "vs_disease": 0.3,
+   "examples": [
+    {
+     "pmid": "39914641",
+     "year": "2025",
+     "sentence": "However, the effects of PHD2 inhibition on long-term sensorimotor outcomes and the underlying mechanisms in mice with CKD remain largely unknown."
+    },
+    {
+     "pmid": "40009460",
+     "year": "2025",
+     "sentence": "Collectively, CKD-associated cognitive impairment represents a prevalent condition for which remaining knowledge gaps exist, and scientific advancements are needed to preserve cognitive function and improve the lives of individuals with CKD."
+    }
+   ]
+  },
+  {
+   "facet": "x:Cardiovascular Diseases",
+   "papers": 126,
+   "with_gap": 4,
+   "share": 0.032,
+   "vs_disease": 0.24,
+   "examples": [
+    {
+     "pmid": "39434445",
+     "year": "2025",
+     "sentence": "Interventional studies are needed to elucidate the role of vitamin K in persons with type 1 diabetes."
+    },
+    {
+     "pmid": "39863261",
+     "year": "2025",
+     "sentence": "However, the extrapolation of these findings to those with chronic kidney disease (CKD) is uncertain."
+    },
+    {
+     "pmid": "39363843",
+     "year": "2025",
+     "sentence": "The potential advantages of implementing targeted BNP management warrant further investigation through intervention studies."
+    },
+    {
+     "pmid": "40117057",
+     "year": "2025",
+     "sentence": "Future research should prioritize personalized approaches, focusing on the unique metabolic derangements of CKD and advancing treatments for high-risk and dialysis-dependent patients."
+    }
+   ]
+  }
+ ],
+ "matrix_subheading_x_method": {
+  "therapy": {
+   "_n": 754,
+   "economic": 29,
+   "machine_learning": 18,
+   "narrative_review": 90,
+   "cohort": 201,
+   "meta_analysis": 55,
+   "rct": 77,
+   "digital_health": 18,
+   "cross_sectional": 98,
+   "qualitative": 43,
+   "imaging": 24,
+   "pharmacoepi": 3,
+   "multiomics": 4,
+   "microbiome": 15,
+   "animal_model": 11,
+   "single_cell": 1,
+   "transcriptomics": 2,
+   "in_vitro": 3,
+   "case_control": 5,
+   "gwas": 1,
+   "mendelian_randomization": 1
+  },
+  "diagnosis": {
+   "_n": 297,
+   "cohort": 86,
+   "narrative_review": 44,
+   "cross_sectional": 35,
+   "mendelian_randomization": 3,
+   "microbiome": 3,
+   "machine_learning": 26,
+   "rct": 18,
+   "economic": 7,
+   "qualitative": 4,
+   "meta_analysis": 16,
+   "imaging": 18,
+   "pharmacoepi": 1,
+   "multiomics": 3,
+   "case_control": 4,
+   "gwas": 3,
+   "animal_model": 5,
+   "transcriptomics": 2,
+   "digital_health": 6,
+   "single_cell": 1,
+   "metabolomics": 3,
+   "proteomics": 1
+  },
+  "physiopathology": {
+   "_n": 365,
+   "cohort": 133,
+   "qualitative": 3,
+   "cross_sectional": 49,
+   "imaging": 32,
+   "machine_learning": 9,
+   "animal_model": 13,
+   "narrative_review": 38,
+   "rct": 33,
+   "gwas": 5,
+   "meta_analysis": 22,
+   "case_control": 5,
+   "transcriptomics": 3,
+   "microbiome": 4,
+   "pharmacoepi": 1,
+   "digital_health": 2,
+   "mendelian_randomization": 2,
+   "proteomics": 3,
+   "economic": 2,
+   "in_vitro": 3,
+   "multiomics": 2,
+   "single_cell": 1,
+   "metabolomics": 1
+  },
+  "mortality": {
+   "_n": 268,
+   "cohort": 148,
+   "cross_sectional": 26,
+   "meta_analysis": 17,
+   "rct": 19,
+   "imaging": 5,
+   "narrative_review": 5,
+   "machine_learning": 9,
+   "economic": 4,
+   "digital_health": 1,
+   "animal_model": 1,
+   "qualitative": 1,
+   "mendelian_randomization": 1,
+   "microbiome": 2
+  },
+  "pathology": {
+   "_n": 176,
+   "imaging": 14,
+   "single_cell": 13,
+   "machine_learning": 10,
+   "cohort": 15,
+   "narrative_review": 19,
+   "in_vitro": 32,
+   "animal_model": 93,
+   "transcriptomics": 30,
+   "proteomics": 3,
+   "metabolomics": 3,
+   "microbiome": 6,
+   "cross_sectional": 6,
+   "meta_analysis": 1,
+   "rct": 2,
+   "epigenetics": 3,
+   "spatial": 1,
+   "case_control": 1,
+   "multiomics": 3,
+   "qualitative": 3,
+   "mendelian_randomization": 1,
+   "gwas": 1
+  },
+  "blood": {
+   "_n": 268,
+   "cross_sectional": 67,
+   "cohort": 105,
+   "imaging": 5,
+   "animal_model": 8,
+   "meta_analysis": 13,
+   "rct": 18,
+   "pharmacoepi": 2,
+   "narrative_review": 5,
+   "case_control": 5,
+   "transcriptomics": 3,
+   "microbiome": 9,
+   "metabolomics": 6,
+   "machine_learning": 9,
+   "economic": 6,
+   "mendelian_randomization": 5,
+   "gwas": 4,
+   "in_vitro": 4,
+   "proteomics": 4,
+   "digital_health": 1,
+   "epigenetics": 1,
+   "multiomics": 2,
+   "single_cell": 1
+  },
+  "complications": {
+   "_n": 647,
+   "cohort": 217,
+   "narrative_review": 70,
+   "cross_sectional": 87,
+   "imaging": 51,
+   "meta_analysis": 38,
+   "animal_model": 41,
+   "rct": 46,
+   "economic": 10,
+   "microbiome": 17,
+   "pharmacoepi": 6,
+   "mendelian_randomization": 2,
+   "case_control": 10,
+   "qualitative": 8,
+   "transcriptomics": 9,
+   "digital_health": 4,
+   "in_vitro": 10,
+   "multiomics": 3,
+   "machine_learning": 6,
+   "proteomics": 1,
+   "metabolomics": 3,
+   "single_cell": 1
+  },
+  "chemically induced": {
+   "_n": 52,
+   "in_vitro": 11,
+   "animal_model": 31,
+   "cohort": 9,
+   "transcriptomics": 4,
+   "gwas": 1,
+   "mendelian_randomization": 2,
+   "multiomics": 1,
+   "proteomics": 2,
+   "meta_analysis": 3,
+   "narrative_review": 1,
+   "cross_sectional": 3,
+   "qualitative": 1,
+   "rct": 1,
+   "metabolomics": 1,
+   "machine_learning": 1
+  },
+  "genetics": {
+   "_n": 96,
+   "in_vitro": 13,
+   "animal_model": 37,
+   "mendelian_randomization": 16,
+   "microbiome": 1,
+   "narrative_review": 6,
+   "gwas": 14,
+   "case_control": 2,
+   "transcriptomics": 26,
+   "cohort": 12,
+   "cross_sectional": 4,
+   "meta_analysis": 3,
+   "single_cell": 9,
+   "epigenetics": 4,
+   "machine_learning": 6,
+   "spatial": 1,
+   "multiomics": 6,
+   "metabolomics": 2,
+   "proteomics": 4
+  },
+  "metabolism": {
+   "_n": 196,
+   "in_vitro": 34,
+   "animal_model": 96,
+   "narrative_review": 32,
+   "cross_sectional": 8,
+   "imaging": 5,
+   "meta_analysis": 4,
+   "microbiome": 11,
+   "gwas": 3,
+   "transcriptomics": 36,
+   "cohort": 13,
+   "proteomics": 7,
+   "metabolomics": 12,
+   "machine_learning": 8,
+   "multiomics": 8,
+   "economic": 1,
+   "rct": 1,
+   "mendelian_randomization": 4,
+   "single_cell": 7,
+   "epigenetics": 3,
+   "spatial": 2,
+   "digital_health": 1
+  },
+  "etiology": {
+   "_n": 222,
+   "cohort": 83,
+   "metabolomics": 1,
+   "qualitative": 1,
+   "cross_sectional": 27,
+   "meta_analysis": 11,
+   "narrative_review": 27,
+   "microbiome": 3,
+   "imaging": 6,
+   "in_vitro": 7,
+   "animal_model": 14,
+   "mendelian_randomization": 4,
+   "transcriptomics": 5,
+   "proteomics": 2,
+   "economic": 3,
+   "rct": 6,
+   "single_cell": 3,
+   "epigenetics": 2,
+   "machine_learning": 4,
+   "case_control": 2,
+   "gwas": 1
+  },
+  "urine": {
+   "_n": 49,
+   "cohort": 15,
+   "metabolomics": 6,
+   "cross_sectional": 9,
+   "imaging": 1,
+   "animal_model": 4,
+   "gwas": 1,
+   "meta_analysis": 1,
+   "rct": 1,
+   "economic": 2,
+   "machine_learning": 6,
+   "case_control": 2,
+   "proteomics": 3,
+   "transcriptomics": 3,
+   "digital_health": 2,
+   "multiomics": 1,
+   "qualitative": 1,
+   "narrative_review": 1
+  },
+  "epidemiology": {
+   "_n": 433,
+   "cohort": 185,
+   "metabolomics": 3,
+   "cross_sectional": 102,
+   "qualitative": 5,
+   "meta_analysis": 22,
+   "rct": 10,
+   "mendelian_randomization": 8,
+   "microbiome": 3,
+   "case_control": 9,
+   "narrative_review": 32,
+   "gwas": 3,
+   "machine_learning": 9,
+   "pharmacoepi": 4,
+   "imaging": 9,
+   "proteomics": 3,
+   "economic": 2,
+   "digital_health": 1,
+   "epigenetics": 1,
+   "multiomics": 1
+  },
+  "drug therapy": {
+   "_n": 207,
+   "narrative_review": 36,
+   "cross_sectional": 8,
+   "in_vitro": 21,
+   "animal_model": 52,
+   "meta_analysis": 15,
+   "rct": 42,
+   "economic": 5,
+   "cohort": 29,
+   "transcriptomics": 11,
+   "imaging": 4,
+   "metabolomics": 5,
+   "microbiome": 7,
+   "machine_learning": 2,
+   "qualitative": 2,
+   "multiomics": 1,
+   "proteomics": 4,
+   "gwas": 2,
+   "mendelian_randomization": 3,
+   "single_cell": 1
+  },
+  "diet therapy": {
+   "_n": 34,
+   "cross_sectional": 5,
+   "narrative_review": 8,
+   "cohort": 6,
+   "meta_analysis": 6,
+   "machine_learning": 2,
+   "rct": 8,
+   "microbiome": 4,
+   "qualitative": 3,
+   "economic": 1
+  },
+  "surgery": {
+   "_n": 135,
+   "cohort": 49,
+   "narrative_review": 14,
+   "cross_sectional": 15,
+   "meta_analysis": 2,
+   "imaging": 5,
+   "rct": 7,
+   "case_control": 1,
+   "machine_learning": 3,
+   "transcriptomics": 3,
+   "single_cell": 1,
+   "qualitative": 3,
+   "digital_health": 1,
+   "microbiome": 1,
+   "multiomics": 1
+  },
+  "immunology": {
+   "_n": 38,
+   "single_cell": 1,
+   "cross_sectional": 4,
+   "case_control": 1,
+   "in_vitro": 4,
+   "animal_model": 8,
+   "cohort": 7,
+   "microbiome": 2,
+   "narrative_review": 6,
+   "multiomics": 1,
+   "proteomics": 1,
+   "transcriptomics": 3,
+   "meta_analysis": 2,
+   "rct": 1,
+   "mendelian_randomization": 1,
+   "machine_learning": 1,
+   "economic": 1
+  },
+  "psychology": {
+   "_n": 122,
+   "cross_sectional": 50,
+   "qualitative": 28,
+   "meta_analysis": 12,
+   "rct": 16,
+   "economic": 5,
+   "narrative_review": 5,
+   "digital_health": 3,
+   "cohort": 17,
+   "case_control": 2,
+   "pharmacoepi": 1,
+   "machine_learning": 1
+  },
+  "diagnostic imaging": {
+   "_n": 33,
+   "cohort": 9,
+   "imaging": 26,
+   "metabolomics": 1,
+   "cross_sectional": 6,
+   "animal_model": 3,
+   "meta_analysis": 2,
+   "machine_learning": 1,
+   "qualitative": 1
+  },
+  "prevention & control": {
+   "_n": 45,
+   "animal_model": 9,
+   "in_vitro": 1,
+   "cross_sectional": 3,
+   "rct": 7,
+   "narrative_review": 8,
+   "cohort": 7,
+   "microbiome": 1,
+   "machine_learning": 1,
+   "pharmacoepi": 1,
+   "transcriptomics": 2,
+   "meta_analysis": 2,
+   "spatial": 1
+  },
+  "economics": {
+   "_n": 31,
+   "economic": 15,
+   "cohort": 13,
+   "rct": 4,
+   "machine_learning": 1,
+   "multiomics": 1,
+   "narrative_review": 4,
+   "qualitative": 1
+  },
+  "ethnology": {
+   "_n": 25,
+   "case_control": 1,
+   "cohort": 9,
+   "narrative_review": 1,
+   "meta_analysis": 2,
+   "cross_sectional": 3,
+   "qualitative": 2,
+   "digital_health": 1,
+   "proteomics": 1,
+   "rct": 1,
+   "economic": 1
+  },
+  "veterinary": {
+   "_n": 11,
+   "cohort": 4,
+   "animal_model": 11,
+   "case_control": 2,
+   "metabolomics": 3,
+   "microbiome": 2,
+   "transcriptomics": 1,
+   "machine_learning": 1,
+   "imaging": 1
+  },
+  "enzymology": {
+   "_n": 7,
+   "animal_model": 6,
+   "transcriptomics": 1,
+   "in_vitro": 2
+  },
+  "microbiology": {
+   "_n": 23,
+   "transcriptomics": 2,
+   "metabolomics": 3,
+   "animal_model": 6,
+   "microbiome": 19,
+   "cohort": 5,
+   "in_vitro": 1,
+   "rct": 2,
+   "cross_sectional": 3,
+   "multiomics": 1,
+   "machine_learning": 1
+  },
+  "congenital": {
+   "_n": 2,
+   "cross_sectional": 1
+  },
+  "classification": {
+   "_n": 4,
+   "multiomics": 1,
+   "cohort": 1,
+   "machine_learning": 2
+  },
+  "rehabilitation": {
+   "_n": 3,
+   "rct": 3,
+   "meta_analysis": 1
+  },
+  "virology": {
+   "_n": 3,
+   "microbiome": 1,
+   "animal_model": 1
+  },
+  "nursing": {
+   "_n": 9,
+   "cohort": 1,
+   "cross_sectional": 2,
+   "qualitative": 2,
+   "rct": 1
+  }
+ },
+ "matrix_context_x_method": {
+  "Renal Dialysis": {
+   "_n": 384,
+   "economic": 16,
+   "machine_learning": 10,
+   "narrative_review": 23,
+   "cohort": 126,
+   "rct": 42,
+   "digital_health": 5,
+   "imaging": 18,
+   "meta_analysis": 30,
+   "cross_sectional": 59,
+   "qualitative": 15,
+   "microbiome": 5,
+   "transcriptomics": 1,
+   "case_control": 2,
+   "pharmacoepi": 1
+  },
+  "Arteriovenous Shunt, Surgical": {
+   "_n": 43,
+   "machine_learning": 2,
+   "cohort": 15,
+   "narrative_review": 5,
+   "imaging": 6,
+   "meta_analysis": 5,
+   "rct": 5,
+   "economic": 1,
+   "pharmacoepi": 1,
+   "cross_sectional": 1
+  },
+  "Catheters, Indwelling": {
+   "_n": 16,
+   "meta_analysis": 2,
+   "rct": 1,
+   "economic": 2,
+   "cross_sectional": 2,
+   "narrative_review": 4,
+   "imaging": 1,
+   "cohort": 2
+  },
+  "Catheterization, Central Venous": {
+   "_n": 17,
+   "cohort": 4,
+   "imaging": 4,
+   "narrative_review": 2,
+   "machine_learning": 1,
+   "economic": 1
+  },
+  "Kidney": {
+   "_n": 159,
+   "imaging": 15,
+   "in_vitro": 8,
+   "cohort": 34,
+   "narrative_review": 20,
+   "transcriptomics": 15,
+   "animal_model": 40,
+   "meta_analysis": 10,
+   "machine_learning": 5,
+   "rct": 9,
+   "mendelian_randomization": 3,
+   "cross_sectional": 15,
+   "gwas": 5,
+   "microbiome": 4,
+   "economic": 1,
+   "single_cell": 5,
+   "spatial": 1,
+   "metabolomics": 1,
+   "epigenetics": 1,
+   "proteomics": 2,
+   "qualitative": 3
+  },
+  "Glomerular Filtration Rate": {
+   "_n": 71,
+   "imaging": 4,
+   "cohort": 33,
+   "qualitative": 1,
+   "cross_sectional": 12,
+   "machine_learning": 5,
+   "microbiome": 1,
+   "in_vitro": 1,
+   "meta_analysis": 5,
+   "rct": 4,
+   "mendelian_randomization": 2,
+   "gwas": 3,
+   "proteomics": 3,
+   "economic": 1,
+   "animal_model": 1,
+   "metabolomics": 1,
+   "narrative_review": 1
+  },
+  "Peritoneal Dialysis": {
+   "_n": 84,
+   "meta_analysis": 6,
+   "rct": 9,
+   "cohort": 29,
+   "economic": 8,
+   "qualitative": 2,
+   "cross_sectional": 10,
+   "narrative_review": 7,
+   "imaging": 3,
+   "machine_learning": 1,
+   "microbiome": 3
+  },
+  "Diabetic Nephropathies": {
+   "_n": 63,
+   "cohort": 23,
+   "metabolomics": 2,
+   "single_cell": 1,
+   "machine_learning": 3,
+   "economic": 2,
+   "rct": 7,
+   "narrative_review": 7,
+   "microbiome": 1,
+   "meta_analysis": 3,
+   "cross_sectional": 7,
+   "mendelian_randomization": 1,
+   "gwas": 1,
+   "imaging": 1,
+   "epigenetics": 2,
+   "pharmacoepi": 1
+  },
+  "Diabetes Mellitus, Type 2": {
+   "_n": 110,
+   "cohort": 40,
+   "metabolomics": 2,
+   "cross_sectional": 11,
+   "rct": 23,
+   "economic": 6,
+   "meta_analysis": 10,
+   "narrative_review": 9,
+   "machine_learning": 3,
+   "microbiome": 1,
+   "pharmacoepi": 3,
+   "mendelian_randomization": 2,
+   "gwas": 2,
+   "imaging": 1,
+   "epigenetics": 1
+  },
+  "Blood Pressure": {
+   "_n": 19,
+   "cohort": 8,
+   "cross_sectional": 2,
+   "rct": 4,
+   "economic": 1,
+   "machine_learning": 1,
+   "meta_analysis": 1
+  },
+  "Hypertension": {
+   "_n": 49,
+   "cohort": 16,
+   "cross_sectional": 8,
+   "narrative_review": 4,
+   "animal_model": 1,
+   "meta_analysis": 2,
+   "imaging": 2,
+   "rct": 5,
+   "gwas": 1,
+   "mendelian_randomization": 1,
+   "economic": 1,
+   "machine_learning": 1
+  },
+  "Anemia": {
+   "_n": 23,
+   "narrative_review": 3,
+   "cohort": 9,
+   "cross_sectional": 4,
+   "microbiome": 1,
+   "meta_analysis": 2,
+   "rct": 4,
+   "economic": 1,
+   "animal_model": 1
+  },
+  "Sodium-Glucose Transporter 2 Inhibitors": {
+   "_n": 37,
+   "cross_sectional": 2,
+   "narrative_review": 4,
+   "cohort": 9,
+   "meta_analysis": 7,
+   "rct": 15,
+   "animal_model": 1,
+   "economic": 2,
+   "pharmacoepi": 2
+  },
+  "Diet": {
+   "_n": 27,
+   "cross_sectional": 14,
+   "cohort": 13,
+   "qualitative": 1,
+   "meta_analysis": 2,
+   "machine_learning": 1,
+   "narrative_review": 2,
+   "microbiome": 2,
+   "economic": 1,
+   "rct": 1
+  },
+  "Health Knowledge, Attitudes, Practice": {
+   "_n": 18,
+   "cross_sectional": 12,
+   "qualitative": 3,
+   "meta_analysis": 1,
+   "cohort": 3
+  },
+  "Nutritional Status": {
+   "_n": 20,
+   "cross_sectional": 3,
+   "cohort": 7,
+   "narrative_review": 1,
+   "rct": 2,
+   "microbiome": 1
+  },
+  "Waiting Lists": {
+   "_n": 14,
+   "cohort": 7,
+   "narrative_review": 2,
+   "cross_sectional": 2,
+   "machine_learning": 1,
+   "qualitative": 1
+  },
+  "Kidney Transplantation": {
+   "_n": 152,
+   "cohort": 49,
+   "narrative_review": 18,
+   "cross_sectional": 20,
+   "meta_analysis": 3,
+   "imaging": 4,
+   "rct": 7,
+   "case_control": 2,
+   "machine_learning": 3,
+   "transcriptomics": 3,
+   "single_cell": 1,
+   "qualitative": 3,
+   "digital_health": 1,
+   "microbiome": 1,
+   "multiomics": 1,
+   "economic": 1
+  },
+  "Hemodialysis, Home": {
+   "_n": 14,
+   "cross_sectional": 2,
+   "economic": 2,
+   "narrative_review": 1,
+   "cohort": 3
+  },
+  "Acute Kidney Injury": {
+   "_n": 72,
+   "single_cell": 4,
+   "cohort": 18,
+   "cross_sectional": 1,
+   "gwas": 2,
+   "animal_model": 21,
+   "transcriptomics": 13,
+   "in_vitro": 4,
+   "narrative_review": 15,
+   "qualitative": 1,
+   "rct": 3,
+   "mendelian_randomization": 1,
+   "imaging": 2,
+   "epigenetics": 3,
+   "machine_learning": 3,
+   "spatial": 1,
+   "pharmacoepi": 1,
+   "case_control": 1,
+   "meta_analysis": 1
+  },
+  "Quality of Life": {
+   "_n": 45,
+   "cross_sectional": 20,
+   "qualitative": 5,
+   "rct": 6,
+   "economic": 3,
+   "narrative_review": 2,
+   "cohort": 6,
+   "case_control": 1,
+   "meta_analysis": 5,
+   "machine_learning": 1
+  },
+  "Inflammation": {
+   "_n": 38,
+   "cohort": 9,
+   "cross_sectional": 10,
+   "meta_analysis": 3,
+   "narrative_review": 5,
+   "imaging": 2,
+   "transcriptomics": 3,
+   "animal_model": 6,
+   "microbiome": 1,
+   "rct": 4,
+   "in_vitro": 3,
+   "economic": 1
+  },
+  "Vascular Calcification": {
+   "_n": 29,
+   "cohort": 11,
+   "narrative_review": 1,
+   "imaging": 6,
+   "animal_model": 6,
+   "cross_sectional": 2,
+   "transcriptomics": 2,
+   "machine_learning": 2,
+   "proteomics": 1,
+   "in_vitro": 1,
+   "rct": 1
+  },
+  "Coronary Artery Disease": {
+   "_n": 25,
+   "cohort": 10,
+   "imaging": 8,
+   "cross_sectional": 2,
+   "narrative_review": 1,
+   "rct": 3,
+   "meta_analysis": 2
+  },
+  "Renal Replacement Therapy": {
+   "_n": 20,
+   "meta_analysis": 4,
+   "rct": 1,
+   "narrative_review": 5,
+   "qualitative": 3,
+   "economic": 1,
+   "cohort": 3,
+   "digital_health": 1,
+   "case_control": 1
+  },
+  "Cardiovascular Diseases": {
+   "_n": 127,
+   "cohort": 57,
+   "cross_sectional": 23,
+   "mendelian_randomization": 1,
+   "microbiome": 3,
+   "imaging": 4,
+   "narrative_review": 15,
+   "meta_analysis": 6,
+   "rct": 13,
+   "proteomics": 1,
+   "qualitative": 2,
+   "pharmacoepi": 1,
+   "transcriptomics": 1,
+   "in_vitro": 1
+  },
+  "Drugs, Chinese Herbal": {
+   "_n": 17,
+   "in_vitro": 6,
+   "cohort": 1,
+   "imaging": 2,
+   "multiomics": 1,
+   "proteomics": 2,
+   "transcriptomics": 4,
+   "animal_model": 10,
+   "cross_sectional": 1,
+   "microbiome": 2,
+   "rct": 2,
+   "metabolomics": 1
+  },
+  "Machine Learning": {
+   "_n": 21,
+   "machine_learning": 21,
+   "multiomics": 1,
+   "economic": 1,
+   "cohort": 5,
+   "imaging": 2,
+   "cross_sectional": 2,
+   "single_cell": 2,
+   "transcriptomics": 2,
+   "animal_model": 2,
+   "metabolomics": 1,
+   "case_control": 1
+  },
+  "Nephrology": {
+   "_n": 16,
+   "cross_sectional": 4,
+   "qualitative": 3,
+   "narrative_review": 2,
+   "meta_analysis": 1,
+   "cohort": 2,
+   "machine_learning": 1,
+   "digital_health": 1,
+   "rct": 1
+  },
+  "Heart Failure": {
+   "_n": 47,
+   "meta_analysis": 4,
+   "narrative_review": 5,
+   "rct": 9,
+   "cohort": 9,
+   "animal_model": 3,
+   "qualitative": 1,
+   "digital_health": 2,
+   "cross_sectional": 2,
+   "metabolomics": 1,
+   "machine_learning": 1
+  },
+  "Hyperparathyroidism, Secondary": {
+   "_n": 15,
+   "cohort": 2,
+   "in_vitro": 1,
+   "animal_model": 5,
+   "microbiome": 1,
+   "rct": 1,
+   "narrative_review": 2
+  },
+  "Living Donors": {
+   "_n": 15,
+   "cross_sectional": 3,
+   "narrative_review": 1,
+   "machine_learning": 1,
+   "imaging": 2,
+   "cohort": 2,
+   "rct": 2,
+   "qualitative": 1
+  },
+  "Creatinine": {
+   "_n": 18,
+   "cohort": 7,
+   "cross_sectional": 4,
+   "economic": 2,
+   "narrative_review": 3,
+   "animal_model": 1,
+   "machine_learning": 2,
+   "qualitative": 1
+  },
+  "Immunosuppressive Agents": {
+   "_n": 14,
+   "cohort": 3,
+   "rct": 1,
+   "cross_sectional": 2,
+   "case_control": 1,
+   "meta_analysis": 1,
+   "narrative_review": 2,
+   "imaging": 1
+  },
+  "Albuminuria": {
+   "_n": 16,
+   "cohort": 6,
+   "economic": 2,
+   "cross_sectional": 3,
+   "animal_model": 1,
+   "machine_learning": 1,
+   "qualitative": 1,
+   "narrative_review": 1
+  },
+  "Naphthyridines": {
+   "_n": 17,
+   "economic": 3,
+   "rct": 5,
+   "narrative_review": 5,
+   "cohort": 1
+  },
+  "Patient Education as Topic": {
+   "_n": 15,
+   "cross_sectional": 2,
+   "economic": 3,
+   "cohort": 1,
+   "rct": 4,
+   "qualitative": 1,
+   "meta_analysis": 1
+  },
+  "Hypoglycemic Agents": {
+   "_n": 19,
+   "narrative_review": 4,
+   "meta_analysis": 5,
+   "rct": 7,
+   "cross_sectional": 3,
+   "pharmacoepi": 2,
+   "cohort": 3,
+   "machine_learning": 1
+  },
+  "Obesity": {
+   "_n": 24,
+   "narrative_review": 5,
+   "rct": 3,
+   "animal_model": 1,
+   "cross_sectional": 5,
+   "cohort": 8
+  },
+  "Kidney Diseases": {
+   "_n": 15,
+   "narrative_review": 8,
+   "cohort": 2,
+   "imaging": 2,
+   "microbiome": 1,
+   "mendelian_randomization": 1,
+   "in_vitro": 1,
+   "animal_model": 1,
+   "qualitative": 1
+  },
+  "Cognitive Dysfunction": {
+   "_n": 25,
+   "cross_sectional": 6,
+   "cohort": 7,
+   "in_vitro": 2,
+   "animal_model": 3,
+   "machine_learning": 1,
+   "imaging": 1,
+   "pharmacoepi": 1,
+   "narrative_review": 2,
+   "metabolomics": 1,
+   "meta_analysis": 1,
+   "microbiome": 2,
+   "case_control": 1
+  },
+  "Diabetes Mellitus, Type 1": {
+   "_n": 18,
+   "cohort": 7,
+   "narrative_review": 2,
+   "economic": 1,
+   "cross_sectional": 1
+  },
+  "Mineralocorticoid Receptor Antagonists": {
+   "_n": 18,
+   "meta_analysis": 1,
+   "rct": 7,
+   "narrative_review": 6,
+   "economic": 1,
+   "animal_model": 1,
+   "cohort": 1
+  },
+  "Blood Glucose": {
+   "_n": 22,
+   "narrative_review": 1,
+   "cohort": 11,
+   "cross_sectional": 6,
+   "meta_analysis": 1
+  },
+  "Diabetes Mellitus": {
+   "_n": 21,
+   "cohort": 9,
+   "narrative_review": 3,
+   "microbiome": 1,
+   "machine_learning": 2,
+   "meta_analysis": 1,
+   "cross_sectional": 1,
+   "digital_health": 1,
+   "rct": 2,
+   "gwas": 1,
+   "mendelian_randomization": 1
+  },
+  "Tissue Donors": {
+   "_n": 15,
+   "cohort": 5
+  },
+  "Graft Rejection": {
+   "_n": 34,
+   "cohort": 17,
+   "machine_learning": 1,
+   "imaging": 1,
+   "narrative_review": 1,
+   "rct": 2,
+   "transcriptomics": 3,
+   "single_cell": 1,
+   "microbiome": 1,
+   "cross_sectional": 1,
+   "multiomics": 1
+  },
+  "Gastrointestinal Microbiome": {
+   "_n": 18,
+   "cohort": 5,
+   "microbiome": 17,
+   "transcriptomics": 3,
+   "metabolomics": 3,
+   "animal_model": 5,
+   "rct": 2,
+   "cross_sectional": 3,
+   "multiomics": 1,
+   "machine_learning": 1
+  },
+  "COVID-19": {
+   "_n": 23,
+   "imaging": 1,
+   "cohort": 14,
+   "transcriptomics": 1,
+   "machine_learning": 1,
+   "rct": 1,
+   "digital_health": 1,
+   "meta_analysis": 1,
+   "cross_sectional": 1
+  },
+  "Sarcopenia": {
+   "_n": 20,
+   "imaging": 2,
+   "cross_sectional": 6,
+   "economic": 1,
+   "narrative_review": 2,
+   "cohort": 7,
+   "multiomics": 2,
+   "microbiome": 1,
+   "transcriptomics": 1,
+   "animal_model": 2,
+   "case_control": 1
+  },
+  "Healthcare Disparities": {
+   "_n": 15,
+   "narrative_review": 3,
+   "cohort": 6,
+   "meta_analysis": 1,
+   "cross_sectional": 2,
+   "imaging": 1,
+   "rct": 1
+  },
+  "Tissue and Organ Procurement": {
+   "_n": 19,
+   "narrative_review": 2,
+   "cohort": 4,
+   "cross_sectional": 1,
+   "qualitative": 1
+  },
+  "Health Services Accessibility": {
+   "_n": 24,
+   "narrative_review": 7,
+   "cross_sectional": 4,
+   "imaging": 1,
+   "digital_health": 2,
+   "qualitative": 2,
+   "cohort": 4,
+   "rct": 2,
+   "economic": 1
+  },
+  "Triglycerides": {
+   "_n": 15,
+   "cohort": 8,
+   "cross_sectional": 3,
+   "proteomics": 1,
+   "meta_analysis": 1,
+   "narrative_review": 1
+  },
+  "Depression": {
+   "_n": 16,
+   "cohort": 3,
+   "economic": 1,
+   "cross_sectional": 7,
+   "rct": 2,
+   "digital_health": 1,
+   "machine_learning": 1,
+   "meta_analysis": 2,
+   "narrative_review": 1
+  },
+  "Frailty": {
+   "_n": 27,
+   "cohort": 12,
+   "cross_sectional": 6,
+   "meta_analysis": 4,
+   "rct": 3,
+   "narrative_review": 2
+  },
+  "Postoperative Complications": {
+   "_n": 35,
+   "cohort": 17,
+   "rct": 2,
+   "cross_sectional": 4,
+   "case_control": 1,
+   "meta_analysis": 1,
+   "machine_learning": 1,
+   "imaging": 1,
+   "narrative_review": 3
+  },
+  "Exercise": {
+   "_n": 18,
+   "cohort": 3,
+   "cross_sectional": 5,
+   "rct": 4,
+   "digital_health": 1,
+   "meta_analysis": 3,
+   "qualitative": 1,
+   "narrative_review": 1
+  },
+  "Atrial Fibrillation": {
+   "_n": 16,
+   "cohort": 7,
+   "meta_analysis": 1,
+   "rct": 1,
+   "cross_sectional": 1
+  },
+  "Global Burden of Disease": {
+   "_n": 17,
+   "economic": 1,
+   "cohort": 4
+  }
+ }
+}

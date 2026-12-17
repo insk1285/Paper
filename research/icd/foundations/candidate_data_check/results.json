@@ -1,0 +1,1101 @@
+{
+ "cellxgene_status": "ok (414 collections)",
+ "candidates": {
+  "CG_L03_cellulitis_host_response_omics": {
+   "geo": {
+    "cellulitis": {
+     "status": "ok",
+     "query": "(cellulitis OR erysipelas OR \"skin and soft tissue infection\") AND \"gse\"[Entry Type] AND \"Homo sapiens\"[Organism]",
+     "count": 12,
+     "warnings": {},
+     "records": [
+      {
+       "accession": "GSE280220",
+       "title": "Immune Modules to guide Diagnosis and Personalized Treatment of Inflammatory Skin Diseases",
+       "n_samples": 270,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2024/11/08",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE160310",
+       "title": "In-depth transcriptomic analyses investigating molecular mechanisms underlying diabetic retinopathy",
+       "n_samples": 158,
+       "gdstype": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2021/04/19",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE160308",
+       "title": "In-depth transcriptomic analyses investigating molecular mechanisms underlying diabetic retinopathy (smallRNA)",
+       "n_samples": 79,
+       "gdstype": "Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2021/04/19",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE160306",
+       "title": "In-depth transcriptomic analyses investigating molecular mechanisms underlying diabetic retinopathy (totalRNA)",
+       "n_samples": 79,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2021/04/19",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE167914",
+       "title": "Impaired peripheral mononuclear cell metabolism in patients at risk of developing sepsis",
+       "n_samples": 39,
+       "gdstype": "Other",
+       "pdat": "2021/03/01",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE120899",
+       "title": "A Phase 2 Randomized Trial of Apremilast in Patients With Atopic Dermatitis",
+       "n_samples": 58,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2018/10/06",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE30119",
+       "title": "Genome-wide analysis of whole blood transcriptional response to community-acquired Staphylococcus aureus infection in vivo",
+       "n_samples": 143,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2012/04/04",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE16129",
+       "title": "Enhanced Monocyte Response & Decreased Central Memory T Cells in Children with Invasive Staphylococcus aureus Infections",
+       "n_samples": 126,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2009/05/30",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE11908",
+       "title": "Construction of a modular analysis framework for blood Genomics Studies",
+       "n_samples": 471,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2008/08/11",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE11907",
+       "title": "A Modular Analysis Framework for Blood Genomics Studies: Application to Systemic Lupus Erythematosus ",
+       "n_samples": 546,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2008/08/11",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE6269",
+       "title": "Gene expression patterns in blood leukocytes discriminate patients with acute infections",
+       "n_samples": 143,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2007/03/16",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE4607",
+       "title": "Systemic inflammatory response syndrome and septic shock",
+       "n_samples": 123,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2006/04/30",
+       "taxon": "Homo sapiens"
+      }
+     ]
+    }
+   },
+   "pubmed": {
+    "host_omics": {
+     "status": "ok",
+     "query": "(\"Cellulitis\"[MeSH Terms] OR cellulitis[tiab]) AND (transcriptom*[tiab] OR proteom*[tiab] OR \"gene expression\"[tiab] OR \"host response\"[tiab] OR metabolom*[tiab]) AND \"Humans\"[MeSH Terms]",
+     "count": 14,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "37402364",
+       "title": "Macrophage-mediated extracellular matrix remodeling controls host Staphylococcus aureus susceptibility in the skin.",
+       "pubdate": "2023 Jul 11",
+       "source": "Immunity"
+      },
+      {
+       "pmid": "35100440",
+       "title": "Using the Merlin assay for reducing sentinel lymph node biopsy complications in melanoma: a retrospective cohort study.",
+       "pubdate": "2022 Jul",
+       "source": "Int J Dermatol"
+      },
+      {
+       "pmid": "37721920",
+       "title": "Geotrichosis: fungemia in a patient with acute lymphoblastic leukemia.",
+       "pubdate": "2023 Aug 31",
+       "source": "Biomedica"
+      },
+      {
+       "pmid": "39155779",
+       "title": "Optogenetics in oral and craniofacial research.",
+       "pubdate": "2024 Aug 15",
+       "source": "J Zhejiang Univ Sci B"
+      },
+      {
+       "pmid": "37461066",
+       "title": "Whole-genome sequencing and functional annotation of pathogenic Paraconiothyrium brasiliense causing human cellulitis.",
+       "pubdate": "2023 Jul 17",
+       "source": "Hum Genomics"
+      },
+      {
+       "pmid": "33772188",
+       "title": "An evaluation of sepsis in dentistry.",
+       "pubdate": "2021 Mar",
+       "source": "Br Dent J"
+      },
+      {
+       "pmid": "39627112",
+       "title": "A novel Diguanylate cyclase VdcR has multifaceted regulatory functions in the pathogenicity of Vibrio vulnificus.",
+       "pubdate": "2025 Apr",
+       "source": "J Microbiol Immunol Infect"
+      },
+      {
+       "pmid": "24011248",
+       "title": "Gastric and enterohepatic non-Helicobacter pylori Helicobacters.",
+       "pubdate": "2013 Sep",
+       "source": "Helicobacter"
+      },
+      {
+       "pmid": "26038385",
+       "title": "Acute cervical artery dissection after a dental procedure due to a second inferior molar infection.",
+       "pubdate": "2015 Jun 2",
+       "source": "BMJ Case Rep"
+      },
+      {
+       "pmid": "33608810",
+       "title": "Hippophae rhamnoides mediate gene expression profiles against keratinocytes infection of Staphylococcus aureus.",
+       "pubdate": "2021 Feb",
+       "source": "Mol Biol Rep"
+      },
+      {
+       "pmid": "36835163",
+       "title": "Lacticaseibacillus rhamnosus dfa1 Attenuate Cecal Ligation-Induced Systemic Inflammation through the Interference in Gut Dysbiosis, Leaky Gut, and Enterocytic Cell Energy.",
+       "pubdate": "2023 Feb 13",
+       "source": "Int J Mol Sci"
+      },
+      {
+       "pmid": "29372251",
+       "title": "Temporal Expression of Genes in Biofilm-Forming Ocular Candida albicans Isolated From Patients With Keratitis and Orbital Cellulitis.",
+       "pubdate": "2018 Jan 1",
+       "source": "Invest Ophthalmol Vis Sci"
+      },
+      {
+       "pmid": "25719526",
+       "title": "Insights into the Staphylococcus aureus-host interface: global changes in host and pathogen gene expression in a rabbit skin infection model.",
+       "pubdate": "2015",
+       "source": "PLoS One"
+      },
+      {
+       "pmid": "41023518",
+       "title": "Genetic insights into the relationship between anti-inflammatory drug target genes and oral diseases.",
+       "pubdate": "2025 Oct",
+       "source": "Inflammopharmacology"
+      }
+     ]
+    },
+    "diagnostic_biomarker": {
+     "status": "ok",
+     "query": "(\"Cellulitis\"[MeSH Terms] OR cellulitis[tiab]) AND (pseudocellulitis[tiab] OR mimic*[tiab] OR misdiagnos*[tiab]) AND (biomarker*[tiab] OR signature*[tiab])",
+     "count": 10,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "41669490",
+       "title": "Periocular necrotizing fasciitis.",
+       "pubdate": "2026",
+       "source": "Front Ophthalmol (Lausanne)"
+      },
+      {
+       "pmid": "41970128",
+       "title": "Reverse-Type Takotsubo Cardiomyopathy: A Case Report.",
+       "pubdate": "2026 Mar",
+       "source": "Cureus"
+      },
+      {
+       "pmid": "35059338",
+       "title": "Refractory Orbital Myositis in Systemic Lupus Erythematosus A Role for Rituximab.",
+       "pubdate": "2021",
+       "source": "Eur J Case Rep Intern Med"
+      },
+      {
+       "pmid": "23185738",
+       "title": "Early presentation of heterotopic ossification mimicking pyomyositis - two case reports -.",
+       "pubdate": "2012 Oct",
+       "source": "Ann Rehabil Med"
+      },
+      {
+       "pmid": "36676644",
+       "title": "The Role of C-Reactive Protein and Neutrophil to Lymphocyte Ratio in Predicting the Severity of Odontogenic Infections in Adult Patients.",
+       "pubdate": "2022 Dec 22",
+       "source": "Medicina (Kaunas)"
+      },
+      {
+       "pmid": "40969400",
+       "title": "PATHOGENESIS OF ACUTE DIABETIC CHARCOT ARTHROPATHY IN THE FOOT AND ANKLE: A COMPREHENSIVE LITERATURE REVIEW.",
+       "pubdate": "2025",
+       "source": "Orthop Rev (Pavia)"
+      },
+      {
+       "pmid": "28980212",
+       "title": "Injectable facial fillers: imaging features, complications, and diagnostic pitfalls at MRI and PET CT.",
+       "pubdate": "2017 Dec",
+       "source": "Insights Imaging"
+      },
+      {
+       "pmid": "34263717",
+       "title": "Clinical and immunologic differences in cellulitis vs. pseudocellulitis.",
+       "pubdate": "2021 Sep",
+       "source": "Expert Rev Clin Immunol"
+      },
+      {
+       "pmid": "27656884",
+       "title": "Toward an Objective Diagnostic Test for Bacterial Cellulitis.",
+       "pubdate": "2016",
+       "source": "PLoS One"
+      },
+      {
+       "pmid": "32809933",
+       "title": "Orbital myositis in systemic lupus erythematosus: A case report and literature review.",
+       "pubdate": "2020 Jul",
+       "source": "Eur J Rheumatol"
+      }
+     ]
+    }
+   },
+   "cellxgene": []
+  },
+  "CG_I26_acute_pe_to_cteph_transition_single_cell": {
+   "geo": {
+    "acute_pe": {
+     "status": "ok",
+     "query": "(\"pulmonary embolism\") AND \"gse\"[Entry Type] AND \"Homo sapiens\"[Organism]",
+     "count": 26,
+     "warnings": {},
+     "records": [
+      {
+       "accession": "GSE291605",
+       "title": "Human Brain Cell-Type-Specific Aging Clocks Based on Single-Nuclei Transcriptomics",
+       "n_samples": 31,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/08/29",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE277430",
+       "title": "INFLAMMATION-INDUCED SENESCENT-LIKE GLIA REWIRE CELLULAR NETWORKS IN MULTIPLE SCLEROSIS [snRNAseq Brain]",
+       "n_samples": 23,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/07/31",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE285580",
+       "title": "The Differential Expression of Circulating MicroRNAs in Sickle Cell Trait and Sickle Cell Anemia compared to the Normal Hemoglobin Phenotype.",
+       "n_samples": 39,
+       "gdstype": "Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2025/03/22",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE290554",
+       "title": "Mapping the Molecular Signature of Progressive Multiple Sclerosis",
+       "n_samples": 94,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/02/26",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE290450",
+       "title": "Mapping the Molecular Signature of Progressive Multiple Sclerosis [194017]",
+       "n_samples": 78,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/02/26",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE277567",
+       "title": "Adipose-derived mesenchymal stem cells overexpressing thrombomodulin reduce thrombogenic risk and enhance therapeutic efficacy",
+       "n_samples": 6,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/09/24",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE186844",
+       "title": "The Circulating Exosomal Long RNAs Expression Reveals T Cell Mediated Inflammatory Response and The Potential Clinical Value Analysis in Ischemic Stroke",
+       "n_samples": 21,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/08/01",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE233279",
+       "title": "Single nuclei transcriptomics of human and monkey striatum implicates DNA damage, neuroinflammation, and neurodegeneration signaling in opioid use disorder",
+       "n_samples": 40,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2023/11/28",
+       "taxon": "Macaca mulatta; Homo sapiens"
+      },
+      {
+       "accession": "GSE225158",
+       "title": "Transcriptional responses of the human dorsal striatum in opioid use disorder implicates cell type-specifc programs",
+       "n_samples": 24,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2023/11/28",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE247365",
+       "title": "Circulating miR-let7a levels predict future development of chronic thromboembolic pulmonary hypertension",
+       "n_samples": 40,
+       "gdstype": "Non-coding RNA profiling by array",
+       "pdat": "2023/11/20",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE174409",
+       "title": "Transcriptional alterations in dorsolateral prefrontal cortex and nucleus accumbens implicate neuroinflammation and synaptic remodeling in opioid use disorder",
+       "n_samples": 80,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2021/06/12",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE160310",
+       "title": "In-depth transcriptomic analyses investigating molecular mechanisms underlying diabetic retinopathy",
+       "n_samples": 158,
+       "gdstype": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2021/04/19",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE160308",
+       "title": "In-depth transcriptomic analyses investigating molecular mechanisms underlying diabetic retinopathy (smallRNA)",
+       "n_samples": 79,
+       "gdstype": "Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2021/04/19",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE160306",
+       "title": "In-depth transcriptomic analyses investigating molecular mechanisms underlying diabetic retinopathy (totalRNA)",
+       "n_samples": 79,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2021/04/19",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE99349",
+       "title": "Gene Network Dysregulation in Dorsolateral Prefrontal Cortex Neurons of Humans with Cocaine Use Disorder",
+       "n_samples": 36,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2018/01/01",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE98203",
+       "title": "DNA methylation profiling of human prefrontal cortex neurons in heroin users shows significant difference between genomic contexts of hyper- and hypomethylation and a younger epigenetic age",
+       "n_samples": 88,
+       "gdstype": "Methylation profiling by genome tiling array",
+       "pdat": "2017/05/30",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE83091",
+       "title": "Acute Appendicitis: Transcript Profiling of blood identifies promising biomarkers and potential underlying processes",
+       "n_samples": 40,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2016/06/08",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE60863",
+       "title": "Exon-level analysis of 1231 samples originating from 134 Caucasian individuals",
+       "n_samples": 1231,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2014/08/29",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE60862",
+       "title": "Gene-level analysis of 1231 samples originating from 134 Caucasian individuals",
+       "n_samples": 1231,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2014/08/29",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE24149",
+       "title": "MicroRNAs as potential biomarkers for APE",
+       "n_samples": 40,
+       "gdstype": "Other",
+       "pdat": "2013/08/08",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE46706",
+       "title": "Expression data generated from post-mortem human brain tissue originating from neurologically and neuropathologically control individuals",
+       "n_samples": 2462,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2013/06/27",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE30119",
+       "title": "Genome-wide analysis of whole blood transcriptional response to community-acquired Staphylococcus aureus infection in vivo",
+       "n_samples": 143,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2012/04/04",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE19151",
+       "title": "Whole Blood Gene Expression Profiles Distinguish Patients with Single versus Recurrent Venous Thromboembolism",
+       "n_samples": 133,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2011/11/10",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE24095",
+       "title": "Human postmortem hippocampus: Major depressive disorder  (MDD) vs. Control",
+       "n_samples": 30,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2010/10/17",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE18212",
+       "title": "THE EFFECTS OF ALCOHOLISM ON THE HUMAN BASOLATERAL AMYGDALA",
+       "n_samples": 2,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2009/09/24",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE9058",
+       "title": "Gene expression in the human VTA of cases with alcohol abuse",
+       "n_samples": 12,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2007/09/21",
+       "taxon": "Homo sapiens"
+      }
+     ]
+    },
+    "cteph": {
+     "status": "ok",
+     "query": "(\"chronic thromboembolic pulmonary hypertension\" OR CTEPH) AND \"gse\"[Entry Type] AND \"Homo sapiens\"[Organism]",
+     "count": 21,
+     "warnings": {},
+     "records": [
+      {
+       "accession": "GSE270483",
+       "title": "Macrophage Involvement in the Pathology of Chronic Thromboembolic Pulmonary Hypertension: Lessons from Single-Cell and Single-Nucleus RNA Sequencing",
+       "n_samples": 8,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/12/01",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE271435",
+       "title": "Gene expression profile at single cell level of pulmonary endarterectomy surgical specimens from chronic thromboembolic pulmonary hypertension (CTEPH)",
+       "n_samples": 5,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/07/02",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE291508",
+       "title": "Transcriptional changes of the extracellular matrix in chronic thromboembolic pulmonary hypertension governs right ventricle remodeling and recovery [ext300_rnaseq]",
+       "n_samples": 20,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/03/10",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE274381",
+       "title": "The significance of CD16+ monocytes in the occurrence and development of Chronic Thromboembolic Pulmonary Hypertension: insights from single-cell RNA sequencing",
+       "n_samples": 6,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/08/10",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE260461",
+       "title": "Sex-dependent APOE4 Neutrophil-microglia interactions drive cognitive impairment in Alzheimer's Disease",
+       "n_samples": 39,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/06/04",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE243750",
+       "title": "SEX-DEPENDENT APOE4 NEUTROPHIL-MICROGLIA INTERACTIONS DRIVE COGNITIVE IMPAIRMENT IN ALZHEIMER'S DISEASE",
+       "n_samples": 288,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/06/04",
+       "taxon": "Homo sapiens; Mus musculus"
+      },
+      {
+       "accession": "GSE249697",
+       "title": "Transcriptional changes of the extracellular matrix in chronic thromboembolic pulmonary hypertension governs right ventricle remodeling and recovery",
+       "n_samples": 135,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/04/18",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE249696",
+       "title": "Transcriptional changes of the extracellular matrix in chronic thromboembolic pulmonary hypertension governs right ventricle remodeling and recovery [ext395_rnaseq]",
+       "n_samples": 95,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/04/18",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE249694",
+       "title": "Transcriptional changes of the extracellular matrix in chronic thromboembolic pulmonary hypertension governs right ventricle remodeling and recovery [ext327_rnaseq]",
+       "n_samples": 6,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/04/18",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE249691",
+       "title": "Transcriptional changes of the extracellular matrix in chronic thromboembolic pulmonary hypertension governs right ventricle remodeling and recovery [ext128_rnaseq]",
+       "n_samples": 14,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/04/18",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE247365",
+       "title": "Circulating miR-let7a levels predict future development of chronic thromboembolic pulmonary hypertension",
+       "n_samples": 40,
+       "gdstype": "Non-coding RNA profiling by array",
+       "pdat": "2023/11/20",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE224143",
+       "title": "Single cell RNA sequencing of distal thrombus tissue from CTEPH patients",
+       "n_samples": 5,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2023/02/07",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE221511",
+       "title": "Anti-proliferative effect of selexipag active metabolite MRE-269 on pulmonary arterial smooth muscle cells from patients with chronic thromboembolic pulmonary hypertension",
+       "n_samples": 15,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2022/12/27",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE188938",
+       "title": "Transcriptome sequencing and ceRNA (lncRNA-miRNA-mRNA) network construction identified the key molecular markers and signaling pathways of chronic thromboembolic pulmonary hypertension",
+       "n_samples": 12,
+       "gdstype": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2022/08/17",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE149413",
+       "title": "Transcriptome profile of fibroblasts in chronic thromboembolic pulmonary hypertension",
+       "n_samples": 8,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2020/12/31",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE138107",
+       "title": "Non-invasive approach for evaluation of CTEPH using extracellular vesicle-associated small non-coding RNA",
+       "n_samples": 6,
+       "gdstype": "Non-coding RNA profiling by high throughput sequencing",
+       "pdat": "2019/12/31",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE130391",
+       "title": "Comparing CTEPH to Control and IPAH pulmonary arteries",
+       "n_samples": 22,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2019/04/27",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE84538",
+       "title": "Expression patterns in chronic thromboembolic pulmonary hypertension",
+       "n_samples": 12,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2019/02/18",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE113439",
+       "title": "Gene expression profiling of pulmonary arterial hypertension",
+       "n_samples": 26,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2018/04/21",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE113061",
+       "title": "DNA methylation signatures of pulmonary arterial smooth muscle cells in chronic thromboembolic pulmonary hypertension",
+       "n_samples": 8,
+       "gdstype": "Methylation profiling by genome tiling array",
+       "pdat": "2018/04/13",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE56914",
+       "title": "Plasma microRNA profile in chronic thromboembolic pulmonary hypertension patients and healthy controls",
+       "n_samples": 20,
+       "gdstype": "Non-coding RNA profiling by array",
+       "pdat": "2014/12/31",
+       "taxon": "Homo sapiens"
+      }
+     ]
+    }
+   },
+   "pubmed": {
+    "longitudinal_cell_state": {
+     "status": "ok",
+     "query": "(\"Pulmonary Embolism\"[MeSH Terms] OR \"pulmonary embolism\"[tiab]) AND (CTEPH[tiab] OR CTEPD[tiab] OR \"chronic thromboembolic\"[tiab] OR \"residual perfusion\"[tiab] OR \"post-PE syndrome\"[tiab]) AND (monocyte*[tiab] OR transcriptom*[tiab] OR \"single-cell\"[tiab] OR proteom*[tiab] OR \"MCP-1\"[tiab] OR CCL2[tiab]) AND (prospective[tiab] OR longitudinal[tiab] OR \"follow-up\"[tiab] OR predict*[tiab])",
+     "count": 5,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "36803741",
+       "title": "Single-Cell Analysis Reveals Distinct Immune and Smooth Muscle Cell Populations that Contribute to Chronic Thromboembolic Pulmonary Hypertension.",
+       "pubdate": "2023 May 15",
+       "source": "Am J Respir Crit Care Med"
+      },
+      {
+       "pmid": "37353154",
+       "title": "Predictors of chronic thromboembolic pulmonary hypertension in patients with submassive pulmonary embolism treated with catheter-directed thrombolysis versus anticoagulation alone: A secondary analysis of the SUNSET sPE trial.",
+       "pubdate": "2023 Nov",
+       "source": "J Vasc Surg Venous Lymphat Disord"
+      },
+      {
+       "pmid": "41303423",
+       "title": "Inflammation-Based Hematologic Indices as Prognostic Markers in Pulmonary Arterial and Chronic Thromboembolic Pulmonary Hypertension: A Hypothesis-Generating Registry Study.",
+       "pubdate": "2025 Nov 12",
+       "source": "Int J Mol Sci"
+      },
+      {
+       "pmid": "41898610",
+       "title": "Clonal Hematopoiesis (CHIP) in Pulmonary Embolism and CTEPH: Evidence, Mechanisms, and Risk Stratification.",
+       "pubdate": "2026 Mar 18",
+       "source": "Int J Mol Sci"
+      },
+      {
+       "pmid": "26113681",
+       "title": "Contribution of inflammation and impaired angiogenesis to the pathobiology of chronic thromboembolic pulmonary hypertension.",
+       "pubdate": "2015 Aug",
+       "source": "Eur Respir J"
+      }
+     ]
+    }
+   },
+   "cellxgene": []
+  },
+  "CG_J93_pneumothorax": {
+   "geo": {
+    "pneumothorax": {
+     "status": "ok",
+     "query": "(pneumothorax OR \"Birt-Hogg-Dube\" OR \"Birt Hogg Dube\") AND \"gse\"[Entry Type] AND \"Homo sapiens\"[Organism]",
+     "count": 14,
+     "warnings": {},
+     "records": [
+      {
+       "accession": "GSE327395",
+       "title": "FLCN-mutated oncocytic tumor in the thyroid defines a biologically distinct subset characterized by metabolic remodeling and canonical oncogenic signaling suppression [RNA-Seq]",
+       "n_samples": 17,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2026/04/15",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE253973",
+       "title": "Fibroblast-like cells in mesothelioma can derive from tumor cells",
+       "n_samples": 11,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2025/12/12",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE283021",
+       "title": "Characterizing the tumor suppressor activity of FLCN in Birt-Hogg-Dube syndrome through transcriptiomic and proteomic analysis",
+       "n_samples": 12,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/11/28",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE260461",
+       "title": "Sex-dependent APOE4 Neutrophil-microglia interactions drive cognitive impairment in Alzheimer's Disease",
+       "n_samples": 39,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/06/04",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE243750",
+       "title": "SEX-DEPENDENT APOE4 NEUTROPHIL-MICROGLIA INTERACTIONS DRIVE COGNITIVE IMPAIRMENT IN ALZHEIMER'S DISEASE",
+       "n_samples": 288,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/06/04",
+       "taxon": "Homo sapiens; Mus musculus"
+      },
+      {
+       "accession": "GSE236864",
+       "title": "Gene signature from lung tissue of e-cigarette users",
+       "n_samples": 16,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2024/02/29",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE243446",
+       "title": "Single-cell transcriptomic analysis (scRNA-seq) of healthy adult human parietal pleura",
+       "n_samples": 8,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2023/09/21",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE230537",
+       "title": "Cryobiopsy: A Breakthrough Strategy for Clinical Utilization of Lung Cancer Organoids",
+       "n_samples": 1,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2023/07/07",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE163791",
+       "title": "Loss of the Tumor Suppressor FLCN Promotes Breast Tumor Growth by Inducing a TFE3-Dependent Program Driving Warburg Effect and Angiogenesis",
+       "n_samples": 6,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2020/12/23",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE126441",
+       "title": "A Renal CpG Island Methylator Phenotype (R-CIMP) in Kidney Tumors Associated with Germline Mutations of FH and SDHB",
+       "n_samples": 56,
+       "gdstype": "Methylation profiling by genome tiling array",
+       "pdat": "2020/10/31",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE116061",
+       "title": "Modified penetrance of coding variants by cis-regulatory variation contributes to disease risk",
+       "n_samples": 13,
+       "gdstype": "Expression profiling by high throughput sequencing",
+       "pdat": "2018/06/21",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE75647",
+       "title": "MicroRNA expression data from lung tissue of Idiopathic Pulmonary Fibrosis",
+       "n_samples": 7,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2015/12/04",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE72073",
+       "title": "Expression data from lung tissues of IPF patients and Normal Control",
+       "n_samples": 8,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2015/08/15",
+       "taxon": "Homo sapiens"
+      },
+      {
+       "accession": "GSE47106",
+       "title": "Crosstalk between renal tumor suppressors: FLCN contributes to VHL tumor suppressing activity in renal cancer",
+       "n_samples": 4,
+       "gdstype": "Expression profiling by array",
+       "pdat": "2013/05/20",
+       "taxon": "Homo sapiens"
+      }
+     ]
+    }
+   },
+   "pubmed": {
+    "tech_gwas": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (\"Genome-Wide Association Study\"[MeSH Terms] OR GWAS[tiab] OR \"genome-wide association\"[tiab])",
+     "count": 6,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "40473309",
+       "title": "Genome-wide association study reveals CBX7 as a novel susceptibility gene associated with primary spontaneous pneumothorax in the Chinese Han population.",
+       "pubdate": "2025 Sep",
+       "source": "Eur Respir J"
+      },
+      {
+       "pmid": "27203581",
+       "title": "Multicentric Genome-Wide Association Study for Primary Spontaneous Pneumothorax.",
+       "pubdate": "2016",
+       "source": "PLoS One"
+      },
+      {
+       "pmid": "40660535",
+       "title": "COVID-19 vaccination status and the risk of developing lung diseases: A Mendelian randomization study.",
+       "pubdate": "2025 Jul 11",
+       "source": "Medicine (Baltimore)"
+      },
+      {
+       "pmid": "39104761",
+       "title": "Novel insights into causal associations of body mass index or height with pneumothorax: a two-sample Mendelian randomization study.",
+       "pubdate": "2024",
+       "source": "Front Nutr"
+      },
+      {
+       "pmid": "42540532",
+       "title": "Causal effects of physical activity and frailty on pneumothorax risk: a Mendelian randomization study.",
+       "pubdate": "2026",
+       "source": "Arch Med Sci"
+      },
+      {
+       "pmid": "40930056",
+       "title": "The genetic support for the causal relationship between 91 circulating inflammatory proteins and pneumothorax: A two-sample mendelian randomization study.",
+       "pubdate": "2026 Jan-Feb",
+       "source": "Heart Lung"
+      }
+     ]
+    },
+    "tech_mr": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (\"Mendelian Randomization Analysis\"[MeSH Terms] OR \"Mendelian randomization\"[tiab])",
+     "count": 6,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "39444894",
+       "title": "Peripheral immunological characteristics of spontaneous pneumothorax: a Mendelian randomization study.",
+       "pubdate": "2024 Sep 30",
+       "source": "J Thorac Dis"
+      },
+      {
+       "pmid": "42540532",
+       "title": "Causal effects of physical activity and frailty on pneumothorax risk: a Mendelian randomization study.",
+       "pubdate": "2026",
+       "source": "Arch Med Sci"
+      },
+      {
+       "pmid": "39449699",
+       "title": "Association of dietary intake with pneumothorax: A Mendelian randomization study.",
+       "pubdate": "2024 Oct 30",
+       "source": "Heliyon"
+      },
+      {
+       "pmid": "39104761",
+       "title": "Novel insights into causal associations of body mass index or height with pneumothorax: a two-sample Mendelian randomization study.",
+       "pubdate": "2024",
+       "source": "Front Nutr"
+      },
+      {
+       "pmid": "40660535",
+       "title": "COVID-19 vaccination status and the risk of developing lung diseases: A Mendelian randomization study.",
+       "pubdate": "2025 Jul 11",
+       "source": "Medicine (Baltimore)"
+      },
+      {
+       "pmid": "40930056",
+       "title": "The genetic support for the causal relationship between 91 circulating inflammatory proteins and pneumothorax: A two-sample mendelian randomization study.",
+       "pubdate": "2026 Jan-Feb",
+       "source": "Heart Lung"
+      }
+     ]
+    },
+    "tech_transcriptomics": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab])",
+     "count": 7,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "38448588",
+       "title": "A vagal reflex evoked by airway closure.",
+       "pubdate": "2024 Mar",
+       "source": "Nature"
+      },
+      {
+       "pmid": "38997719",
+       "title": "Integrative metagenomic, transcriptomic, and proteomic analysis reveal the microbiota-host interplay in early-stage lung adenocarcinoma among non-smokers.",
+       "pubdate": "2024 Jul 13",
+       "source": "J Transl Med"
+      },
+      {
+       "pmid": "37508518",
+       "title": "Cryobiopsy: A Breakthrough Strategy for Clinical Utilization of Lung Cancer Organoids.",
+       "pubdate": "2023 Jul 14",
+       "source": "Cells"
+      },
+      {
+       "pmid": "38379178",
+       "title": "Next-generation sequencing using tissue specimen collected with a 1.1 mm-diameter cryoprobe in patients with lung cancer.",
+       "pubdate": "2024 Apr",
+       "source": "Respirology"
+      },
+      {
+       "pmid": "36910640",
+       "title": "Case report: Pulmonary synovial sarcoma in a long-term survivor of childhood Hodgkin lymphoma.",
+       "pubdate": "2023",
+       "source": "Front Oncol"
+      },
+      {
+       "pmid": "35328744",
+       "title": "RNA Sequencing of Epithelial Cell/Fibroblastic Foci Sandwich in Idiopathic Pulmonary Fibrosis: New Insights on the Signaling Pathway.",
+       "pubdate": "2022 Mar 19",
+       "source": "Int J Mol Sci"
+      },
+      {
+       "pmid": "27662884",
+       "title": "Implementation of a Multicenter Biobanking Collaboration for Next-Generation Sequencing-Based Biomarker Discovery Based on Fresh Frozen Pretreatment Tumor Tissue Biopsies.",
+       "pubdate": "2017 Jan",
+       "source": "Oncologist"
+      }
+     ]
+    },
+    "tech_proteomics": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (proteom*[tiab] OR Olink[tiab] OR SomaScan[tiab])",
+     "count": 6,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "27885969",
+       "title": "36th International Symposium on Intensive Care and Emergency Medicine : Brussels, Belgium. 15-18 March 2016.",
+       "pubdate": "2016 Apr 20",
+       "source": "Crit Care"
+      },
+      {
+       "pmid": "38997719",
+       "title": "Integrative metagenomic, transcriptomic, and proteomic analysis reveal the microbiota-host interplay in early-stage lung adenocarcinoma among non-smokers.",
+       "pubdate": "2024 Jul 13",
+       "source": "J Transl Med"
+      },
+      {
+       "pmid": "27422930",
+       "title": "Consecutive CT-guided core needle tissue biopsy of lung lesions in the same dog at different phases of radiation-induced lung injury.",
+       "pubdate": "2016 Sep",
+       "source": "J Radiat Res"
+      },
+      {
+       "pmid": "37566084",
+       "title": "Primary and hTERT-Transduced Mesothelioma-Associated Fibroblasts but Not Primary or hTERT-Transduced Mesothelial Cells Stimulate Growth of Human Mesothelioma Cells.",
+       "pubdate": "2023 Aug 5",
+       "source": "Cells"
+      },
+      {
+       "pmid": "27662884",
+       "title": "Implementation of a Multicenter Biobanking Collaboration for Next-Generation Sequencing-Based Biomarker Discovery Based on Fresh Frozen Pretreatment Tumor Tissue Biopsies.",
+       "pubdate": "2017 Jan",
+       "source": "Oncologist"
+      },
+      {
+       "pmid": "15251148",
+       "title": "Pulmonary pathology.",
+       "pubdate": "2004 Aug",
+       "source": "Semin Neonatol"
+      }
+     ]
+    },
+    "tech_metabolomics": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (metabolom*[tiab] OR metabonom*[tiab])",
+     "count": 3,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "36819539",
+       "title": "Metabolic signatures of lymphangioleiomyomatosis in biofluids: nuclear magnetic resonance (NMR)-based metabonomics of blood plasma: a case-control study.",
+       "pubdate": "2023 Jan 31",
+       "source": "Ann Transl Med"
+      },
+      {
+       "pmid": "27662884",
+       "title": "Implementation of a Multicenter Biobanking Collaboration for Next-Generation Sequencing-Based Biomarker Discovery Based on Fresh Frozen Pretreatment Tumor Tissue Biopsies.",
+       "pubdate": "2017 Jan",
+       "source": "Oncologist"
+      },
+      {
+       "pmid": "39054570",
+       "title": "L-Alanyl-L-Glutamine Alleviated Ischemia-Reperfusion Injury and Primary Graft Dysfunction in Rat Lung Transplants.",
+       "pubdate": "2025 Feb 1",
+       "source": "Transplantation"
+      }
+     ]
+    },
+    "tech_single_cell": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (\"single cell RNA sequencing\"[tiab] OR \"single-cell RNA-seq\"[tiab] OR scRNAseq[tiab] OR \"scRNA-seq\"[tiab])",
+     "count": 2,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "38448588",
+       "title": "A vagal reflex evoked by airway closure.",
+       "pubdate": "2024 Mar",
+       "source": "Nature"
+      },
+      {
+       "pmid": "37508518",
+       "title": "Cryobiopsy: A Breakthrough Strategy for Clinical Utilization of Lung Cancer Organoids.",
+       "pubdate": "2023 Jul 14",
+       "source": "Cells"
+      }
+     ]
+    },
+    "tech_spatial": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (\"spatial transcriptomics\"[tiab] OR \"spatial omics\"[tiab])",
+     "count": 0,
+     "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [],
+      "outputmessages": [
+       "No items found."
+      ]
+     },
+     "records": []
+    },
+    "tech_multiomics": {
+     "status": "ok",
+     "query": "(\"Pneumothorax\"[MeSH Terms] OR pneumothorax[tiab]) AND (multiomics[tiab] OR \"multi-omics\"[tiab] OR \"multi omics\"[tiab])",
+     "count": 2,
+     "warnings": {},
+     "records": [
+      {
+       "pmid": "38997719",
+       "title": "Integrative metagenomic, transcriptomic, and proteomic analysis reveal the microbiota-host interplay in early-stage lung adenocarcinoma among non-smokers.",
+       "pubdate": "2024 Jul 13",
+       "source": "J Transl Med"
+      },
+      {
+       "pmid": "42999490",
+       "title": "Breast Cancer Evaluation and Targeted Investigational Therapy (BEAT-IT): A Pilot Prospective Tissue-Testing Study for Breast Cancer Clinical Trial Enrollment.",
+       "pubdate": "2026 Oct 14",
+       "source": "Res Sq"
+      }
+     ]
+    }
+   },
+   "cellxgene": []
+  }
+ }
+}

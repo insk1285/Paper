@@ -1,0 +1,68 @@
+name: 10 Coverage rescue and author-stated gaps for new candidates
+on:
+  pull_request:
+    paths: ['src/icd_coverage_followup.py','tests/test_icd_coverage_followup.py','.github/workflows/icd-coverage-followup.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: icd-coverage-followup-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  followup:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OUT: research/icd/foundations/coverage_fill
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_coverage_f*.py'
+      - name: Guard
+        id: guard
+        run: |
+          if [ -f "$OUT/followup_gap_statements.json" ] && jq -e '.summary.status=="complete"' "$OUT/followup_gap_statements.json" >/dev/null; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "already complete"; fi
+      - name: Gap metrics for rescued categories and combined screen (NCBI off-hours only)
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          set -euo pipefail
+          mkdir -p raw
+          zcat "$OUT/gap_counts.jsonl.gz" > raw/gap-0-of-1.jsonl
+          PYTHONPATH=src python src/icd_coverage_fill.py --gap-shard 0 1 --raw-dir raw
+          PYTHONPATH=src python src/icd_coverage_fill.py --screen raw/gap-0-of-1.jsonl
+          gzip -9 -c raw/gap-0-of-1.jsonl > "$OUT/gap_counts.jsonl.gz"
+          python -c "import json;s=json.load(open('$OUT/gap_screen.json'));print(s['summary'])"
+      - name: Restore partial abstracts from an earlier 10 run, if any
+        if: steps.guard.outputs.skip != '1'
+        continue-on-error: true
+        run: |
+          mkdir -p work
+          prev=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=icd-followup-abstracts&per_page=1" --jq '.artifacts[0].workflow_run.id // empty')
+          if [ -n "$prev" ]; then gh run download "$prev" --name icd-followup-abstracts --dir work; fi
+      - name: Author-stated gaps for new candidate categories (NCBI off-hours only)
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          mkdir -p work
+          PYTHONPATH=src python src/icd_coverage_followup.py --abstracts work/abstracts.jsonl.gz
+      - name: Keep abstract text as an artifact only
+        if: steps.guard.outputs.skip != '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: icd-followup-abstracts
+          path: work/abstracts.jsonl.gz
+          retention-days: 90
+      - name: Commit derived results to the PR branch
+        if: steps.guard.outputs.skip != '1'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Coverage follow-up: rescued categories, combined screen and author-stated gaps from run ${GITHUB_RUN_ID}"
+          git pull --no-rebase --no-edit origin "${{ github.head_ref || github.ref_name }}" || true
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"

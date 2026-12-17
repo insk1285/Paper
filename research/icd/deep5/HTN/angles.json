@@ -1,0 +1,2049 @@
+{
+ "version": "deep5-angles-v3",
+ "disease": "HTN",
+ "papers": 117005,
+ "region": {
+  "papers_with_affiliation": 83980,
+  "east_asia_share": 0.375,
+  "korea_share": 0.0345,
+  "candidates": [
+   {
+    "entity": "topic:Black or African American",
+    "papers": 311,
+    "west": 304,
+    "east_asia": 5,
+    "korea": 0,
+    "east_asia_vs_expected": 0.04,
+    "korea_expected": 10.7,
+    "pubmed_all": 83,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Anemia, Sickle Cell",
+    "papers": 83,
+    "west": 63,
+    "east_asia": 2,
+    "korea": 1,
+    "east_asia_vs_expected": 0.06,
+    "korea_expected": 2.9,
+    "pubmed_all": 3343,
+    "pubmed_korea": 96
+   },
+   {
+    "entity": "topic:HIV Infections",
+    "papers": 370,
+    "west": 326,
+    "east_asia": 31,
+    "korea": 1,
+    "east_asia_vs_expected": 0.22,
+    "korea_expected": 12.8,
+    "pubmed_all": 27,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Nitrates",
+    "papers": 110,
+    "west": 80,
+    "east_asia": 9,
+    "korea": 0,
+    "east_asia_vs_expected": 0.22,
+    "korea_expected": 3.8,
+    "pubmed_all": 234,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "chem:Nitrites",
+    "papers": 130,
+    "west": 70,
+    "east_asia": 11,
+    "korea": 5,
+    "east_asia_vs_expected": 0.23,
+    "korea_expected": 4.5,
+    "pubmed_all": 94,
+    "pubmed_korea": 0
+   },
+   {
+    "entity": "topic:White People",
+    "papers": 87,
+    "west": 77,
+    "east_asia": 8,
+    "korea": 1,
+    "east_asia_vs_expected": 0.25,
+    "korea_expected": 3.0,
+    "pubmed_all": 68,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Health Services Accessibility",
+    "papers": 92,
+    "west": 76,
+    "east_asia": 9,
+    "korea": 3,
+    "east_asia_vs_expected": 0.26,
+    "korea_expected": 3.2,
+    "pubmed_all": 71,
+    "pubmed_korea": 2
+   },
+   {
+    "entity": "topic:Diabetes Mellitus, Type 1",
+    "papers": 145,
+    "west": 113,
+    "east_asia": 16,
+    "korea": 0,
+    "east_asia_vs_expected": 0.29,
+    "korea_expected": 5.0,
+    "pubmed_all": 30634,
+    "pubmed_korea": 1340
+   },
+   {
+    "entity": "topic:Electronic Health Records",
+    "papers": 98,
+    "west": 87,
+    "east_asia": 11,
+    "korea": 2,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 3.4,
+    "pubmed_all": 1515,
+    "pubmed_korea": 32
+   },
+   {
+    "entity": "topic:Pharmacists",
+    "papers": 81,
+    "west": 68,
+    "east_asia": 9,
+    "korea": 0,
+    "east_asia_vs_expected": 0.3,
+    "korea_expected": 2.8,
+    "pubmed_all": 968,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Hernias, Diaphragmatic, Congenital",
+    "papers": 151,
+    "west": 129,
+    "east_asia": 18,
+    "korea": 3,
+    "east_asia_vs_expected": 0.32,
+    "korea_expected": 5.2,
+    "pubmed_all": 124,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Bariatric Surgery",
+    "papers": 149,
+    "west": 106,
+    "east_asia": 18,
+    "korea": 2,
+    "east_asia_vs_expected": 0.32,
+    "korea_expected": 5.1,
+    "pubmed_all": 2041,
+    "pubmed_korea": 32
+   },
+   {
+    "entity": "chem:Nitrates",
+    "papers": 180,
+    "west": 121,
+    "east_asia": 22,
+    "korea": 2,
+    "east_asia_vs_expected": 0.33,
+    "korea_expected": 6.2,
+    "pubmed_all": 234,
+    "pubmed_korea": 1
+   },
+   {
+    "entity": "topic:Practice Patterns, Physicians'",
+    "papers": 162,
+    "west": 126,
+    "east_asia": 20,
+    "korea": 1,
+    "east_asia_vs_expected": 0.33,
+    "korea_expected": 5.6,
+    "pubmed_all": 165,
+    "pubmed_korea": 6
+   },
+   {
+    "entity": "topic:Healthcare Disparities",
+    "papers": 88,
+    "west": 73,
+    "east_asia": 11,
+    "korea": 2,
+    "east_asia_vs_expected": 0.33,
+    "korea_expected": 3.0,
+    "pubmed_all": 156,
+    "pubmed_korea": 10
+   },
+   {
+    "entity": "topic:Precision Medicine",
+    "papers": 88,
+    "west": 71,
+    "east_asia": 11,
+    "korea": 0,
+    "east_asia_vs_expected": 0.33,
+    "korea_expected": 3.0
+   },
+   {
+    "entity": "topic:Pulmonary Wedge Pressure",
+    "papers": 128,
+    "west": 101,
+    "east_asia": 17,
+    "korea": 2,
+    "east_asia_vs_expected": 0.35,
+    "korea_expected": 4.4
+   },
+   {
+    "entity": "topic:Aortic Coarctation",
+    "papers": 110,
+    "west": 82,
+    "east_asia": 15,
+    "korea": 0,
+    "east_asia_vs_expected": 0.36,
+    "korea_expected": 3.8
+   },
+   {
+    "entity": "topic:Resistance Training",
+    "papers": 160,
+    "west": 52,
+    "east_asia": 23,
+    "korea": 5,
+    "east_asia_vs_expected": 0.38,
+    "korea_expected": 5.5
+   },
+   {
+    "entity": "topic:Drug Resistance",
+    "papers": 102,
+    "west": 71,
+    "east_asia": 15,
+    "korea": 0,
+    "east_asia_vs_expected": 0.39,
+    "korea_expected": 3.5
+   },
+   {
+    "entity": "chem:Chlorthalidone",
+    "papers": 95,
+    "west": 64,
+    "east_asia": 14,
+    "korea": 12,
+    "east_asia_vs_expected": 0.39,
+    "korea_expected": 3.3
+   },
+   {
+    "entity": "topic:Postpartum Period",
+    "papers": 82,
+    "west": 65,
+    "east_asia": 12,
+    "korea": 0,
+    "east_asia_vs_expected": 0.39,
+    "korea_expected": 2.8
+   },
+   {
+    "entity": "topic:Practice Guidelines as Topic",
+    "papers": 292,
+    "west": 221,
+    "east_asia": 44,
+    "korea": 3,
+    "east_asia_vs_expected": 0.4,
+    "korea_expected": 10.1
+   },
+   {
+    "entity": "topic:Social Determinants of Health",
+    "papers": 93,
+    "west": 68,
+    "east_asia": 16,
+    "korea": 0,
+    "east_asia_vs_expected": 0.46,
+    "korea_expected": 3.2
+   },
+   {
+    "entity": "topic:Baroreflex",
+    "papers": 196,
+    "west": 120,
+    "east_asia": 35,
+    "korea": 0,
+    "east_asia_vs_expected": 0.48,
+    "korea_expected": 6.8
+   },
+   {
+    "entity": "topic:Pulmonary Circulation",
+    "papers": 117,
+    "west": 84,
+    "east_asia": 23,
+    "korea": 0,
+    "east_asia_vs_expected": 0.52,
+    "korea_expected": 4.0
+   },
+   {
+    "entity": "chem:Endothelin Receptor Antagonists",
+    "papers": 184,
+    "west": 135,
+    "east_asia": 39,
+    "korea": 0,
+    "east_asia_vs_expected": 0.57,
+    "korea_expected": 6.4
+   },
+   {
+    "entity": "chem:Phosphodiesterase 5 Inhibitors",
+    "papers": 205,
+    "west": 139,
+    "east_asia": 45,
+    "korea": 0,
+    "east_asia_vs_expected": 0.59,
+    "korea_expected": 7.1
+   },
+   {
+    "entity": "topic:Fetal Growth Retardation",
+    "papers": 122,
+    "west": 87,
+    "east_asia": 27,
+    "korea": 0,
+    "east_asia_vs_expected": 0.59,
+    "korea_expected": 4.2
+   },
+   {
+    "entity": "topic:Endothelin Receptor Antagonists",
+    "papers": 88,
+    "west": 61,
+    "east_asia": 20,
+    "korea": 0,
+    "east_asia_vs_expected": 0.61,
+    "korea_expected": 3.0
+   },
+   {
+    "entity": "topic:Placenta",
+    "papers": 119,
+    "west": 80,
+    "east_asia": 28,
+    "korea": 0,
+    "east_asia_vs_expected": 0.63,
+    "korea_expected": 4.1
+   },
+   {
+    "entity": "topic:Phosphodiesterase 5 Inhibitors",
+    "papers": 103,
+    "west": 65,
+    "east_asia": 26,
+    "korea": 0,
+    "east_asia_vs_expected": 0.67,
+    "korea_expected": 3.6
+   },
+   {
+    "entity": "topic:Sleep Apnea Syndromes",
+    "papers": 157,
+    "west": 110,
+    "east_asia": 41,
+    "korea": 0,
+    "east_asia_vs_expected": 0.7,
+    "korea_expected": 5.4
+   },
+   {
+    "entity": "chem:Vascular Endothelial Growth Factor Receptor-1",
+    "papers": 132,
+    "west": 87,
+    "east_asia": 35,
+    "korea": 0,
+    "east_asia_vs_expected": 0.71,
+    "korea_expected": 4.6
+   },
+   {
+    "entity": "chem:riociguat",
+    "papers": 103,
+    "west": 70,
+    "east_asia": 29,
+    "korea": 0,
+    "east_asia_vs_expected": 0.75,
+    "korea_expected": 3.6
+   },
+   {
+    "entity": "topic:Magnetic Resonance Imaging, Cine",
+    "papers": 91,
+    "west": 63,
+    "east_asia": 26,
+    "korea": 0,
+    "east_asia_vs_expected": 0.76,
+    "korea_expected": 3.1
+   },
+   {
+    "entity": "topic:Subarachnoid Hemorrhage",
+    "papers": 124,
+    "west": 80,
+    "east_asia": 36,
+    "korea": 0,
+    "east_asia_vs_expected": 0.77,
+    "korea_expected": 4.3
+   },
+   {
+    "entity": "chem:Leptin",
+    "papers": 114,
+    "west": 67,
+    "east_asia": 33,
+    "korea": 0,
+    "east_asia_vs_expected": 0.77,
+    "korea_expected": 3.9
+   },
+   {
+    "entity": "topic:Pyrazoles",
+    "papers": 94,
+    "west": 58,
+    "east_asia": 27,
+    "korea": 0,
+    "east_asia_vs_expected": 0.77,
+    "korea_expected": 3.2
+   },
+   {
+    "entity": "topic:Hospital Mortality",
+    "papers": 86,
+    "west": 51,
+    "east_asia": 25,
+    "korea": 0,
+    "east_asia_vs_expected": 0.78,
+    "korea_expected": 3.0
+   },
+   {
+    "entity": "chem:Pyrazoles",
+    "papers": 171,
+    "west": 109,
+    "east_asia": 51,
+    "korea": 0,
+    "east_asia_vs_expected": 0.8,
+    "korea_expected": 5.9
+   },
+   {
+    "entity": "topic:Pulmonary Veins",
+    "papers": 88,
+    "west": 45,
+    "east_asia": 32,
+    "korea": 0,
+    "east_asia_vs_expected": 0.97,
+    "korea_expected": 3.0
+   },
+   {
+    "entity": "topic:Ethnicity",
+    "papers": 106,
+    "west": 59,
+    "east_asia": 39,
+    "korea": 0,
+    "east_asia_vs_expected": 0.98,
+    "korea_expected": 3.7
+   },
+   {
+    "entity": "topic:Erectile Dysfunction",
+    "papers": 88,
+    "west": 35,
+    "east_asia": 33,
+    "korea": 0,
+    "east_asia_vs_expected": 1.0,
+    "korea_expected": 3.0
+   },
+   {
+    "entity": "chem:Matrix Metalloproteinase 2",
+    "papers": 94,
+    "west": 21,
+    "east_asia": 36,
+    "korea": 0,
+    "east_asia_vs_expected": 1.02,
+    "korea_expected": 3.2
+   },
+   {
+    "entity": "topic:Vascular Endothelial Growth Factor A",
+    "papers": 90,
+    "west": 44,
+    "east_asia": 35,
+    "korea": 0,
+    "east_asia_vs_expected": 1.04,
+    "korea_expected": 3.1
+   },
+   {
+    "entity": "chem:Magnesium",
+    "papers": 100,
+    "west": 44,
+    "east_asia": 41,
+    "korea": 0,
+    "east_asia_vs_expected": 1.09,
+    "korea_expected": 3.5
+   },
+   {
+    "entity": "topic:Birth Weight",
+    "papers": 92,
+    "west": 50,
+    "east_asia": 38,
+    "korea": 0,
+    "east_asia_vs_expected": 1.1,
+    "korea_expected": 3.2
+   },
+   {
+    "entity": "chem:Autoantibodies",
+    "papers": 90,
+    "west": 50,
+    "east_asia": 38,
+    "korea": 0,
+    "east_asia_vs_expected": 1.13,
+    "korea_expected": 3.1
+   },
+   {
+    "entity": "topic:Reactive Oxygen Species",
+    "papers": 92,
+    "west": 40,
+    "east_asia": 40,
+    "korea": 0,
+    "east_asia_vs_expected": 1.16,
+    "korea_expected": 3.2
+   },
+   {
+    "entity": "chem:Intercellular Signaling Peptides and Proteins",
+    "papers": 89,
+    "west": 34,
+    "east_asia": 41,
+    "korea": 0,
+    "east_asia_vs_expected": 1.23,
+    "korea_expected": 3.1
+   },
+   {
+    "entity": "topic:Altitude",
+    "papers": 124,
+    "west": 54,
+    "east_asia": 58,
+    "korea": 0,
+    "east_asia_vs_expected": 1.25,
+    "korea_expected": 4.3
+   },
+   {
+    "entity": "topic:Cytokines",
+    "papers": 90,
+    "west": 28,
+    "east_asia": 44,
+    "korea": 0,
+    "east_asia_vs_expected": 1.3,
+    "korea_expected": 3.1
+   },
+   {
+    "entity": "topic:Altitude Sickness",
+    "papers": 204,
+    "west": 79,
+    "east_asia": 102,
+    "korea": 0,
+    "east_asia_vs_expected": 1.33,
+    "korea_expected": 7.0
+   },
+   {
+    "entity": "topic:Mitochondria",
+    "papers": 135,
+    "west": 59,
+    "east_asia": 71,
+    "korea": 0,
+    "east_asia_vs_expected": 1.4,
+    "korea_expected": 4.7
+   },
+   {
+    "entity": "chem:sacubitril and valsartan sodium hydrate drug combination",
+    "papers": 102,
+    "west": 40,
+    "east_asia": 56,
+    "korea": 0,
+    "east_asia_vs_expected": 1.46,
+    "korea_expected": 3.5
+   },
+   {
+    "entity": "chem:Aminobutyrates",
+    "papers": 148,
+    "west": 57,
+    "east_asia": 86,
+    "korea": 0,
+    "east_asia_vs_expected": 1.55,
+    "korea_expected": 5.1
+   },
+   {
+    "entity": "topic:Aminobutyrates",
+    "papers": 90,
+    "west": 32,
+    "east_asia": 55,
+    "korea": 0,
+    "east_asia_vs_expected": 1.63,
+    "korea_expected": 3.1
+   },
+   {
+    "entity": "topic:Paraventricular Hypothalamic Nucleus",
+    "papers": 138,
+    "west": 35,
+    "east_asia": 97,
+    "korea": 0,
+    "east_asia_vs_expected": 1.88,
+    "korea_expected": 4.8
+   },
+   {
+    "entity": "chem:RNA, Long Noncoding",
+    "papers": 154,
+    "west": 29,
+    "east_asia": 118,
+    "korea": 0,
+    "east_asia_vs_expected": 2.04,
+    "korea_expected": 5.3
+   },
+   {
+    "entity": "topic:RNA, Long Noncoding",
+    "papers": 134,
+    "west": 24,
+    "east_asia": 104,
+    "korea": 0,
+    "east_asia_vs_expected": 2.07,
+    "korea_expected": 4.6
+   },
+   {
+    "entity": "topic:Hyperhomocysteinemia",
+    "papers": 86,
+    "west": 13,
+    "east_asia": 71,
+    "korea": 0,
+    "east_asia_vs_expected": 2.2,
+    "korea_expected": 3.0
+   },
+   {
+    "entity": "topic:Intracranial Hemorrhage, Hypertensive",
+    "papers": 176,
+    "west": 11,
+    "east_asia": 159,
+    "korea": 0,
+    "east_asia_vs_expected": 2.41,
+    "korea_expected": 6.1
+   }
+  ]
+ },
+ "evidence": {
+  "candidates": [
+   {
+    "entity": "chem:Environmental Pollutants",
+    "observational": 124,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 16,
+    "obs_per_causal": 62.0,
+    "pubmed_rct": 1,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 14
+   },
+   {
+    "entity": "topic:Environmental Pollutants",
+    "observational": 109,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 14,
+    "obs_per_causal": 54.5,
+    "pubmed_rct": 1,
+    "pubmed_mr": 2,
+    "pubmed_cohort": 14
+   },
+   {
+    "entity": "topic:Socioeconomic Factors",
+    "observational": 46,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 46.0,
+    "pubmed_rct": 6,
+    "pubmed_mr": 5,
+    "pubmed_cohort": 252
+   },
+   {
+    "entity": "chem:Mercury",
+    "observational": 43,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 7,
+    "obs_per_causal": 43.0,
+    "pubmed_rct": 20,
+    "pubmed_mr": 1,
+    "pubmed_cohort": 123
+   },
+   {
+    "entity": "chem:Contrast Media",
+    "observational": 37,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 37.0,
+    "pubmed_rct": 5,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 50
+   },
+   {
+    "entity": "chem:Lipoprotein(a)",
+    "observational": 34,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 34.0,
+    "pubmed_rct": 30,
+    "pubmed_mr": 21,
+    "pubmed_cohort": 215
+   },
+   {
+    "entity": "chem:Autoantibodies",
+    "observational": 32,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 32.0,
+    "pubmed_rct": 7,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 101
+   },
+   {
+    "entity": "chem:Lead",
+    "observational": 60,
+    "rct": 0,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 30.0,
+    "pubmed_rct": 617,
+    "pubmed_mr": 63,
+    "pubmed_cohort": 2361
+   },
+   {
+    "entity": "chem:Metals",
+    "observational": 30,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 2,
+    "obs_per_causal": 30.0,
+    "pubmed_rct": 2,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 110
+   },
+   {
+    "entity": "chem:Ozone",
+    "observational": 30,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 4,
+    "obs_per_causal": 30.0,
+    "pubmed_rct": 2,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 72
+   },
+   {
+    "entity": "chem:tau Proteins",
+    "observational": 30,
+    "rct": 0,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 30.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 5
+   },
+   {
+    "entity": "topic:Exercise Test",
+    "observational": 56,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 28.0,
+    "pubmed_rct": 64,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 251
+   },
+   {
+    "entity": "chem:Vascular Endothelial Growth Factor Receptor-1",
+    "observational": 71,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 23.7,
+    "pubmed_rct": 2,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 11
+   },
+   {
+    "entity": "chem:Fluorocarbons",
+    "observational": 46,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 8,
+    "obs_per_causal": 23.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 0
+   },
+   {
+    "entity": "chem:Amyloid beta-Peptides",
+    "observational": 40,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 20.0,
+    "pubmed_rct": 0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 1
+   },
+   {
+    "entity": "topic:Surveys and Questionnaires",
+    "observational": 55,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 18.3
+   },
+   {
+    "entity": "chem:Cadmium",
+    "observational": 53,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 5,
+    "obs_per_causal": 17.7
+   },
+   {
+    "entity": "topic:Income",
+    "observational": 33,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 2,
+    "obs_per_causal": 16.5
+   },
+   {
+    "entity": "topic:Educational Status",
+    "observational": 49,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 16.3
+   },
+   {
+    "entity": "chem:Metals, Heavy",
+    "observational": 31,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 15.5
+   },
+   {
+    "entity": "topic:Tobacco Smoke Pollution",
+    "observational": 31,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 15.5
+   },
+   {
+    "entity": "chem:PGF protein, human",
+    "observational": 46,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 15.3
+   },
+   {
+    "entity": "chem:COVID-19 Vaccines",
+    "observational": 30,
+    "rct": 1,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 1,
+    "obs_per_causal": 15.0
+   },
+   {
+    "entity": "chem:FLT1 protein, human",
+    "observational": 43,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 0,
+    "obs_per_causal": 14.3
+   },
+   {
+    "entity": "chem:Arsenic",
+    "observational": 39,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 13.0
+   },
+   {
+    "entity": "chem:Tobacco Smoke Pollution",
+    "observational": 39,
+    "rct": 2,
+    "mr": 0,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 3,
+    "obs_per_causal": 13.0
+   },
+   {
+    "entity": "topic:Noise, Occupational",
+    "observational": 38,
+    "rct": 1,
+    "mr": 1,
+    "target_trial_or_new_user": 0,
+    "meta_analysis": 8,
+    "obs_per_causal": 12.7
+   }
+  ]
+ },
+ "trend": {
+  "candidates": [
+   {
+    "method": "pharmacoepi",
+    "years": [
+     2016,
+     2026
+    ],
+    "others_share": [
+     0.0026,
+     0.0126
+    ],
+    "this_share": [
+     0.0011,
+     0.004
+    ],
+    "lag": 0.31,
+    "pubmed_this": 12345
+   },
+   {
+    "method": "multiomics",
+    "years": [
+     2016,
+     2026
+    ],
+    "others_share": [
+     0.0001,
+     0.0133
+    ],
+    "this_share": [
+     0.0,
+     0.0056
+    ],
+    "lag": 0.42,
+    "pubmed_this": 450
+   },
+   {
+    "method": "microbiome",
+    "years": [
+     2016,
+     2026
+    ],
+    "others_share": [
+     0.006,
+     0.0293
+    ],
+    "this_share": [
+     0.0018,
+     0.0126
+    ],
+    "lag": 0.43,
+    "pubmed_this": 3400
+   },
+   {
+    "method": "single_cell",
+    "years": [
+     2016,
+     2026
+    ],
+    "others_share": [
+     0.0006,
+     0.0151
+    ],
+    "this_share": [
+     0.0002,
+     0.0075
+    ],
+    "lag": 0.49,
+    "pubmed_this": 510
+   }
+  ]
+ },
+ "won": {
+  "g1": [
+   {
+    "entity": "Creatinine",
+    "observational": 344,
+    "mr": 0,
+    "rct": 56,
+    "obs_per_mr": 344.0,
+    "pubmed_mr": 39,
+    "pubmed_cohort": 6158
+   },
+   {
+    "entity": "Hypercholesterolemia",
+    "observational": 161,
+    "mr": 0,
+    "rct": 27,
+    "obs_per_mr": 161.0,
+    "pubmed_mr": 8,
+    "pubmed_cohort": 1380
+   },
+   {
+    "entity": "pro-brain natriuretic peptide (1-76)",
+    "observational": 137,
+    "mr": 0,
+    "rct": 44,
+    "obs_per_mr": 137.0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 1
+   },
+   {
+    "entity": "C-Reactive Protein",
+    "observational": 268,
+    "mr": 1,
+    "rct": 72,
+    "obs_per_mr": 134.0,
+    "pubmed_mr": 67,
+    "pubmed_cohort": 3502
+   },
+   {
+    "entity": "Obesity, Morbid",
+    "observational": 127,
+    "mr": 0,
+    "rct": 26,
+    "obs_per_mr": 127.0,
+    "pubmed_mr": 258,
+    "pubmed_cohort": 14489
+   },
+   {
+    "entity": "Natriuretic Peptide, Brain",
+    "observational": 216,
+    "mr": 1,
+    "rct": 72,
+    "obs_per_mr": 108.0,
+    "pubmed_mr": 10,
+    "pubmed_cohort": 1832
+   },
+   {
+    "entity": "Sodium, Dietary",
+    "observational": 158,
+    "mr": 1,
+    "rct": 70,
+    "obs_per_mr": 79.0,
+    "pubmed_mr": 38,
+    "pubmed_cohort": 2311
+   },
+   {
+    "entity": "hemoglobin A1c protein, human",
+    "observational": 149,
+    "mr": 1,
+    "rct": 48,
+    "obs_per_mr": 74.5,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 2
+   },
+   {
+    "entity": "Albuminuria",
+    "observational": 143,
+    "mr": 1,
+    "rct": 41,
+    "obs_per_mr": 71.5,
+    "pubmed_mr": 9,
+    "pubmed_cohort": 1393
+   },
+   {
+    "entity": "Proteinuria",
+    "observational": 67,
+    "mr": 0,
+    "rct": 16,
+    "obs_per_mr": 67.0,
+    "pubmed_mr": 7,
+    "pubmed_cohort": 2791
+   },
+   {
+    "entity": "Obesity, Abdominal",
+    "observational": 169,
+    "mr": 2,
+    "rct": 9,
+    "obs_per_mr": 56.3,
+    "pubmed_mr": 258,
+    "pubmed_cohort": 14489
+   },
+   {
+    "entity": "Exercise Test",
+    "observational": 56,
+    "mr": 0,
+    "rct": 1,
+    "obs_per_mr": 56.0,
+    "pubmed_mr": 0,
+    "pubmed_cohort": 352
+   },
+   {
+    "entity": "Cholesterol",
+    "observational": 330,
+    "mr": 5,
+    "rct": 64,
+    "obs_per_mr": 55.0,
+    "pubmed_mr": 318,
+    "pubmed_cohort": 11611
+   },
+   {
+    "entity": "Glomerular Filtration Rate",
+    "observational": 165,
+    "mr": 2,
+    "rct": 48,
+    "obs_per_mr": 55.0,
+    "pubmed_mr": 47,
+    "pubmed_cohort": 5487
+   },
+   {
+    "entity": "Sleep",
+    "observational": 159,
+    "mr": 2,
+    "rct": 17,
+    "obs_per_mr": 53.0,
+    "pubmed_mr": 95,
+    "pubmed_cohort": 4145
+   },
+   {
+    "entity": "Pediatric Obesity",
+    "observational": 211,
+    "mr": 3,
+    "rct": 23,
+    "obs_per_mr": 52.8
+   },
+   {
+    "entity": "Body Weight",
+    "observational": 52,
+    "mr": 0,
+    "rct": 14,
+    "obs_per_mr": 52.0
+   },
+   {
+    "entity": "Potassium",
+    "observational": 154,
+    "mr": 2,
+    "rct": 70,
+    "obs_per_mr": 51.3
+   },
+   {
+    "entity": "Potassium, Dietary",
+    "observational": 51,
+    "mr": 0,
+    "rct": 25,
+    "obs_per_mr": 51.0
+   },
+   {
+    "entity": "Anti-Inflammatory Agents, Non-Steroidal",
+    "observational": 51,
+    "mr": 0,
+    "rct": 18,
+    "obs_per_mr": 51.0
+   },
+   {
+    "entity": "Waist Circumference",
+    "observational": 98,
+    "mr": 1,
+    "rct": 5,
+    "obs_per_mr": 49.0
+   },
+   {
+    "entity": "Lipoproteins, LDL",
+    "observational": 49,
+    "mr": 0,
+    "rct": 13,
+    "obs_per_mr": 49.0
+   },
+   {
+    "entity": "Blood Glucose",
+    "observational": 903,
+    "mr": 18,
+    "rct": 232,
+    "obs_per_mr": 47.5
+   },
+   {
+    "entity": "PGF protein, human",
+    "observational": 46,
+    "mr": 0,
+    "rct": 2,
+    "obs_per_mr": 46.0
+   },
+   {
+    "entity": "Glycated Hemoglobin",
+    "observational": 410,
+    "mr": 8,
+    "rct": 132,
+    "obs_per_mr": 45.6
+   },
+   {
+    "entity": "Body Mass Index",
+    "observational": 406,
+    "mr": 8,
+    "rct": 29,
+    "obs_per_mr": 45.1
+   },
+   {
+    "entity": "Body Height",
+    "observational": 45,
+    "mr": 0,
+    "rct": 1,
+    "obs_per_mr": 45.0
+   },
+   {
+    "entity": "Smoking",
+    "observational": 177,
+    "mr": 3,
+    "rct": 16,
+    "obs_per_mr": 44.2
+   },
+   {
+    "entity": "Waist-Height Ratio",
+    "observational": 44,
+    "mr": 0,
+    "rct": 0,
+    "obs_per_mr": 44.0
+   },
+   {
+    "entity": "Sleep Apnea Syndromes",
+    "observational": 85,
+    "mr": 1,
+    "rct": 12,
+    "obs_per_mr": 42.5
+   },
+   {
+    "entity": "Blood Pressure Monitors",
+    "observational": 40,
+    "mr": 0,
+    "rct": 10,
+    "obs_per_mr": 40.0
+   },
+   {
+    "entity": "Glucose",
+    "observational": 159,
+    "mr": 3,
+    "rct": 42,
+    "obs_per_mr": 39.8
+   },
+   {
+    "entity": "Albumins",
+    "observational": 39,
+    "mr": 0,
+    "rct": 8,
+    "obs_per_mr": 39.0
+   },
+   {
+    "entity": "Vascular Endothelial Growth Factor Receptor-1",
+    "observational": 71,
+    "mr": 1,
+    "rct": 1,
+    "obs_per_mr": 35.5
+   },
+   {
+    "entity": "Troponin T",
+    "observational": 35,
+    "mr": 0,
+    "rct": 12,
+    "obs_per_mr": 35.0
+   },
+   {
+    "entity": "Lipoprotein(a)",
+    "observational": 34,
+    "mr": 0,
+    "rct": 0,
+    "obs_per_mr": 34.0
+   },
+   {
+    "entity": "Hyperhomocysteinemia",
+    "observational": 33,
+    "mr": 0,
+    "rct": 8,
+    "obs_per_mr": 33.0
+   },
+   {
+    "entity": "IL6 protein, human",
+    "observational": 33,
+    "mr": 0,
+    "rct": 7,
+    "obs_per_mr": 33.0
+   },
+   {
+    "entity": "Glucose Intolerance",
+    "observational": 31,
+    "mr": 0,
+    "rct": 7,
+    "obs_per_mr": 31.0
+   },
+   {
+    "entity": "Sleep Quality",
+    "observational": 30,
+    "mr": 0,
+    "rct": 14,
+    "obs_per_mr": 30.0
+   },
+   {
+    "entity": "tau Proteins",
+    "observational": 30,
+    "mr": 0,
+    "rct": 0,
+    "obs_per_mr": 30.0
+   },
+   {
+    "entity": "Homocysteine",
+    "observational": 88,
+    "mr": 2,
+    "rct": 29,
+    "obs_per_mr": 29.3
+   },
+   {
+    "entity": "Calcium",
+    "observational": 86,
+    "mr": 2,
+    "rct": 36,
+    "obs_per_mr": 28.7
+   },
+   {
+    "entity": "Lipoproteins, HDL",
+    "observational": 57,
+    "mr": 1,
+    "rct": 12,
+    "obs_per_mr": 28.5
+   },
+   {
+    "entity": "Educational Status",
+    "observational": 49,
+    "mr": 1,
+    "rct": 1,
+    "obs_per_mr": 24.5
+   },
+   {
+    "entity": "Interleukin-6",
+    "observational": 71,
+    "mr": 2,
+    "rct": 30,
+    "obs_per_mr": 23.7
+   },
+   {
+    "entity": "Vitamin D Deficiency",
+    "observational": 70,
+    "mr": 2,
+    "rct": 30,
+    "obs_per_mr": 23.3
+   },
+   {
+    "entity": "Hypertriglyceridemia",
+    "observational": 45,
+    "mr": 1,
+    "rct": 4,
+    "obs_per_mr": 22.5
+   },
+   {
+    "entity": "25-hydroxyvitamin D",
+    "observational": 67,
+    "mr": 2,
+    "rct": 16,
+    "obs_per_mr": 22.3
+   },
+   {
+    "entity": "FLT1 protein, human",
+    "observational": 43,
+    "mr": 1,
+    "rct": 1,
+    "obs_per_mr": 21.5
+   },
+   {
+    "entity": "Serum Albumin",
+    "observational": 38,
+    "mr": 1,
+    "rct": 5,
+    "obs_per_mr": 19.0
+   },
+   {
+    "entity": "Iron",
+    "observational": 38,
+    "mr": 1,
+    "rct": 6,
+    "obs_per_mr": 19.0
+   },
+   {
+    "entity": "Cystatin C",
+    "observational": 47,
+    "mr": 2,
+    "rct": 6,
+    "obs_per_mr": 15.7
+   },
+   {
+    "entity": "Hypothyroidism",
+    "observational": 45,
+    "mr": 2,
+    "rct": 5,
+    "obs_per_mr": 15.0
+   },
+   {
+    "entity": "Coffee",
+    "observational": 42,
+    "mr": 2,
+    "rct": 15,
+    "obs_per_mr": 14.0
+   },
+   {
+    "entity": "Fatty Acids",
+    "observational": 35,
+    "mr": 2,
+    "rct": 11,
+    "obs_per_mr": 11.7
+   }
+  ],
+  "g2": [],
+  "g3": [
+   {
+    "entity": "Patient Education as Topic",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 231,
+     "DEP": 82,
+     "HTN": 167,
+     "OA": 152,
+     "T2D": 669
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 0
+   },
+   {
+    "entity": "Anti-Inflammatory Agents, Non-Steroidal",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 120,
+     "DEP": 41,
+     "HTN": 152,
+     "OA": 766,
+     "T2D": 73
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 33
+   },
+   {
+    "entity": "NLR Family, Pyrin Domain-Containing 3 Protein",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 124,
+     "DEP": 58,
+     "HTN": 115,
+     "OA": 157,
+     "T2D": 242
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 12
+   },
+   {
+    "entity": "Obesity, Morbid",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 126,
+     "HTN": 292,
+     "OA": 84,
+     "T2D": 1339
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 1754
+   },
+   {
+    "entity": "Magnesium",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 203,
+     "HTN": 141,
+     "OA": 41,
+     "T2D": 209
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 82
+   },
+   {
+    "entity": "Adenosine Triphosphate",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 40,
+     "HTN": 76,
+     "OA": 31,
+     "T2D": 156
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 45
+   },
+   {
+    "entity": "Basic Helix-Loop-Helix Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 65,
+     "HTN": 72,
+     "OA": 49,
+     "T2D": 67
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 0
+   },
+   {
+    "entity": "Cell Cycle Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 41,
+     "HTN": 60,
+     "OA": 44,
+     "T2D": 70
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 2
+   },
+   {
+    "entity": "Nuclear Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 32,
+     "HTN": 60,
+     "OA": 53,
+     "T2D": 64
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 15
+   },
+   {
+    "entity": "Tumor Suppressor Protein p53",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 37,
+     "HTN": 38,
+     "OA": 43,
+     "T2D": 60
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 2
+   },
+   {
+    "entity": "Bone Morphogenetic Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 51,
+     "HTN": 41,
+     "OA": 33,
+     "T2D": 45
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 54
+   },
+   {
+    "entity": "Sleep Quality",
+    "diseases": [
+     "CKD",
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 30,
+     "DEP": 35,
+     "HTN": 51,
+     "T2D": 52
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 44
+   },
+   {
+    "entity": "Sodium Chloride, Dietary",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 123,
+     "HTN": 1544,
+     "T2D": 51
+    },
+    "cross_trait_papers": 0,
+    "pubmed_cross_trait": 8
+   },
+   {
+    "entity": "Serum Albumin",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 524,
+     "HTN": 100,
+     "T2D": 245
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 50
+   },
+   {
+    "entity": "Proteinuria",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 418,
+     "HTN": 197,
+     "T2D": 91
+    },
+    "cross_trait_papers": 1,
+    "pubmed_cross_trait": 104
+   },
+   {
+    "entity": "Sodium, Dietary",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 114,
+     "HTN": 515,
+     "T2D": 34
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "pro-brain natriuretic peptide (1-76)",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 160,
+     "HTN": 321,
+     "T2D": 137
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Dietary Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 249,
+     "HTN": 73,
+     "T2D": 201
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Obesity, Abdominal",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 43,
+     "HTN": 228,
+     "T2D": 191
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Homocysteine",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 74,
+     "HTN": 239,
+     "T2D": 105
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Body Weight",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 56,
+     "HTN": 111,
+     "T2D": 221
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Fatty Acids, Volatile",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 41,
+     "HTN": 88,
+     "T2D": 202
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Sleep Apnea Syndromes",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 43,
+     "HTN": 227,
+     "T2D": 51
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Waist Circumference",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 31,
+     "HTN": 139,
+     "T2D": 129
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Exercise Tolerance",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 43,
+     "HTN": 185,
+     "T2D": 66
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Lipoproteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 41,
+     "HTN": 51,
+     "T2D": 202
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Estradiol",
+    "diseases": [
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "DEP": 80,
+     "HTN": 102,
+     "T2D": 83
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Troponin T",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 111,
+     "HTN": 83,
+     "T2D": 49
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Proton Pump Inhibitors",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 122,
+     "HTN": 36,
+     "T2D": 48
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Peroxisome Proliferator-Activated Receptor Gamma Coactivator 1-alpha",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 38,
+     "HTN": 35,
+     "T2D": 118
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Smad3 Protein",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "OA"
+    ],
+    "papers": {
+     "CKD": 77,
+     "HTN": 34,
+     "OA": 47
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Smoking Cessation",
+    "diseases": [
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "DEP": 46,
+     "HTN": 44,
+     "T2D": 67
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Proto-Oncogene Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 31,
+     "HTN": 61,
+     "T2D": 62
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Repressor Proteins",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 33,
+     "OA": 33,
+     "T2D": 81
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Neoplasm Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 36,
+     "HTN": 46,
+     "T2D": 64
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Muscle Proteins",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 39,
+     "HTN": 43,
+     "T2D": 57
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "HMGB1 Protein",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 47,
+     "OA": 45,
+     "T2D": 40
+    },
+    "cross_trait_papers": 1
+   },
+   {
+    "entity": "Membrane Glycoproteins",
+    "diseases": [
+     "DEP",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "DEP": 35,
+     "HTN": 36,
+     "T2D": 59
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "bcl-2-Associated X Protein",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 43,
+     "OA": 43,
+     "T2D": 43
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Calcium, Dietary",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 39,
+     "HTN": 52,
+     "T2D": 32
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Protein Precursors",
+    "diseases": [
+     "CKD",
+     "HTN",
+     "T2D"
+    ],
+    "papers": {
+     "CKD": 34,
+     "HTN": 32,
+     "T2D": 56
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Nfe2l2 protein, rat",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 43,
+     "OA": 31,
+     "T2D": 48
+    },
+    "cross_trait_papers": 0
+   },
+   {
+    "entity": "Proto-Oncogene Proteins c-bcl-2",
+    "diseases": [
+     "HTN",
+     "OA",
+     "T2D"
+    ],
+    "papers": {
+     "HTN": 33,
+     "OA": 38,
+     "T2D": 44
+    },
+    "cross_trait_papers": 0
+   }
+  ]
+ }
+}

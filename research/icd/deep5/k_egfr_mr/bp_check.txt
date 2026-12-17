@@ -1,0 +1,14 @@
+=== potassium -> eGFR (European), blood-pressure checks
+all	n=247	IVW -0.01395 se 0.00372 p=1.79e-04	WM -0.00586 p=1.14e-02
+with BP lookup: 235
+drop SBP or DBP p<5e-8	n=162	IVW -0.01587 se 0.00479 p=9.28e-04	WM -0.01218 p=1.06e-04
+drop SBP or DBP p<1e-5	n=141	IVW -0.01782 se 0.00474 p=1.72e-04	WM -0.01245 p=2.38e-04
+drop SBP or DBP p<1e-3	n=107	IVW -0.01337 se 0.00494 p=6.75e-03	WM -0.01220 p=1.28e-03
+
+=== share of instruments that are blood-pressure variants
+  p<5e-8: 73/235 (31%)
+  p<1e-5: 94/235 (40%)
+
+=== MVMR: potassium + SBP -> eGFR (potassium instruments only)
+  with SBP: K -0.01667 se 0.00411 p=5.00e-05	SBP -0.001052 se 0.000498 p=3.45e-02	cond F: K=9.7 SBP=25.9
+  with DBP: K -0.01735 se 0.00411 p=2.37e-05	DBP -0.002119 se 0.000846 p=1.22e-02	cond F: K=9.7 DBP=26.9

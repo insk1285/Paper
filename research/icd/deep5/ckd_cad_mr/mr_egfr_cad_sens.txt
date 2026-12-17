@@ -1,0 +1,12 @@
+all	n=45	IVW -0.691 se 0.283 p=1.46e-02	Q p=1.7e-72	WM -0.324 p=4.02e-02
+drop CAD p<5e-8	n=43	IVW -0.298 se 0.182 p=1.02e-01	Q p=9.2e-18	WM -0.304 p=5.12e-02
+  drop rs3782886 12:112110489 CAD p=4.2e-58
+  drop rs149856401 6:30665525 CAD p=1.5e-21
+  drop rs10857147 4:81181072 CAD p=1.9e-06
+  drop rs2395191 6:32447085 CAD p=2.1e-07
+  drop rs1047891 2:211540507 CAD p=2.9e-04
+  drop rs6026578 20:57463472 CAD p=6.5e-06
+  drop rs148418023 6:31034920 CAD p=8.6e-06
+  drop rs11078901 17:37625912 CAD p=1.6e-03
+  drop rs12659266 5:176807197 CAD p=4.3e-03
+outliers removed	n=36	IVW -0.364 se 0.115 p=1.50e-03	Q p=6.3e-02	WM -0.306 p=4.48e-02

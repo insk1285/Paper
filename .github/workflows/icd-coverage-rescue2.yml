@@ -1,0 +1,143 @@
+name: 12 Coverage second-pass curation
+on:
+  pull_request:
+    paths: ['src/icd_coverage_rescue2.py','tests/test_icd_coverage_rescue2.py','.github/workflows/icd-coverage-rescue2.yml','research/icd/foundations/coverage_rescue2/curated_v2_*.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: icd-coverage-rescue2-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    outputs:
+      done: ${{ steps.state.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_coverage_*.py'
+      - run: PYTHONPATH=src python src/icd_coverage_rescue2.py
+      - id: state
+        run: |
+          if [ -f research/icd/foundations/coverage_rescue2/gap_screen.json ]; then echo "done=true" >> "$GITHUB_OUTPUT"; else echo "done=false" >> "$GITHUB_OUTPUT"; fi
+  map:
+    needs: test
+    if: needs.test.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Alternative MeSH variants vs tiab (NCBI off-hours only)
+        run: PYTHONPATH=src python src/icd_coverage_rescue2.py --map-shard ${{ matrix.shard }} 4 --raw-dir raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rescue2-map-${{ matrix.shard }}
+          path: raw/
+          if-no-files-found: error
+          retention-days: 30
+  classify:
+    needs: [test, map]
+    if: needs.test.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rescue2-map-*
+          path: raw
+          merge-multiple: true
+      - name: Classify and plan gap metrics
+        run: |
+          set -euo pipefail
+          out=research/icd/foundations/coverage_rescue2
+          cat raw/map-*.jsonl > "$out/map_counts.jsonl"
+          PYTHONPATH=src python src/icd_coverage_rescue2.py
+          PYTHONPATH=src python src/icd_coverage_rescue2.py --classify "$out/map_counts.jsonl"
+          gzip -9 -f "$out/map_counts.jsonl"
+          python -c "import json;m=json.load(open('$out/mapping.json'));g=json.load(open('$out/gap_plan.json'));print(m['status_counts'],m['method_counts'],g['codes'],g['query_count'])"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rescue2-mapping
+          path: research/icd/foundations/coverage_rescue2/
+          retention-days: 30
+  gap:
+    needs: [test, classify]
+    if: needs.test.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: rescue2-mapping
+          path: research/icd/foundations/coverage_rescue2
+      - name: Window and technology counts for rescued categories (NCBI off-hours only)
+        run: PYTHONPATH=src python src/icd_coverage_rescue2.py --gap-shard ${{ matrix.shard }} 4 --raw-dir raw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rescue2-gap-${{ matrix.shard }}
+          path: raw/
+          if-no-files-found: error
+          retention-days: 30
+  consolidate:
+    needs: [test, gap]
+    if: needs.test.outputs.done != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: rescue2-mapping
+          path: research/icd/foundations/coverage_rescue2
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rescue2-gap-*
+          path: raw
+          merge-multiple: true
+      - name: Combined screen
+        run: |
+          set -euo pipefail
+          out=research/icd/foundations/coverage_rescue2
+          cat raw/gap-*.jsonl > "$out/gap_counts.jsonl"
+          PYTHONPATH=src python src/icd_coverage_rescue2.py --screen "$out/gap_counts.jsonl"
+          gzip -9 -f "$out/gap_counts.jsonl"
+          python -c "import json;s=json.load(open('$out/gap_screen.json'));print(s['summary'])"
+      - name: Author-stated gaps for rescued candidates (NCBI off-hours only; skipped if window closed)
+        continue-on-error: true
+        run: |
+          mkdir -p work
+          PYTHONPATH=src python src/icd_coverage_followup.py --dir coverage_rescue2 --abstracts work/abstracts.jsonl.gz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: icd-rescue2-abstracts
+          path: work/abstracts.jsonl.gz
+          retention-days: 90
+      - name: Commit to the PR branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/icd/foundations/coverage_rescue2
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Coverage second pass: record curated v2 mapping, combined screen and author-stated gaps from run ${GITHUB_RUN_ID}"
+          git pull --no-rebase --no-edit origin "${{ github.head_ref || github.ref_name }}" || true
+          git push origin "HEAD:${{ github.head_ref || github.ref_name }}"

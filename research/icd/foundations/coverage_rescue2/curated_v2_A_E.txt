@@ -1,0 +1,106 @@
+# 12: second-pass curation for categories still discordant after 11.
+# code|MeSH (; = OR, + = AND, Term/subheading ok)|tiab phrases   or   code|SKIP:reason
+A04|Campylobacter Infections;Yersinia Infections;Clostridium Infections+Diarrhea;Escherichia coli Infections+Diarrhea|campylobacteriosis;campylobacter infection;campylobacter enteritis;yersiniosis;yersinia enterocolitica infection;clostridioides difficile infection;clostridium difficile infection;enterohemorrhagic escherichia coli;shiga toxin-producing escherichia coli;enterotoxigenic escherichia coli
+A05|Botulism;Staphylococcal Food Poisoning;Foodborne Diseases+Bacterial Infections|botulism;foodborne botulism;staphylococcal food poisoning;bacterial food poisoning;bacillus cereus food poisoning;clostridium perfringens food poisoning
+A08|Rotavirus Infections;Norovirus;Caliciviridae Infections;Astroviridae Infections;Adenoviridae Infections+Gastroenteritis|rotavirus;norovirus;viral gastroenteritis;astrovirus;sapovirus;enteric adenovirus
+A18|Tuberculosis, Extrapulmonary;Tuberculosis, Lymph Node;Tuberculosis, Osteoarticular;Tuberculosis, Urogenital;Peritonitis, Tuberculous;Tuberculosis, Gastrointestinal|extrapulmonary tuberculosis;tuberculous lymphadenitis;abdominal tuberculosis;spinal tuberculosis;skeletal tuberculosis;genitourinary tuberculosis;tuberculous peritonitis;osteoarticular tuberculosis
+A33|Tetanus+Infant, Newborn|neonatal tetanus;tetanus neonatorum
+A34|Tetanus+Pregnancy|maternal tetanus;obstetric tetanus;maternal and neonatal tetanus
+A40|Streptococcal Infections+Sepsis;Streptococcal Infections+Bacteremia;Shock, Septic+Streptococcal Infections|streptococcal sepsis;streptococcal bacteremia;streptococcal toxic shock;group B streptococcal sepsis;group A streptococcal bacteremia;pneumococcal bacteremia;pneumococcal sepsis
+A51|Syphilis, Cutaneous;Chancre|primary syphilis;secondary syphilis;early syphilis;early latent syphilis
+A56|Chlamydia Infections+Sexually Transmitted Diseases, Bacterial;Lymphogranuloma Venereum|genital chlamydia;chlamydia trachomatis infection;urogenital chlamydia;lymphogranuloma venereum;chlamydial urethritis;chlamydial cervicitis
+A65|Treponemal Infections;Yaws;Pinta|endemic syphilis;bejel;nonvenereal treponematoses;endemic treponematoses
+A74|Chlamydia Infections+Conjunctivitis, Inclusion|inclusion conjunctivitis;chlamydial conjunctivitis;chlamydial peritonitis
+A88|Enterovirus Infections+Central Nervous System Viral Diseases;Meningitis, Viral+Enterovirus|enteroviral meningitis;enterovirus encephalitis;enterovirus meningitis;enterovirus 71 encephalitis
+A93|Phlebotomus Fever;Colorado Tick Fever;Oropouche Orthobunyavirus|oropouche fever;oropouche virus;sandfly fever;phlebotomus fever;colorado tick fever
+B00|Herpes Simplex;Herpes Labialis;Keratitis, Herpetic;Encephalitis, Herpes Simplex|herpes simplex virus infection;herpes simplex infection;herpes labialis;herpes simplex keratitis;herpes simplex encephalitis;HSV infection;genital herpes;orolabial herpes
+B07|Warts|warts;viral warts;common warts;plantar warts;verruca vulgaris;verruca plantaris;cutaneous warts
+B16|Hepatitis B+Acute Disease|acute hepatitis b;acute HBV infection;acute hepatitis B virus infection
+B17|Hepatitis C+Acute Disease;Hepatitis E;Hepatitis D|acute hepatitis c;hepatitis e;hepatitis E virus;hepatitis delta;hepatitis D virus
+B20|AIDS-Related Opportunistic Infections|opportunistic infections in HIV;HIV-associated opportunistic infection;aids-related opportunistic infection;opportunistic infection in people living with HIV;HIV-associated tuberculosis;HIV-associated cryptococcal
+B21|Lymphoma, AIDS-Related;Sarcoma, Kaposi|aids-related lymphoma;HIV-associated lymphoma;kaposi sarcoma;kaposi's sarcoma;hiv-associated malignancy
+B23|SKIP:residual HIV category (other conditions)
+B24|HIV Infections|hiv infection;hiv infected;people living with hiv;hiv-infected;hiv positive;persons with hiv;HIV-1 infection
+B33|SKIP:heterogeneous residual viral category
+B48|Mucormycosis;Fusariosis;Scedosporium;Talaromyces;Hyalohyphomycosis|mucormycosis;fusariosis;scedosporiosis;talaromycosis;hyalohyphomycosis;phaeohyphomycosis
+B52|Malaria+Plasmodium malariae|plasmodium malariae;quartan malaria
+B53|Malaria+Plasmodium ovale;Malaria+Plasmodium knowlesi|plasmodium ovale;plasmodium knowlesi;knowlesi malaria;ovale malaria
+B60|Babesiosis;Amebiasis+Acanthamoeba;Naegleria fowleri;Acanthamoeba Keratitis|babesiosis;acanthamoeba;naegleria fowleri;primary amoebic meningoencephalitis;balamuthia
+B71|Hymenolepiasis;Dipylidium|hymenolepiasis;hymenolepis nana;dipylidiasis;dipylidium caninum
+B81|Anisakiasis;Trichostrongyloidiasis;Capillaria|anisakiasis;anisakis;intestinal capillariasis;trichostrongyliasis;trichostrongylus
+B90|Tuberculosis/complications;Tuberculosis, Pulmonary/complications|post-tuberculosis lung disease;post-tuberculous lung disease;sequelae of tuberculosis;post-tuberculosis;tuberculosis survivors;post-TB lung disease
+B92|Leprosy/complications|leprosy sequelae;leprosy-related disability;leprosy disability;leprosy deformity;grade 2 disability leprosy;leprosy-related impairment
+C00|Lip Neoplasms|lip cancer;lip carcinoma;carcinoma of the lip;lip squamous cell carcinoma;cancer of the lip;vermilion carcinoma
+C01|Tongue Neoplasms+Oropharyngeal Neoplasms|base of tongue cancer;base of tongue carcinoma;tongue base cancer;base of tongue squamous cell carcinoma;tongue base carcinoma
+C03|Gingival Neoplasms|gingival cancer;gingival carcinoma;gingival squamous cell carcinoma;carcinoma of the gingiva;gum cancer;alveolar ridge carcinoma
+C04|Mouth Floor+Mouth Neoplasms|floor of mouth cancer;floor of mouth carcinoma;floor of the mouth;mouth floor carcinoma
+C05|Palatal Neoplasms|palatal cancer;palate carcinoma;palatal carcinoma;carcinoma of the palate;hard palate carcinoma;soft palate carcinoma;palatal squamous cell carcinoma
+C08|Parotid Neoplasms;Submandibular Gland Neoplasms;Salivary Gland Neoplasms+Carcinoma|salivary gland cancer;salivary gland carcinoma;parotid carcinoma;parotid cancer;submandibular gland carcinoma;salivary duct carcinoma;mucoepidermoid carcinoma;adenoid cystic carcinoma
+C09|Tonsillar Neoplasms|tonsil cancer;tonsillar carcinoma;tonsillar cancer;tonsil carcinoma;tonsillar squamous cell carcinoma;carcinoma of the tonsil
+C12|Hypopharyngeal Neoplasms|pyriform sinus cancer;piriform sinus carcinoma;pyriform sinus carcinoma;hypopharyngeal cancer;hypopharyngeal carcinoma;hypopharyngeal squamous cell carcinoma
+C14|SKIP:ill-defined sites of lip, oral cavity and pharynx (residual)
+C17|Duodenal Neoplasms;Ileal Neoplasms;Jejunal Neoplasms;Intestinal Neoplasms+Intestine, Small|small bowel adenocarcinoma;small intestine cancer;small bowel cancer;small intestinal adenocarcinoma;duodenal adenocarcinoma;duodenal cancer;small bowel tumor;small intestinal neoplasm;jejunal adenocarcinoma
+C19|Colorectal Neoplasms+Sigmoid Neoplasms;Rectal Neoplasms+Colon, Sigmoid|rectosigmoid cancer;rectosigmoid junction;rectosigmoid carcinoma;rectosigmoid tumor
+C30|Nose Neoplasms;Ear Neoplasms+Ear, Middle|nasal cavity carcinoma;sinonasal cancer;sinonasal carcinoma;nasal cavity cancer;middle ear carcinoma;sinonasal malignancy;sinonasal tumor;olfactory neuroblastoma
+C31|Paranasal Sinus Neoplasms|paranasal sinus cancer;paranasal sinus carcinoma;maxillary sinus carcinoma;maxillary sinus cancer;sinonasal carcinoma;ethmoid sinus carcinoma;sinonasal cancer
+C33|Tracheal Neoplasms|tracheal cancer;tracheal carcinoma;tracheal tumor;tracheal tumour;primary tracheal;adenoid cystic carcinoma of the trachea
+C38|Heart Neoplasms;Mediastinal Neoplasms;Pleural Neoplasms|cardiac sarcoma;cardiac tumor;cardiac tumour;mediastinal tumor;mediastinal tumour;mediastinal mass;pleural mesothelioma;malignant pleural mesothelioma;primary cardiac tumor;cardiac myxoma
+C41|Bone Neoplasms+Sarcoma;Chondrosarcoma;Spinal Neoplasms+Bone and Bones|chondrosarcoma;spinal bone tumor;pelvic osteosarcoma;bone sarcoma;primary bone tumor;spinal chordoma;chordoma;sacral tumor
+C43|Melanoma+Skin Neoplasms|cutaneous melanoma;skin melanoma;malignant melanoma;melanoma
+C44|Carcinoma, Basal Cell;Carcinoma, Squamous Cell+Skin Neoplasms;Skin Neoplasms+Keratinocytes|basal cell carcinoma;cutaneous squamous cell carcinoma;keratinocyte carcinoma;nonmelanoma skin cancer;non-melanoma skin cancer;skin cancer;basal cell carcinomas
+C48|Retroperitoneal Neoplasms;Peritoneal Neoplasms|retroperitoneal sarcoma;retroperitoneal tumor;retroperitoneal liposarcoma;peritoneal mesothelioma;primary peritoneal carcinoma;peritoneal carcinomatosis;pseudomyxoma peritonei;retroperitoneal mass
+C52|Vaginal Neoplasms|vaginal cancer;vaginal carcinoma;vaginal squamous cell carcinoma;carcinoma of the vagina;primary vaginal;vaginal tumor;vaginal melanoma
+C55|Uterine Neoplasms;Uterine Neoplasms+Sarcoma|uterine cancer;uterine sarcoma;uterine malignancy;uterine leiomyosarcoma;uterine carcinosarcoma;uterine tumor;uterine corpus cancer
+C57|Fallopian Tube Neoplasms|fallopian tube cancer;tubal carcinoma;fallopian tube carcinoma;serous tubal intraepithelial carcinoma;primary fallopian tube;tubal cancer
+C63|Genital Neoplasms, Male;Epididymis+Neoplasms;Spermatic Cord+Neoplasms|epididymal tumor;spermatic cord sarcoma;paratesticular tumor;paratesticular sarcoma;epididymal adenocarcinoma;paratesticular rhabdomyosarcoma;seminal vesicle carcinoma
+C65|Kidney Pelvis+Carcinoma, Transitional Cell;Kidney Neoplasms+Kidney Pelvis|renal pelvis carcinoma;renal pelvic cancer;upper tract urothelial carcinoma;upper urinary tract urothelial carcinoma;renal pelvic urothelial carcinoma;UTUC
+C66|Ureteral Neoplasms|ureteral cancer;ureteral carcinoma;ureteral tumor;ureteral urothelial carcinoma;ureter cancer;ureteric cancer;ureteric tumour
+C68|Urethral Neoplasms|urethral cancer;urethral carcinoma;primary urethral carcinoma;urethral tumor;urethral tumour;urethral squamous cell carcinoma
+C70|Meningeal Neoplasms+Neoplasms, Malignant;Meningeal Carcinomatosis;Meningioma+Anaplasia|malignant meningioma;anaplastic meningioma;leptomeningeal carcinomatosis;leptomeningeal metastasis;leptomeningeal metastases;meningeal carcinomatosis;leptomeningeal disease
+C72|Spinal Cord Neoplasms;Cranial Nerve Neoplasms;Optic Nerve Glioma|spinal cord glioma;spinal ependymoma;optic nerve glioma;optic pathway glioma;spinal cord tumor;intramedullary spinal cord tumor;spinal cord astrocytoma;intramedullary tumor
+C75|Parathyroid Neoplasms;Paraganglioma;Pituitary Neoplasms+Carcinoma;Pheochromocytoma|parathyroid carcinoma;paraganglioma;paragangliomas;pituitary carcinoma;carotid body tumor;pheochromocytoma;craniopharyngioma
+C78|Lung Neoplasms/secondary;Liver Neoplasms/secondary;Peritoneal Neoplasms/secondary|lung metastases;liver metastases;liver metastasis;lung metastasis;hepatic metastases;pulmonary metastases;peritoneal metastases;peritoneal metastasis;colorectal liver metastases
+C79|Bone Neoplasms/secondary;Brain Neoplasms/secondary;Spinal Neoplasms/secondary;Adrenal Gland Neoplasms/secondary|bone metastases;bone metastasis;brain metastases;brain metastasis;spinal metastases;spinal metastasis;adrenal metastasis;skeletal metastases;osseous metastases
+C94|Leukemia, Erythroblastic, Acute;Leukemia, Megakaryoblastic, Acute;Myelodysplastic-Myeloproliferative Diseases|acute erythroid leukemia;acute megakaryoblastic leukemia;acute erythroleukemia;mast cell leukemia;acute panmyelosis;erythroleukemia;myelodysplastic/myeloproliferative neoplasm
+C97|Neoplasms, Multiple Primary|multiple primary malignancies;multiple primary cancers;multiple primary malignant;multiple primary tumors;synchronous primary;metachronous primary;double primary;second primary cancer;second primary malignancy
+D00|Carcinoma in Situ+Mouth Neoplasms;Carcinoma in Situ+Esophageal Neoplasms;Carcinoma in Situ+Stomach Neoplasms|esophageal carcinoma in situ;oral carcinoma in situ;gastric high-grade dysplasia;esophageal high-grade dysplasia;oral high-grade dysplasia;high-grade intraepithelial neoplasia of the esophagus
+D01|Carcinoma in Situ+Colorectal Neoplasms;Carcinoma in Situ+Anus Neoplasms;Carcinoma in Situ+Pancreatic Neoplasms|colorectal carcinoma in situ;anal intraepithelial neoplasia;high-grade anal intraepithelial;intramucosal carcinoma;colorectal high-grade dysplasia;anal high-grade squamous intraepithelial lesion
+D02|Carcinoma in Situ+Laryngeal Neoplasms;Carcinoma in Situ+Lung Neoplasms|laryngeal carcinoma in situ;bronchial carcinoma in situ;adenocarcinoma in situ of the lung;laryngeal dysplasia;lung adenocarcinoma in situ;minimally invasive adenocarcinoma
+D03|Melanoma+Carcinoma in Situ;Hutchinson's Melanotic Freckle|melanoma in situ;lentigo maligna;in situ melanoma
+D07|Carcinoma in Situ+Vulvar Neoplasms;Prostatic Intraepithelial Neoplasia;Carcinoma in Situ+Penile Neoplasms|vulvar intraepithelial neoplasia;prostatic intraepithelial neoplasia;penile intraepithelial neoplasia;vaginal intraepithelial neoplasia;vulvar high-grade squamous intraepithelial lesion
+D09|Carcinoma in Situ+Urinary Bladder Neoplasms;Carcinoma in Situ+Eye Neoplasms|bladder carcinoma in situ;urothelial carcinoma in situ;carcinoma in situ of the bladder;ocular surface squamous neoplasia;conjunctival intraepithelial neoplasia
+D10|Mouth Neoplasms+Papilloma;Mouth Neoplasms+Fibroma|benign oral tumor;oral papilloma;oral squamous papilloma;benign oral lesions;oral fibroma;pleomorphic adenoma of the palate
+D12|Colonic Polyps;Adenomatous Polyps;Adenoma+Colorectal Neoplasms|colorectal adenoma;colonic adenoma;adenomatous polyp;colorectal polyps;colon polyps;sessile serrated lesion;advanced adenoma;adenoma detection rate
+D13|Adenoma+Duodenal Neoplasms;Adenoma, Liver Cell;Cystadenoma, Serous+Pancreatic Neoplasms|duodenal adenoma;hepatic adenoma;hepatocellular adenoma;pancreatic serous cystadenoma;ampullary adenoma;serous cystic neoplasm
+D14|Papilloma+Laryngeal Neoplasms;Papillomavirus Infections+Respiratory Tract Infections;Bronchial Neoplasms+Adenoma|laryngeal papilloma;respiratory papillomatosis;recurrent respiratory papillomatosis;bronchial adenoma;laryngeal papillomatosis
+D15|Thymoma;Mediastinal Cyst;Myxoma+Heart Neoplasms|benign mediastinal tumor;cardiac myxoma;thymoma;atrial myxoma;mediastinal cyst;cardiac fibroma;papillary fibroelastoma
+D16|Osteochondroma;Giant Cell Tumor of Bone;Osteoma, Osteoid;Chondroma;Bone Cysts, Aneurysmal|osteochondroma;enchondroma;osteoid osteoma;giant cell tumor of bone;aneurysmal bone cyst;chondroblastoma;osteoblastoma;benign bone tumor
+D19|Adenomatoid Tumor;Mesothelioma, Cystic|benign mesothelioma;adenomatoid tumor;multicystic mesothelioma;well-differentiated papillary mesothelioma;benign cystic mesothelioma
+D20|SKIP:benign retroperitoneal soft tissue tumor has no distinct literature concept
+D21|Fibroma;Leiomyoma+Soft Tissue Neoplasms;Lipoma;Angiomyoma|fibroma;benign soft tissue tumor;angioleiomyoma;lipoma;lipomas;soft tissue lipoma;angiolipoma
+D23|Histiocytoma, Benign Fibrous;Keratosis, Seborrheic;Pilomatrixoma;Syringoma|benign skin tumor;dermatofibroma;trichoepithelioma;seborrheic keratosis;benign cutaneous tumor;pilomatricoma;syringoma
+D26|Polyps+Uterine Diseases;Adenomyoma|endometrial polyp;adenomyoma;endometrial polyps;uterine polyp
+D27|Ovarian Neoplasms+Cystadenoma;Teratoma+Ovarian Neoplasms;Ovarian Neoplasms+Fibroma|benign ovarian tumor;ovarian cystadenoma;ovarian teratoma;mature cystic teratoma;ovarian dermoid;ovarian fibroma;benign ovarian
+D31|Eye Neoplasms+Nevus;Choroid Neoplasms+Nevus|choroidal nevus;conjunctival nevus;iris nevus;choroidal hemangioma;ocular benign tumor
+D33|Neuroma, Acoustic;Glioma+Neoplasm Grading;Astrocytoma+Child|low-grade glioma;vestibular schwannoma;acoustic neuroma;benign brain tumor;pilocytic astrocytoma
+D39|Ovarian Neoplasms+Cystadenoma, Serous;Ovarian Neoplasms+Cystadenoma, Mucinous|borderline ovarian tumor;borderline ovarian tumour;ovarian borderline tumor;serous borderline tumor;mucinous borderline tumor
+D42|Meningioma+Neoplasm Grading|atypical meningioma;WHO grade 2 meningioma;grade II meningioma
+D52|Folic Acid Deficiency+Anemia;Anemia, Megaloblastic|folate deficiency anemia;megaloblastic anemia;folate deficiency anaemia;folic acid deficiency anemia
+D62|Anemia+Hemorrhage;Postoperative Hemorrhage+Anemia|acute posthemorrhagic anemia;acute blood loss anemia;postoperative anemia;postpartum anemia;blood loss anemia
+D63|Anemia+Chronic Disease;Anemia+Renal Insufficiency, Chronic|anemia of chronic disease;anemia of inflammation;anemia of chronic kidney disease;renal anemia;anaemia of chronic kidney disease;anemia in chronic kidney disease
+D64|Anemia, Sideroblastic;Anemia, Refractory|sideroblastic anemia;refractory anemia;congenital sideroblastic anemia
+E01|Goiter, Endemic;Iodine/deficiency|iodine deficiency;endemic goiter;endemic goitre;iodine deficiency disorders;iodine-deficient
+E02|Iodine/deficiency+Hypothyroidism|iodine deficiency hypothyroidism;iodine-deficiency hypothyroidism;iodine deficiency goitre;iodine deficiency goiter;iodine deficient hypothyroid
+E07|Euthyroid Sick Syndromes;Thyroid Hormone Resistance Syndrome|euthyroid sick syndrome;nonthyroidal illness syndrome;thyroid hormone resistance;resistance to thyroid hormone;low T3 syndrome
+E13|Diabetes Mellitus+Pancreatitis;Diabetes Mellitus+Pancreatic Neoplasms;Diabetes Mellitus+Hepatocyte Nuclear Factor 1-alpha|monogenic diabetes;maturity-onset diabetes of the young;pancreatogenic diabetes;type 3c diabetes;MODY;post-pancreatitis diabetes;neonatal diabetes
+E15|Hypoglycemia+Coma|nondiabetic hypoglycemia;hypoglycemic coma;non-diabetic hypoglycemia
+E16|Hyperinsulinism;Insulinoma;Hypoglycemia+Postprandial Period|hyperinsulinism;insulinoma;postprandial hypoglycemia;hyperinsulinemic hypoglycemia;congenital hyperinsulinism;post-bariatric hypoglycemia;nesidioblastosis
+E29|Hypogonadism+Male;Testis/physiopathology|male hypogonadism;testicular hypofunction;testosterone deficiency;testicular dysfunction;primary hypogonadism;late-onset hypogonadism
+E41|Starvation+Child;Malnutrition+Severe Acute Malnutrition|marasmus;severe acute malnutrition;severe wasting
+E44|Malnutrition+Child Nutrition Disorders|moderate acute malnutrition;moderate malnutrition;mild malnutrition;moderate wasting
+E58|Calcium, Dietary/deficiency;Calcium/deficiency|dietary calcium deficiency;low calcium intake;calcium deficiency;inadequate calcium intake
+E59|Selenium/deficiency|selenium deficiency;keshan disease;low selenium status
+E60|Zinc/deficiency|zinc deficiency;zinc deficient;low zinc status
+E63|Deficiency Diseases;Micronutrients/deficiency;Fatty Acids, Essential/deficiency|essential fatty acid deficiency;micronutrient deficiency;micronutrient deficiencies
+E67|Hypervitaminosis A;Vitamin D/toxicity;Vitamin D/adverse effects|hypervitaminosis;vitamin d toxicity;vitamin D intoxication;hypervitaminosis D;hypervitaminosis A
+E89|Postoperative Complications+Hypoparathyroidism;Postoperative Complications+Hypothyroidism|postoperative hypoparathyroidism;postablative hypothyroidism;post-surgical hypoparathyroidism;post-thyroidectomy hypocalcemia;postsurgical hypothyroidism
