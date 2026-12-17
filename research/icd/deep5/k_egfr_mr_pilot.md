@@ -109,3 +109,61 @@ and dropping the five biggest movers (rs2270114, rs10265221, rs963837, rs716877,
   different biology.
 - Before this becomes a research plan, the pleiotropy question has to be settled, for example by excluding
   blood-pressure loci, multivariable MR with blood pressure, and colocalization at the driver loci.
+
+---
+
+# Blood-pressure check (2026-12-17, same day)
+
+Kim asked whether blood pressure explains the European result and the ancestry difference.
+
+## Data added
+Evangelou 2018 (PMID 30224653) systolic and diastolic blood pressure, 757,601 Europeans (UK Biobank + ICBP),
+GCST006624 and GCST006630, matched to the instruments by chromosome and GRCh37 position (the files carry no rs id).
+These are used only to label instruments as blood-pressure variants and as a second exposure, never as an outcome.
+CKDGen's European discovery excludes UK Biobank; some ICBP cohorts may sit in CKDGen, which matters only for the
+multivariable estimate of the blood-pressure arm.
+
+## How many potassium instruments are blood-pressure variants
+Of 235 instruments with a blood-pressure lookup: 73 (31%) at p<5e-8, 94 (40%) at p<1e-5.
+
+## Potassium -> eGFR (European outcome) after removing blood-pressure variants
+| Set | SNPs | IVW (SE) | p | Weighted median | p |
+|---|---|---|---|---|---|
+| All | 247 | -0.0140 (0.0037) | 1.8e-04 | -0.0059 | 0.011 |
+| Drop SBP or DBP p<5e-8 | 162 | -0.0159 (0.0048) | 9.3e-04 | -0.0122 | 1.1e-04 |
+| Drop SBP or DBP p<1e-5 | 141 | -0.0178 (0.0047) | 1.7e-04 | -0.0125 | 2.4e-04 |
+| Drop SBP or DBP p<1e-3 | 107 | -0.0134 (0.0049) | 6.8e-03 | -0.0122 | 1.3e-03 |
+
+Removing blood-pressure variants does not weaken the effect; it makes the weighted median agree with IVW
+(p from 0.011 to 1e-04), which is what you would expect if blood-pressure loci were adding pleiotropic scatter.
+
+## Multivariable MR (potassium instruments only)
+| Model | Potassium (SE) | p | Second exposure (SE) | p | Conditional F |
+|---|---|---|---|---|---|
+| Potassium + SBP | -0.0167 (0.0041) | 5.0e-05 | -0.00105 (0.00050) | 0.035 | K 9.7, SBP 25.9 |
+| Potassium + DBP | -0.0174 (0.0041) | 2.4e-05 | -0.00212 (0.00085) | 0.012 | K 9.7, DBP 26.9 |
+
+The potassium estimate holds after adjusting for blood pressure. Conditional F for potassium is 9.7, just under the
+usual threshold of 10, because only potassium instruments were used; a proper multivariable analysis needs a combined
+instrument set from both traits.
+
+## The ancestry difference, re-examined
+| Instrument set | Set | SNPs | IVW (SE) | p | Weighted median p |
+|---|---|---|---|---|---|
+| African American | all | 33 | -0.0078 (0.0080) | 0.33 | 0.34 (positive) |
+| African American | drop BP p<5e-8 | 19 | -0.0022 (0.0106) | 0.83 | 0.69 (negative) |
+| African American | drop BP p<1e-5 | 17 | -0.0020 (0.0113) | 0.86 | 0.73 (negative) |
+| Hispanic | drop BP p<5e-8 | 3 | too few to analyse | - | - |
+
+Once blood-pressure variants are removed, the African American estimate turns negative again, the same direction as the
+European one, and its interval (-0.023 to +0.018) now covers the European estimate. The earlier reversal came from
+blood-pressure-associated instruments. Power is far too low to call this a replication: 19 instruments remain.
+
+## Reading, after all three checks
+- Blood pressure does not explain the European potassium result. Dropping blood-pressure variants strengthens it and
+  brings the weighted median into line, and the effect survives multivariable adjustment for SBP and DBP.
+- The ancestry conflict largely dissolves: the African American estimate no longer contradicts the European one once
+  blood-pressure variants are out, it is simply uninformative.
+- What remains to be settled before writing: diuretic use (not available as a GWAS, best approached through
+  drug-target loci such as SLC12A3 and SLC12A1), colocalization at the driver loci, and a multivariable analysis with a
+  combined instrument set and a conditional F above 10.
