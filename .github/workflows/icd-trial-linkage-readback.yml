@@ -1,0 +1,41 @@
+name: ICD result-posted trial linkage readback
+on:
+  pull_request:
+    paths:
+      - 'src/icd_trial_linkage_readback.py'
+      - 'tests/test_icd_trial_linkage_readback.py'
+      - '.github/workflows/icd-trial-linkage-readback.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: icd-trial-linkage-readback-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  readback:
+    if: github.repository == 'insk1285/Paper' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_trial_linkage_readback.py'
+      - name: Offline candidate count
+        run: PYTHONPATH=src python src/icd_trial_linkage_readback.py
+      - name: Read the registry for the result-posted candidates
+        if: github.event_name == 'workflow_dispatch'
+        run: PYTHONPATH=src python src/icd_trial_linkage_readback.py --live --run-id "$GITHUB_RUN_ID"
+      - name: Commit the readback records
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/icd/evidence/trial_linkage_readback
+          if git diff --cached --quiet; then
+            echo "no readback change to record"
+            exit 0
+          fi
+          git commit -m "Record result-posted trial linkage readback from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.ref_name }}"
