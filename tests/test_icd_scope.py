@@ -87,6 +87,16 @@ class BracketAndParenthesisBaseline(unittest.TestCase):
         self.assertEqual(held["terms"], [])
         self.assertTrue(held["reason"])
 
+    def test_codes_with_no_literal_hits_use_curated_clinical_terms(self):
+        """A60, H47, O12 and Q74 returned nothing for every rule-derived phrase."""
+        rows = {r["code"]: r for r in json.loads(MANIFEST.read_text(encoding="utf-8"))["rows"]}
+        for code, expected in (("A60", "genital herpes"), ("H47", "optic neuropathy"),
+                               ("O12", "gestational proteinuria"), ("Q74", "congenital limb malformation")):
+            record = icd_scope.baseline_terms(rows[code])
+            self.assertEqual(record["status"], "curated_term")
+            self.assertEqual(record["terms"][0], expected)
+            self.assertNotIn(icd_scope.label_variants(rows[code]["label"])[0], record["terms"])
+
     def test_every_grouped_disease_label_is_resolved_or_held(self):
         rows = [r for r in json.loads(MANIFEST.read_text(encoding="utf-8"))["rows"]
                 if icd_scope.track(r) == "disease"]
