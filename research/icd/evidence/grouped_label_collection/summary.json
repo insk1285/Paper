@@ -1,0 +1,269 @@
+{
+  "version": "icd-grouped-label-collection-v1",
+  "scope_version": "who2019-scope-v2",
+  "plan_sha256": "1b96caa7ddd9011aad2dd66f7399036054e2ac7081e9d36233d17e81c522e224",
+  "planned": 136,
+  "returned": 136,
+  "codes_collected": 34,
+  "codes_held": 9,
+  "clean": 108,
+  "warnings": 28,
+  "stop": "complete",
+  "live_requests": 136,
+  "counts": {
+    "A30": {
+      "total": 25276,
+      "2016_2020": 2052,
+      "2021_2025": 2267,
+      "2026_ytd": 517
+    },
+    "A55": {
+      "total": 1581,
+      "2016_2020": 160,
+      "2021_2025": 141,
+      "2026_ytd": 36
+    },
+    "A60": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "A67": {
+      "total": 215,
+      "2016_2020": 19,
+      "2021_2025": 13,
+      "2026_ytd": 4
+    },
+    "A77": {
+      "total": 4604,
+      "2016_2020": 784,
+      "2021_2025": 848,
+      "2026_ytd": 190
+    },
+    "B00": {
+      "total": 453,
+      "2016_2020": 35,
+      "2021_2025": 33,
+      "2026_ytd": 8
+    },
+    "B01": {
+      "total": 20554,
+      "2016_2020": 2830,
+      "2021_2025": 3706,
+      "2026_ytd": 853
+    },
+    "B02": {
+      "total": 25062,
+      "2016_2020": 3634,
+      "2021_2025": 5385,
+      "2026_ytd": 1434
+    },
+    "B06": {
+      "total": 15445,
+      "2016_2020": 1861,
+      "2021_2025": 1921,
+      "2026_ytd": 388
+    },
+    "B65": {
+      "total": 23091,
+      "2016_2020": 3064,
+      "2021_2025": 3217,
+      "2026_ytd": 656
+    },
+    "D60": {
+      "total": 613,
+      "2016_2020": 44,
+      "2021_2025": 61,
+      "2026_ytd": 17
+    },
+    "D65": {
+      "total": 12972,
+      "2016_2020": 1662,
+      "2021_2025": 2184,
+      "2026_ytd": 540
+    },
+    "E05": {
+      "total": 35043,
+      "2016_2020": 3484,
+      "2021_2025": 4880,
+      "2026_ytd": 997
+    },
+    "E52": {
+      "total": 1569,
+      "2016_2020": 92,
+      "2021_2025": 114,
+      "2026_ytd": 30
+    },
+    "F34": {
+      "total": 20,
+      "2016_2020": 1,
+      "2021_2025": 4,
+      "2026_ytd": 2
+    },
+    "F38": {
+      "total": 353,
+      "2016_2020": 70,
+      "2021_2025": 78,
+      "2026_ytd": 16
+    },
+    "F44": {
+      "total": 1237,
+      "2016_2020": 205,
+      "2021_2025": 271,
+      "2026_ytd": 60
+    },
+    "H47": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "I10": {
+      "total": 26933,
+      "2016_2020": 1892,
+      "2021_2025": 2039,
+      "2026_ytd": 434
+    },
+    "J00": {
+      "total": 5192,
+      "2016_2020": 835,
+      "2021_2025": 1140,
+      "2026_ytd": 132
+    },
+    "J05": {
+      "total": 3576,
+      "2016_2020": 337,
+      "2021_2025": 431,
+      "2026_ytd": 89
+    },
+    "K07": {
+      "total": 16029,
+      "2016_2020": 2824,
+      "2021_2025": 4210,
+      "2026_ytd": 1080
+    },
+    "K50": {
+      "total": 64224,
+      "2016_2020": 11596,
+      "2021_2025": 14841,
+      "2026_ytd": 3611
+    },
+    "L22": {
+      "total": 528,
+      "2016_2020": 91,
+      "2021_2025": 105,
+      "2026_ytd": 34
+    },
+    "L66": {
+      "total": 1391,
+      "2016_2020": 271,
+      "2021_2025": 595,
+      "2026_ytd": 191
+    },
+    "M16": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "M17": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "M88": {
+      "total": 2969,
+      "2016_2020": 222,
+      "2021_2025": 212,
+      "2026_ytd": 44
+    },
+    "O12": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "O13": {
+      "total": 10492,
+      "2016_2020": 1914,
+      "2021_2025": 3147,
+      "2026_ytd": 699
+    },
+    "O45": {
+      "total": 1450,
+      "2016_2020": 66,
+      "2021_2025": 83,
+      "2026_ytd": 12
+    },
+    "O68": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "Q74": {
+      "total": null,
+      "2016_2020": null,
+      "2021_2025": null,
+      "2026_ytd": null
+    },
+    "U04": {
+      "total": 54053,
+      "2016_2020": 11491,
+      "2021_2025": 39013,
+      "2026_ytd": 1491
+    }
+  },
+  "held": [
+    {
+      "code": "B20",
+      "who_label": "Human immunodeficiency virus [HIV] disease resulting in infectious and parasitic diseases",
+      "reason": "HIV disease subdivided by the resulting condition group"
+    },
+    {
+      "code": "B21",
+      "who_label": "Human immunodeficiency virus [HIV] disease resulting in malignant neoplasms",
+      "reason": "HIV disease subdivided by the resulting condition group"
+    },
+    {
+      "code": "B22",
+      "who_label": "Human immunodeficiency virus [HIV] disease resulting in other specified diseases",
+      "reason": "HIV disease subdivided by the resulting condition group"
+    },
+    {
+      "code": "B23",
+      "who_label": "Human immunodeficiency virus [HIV] disease resulting in other conditions",
+      "reason": "HIV disease subdivided by the resulting condition group"
+    },
+    {
+      "code": "B24",
+      "who_label": "Unspecified human immunodeficiency virus [HIV] disease",
+      "reason": "unspecified HIV disease residual category"
+    },
+    {
+      "code": "C97",
+      "who_label": "Malignant neoplasms of independent (primary) multiple sites",
+      "reason": "independent multiple primary sites, an administrative grouping"
+    },
+    {
+      "code": "F39",
+      "who_label": "Unspecified mood [affective] disorder",
+      "reason": "unspecified mood disorder residual category"
+    },
+    {
+      "code": "H48",
+      "who_label": "Disorders of optic [2nd] nerve and visual pathways in diseases classified elsewhere",
+      "reason": "optic nerve disorders in diseases classified elsewhere"
+    },
+    {
+      "code": "H54",
+      "who_label": "Visual impairment including blindness (binocular or monocular)",
+      "reason": "visual impairment grade grouping, not a disease phrase"
+    }
+  ],
+  "validated_mapping": false,
+  "validated_novelty": false,
+  "note": "Literal title/abstract hits over each code's resolved terms at the manifest snapshot date. A warned, missing or held code is not a zero, and an alternative name can carry hits from another field."
+}

@@ -1,0 +1,1622 @@
+[
+  {
+    "code": "A30",
+    "who_label": "Leprosy [Hansen disease]",
+    "terms": [
+      "Leprosy",
+      "Hansen disease"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Leprosy\"[tiab] OR \"Hansen disease\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "2d759283e1de081c1ab9457f6e2dd249d8e36d4a4536b010a1caa5af9402ba0d"
+  },
+  {
+    "code": "A30",
+    "who_label": "Leprosy [Hansen disease]",
+    "terms": [
+      "Leprosy",
+      "Hansen disease"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Leprosy\"[tiab] OR \"Hansen disease\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "5360ce58e3dabe4ddd60f39cd35cc82a66adfaf670584906c0b6215abdfadd77"
+  },
+  {
+    "code": "A30",
+    "who_label": "Leprosy [Hansen disease]",
+    "terms": [
+      "Leprosy",
+      "Hansen disease"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Leprosy\"[tiab] OR \"Hansen disease\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "7b07db0386e77bc2077d0c3e475b72f3ac3252b43c446a964c012c62be2cddb4"
+  },
+  {
+    "code": "A30",
+    "who_label": "Leprosy [Hansen disease]",
+    "terms": [
+      "Leprosy",
+      "Hansen disease"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Leprosy\"[tiab] OR \"Hansen disease\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "b8476b4bb2bcfeb77482607344903a7a47b76c564e09144ba6a6bf498db4f9c3"
+  },
+  {
+    "code": "A55",
+    "who_label": "Chlamydial lymphogranuloma (venereum)",
+    "terms": [
+      "lymphogranuloma venereum"
+    ],
+    "term_status": "curated_term",
+    "metric": "total",
+    "query": "(\"lymphogranuloma venereum\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "09234b88ea60c89cdf2cf11b558a34ec35cf8c507f67bfff10498290b0eaf76d"
+  },
+  {
+    "code": "A55",
+    "who_label": "Chlamydial lymphogranuloma (venereum)",
+    "terms": [
+      "lymphogranuloma venereum"
+    ],
+    "term_status": "curated_term",
+    "metric": "2016_2020",
+    "query": "(\"lymphogranuloma venereum\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "99e0bdebe728c6f101ffdcf3d383ca645cff7ac93f3acc714dcfc92164b74069"
+  },
+  {
+    "code": "A55",
+    "who_label": "Chlamydial lymphogranuloma (venereum)",
+    "terms": [
+      "lymphogranuloma venereum"
+    ],
+    "term_status": "curated_term",
+    "metric": "2021_2025",
+    "query": "(\"lymphogranuloma venereum\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "613c00a80abee0cd8a657ce5d9d8063d7927e5e2e65d0b7779dcea71eb16913d"
+  },
+  {
+    "code": "A55",
+    "who_label": "Chlamydial lymphogranuloma (venereum)",
+    "terms": [
+      "lymphogranuloma venereum"
+    ],
+    "term_status": "curated_term",
+    "metric": "2026_ytd",
+    "query": "(\"lymphogranuloma venereum\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "a00a8f6987f1b345dec4be1c44c9209b44e12b13e1125c3f46eae842a7bb6072"
+  },
+  {
+    "code": "A60",
+    "who_label": "Anogenital herpesviral [herpes simplex] infection",
+    "terms": [
+      "Anogenital herpesviral infection",
+      "Anogenital herpes simplex infection"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "8278fbea26858bba9c8b99ebe572e83a4c1257066687743cee4326297085df31"
+  },
+  {
+    "code": "A60",
+    "who_label": "Anogenital herpesviral [herpes simplex] infection",
+    "terms": [
+      "Anogenital herpesviral infection",
+      "Anogenital herpes simplex infection"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "0e0ce380c2c0b397c0f0c39a8e210971235e7111820f21e60e0ed91fb7e30c50"
+  },
+  {
+    "code": "A60",
+    "who_label": "Anogenital herpesviral [herpes simplex] infection",
+    "terms": [
+      "Anogenital herpesviral infection",
+      "Anogenital herpes simplex infection"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "ca1551c3ab96407b460ff240950797f1f3b8a3668939f4cf57179f2252c2baa1"
+  },
+  {
+    "code": "A60",
+    "who_label": "Anogenital herpesviral [herpes simplex] infection",
+    "terms": [
+      "Anogenital herpesviral infection",
+      "Anogenital herpes simplex infection"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "faf76f13f671b5e229d70672b0809423078e50db88269790623cb78fcad73fd6"
+  },
+  {
+    "code": "A67",
+    "who_label": "Pinta [carate]",
+    "terms": [
+      "Pinta",
+      "carate"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Pinta\"[tiab] OR \"carate\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "a94b9edf4cc97d33afad052204f030485ede79a7a39fe5ec2f9dcb6c97a22ca3"
+  },
+  {
+    "code": "A67",
+    "who_label": "Pinta [carate]",
+    "terms": [
+      "Pinta",
+      "carate"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Pinta\"[tiab] OR \"carate\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "a3e66961ea28d321163126cc04a7759b3ed4575012892536453826a7ec4593e7"
+  },
+  {
+    "code": "A67",
+    "who_label": "Pinta [carate]",
+    "terms": [
+      "Pinta",
+      "carate"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Pinta\"[tiab] OR \"carate\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "80d8f7bb5086bdbee3f2cd8fa671b3016487dfa760364f3e44dbf3067ae0292c"
+  },
+  {
+    "code": "A67",
+    "who_label": "Pinta [carate]",
+    "terms": [
+      "Pinta",
+      "carate"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Pinta\"[tiab] OR \"carate\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "7cce32712e5fea22d7e0e2171d96fbe06e22b9602fed31cb5c67972f2ed73062"
+  },
+  {
+    "code": "A77",
+    "who_label": "Spotted fever [tick-borne rickettsioses]",
+    "terms": [
+      "Spotted fever",
+      "tick-borne rickettsioses"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Spotted fever\"[tiab] OR \"tick-borne rickettsioses\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "590da1bc1bc3986101636fc9c68a0f57531bd20b22ededd8233fb8874947d886"
+  },
+  {
+    "code": "A77",
+    "who_label": "Spotted fever [tick-borne rickettsioses]",
+    "terms": [
+      "Spotted fever",
+      "tick-borne rickettsioses"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Spotted fever\"[tiab] OR \"tick-borne rickettsioses\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "0810bad17d2199eff697ea87b25a47143b87d47e0aafb85765e7f2b1c19cf363"
+  },
+  {
+    "code": "A77",
+    "who_label": "Spotted fever [tick-borne rickettsioses]",
+    "terms": [
+      "Spotted fever",
+      "tick-borne rickettsioses"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Spotted fever\"[tiab] OR \"tick-borne rickettsioses\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "765dfd478499418e5329446ce2c78fa52c22deb0af5fc08a798d4621b9073b81"
+  },
+  {
+    "code": "A77",
+    "who_label": "Spotted fever [tick-borne rickettsioses]",
+    "terms": [
+      "Spotted fever",
+      "tick-borne rickettsioses"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Spotted fever\"[tiab] OR \"tick-borne rickettsioses\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "e33389c6b268a83617b7297abe50149463f4df461d00851c377c9664da29f121"
+  },
+  {
+    "code": "B00",
+    "who_label": "Herpesviral [herpes simplex] infections",
+    "terms": [
+      "Herpesviral infections",
+      "herpes simplex infections"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Herpesviral infections\"[tiab] OR \"herpes simplex infections\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "37fa1626ac29c45ea2fb8000332402a0cd5374b149f2c0c2e2349cc6f8401fb9"
+  },
+  {
+    "code": "B00",
+    "who_label": "Herpesviral [herpes simplex] infections",
+    "terms": [
+      "Herpesviral infections",
+      "herpes simplex infections"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Herpesviral infections\"[tiab] OR \"herpes simplex infections\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "044d22a9934ce20e137680a3b653534f10557e6ce003078ececd121d501fbe0a"
+  },
+  {
+    "code": "B00",
+    "who_label": "Herpesviral [herpes simplex] infections",
+    "terms": [
+      "Herpesviral infections",
+      "herpes simplex infections"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Herpesviral infections\"[tiab] OR \"herpes simplex infections\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "874375a962dc57359deb890bae323e66ec53b8d49d0b7be8bc5872b57117a7e7"
+  },
+  {
+    "code": "B00",
+    "who_label": "Herpesviral [herpes simplex] infections",
+    "terms": [
+      "Herpesviral infections",
+      "herpes simplex infections"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Herpesviral infections\"[tiab] OR \"herpes simplex infections\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "a3a98697502591d749cff096002fe80b188406fd9508a7c08aaf885f66a04a39"
+  },
+  {
+    "code": "B01",
+    "who_label": "Varicella [chickenpox]",
+    "terms": [
+      "Varicella",
+      "chickenpox"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Varicella\"[tiab] OR \"chickenpox\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "eb68716107af1d6818ee8f4f2839f5bdad99c3ff2ac007ed25fede4f0100a0c4"
+  },
+  {
+    "code": "B01",
+    "who_label": "Varicella [chickenpox]",
+    "terms": [
+      "Varicella",
+      "chickenpox"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Varicella\"[tiab] OR \"chickenpox\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "44bef5c92c3561f06d80f52b97184a7606dd0c6b2c0d196ccfb8a1341925d9cc"
+  },
+  {
+    "code": "B01",
+    "who_label": "Varicella [chickenpox]",
+    "terms": [
+      "Varicella",
+      "chickenpox"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Varicella\"[tiab] OR \"chickenpox\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "e6f27c049310348d25bacf6c381e844d1865daecaa0f8bb04b3f23825650be95"
+  },
+  {
+    "code": "B01",
+    "who_label": "Varicella [chickenpox]",
+    "terms": [
+      "Varicella",
+      "chickenpox"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Varicella\"[tiab] OR \"chickenpox\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "8d0a67d21c4d4355acd379b4e1cbeb2bd02cc587242e8bf27bcda13fac2c78a4"
+  },
+  {
+    "code": "B02",
+    "who_label": "Zoster [herpes zoster]",
+    "terms": [
+      "Zoster",
+      "herpes zoster"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Zoster\"[tiab] OR \"herpes zoster\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "2f35e605fe137e32a1e61fe70cb96ceafaa5a3cd5a306e06847c12647b8f196a"
+  },
+  {
+    "code": "B02",
+    "who_label": "Zoster [herpes zoster]",
+    "terms": [
+      "Zoster",
+      "herpes zoster"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Zoster\"[tiab] OR \"herpes zoster\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "946160e33c3e5b652ba61ce18b2bc1e85485b8d68d821ae731b9b2d12b9471ff"
+  },
+  {
+    "code": "B02",
+    "who_label": "Zoster [herpes zoster]",
+    "terms": [
+      "Zoster",
+      "herpes zoster"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Zoster\"[tiab] OR \"herpes zoster\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "feaced9ddf0331f5dd53cedc323e9144862d93326d58d4c096ce869f28944930"
+  },
+  {
+    "code": "B02",
+    "who_label": "Zoster [herpes zoster]",
+    "terms": [
+      "Zoster",
+      "herpes zoster"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Zoster\"[tiab] OR \"herpes zoster\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "7ade5e6ccf3a1b44a23d3a358398a3e83ccd1840f02f9d5c46cd9af26b2c964e"
+  },
+  {
+    "code": "B06",
+    "who_label": "Rubella [German measles]",
+    "terms": [
+      "Rubella",
+      "German measles"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Rubella\"[tiab] OR \"German measles\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "9c0987b89a6ae30483740a3ed3be8486652b607311dc6b1769268a70a130d397"
+  },
+  {
+    "code": "B06",
+    "who_label": "Rubella [German measles]",
+    "terms": [
+      "Rubella",
+      "German measles"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Rubella\"[tiab] OR \"German measles\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "c7de67dba2dd94b377e87322f1bfb9387fa4e07fe6ea279fe23757bd7baa71b5"
+  },
+  {
+    "code": "B06",
+    "who_label": "Rubella [German measles]",
+    "terms": [
+      "Rubella",
+      "German measles"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Rubella\"[tiab] OR \"German measles\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "be0725871ff2fd4c893082f9b062b6cd18efbaf18b9560526b7ed40d91107847"
+  },
+  {
+    "code": "B06",
+    "who_label": "Rubella [German measles]",
+    "terms": [
+      "Rubella",
+      "German measles"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Rubella\"[tiab] OR \"German measles\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "745b560ffe4f2a14ea83a6792eb07212522a45d4cf9da6f41309856cd147e0c6"
+  },
+  {
+    "code": "B65",
+    "who_label": "Schistosomiasis [bilharziasis]",
+    "terms": [
+      "Schistosomiasis",
+      "bilharziasis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Schistosomiasis\"[tiab] OR \"bilharziasis\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "8565c934da4dd42f2aa87f791910c732e2380bf6bbe8afbab35c1290b7c04170"
+  },
+  {
+    "code": "B65",
+    "who_label": "Schistosomiasis [bilharziasis]",
+    "terms": [
+      "Schistosomiasis",
+      "bilharziasis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Schistosomiasis\"[tiab] OR \"bilharziasis\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "04e746757ad12749f44051355f4dad2edc76314a4aeaa766f26d931086e0e05e"
+  },
+  {
+    "code": "B65",
+    "who_label": "Schistosomiasis [bilharziasis]",
+    "terms": [
+      "Schistosomiasis",
+      "bilharziasis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Schistosomiasis\"[tiab] OR \"bilharziasis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "2588c2e61c16611ccfb38f1dad6d0ed5bc886286b8476b23bd98108c0bbd8dbd"
+  },
+  {
+    "code": "B65",
+    "who_label": "Schistosomiasis [bilharziasis]",
+    "terms": [
+      "Schistosomiasis",
+      "bilharziasis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Schistosomiasis\"[tiab] OR \"bilharziasis\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "afacff1eea898424b52b62c651de94388b9beff9b1ed94cf0bee6be295531704"
+  },
+  {
+    "code": "D60",
+    "who_label": "Acquired pure red cell aplasia [erythroblastopenia]",
+    "terms": [
+      "Acquired pure red cell aplasia",
+      "erythroblastopenia"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Acquired pure red cell aplasia\"[tiab] OR \"erythroblastopenia\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "f5917b448bd23f7019fbfc9ed2a09080e7fb2dae82797fb0c60e5cca72fb7a86"
+  },
+  {
+    "code": "D60",
+    "who_label": "Acquired pure red cell aplasia [erythroblastopenia]",
+    "terms": [
+      "Acquired pure red cell aplasia",
+      "erythroblastopenia"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Acquired pure red cell aplasia\"[tiab] OR \"erythroblastopenia\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "a4742a286fddd69eb0f562c954397dc6697ab946fc518d429652263a7e4891ea"
+  },
+  {
+    "code": "D60",
+    "who_label": "Acquired pure red cell aplasia [erythroblastopenia]",
+    "terms": [
+      "Acquired pure red cell aplasia",
+      "erythroblastopenia"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Acquired pure red cell aplasia\"[tiab] OR \"erythroblastopenia\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "dcc89cde9cb220213670eaab1d50f4fc2c962e22f1abe35e97ca98adc5d12003"
+  },
+  {
+    "code": "D60",
+    "who_label": "Acquired pure red cell aplasia [erythroblastopenia]",
+    "terms": [
+      "Acquired pure red cell aplasia",
+      "erythroblastopenia"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Acquired pure red cell aplasia\"[tiab] OR \"erythroblastopenia\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "bc28307f977458bbb8dcb8fcbde1a946a40bff24121ea7e2af00b51f3f40157a"
+  },
+  {
+    "code": "D65",
+    "who_label": "Disseminated intravascular coagulation [defibrination syndrome]",
+    "terms": [
+      "Disseminated intravascular coagulation",
+      "defibrination syndrome"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Disseminated intravascular coagulation\"[tiab] OR \"defibrination syndrome\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "75b2c6b41266715d8acaf78a5e4ec9938a6358500f23f338e6318e8c9b927f1b"
+  },
+  {
+    "code": "D65",
+    "who_label": "Disseminated intravascular coagulation [defibrination syndrome]",
+    "terms": [
+      "Disseminated intravascular coagulation",
+      "defibrination syndrome"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Disseminated intravascular coagulation\"[tiab] OR \"defibrination syndrome\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "9bab4d42d1abf316b7dfe3f316a06bf2b2dd4570c9e4a1bb1035e3fb6ec482db"
+  },
+  {
+    "code": "D65",
+    "who_label": "Disseminated intravascular coagulation [defibrination syndrome]",
+    "terms": [
+      "Disseminated intravascular coagulation",
+      "defibrination syndrome"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Disseminated intravascular coagulation\"[tiab] OR \"defibrination syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "2274374f4222476e666c4465c8477f364e38297ca843f536e187f18441437411"
+  },
+  {
+    "code": "D65",
+    "who_label": "Disseminated intravascular coagulation [defibrination syndrome]",
+    "terms": [
+      "Disseminated intravascular coagulation",
+      "defibrination syndrome"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Disseminated intravascular coagulation\"[tiab] OR \"defibrination syndrome\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "fb0a5a4f35ac21d3bf8dd785432c720986942fb0031aea9845ac2d70b4434abf"
+  },
+  {
+    "code": "E05",
+    "who_label": "Thyrotoxicosis [hyperthyroidism]",
+    "terms": [
+      "Thyrotoxicosis",
+      "hyperthyroidism"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Thyrotoxicosis\"[tiab] OR \"hyperthyroidism\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "8bbf9b29899d5d9fb8920f105d91ea294bdb42bda5e9f100f4ac9fa7f48ca573"
+  },
+  {
+    "code": "E05",
+    "who_label": "Thyrotoxicosis [hyperthyroidism]",
+    "terms": [
+      "Thyrotoxicosis",
+      "hyperthyroidism"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Thyrotoxicosis\"[tiab] OR \"hyperthyroidism\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "34c207bd9ac3c2671a744b149ce597d7580e457025f3bf0d5ed61492676f73c1"
+  },
+  {
+    "code": "E05",
+    "who_label": "Thyrotoxicosis [hyperthyroidism]",
+    "terms": [
+      "Thyrotoxicosis",
+      "hyperthyroidism"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Thyrotoxicosis\"[tiab] OR \"hyperthyroidism\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "71969d7855b11fa3432a1401c0df7548b65bba0a6ec5a58c37ace0cd2a62cbee"
+  },
+  {
+    "code": "E05",
+    "who_label": "Thyrotoxicosis [hyperthyroidism]",
+    "terms": [
+      "Thyrotoxicosis",
+      "hyperthyroidism"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Thyrotoxicosis\"[tiab] OR \"hyperthyroidism\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "d3c18db6a2300bc9c0b434fa21b2b63a4764d1412c793526397b4e0e84b7a41f"
+  },
+  {
+    "code": "E52",
+    "who_label": "Niacin deficiency [pellagra]",
+    "terms": [
+      "Niacin deficiency",
+      "pellagra"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Niacin deficiency\"[tiab] OR \"pellagra\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "2a940bb498c9192470e6552640ae198979104e1aff1fd7c55786fd6a448c7552"
+  },
+  {
+    "code": "E52",
+    "who_label": "Niacin deficiency [pellagra]",
+    "terms": [
+      "Niacin deficiency",
+      "pellagra"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Niacin deficiency\"[tiab] OR \"pellagra\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "abc3d858257c45f61f3c4a87242351a9e6e23f8006703d17884a4b487e9fe680"
+  },
+  {
+    "code": "E52",
+    "who_label": "Niacin deficiency [pellagra]",
+    "terms": [
+      "Niacin deficiency",
+      "pellagra"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Niacin deficiency\"[tiab] OR \"pellagra\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "c5b3c01b986cd5b09f18e9bc84b5d7579e3d6d0267731447f4243af011f1b561"
+  },
+  {
+    "code": "E52",
+    "who_label": "Niacin deficiency [pellagra]",
+    "terms": [
+      "Niacin deficiency",
+      "pellagra"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Niacin deficiency\"[tiab] OR \"pellagra\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "555260ebf34d300d0442552d68b89f7cf0eece0cf2181ea03c2df8f21e027e90"
+  },
+  {
+    "code": "F34",
+    "who_label": "Persistent mood [affective] disorders",
+    "terms": [
+      "Persistent mood disorders",
+      "Persistent affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Persistent mood disorders\"[tiab] OR \"Persistent affective disorders\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "84c26af65550e4c3c6f56d2b47fda0568f4a86c60b067e4945f456dcaad3337b"
+  },
+  {
+    "code": "F34",
+    "who_label": "Persistent mood [affective] disorders",
+    "terms": [
+      "Persistent mood disorders",
+      "Persistent affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Persistent mood disorders\"[tiab] OR \"Persistent affective disorders\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "6bbc54c50f6738ce99f659e7b8a81be23122fffe1b83dbb6a11c5a4e5f193830"
+  },
+  {
+    "code": "F34",
+    "who_label": "Persistent mood [affective] disorders",
+    "terms": [
+      "Persistent mood disorders",
+      "Persistent affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Persistent mood disorders\"[tiab] OR \"Persistent affective disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "6d1edf6d59caac9e3bbb1c10dcdc9de530adb6cecaa7c51d50d1e0c83a1d3f79"
+  },
+  {
+    "code": "F34",
+    "who_label": "Persistent mood [affective] disorders",
+    "terms": [
+      "Persistent mood disorders",
+      "Persistent affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Persistent mood disorders\"[tiab] OR \"Persistent affective disorders\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "0b9969722fe5f0a1a84a30778a9a1c9fd32c5d64d4c0dab8676d5e3a7fec805c"
+  },
+  {
+    "code": "F38",
+    "who_label": "Other mood [affective] disorders",
+    "terms": [
+      "Other mood disorders",
+      "Other affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Other mood disorders\"[tiab] OR \"Other affective disorders\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "a2fbfbdf5b7f033c61ecb9d1640dfe7622f45616a03619a25665722a2c05cdf5"
+  },
+  {
+    "code": "F38",
+    "who_label": "Other mood [affective] disorders",
+    "terms": [
+      "Other mood disorders",
+      "Other affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Other mood disorders\"[tiab] OR \"Other affective disorders\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "80bb2a3feadd4ddef4e48bfec1ff7083931da538f4a2359f44ced13683c15551"
+  },
+  {
+    "code": "F38",
+    "who_label": "Other mood [affective] disorders",
+    "terms": [
+      "Other mood disorders",
+      "Other affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Other mood disorders\"[tiab] OR \"Other affective disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "54d7fe2be22ba0fd5d2eaf9b5e72f7f17c76c55ac2a52cc04a3ea08e692b3192"
+  },
+  {
+    "code": "F38",
+    "who_label": "Other mood [affective] disorders",
+    "terms": [
+      "Other mood disorders",
+      "Other affective disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Other mood disorders\"[tiab] OR \"Other affective disorders\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "68380c16fddccc016f853531c415785ca92a01129a6375bb152e93c270c934e7"
+  },
+  {
+    "code": "F44",
+    "who_label": "Dissociative [conversion] disorders",
+    "terms": [
+      "Dissociative disorders",
+      "conversion disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Dissociative disorders\"[tiab] OR \"conversion disorders\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "f2ac594585b7db341f9e45cf2d0bb0554ccfe319252ac89ced8286a70a356014"
+  },
+  {
+    "code": "F44",
+    "who_label": "Dissociative [conversion] disorders",
+    "terms": [
+      "Dissociative disorders",
+      "conversion disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Dissociative disorders\"[tiab] OR \"conversion disorders\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "abe5e2588b7374ecb17f67fbc46463944c3cb650dd1ab8a2a989a57e0acf8af5"
+  },
+  {
+    "code": "F44",
+    "who_label": "Dissociative [conversion] disorders",
+    "terms": [
+      "Dissociative disorders",
+      "conversion disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Dissociative disorders\"[tiab] OR \"conversion disorders\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "f6265a6b06d20da9ae75677d5f606e96fc461da5bce50ac489e0b662d93ec8f9"
+  },
+  {
+    "code": "F44",
+    "who_label": "Dissociative [conversion] disorders",
+    "terms": [
+      "Dissociative disorders",
+      "conversion disorders"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Dissociative disorders\"[tiab] OR \"conversion disorders\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "21035acfe2f7c2672ac96cd5b782fa48c2a364a6699623c168439d0c2a9caab6"
+  },
+  {
+    "code": "H47",
+    "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
+    "terms": [
+      "Other disorders of optic nerve and visual pathways"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "38a8bb079585b4291c1ad7bb1d2b4375e99f8844d29fc71dfd862bc5858ee0ea"
+  },
+  {
+    "code": "H47",
+    "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
+    "terms": [
+      "Other disorders of optic nerve and visual pathways"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "2e373e3c7dec1897c79fc1520c12c26475f67a63b174c83e85dc2348959c3735"
+  },
+  {
+    "code": "H47",
+    "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
+    "terms": [
+      "Other disorders of optic nerve and visual pathways"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "ce5183763254f44fcfe1d55e34edaa493230b20f1a62557567ffebfdddafd6fb"
+  },
+  {
+    "code": "H47",
+    "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
+    "terms": [
+      "Other disorders of optic nerve and visual pathways"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "b3fc9721f9302d4889a206e29813df819bd7d74d20c1d2df16ef6b686a1c5c85"
+  },
+  {
+    "code": "I10",
+    "who_label": "Essential (primary) hypertension",
+    "terms": [
+      "Essential hypertension",
+      "primary hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Essential hypertension\"[tiab] OR \"primary hypertension\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "fb2435542dd5298b50013df5a8d340cad21f1c26b8701783e464596d658254de"
+  },
+  {
+    "code": "I10",
+    "who_label": "Essential (primary) hypertension",
+    "terms": [
+      "Essential hypertension",
+      "primary hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Essential hypertension\"[tiab] OR \"primary hypertension\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "46893eac715d8322ecc84ef8a554467e60733212cdc54678389b0cbe05554877"
+  },
+  {
+    "code": "I10",
+    "who_label": "Essential (primary) hypertension",
+    "terms": [
+      "Essential hypertension",
+      "primary hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Essential hypertension\"[tiab] OR \"primary hypertension\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "461eeed9d1849fdfca31b679f9a85a3e710f45918b86d666e9e3b68df9147dee"
+  },
+  {
+    "code": "I10",
+    "who_label": "Essential (primary) hypertension",
+    "terms": [
+      "Essential hypertension",
+      "primary hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Essential hypertension\"[tiab] OR \"primary hypertension\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "cbf4bd9173980af6a46a1ff1445237904501fecf9de602d08b62e3e66c6ef1cd"
+  },
+  {
+    "code": "J00",
+    "who_label": "Acute nasopharyngitis [common cold]",
+    "terms": [
+      "Acute nasopharyngitis",
+      "common cold"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Acute nasopharyngitis\"[tiab] OR \"common cold\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "1330547bc1fd4eb1823f7da6a6257b2adcb004970ded5280a611440db5269052"
+  },
+  {
+    "code": "J00",
+    "who_label": "Acute nasopharyngitis [common cold]",
+    "terms": [
+      "Acute nasopharyngitis",
+      "common cold"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Acute nasopharyngitis\"[tiab] OR \"common cold\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "ac7088d154b6ad90246464829277f6a5d73d752c9bbc8716a2a4ef1b3396b91d"
+  },
+  {
+    "code": "J00",
+    "who_label": "Acute nasopharyngitis [common cold]",
+    "terms": [
+      "Acute nasopharyngitis",
+      "common cold"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Acute nasopharyngitis\"[tiab] OR \"common cold\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "4a4b9f0118795f8742f9c05d26473debce9a3d2ffdf084699dcf683015ea4033"
+  },
+  {
+    "code": "J00",
+    "who_label": "Acute nasopharyngitis [common cold]",
+    "terms": [
+      "Acute nasopharyngitis",
+      "common cold"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Acute nasopharyngitis\"[tiab] OR \"common cold\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "158043f628b061a56b7f31a45819324e7c661a749c731863fc9cae74e233d7e6"
+  },
+  {
+    "code": "J05",
+    "who_label": "Acute obstructive laryngitis [croup] and epiglottitis",
+    "terms": [
+      "acute obstructive laryngitis",
+      "croup",
+      "epiglottitis"
+    ],
+    "term_status": "curated_term",
+    "metric": "total",
+    "query": "(\"acute obstructive laryngitis\"[tiab] OR \"croup\"[tiab] OR \"epiglottitis\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "3854f6f79b01fc7608f12047b9ea34af266609a4f4283cf4c4d1466c19b13bcb"
+  },
+  {
+    "code": "J05",
+    "who_label": "Acute obstructive laryngitis [croup] and epiglottitis",
+    "terms": [
+      "acute obstructive laryngitis",
+      "croup",
+      "epiglottitis"
+    ],
+    "term_status": "curated_term",
+    "metric": "2016_2020",
+    "query": "(\"acute obstructive laryngitis\"[tiab] OR \"croup\"[tiab] OR \"epiglottitis\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "a58ba9d44c31cbc872a096c2018bb624f59254421af88352d96f26051e0a79b8"
+  },
+  {
+    "code": "J05",
+    "who_label": "Acute obstructive laryngitis [croup] and epiglottitis",
+    "terms": [
+      "acute obstructive laryngitis",
+      "croup",
+      "epiglottitis"
+    ],
+    "term_status": "curated_term",
+    "metric": "2021_2025",
+    "query": "(\"acute obstructive laryngitis\"[tiab] OR \"croup\"[tiab] OR \"epiglottitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "f611e7b7768cd3e0ae7ca5ebda99971c92f68c7e275a32e537c010d96dd8e327"
+  },
+  {
+    "code": "J05",
+    "who_label": "Acute obstructive laryngitis [croup] and epiglottitis",
+    "terms": [
+      "acute obstructive laryngitis",
+      "croup",
+      "epiglottitis"
+    ],
+    "term_status": "curated_term",
+    "metric": "2026_ytd",
+    "query": "(\"acute obstructive laryngitis\"[tiab] OR \"croup\"[tiab] OR \"epiglottitis\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "982445a86183e96f96cbbe9f8e144a8d9266abe448c99c5bedcfbc88812cfca1"
+  },
+  {
+    "code": "K07",
+    "who_label": "Dentofacial anomalies [including malocclusion]",
+    "terms": [
+      "Dentofacial anomalies",
+      "malocclusion"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Dentofacial anomalies\"[tiab] OR \"malocclusion\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "ec85d1bf4ec2bdd8b05e39ee8ff534716249065491a06ac75c1a0ad1d23ddda5"
+  },
+  {
+    "code": "K07",
+    "who_label": "Dentofacial anomalies [including malocclusion]",
+    "terms": [
+      "Dentofacial anomalies",
+      "malocclusion"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Dentofacial anomalies\"[tiab] OR \"malocclusion\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "f2ed4b0554abfb575ba0e55dce752d6eaf0ba5e75654ef3c8e8a977a6f7dadc6"
+  },
+  {
+    "code": "K07",
+    "who_label": "Dentofacial anomalies [including malocclusion]",
+    "terms": [
+      "Dentofacial anomalies",
+      "malocclusion"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Dentofacial anomalies\"[tiab] OR \"malocclusion\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "e37821e766d2d753d512bae3760c2ce963c197c2d356d0e772025b52277a8a8f"
+  },
+  {
+    "code": "K07",
+    "who_label": "Dentofacial anomalies [including malocclusion]",
+    "terms": [
+      "Dentofacial anomalies",
+      "malocclusion"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Dentofacial anomalies\"[tiab] OR \"malocclusion\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "41ca6f519a22016e6207a299d3ca2f9e6b97d01ec73088f683f124f783612021"
+  },
+  {
+    "code": "K50",
+    "who_label": "Crohn disease [regional enteritis]",
+    "terms": [
+      "Crohn disease",
+      "regional enteritis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Crohn disease\"[tiab] OR \"regional enteritis\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "70cbd534448a74da3b0d85ca0d85c92bd975062fd88a3bb2556a32aa4cd30d39"
+  },
+  {
+    "code": "K50",
+    "who_label": "Crohn disease [regional enteritis]",
+    "terms": [
+      "Crohn disease",
+      "regional enteritis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Crohn disease\"[tiab] OR \"regional enteritis\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "2196cbfd3c29b55afd23f7298e989c967188619f6d2f8a9a52175f7063219aea"
+  },
+  {
+    "code": "K50",
+    "who_label": "Crohn disease [regional enteritis]",
+    "terms": [
+      "Crohn disease",
+      "regional enteritis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Crohn disease\"[tiab] OR \"regional enteritis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "8e4e7459db9b66aa3e5358d61bb28c934aa5a6e08ce8dabdc09525c59e916d5d"
+  },
+  {
+    "code": "K50",
+    "who_label": "Crohn disease [regional enteritis]",
+    "terms": [
+      "Crohn disease",
+      "regional enteritis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Crohn disease\"[tiab] OR \"regional enteritis\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "ecac55fd86eba19bef6282bb3dded2530ca2c61a846e717d04a6ea5b09d5b363"
+  },
+  {
+    "code": "L22",
+    "who_label": "Diaper [napkin] dermatitis",
+    "terms": [
+      "Diaper dermatitis",
+      "napkin dermatitis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Diaper dermatitis\"[tiab] OR \"napkin dermatitis\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "640832ac90fe239f14c0258662daef5ed3239e9ee7588aa09cf359e75f7ab178"
+  },
+  {
+    "code": "L22",
+    "who_label": "Diaper [napkin] dermatitis",
+    "terms": [
+      "Diaper dermatitis",
+      "napkin dermatitis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Diaper dermatitis\"[tiab] OR \"napkin dermatitis\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "edbd8544fc7449ab8f322d7ec2f594df633e26fd41bfdec26f9654cc835cf783"
+  },
+  {
+    "code": "L22",
+    "who_label": "Diaper [napkin] dermatitis",
+    "terms": [
+      "Diaper dermatitis",
+      "napkin dermatitis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Diaper dermatitis\"[tiab] OR \"napkin dermatitis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "958c13e9e3e54cf3e222ff9ee0efde6fdd7343d2c07e977a8b60d3cd0140fff9"
+  },
+  {
+    "code": "L22",
+    "who_label": "Diaper [napkin] dermatitis",
+    "terms": [
+      "Diaper dermatitis",
+      "napkin dermatitis"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Diaper dermatitis\"[tiab] OR \"napkin dermatitis\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "70d23cf2284fb3c11b2d46b89fc8316f37b6b4ffcd0e8a46bcfa575b6b89da6e"
+  },
+  {
+    "code": "L66",
+    "who_label": "Cicatricial alopecia [scarring hair loss]",
+    "terms": [
+      "Cicatricial alopecia",
+      "scarring hair loss"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Cicatricial alopecia\"[tiab] OR \"scarring hair loss\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "679e865ae9f8a2e64bf0819b9b3a3173e53633af7501a033a1222186dc525421"
+  },
+  {
+    "code": "L66",
+    "who_label": "Cicatricial alopecia [scarring hair loss]",
+    "terms": [
+      "Cicatricial alopecia",
+      "scarring hair loss"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Cicatricial alopecia\"[tiab] OR \"scarring hair loss\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "b2a7f7f89a1fb25a6a2370aad464e4211c46faa6f95c435cd794a4a88fc2fa82"
+  },
+  {
+    "code": "L66",
+    "who_label": "Cicatricial alopecia [scarring hair loss]",
+    "terms": [
+      "Cicatricial alopecia",
+      "scarring hair loss"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Cicatricial alopecia\"[tiab] OR \"scarring hair loss\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "63c66b6fa7ea370d7017cc160685a152387e02647d9561b4bdb6847cab9b9a2b"
+  },
+  {
+    "code": "L66",
+    "who_label": "Cicatricial alopecia [scarring hair loss]",
+    "terms": [
+      "Cicatricial alopecia",
+      "scarring hair loss"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Cicatricial alopecia\"[tiab] OR \"scarring hair loss\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "f36d7dd5c7dd99b23d54e5632f5875f1de2e3a65d4cff438817e4eea054a2081"
+  },
+  {
+    "code": "M16",
+    "who_label": "Coxarthrosis [arthrosis of hip]",
+    "terms": [
+      "Coxarthrosis",
+      "arthrosis of hip"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Coxarthrosis\"[tiab] OR \"arthrosis of hip\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "912ab804df270f4711f3c4879523829df84807cc743621cc1b311424d152f151"
+  },
+  {
+    "code": "M16",
+    "who_label": "Coxarthrosis [arthrosis of hip]",
+    "terms": [
+      "Coxarthrosis",
+      "arthrosis of hip"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Coxarthrosis\"[tiab] OR \"arthrosis of hip\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "6de3fa306d6b82c5198734b24653f6c032d4639064c6932d06305d97382655cf"
+  },
+  {
+    "code": "M16",
+    "who_label": "Coxarthrosis [arthrosis of hip]",
+    "terms": [
+      "Coxarthrosis",
+      "arthrosis of hip"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Coxarthrosis\"[tiab] OR \"arthrosis of hip\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "681e8301eb5404f60278569528853282917c3f658f16af67590f853bc4fe2372"
+  },
+  {
+    "code": "M16",
+    "who_label": "Coxarthrosis [arthrosis of hip]",
+    "terms": [
+      "Coxarthrosis",
+      "arthrosis of hip"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Coxarthrosis\"[tiab] OR \"arthrosis of hip\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "795a9f8be8c406882c5f11fe374e5e59181270976bd652f0b33c8e0f91b545b6"
+  },
+  {
+    "code": "M17",
+    "who_label": "Gonarthrosis [arthrosis of knee]",
+    "terms": [
+      "Gonarthrosis",
+      "arthrosis of knee"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Gonarthrosis\"[tiab] OR \"arthrosis of knee\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "b53dd8a6bf3872b5a27987d1a35476530c3ed11baffd2e6f4de2886c928f315b"
+  },
+  {
+    "code": "M17",
+    "who_label": "Gonarthrosis [arthrosis of knee]",
+    "terms": [
+      "Gonarthrosis",
+      "arthrosis of knee"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Gonarthrosis\"[tiab] OR \"arthrosis of knee\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "998b2a0baaea8b7d42108b809d6eb5b3cbf284c4f0c522da703e14f1497b4e57"
+  },
+  {
+    "code": "M17",
+    "who_label": "Gonarthrosis [arthrosis of knee]",
+    "terms": [
+      "Gonarthrosis",
+      "arthrosis of knee"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Gonarthrosis\"[tiab] OR \"arthrosis of knee\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "66ef7eacc8d077fbe25e695e715903bd03bab30b1f8dd184ed7de6c1779e85a2"
+  },
+  {
+    "code": "M17",
+    "who_label": "Gonarthrosis [arthrosis of knee]",
+    "terms": [
+      "Gonarthrosis",
+      "arthrosis of knee"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Gonarthrosis\"[tiab] OR \"arthrosis of knee\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "e4adff50e9778e6ea55d8ccf8991e72b6068621572dc9d2148e6523bc875d934"
+  },
+  {
+    "code": "M88",
+    "who_label": "Paget disease of bone [osteitis deformans]",
+    "terms": [
+      "Paget disease of bone",
+      "osteitis deformans"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Paget disease of bone\"[tiab] OR \"osteitis deformans\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "eaa9a99ad5ae54a437f53d16239d4ceb0bfedf1bfa745015e45c46bcc9f1ee1d"
+  },
+  {
+    "code": "M88",
+    "who_label": "Paget disease of bone [osteitis deformans]",
+    "terms": [
+      "Paget disease of bone",
+      "osteitis deformans"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Paget disease of bone\"[tiab] OR \"osteitis deformans\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "3ccc45f3326e224a6cae119324ed1023cb953fd3d0802e5e4bde741fe80829f0"
+  },
+  {
+    "code": "M88",
+    "who_label": "Paget disease of bone [osteitis deformans]",
+    "terms": [
+      "Paget disease of bone",
+      "osteitis deformans"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Paget disease of bone\"[tiab] OR \"osteitis deformans\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "b0fa953b3d985fe0c4f71995a29a578f495a3e18304656c69bd97b4786750ea4"
+  },
+  {
+    "code": "M88",
+    "who_label": "Paget disease of bone [osteitis deformans]",
+    "terms": [
+      "Paget disease of bone",
+      "osteitis deformans"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Paget disease of bone\"[tiab] OR \"osteitis deformans\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "1aaa34393fcf622a15117da2386505f7cc1a276f16193215b670787104bb1011"
+  },
+  {
+    "code": "O12",
+    "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
+    "terms": [
+      "Gestational oedema and proteinuria without hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "593cacbfd50cef2ca83e2e73a7d913ca8eb4b5089d20173ea9c8fe7c261cf9c7"
+  },
+  {
+    "code": "O12",
+    "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
+    "terms": [
+      "Gestational oedema and proteinuria without hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "92caf6bcee50b8050b6aae0c9fadcac052940c254e1a6b897e3bc6568e31dbbd"
+  },
+  {
+    "code": "O12",
+    "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
+    "terms": [
+      "Gestational oedema and proteinuria without hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "e71e4afa693d75662fd16c0ebbac28c67a5b92e8003ce00c85d2617afd2d118e"
+  },
+  {
+    "code": "O12",
+    "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
+    "terms": [
+      "Gestational oedema and proteinuria without hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "6a810a3650f644446bfdef27bea3f0a067393138d9fd278636b6a70078377268"
+  },
+  {
+    "code": "O13",
+    "who_label": "Gestational [pregnancy-induced] hypertension",
+    "terms": [
+      "Gestational hypertension",
+      "pregnancy-induced hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Gestational hypertension\"[tiab] OR \"pregnancy-induced hypertension\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "28531c5a343d47a27c1a5dd7e0c05a71ff38631049780a4bc655f48f9eed9018"
+  },
+  {
+    "code": "O13",
+    "who_label": "Gestational [pregnancy-induced] hypertension",
+    "terms": [
+      "Gestational hypertension",
+      "pregnancy-induced hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Gestational hypertension\"[tiab] OR \"pregnancy-induced hypertension\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "0e9639b8cc8d214cbc0993d2226f837215efc2e07d63690c33657bf451352e43"
+  },
+  {
+    "code": "O13",
+    "who_label": "Gestational [pregnancy-induced] hypertension",
+    "terms": [
+      "Gestational hypertension",
+      "pregnancy-induced hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Gestational hypertension\"[tiab] OR \"pregnancy-induced hypertension\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "c3745e9967aac9e4770ce095347c1b75d0f4eec3f71bc4e177570d9a0221aeb0"
+  },
+  {
+    "code": "O13",
+    "who_label": "Gestational [pregnancy-induced] hypertension",
+    "terms": [
+      "Gestational hypertension",
+      "pregnancy-induced hypertension"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Gestational hypertension\"[tiab] OR \"pregnancy-induced hypertension\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "0fff97615f62d4aa9dc52901b1aaebfce0094063c143ea8a4b18ec447ad04217"
+  },
+  {
+    "code": "O45",
+    "who_label": "Premature separation of placenta [abruptio placentae]",
+    "terms": [
+      "Premature separation of placenta",
+      "abruptio placentae"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Premature separation of placenta\"[tiab] OR \"abruptio placentae\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "be99fdff87ea68cd49a1a832753b6a1e418008a37df88411182f3f91f51fa28d"
+  },
+  {
+    "code": "O45",
+    "who_label": "Premature separation of placenta [abruptio placentae]",
+    "terms": [
+      "Premature separation of placenta",
+      "abruptio placentae"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Premature separation of placenta\"[tiab] OR \"abruptio placentae\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "f4a8b8ea815c12882ac1c30a30f588a13af4a95b9bea673f594d207be2d94db7"
+  },
+  {
+    "code": "O45",
+    "who_label": "Premature separation of placenta [abruptio placentae]",
+    "terms": [
+      "Premature separation of placenta",
+      "abruptio placentae"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Premature separation of placenta\"[tiab] OR \"abruptio placentae\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "d1816e9a9835992440a855a7c8e1ecf807e960306aacd575e13d37dce50caf3c"
+  },
+  {
+    "code": "O45",
+    "who_label": "Premature separation of placenta [abruptio placentae]",
+    "terms": [
+      "Premature separation of placenta",
+      "abruptio placentae"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Premature separation of placenta\"[tiab] OR \"abruptio placentae\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "f3da613ef428d3c6e12821b0982df55890277c57f078af2f9faf1d71a1064f60"
+  },
+  {
+    "code": "O68",
+    "who_label": "Labour and delivery complicated by fetal stress [distress]",
+    "terms": [
+      "labour and delivery complicated by fetal stress",
+      "fetal distress"
+    ],
+    "term_status": "curated_term",
+    "metric": "total",
+    "query": "(\"labour and delivery complicated by fetal stress\"[tiab] OR \"fetal distress\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "0102550e9d436a9406e40c626620b7296ecf44eadf735df801819ca11c73b9e0"
+  },
+  {
+    "code": "O68",
+    "who_label": "Labour and delivery complicated by fetal stress [distress]",
+    "terms": [
+      "labour and delivery complicated by fetal stress",
+      "fetal distress"
+    ],
+    "term_status": "curated_term",
+    "metric": "2016_2020",
+    "query": "(\"labour and delivery complicated by fetal stress\"[tiab] OR \"fetal distress\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "34cd2d92759db8cb9574aa459b227a35edf67f3ba70bf27575d254ca00e0711a"
+  },
+  {
+    "code": "O68",
+    "who_label": "Labour and delivery complicated by fetal stress [distress]",
+    "terms": [
+      "labour and delivery complicated by fetal stress",
+      "fetal distress"
+    ],
+    "term_status": "curated_term",
+    "metric": "2021_2025",
+    "query": "(\"labour and delivery complicated by fetal stress\"[tiab] OR \"fetal distress\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "03f168e48a4f1649b84d9ead80664039f421ea4ecc7eeb92b9b720d528f8a945"
+  },
+  {
+    "code": "O68",
+    "who_label": "Labour and delivery complicated by fetal stress [distress]",
+    "terms": [
+      "labour and delivery complicated by fetal stress",
+      "fetal distress"
+    ],
+    "term_status": "curated_term",
+    "metric": "2026_ytd",
+    "query": "(\"labour and delivery complicated by fetal stress\"[tiab] OR \"fetal distress\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "1690ed24a576e33f52501d5beac26cf16dbc939f57cfceeab2de532d3c0fd32a"
+  },
+  {
+    "code": "Q74",
+    "who_label": "Other congenital malformations of limb(s)",
+    "terms": [
+      "Other congenital malformations of limb",
+      "Other congenital malformations of limbs"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "total",
+    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "cb3767f916ad55a1e279682493dff85b301bd8dee1c0117e2d90e6f56d1db2b6"
+  },
+  {
+    "code": "Q74",
+    "who_label": "Other congenital malformations of limb(s)",
+    "terms": [
+      "Other congenital malformations of limb",
+      "Other congenital malformations of limbs"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2016_2020",
+    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "abf485b47e097d617661b315eb02e71a123d0aec1d15456971eddc5ed2e715ee"
+  },
+  {
+    "code": "Q74",
+    "who_label": "Other congenital malformations of limb(s)",
+    "terms": [
+      "Other congenital malformations of limb",
+      "Other congenital malformations of limbs"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2021_2025",
+    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "1b7fadee53f861d56246bbf2b6ca7870bf6ee1008fb259d51e3226dd820750b4"
+  },
+  {
+    "code": "Q74",
+    "who_label": "Other congenital malformations of limb(s)",
+    "terms": [
+      "Other congenital malformations of limb",
+      "Other congenital malformations of limbs"
+    ],
+    "term_status": "rule_derived_terms",
+    "metric": "2026_ytd",
+    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "6894ea5c165d50f2e34a0785514dacbd6cfeaea7a6f99787d8510fb09a516aef"
+  },
+  {
+    "code": "U04",
+    "who_label": "Severe acute respiratory syndrome [SARS]",
+    "terms": [
+      "severe acute respiratory syndrome"
+    ],
+    "term_status": "curated_term",
+    "metric": "total",
+    "query": "(\"severe acute respiratory syndrome\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "2d9cf6d723a0dd6c90dbade2ddc37e83a8aef440b0680fd8d7567db4f2629669"
+  },
+  {
+    "code": "U04",
+    "who_label": "Severe acute respiratory syndrome [SARS]",
+    "terms": [
+      "severe acute respiratory syndrome"
+    ],
+    "term_status": "curated_term",
+    "metric": "2016_2020",
+    "query": "(\"severe acute respiratory syndrome\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "d5a8b6e572adeb1b4132f0d4a5722bc09512a9740b6f6e10f25689f76f8ab3aa"
+  },
+  {
+    "code": "U04",
+    "who_label": "Severe acute respiratory syndrome [SARS]",
+    "terms": [
+      "severe acute respiratory syndrome"
+    ],
+    "term_status": "curated_term",
+    "metric": "2021_2025",
+    "query": "(\"severe acute respiratory syndrome\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "531de8e8ecb6017c37c100b42780a4438b8cf7169aaf34ecaffe124531c6f08b"
+  },
+  {
+    "code": "U04",
+    "who_label": "Severe acute respiratory syndrome [SARS]",
+    "terms": [
+      "severe acute respiratory syndrome"
+    ],
+    "term_status": "curated_term",
+    "metric": "2026_ytd",
+    "query": "(\"severe acute respiratory syndrome\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "74412bba8f1c5015c1dd8ea8be139ce28424bc7c458bfb11979e41cfb32d8e75"
+  }
+]
