@@ -50,3 +50,54 @@ class ScopeV2Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BracketAndParenthesisBaseline(unittest.TestCase):
+    def test_trailing_group_becomes_its_own_phrase(self):
+        self.assertEqual(icd_scope.label_variants("Leprosy [Hansen disease]"), ["Leprosy", "Hansen disease"])
+
+    def test_inline_group_replaces_the_word_before_it(self):
+        self.assertEqual(icd_scope.label_variants("Gestational [pregnancy-induced] hypertension"),
+                         ["Gestational hypertension", "pregnancy-induced hypertension"])
+        self.assertEqual(icd_scope.label_variants("Essential (primary) hypertension"),
+                         ["Essential hypertension", "primary hypertension"])
+
+    def test_joined_conditions_keep_the_stripped_phrase_only(self):
+        self.assertEqual(icd_scope.label_variants("Gestational [pregnancy-induced] oedema and proteinuria"),
+                         ["Gestational oedema and proteinuria"])
+
+    def test_ordinal_note_is_dropped_and_inclusion_note_keeps_its_term(self):
+        self.assertEqual(icd_scope.label_variants("Other disorders of optic [2nd] nerve"),
+                         ["Other disorders of optic nerve"])
+        self.assertEqual(icd_scope.label_variants("Dentofacial anomalies [including malocclusion]"),
+                         ["Dentofacial anomalies", "malocclusion"])
+
+    def test_plural_marker_gives_both_forms(self):
+        self.assertEqual(icd_scope.label_variants("Other congenital malformations of limb(s)"),
+                         ["Other congenital malformations of limb", "Other congenital malformations of limbs"])
+
+    def test_plain_label_is_returned_unchanged(self):
+        self.assertEqual(icd_scope.label_variants("Acute myocarditis"), ["Acute myocarditis"])
+
+    def test_curated_and_held_codes(self):
+        self.assertEqual(icd_scope.baseline_terms({"code": "A55", "label": "Chlamydial lymphogranuloma (venereum)"}),
+                         {"code": "A55", "status": "curated_term", "terms": ["lymphogranuloma venereum"]})
+        held = icd_scope.baseline_terms({"code": "B20", "label": "Human immunodeficiency virus [HIV] disease resulting in infectious and parasitic diseases"})
+        self.assertEqual(held["status"], "held_administrative_label")
+        self.assertEqual(held["terms"], [])
+        self.assertTrue(held["reason"])
+
+    def test_every_grouped_disease_label_is_resolved_or_held(self):
+        rows = [r for r in json.loads(MANIFEST.read_text(encoding="utf-8"))["rows"]
+                if icd_scope.track(r) == "disease"]
+        grouped = [r for r in rows if icd_scope.GROUP.search(r["label"])]
+        self.assertEqual(len(grouped), 43)
+        resolved = [icd_scope.baseline_terms(r) for r in grouped]
+        held = [r for r in resolved if r["status"] == "held_administrative_label"]
+        self.assertEqual(len(held), 9)
+        self.assertEqual(len(resolved) - len(held), 34)
+        for record in resolved:
+            if record["status"] != "held_administrative_label":
+                self.assertTrue(record["terms"])
+                for term in record["terms"]:
+                    self.assertNotRegex(term, r"[\[\]()]")
