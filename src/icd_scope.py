@@ -70,6 +70,83 @@ def search_label(row):
     return SEARCH_LABELS.get(row["code"], row["label"])
 
 
+# WHO labels carry parenthesised and bracketed material that a title never
+# contains verbatim, so stripping it produced phrases PubMed cannot match and
+# the baseline was held rather than counted. The rules below turn such a label
+# into the literal phrases that can occur, or hold the label with its reason.
+GROUP = re.compile(r"[\[(]([^\])]*)[\])]")
+PLURAL_GROUP = re.compile(r"\(e?s\)")
+ORDINAL_NOTE = re.compile(r"^[0-9]+(?:st|nd|rd|th)?$")
+# Labels whose wording is administrative: no literal phrase exists, so the
+# baseline stays held until a curated term is reviewed and recorded.
+ADMINISTRATIVE_HELD = {
+    "B20": "HIV disease subdivided by the resulting condition group",
+    "B21": "HIV disease subdivided by the resulting condition group",
+    "B22": "HIV disease subdivided by the resulting condition group",
+    "B23": "HIV disease subdivided by the resulting condition group",
+    "B24": "unspecified HIV disease residual category",
+    "C97": "independent multiple primary sites, an administrative grouping",
+    "F39": "unspecified mood disorder residual category",
+    "H48": "optic nerve disorders in diseases classified elsewhere",
+    "H54": "visual impairment grade grouping, not a disease phrase",
+}
+# Labels where the rules below give the wrong term, with the reviewed phrase.
+CURATED_VARIANTS = {
+    "A55": ["lymphogranuloma venereum"],
+    "J05": ["acute obstructive laryngitis", "croup", "epiglottitis"],
+    "O68": ["labour and delivery complicated by fetal stress", "fetal distress"],
+    "U04": ["severe acute respiratory syndrome"],
+    "U07": ["COVID-19"],
+}
+
+
+def _clean(text):
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def label_variants(label):
+    """Literal phrases for a WHO label, longest-standing wording first.
+
+    A trailing group is an alternative name and becomes its own phrase. An
+    inline group replaces the word before it, unless the label joins two
+    conditions with "and", where the substitution would not be a real term.
+    An ordinal note is dropped and an inclusion note keeps only its term.
+    """
+    if not GROUP.search(label):
+        return [_clean(label)]
+    if PLURAL_GROUP.search(label):
+        stem = _clean(PLURAL_GROUP.sub("", label))
+        return [stem, stem + "s"]
+    match = GROUP.search(label)
+    inner = _clean(match.group(1))
+    outside = _clean(GROUP.sub(" ", label))
+    variants = [outside]
+    trailing = match.end() >= len(label.rstrip())
+    if ORDINAL_NOTE.fullmatch(inner):
+        return variants
+    if inner.lower().startswith("including "):
+        return variants + [_clean(inner.split(" ", 1)[1])]
+    if trailing:
+        variants.append(inner)
+    elif " and " not in label.lower():
+        before = label[: match.start()].rstrip().rsplit(" ", 1)
+        variants.append(_clean((before[0] if len(before) > 1 else "") + " " + inner + label[match.end():]))
+    return [v for i, v in enumerate(variants) if v and v not in variants[:i]]
+
+
+def baseline_terms(row):
+    """Literal baseline terms for a row, or the reason the baseline is held."""
+    code = row["code"]
+    if code in ADMINISTRATIVE_HELD:
+        return {"code": code, "status": "held_administrative_label",
+                "reason": ADMINISTRATIVE_HELD[code], "terms": []}
+    if code in CURATED_VARIANTS:
+        return {"code": code, "status": "curated_term", "terms": list(CURATED_VARIANTS[code])}
+    terms = label_variants(row["label"])
+    status = "rule_derived_terms" if GROUP.search(row["label"]) else "who_label"
+    return {"code": code, "status": status, "terms": terms}
+
+
 def corrected(row):
     """Return a copy of a manifest row with the v2 scope applied."""
     return {**row, "label": search_label(row), "who_label": row["label"],

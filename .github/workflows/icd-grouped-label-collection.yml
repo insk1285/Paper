@@ -1,0 +1,78 @@
+name: ICD grouped-label literal baseline collection
+on:
+  pull_request:
+    paths:
+      - 'src/icd_grouped_label_collection.py'
+      - 'src/icd_scope.py'
+      - 'tests/test_icd_grouped_label_collection.py'
+      - 'tests/test_icd_scope.py'
+      - '.github/workflows/icd-grouped-label-collection.yml'
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Make the 136 PubMed requests (otherwise plan only)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('icd-grouped-label-pr-{0}', github.event.pull_request.number) || 'icd-grouped-label-collection' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  collect:
+    if: github.repository == 'insk1285/Paper'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NCBI_EMAIL: ${{ vars.NCBI_EMAIL }}
+      OUT: research/icd/evidence/grouped_label_collection
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - name: Test the label rules and the collection offline
+        run: |
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_scope.py'
+          PYTHONPATH=src python -m unittest discover -s tests -p 'test_icd_grouped_label_collection.py'
+      - name: Build plan (no PubMed requests)
+        if: github.event_name == 'pull_request' || !inputs.live
+        run: PYTHONPATH=src python src/icd_grouped_label_collection.py --output grouped-label-collection
+      - name: Wait for the daily checkpoint collection to be idle
+        if: github.event_name == 'workflow_dispatch' && inputs.live
+        run: |
+          # The daily collection owns PubMed; never send requests beside it.
+          for state in in_progress queued; do
+            n=$(gh api "repos/${{ github.repository }}/actions/workflows/icd-checkpoint-collection.yml/runs?status=$state&per_page=1" --jq .total_count)
+            if [ "$n" != "0" ]; then echo "checkpoint collection is $state; not starting"; exit 1; fi
+          done
+      - name: Collect the literal baseline
+        if: github.event_name == 'workflow_dispatch' && inputs.live
+        run: PYTHONPATH=src python src/icd_grouped_label_collection.py --output "$OUT" --live
+      - name: Commit the baseline records
+        if: github.event_name == 'workflow_dispatch' && inputs.live
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUT"
+          if git diff --cached --quiet; then
+            echo "no baseline change to record"
+            exit 0
+          fi
+          git commit -m "Record grouped-label literal baseline from run ${GITHUB_RUN_ID}"
+          git push origin "HEAD:${{ github.ref_name }}"
+      - name: Summary
+        if: always()
+        run: |
+          test -f "$OUT/summary.json" || test -f grouped-label-collection/summary.json || exit 0
+          file="$OUT/summary.json"; [ -f "$file" ] || file=grouped-label-collection/summary.json
+          python - "$file" <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, sys
+          s = json.load(open(sys.argv[1]))
+          print(f"stop: {s['stop']}, returned {s['returned']}/{s['planned']}, clean {s['clean']}, warnings {s['warnings']}, held {s['codes_held']}\n")
+          print("| code | total | 2016-2020 | 2021-2025 | 2026 YTD |\n|---|---|---|---|---|")
+          for code, m in sorted(s["counts"].items()):
+              print("| " + code + " | " + " | ".join("missing" if m.get(k) is None else str(m[k]) for k in ("total", "2016_2020", "2021_2025", "2026_ytd")) + " |")
+          PY
