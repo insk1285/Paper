@@ -1,0 +1,49 @@
+{
+  "records": 51,
+  "routes": {
+    "registry_results_and_specimen_cue": 28,
+    "registry_results_only": 23
+  },
+  "routes_by_question_scope": {
+    "N02": {
+      "registry_results_and_specimen_cue": 24,
+      "registry_results_only": 5
+    },
+    "Q99": {
+      "registry_results_and_specimen_cue": 4,
+      "registry_results_only": 18
+    }
+  },
+  "read_first": [
+    "NCT00498368",
+    "NCT00793585",
+    "NCT01103778",
+    "NCT01129557",
+    "NCT01254045",
+    "NCT02112838",
+    "NCT02384317",
+    "NCT02642653",
+    "NCT02682407",
+    "NCT02808429",
+    "NCT02998151",
+    "NCT03373461",
+    "NCT03453619",
+    "NCT03643965",
+    "NCT03719443",
+    "NCT03762850",
+    "NCT03841448",
+    "NCT04042623",
+    "NCT04287985",
+    "NCT04541043",
+    "NCT04564339",
+    "NCT04716231",
+    "NCT05065970",
+    "NCT05097989",
+    "NCT05162066",
+    "NCT05834738",
+    "NCT05856760",
+    "NCT06334419"
+  ],
+  "note": "Registry readback only. Posted results are not patient-level data access, specimen and biomarker wording is a reading lead, and no linkage is validated.",
+  "run_id": "50197754121"
+}
