@@ -1,0 +1,11 @@
+# exposure MME protein (GCST90469914, n=47,745 EUR), p<5e-08; outcome CKD (CKDGen EUR, log-odds)
+# cis candidates 94, matched 78, no rsid match 16, palindromic dropped 0, allele mismatch 0
+# in 1000G EUR 77, independent at r2<0.01: 2
+
+IVW/Wald per 1 SD higher MME protein: -0.29778 (0.63786)  p=0.641   Q=2.8 on 1 df
+ARNI direction (per 1 SD lower MME protein): +0.29778
+95% CI: -1.54799 to +0.95243
+
+rsid	pos	ea/oa	eaf	F	beta_MME	beta_out(SE)	p_out	Wald
+rs61762319	154801978	G/A	0.029	46.0	+0.0680	+0.02010 (0.03550)	0.571	+0.29561
+rs112512127	154769964	T/C	0.052	24.7	+0.0381	-0.03750 (0.02140)	0.0791	-0.98345

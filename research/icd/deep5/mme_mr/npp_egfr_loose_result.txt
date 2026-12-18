@@ -1,0 +1,10 @@
+# exposure NT-proBNP (GCST90012082, n<=21,758 EUR), p<5e-08, window 0-1000000000; outcome eGFR (CKDGen EUR, ln)
+# candidates 109, matched by position 98, unmatched 11, palindromic 0, allele mismatch 0
+# in 1000G EUR 95, independent at r2<0.1: 2
+
+IVW/Wald per 1 SD higher NT-proBNP: -0.00145 (0.00219)  p=0.51   Q=2.1 on 1 df
+95% CI: -0.00574 to +0.00285
+
+rsid	pos	ea/oa	eaf	F	beta_exp	beta_out(SE)	p_out	Wald
+rs198389	11919271	A/G	0.596	180.4	+0.2122	-0.00051 (0.00035)	0.15	-0.00239
+rs61736014	11938872	A/G	0.052	31.1	+0.1995	+0.00073 (0.00077)	0.345	+0.00365

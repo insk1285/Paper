@@ -1,0 +1,36 @@
+# chr 12 open failed: could not open file `https://ftp.ebi.ac.uk/1000g/ftp/release/20130502/ALL.chr12.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz`
+# genotype cache entries: 117
+# exposure RHR_bpm; outcome CAD_logodds
+# genome-wide significant 22627 -> distance-pruned (1 Mb) 331
+# matched in outcome 317, unmatched 7, palindromic dropped 7, allele mismatch 0
+# long-range LD regions collapsed: 2 dropped; LD check within 2 Mb dropped 30 at r2>=0.001 -> instruments 285
+
+F: mean 80.2, min 26.2; total 22861
+IVW (multiplicative random effects): -0.005966 (0.004299)  p=0.165
+  95% CI -0.014392 to +0.002459
+  Cochran Q 652.5 on 284 df, p=4.82e-31, I2=56%
+Weighted median: -0.002131 (0.005093)  p=0.676
+MR-Egger slope: -0.006579 (0.009354)  p=0.482
+MR-Egger intercept: +0.000164 (0.002218)  p=0.941
+Steiger: exposure r2 sum 4.98%, instruments where outcome r2 > exposure r2: 4/285
+
+mean outcome n 184305
+
+Outliers removed 7 (Q contribution > 14.1); instruments 278
+IVW trimmed: -0.001121 (0.003700)  p=0.762
+  95% CI -0.008374 to +0.006131
+  Cochran Q 463.6 on 277 df, I2=40%
+
+rsid	chr:pos	ea/oa	eaf	F	beta_exp	beta_out(SE)	p_out	ratio
+rs412768	14:23866713	A/G	0.687	941	+0.7459	-0.019335 (0.010618)	0.0686	-0.025923
+rs6069234	20:36843992	A/G	0.463	775	+0.6291	+0.002525 (0.009238)	0.785	+0.004014
+rs17362588	2:179721046	G/A	0.915	722	+1.0572	+0.015896 (0.018542)	0.391	+0.015037
+rs11153730	6:118667522	T/C	0.484	539	+0.5211	-0.016414 (0.009259)	0.0763	-0.031498
+rs12705096	7:100496887	A/G	0.821	501	+0.6488	+0.007196 (0.012804)	0.574	+0.011091
+rs34219605	12:24760456	A/G	0.151	498	+0.6997	-0.003296 (0.012519)	0.792	-0.004711
+rs9375065	6:122155811	A/T	0.929	435	+0.9828	-0.020188 (0.016615)	0.224	-0.020542
+rs4587807	12:33510115	G/A	0.489	369	+0.4336	-0.002795 (0.009255)	0.763	-0.006446
+rs11581797	1:208134934	A/C	0.352	331	+0.4253	+0.004005 (0.010323)	0.698	+0.009417
+rs17180489	14:72885471	G/C	0.142	329	+0.5772	+0.010545 (0.021439)	0.623	+0.018269
+rs7172808	15:73663632	A/G	0.159	309	+0.5420	-0.000941 (0.013272)	0.943	-0.001736
+rs11062103	12:2178165	A/G	0.175	300	+0.5164	+0.002319 (0.011919)	0.846	+0.004491
