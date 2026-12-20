@@ -95,49 +95,53 @@
     "code": "A60",
     "who_label": "Anogenital herpesviral [herpes simplex] infection",
     "terms": [
-      "Anogenital herpesviral infection",
-      "Anogenital herpes simplex infection"
+      "genital herpes",
+      "anogenital herpes",
+      "herpes genitalis"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "total",
-    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "8278fbea26858bba9c8b99ebe572e83a4c1257066687743cee4326297085df31"
+    "query": "(\"genital herpes\"[tiab] OR \"anogenital herpes\"[tiab] OR \"herpes genitalis\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "e8b8e001f1777f9bb91d28b59efd157dd8c2b2ba546f19e5de3b0d06460a3da1"
   },
   {
     "code": "A60",
     "who_label": "Anogenital herpesviral [herpes simplex] infection",
     "terms": [
-      "Anogenital herpesviral infection",
-      "Anogenital herpes simplex infection"
+      "genital herpes",
+      "anogenital herpes",
+      "herpes genitalis"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2016_2020",
-    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
-    "query_sha256": "0e0ce380c2c0b397c0f0c39a8e210971235e7111820f21e60e0ed91fb7e30c50"
+    "query": "(\"genital herpes\"[tiab] OR \"anogenital herpes\"[tiab] OR \"herpes genitalis\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "c42461858e19f8ab64c61c36c52917e3e5f1e426ecc03a03e049996c28de23b7"
   },
   {
     "code": "A60",
     "who_label": "Anogenital herpesviral [herpes simplex] infection",
     "terms": [
-      "Anogenital herpesviral infection",
-      "Anogenital herpes simplex infection"
+      "genital herpes",
+      "anogenital herpes",
+      "herpes genitalis"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2021_2025",
-    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
-    "query_sha256": "ca1551c3ab96407b460ff240950797f1f3b8a3668939f4cf57179f2252c2baa1"
+    "query": "(\"genital herpes\"[tiab] OR \"anogenital herpes\"[tiab] OR \"herpes genitalis\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "168cd3bea24d5aea2c95c11992dc3473556b3b0d0ea80fd0f58909f3b9e19d87"
   },
   {
     "code": "A60",
     "who_label": "Anogenital herpesviral [herpes simplex] infection",
     "terms": [
-      "Anogenital herpesviral infection",
-      "Anogenital herpes simplex infection"
+      "genital herpes",
+      "anogenital herpes",
+      "herpes genitalis"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2026_ytd",
-    "query": "(\"Anogenital herpesviral infection\"[tiab] OR \"Anogenital herpes simplex infection\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "faf76f13f671b5e229d70672b0809423078e50db88269790623cb78fcad73fd6"
+    "query": "(\"genital herpes\"[tiab] OR \"anogenital herpes\"[tiab] OR \"herpes genitalis\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "6ce449a68ad2328803a69d2d8f2a2e35cf7711afe260ecf47753d0b18daf69a9"
   },
   {
     "code": "A67",
@@ -815,45 +819,57 @@
     "code": "H47",
     "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
     "terms": [
-      "Other disorders of optic nerve and visual pathways"
+      "optic neuropathy",
+      "optic atrophy",
+      "papilloedema",
+      "papilledema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "total",
-    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "38a8bb079585b4291c1ad7bb1d2b4375e99f8844d29fc71dfd862bc5858ee0ea"
+    "query": "(\"optic neuropathy\"[tiab] OR \"optic atrophy\"[tiab] OR \"papilloedema\"[tiab] OR \"papilledema\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "886b1eeefbc563306706b3f3bd0ae28e4d378a6f597076dc0e821fa05ebae430"
   },
   {
     "code": "H47",
     "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
     "terms": [
-      "Other disorders of optic nerve and visual pathways"
+      "optic neuropathy",
+      "optic atrophy",
+      "papilloedema",
+      "papilledema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2016_2020",
-    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
-    "query_sha256": "2e373e3c7dec1897c79fc1520c12c26475f67a63b174c83e85dc2348959c3735"
+    "query": "(\"optic neuropathy\"[tiab] OR \"optic atrophy\"[tiab] OR \"papilloedema\"[tiab] OR \"papilledema\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "6d9e035215fbcf29b53ef19e9ea90a6ecfb20c6d4d1eaffdcf667b5b1f3072a2"
   },
   {
     "code": "H47",
     "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
     "terms": [
-      "Other disorders of optic nerve and visual pathways"
+      "optic neuropathy",
+      "optic atrophy",
+      "papilloedema",
+      "papilledema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2021_2025",
-    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
-    "query_sha256": "ce5183763254f44fcfe1d55e34edaa493230b20f1a62557567ffebfdddafd6fb"
+    "query": "(\"optic neuropathy\"[tiab] OR \"optic atrophy\"[tiab] OR \"papilloedema\"[tiab] OR \"papilledema\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "0d58e22477ff25bd3c8c230c61ef224f10d354cb7bb8de646e3444c97c3a3f5b"
   },
   {
     "code": "H47",
     "who_label": "Other disorders of optic [2nd] nerve and visual pathways",
     "terms": [
-      "Other disorders of optic nerve and visual pathways"
+      "optic neuropathy",
+      "optic atrophy",
+      "papilloedema",
+      "papilledema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2026_ytd",
-    "query": "(\"Other disorders of optic nerve and visual pathways\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "b3fc9721f9302d4889a206e29813df819bd7d74d20c1d2df16ef6b686a1c5c85"
+    "query": "(\"optic neuropathy\"[tiab] OR \"optic atrophy\"[tiab] OR \"papilloedema\"[tiab] OR \"papilledema\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "a34d4d251d38cf3a27ce6e11c0ec4dd0633ea62a081a054eefb96fa63497dc4e"
   },
   {
     "code": "I10",
@@ -1343,45 +1359,53 @@
     "code": "O12",
     "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
     "terms": [
-      "Gestational oedema and proteinuria without hypertension"
+      "gestational proteinuria",
+      "gestational oedema",
+      "gestational edema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "total",
-    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "593cacbfd50cef2ca83e2e73a7d913ca8eb4b5089d20173ea9c8fe7c261cf9c7"
+    "query": "(\"gestational proteinuria\"[tiab] OR \"gestational oedema\"[tiab] OR \"gestational edema\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "6949ac03572e6d3d0a2040cd7c5d2559c8b55bf593e535575e93200e0dee780a"
   },
   {
     "code": "O12",
     "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
     "terms": [
-      "Gestational oedema and proteinuria without hypertension"
+      "gestational proteinuria",
+      "gestational oedema",
+      "gestational edema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2016_2020",
-    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
-    "query_sha256": "92caf6bcee50b8050b6aae0c9fadcac052940c254e1a6b897e3bc6568e31dbbd"
+    "query": "(\"gestational proteinuria\"[tiab] OR \"gestational oedema\"[tiab] OR \"gestational edema\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "23be502d65d4c01146e56e3d9f5e4ab0f6a64d55610da7a3670f770cdedfa3e7"
   },
   {
     "code": "O12",
     "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
     "terms": [
-      "Gestational oedema and proteinuria without hypertension"
+      "gestational proteinuria",
+      "gestational oedema",
+      "gestational edema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2021_2025",
-    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
-    "query_sha256": "e71e4afa693d75662fd16c0ebbac28c67a5b92e8003ce00c85d2617afd2d118e"
+    "query": "(\"gestational proteinuria\"[tiab] OR \"gestational oedema\"[tiab] OR \"gestational edema\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "ac61f90d7995e1582a5991fcd363491abc4f706bb1d93a42f9786f24a01998c6"
   },
   {
     "code": "O12",
     "who_label": "Gestational [pregnancy-induced] oedema and proteinuria without hypertension",
     "terms": [
-      "Gestational oedema and proteinuria without hypertension"
+      "gestational proteinuria",
+      "gestational oedema",
+      "gestational edema"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2026_ytd",
-    "query": "(\"Gestational oedema and proteinuria without hypertension\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "6a810a3650f644446bfdef27bea3f0a067393138d9fd278636b6a70078377268"
+    "query": "(\"gestational proteinuria\"[tiab] OR \"gestational oedema\"[tiab] OR \"gestational edema\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "a7d971e4046a59317c5a146cd234ce6e1fd786334744bd2ed5bc4890852184d7"
   },
   {
     "code": "O13",
@@ -1531,49 +1555,57 @@
     "code": "Q74",
     "who_label": "Other congenital malformations of limb(s)",
     "terms": [
-      "Other congenital malformations of limb",
-      "Other congenital malformations of limbs"
+      "congenital limb malformation",
+      "congenital limb malformations",
+      "congenital limb anomaly",
+      "congenital limb anomalies"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "total",
-    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "cb3767f916ad55a1e279682493dff85b301bd8dee1c0117e2d90e6f56d1db2b6"
+    "query": "(\"congenital limb malformation\"[tiab] OR \"congenital limb malformations\"[tiab] OR \"congenital limb anomaly\"[tiab] OR \"congenital limb anomalies\"[tiab]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "08a9b6ed664ded5ff528bf4dc52eb05e86b6f13910e128e2f7f746b259e5d493"
   },
   {
     "code": "Q74",
     "who_label": "Other congenital malformations of limb(s)",
     "terms": [
-      "Other congenital malformations of limb",
-      "Other congenital malformations of limbs"
+      "congenital limb malformation",
+      "congenital limb malformations",
+      "congenital limb anomaly",
+      "congenital limb anomalies"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2016_2020",
-    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
-    "query_sha256": "abf485b47e097d617661b315eb02e71a123d0aec1d15456971eddc5ed2e715ee"
+    "query": "(\"congenital limb malformation\"[tiab] OR \"congenital limb malformations\"[tiab] OR \"congenital limb anomaly\"[tiab] OR \"congenital limb anomalies\"[tiab]) AND (\"2016/01/01\"[Date - Publication] : \"2020/12/31\"[Date - Publication])",
+    "query_sha256": "038033c7ed832891a85f4fee211c10f52bbb12aaa8812c6a127658290a953190"
   },
   {
     "code": "Q74",
     "who_label": "Other congenital malformations of limb(s)",
     "terms": [
-      "Other congenital malformations of limb",
-      "Other congenital malformations of limbs"
+      "congenital limb malformation",
+      "congenital limb malformations",
+      "congenital limb anomaly",
+      "congenital limb anomalies"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2021_2025",
-    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
-    "query_sha256": "1b7fadee53f861d56246bbf2b6ca7870bf6ee1008fb259d51e3226dd820750b4"
+    "query": "(\"congenital limb malformation\"[tiab] OR \"congenital limb malformations\"[tiab] OR \"congenital limb anomaly\"[tiab] OR \"congenital limb anomalies\"[tiab]) AND (\"2021/01/01\"[Date - Publication] : \"2025/12/31\"[Date - Publication])",
+    "query_sha256": "25e902408f89371416956161ac0f7d3d7b62a0723644be29a26d33b6bd02e20d"
   },
   {
     "code": "Q74",
     "who_label": "Other congenital malformations of limb(s)",
     "terms": [
-      "Other congenital malformations of limb",
-      "Other congenital malformations of limbs"
+      "congenital limb malformation",
+      "congenital limb malformations",
+      "congenital limb anomaly",
+      "congenital limb anomalies"
     ],
-    "term_status": "rule_derived_terms",
+    "term_status": "curated_term",
     "metric": "2026_ytd",
-    "query": "(\"Other congenital malformations of limb\"[tiab] OR \"Other congenital malformations of limbs\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
-    "query_sha256": "6894ea5c165d50f2e34a0785514dacbd6cfeaea7a6f99787d8510fb09a516aef"
+    "query": "(\"congenital limb malformation\"[tiab] OR \"congenital limb malformations\"[tiab] OR \"congenital limb anomaly\"[tiab] OR \"congenital limb anomalies\"[tiab]) AND (\"2026/01/01\"[Date - Publication] : \"2026/12/09\"[Date - Publication])",
+    "query_sha256": "1509060f430a0d1a621a34a4e49f7e56ee1738fa778efbdb5ee533f3a5b46678"
   },
   {
     "code": "U04",
