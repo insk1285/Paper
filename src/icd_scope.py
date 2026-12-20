@@ -91,10 +91,20 @@ ADMINISTRATIVE_HELD = {
     "H54": "visual impairment grade grouping, not a disease phrase",
 }
 # Labels where the rules below give the wrong term, with the reviewed phrase.
+# A60, H47, O12 and Q74 were added after run 50205883891 returned no title or
+# abstract hits for any rule-derived phrase: the labels read as classification
+# sentences rather than as terms the literature uses. Each phrase here is the
+# clinical wording for the code's own content, so a count can overlap a
+# neighbouring code and is still a literal hit, not a validated mapping.
 CURATED_VARIANTS = {
     "A55": ["lymphogranuloma venereum"],
+    "A60": ["genital herpes", "anogenital herpes", "herpes genitalis"],
+    "H47": ["optic neuropathy", "optic atrophy", "papilloedema", "papilledema"],
     "J05": ["acute obstructive laryngitis", "croup", "epiglottitis"],
+    "O12": ["gestational proteinuria", "gestational oedema", "gestational edema"],
     "O68": ["labour and delivery complicated by fetal stress", "fetal distress"],
+    "Q74": ["congenital limb malformation", "congenital limb malformations",
+            "congenital limb anomaly", "congenital limb anomalies"],
     "U04": ["severe acute respiratory syndrome"],
     "U07": ["COVID-19"],
 }
