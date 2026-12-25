@@ -135,3 +135,34 @@ the East Asian arm plus the clinical outcomes that paper did not cover, rather t
 candidate is written up either way it still needs: a cystatin C-based or eGFR outcome instead of creatinine alone,
 multivariable MR adjusting for albuminuria and liver markers (Taiwan microalbumin GCST90278639 is from the same cohort),
 and a European replication of both arms.
+
+## 9. The conclusion depends on the outlier rule — neither direction is robust
+
+Section 8 used one outlier rule. Repeating both arms under several rules shows the verdict is not stable.
+
+| Rule | Forward: albumin -> creatinine | | | Reverse: creatinine -> albumin | | |
+|---|---:|---:|---|---:|---:|---|
+| | k | beta (p random) | I2 | k | beta (p random) | I2 |
+| No removal | 42 | -0.0577 (0.037) | 82% | 67 | -0.1673 (0.018) | 88% |
+| Bonferroni 0.05/k | 38 | +0.0012 (0.95) | 59% | 65 | -0.0666 (0.046) | 43% |
+| Nominal p<0.05 | 28 | -0.0349 (0.034) | 11% | 56 | -0.0442 (0.11) | 0% |
+| Drop top 1 | 41 | -0.0229 (0.35) | 75% | 66 | -0.1015 (0.055) | 78% |
+| Drop top 3 | 39 | +0.0071 (0.75) | 64% | 64 | -0.0511 (0.12) | 39% |
+| Drop top 5 | 37 | -0.0025 (0.90) | 57% | 62 | -0.0517 (0.092) | 29% |
+
+Leave-one-out random-effects p: forward 0.008 to 0.35, reverse 0.013 to 0.055.
+
+Under the Bonferroni rule the forward arm dies and the reverse survives; under the nominal rule — the only one that brings
+heterogeneity down to I2 0-11%, so arguably the most defensible — the opposite happens: the forward arm keeps a nominal
+effect (-0.035, p 0.034) and the reverse loses it (p 0.11). **So this pilot cannot settle the direction either way.**
+Section 8's claim that the reverse direction is the better-supported one holds only for the rule used there.
+
+What the pilot does establish: the instruments are strong, the data are accessible, the no-overlap East Asian design works
+end to end, and both raw arms carry heterogeneity (I2 82-88%) far too large to read as a causal effect. Settling the
+direction needs more than a sensitivity reshuffle: multivariable MR against albuminuria and liver enzymes (Taiwan
+microalbumin GCST90278639, ALT GCST90278617, AST GCST90278618, all from the same 92,615 cohort), a second kidney-function
+measure, and a European replication.
+
+Note on cystatin C: there is no usable East Asian cystatin C GWAS. The GWAS Catalog's largest East Asian entry is 2,072
+individuals (GCST90474353); the large cystatin C studies are European. So a cystatin C-based check can only be done in the
+European arm, and the East Asian arm is limited to creatinine-based kidney function.
