@@ -166,3 +166,35 @@ measure, and a European replication.
 Note on cystatin C: there is no usable East Asian cystatin C GWAS. The GWAS Catalog's largest East Asian entry is 2,072
 individuals (GCST90474353); the large cystatin C studies are European. So a cystatin C-based check can only be done in the
 European arm, and the East Asian arm is limited to creatinine-based kidney function.
+
+## 10. Multivariable MR: albumin has no direct effect once albuminuria and ALT are included
+
+Exposures, all from the same Taiwan Biobank 92,615 cohort: serum albumin (GCST90278616), urine microalbumin
+(GCST90278639, 8 loci) and ALT (GCST90278617, 39 loci). Outcome: BBJ serum creatinine. The union of genome-wide
+significant variants across the three exposures (7,718) was clumped against an East Asian panel covering all 90 loci
+(2,461,345 reference variants), giving 76 independent instruments, 72 after harmonisation.
+
+| Exposure | Direct effect on creatinine | SE | p | Conditional F |
+|---|---:|---:|---:|---:|
+| Serum albumin | -0.0258 | 0.0363 | 0.48 | 32.4 |
+| Urine microalbumin | -0.2124 | 0.0905 | 0.022 | 4.2 |
+| ALT | -0.0265 | 0.0400 | 0.51 | 26.0 |
+
+Residual chi2 460.9 on 69 df (p 2.7e-59).
+
+Serum albumin has no direct effect on creatinine once albuminuria and liver function are held constant, with a conditional
+F of 32 — so this is a real null, not a weak-instrument artefact. Urine microalbumin shows an effect, but its conditional
+F is 4.2, far below the usual threshold of 10, so that estimate is unreliable and should not be reported as a finding.
+The residual heterogeneity stays very large.
+
+## 11. Where this leaves the albumin candidate
+
+Across the whole pilot the forward claim does not hold: the raw IVW signal came from pleiotropic loci (GCKR among them),
+it disappears under the stricter outlier rule, it does not survive multivariable adjustment for albuminuria and liver
+function, and the reverse arm is itself rule-dependent. The honest summary is that genetically predicted serum albumin
+does not show a robust causal effect on kidney function in East Asians, and that the published observational association
+is better explained by albuminuria and liver synthesis than by albumin itself.
+
+That is a negative result, and it is worth recording as one: the gap in the literature was real, the data to fill it are
+public and adequate, and the answer appears to be null. Pursuing it as a paper would mean writing a null MR, which is
+publishable but is not the kind of finding the screening was aiming for.
