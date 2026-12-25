@@ -15,4 +15,18 @@ Two steps, both exploratory:
 Headline: sodium is null in both directions; potassium shows OR 0.86 per SD on heart failure after
 dropping eGFR loci, but heart failure also raises potassium, so reverse causation and diuretic use are
 not excluded. **Instruments were clumped by distance, not by LD** - the counts and standard errors need
-redoing with a reference panel before any of this is reported.
+redone with LD pruning against 1000 Genomes phase 3 European (GRCh38 positions): about a third of the
+distance-clumped instruments were correlated (r2 >= 0.001) and were dropped. The potassium signal survives
+(OR 0.85, p=0.0024); sodium stays null.
+
+## LD pruning
+
+`gt.py` reads 1000 Genomes phase 3 (GRCh38 positions) straight off the public S3 bucket by parsing the
+tabix index and issuing byte-range requests, so no panel is stored locally. `ldcheck.py` computes r2
+between same-chromosome instrument pairs within 10 Mb in the 503 European samples and drops the weaker
+member of any pair at r2 >= 0.001. Logs in `na_ld.log` / `k_ld.log`, pruned instruments in `*_iv_ld.tsv`,
+MR output in `ld_mr_out.txt`.
+
+Instrument counts differ by stage and are not comparable across them: 38/49 (GWAS Catalog curated
+associations) -> 377/363 (full summary statistics, 500 kb distance clumping) -> 251/244 (after LD pruning)
+-> 157/165 (after harmonisation with the outcome).

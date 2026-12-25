@@ -1,0 +1,30 @@
+-- Na -> HF (LD-pruned) dropped {'miss': 45, 'indel': 32, 'mm': 1, 'maf': 8, 'pal': 8, 'excl': 0}
+[Na -> HF (LD-pruned)] k=157
+  IVW        beta=-0.0467 se=0.0467 OR=0.954 (0.871-1.046) p=0.318  Q=375.5 (df 156)
+  w.median   beta=+0.0035 se=0.0595 OR=1.003 p=0.953
+  MR-Egger   beta=+0.1145 se=0.1047 OR=1.121 p=0.274 | intercept=-0.00473 se=0.00276 p=0.0859
+  F mean=70 min=30
+-- K -> HF (LD-pruned) dropped {'miss': 41, 'indel': 23, 'mm': 1, 'maf': 7, 'pal': 7, 'excl': 0}
+[K -> HF (LD-pruned)] k=165
+  IVW        beta=-0.1155 se=0.0497 OR=0.891 (0.808-0.982) p=0.0201  Q=454.7 (df 164)
+  w.median   beta=-0.1801 se=0.0523 OR=0.835 p=0.000578
+  MR-Egger   beta=-0.1663 se=0.1304 OR=0.847 p=0.202 | intercept=+0.00140 se=0.00331 p=0.673
+  F mean=73 min=30
+-- K -> HF (LD-pruned, eGFR loci excluded) dropped {'miss': 41, 'indel': 12, 'mm': 0, 'maf': 6, 'pal': 2, 'excl': 74}
+[K -> HF (LD-pruned, eGFR loci excluded)] k=109
+  IVW        beta=-0.1634 se=0.0538 OR=0.849 (0.764-0.944) p=0.0024  Q=217.0 (df 108)
+  w.median   beta=-0.2711 se=0.0647 OR=0.763 p=2.8e-05
+  MR-Egger   beta=-0.1215 se=0.1416 OR=0.886 p=0.391 | intercept=-0.00111 se=0.00348 p=0.749
+  F mean=69 min=30
+-- HF -> Na (LD-pruned) dropped {'miss': 5, 'indel': 2, 'mm': 0, 'maf': 1, 'pal': 0, 'excl': 0}
+[HF -> Na (LD-pruned)] k=9
+  IVW        beta=-0.0326 se=0.0402 OR=0.968 (0.895-1.047) p=0.417  Q=41.0 (df 8)
+  w.median   beta=-0.0173 se=0.0351 OR=0.983 p=0.622
+  MR-Egger   beta=-0.1326 se=0.1369 OR=0.876 p=0.333 | intercept=+0.00706 se=0.00922 p=0.444
+  F mean=42 min=31
+-- HF -> K (LD-pruned) dropped {'miss': 5, 'indel': 2, 'mm': 0, 'maf': 1, 'pal': 0, 'excl': 0}
+[HF -> K (LD-pruned)] k=9
+  IVW        beta=+0.0780 se=0.0430 OR=1.081 (0.994-1.176) p=0.0699  Q=50.8 (df 8)
+  w.median   beta=+0.1287 se=0.0286 OR=1.137 p=6.74e-06
+  MR-Egger   beta=+0.3045 se=0.1234 OR=1.356 p=0.0136 | intercept=-0.01600 se=0.00831 p=0.0542
+  F mean=42 min=31
