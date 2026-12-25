@@ -61,3 +61,42 @@ The East Asian arm is feasible today with public data: strong instruments (52-84
 no-overlap outcome, and no prior MR of albumin on kidney function. The main pieces of work before analysis are liftover
 between builds, LD clumping with a 1000 Genomes East Asian panel in place of distance clumping, and multivariable MR
 adjusting for albuminuria and liver markers, since albumin is set both by liver synthesis and by urinary loss.
+
+## 5. Correction: both East Asian datasets are on GRCh37
+
+Section 3 said Taiwan Biobank was on GRCh38 and BBJ on GRCh37, inferred from where the albumin-family locus sits on
+chromosome 4. That was wrong. Checked directly against 1000 Genomes, the Taiwan positions line up with GRCh37
+(for example 1:23778362 C/T and 1:23781509 G/A are 1000 Genomes phase 3 GRCh37 variants, and nothing matches in the
+GRCh38 high-coverage panel at those coordinates). **No liftover is needed**; exposure and outcome can be merged on position.
+
+## 6. LD clumping with a real reference panel
+
+Reference: 1000 Genomes phase 3 (GRCh37), 504 East Asian samples, fetched by region around each locus
+(`ftp.ebi.ac.uk/1000g/ftp/release/20130502/`), biallelic SNVs only, 1,430,109 variants over the 52 loci.
+plink2 `--clump --clump-p1 5e-8 --clump-r2 0.001 --clump-kb 10000` on the 5,532 genome-wide significant Taiwan SNVs
+(1,174 absent from the reference, mostly monomorphic in East Asians) gives:
+
+**45 independent instruments**, F mean 76.2, min 29.9, max 364.5 — against 52 by distance clumping, so the earlier
+figure was close but slightly optimistic.
+
+## 7. Pilot MR: Taiwan albumin -> BBJ serum creatinine
+
+Exposure GCST90278616 (Taiwan Biobank, 92,615); outcome GCST90018759 (BioBank Japan serum creatinine, 150,266). No sample
+overlap. Of the 45 instruments, 42 were used: 2 absent from the outcome and 1 palindromic with an ambiguous frequency.
+Units are the published ones for each dataset, so the effect size is not yet on an interpretable scale.
+
+| Method | Beta | SE | p |
+|---|---:|---:|---:|
+| IVW (fixed) | -0.0577 | 0.0116 | 6.7e-07 |
+| IVW (random) | -0.0577 | 0.0277 | 0.037 |
+| Weighted median | -0.0529 | 0.0228 | 0.021 |
+| MR-Egger | -0.1657 | 0.0557 | 0.0050 |
+
+Cochran Q 233.0 on 41 df (p 1.1e-28, I2 82%); MR-Egger intercept +0.00578, SE 0.00262, p 0.034.
+
+**Reading.** Genetically higher serum albumin goes with lower serum creatinine, that is better kidney function, and the
+direction holds across all four estimators. But the heterogeneity is large and the Egger intercept is nominally
+significant, so directional pleiotropy cannot be ruled out: albumin instruments include liver-function loci, and the
+estimate is not yet trustworthy as a causal effect. The next steps are the reverse direction (creatinine instruments ->
+albumin), multivariable MR adjusting for albuminuria and liver markers, outlier detection such as MR-PRESSO or
+radial MR, and a European replication arm.
