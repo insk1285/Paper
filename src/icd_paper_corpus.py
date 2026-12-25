@@ -108,7 +108,12 @@ def decode_batch(raw,ids):
     missing=[x for x in ids if x not in set(received)]
     stamp=dt.datetime.now(dt.timezone.utc).isoformat()
     sha=hashlib.sha256(raw).hexdigest()
-    return {"records":[r|{"retrieved_at":stamp,"response_sha256":sha} for r in annotate_records(records)],
+    journals={}
+    for article in root.findall("PubmedArticle"):
+        med=article.find("MedlineCitation")
+        if med is not None:
+            journals[xt(med.find("PMID"))]={"journal_title":xt(med.find("Article/Journal/Title")),"journal_issn":xt(med.find("Article/Journal/ISSN")),"journal_issn_linking":xt(med.find("MedlineJournalInfo/ISSNLinking"))}
+    return {"records":[r|journals.get(r["pmid"],{})|{"retrieved_at":stamp,"response_sha256":sha} for r in annotate_records(records)],
             "missing_pmids":missing,"response_sha256":sha,"retrieved_at":stamp}
 
 def validate_request_ids(ids):
