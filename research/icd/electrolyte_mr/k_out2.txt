@@ -1,0 +1,20 @@
+eGFR loci for exclusion 1180
+-- all instruments dropped {'miss': 55, 'indel': 23, 'mm': 1, 'maf': 16, 'pal': 10, 'excl': 0}
+[K -> HF] k=258
+  IVW        beta=-0.1032 se=0.0387 OR=0.902 (0.836-0.973) p=0.00759  Q=623.8 (df 257)
+  w.median   beta=-0.1425 se=0.0477 OR=0.867 p=0.00283
+  MR-Egger   beta=-0.1289 se=0.0877 OR=0.879 p=0.142 | intercept=+0.00072 se=0.00219 p=0.744
+  F mean=63 min=30
+-- excluding eGFR loci (+/-250kb) dropped {'miss': 55, 'indel': 12, 'mm': 0, 'maf': 13, 'pal': 3, 'excl': 112}
+[K -> HF] k=168
+  IVW        beta=-0.1461 se=0.0428 OR=0.864 (0.795-0.940) p=0.000642  Q=322.6 (df 167)
+  w.median   beta=-0.1688 se=0.0534 OR=0.845 p=0.00157
+  MR-Egger   beta=-0.1010 se=0.0922 OR=0.904 p=0.274 | intercept=-0.00128 se=0.00232 p=0.58
+  F mean=61 min=30
+-- reverse, dropped {'miss': 5, 'indel': 2, 'mm': 0, 'maf': 1, 'pal': 0, 'excl': 0}
+[HF liability -> K (1 SD)] k=10
+  IVW        beta=+0.0781 se=0.0400 OR=1.081 (1.000-1.169) p=0.0506  Q=50.8 (df 9)
+  w.median   beta=+0.1287 se=0.0291 OR=1.137 p=9.98e-06
+  MR-Egger   beta=+0.2872 se=0.1120 OR=1.333 p=0.0103 | intercept=-0.01499 se=0.00763 p=0.0495
+  F mean=41 min=31
+leave-one-out IVW range -0.1144 .. -0.0889 (all -0.1032); most influential: rs3848132 / rs880315

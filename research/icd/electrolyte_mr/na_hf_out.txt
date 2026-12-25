@@ -1,0 +1,7 @@
+instruments matched 277 | indels skipped 32 | allele mismatch 1 | ambiguous palindromic dropped 11
+[Na (1 SD, MVP EUR 421,240) -> HF (FinnGen R12, 37,653 cases / 462,695 controls)] k=277
+  IVW        beta=-0.0443 se=0.0345 OR=0.957 (0.894-1.024) p=0.199  Q=545.1 (df 276)
+  w.median   beta=-0.0036 se=0.0489 OR=0.996 p=0.941
+  MR-Egger   beta=+0.0665 se=0.0725 OR=1.069 p=0.359 | intercept=-0.00319 se=0.00184 p=0.0829
+  F mean=57 min=30
+HF-associated instruments: [('rs11774829', 0.06, '2e-07'), ('rs880315', -0.042, '3e-07'), ('rs3790607', -0.046, '2e-05'), ('rs62168795', 0.032, '0.0002'), ('rs11109717', -0.032, '0.0003'), ('rs61759190', 0.054, '0.0005'), ('rs2759309', -0.028, '0.0006'), ('rs2023843', -0.045, '0.001')]

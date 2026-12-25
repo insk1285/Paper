@@ -1,0 +1,6 @@
+instruments 10 | dropped: [('rs145075797', 'indel'), ('rs867667781', 'not in outcome'), ('rs36113266', 'indel'), ('rs370396107,rs9281425', 'not in outcome'), ('rs1395178660', 'not in outcome'), ('rs200101940,rs779473633', 'not in outcome'), ('rs574660186', 'not in outcome'), ('rs141946437', 'MAF<1%')]
+[HF liability (FinnGen R12) -> Na (MVP EUR, 1 SD)] k=10
+  IVW        beta=-0.0352 se=0.0376 OR=0.965 (0.897-1.039) p=0.35  Q=41.7 (df 9)
+  w.median   beta=-0.0173 se=0.0341 OR=0.983 p=0.613
+  MR-Egger   beta=-0.1387 se=0.1226 OR=0.871 p=0.258 | intercept=+0.00742 se=0.00835 p=0.374
+  F mean=41 min=31
