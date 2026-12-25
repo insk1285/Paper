@@ -100,3 +100,38 @@ significant, so directional pleiotropy cannot be ruled out: albumin instruments 
 estimate is not yet trustworthy as a causal effect. The next steps are the reverse direction (creatinine instruments ->
 albumin), multivariable MR adjusting for albuminuria and liver markers, outlier detection such as MR-PRESSO or
 radial MR, and a European replication arm.
+
+## 8. Reverse direction and outlier removal — the forward signal does not survive
+
+Reverse arm: exposure GCST90018759 (BBJ serum creatinine, 150,266), outcome GCST90278616 (Taiwan albumin, 92,615).
+Clumped against the same East Asian panel (2,679,272 reference variants over 112 loci): **82 independent instruments**,
+67 usable after harmonisation (14 absent from the outcome, 1 palindromic and ambiguous).
+
+| Reverse: creatinine -> albumin | Beta | SE | p |
+|---|---:|---:|---:|
+| IVW (fixed) | -0.1673 | 0.0246 | 1.1e-11 |
+| IVW (random) | -0.1673 | 0.0708 | 0.018 |
+| Weighted median | -0.0244 | 0.0409 | 0.55 |
+| MR-Egger | -0.1275 | 0.2291 | 0.58 |
+
+Cochran Q 545.8 on 66 df (I2 88%); Egger intercept -0.0011, p 0.86.
+
+Both arms were then re-estimated after iteratively removing the variant with the largest contribution to Cochran's Q
+while any contribution passed a Bonferroni threshold (radial-MR style outlier removal):
+
+| Direction | Instruments kept | IVW beta | SE | p | Q (I2) |
+|---|---:|---:|---:|---:|---|
+| Albumin -> creatinine | 38 of 42 | **+0.0012** | 0.0131 | **0.93** | 90.9, 37 df (59%) |
+| Creatinine -> albumin | 65 of 67 | **-0.0666** | 0.0251 | **0.008** | 113.1, 64 df (43%) |
+
+**This overturns the reading in section 7.** The forward effect of albumin on creatinine was carried by four variants, and
+once they are dropped it is gone (p 0.93). The four are 2:27730940 (the GCKR region, a well-known pleiotropic
+liver and metabolic locus), 4:3446883, 11:118994675 and 1:23796004. The reverse effect — worse kidney function lowering
+serum albumin — survives outlier removal and has much lower heterogeneity, so it is the better-supported direction.
+
+What this means for the project: the causal claim worth pursuing is kidney function -> albumin, not albumin -> kidney
+function. That direction is already published in Europeans (Commun Biol 2022, PMID 35856088), so the contribution would be
+the East Asian arm plus the clinical outcomes that paper did not cover, rather than a new causal direction. Before the
+candidate is written up either way it still needs: a cystatin C-based or eGFR outcome instead of creatinine alone,
+multivariable MR adjusting for albuminuria and liver markers (Taiwan microalbumin GCST90278639 is from the same cohort),
+and a European replication of both arms.
