@@ -198,3 +198,34 @@ is better explained by albuminuria and liver synthesis than by albumin itself.
 That is a negative result, and it is worth recording as one: the gap in the literature was real, the data to fill it are
 public and adequate, and the answer appears to be null. Pursuing it as a paper would mean writing a null MR, which is
 publishable but is not the kind of finding the screening was aiming for.
+
+## 12. European arm — and a second build correction
+
+The European albumin GWAS (GCST90451110, 599,249) is on **GRCh38**, unlike the East Asian files. Merging it against
+CKDGen 2019 (GRCh37) on position matched only 34 of 382 instruments. Two fixes were needed: clumping against a GRCh38
+European reference (1000 Genomes high-coverage phased panel, 503 EUR samples, 399 loci, 7,889,169 reference variants), and
+merging exposure to outcome on rsID, taken from the GWAS Catalog harmonised version of the exposure file. After the
+rebuild only 224 of 33,882 significant variants were missing from the reference, against 14,867 before, confirming the
+build. Clumping at r2 < 0.001 gives **263 independent instruments**, 170 of them harmonised against CKDGen eGFRcrea.
+
+| Rule | k | Beta | p (fixed) | p (random) | I2 |
+|---|---:|---:|---:|---:|---:|
+| No removal | 170 | -0.00427 | 0.017 | 0.33 | 83% |
+| Bonferroni | 155 | -0.00677 | 0.00031 | 0.016 | 56% |
+| Nominal p<0.05 | 121 | -0.00989 | 3.2e-06 | 3.2e-06 | 0% |
+
+Weighted median -0.00959. MR-Egger +0.00299 (p 0.73), intercept -0.00016 (p 0.34).
+
+**The European arm points the other way.** Here the outcome is eGFR, where higher is better, and the estimate is negative:
+genetically higher albumin goes with *lower* eGFR, that is worse kidney function. In East Asians the raw estimate had
+higher albumin lowering creatinine, that is better kidney function. The two arms disagree in sign, and the European one
+looks robust on its own terms (I2 falls to 0 under the nominal rule, weighted median agrees, Egger intercept null).
+
+**But the European arm has sample overlap and the East Asian one does not.** The albumin GWAS is built on the Estonian
+Biobank and UK Biobank, and the CKDGen 2019 meta-analysis includes UK Biobank as well. Two-sample MR with overlapping
+samples is biased towards the confounded observational association, which is exactly the direction the European arm
+reports. The clean no-overlap comparison is the East Asian one, and that one is null after multivariable adjustment.
+
+So the European result does not rescue the candidate; read together with section 10 it is better explained as overlap
+bias. A real European replication needs a non-UK Biobank exposure GWAS (GCST90449367, 185,352) or an overlap-robust
+estimator, which is a further piece of work rather than a result in hand.
