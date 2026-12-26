@@ -26,6 +26,8 @@ The gap has an obvious explanation and a less obvious one. The obvious explanati
 
 We therefore built a systematic MR atlas of four serum electrolytes against 54 diseases, designed so that a null result would be interpretable: with a built-in positive control, with explicit tests for each of the mechanisms above, and with external replication for anything that survived.
 
+The aim was exploratory and descriptive: to estimate, for every pair, the causal effect of each serum electrolyte on each disease with a common pipeline, and to characterise why such estimates disagree with observational reports. No pair-specific causal hypothesis was specified in advance. The effect of potassium on blood pressure was treated as a known direction (a positive control) because randomized trials have established it, not because it was prespecified as a hypothesis test before the analysis began.
+
 ## 2. Methods
 
 ### 2.1 Exposures
@@ -49,10 +51,25 @@ For each pair: inverse-variance weighting with multiplicative random effects [8]
 
 Multiple testing was controlled at p < 0.05/216 = 2.3 × 10⁻⁴. Pairs clearing it were taken forward to colocalization (approximate Bayes factor [12], ±200 kb, priors 10⁻⁴/10⁻⁴/10⁻⁵) and to replication in an independent outcome cohort.
 
+### 2.5 Assumptions, study history and reporting
+**Assumptions.** Instrumental variables were assumed to be associated with the electrolyte (relevance), independent of confounders of the electrolyte-disease relationship (independence), and to affect the disease only through the electrolyte (exclusion restriction). Relevance was assessed with instrument F statistics. Independence and exclusion were not testable directly; we assessed them indirectly with pleiotropy pruning, multivariable MR, MR-Egger, the weighted median, Steiger filtering and colocalization, each of which relaxes or probes one assumption.
+
+**Study history and pre-registration.** The analysis was not pre-registered and no analysis plan was written before data were examined. It began as a screen for research gaps and a pilot of sodium and potassium against heart failure, was widened to 88 electrolyte-disease pairs and then to 216, and the follow-up analyses (coronary replication, colocalization, the diabetes decomposition, the Steiger sweep, reverse MR and the sensitivity analyses reported in Section 3.5) were chosen after seeing earlier results. Several errors were found and corrected during the work (a circular confounder adjustment, a mislabelled Egger statistic, an instrument-strength statistic and an East Asian frequency figure), and the reported numbers are the corrected ones. The number of analyses is therefore larger than the 216 pairs, and nominal p-values from follow-up analyses should be read as exploratory.
+
+**Software.** Custom Python 3.13 scripts using numpy 2.5 and matplotlib 3.11 (no MR package); code is listed in Section 7.
+
+**Units.** Electrolyte effects are per 1 SD of the inverse-normal transformed trait; odds ratios are per 1 SD higher electrolyte. For the reverse analysis the exposure is the log-odds of type 2 diabetes.
+
+**Outcome definitions.** FinnGen R12 endpoints are defined by the FinnGen consortium from national registers (ICD-based codes and drug or procedure codes) as documented in the R12 endpoint definitions [5]; we did not redefine them.
+
+**Missing data.** Instruments absent from an outcome file were dropped and no proxy variants were used; between LD pruning and harmonisation 32 to 44% of instruments were lost (Table 1), because they were absent from the outcome file (for example 59 of 261 chloride instruments in FinnGen), were insertions or deletions, had minor allele frequency below 1%, or were palindromic with allele frequency between 0.40 and 0.60.
+
+**Ethics.** We used only publicly available summary statistics. Each source study obtained its own ethical approval and participant consent, as described in its original publication [1, 2, 3, 5]. Institutional review status of this secondary analysis: [to be confirmed by the authors].
+
 ## 3. Results
 
 ### 3.1 The atlas
-Of 216 pairs, 47 reached nominal significance (10.8 expected by chance), 7 cleared Bonferroni, and 27 of 54 diseases showed no nominal association with any of the four electrolytes (Figure 2). The seven are listed in Table 2. Three survived the weighted median, pleiotropy pruning and multivariable MR simultaneously (chloride with angina, potassium with hypertension, chloride with type 2 diabetes). After Steiger filtering, two still met the Bonferroni threshold; chloride with type 2 diabetes remained nominally significant in every sensitivity analysis (p = 0.006 to 0.010) but its main estimate (p = 5.7 × 10⁻⁴) no longer cleared 2.3 × 10⁻⁴.
+Of 216 pairs, 47 reached nominal significance (10.8 expected by chance), 7 cleared Bonferroni, and 27 of 54 diseases showed no nominal association with any of the four electrolytes (Figure 2). Instruments fell stepwise (Table 1): sodium 377 to 251 to 158, potassium 363 to 244 to 165, chloride 436 to 261 to 146 and bicarbonate 425 to 263 to 171 after distance clumping, LD pruning and harmonisation. Instrument heterogeneity in effect on the exposure was high for all four electrolytes (I²GX 0.90 to 0.91 on absolute effect sizes), which is favourable for MR-Egger. The seven are listed in Table 2. Leave-one-out analyses for the seven pairs (Supplementary leave-one-out table) changed the estimates modestly (for example potassium and hypertension 0.667 to 0.714, chloride and type 2 diabetes 0.622 to 0.695) and none became non-significant; scatter plots for all seven are in Figure S1. Three survived the weighted median, pleiotropy pruning and multivariable MR simultaneously (chloride with angina, potassium with hypertension, chloride with type 2 diabetes). After Steiger filtering, two still met the Bonferroni threshold; chloride with type 2 diabetes remained nominally significant in every sensitivity analysis (p = 0.006 to 0.010) but its main estimate (p = 5.7 × 10⁻⁴) no longer cleared 2.3 × 10⁻⁴.
 
 Power was computed from the realised standard errors rather than assumed. At 80% power and alpha 0.05, the median pair could detect an odds ratio of 1.19; the best-powered pairs (pneumonia, 78,791 cases) reached 1.07 and the worst (type 1 diabetes against chloride, 4,721 cases) only 3.18. One hundred and sixty-two of 216 pairs could detect OR ≤ 0.80 or ≥ 1.25, but only 14 could detect 1.11. The nulls therefore exclude effects of the size the observational literature reports for hyponatremia, and do not exclude small ones.
 
@@ -93,6 +110,8 @@ The value of the atlas is less the list of nulls than the anatomy of the discord
 
 These are not exotic failure modes, and all three are detectable with public data. We suggest that MR of clinically measured analytes should report Steiger filtering, should treat agreement across endpoints within one cohort as a single result, and should not report a finding without replication in a non-overlapping outcome cohort.
 
+**Interpretation and relevance.** MR estimates the effect of lifelong, small differences in serum level, which need not equal the effect of a short-term clinical intervention such as correcting hyponatremia. The estimates are therefore not a statement about treatment, and we make no clinical recommendation. What the atlas does show is that the observational associations we examined are not, in this data, explained by a moderate causal effect of the electrolyte in the studied range, and that when an association did survive internal checks it was explained by blood pressure, kidney function or reverse causation. We did not produce observational estimates from the same participants; comparison with the observational literature [16-18] is qualitative.
+
 ## 5. Limitations
 
 1. **European ancestry only.** No East Asian replication was possible. The only adequately powered East Asian electrolyte GWAS is BioBank Japan (Kanai et al. 2018 [4], n = 126,402-132,938), whose summary statistics are not publicly downloadable. European instruments cannot substitute: against 1000 Genomes East Asians, 21 to 25% of each electrolyte's instruments are monomorphic or below 1% minor allele frequency (14 to 19% absent entirely), carrying 16 to 24% of the instrument variance (Figure 5). Variants common in Europeans vanish in East Asians (rs62168795, MAF 0.497 to 0.000; rs3184504, 0.464 to 0.003). Notably rs3184504 is one of the variants Steiger flagged most often, so the pleiotropic structure that complicates European electrolyte MR is largely absent in East Asians, and results need not transfer in either direction.
@@ -104,6 +123,7 @@ These are not exotic failure modes, and all three are detectable with public dat
 7. **Secondary signals.** Pruning at 500 kb plus r² is conservative and discards independent secondary signals within each window.
 8. **Residual heterogeneity.** Even after Steiger filtering, Cochran's Q remains several-fold above its degrees of freedom for the diabetes pairs, indicating pleiotropy beyond the mechanisms characterised here.
 9. **One outcome biobank for the atlas.** All 216 primary estimates use FinnGen; only the pairs clearing Bonferroni were taken to external cohorts.
+10. **Exposure and outcome populations differ.** The exposures come from US veterans of European ancestry and the outcomes from Finnish participants; differences in allele frequency, linkage disequilibrium and environment between these populations could weaken instruments or alter effects. The exposure and the FinnGen outcome samples do not overlap, whereas the Aragam coronary study includes MVP participants, which would bias estimates toward the confounded observational association and so makes the coronary null conservative.
 
 ## 6. Tables and figures (planned)
 
@@ -115,11 +135,15 @@ These are not exotic failure modes, and all three are detectable with public dat
 - **Figure 3.** Chloride-coronary disease: seven FinnGen endpoints versus Aragam 2022 [2]. Estimates come from the dedicated coronary analysis (145 instruments), so they differ in the second decimal from the atlas values in Table 2 (146 instruments). `fig3_coronary.png`
 - **Figure 4.** Chloride-diabetes per instrument in both outcome cohorts, Steiger-flagged variants highlighted. Steiger filtering removes the strongest diabetes loci and roughly halves the effect, leaving a weaker, nominally significant signal in both cohorts. Estimates come from the dedicated diabetes analysis (FinnGen OR 0.64 to 0.83, Q 3,090 to 721; Xue OR 0.65 to 0.83, Q 2,049 to 419), whereas the text and Table 2 report the atlas-pipeline FinnGen values (0.64 to 0.83, Q 3,085 to 712). `fig4_t2d.png`
 - **Figure 5.** Instrument transferability to East Asians. `fig5_transfer.png`
-- **Supplementary.** All 216 pairs with full statistics, including per-pair minimum detectable effect. `supplementary_all_216_pairs.csv`
+- **Supplementary.** All 216 pairs with full statistics, including per-pair minimum detectable effect (`supplementary_all_216_pairs.csv`); LD-pruned instruments for each electrolyte with effect sizes, standard errors, allele frequencies and F statistics (`supplementary_instruments.csv`, 1,019 variants before harmonisation); leave-one-out summary for the seven Bonferroni pairs (`supplementary_leave_one_out.csv`); scatter plots for the same pairs (Figure S1, `figS1_scatter.png`).
 
 ## 7. Data and code
 
-GWAS Catalog (MVP, Verma 2024; Aragam 2022, doi:10.1038/s41588-022-01233-6; Xue 2018, doi:10.1038/s41467-018-04951-w), FinnGen R12, 1000 Genomes phase 3. Analysis code and intermediate files: `research/icd/electrolyte_mr/`.
+GWAS Catalog (MVP, Verma 2024; Aragam 2022, doi:10.1038/s41588-022-01233-6; Xue 2018, doi:10.1038/s41467-018-04951-w), FinnGen R12, 1000 Genomes phase 3. Analysis code and intermediate files: `research/icd/electrolyte_mr/` (reproduction notes in `REPRODUCE.md`). Public repository address and licence: [to be decided by the authors].
+
+## 7b. Declarations
+
+**Funding:** [to be completed by the authors]. **Competing interests:** [to be completed by the authors]. **Author contributions and affiliations:** [to be completed by the authors]. **Institutional review:** [to be confirmed by the authors].
 
 ## 8. References (verified against PubMed)
 
