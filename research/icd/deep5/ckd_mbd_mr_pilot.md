@@ -229,3 +229,38 @@ reports. The clean no-overlap comparison is the East Asian one, and that one is 
 So the European result does not rescue the candidate; read together with section 10 it is better explained as overlap
 bias. A real European replication needs a non-UK Biobank exposure GWAS (GCST90449367, 185,352) or an overlap-robust
 estimator, which is a further piece of work rather than a result in hand.
+
+## 13. Overlap-free European replication — the European effect was overlap bias
+
+The GWAS Catalog separates the albumin GWAS by cohort: GCST90451110 is UK Biobank plus Estonian Biobank (599,249),
+GCST90449616 is UK Biobank alone (413,897), and **GCST90449367 is Estonian Biobank alone (185,352)**. The Estonian-only
+file carries rsIDs directly, so no harmonised lookup is needed. Clumped against the same GRCh38 European panel (142 of
+4,404 significant variants absent, confirming the build): **110 independent instruments**, 76 harmonised against CKDGen
+eGFRcrea.
+
+| Rule | k | Beta | p (fixed) | p (random) | I2 |
+|---|---:|---:|---:|---:|---:|
+| No removal | 76 | +0.00069 | 0.66 | 0.88 | 87% |
+| Bonferroni | 63 | -0.00137 | 0.41 | 0.60 | 59% |
+| Nominal p<0.05 | 50 | -0.00297 | 0.10 | 0.15 | 22% |
+
+Weighted median -0.00337. MR-Egger -0.00589 (p 0.41), intercept +0.00028 (p 0.24).
+
+**Null under every rule.** Taking UK Biobank out of the exposure removes the European effect entirely, which is what
+section 12 predicted if that effect was sample-overlap bias. The three arms now line up:
+
+| Arm | Sample overlap | Verdict |
+|---|---|---|
+| East Asian, Taiwan -> BBJ | none | null after outlier removal and multivariable adjustment |
+| European, UKB+EstBB -> CKDGen | UK Biobank in both | significant, in the observational direction |
+| European, EstBB only -> CKDGen | none | null under every rule |
+
+## 14. Final verdict on the albumin candidate
+
+Serum albumin shows **no causal effect on kidney function** in either ancestry once the analysis is done without sample
+overlap. The observational association that made this look like a gap is explained by albuminuria and liver synthesis
+(section 10) and, in the European data, by overlap between exposure and outcome samples (sections 12-13).
+
+The screening worked: it found a genuine hole in the literature, the public data were adequate to fill it, and the answer
+is null. The candidate should be closed rather than written up as a positive finding; if anything is published it is a
+null MR with the overlap demonstration, which is a methodological point more than a clinical one.
