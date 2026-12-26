@@ -1,0 +1,47 @@
+pairs 216 | Bonferroni 0.00023
+instrument-pair tests failing Steiger: 105 of 34560 (0.3%)
+pairs with at least one Steiger failure: 55 of 216
+
+variants most often reverse-causal (dropped in N of 216 pairs):
+  rs429358       8
+  rs2738814      6
+  rs9272131      5
+  rs111784051    5
+  rs3184504      4
+  rs880315       4
+  rs9267578      3
+  rs3757387      3
+  rs3093975      3
+  rs12509595     3
+  rs62166769     3
+  rs115478735    3
+
+signal counts, before -> after Steiger
+  nominal p<0.05   47 -> 40
+  Bonferroni       7 -> 6
+
+largest estimate shifts (|log OR| change), pairs with crude p<0.01:
+  Cl    -> T2D                    OR 0.640 (p=2.5e-05) -> 0.832 (p=0.00057), 6 dropped, Q 3085 -> 712
+  Na    -> T2D                    OR 0.744 (p=0.0013) -> 0.931 (p=0.14), 8 dropped, Q 2871 -> 692
+  K     -> I9_HYPTENS             OR 0.690 (p=9.9e-07) -> 0.743 (p=9.5e-06), 6 dropped, Q 2732 -> 1965
+  Cl    -> I9_HYPTENS             OR 0.844 (p=0.0013) -> 0.877 (p=0.0032), 2 dropped, Q 1037 -> 723
+  Cl    -> K11_LIVER              OR 0.855 (p=0.0098) -> 0.870 (p=0.011), 1 dropped, Q 251 -> 203
+  K     -> I9_AF                  OR 0.745 (p=5.2e-05) -> 0.756 (p=9.5e-05), 1 dropped, Q 860 -> 823
+  K     -> M13_ARTHROSIS_KNEE     OR 0.891 (p=0.0089) -> 0.882 (p=0.003), 1 dropped, Q 516 -> 470
+  Na    -> I9_REVASC              OR 0.854 (p=0.0077) -> 0.846 (p=0.0033), 1 dropped, Q 429 -> 391
+  Na    -> I9_CHD                 OR 0.873 (p=0.0018) -> 0.867 (p=0.0006), 1 dropped, Q 442 -> 399
+  Na    -> I9_CORATHER            OR 0.893 (p=0.0087) -> 0.887 (p=0.0037), 1 dropped, Q 453 -> 410
+
+after Steiger, surviving Bonferroni + pruning + MVMR + median at p<0.05:
+  Cl    -> I9_ANGINA              OR 0.832 p=6.5e-05 | pruned 0.849 p=0.0044 | MVMR 0.903 p=0.04 | median p=0.0022 | Angina pectoris
+  K     -> I9_HYPTENS             OR 0.743 p=9.5e-06 | pruned 0.660 p=2.3e-08 | MVMR 0.668 p=3.1e-09 | median p=0.00022 | Hypertension
+
+Egger intercept vs slope, pairs with crude p<0.001:
+  K     -> I9_HYPTENS             intercept p=0.31 | slope p=0.0046
+  Cl    -> T2D                    intercept p=0.33 | slope p=0.0094
+  K     -> I9_AF                  intercept p=0.76 | slope p=0.065
+  K     -> N14_CHRONKIDNEYDIS     intercept p=0.82 | slope p=0.078
+  Cl    -> I9_CORATHER            intercept p=0.91 | slope p=0.084
+  Cl    -> I9_ANGINA              intercept p=0.8 | slope p=0.17
+  Cl    -> I9_CHD                 intercept p=0.68 | slope p=0.25
+  Cl    -> I9_MI_STRICT           intercept p=0.95 | slope p=0.16
