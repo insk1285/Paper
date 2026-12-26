@@ -264,3 +264,32 @@ overlap. The observational association that made this look like a gap is explain
 The screening worked: it found a genuine hole in the literature, the public data were adequate to fill it, and the answer
 is null. The candidate should be closed rather than written up as a positive finding; if anything is published it is a
 null MR with the overlap demonstration, which is a methodological point more than a clinical one.
+
+## 15. PTH -> kidney function: also null, and the instruments are all trans
+
+The other real gap from `ckd_mbd_mr_check.md` was PTH, where no dedicated MR of PTH on kidney function exists. The only
+usable exposure is GCST90470372 (PTH protein levels, Olink, 47,745 Europeans, PMID 39789286); the larger PTH studies in
+the catalog release no summary statistics, and there is no East Asian PTH GWAS at all.
+
+The file is on GRCh37 (878 of 891 significant variants were absent from a GRCh38 panel, 11 from a GRCh37 one), so a
+separate European GRCh37 reference was built over its 18 loci (537,852 variants). Clumping at r2 < 0.001 gives **19
+independent instruments**, F mean 50.9, min 26.0, all above 10; 16 harmonised against CKDGen eGFRcrea.
+
+| Rule | k | Beta | p (fixed) | p (random) | I2 |
+|---|---:|---:|---:|---:|---:|
+| No removal | 16 | +0.02624 | 7.0e-37 | 0.0049 | 95% |
+| Bonferroni | 9 | +0.00365 | 0.20 | 0.46 | 66% |
+| Nominal p<0.05 | 7 | +0.00460 | 0.15 | 0.28 | 46% |
+
+Weighted median +0.01873. MR-Egger +0.03369 (p 0.26), intercept -0.00042 (p 0.79).
+
+Null again once outliers are removed, from an I2 of 95% that no causal reading can survive.
+
+**A further problem: there is no cis instrument.** The PTH gene sits at chr11:13.49-13.51 Mb on GRCh37, and not one of the
+19 instruments falls within 200 kb of it — the two chromosome 11 instruments are at 116.6-116.7 Mb, the APOA5/ZPR1 lipid
+region. Every instrument is trans. For an Olink protein measure, trans signals can reflect binding or epitope effects as
+much as circulating protein level, so a trans-only pQTL MR is weak evidence about PTH biology whichever way it comes out.
+Reporting a PTH null on this basis would overstate what the data support.
+
+So the PTH arm of the CKD-mineral candidate is not answerable with current public data. What it would need is a PTH GWAS
+with a cis signal at the PTH locus, which the catalog does not have at any usable sample size, in any ancestry.
