@@ -1,0 +1,16 @@
+pairs analysed 216 | Bonferroni 0.00023
+nominal p<0.05: IVW 47 | pleiotropy-pruned 31 | MVMR 36 (chance ~10.8)
+
+crude IVW passing Bonferroni: 7
+  K     -> I9_HYPTENS             OR 0.690 p=9.9e-07 | median p=7.2e-08 | pruned(k=113) 0.635 p=5.7e-09 | MVMR 0.628 p=1e-08 | Hypertension
+  Cl    -> T2D                    OR 0.640 p=2.5e-05 | median p=0.0066 | pruned(k=100) 0.855 p=0.01 | MVMR 0.755 p=0.0003 | Type 2 diabetes, definitions combined
+  K     -> I9_AF                  OR 0.745 p=5.2e-05 | median p=2.2e-06 | pruned(k=76) 0.930 p=0.34 | MVMR 1.061 p=0.44 | Atrial fibrillation and flutter
+  K     -> N14_CHRONKIDNEYDIS     OR 1.324 p=5.4e-05 | median p=0.36 | pruned(k=88) 1.440 p=2.9e-05 | MVMR 1.504 p=2.2e-07 | Chronic kidney disease
+  Cl    -> I9_CORATHER            OR 0.838 p=6.2e-05 | median p=0.074 | pruned(k=95) 0.870 p=0.0079 | MVMR 0.904 p=0.034 | Coronary atherosclerosis
+  Cl    -> I9_ANGINA              OR 0.832 p=6.5e-05 | median p=0.0022 | pruned(k=95) 0.849 p=0.0044 | MVMR 0.903 p=0.04 | Angina pectoris
+  Cl    -> I9_CHD                 OR 0.850 p=0.00018 | median p=0.0031 | pruned(k=95) 0.870 p=0.0089 | MVMR 0.918 p=0.067 | Major coronary heart disease event
+
+surviving pruning + MVMR + weighted median at p<0.05: 3
+   K -> I9_HYPTENS Hypertension
+   Cl -> T2D Type 2 diabetes, definitions combined
+   Cl -> I9_ANGINA Angina pectoris
