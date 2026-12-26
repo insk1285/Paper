@@ -1,0 +1,25 @@
+nominal 0.05: minimum detectable OR (80% power)  median 1.19  best 1.07  worst 3.18
+Bonferroni 2.3e-4: minimum detectable OR (80% power)  median 1.32  best 1.12  worst 6.46
+
+pairs able to detect OR<=0.80 or >=1.25 at nominal 0.05: 162 of 216
+pairs able to detect OR<=0.90 or >=1.11: 14
+
+by exposure (median minimum detectable OR):
+  Na    1.18  (best 1.07, worst 1.55)
+  K     1.20  (best 1.07, worst 2.08)
+  Cl    1.19  (best 1.09, worst 3.18)
+  HCO3  1.18  (best 1.07, worst 1.61)
+
+best-powered pairs:
+  K     -> J10_PNEUMONIA          MDE OR 1.072  (78791 cases)
+  Na    -> J10_PNEUMONIA          MDE OR 1.073  (78791 cases)
+  HCO3  -> J10_PNEUMONIA          MDE OR 1.074  (78791 cases)
+  HCO3  -> F5_DEPRESSIO           MDE OR 1.084  (59333 cases)
+  Cl    -> J10_PNEUMONIA          MDE OR 1.086  (78791 cases)
+  Na    -> F5_DEPRESSIO           MDE OR 1.093  (59333 cases)
+
+worst-powered pairs:
+  Cl    -> T1D                    MDE OR 3.18  (4721 cases)
+  K     -> G6_ALZHEIMER           MDE OR 2.08  (13964 cases)
+  K     -> F5_DEMENTIA            MDE OR 1.86  (24864 cases)
+  K     -> T1D                    MDE OR 1.63  (4721 cases)

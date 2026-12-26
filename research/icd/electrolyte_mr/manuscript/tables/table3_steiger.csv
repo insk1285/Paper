@@ -1,0 +1,22 @@
+Variant,Nearest/mapped gene,Pairs where Steiger flags it (of 216)
+rs429358,APOE,8
+rs2738814,,6
+rs9272131,HLA-DQA1,5
+rs111784051,,5
+rs3184504,SH2B3/ATXN2,4
+rs880315,,4
+rs9267578,HLA (class III),3
+rs3757387,,3
+rs3093975,,3
+rs12509595,,3
+rs62166769,,3
+rs115478735,,3
+,,
+Estimate shifts under Steiger filtering,,
+Pair,Before,After
+"Chloride -> Type 2 diabetes, definitions combined",0.640 (p=2.5e-05),0.832 (p=0.00057)
+"Sodium -> Type 2 diabetes, definitions combined",0.744 (p=1.3e-03),0.931 (p=0.136)
+Potassium -> Hypertension,0.690 (p=9.9e-07),0.743 (p=9.53e-06)
+Chloride -> Hypertension,0.844 (p=1.3e-03),0.877 (p=0.00325)
+Chloride -> Diseases of liver,0.855 (p=9.8e-03),0.870 (p=0.0106)
+Potassium -> Atrial fibrillation and flutter,0.745 (p=5.2e-05),0.756 (p=9.53e-05)
