@@ -1,0 +1,11 @@
+pairs 88 | Bonferroni 0.00057
+
+crude IVW passing Bonferroni: 5
+  I9_HYPTENS           K     k=165 OR 0.690 p=9.9e-07 | pruned(k=113) OR 0.635 p=5.7e-09 | MVMR OR 0.628 p=1e-08 | conf: BMI,eGFR,HbA1c
+  T2D                  Cl    k=146 OR 0.640 p=2.5e-05 | pruned(k=100) OR 0.855 p=0.01 | MVMR OR 0.755 p=0.0003 | conf: SBP,DBP,BMI,eGFR
+  I9_AF                K     k=165 OR 0.745 p=5.2e-05 | pruned(k=76) OR 0.930 p=0.34 | MVMR OR 1.061 p=0.44 | conf: SBP,DBP,BMI,eGFR,HbA1c
+  N14_CHRONKIDNEYDIS   K     k=165 OR 1.324 p=5.4e-05 | pruned(k=88) OR 1.440 p=2.9e-05 | MVMR OR 1.504 p=2.2e-07 | conf: SBP,DBP,BMI,HbA1c
+  I9_CHD               Cl    k=146 OR 0.850 p=0.00018 | pruned(k=95) OR 0.870 p=0.0089 | MVMR OR 0.918 p=0.067 | conf: SBP,DBP,BMI,eGFR,HbA1c
+
+nominal p<0.05 counts: IVW 19, pruned 14, MVMR 13 (expected by chance ~4.4)
+surviving both filters at p<0.05: [('I9_HYPTENS', 'K'), ('N14_CHRONKIDNEYDIS', 'K'), ('T2D', 'Cl')]

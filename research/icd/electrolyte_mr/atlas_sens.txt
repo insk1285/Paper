@@ -1,0 +1,25 @@
+N14_CHRONKIDNEYDIS x k
+  all instruments: k=165 IVW OR 1.324 (1.155-1.517) p=5.4e-05 | median OR 1.077 p=0.36 | Q=351
+  drop eGFR-significant instruments: k=141 IVW OR 1.126 (0.989-1.281) p=0.073 | median OR 0.973 p=0.74 | Q=216
+  drop BP-significant instruments: k=106 IVW OR 1.430 (1.214-1.685) p=1.8e-05 | median OR 1.117 p=0.31 | Q=173
+  drop eGFR+BP+BMI+HbA1c-significant: k=76 IVW OR 1.367 (1.127-1.658) p=0.0015 | median OR 1.252 p=0.069 | Q=112
+N14_ACUTERENFAIL x k
+  all instruments: k=165 IVW OR 1.229 (1.087-1.390) p=0.001 | median OR 1.090 p=0.37 | Q=193
+  drop eGFR-significant instruments: k=141 IVW OR 1.099 (0.964-1.252) p=0.16 | median OR 1.078 p=0.46 | Q=149
+  drop BP-significant instruments: k=106 IVW OR 1.322 (1.124-1.555) p=0.00073 | median OR 1.090 p=0.5 | Q=114
+  drop eGFR+BP+BMI+HbA1c-significant: k=76 IVW OR 1.243 (1.019-1.517) p=0.032 | median OR 1.090 p=0.54 | Q=79
+I9_HYPTENS x k
+  all instruments: k=165 IVW OR 0.690 (0.595-0.801) p=9.9e-07 | median OR 0.751 p=7.2e-08 | Q=2732
+  drop eGFR-significant instruments: k=141 IVW OR 0.605 (0.520-0.705) p=1e-10 | median OR 0.557 p=1.1e-24 | Q=1968
+  drop BP-significant instruments: k=106 IVW OR 1.073 (0.961-1.197) p=0.21 | median OR 1.182 p=0.00046 | Q=512
+  drop eGFR+BP+BMI+HbA1c-significant: k=76 IVW OR 1.023 (0.897-1.165) p=0.74 | median OR 1.117 p=0.062 | Q=335
+T2D x cl
+  all instruments: k=146 IVW OR 0.640 (0.521-0.788) p=2.5e-05 | median OR 0.868 p=0.0066 | Q=3085
+  drop eGFR-significant instruments: k=122 IVW OR 0.653 (0.543-0.785) p=5.6e-06 | median OR 0.810 p=5.6e-05 | Q=1481
+  drop BP-significant instruments: k=124 IVW OR 0.770 (0.664-0.894) p=0.00058 | median OR 0.868 p=0.013 | Q=1102
+  drop eGFR+BP+BMI+HbA1c-significant: k=95 IVW OR 0.893 (0.798-0.999) p=0.048 | median OR 0.909 p=0.087 | Q=328
+I9_CHD x cl
+  all instruments: k=146 IVW OR 0.850 (0.781-0.926) p=0.00018 | median OR 0.860 p=0.0031 | Q=357
+  drop eGFR-significant instruments: k=122 IVW OR 0.854 (0.776-0.938) p=0.0011 | median OR 0.886 p=0.026 | Q=273
+  drop BP-significant instruments: k=124 IVW OR 0.879 (0.803-0.962) p=0.0051 | median OR 0.899 p=0.05 | Q=279
+  drop eGFR+BP+BMI+HbA1c-significant: k=95 IVW OR 0.870 (0.784-0.966) p=0.0089 | median OR 0.918 p=0.18 | Q=195
