@@ -11,7 +11,7 @@
 | 보정 자료(SBP, DBP, BMI, eGFR, HbA1c, MVP) | 위치와 rsID 대조 | 978개 중 976개 rsID 일치 |
 | 지질(LDL, HDL, TG, MVP) | 같음 | 260개 중 259개 일치 |
 | 관상동맥 Aragam | 같음 | 210개 중 209개 일치 |
-| 당뇨 Xue | GWAS Catalog 정규화 파일의 GRCh38 위치(hm_pos) 사용 | 이전 단계에서 rsID로 대조 |
+| 당뇨 Xue | GWAS Catalog 정규화 파일의 GRCh38 위치(hm_pos) 사용 | GWAS Catalog의 GRCh38 위치 136개를 이 파일의 hm_pos로 조회해 136개 모두 찾았고, 같은 위치로 MVP 염소 행 134개도 찾음 |
 | 공동국재(coloc) | MVP 염소와 결과 파일의 같은 위치 행을 사용 | 위 대조로 위치 체계 동일 |
 
 이전 기록: 칼륨 도구변수 69개 중 67개가 1000 Genomes와 rsID와 대립유전자가 일치(빌드 확인), 776개 도구변수의 대립유전자 빈도 중앙 절대 차이 0.010(원고 2.1절).
