@@ -102,8 +102,8 @@ These are not exotic failure modes, and all three are detectable with public dat
 5. **Chloride-diabetes remains unresolved.** Reverse causation demonstrably contributes, but the follow-up analyses could not apportion the residual association between a causal effect and reverse causation or pleiotropy; the HbA1c-adjusted analysis is circular, and the NFAT5-excluded analysis is post hoc. A third independent cohort was not analysed.
 6. **Potassium positive control is not pure.** Loss-of-potassium alleles at aldosterone-pathway loci may raise blood pressure through hyperaldosteronism rather than through potassium itself [14]; the K to hypertension estimate is therefore a recovered known direction, not a clean test of the pipeline.
 7. **Secondary signals.** Pruning at 500 kb plus r² is conservative and discards independent secondary signals within each window.
-6. **Residual heterogeneity.** Even after Steiger filtering, Cochran's Q remains several-fold above its degrees of freedom for the diabetes pairs, indicating pleiotropy beyond the mechanisms characterised here.
-7. **One outcome biobank for the atlas.** All 216 primary estimates use FinnGen; only the pairs clearing Bonferroni were taken to external cohorts.
+8. **Residual heterogeneity.** Even after Steiger filtering, Cochran's Q remains several-fold above its degrees of freedom for the diabetes pairs, indicating pleiotropy beyond the mechanisms characterised here.
+9. **One outcome biobank for the atlas.** All 216 primary estimates use FinnGen; only the pairs clearing Bonferroni were taken to external cohorts.
 
 ## 6. Tables and figures (planned)
 
