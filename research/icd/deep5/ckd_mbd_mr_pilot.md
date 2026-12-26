@@ -334,27 +334,44 @@ outlier rule, and heterogeneity collapses to 0–1%. But two things undercut it:
 
 ## 17. Overlap-free replication of NT-proBNP (Million Veteran Program)
 
+> **Corrected on 2026-12-27.** The first version of this section clumped the MVP file
+> against a GRCh37 reference panel. The MVP summary statistics are **GRCh38**, which the
+> original run should have caught: 260 of 268 significant variants were missing from the
+> reference, and that is the signature of a build mismatch, not of indel filtering. The
+> instrument set below is the corrected one, built against a GRCh38 panel (3 missing
+> instead of 260). The conclusion does not change — null under every rule, cis sign
+> opposite to the UK Biobank arm — but the numbers and the instruments do, so the
+> original table is replaced rather than kept alongside.
+
 GCST90476312 (pro-BNP, mean, inverse-normal transformed, 23,211 European, **MVP**;
 PMID 39024449) has no UK Biobank participants, so it gives the same overlap-free test
 that Estonian Biobank gave for albumin.
 
-268 genome-wide significant biallelic SNVs, **242 of them at NPPA/NPPB** (GRCh37
-positions, same build). Clumping against the same reference left 7 independent
-instruments (F mean 37.3, min 30.6; 5 cis, 2 at chr6:36.7 Mb); 5 harmonised against
-CKDGen.
+268 genome-wide significant biallelic SNVs, **242 of them at NPPA/NPPB**. Clumping
+against a GRCh38 reference built over the 3 index loci from the 3,202-sample
+high-coverage 1000 Genomes panel gave 6 independent instruments (F mean 52, min 33;
+4 cis at NPPA/NPPB, plus rs13107325 at SLC39A8 and rs730506 at chr6:36.7 Mb). 5
+harmonised against CKDGen by rsID.
 
-| Analysis | k | beta | p (fixed) | I² |
-|---|---|---|---|---|
-| all instruments | 5 | −0.00087 | 0.78 | 48% |
-| cis only (NPPA/NPPB) | 3 | +0.00463 | 0.23 | 0% |
+| Analysis | k | beta | p (fixed) | p (random) | I² |
+|---|---|---|---|---|---|
+| all instruments, no removal | 5 | −0.0019 | 0.49 | 0.76 | 81% |
+| Bonferroni outlier removal | 4 | +0.0012 | 0.67 | 0.80 | 63% |
+| nominal p<0.05 removal | 3 | +0.0044 | 0.17 | 0.25 | 30% |
+| weighted median | 5 | +0.0015 | 0.66 | — | — |
+| MR-Egger slope | 5 | +0.0325 | 0.32 | — | — |
+| **cis only (NPPA/NPPB)** | **3** | **+0.0044** | **0.17** | **0.25** | **0%** |
 
-Null under both, and the cis point estimate **flips sign** relative to the UK Biobank
-arm. Exposure units differ (Olink NPX vs inverse-normal SD), so the magnitudes are not
-comparable, but the direction and the significance are.
+Null under every rule, and the cis point estimate carries the **opposite sign** to the
+UK Biobank arm. Exposure units differ (Olink NPX vs inverse-normal SD), so the
+magnitudes are not comparable, but the direction and the significance are. Note also
+that one of the two non-cis instruments is rs13107325, a variant with unusually broad
+pleiotropy across many traits, which is a further reason not to read the all-instrument
+estimate as a protein effect.
 
-**Power caveat.** The MVP cis arm has only 3 instruments and SE 0.0039, so it can rule
-out effects larger than roughly |0.008| log-eGFR per exposure SD, not small ones. This
-is *no evidence of an effect*, not evidence of no effect.
+**Power caveat.** The cis arm has 3 instruments and SE 0.0032, so it can rule out effects
+larger than roughly |0.006| log-eGFR per exposure SD, not small ones. This is *no
+evidence of an effect*, not evidence of no effect.
 
 **Verdict on candidate 4.** Not supported. The pattern repeats the albumin result
 exactly: significant only when a UK Biobank exposure meets a UK Biobank-containing
@@ -463,3 +480,131 @@ test.
 
 Kim has not chosen this as a topic. The coordinator suggested it and this section is the
 design being put on the record before running, not a commitment to write it up.
+
+## 21. Results: mineral axis → secondary hyperparathyroidism (design in §20)
+
+### 21.1 What had to be fixed first
+
+The MVP summary statistics are GRCh38 while every exposure file here is GRCh37, and the
+UK Biobank biochemistry files (GCST90025948, GCST90025990) publish `variant_id` as `NA`,
+so neither a position join nor an rsID join works directly. Two fixes: outcome joins are
+done on rsID, and the missing rsIDs for the calcium and phosphate instruments were
+recovered by position from the 25(OH)D file (GCST90000614), which carries both GRCh37
+positions and rsIDs genome-wide (175/183 phosphate and 214/227 calcium instruments
+recovered). The same build problem invalidated the §17 instrument set, which has been
+recorded and corrected there.
+
+The outcome files also publish `standard_error` as `#NA` on every row. SE was recovered
+as (ln(ci_upper) − ln(ci_lower)) / 3.919928 and checked against the published p-value:
+for rs558358031, OR 0.3345 and the recovered SE 0.714 reproduce p = 0.125 against the
+published 0.1254.
+
+### 21.2 Instruments actually obtained
+
+| Exposure | instruments | F mean | F min |
+|---|---|---|---|
+| eGFRcrea (CKDGen 2019, 567,460) | 187 | 74 | 30 |
+| 25(OH)D (417,580) | 108 | 145 | 30 |
+| Serum calcium (400,792) | 210 | 100 | 26 |
+| Serum phosphate (400,159) | 171 | 108 | 26 |
+
+Observed outcome SEs are about 0.02 per allele for common variants, roughly half the 0.038
+the §20.4 formula assumed, so the realised precision is better than pre-registered — the
+confidence intervals below, not the §20.4 table, are what the analysis can actually
+exclude. FGF23 was dropped before running: §20.4 had already established that its cis
+arm could only detect OR 1.46 or larger, so the result would have carried no
+information either way.
+
+### 21.3 European arm (5,486 cases / 443,102 controls)
+
+| Exposure | rule | k | OR per SD (95% CI) | p (random) | I² |
+|---|---|---|---|---|---|
+| **eGFRcrea** | none | 187 | **0.095 (0.029–0.308)** | **8.9e-05** | 33% |
+| *(positive control)* | Bonferroni | 185 | 0.226 (0.076–0.673) | 0.0076 | 18% |
+| | nominal | 170 | 0.184 (0.064–0.530) | 0.0017 | 0% |
+| | weighted median | 187 | 0.176 | 0.049 | — |
+| | MR-Egger | 187 | 0.154 (slope p 0.20) | intercept p 0.71 | — |
+| 25(OH)D | none | 108 | 0.977 (0.798–1.195) | 0.82 | 38% |
+| | Bonferroni | 107 | 0.949 (0.801–1.125) | 0.55 | 12% |
+| | nominal | 100 | 0.893 (0.760–1.049) | 0.17 | 0% |
+| | weighted median | 108 | 0.963 | 0.76 | — |
+| | MR-Egger | 108 | 0.937 (slope p 0.68) | intercept p 0.72 | — |
+| Serum calcium | none | 210 | 1.166 (1.004–1.353) | 0.044 | 30% |
+| | Bonferroni | 207 | 1.116 (0.974–1.278) | 0.11 | 15% |
+| | nominal | 193 | 1.131 (0.993–1.287) | 0.063 | 0% |
+| | weighted median | 210 | 0.966 | 0.79 | — |
+| | MR-Egger | 210 | 0.930 (slope p 0.59) | **intercept p 0.043** | — |
+| Serum phosphate | none | 171 | 0.892 (0.764–1.043) | 0.15 | 26% |
+| | Bonferroni | 170 | 0.880 (0.758–1.022) | 0.094 | 20% |
+| | nominal | 157 | 0.887 (0.774–1.016) | 0.084 | 0% |
+| | weighted median | 171 | 0.816 | 0.100 | — |
+| | MR-Egger | 171 | 0.924 (slope p 0.55) | intercept p 0.74 | — |
+
+### 21.4 African American arm (3,359 cases / 117,379 controls), direction check
+
+| Exposure | rule | k | OR (95% CI) | p (random) |
+|---|---|---|---|---|
+| **eGFRcrea** | none | 187 | **0.099 (0.038–0.256)** | **1.8e-06** |
+| | nominal | 170 | 0.358 (0.157–0.817) | 0.015 |
+| | weighted median | 187 | 0.135 | 0.0030 |
+| | MR-Egger | 187 | 0.038 (slope p 0.0056) | intercept p 0.37 |
+| 25(OH)D | none | 108 | 0.987 (0.831–1.171) | 0.88 |
+| Serum calcium | none | 210 | 1.074 (0.951–1.211) | 0.25 |
+| | weighted median | 210 | 0.976 | 0.81 |
+| Serum phosphate | none | 171 | 0.909 (0.813–1.017) | 0.097 |
+| | Bonferroni | 170 | 0.900 (0.808–1.002) | 0.054 |
+| | weighted median | 171 | 0.945 | 0.52 |
+
+Instruments were selected in Europeans, so LD differs in this arm and it is a direction
+check rather than an independent test, as stated in §20.5.
+
+### 21.5 Reading
+
+**The positive control passed, decisively and in both ancestries.** Higher genetically
+predicted eGFR lowers SHPT risk, with p from 8.9e-05 to 1.8e-06 in the unfiltered
+analyses, significance under every outlier rule, weighted median agreeing, and the
+MR-Egger intercept null in both arms. This is the first result in this whole line of
+work that survives every sensitivity check, and it matters mainly as validation: the MVP
+SHPT phenotype behaves exactly as a renal-origin phenotype must, so the nulls below are
+nulls about biology and not about a broken outcome.
+
+**Calcium is a pleiotropy artefact, not an effect.** The unfiltered IVW estimate is
+nominally significant (OR 1.17, p 0.044) but it fails every check that matters: the
+weighted median is 0.97 (p 0.79), the MR-Egger intercept is significant (p 0.043, the
+only significant intercept anywhere in this document), the estimate decays under outlier
+removal, and the African American arm is null. The direction is also backwards —
+higher calcium suppresses PTH physiologically, so a higher SHPT risk makes no mechanistic
+sense. Treat it as directional pleiotropy.
+
+**25(OH)D is a clean, well-powered null.** OR 0.98 (0.80–1.20) with 108 instruments,
+F mean 145, null under every rule and in both ancestries. Since vitamin D analogues are
+first-line therapy for SHPT, the useful reading is narrow but real: lifelong genetically
+higher 25(OH)D does not prevent renal SHPT, which is not the same claim as analogues not
+treating it once the disease is established.
+
+**Phosphate is the one result worth following up, and it points the wrong way.** The
+estimate is OR 0.89 in Europeans and 0.91 in African Americans — the same direction and
+nearly the same magnitude in two independent samples, stable across all three outlier
+rules, I² falling to 0%, intercept null. It is borderline in each arm (p 0.084–0.15 and
+0.054–0.097) and the weighted median is null in both (0.82, p 0.100; 0.945, p 0.52), so
+it cannot be called an effect. What makes it worth recording is the sign: guidelines
+treat phosphate as the driver of SHPT and phosphate binders as the intervention, and
+these data, if anything, lean the other way. The honest statement is that the genetic
+data do not support a phosphate → SHPT effect in the direction the guidelines assume,
+and are too imprecise to establish one in the opposite direction.
+
+### 21.6 Candidate assessment
+
+| Exposure | Verdict |
+|---|---|
+| eGFRcrea | Confirmed, both ancestries — used as the control, not a finding |
+| 25(OH)D | Clean null, adequately powered |
+| Serum calcium | Pleiotropy artefact; the significant IVW fails median, Egger and replication |
+| Serum phosphate | Borderline, consistent across ancestries, direction opposite to the guideline assumption; needs a larger outcome GWAS |
+| FGF23 | Not run — §20.4 showed it could not be informative |
+
+The negative space is now well mapped: of five CKD-marker candidates tested in this
+thread, four are null and one (phosphate) is a borderline signal pointing against the
+prevailing clinical assumption. A paper-sized positive finding has not emerged, but the
+phosphate direction and the validated SHPT phenotype are both usable starting points, and
+the SHPT outcome itself is new enough that no one has used it this way yet.
