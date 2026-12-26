@@ -1,0 +1,14 @@
+== FinnGen
+all                      k=147 IVW OR 0.638 (0.519-0.785) p=2e-05 | median OR 0.868 p=0.0074 | Q=3090
+minus NFAT5              k=146 IVW OR 0.620 (0.503-0.764) p=7.2e-06 | median OR 0.868 p=0.0058 | Q=3041
+Steiger-filtered         k=141 IVW OR 0.828 (0.745-0.919) p=0.00042 | median OR 0.868 p=0.0073 | Q=721
+Steiger + minus NFAT5    k=140 IVW OR 0.810 (0.729-0.900) p=8.7e-05 | median OR 0.868 p=0.0074 | Q=696
+B4 MVMR +HbA1c (Steiger-filtered, k=140): OR 0.931 p=0.1  [circular: HbA1c measures the outcome]
+   MVMR atlas confounders only (no HbA1c) k=140: OR 0.864 p=0.0063
+== Xue
+all                      k=109 IVW OR 0.648 (0.488-0.860) p=0.0027 | median OR 0.892 p=0.068 | Q=2049
+minus NFAT5              k=108 IVW OR 0.617 (0.463-0.822) p=0.00096 | median OR 0.889 p=0.056 | Q=1996
+Steiger-filtered         k=106 IVW OR 0.831 (0.728-0.948) p=0.006 | median OR 0.892 p=0.064 | Q=419
+Steiger + minus NFAT5    k=105 IVW OR 0.798 (0.700-0.909) p=0.00069 | median OR 0.892 p=0.067 | Q=386
+B4 MVMR +HbA1c (Steiger-filtered, k=106): OR 0.953 p=0.28  [circular: HbA1c measures the outcome]
+   MVMR atlas confounders only (no HbA1c) k=106: OR 0.873 p=0.055
