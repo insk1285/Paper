@@ -388,3 +388,78 @@ that the gap screen was right about the literature and wrong about what the data
 show: the observational associations in all three cases are explained by confounding
 plus two-sample MR artefacts (UK Biobank overlap, trans-pleiotropy), which is itself a
 reportable negative finding but not a paper-sized positive one.
+
+## 20. Design, pre-registered before running: mineral axis → secondary hyperparathyroidism
+
+Written before any instrument was extracted, so the analysis can be judged against it.
+
+### 20.1 Why this outcome, and why now
+
+SHPT of renal origin was screened in §1 as having almost no MR literature and no usable
+GWAS. The second half is now false: MVP (PMID 39024449) released GCST90476138 (5,486
+European cases / 443,102 controls) and GCST90480386 (3,359 African American cases /
+117,379 controls) with full summary statistics. SHPT is the clinical endpoint the whole
+CKD-mineral axis is supposed to converge on, and until now it could only be studied
+observationally.
+
+### 20.2 Exposures and the reason for each
+
+| Exposure | Dataset | N | Role |
+|---|---|---|---|
+| eGFRcrea | GCST90474656 (CKDGen 2024, PMID 38233393) | 600,162 | **Positive control.** The outcome is SHPT *of renal origin*, so lower eGFR must raise it. If this fails, the phenotype or the design is broken and nothing else is interpretable. |
+| Serum 25(OH)D | GCST90000614 (PMID 32242144) | 417,580 | The one exposure with a direct therapeutic analogue — vitamin D analogues are first-line for SHPT — so a causal estimate maps onto a decision. |
+| Serum calcium | GCST90025990 (PMID 34226706) | 400,792 | The proximal physiological regulator of PTH secretion; the classical feedback limb. |
+| Serum phosphate | GCST90025948 (PMID 34226706) | 400,159 | The limb that phosphate binders act on; the mechanism assumed by guidelines but never tested genetically against SHPT. |
+| FGF23 | GCST90469223 (UKB Olink) | 47,745 | Included only as a cis analysis, and expected to be underpowered (see 20.4). Recorded so the null is not later mistaken for evidence. |
+
+Magnesium is dropped: the largest magnesium GWAS with summary statistics is 5,996
+(Qatar Genome Program), far too small for instruments.
+
+### 20.3 Sample overlap — the reason this design is cleaner than §13–17
+
+The outcome is MVP, a US veteran cohort. Every exposure comes from UK Biobank, SUNLIGHT
+or CKDGen, none of which contributes participants to MVP. **Overlap is structurally
+zero**, which is the first time in this line of work that it is. §13 and §17 both
+collapsed because an overlap-prone estimate was the only significant one; that failure
+mode cannot occur here. Note the converse cost: GCST90474656 is CKDGen-only (no UK
+Biobank), chosen deliberately over the larger 1,004,040 UKB+CKDGen release, because the
+larger one would reintroduce overlap with nothing in the outcome — it would not, but
+using the UKB-free release keeps the eGFR control on the same footing as the rest.
+
+### 20.4 Expected power, computed before running
+
+Outcome N 448,588, case fraction 1.22%, so v = φ(1−φ) = 0.0121. For an IVW estimate on
+the log-odds scale, SE ≈ √(1 / (R²·N·v)), and the odds ratio detectable at 80% power
+with α 0.05 is exp(2.80·SE).
+
+| Exposure | assumed R² | SE(log OR) | OR detectable at 80% power |
+|---|---|---|---|
+| 25(OH)D | 4.5% | 0.064 | 1.20 per SD |
+| serum calcium | 5.5% | 0.058 | 1.18 per SD |
+| serum phosphate | 3.5% | 0.073 | 1.23 per SD |
+| eGFR (control) | 5.0% | 0.061 | 1.19 per SD |
+| FGF23 (cis only) | 1.0% | 0.136 | 1.46 per SD |
+
+R² values are the ones these datasets gave in comparable published analyses and will be
+recomputed from the actual instruments; the table is the prior, not the result. The
+reading: effects smaller than roughly OR 1.2 per SD are not detectable for the three
+main exposures, and FGF23 can only detect a very large effect, so **a FGF23 null here
+will carry almost no information** — the same trap §15 fell into with PTH, recorded in
+advance this time. The positive control should land far outside these bounds (CKD
+stages 3–5 raise PTH severalfold), so a weak or absent eGFR effect would indicate a
+problem with the design rather than biology.
+
+### 20.5 Analysis plan
+
+Two-sample IVW (fixed and random), weighted median, MR-Egger slope and intercept,
+Cochran's Q and I², leave-one-out, and the same three outlier rules used throughout
+(none / Bonferroni / nominal), reporting the full range rather than one rule — §9
+showed that a conclusion which depends on the rule is not a conclusion. FGF23 is cis
+only. Where the European arm gives a signal, it is re-run in the African American arm
+(GCST90480386) as a replication; that arm is small, so it is a direction check, not a
+test.
+
+### 20.6 What has not been decided
+
+Kim has not chosen this as a topic. The coordinator suggested it and this section is the
+design being put on the record before running, not a commitment to write it up.
