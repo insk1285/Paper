@@ -293,3 +293,98 @@ Reporting a PTH null on this basis would overstate what the data support.
 
 So the PTH arm of the CKD-mineral candidate is not answerable with current public data. What it would need is a PTH GWAS
 with a cis signal at the PTH locus, which the catalog does not have at any usable sample size, in any ancestry.
+
+## 16. NT-proBNP → kidney function (candidate 4)
+
+NT-proBNP was the last CKD-marker candidate with a prior-work gap (1 MR paper against
+~560 observational cohort papers). Unlike PTH, it has a real cis instrument, so the
+drug-target design is available.
+
+**Exposure data.** GCST90470096 (NTPROBNP protein levels, Olink, 47,745 European, UK
+Biobank; PMID 39789286). GRCh37. 1,496 genome-wide significant biallelic SNVs, of which
+**928 sit in the NPPA/NPPB region on chromosome 1** (~11.8 Mb) — a dominant cis signal.
+17 index loci at ±500 kb; LD clumping (r² 0.001, 10 Mb) against a 1000 Genomes phase 3
+European panel built over those loci (478,658 variants) left **21 independent
+instruments** (F mean 120.4, min 26.5; 6 cis, 15 trans).
+
+**Outcome.** CKDGen 2019 European eGFRcrea (GCST008059, 567,460). 18 of the 21
+instruments harmonised by rsID.
+
+| Analysis | k | beta | p (fixed) | p (random) | I² |
+|---|---|---|---|---|---|
+| all instruments, no removal | 18 | −0.00382 | 0.0071 | 0.18 | 75% |
+| Bonferroni outlier removal | 15 | −0.00338 | 0.020 | 0.021 | 1% |
+| nominal p<0.05 removal | 14 | −0.00297 | 0.042 | 0.042 | 0% |
+| weighted median | 18 | −0.00292 | — | — | — |
+| MR-Egger slope | 18 | −0.00012 | 0.98 | — | — |
+| MR-Egger intercept | 18 | −0.000399 | 0.32 | — | — |
+| **cis only (NPPA/NPPB)** | **3** | **−0.00257** | **0.13** | **0.13** | **0%** |
+
+Unlike albumin, the pooled estimate holds its sign and significance under every
+outlier rule, and heterogeneity collapses to 0–1%. But two things undercut it:
+
+1. **The cis estimate is null** (p 0.13) and the three cis ratio estimates disagree in
+   sign (−0.0030, +0.0111, +0.0050). The significant pooled estimate is carried by the
+   15 trans instruments, which are the ones most likely to act on eGFR through pathways
+   other than NT-proBNP.
+2. **Sample overlap.** The GWAS Catalog COHORT field for GCST90470096 is `UKB`, and §13
+   showed empirically that an exposure measured in UK Biobank produces a significant
+   effect against GCST008059 that disappears when the exposure comes from a
+   non-overlapping cohort. The same bias applies here.
+
+## 17. Overlap-free replication of NT-proBNP (Million Veteran Program)
+
+GCST90476312 (pro-BNP, mean, inverse-normal transformed, 23,211 European, **MVP**;
+PMID 39024449) has no UK Biobank participants, so it gives the same overlap-free test
+that Estonian Biobank gave for albumin.
+
+268 genome-wide significant biallelic SNVs, **242 of them at NPPA/NPPB** (GRCh37
+positions, same build). Clumping against the same reference left 7 independent
+instruments (F mean 37.3, min 30.6; 5 cis, 2 at chr6:36.7 Mb); 5 harmonised against
+CKDGen.
+
+| Analysis | k | beta | p (fixed) | I² |
+|---|---|---|---|---|
+| all instruments | 5 | −0.00087 | 0.78 | 48% |
+| cis only (NPPA/NPPB) | 3 | +0.00463 | 0.23 | 0% |
+
+Null under both, and the cis point estimate **flips sign** relative to the UK Biobank
+arm. Exposure units differ (Olink NPX vs inverse-normal SD), so the magnitudes are not
+comparable, but the direction and the significance are.
+
+**Power caveat.** The MVP cis arm has only 3 instruments and SE 0.0039, so it can rule
+out effects larger than roughly |0.008| log-eGFR per exposure SD, not small ones. This
+is *no evidence of an effect*, not evidence of no effect.
+
+**Verdict on candidate 4.** Not supported. The pattern repeats the albumin result
+exactly: significant only when a UK Biobank exposure meets a UK Biobank-containing
+outcome, null in the overlap-free sample, and null in the cis analysis that is the
+pleiotropy-robust one. NT-proBNP is best read as a marker of cardiac strain that tracks
+kidney function rather than a cause of it.
+
+## 18. One new data resource worth recording
+
+The MVP release (PMID 39024449) also publishes **secondary hyperparathyroidism of renal
+origin** as a phenotype with full summary statistics — GCST90476138 (5,486 European
+cases / 443,102 controls) and GCST90480386 (3,359 African American cases / 117,379
+controls). The §1 feasibility table recorded SHPT as having almost no MR literature and
+no usable GWAS; that is now out of date on the data side. SHPT is usable as an
+**outcome**, which makes a mineral-axis → SHPT MR feasible for the first time, and the
+African-American arm makes it one of the few CKD-mineral phenotypes with a non-European
+replication sample. Not run here.
+
+## 19. Where the CKD-marker line stands
+
+| Candidate | Prior-work gap | Data | Result |
+|---|---|---|---|
+| 1. Serum albumin → kidney function | open | good, both ancestries | **null** once sample overlap removed (§13–14) |
+| 2. Serum potassium | open | — | owned by a separate thread |
+| 3. PTH → kidney function | open | no cis instrument | **unanswerable** with current public data (§15) |
+| 4. NT-proBNP → kidney function | open | good, cis available | **null** in the overlap-free and cis analyses (§16–17) |
+
+Three of the four candidates that survived the prior-work screen have now been tested
+with real data and none produced a defensible causal effect. The recurring lesson is
+that the gap screen was right about the literature and wrong about what the data would
+show: the observational associations in all three cases are explained by confounding
+plus two-sample MR artefacts (UK Biobank overlap, trans-pleiotropy), which is itself a
+reportable negative finding but not a paper-sized positive one.
