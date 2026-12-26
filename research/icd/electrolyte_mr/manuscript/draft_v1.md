@@ -1,6 +1,6 @@
 # Serum electrolytes and 54 common diseases: a European-ancestry Mendelian randomization atlas, and an anatomy of observational-MR discordance
 
-**Draft v2 — 2026-12-27. European-ancestry only. Not yet reviewed.**
+**Draft v2.1 — 2026-12-27. European-ancestry only. Not yet reviewed.**
 
 ---
 
@@ -116,3 +116,16 @@ These are not exotic failure modes, and all three are detectable with public dat
 ## 7. Data and code
 
 GWAS Catalog (MVP, Verma 2024; Aragam 2022, doi:10.1038/s41588-022-01233-6; Xue 2018, doi:10.1038/s41467-018-04951-w), FinnGen R12, 1000 Genomes phase 3. Analysis code and intermediate files: `research/icd/electrolyte_mr/`.
+
+## 8. References (verified against PubMed)
+
+Entries below were each confirmed to exist in PubMed with the stated DOI. Observational and MR literature counts in the Introduction come from Europe PMC queries (`gap_beyond_albumin_scan.csv`), not from individual citations; individual papers for the Discussion still need to be selected and verified before submission.
+
+1. Verma A, et al. Diversity and scale: genetic architecture of 2068 traits in the VA Million Veteran Program. *Science* 2024. PMID 39024449. doi:10.1126/science.adj1182
+2. Aragam KG, et al. Discovery and systematic characterization of risk variants and genes for coronary artery disease in over a million participants. *Nat Genet* 2022. PMID 36474045. doi:10.1038/s41588-022-01233-6
+3. Xue A, et al. Genome-wide association analyses identify 143 risk variants and putative regulatory mechanisms for type 2 diabetes. *Nat Commun* 2018;9:2941. PMID 30054458. doi:10.1038/s41467-018-04951-w
+4. Kanai M, et al. Genetic analysis of quantitative traits in the Japanese population links cell types to complex human diseases. *Nat Genet* 2018. PMID 29403010. (BioBank Japan sodium, potassium and chloride GWAS; summary statistics not publicly downloadable.)
+5. FinnGen release 12 public summary statistics. https://www.finngen.fi/en/access_results
+6. 1000 Genomes Project Consortium. A global reference for human genetic variation. *Nature* 2015 (phase 3).
+
+Source for reference metadata: PubMed (National Library of Medicine).
