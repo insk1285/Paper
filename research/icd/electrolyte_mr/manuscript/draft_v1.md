@@ -1,0 +1,116 @@
+# No causal role for serum electrolytes in 54 common diseases: a systematic Mendelian randomization atlas with an anatomy of why observational associations do not replicate
+
+**Draft v1 — 2026-12-27. European-ancestry only. Not yet reviewed.**
+
+---
+
+## Abstract
+
+**Background.** Serum sodium, potassium, chloride and bicarbonate are among the most frequently measured analytes in medicine and are associated with mortality and with a wide range of diseases in thousands of observational reports. Almost none of these associations has been tested for causality: in a systematic screen of 40 biomarkers against 68 diseases, serum sodium had the lowest ratio of Mendelian randomization (MR) to observational publications of any exposure examined.
+
+**Methods.** We performed two-sample MR of four serum electrolytes against 54 diseases (216 exposure-outcome pairs). Instruments were derived from the Million Veteran Program (MVP) European-ancestry GWAS (n = 412,513 to 421,503), distance-clumped at 500 kb and then pruned on linkage disequilibrium computed directly from 1000 Genomes Europeans (r² < 0.001), yielding 146 to 171 harmonised instruments per electrolyte. Outcomes were FinnGen R12 endpoints (1,106 to 154,630 cases), a cohort with no overlap with MVP. Each pair was assessed with inverse-variance weighting, weighted median, MR-Egger, exclusion of instruments associated with candidate confounders, multivariable MR, and Steiger filtering. Pairs clearing multiple testing were taken forward to colocalization and to replication in independent outcome cohorts.
+
+**Results.** Of 216 pairs, 7 cleared a Bonferroni threshold of p < 2.3 × 10⁻⁴; 27 of 54 diseases showed no nominal association with any electrolyte. Three pairs survived the weighted median, pleiotropy pruning and multivariable MR; two survived Steiger filtering; **none survived replication in an independent outcome cohort.** Potassium lowered blood pressure (OR for hypertension 0.69, 95% CI 0.60-0.80, p = 9.9 × 10⁻⁷), reproducing an effect established in randomized trials and serving as a positive control. The apparent protective effect of chloride on coronary disease, consistent across seven coronary endpoints in FinnGen (OR 0.81-0.85), fell to OR 0.91 (p = 0.013) in Aragam et al. (181,522 cases) and to the null once lipid-associated instruments were removed (OR 0.96, p = 0.30), with no colocalization at any of the 12 strongest chloride loci. Potassium appeared to raise chronic kidney disease risk (OR 1.32) until instruments at eGFR loci were removed (OR 1.13, p = 0.073). The chloride-diabetes association, the only pair replicating in a non-overlapping cohort, was driven by canonical type 2 diabetes loci (TCF7L2, CCND2, CDKAL1, CDKN2A/B, THADA) that contributed 83% of its heterogeneity and that Steiger identified as acting primarily on diabetes; removing them moved the estimate from OR 0.65 to 0.83 and reduced Cochran's Q from 2,049 to 419, while the one locus showing colocalization (rs7193778, NFAT5/TonEBP, PP4 = 0.71) pointed in the opposite direction.
+
+**Conclusions.** Across 216 electrolyte-disease pairs, no causal effect is supported beyond the already-known effect of potassium on blood pressure. The discordance with the observational literature resolves into three identifiable layers: horizontal pleiotropy through blood pressure, lipids and kidney function; reverse causation entering the instruments because electrolytes are measured in patients, most clearly for diabetes; and insufficient power in single outcome cohorts, which can make a signal look consistent across endpoints that share patients. Serum electrolyte MR requires Steiger filtering and external replication as a minimum standard.
+
+---
+
+## 1. Introduction
+
+Serum electrolytes are measured more often than almost any other analyte. The observational literature linking them to disease is correspondingly vast: a structured search returned more than 60 observational reports each for dozens of electrolyte-disease pairs. Hyponatremia in particular is associated with mortality, fracture, cognitive decline, cardiovascular events and kidney disease, and these associations persist after adjustment in large cohorts.
+
+Whether any of this is causal is almost entirely untested. We screened 40 circulating biomarkers against 68 diseases (2,720 pairs) by counting observational and MR publications for each. Serum sodium ranked lowest of all 40 exposures on MR density, with 2.0 MR publications per 1,000 observational ones; chloride and potassium followed at 6.2 and 12.4. For comparison, urate and lipoprotein(a) returned 131 and 247. Eighty-one pairs had at least 60 observational reports and no more than two MR studies.
+
+The gap has an obvious explanation and a less obvious one. The obvious explanation is that electrolytes are tightly homeostatically regulated, so genetic variation in their circulating concentration is small and the instruments are weak. The less obvious one is that electrolytes are measured in clinical care, so a GWAS of a clinic-measured electrolyte captures the genetics of whoever is ill enough to be tested, and of whatever illness perturbs the analyte. Both make electrolytes hard exposures for MR, and both are testable.
+
+We therefore built a systematic MR atlas of four serum electrolytes against 54 diseases, designed so that a null result would be interpretable: with a built-in positive control, with explicit tests for each of the mechanisms above, and with external replication for anything that survived.
+
+## 2. Methods
+
+### 2.1 Exposures
+Serum sodium, potassium, chloride and bicarbonate from the MVP European-ancestry GWAS (Verma et al. 2024; doi:10.1126/science.adj1182), downloaded from the GWAS Catalog (GCST90476395, GCST90476307, GCST90475194, GCST90475148; n = 421,240, 421,503, 412,569, 412,513). All are inverse-normal transformed means of repeated clinical measurements.
+
+Genome build was verified rather than assumed: 67 of 69 potassium instruments matched 1000 Genomes on rsID and both alleles, confirming GRCh38. Allele frequencies agreed with 1000 Genomes Europeans to a median absolute difference of 0.010 across 776 instruments.
+
+### 2.2 Instruments
+Variants with p < 5 × 10⁻⁸ were distance-clumped at 500 kb, then pruned on r² computed directly from 1000 Genomes European dosages (503 samples, GRCh38 coordinates), dropping the weaker member of any pair with r² ≥ 0.001 within 10 Mb. Distance clumping alone left variants in near-perfect LD at long range (worst case r² = 1.0 at 673 kb), which is why the second step was necessary; it removed a third of the distance-clumped set (for example 377 to 251 for sodium). After harmonisation with each outcome, 158 (sodium), 165 (potassium), 146 (chloride) and 171 (bicarbonate) instruments remained. Minimum per-instrument F statistics were 44 to 46.
+
+### 2.3 Outcomes
+Fifty-four FinnGen R12 endpoints spanning cardiovascular, renal, metabolic, respiratory, neurological, immune, hepatic and dermatological disease (1,106 to 154,630 cases), selected to include the diseases the observational literature implicates and a broad set that it does not. FinnGen does not overlap MVP. Rows were retrieved by HTTP byte-range from the tabix-indexed public files, so no full outcome file was stored.
+
+### 2.4 Analysis
+For each pair: inverse-variance weighting with multiplicative random effects; weighted median; MR-Egger intercept and slope; leave-one-out; Cochran's Q. Then four further analyses.
+
+1. **Pleiotropy pruning.** Instruments reaching p < 5 × 10⁻⁸ for systolic or diastolic blood pressure, BMI, eGFR or HbA1c in the same MVP cohort were removed and the analysis repeated.
+2. **Multivariable MR.** Weighted least squares of outcome on exposure and the same five traits, with an over-dispersion factor.
+3. **Steiger filtering.** Instruments explaining more variance in the outcome than in the exposure were removed.
+4. **Outcome-specific confounder sets.** A trait that is the outcome, or measures it, was never used as a confounder: blood pressure was not adjusted for when the outcome was hypertension, HbA1c when the outcome was diabetes, eGFR when the outcome was kidney disease. Doing so is circular and, in our first pass, erased the positive control.
+
+Multiple testing was controlled at p < 0.05/216 = 2.3 × 10⁻⁴. Pairs clearing it were taken forward to colocalization (approximate Bayes factor, ±200 kb, priors 10⁻⁴/10⁻⁴/10⁻⁵) and to replication in an independent outcome cohort.
+
+## 3. Results
+
+### 3.1 The atlas
+Of 216 pairs, 47 reached nominal significance (10.8 expected by chance), 7 cleared Bonferroni, and 27 of 54 diseases showed no nominal association with any of the four electrolytes. The seven are listed in Table 2. Three survived the weighted median, pleiotropy pruning and multivariable MR simultaneously; after Steiger filtering, two.
+
+### 3.2 The positive control works
+Potassium lowered hypertension risk: OR 0.69 (0.60-0.80), p = 9.9 × 10⁻⁷, weighted median p = 7.2 × 10⁻⁸, strengthening rather than weakening under pleiotropy pruning (OR 0.64) and multivariable MR (OR 0.63), and robust to Steiger filtering (OR 0.74). Potassium supplementation lowers blood pressure in randomized trials, so this is a known causal effect recovered from the same pipeline that returns null elsewhere. Multivariable MR also recovered a strong effect of systolic blood pressure on heart failure (OR 1.84, p = 1.9 × 10⁻⁸) as a second positive control. The nulls are therefore not simply an absence of power.
+
+### 3.3 Coronary disease: consistency is not replication
+Chloride appeared protective against coronary heart disease and, in follow-up, against all seven coronary endpoints available in FinnGen (OR 0.81-0.85, Egger intercepts null throughout). Those endpoints share patients, so the agreement carries little independent information. In Aragam et al. 2022 (181,522 European cases) the estimate attenuated to OR 0.906 (0.838-0.980), the weighted median was null (p = 0.098), removing lipid-associated instruments abolished it (OR 0.960, p = 0.30), and multivariable MR returned OR 0.996 (p = 0.92). That cohort includes MVP, so any sample-overlap bias would pull towards the confounded association; the null is therefore conservative. Colocalization at the 12 strongest chloride loci gave PP4 < 0.1 at every locus, with PP3 of 0.98 to 1.00 at three loci, indicating distinct causal variants.
+
+### 3.4 Kidney disease: the instrument is kidney function
+Potassium appeared to raise chronic kidney disease risk (OR 1.32, p = 5.4 × 10⁻⁵), surviving pleiotropy pruning and multivariable MR. The weighted median was null throughout (OR 1.08, p = 0.36), and removing instruments associated with eGFR left OR 1.13 (p = 0.073). Acute renal failure behaved identically. Serum potassium is set in part by tubular handling, so this is the expected signature of instruments tagging kidney function rather than potassium.
+
+### 3.5 Diabetes: reverse causation inside the instrument
+Chloride-diabetes was the only pair to replicate in a non-overlapping cohort (Xue et al. 2018, 62,892 European cases; OR 0.648, p = 0.0027, versus 0.640 in FinnGen). It was also the pair with the most extreme heterogeneity (Q = 2,049 on 108 df) and a null weighted median.
+
+Decomposing Q showed that five instruments contributed 83% of it, and all five are canonical type 2 diabetes loci: rs35198068 (TCF7L2), rs76895963 (CCND2), rs7756992 (CDKAL1), rs10811661 (CDKN2A/B) and rs17030855 (THADA). Their chloride associations are genuine (p = 1.3 × 10⁻²⁹ to 2.6 × 10⁻¹¹) but smaller than their diabetes effects; for TCF7L2 the variance explained in diabetes exceeded that in chloride eightfold. Hyperglycaemia lowers measured sodium and chloride by osmotic dilution, so the causal direction at these loci runs from diabetes to the electrolyte. Steiger filtering removed exactly these variants and moved the estimate to OR 0.828 (FinnGen) and 0.831 (Xue), with Q falling to 721 and 419.
+
+The same mechanism appeared for sodium: sodium-diabetes went from OR 0.744 (p = 0.0013) to OR 0.931 (p = 0.14) under Steiger filtering alone.
+
+Colocalization gave PP4 > 0.5 at exactly one of the 12 chloride loci: rs7193778 (PP4 = 0.71), an intronic variant mapping to **NFAT5** (TonEBP), the tonicity-responsive transcription factor, and CYB5B. This is the most biologically coherent locus a serum chloride instrument could implicate. At that locus, however, higher chloride predicts *higher* diabetes risk (ratio OR 1.54 in FinnGen, 2.08 in Xue), opposite to the aggregate estimate. We therefore do not regard chloride-diabetes as established.
+
+### 3.6 How often is reverse causation present?
+Across all 216 pairs, 105 of 34,560 instrument-outcome tests failed Steiger (0.3%), affecting 55 pairs. The variants flagged most often were rs429358 (APOE), HLA-region variants and rs3184504 (SH2B3). The effect on conclusions was concentrated: Bonferroni-significant pairs fell from 7 to 6, nominal from 47 to 40, but the diabetes pairs moved by 0.19 to 0.23 on the log-odds scale.
+
+## 4. Discussion
+
+Across four serum electrolytes and 54 diseases we find no causal effect that survives both internal sensitivity analysis and external replication, apart from the known effect of potassium on blood pressure. Given a working positive control and instruments explaining enough variance to detect a 15% odds change in the larger endpoints, the nulls are informative rather than uninformative.
+
+The value of the atlas is less the list of nulls than the anatomy of the discordance. Three layers account for it, and each leaves a distinct signature.
+
+**Horizontal pleiotropy through measured intermediates.** More than half of the potassium instruments are genome-wide significant for blood pressure, BMI, eGFR or HbA1c in the same cohort. The apparent effect of potassium on heart failure (OR 0.89) vanished when these were removed (OR 0.99) and in multivariable MR (OR 1.05, with blood pressure taking the effect at OR 1.84). Forty to sixty-eight per cent of electrolyte loci lie within 250 kb of an eGFR locus.
+
+**Reverse causation entering the instrument set.** This is specific to clinic-measured exposures and, to our knowledge, has not been quantified for electrolytes. Because serum electrolytes are measured in patients, loci that cause disease appear as electrolyte loci through the disease's metabolic consequences. For diabetes the mechanism is textbook osmotic dilution, and the five loci involved are the best-known diabetes loci in the genome. Without Steiger filtering, both chloride and sodium would have been reported as protective against diabetes at p < 10⁻³.
+
+**Power masquerading as consistency.** Seven coronary endpoints agreeing within one biobank is a single observation, not seven. Only an outcome cohort of independent patients distinguished the two.
+
+These are not exotic failure modes, and all three are detectable with public data. We suggest that MR of clinically measured analytes should report Steiger filtering, should treat agreement across endpoints within one cohort as a single result, and should not report a finding without replication in a non-overlapping outcome cohort.
+
+## 5. Limitations
+
+1. **European ancestry only.** No East Asian replication was possible. The only adequately powered East Asian electrolyte GWAS is BioBank Japan (Kanai et al. 2018, n = 126,402-132,938), whose summary statistics are not publicly downloadable. European instruments cannot substitute: against 1000 Genomes East Asians, 14 to 19% of each electrolyte's instruments are monomorphic or below 1% minor allele frequency, carrying 16 to 24% of the instrument variance. Variants common in Europeans vanish in East Asians (rs62168795, MAF 0.497 to 0.000; rs3184504, 0.464 to 0.003). Notably rs3184504 is one of the variants Steiger flagged most often, so the pleiotropic structure that complicates European electrolyte MR is largely absent in East Asians, and results need not transfer in either direction.
+2. **Linearity.** MR estimates a linear effect within the normal range, whereas electrolytes are clinically harmful when either high or low. Non-linear MR requires individual-level data.
+3. **Clinical measurement.** MVP values come from clinical records in a predominantly male veteran population and are affected by diuretics and renin-angiotensin blockade. No medication-stratified analysis was possible.
+4. **Multivariable MR conditioning.** Exposures were instrumented by the electrolyte's own variants; conditional F statistics were not computed, and the six traits come from one cohort, so estimation errors are correlated.
+5. **Secondary signals.** Pruning at 500 kb plus r² is conservative and discards independent secondary signals within each window.
+6. **Residual heterogeneity.** Even after Steiger filtering, Cochran's Q remains several-fold above its degrees of freedom for the diabetes pairs, indicating pleiotropy beyond the mechanisms characterised here.
+7. **One outcome biobank for the atlas.** All 216 primary estimates use FinnGen; only the pairs clearing Bonferroni were taken to external cohorts.
+
+## 6. Tables and figures (planned)
+
+- **Table 1.** Exposures, sample sizes, instrument counts at each pruning stage, F statistics.
+- **Table 2.** The seven pairs clearing Bonferroni, with every sensitivity analysis.
+- **Table 3.** Steiger-flagged variants and their effect on estimates.
+- **Figure 1.** The publication gap: observational versus MR counts, 2,720 biomarker-disease pairs, electrolytes highlighted.
+- **Figure 2.** Atlas heatmap, 4 electrolytes × 54 diseases, effect size and significance.
+- **Figure 3.** Chloride-coronary disease: FinnGen endpoints versus Aragam 2022, with colocalization posteriors.
+- **Figure 4.** Chloride-diabetes: per-instrument Q contributions, the five diabetes loci labelled, before and after Steiger.
+- **Figure 5.** Instrument transferability to East Asians.
+- **Supplementary.** All 216 pairs with full statistics.
+
+## 7. Data and code
+
+GWAS Catalog (MVP, Verma 2024; Aragam 2022, doi:10.1038/s41588-022-01233-6; Xue 2018, doi:10.1038/s41467-018-04951-w), FinnGen R12, 1000 Genomes phase 3. Analysis code and intermediate files: `research/icd/electrolyte_mr/`.
