@@ -56,7 +56,7 @@ Multiple testing was controlled at p < 0.05/216 = 2.3 × 10⁻⁴. Pairs clearin
 
 **Study history and pre-registration.** The analysis was not pre-registered and no analysis plan was written before data were examined. It began as a screen for research gaps and a pilot of sodium and potassium against heart failure, was widened to 88 electrolyte-disease pairs and then to 216, and the follow-up analyses (coronary replication, colocalization, the diabetes decomposition, the Steiger sweep, reverse MR and the sensitivity analyses reported in Section 3.5) were chosen after seeing earlier results. Several errors were found and corrected during the work (a circular confounder adjustment, a mislabelled Egger statistic, an instrument-strength statistic and an East Asian frequency figure), and the reported numbers are the corrected ones. The number of analyses is therefore larger than the 216 pairs, and nominal p-values from follow-up analyses should be read as exploratory.
 
-**Software.** Custom Python 3.13 scripts using numpy 2.5 and matplotlib 3.11 (no MR package); code is listed in Section 7.
+**Software.** Analyses were run with custom Python 3.13 scripts using only the standard library (no MR package); figures used matplotlib 3.11 and numpy 2.5. Code is listed in Section 7. The Figure S1 and supplementary instrument and leave-one-out tables were generated with `s1.py`, which uses matplotlib for the figure.
 
 **Units.** Electrolyte effects are per 1 SD of the inverse-normal transformed trait; odds ratios are per 1 SD higher electrolyte. For the reverse analysis the exposure is the log-odds of type 2 diabetes.
 
