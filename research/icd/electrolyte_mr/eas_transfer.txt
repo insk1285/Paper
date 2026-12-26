@@ -1,0 +1,27 @@
+instruments with 1000G frequencies: 776
+
+exp        n    mono  MAF<1%  MAF<5%    flip  medΔMAF
+Na       190      27      19      58      28    0.099
+K        197      27      15      64      27    0.091
+Cl       186      36      11      57      25    0.082
+HCO3     203      29      19      65      22    0.074
+
+share of instrument variance (2f(1-f)b^2) that is unusable in East Asians (MAF<1%):
+  Na    23.8%
+  K     15.9%
+  Cl    23.9%
+  HCO3  21.7%
+
+most European-specific instruments (common in EUR, absent in EAS):
+  Na    rs62168795    EUR MAF 0.497 -> EAS MAF 0.000
+  Cl    rs7310615     EUR MAF 0.465 -> EAS MAF 0.003
+  Na    rs7310615     EUR MAF 0.465 -> EAS MAF 0.003
+  K     rs3184504     EUR MAF 0.464 -> EAS MAF 0.003
+  K     rs428232      EUR MAF 0.472 -> EAS MAF 0.014
+  K     rs5742915     EUR MAF 0.438 -> EAS MAF 0.004
+  HCO3  rs7528207     EUR MAF 0.429 -> EAS MAF 0.002
+  Na    rs2759309     EUR MAF 0.455 -> EAS MAF 0.038
+  Cl    rs7536483     EUR MAF 0.409 -> EAS MAF 0.003
+  K     rs2062316     EUR MAF 0.436 -> EAS MAF 0.037
+
+MVP EAF vs 1000G EUR EAF concordance (sanity check): median |diff| = 0.0104
