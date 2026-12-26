@@ -109,11 +109,11 @@ for ax,(ttl,T,ny) in zip(axs,[('FinnGen R12  (82,878 cases)',build(fg,True),8287
     ax.set_xlabel('Effect on serum chloride (SD per allele)')
     ax.set_title(ttl,fontsize=7.5,loc='left',pad=4,color=TXT2)
     off=[t for t in T if t['rs'] in flag and t['bx']>0.075]
-    if off: ax.text(0.015,-0.345,'CCND2 lies beyond the plotted range (chloride effect 0.126)',fontsize=5.8,color=TXT2)
+    if off: ax.text(0.003,-0.295,'CCND2 lies beyond the plotted\nrange (chloride effect 0.126)',fontsize=5.8,color=TXT2,va='bottom')
     ax.legend(frameon=False,fontsize=6.3,loc='lower right',handlelength=1.8,borderpad=0.1)
     ax.grid(color=GRID,lw=0.4); ax.set_axisbelow(True)
 axs[0].set_ylabel('Effect on type 2 diabetes (log odds)')
-fig.suptitle('Known diabetes loci carry the chloride-diabetes signal in both cohorts',fontsize=8.8,x=0.005,ha='left',y=1.06)
+fig.suptitle('Steiger filtering removes the strongest diabetes loci and roughly halves the effect; a weaker signal remains',fontsize=8.8,x=0.005,ha='left',y=1.06)
 fig.text(0.005,1.0,'Orange: instruments that explain more variance in diabetes than in chloride (Steiger)',fontsize=6.2,color=TXT2,ha='left')
 fig.savefig('/tmp/w/fig/fig4_t2d.png',bbox_inches='tight'); plt.close(fig)
 
