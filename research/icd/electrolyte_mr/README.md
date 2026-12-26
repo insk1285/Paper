@@ -30,3 +30,11 @@ MR output in `ld_mr_out.txt`.
 Instrument counts differ by stage and are not comparable across them: 38/49 (GWAS Catalog curated
 associations) -> 377/363 (full summary statistics, 500 kb distance clumping) -> 251/244 (after LD pruning)
 -> 157/165 (after harmonisation with the outcome).
+
+## Multivariable MR (the result that matters)
+
+`electrolyte_hf_mvmr.md`, raw output in `mvmr_out.txt`. Of the 165 potassium instruments, 89 (54%) are
+genome-wide significant for systolic or diastolic blood pressure, BMI, eGFR or HbA1c in the same MVP
+European cohort (`exposure_rows/*.rows`). Dropping those leaves OR 0.99 (p=0.87); multivariable MR gives
+potassium OR 1.05 (p=0.41) while systolic blood pressure gives OR 1.84 (p=1.9e-8), which also serves as a
+positive control. The potassium-heart failure signal is blood pressure, not potassium.

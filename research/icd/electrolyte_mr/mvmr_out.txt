@@ -1,0 +1,28 @@
+instruments with all exposures matched: 165
+  also p<5e-8 for SBP : 52
+  also p<5e-8 for DBP : 43
+  also p<5e-8 for BMI : 23
+  also p<5e-8 for eGFR : 22
+  also p<5e-8 for HbA1c : 20
+  any of the five: 89
+[K -> HF (all matched)] k=165
+  IVW        beta=-0.1155 se=0.0497 OR=0.891 (0.808-0.982) p=0.0201  Q=454.7 (df 164)
+  w.median   beta=-0.1801 se=0.0523 OR=0.835 p=0.000578
+  MR-Egger   beta=-0.1663 se=0.1304 OR=0.847 p=0.202 | intercept=+0.00140 se=0.00331 p=0.673
+  F mean=73 min=30
+[K -> HF (drop instruments significant for BP/BMI/eGFR/HbA1c)] k=76
+  IVW        beta=-0.0111 se=0.0663 OR=0.989 (0.868-1.126) p=0.867  Q=127.2 (df 75)
+  w.median   beta=-0.0171 se=0.0822 OR=0.983 p=0.835
+  MR-Egger   beta=+0.3541 se=0.1698 OR=1.425 p=0.037 | intercept=-0.00903 se=0.00388 p=0.02
+  F mean=51 min=30
+-- MVMR K + blood pressure: k=165, Q=336 (df 162)
+   K      beta=+0.0396 se=0.0498 OR=1.040 (0.944-1.147) p=0.426
+   SBP    beta=+0.6076 se=0.1081 OR=1.836 (1.485-2.269) p=1.92e-08
+   DBP    beta=-0.0980 se=0.1212 OR=0.907 (0.715-1.150) p=0.419
+-- MVMR K + BP + BMI + eGFR + HbA1c: k=165, Q=319 (df 159)
+   K      beta=+0.0460 se=0.0558 OR=1.047 (0.939-1.168) p=0.409
+   SBP    beta=+0.5776 se=0.1223 OR=1.782 (1.402-2.265) p=2.34e-06
+   DBP    beta=-0.0924 se=0.1380 OR=0.912 (0.696-1.195) p=0.503
+   BMI    beta=+0.2338 se=0.0812 OR=1.263 (1.078-1.481) p=0.00396
+   eGFR   beta=+0.0390 se=0.0772 OR=1.040 (0.894-1.210) p=0.614
+   HbA1c  beta=+0.0282 se=0.0642 OR=1.029 (0.907-1.167) p=0.661
