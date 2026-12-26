@@ -1,0 +1,38 @@
+
+== FinnGen T2D: k=147 IVW OR 0.638 p=2e-05 Q=3090 (df 146)
+  top heterogeneity contributors (Q_i, ratio OR):
+    rs35198068     10:112995025  Q_i=1127.0 ratio OR=0.000
+    rs76895963     12:4275678    Q_i= 515.6 ratio OR=0.021
+    rs7756992      6:20679478   Q_i= 292.2 ratio OR=0.013
+    rs10811661     9:22134095   Q_i= 161.0 ratio OR=0.006
+    rs2067819      3:12317550   Q_i=  81.5 ratio OR=0.049
+    rs3829109      9:136362314  Q_i=  70.9 ratio OR=0.031
+    rs17030855     2:43462225   Q_i=  69.4 ratio OR=0.048
+    rs7193778      16:69529987   Q_i=  47.7 ratio OR=1.538
+  top 5 contribute 70% of Q
+  leave-one-out, weakest results:
+    without rs76895963     OR=0.692 p=0.000156
+    without rs1169288      OR=0.653 p=5.98e-05
+    without rs7756992      OR=0.664 p=5.09e-05
+    without rs2067819      OR=0.649 p=3.62e-05
+  dropping the NFAT5/CYB5B locus: k=146 OR 0.620 p=7.2e-06
+  dropping 5 largest Q contributors: k=142 OR 0.816 p=0.0003 Q=804
+
+== Xue 2018 T2D: k=109 IVW OR 0.648 p=0.0027 Q=2049 (df 108)
+  top heterogeneity contributors (Q_i, ratio OR):
+    rs35198068     10:112995025  Q_i=1121.4 ratio OR=0.000
+    rs7756992      6:20679478   Q_i= 229.1 ratio OR=0.008
+    rs10811661     9:22134095   Q_i= 225.2 ratio OR=0.001
+    rs17030855     2:43462225   Q_i=  82.6 ratio OR=0.045
+    rs7193778      16:69529987   Q_i=  50.2 ratio OR=2.081
+    rs12316443     12:78416953   Q_i=  31.5 ratio OR=1.356
+    rs1169288      12:120978847  Q_i=  26.7 ratio OR=0.241
+    rs2067819      3:12317550   Q_i=  25.1 ratio OR=0.097
+  top 5 contribute 83% of Q
+  leave-one-out, weakest results:
+    without rs7756992      OR=0.687 p=0.00631
+    without rs1169288      OR=0.668 p=0.00589
+    without rs17030855     OR=0.671 p=0.00526
+    without rs10811661     OR=0.674 p=0.00399
+  dropping the NFAT5/CYB5B locus: k=108 OR 0.617 p=0.00096
+  dropping 5 largest Q contributors: k=104 OR 0.831 p=0.0014 Q=289

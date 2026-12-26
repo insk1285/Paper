@@ -1,0 +1,26 @@
+chloride association at the 5 largest heterogeneity contributors
+  rs35198068   10:112995025  chloride beta +0.0324 SE 0.0029 p=1.3e-29 EAF 0.707
+  rs76895963   12:4275678    chloride beta -0.1264 SE 0.0120 p=4.8e-26 EAF 0.983
+  rs7756992    6:20679478   chloride beta +0.0268 SE 0.0029 p=2.1e-20 EAF 0.728
+  rs10811661   9:22134095   chloride beta -0.0227 SE 0.0034 p=2.6e-11 EAF 0.826
+  rs17030855   2:43462225   chloride beta -0.0419 SE 0.0044 p=1.2e-21 EAF 0.900
+  rs7193778    16:69529987   chloride beta +0.0662 SE 0.0042 p=1.4e-55 EAF 0.151
+
+== FinnGen T2D
+  all instruments                    k=147 IVW OR 0.638 (0.519-0.785) p=2e-05 | median OR 0.868 p=0.0074 | Q=3090
+  Steiger: 6 of 147 instruments explain MORE variance in T2D than in chloride
+    rs35198068   r2_chloride=3.09e-4  r2_T2D=26.01e-4
+    rs76895963   r2_chloride=2.70e-4  r2_T2D=13.54e-4
+    rs7756992    r2_chloride=2.08e-4  r2_T2D=7.46e-4
+    rs10811661   r2_chloride=1.08e-4  r2_T2D=3.97e-4
+    rs2067819    r2_chloride=1.32e-4  r2_T2D=2.31e-4
+    rs3829109    r2_chloride=0.77e-4  r2_T2D=1.92e-4
+  Steiger-filtered                   k=141 IVW OR 0.828 (0.745-0.919) p=0.00042 | median OR 0.868 p=0.0073 | Q=721
+
+== Xue 2018 T2D
+  all instruments                    k=109 IVW OR 0.648 (0.488-0.860) p=0.0027 | median OR 0.892 p=0.068 | Q=2049
+  Steiger: 3 of 109 instruments explain MORE variance in T2D than in chloride
+    rs35198068   r2_chloride=3.09e-4  r2_T2D=18.74e-4
+    rs7756992    r2_chloride=2.08e-4  r2_T2D=4.19e-4
+    rs10811661   r2_chloride=1.08e-4  r2_T2D=3.89e-4
+  Steiger-filtered                   k=106 IVW OR 0.831 (0.728-0.948) p=0.006 | median OR 0.892 p=0.064 | Q=419
