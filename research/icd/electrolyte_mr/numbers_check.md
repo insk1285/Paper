@@ -45,3 +45,6 @@
 확인 못 함
 - 그림 2 각 칸의 색이 실제 OR과 맞는지는 눈으로 대표 칸만 확인
 - 그림 4의 개별 점 위치는 원본 행 데이터와 대조하지 않음
+
+## Continuous eGFR supplement (section 3.7)
+Table values copied from `egfr_atlas.json` / `egfr_atlas.py` output (k, IVW, median, drop eGFR p<5e-8, drop BP/BMI/HbA1c loci, Steiger, MVMR). K reverse (beta -0.84, p 9.0e-5) and K pilot IVW (-0.0139, 1.8e-4, 247 instruments) are quoted from branch claude/project-thread-o86n7u (k_egfr_mr_pilot.md), not re-run here. Instrument loss 34-42% computed as 1 - matched/instruments (160/244, 154/251, 151/261, 169/263). Effect unit assumed ln(eGFR) per CKDGen convention: not re-verified in the file readme.
