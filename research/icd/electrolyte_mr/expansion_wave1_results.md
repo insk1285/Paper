@@ -38,3 +38,21 @@ Six of the eight pass the strict all-pairs threshold (all but T2D and N14_RENFAI
 - Follow-ups on the new signals (reverse MR, colocalisation, external replication) were not run; wave 2 (1,000 to 4,999 cases) was not fetched on the coordinator's instruction.
 - The exclusion-by-name rule, the M_eff z-score method (zero-filling missing z, 784 positions) and the 0.5 cluster cut are pre-specified conventions, not validated.
 - Same outcome biobank (FinnGen) for all pairs, so consistency across related endpoints is not replication.
+
+## Follow-up checks on the new signals (`expansion_followup.py`, `expansion_followup.json`)
+Applied after the first report, as the pre-specified rules require. Estimates are IVW OR per SD unless stated; "T2D loci" are instruments with p < 5e-8 for T2D in FinnGen.
+
+| Pair | all instruments | drop T2D loci (11 removed) | drop looser T2D p<1e-3 (23) | leave-one-out p range |
+|---|---|---|---|---|
+| Cl and gestational diabetes | OR 0.688, p 4.6e-6 (median 0.795, p 0.0046) | OR 0.838, p 0.0032 (median 0.808, p 0.0087) | OR 0.847, p 0.0046 | 1.6e-6 to 3.1e-5 |
+| Cl and other maternal disorders (O15) | OR 0.803, p 7.0e-6 (median 0.865, p 0.0055) | OR 0.869, p 0.002 (median 0.931, p 0.20) | OR 0.870, p 0.004 | 3.4e-6 to 3.6e-5 |
+| Cl and T2D_WIDE (reference) | OR 0.623, p 1.7e-5 | OR 0.861, p 0.017 | OR 0.872, p 0.024 | 4.7e-6 to 1.3e-4 |
+| K and renal failure | OR 1.263, p 3.4e-5 (median 1.028, p 0.69) | drop MVP-eGFR loci: OR 1.099, p 0.084; drop CKDGen-eGFR loci: OR 1.173, p 0.0039 | | |
+
+- **Chloride and gestational diabetes** behaves like chloride and T2D: the estimate moves from OR 0.69 to 0.84 when the 11 T2D loci are removed and heterogeneity falls (Q 522 to 233), but it stays nominally significant (p 0.003) and no longer meets the primary threshold (3.9e-5). The same data show diabetes-locus contamination of the instrument set and do not by themselves distinguish reverse causation from a causal effect; the lower-bound reading is that about half of the apparent effect comes from diabetes loci. Gestational diabetes and T2D share genetic risk and cohorts, so this is one signal seen twice.
+- **Chloride and other maternal disorders** is weaker: after removing the T2D loci the weighted median is null (OR 0.93, p 0.20). The endpoint very probably contains gestational diabetes (ICD O24), so this is a diluted version of the same pair; its contents were not checked in the endpoint definition.
+- **Potassium and renal failure** repeats the CKD pattern: null weighted median, and the association shrinks to p 0.084 when instruments at eGFR loci are removed using MVP's own eGFR GWAS. Using the CKDGen eGFR GWAS to define loci left p 0.0039, so the result depends on which eGFR reference is used; we do not call it explained or unexplained. The continuous eGFR supplement (manuscript 3.7) is the better-powered view of the same axis.
+- **Not run, data lacking:** reverse MR from gestational diabetes (and maternal disorders) to chloride, because no instrument set for these endpoints was built and the FinnGen files for them were read only at electrolyte-instrument positions; colocalisation; replication in a non-overlapping cohort. We therefore do not conclude reverse causation, only that diabetes loci carry a large share of the signal.
+
+## Recommendation: where the expansion goes
+Put it in the **supplement**, with one sentence in the main text (Results 3.1 and Limitations: "extending to a further 519 endpoints yielded no signal outside the potassium-blood-pressure and chloride-diabetes families"). Reasons: the extension adds no independent finding, it uses the same outcome biobank, its multiple-testing rule (effective number from instrument z-scores, name-based confounder exclusion) is new and has not been validated, and putting 2,292 pairs in the main text would change the paper's scope and invite review of those conventions. Consider a main-text expansion only if wave 2 or further follow-up produced a signal that is not a diabetes or blood-pressure family member, or if the aim becomes a full phenome-wide map; that is Kim's decision.
